@@ -42,6 +42,8 @@ STOPWORDS = {
     "of", "and", "or", "with", "about", "from", "by", "as", "into", "that", "this",
     "it", "its", "he", "she", "they", "his", "her", "their", "when", "where", "who",
     "what", "how", "scene", "episode", "clip", "short", "part", "moment", "discussion",
+    "go", "goes", "going", "went", "gets", "get", "has", "have", "had", "be", "been", "does", "do",
+    "someone", "something", "while", "him", "them", "himself", "herself",
     "le", "la", "les", "un", "une", "des", "du", "de", "et", "ou", "en", "dans", "sur",
     "avec", "pour", "par", "est", "sont", "qui", "que", "au", "aux", "chez",
     "في", "من", "على", "عن", "الي", "إلى", "و", "او", "أو", "اللي", "لي", "متاع", "تاع", "يا",
@@ -105,8 +107,16 @@ def analyze_query(query: str) -> dict:
             continue
 
         group_terms = [tok]
-        if tok in CONCEPT_EXPANSIONS:
-            group_terms.extend(CONCEPT_EXPANSIONS[tok])
+        # Light English stemming so "repairs"/"fixed"/"argues" hit the same expansions
+        stem_cands = [tok]
+        for suf in ("ing", "ies", "es", "ed", "s"):
+            if tok.endswith(suf) and len(tok) - len(suf) >= 3:
+                base = tok[: -len(suf)]
+                stem_cands += [base, base + "e", base + "y", base + "ing"]
+        exp_key = next((c for c in stem_cands if c in CONCEPT_EXPANSIONS), None)
+        if exp_key:
+            group_terms.append(exp_key)
+            group_terms.extend(CONCEPT_EXPANSIONS[exp_key])
         else:
             # Also check reverse expansion (e.g. Arabic/French query word inside expansion lists)
             for key, exps in CONCEPT_EXPANSIONS.items():
@@ -349,6 +359,7 @@ def search_rag(
 
     reranked = []
     total_concepts = max(1, len(qa["concept_groups"]))
+    max_rrf = max(scene_scores[sid] for sid in cand_ids) or 1.0
     for r in rows:
         if season and r[19] != season:
             continue
@@ -385,8 +396,18 @@ def search_rag(
         for label, terms in qa["concept_groups"]:
             if any(t in title_loc_words for t in terms[:12]):
                 title_loc_hits += 1
-        title_loc_bonus = 0.05 * (title_loc_hits / total_concepts)
-        final_score = scene_scores[sid] * (1.0 + 2.2 * coverage_ratio) + char_bonus + title_loc_bonus
+        # Score blend: concept coverage dominates (a scene that matches ALL query concepts
+        # should beat a lexically-strong scene that misses some), retrieval rank (RRF,
+        # normalised to [0,1] over candidates) breaks ties, title/location + characters refine.
+        rrf_norm = scene_scores[sid] / max_rrf
+        char_full = 1.0 if qa["characters"] and char_hits == len(qa["characters"]) else 0.0
+        final_score = (
+            0.55 * coverage_ratio ** 1.5
+            + 0.30 * rrf_norm
+            + 0.10 * (title_loc_hits / total_concepts)
+            + 0.05 * char_full
+            + 0.25 * char_bonus  # small residual per-character signal
+        )
 
         best_win = best_window_by_scene.get(sid)
         clip_start = best_win["start_sec"] if best_win else r[4]
