@@ -1,0 +1,192 @@
+{
+  "lines": [
+    {
+      "end_sec": 5,
+      "speaker": "Sboui",
+      "start_sec": 1,
+      "text": "عزوزي! استنى عيشك، استنى!"
+    },
+    {
+      "end_sec": 11,
+      "speaker": "Sboui",
+      "start_sec": 5,
+      "text": "يا عزوزي، ما نزيدش نوصيك عاد، تمشيش تقول لجماعة اللي نهار..."
+    },
+    {
+      "end_sec": 16,
+      "speaker": "Azza",
+      "start_sec": 11,
+      "text": "عيشك بجاه ربي! بجاه ربي اسكت وما تفكرنيش في اللي صار!"
+    },
+    {
+      "end_sec": 19,
+      "speaker": "Sboui",
+      "start_sec": 16,
+      "text": "أمان عزوزتي، ما تكبريش!"
+    },
+    {
+      "end_sec": 27,
+      "speaker": "Azza",
+      "start_sec": 19,
+      "text": "بالعكس يا بابا، أنا نحبها تكبر! خلي الناس الكل تعرف أنا كيفاش عديت شهر البصل متاعي!"
+    },
+    {
+      "end_sec": 33,
+      "speaker": "Sboui",
+      "start_sec": 27,
+      "text": "عزوزتي، عيشك، تديني بيفي تاع الراس هو..."
+    },
+    {
+      "end_sec": 39,
+      "speaker": "Sboui",
+      "start_sec": 33,
+      "text": "وبش نعديو حياتنا الكل مع بعضنا! ياخي اش صار؟"
+    },
+    {
+      "end_sec": 44,
+      "speaker": "Azza",
+      "start_sec": 39,
+      "text": "أمان السبوعي! باهي كي تسأل فاش صار وشنوة اللي صار!"
+    },
+    {
+      "end_sec": 50,
+      "speaker": "Azza",
+      "start_sec": 44,
+      "text": "ابعد، ابعد من قدامي ابعد! ابعد! ابعد!"
+    },
+    {
+      "end_sec": 63,
+      "speaker": "Unknown",
+      "start_sec": 59,
+      "text": "شوفلي حل!"
+    },
+    {
+      "end_sec": 90,
+      "speaker": "Unknown",
+      "start_sec": 84,
+      "text": "شوف، شوفلي حل"
+    },
+    {
+      "end_sec": 95,
+      "speaker": "Unknown",
+      "start_sec": 90,
+      "text": "شوف، شوفلي حل"
+    },
+    {
+      "end_sec": 99,
+      "speaker": "Unknown",
+      "start_sec": 95,
+      "text": "شوف، شوفلي حل"
+    },
+    {
+      "end_sec": 104,
+      "speaker": "Unknown",
+      "start_sec": 99,
+      "text": "شوف، شوفلي حل"
+    },
+    {
+      "end_sec": 110,
+      "speaker": "Unknown",
+      "start_sec": 104,
+      "text": "شوف شوف شوف، شوف شوف شوف، شوفلي حل"
+    },
+    {
+      "end_sec": 116,
+      "speaker": "Unknown",
+      "start_sec": 110,
+      "text": "شوف شوف، شوفلي حل"
+    },
+    {
+      "end_sec": 122,
+      "speaker": "Unknown",
+      "start_sec": 116,
+      "text": "شوف شوف شوف، شوف شوف شوف، شوفلي حل"
+    },
+    {
+      "end_sec": 129,
+      "speaker": "Unknown",
+      "start_sec": 122,
+      "text": "شوف شوف، شوفلي حل"
+    },
+    {
+      "end_sec": 135,
+      "speaker": "Unknown",
+      "start_sec": 129,
+      "text": "شوف، شوفلي حل"
+    },
+    {
+      "end_sec": 140,
+      "speaker": "Unknown",
+      "start_sec": 135,
+      "text": "شوف، شوفلي حل"
+    },
+    {
+      "end_sec": 145,
+      "speaker": "Unknown",
+      "start_sec": 140,
+      "text": "شوف، شوفلي حل"
+    },
+    {
+      "end_sec": 154,
+      "speaker": "Unknown",
+      "start_sec": 146,
+      "text": "شوفلي حل! شوفلي حل!"
+    }
+  ],
+  "scenes": [
+    {
+      "characters": [
+        "Sboui",
+        "Azza"
+      ],
+      "end_sec": 58,
+      "location": "Home interior (doorway/hallway)",
+      "start_sec": 0,
+      "summary_en": "Sboui chases a sobbing Azza to a doorway and begs her not to tell everyone what happened on their trip. Furious and sarcastic, Azza insists she wants people to know how she spent her \"onion-moon\" (chahr el-bsal) instead of a honeymoon, pushes Sboui away, and slams the door as both break down crying.",
+      "summary_fr": "Sboui poursuit Azza en pleurs jusqu'à une porte et la supplie de ne pas raconter à tout le monde ce qui s'est passé. Furieuse et sarcastique, Azza dit vouloir que tous sachent comment elle a passé sa « lune d'oignon » (chahr el-bsal), repousse Sboui et claque la porte alors qu'ils pleurent tous les deux.",
+      "tags": [
+        "Sboui",
+        "Azza",
+        "honeymoon",
+        "onion-moon",
+        "argument",
+        "crying",
+        "door slam",
+        "lune de miel",
+        "dispute",
+        "pleurs",
+        "السبوعي",
+        "عزة",
+        "شهر البصل",
+        "شهر العسل",
+        "chahr el bsal"
+      ],
+      "title_en": "Sboui and Azza's Post-Honeymoon Argument ('Onion-Moon')",
+      "title_fr": "Dispute entre Sboui et Azza après la lune de miel (« lune d'oignon »)"
+    },
+    {
+      "characters": [],
+      "end_sec": 154,
+      "location": "Closing credits",
+      "start_sec": 58,
+      "summary_en": "The upbeat closing credits theme song of Choufli Hal plays to end the episode, featuring brass, synth, and guitar instrumentation alongside the chorus chanting \"Choufli hal\".",
+      "summary_fr": "Le générique de fin entraînant de Choufli Hal retentit pour conclure l'épisode, avec cuivres, synthétiseur et guitare accompagnant le refrain chanté « Choufli hal ».",
+      "tags": [
+        "Choufli Hal",
+        "closing credits",
+        "theme song",
+        "outro",
+        "music",
+        "générique de fin",
+        "musique",
+        "شوفلي حل",
+        "جينيريك",
+        "موسيقى",
+        "choufli hal",
+        "generique"
+      ],
+      "title_en": "Choufli Hal Closing Credits Theme Song",
+      "title_fr": "Générique de fin de Choufli Hal"
+    }
+  ]
+}

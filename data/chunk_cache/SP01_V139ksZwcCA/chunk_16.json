@@ -1,0 +1,493 @@
+{
+  "lines": [
+    {
+      "end_sec": 3,
+      "speaker": "Zina",
+      "start_sec": 0,
+      "text": "Sympathique!"
+    },
+    {
+      "end_sec": 7,
+      "speaker": "Slimen",
+      "start_sec": 3,
+      "text": "وchef من فضلك، قلّو يزيد يجيب لنا شوية تن هكّايا وزيتون."
+    },
+    {
+      "end_sec": 9,
+      "speaker": "Fadhila",
+      "start_sec": 7,
+      "text": "والطرشي."
+    },
+    {
+      "end_sec": 11,
+      "speaker": "Slimen",
+      "start_sec": 9,
+      "text": "إيوا، وشوية طرشي للوالدة."
+    },
+    {
+      "end_sec": 16,
+      "speaker": "Azza",
+      "start_sec": 11,
+      "text": "وبربي خلّي l'entrée متاع ماما، بلكشي تخلط علينا للعشاء."
+    },
+    {
+      "end_sec": 18,
+      "speaker": "Guest",
+      "start_sec": 16,
+      "text": "حاضر."
+    },
+    {
+      "end_sec": 23,
+      "speaker": "Sboui",
+      "start_sec": 18,
+      "text": "سيّب سيّب، اسكت سيّب، زعمة باش نتعشّى؟"
+    },
+    {
+      "end_sec": 25,
+      "speaker": "Zina",
+      "start_sec": 23,
+      "text": "Sympathique! OK."
+    },
+    {
+      "end_sec": 57,
+      "speaker": "Sboui",
+      "start_sec": 51,
+      "text": "اسمعني! توّة تزيدو بالصحن، باش تجيب لهم ياكلو وأنا لا؟!"
+    },
+    {
+      "end_sec": 65,
+      "speaker": "Sboui",
+      "start_sec": 58,
+      "text": "يعيّشك ربي يفضّلك، امّا بربي معبّي أنا!"
+    },
+    {
+      "end_sec": 69,
+      "speaker": "Sboui",
+      "start_sec": 66,
+      "text": "Très très bien! أمّي... هيّا قوّة هاو..."
+    },
+    {
+      "end_sec": 71,
+      "speaker": "Fadhila",
+      "start_sec": 69,
+      "text": "يا ودّي اقعد اش من فضايح!"
+    },
+    {
+      "end_sec": 76,
+      "speaker": "Sboui",
+      "start_sec": 71,
+      "text": "يا زينب، يا زينب! عندي ناس تعرفني أنا، أنا هوني!"
+    },
+    {
+      "end_sec": 86,
+      "speaker": "Unknown",
+      "start_sec": 82,
+      "text": "باجي! يا باجي!"
+    },
+    {
+      "end_sec": 94,
+      "speaker": "Unknown",
+      "start_sec": 87,
+      "text": "أممم... بربي توّة راقد؟ راقد قبل ما نتعشّاو؟"
+    },
+    {
+      "end_sec": 99,
+      "speaker": "Beji",
+      "start_sec": 95,
+      "text": "سامحني، من التعب خذاتني عيني."
+    },
+    {
+      "end_sec": 103,
+      "speaker": "Beji",
+      "start_sec": 100,
+      "text": "ها يا سيدي، هاني حاضر."
+    },
+    {
+      "end_sec": 107,
+      "speaker": "Unknown",
+      "start_sec": 103,
+      "text": "باجبوش! ما قلتلكش أنا على الـ menu متاع الليلة شنو هو؟"
+    },
+    {
+      "end_sec": 108,
+      "speaker": "Beji",
+      "start_sec": 107,
+      "text": "لا."
+    },
+    {
+      "end_sec": 113,
+      "speaker": "Unknown",
+      "start_sec": 108,
+      "text": "ها يا سيدي هه، عندك في l'entrée plat tunisien."
+    },
+    {
+      "end_sec": 122,
+      "speaker": "Beji",
+      "start_sec": 113,
+      "text": "يا لطيف! ساعة الصباح تعدّيت لعم لزهر، عملت صحين تونسي بعظمة بو فصّيص وزيت وضوحة."
+    },
+    {
+      "end_sec": 128,
+      "speaker": "Unknown",
+      "start_sec": 123,
+      "text": "باهي مش مشكل! في suite حضرت لك دجاجة مصلّية بالـ frites متاعها."
+    },
+    {
+      "end_sec": 134,
+      "speaker": "Beji",
+      "start_sec": 129,
+      "text": "علاش يا بوشيكة ما قلتليش؟ تانا نص النهار فطرت ربع دجاج!"
+    },
+    {
+      "end_sec": 141,
+      "speaker": "Unknown",
+      "start_sec": 135,
+      "text": "ايا جاب ربي قريت حسابي في صحفة لبلابي! وردّ بالك تقول لي اللي انت عملت عريسة العشية صحفة لبلابي!"
+    },
+    {
+      "end_sec": 145,
+      "speaker": "Beji",
+      "start_sec": 141,
+      "text": "لا لا لا لا، كليت كعبتين طمصون وكعبة banane."
+    },
+    {
+      "end_sec": 150,
+      "speaker": "Beji",
+      "start_sec": 147,
+      "text": "اش بيك؟ اش بيك تنبّزت؟ ها؟"
+    },
+    {
+      "end_sec": 155,
+      "speaker": "Beji",
+      "start_sec": 151,
+      "text": "باهي باهي! ها يا سيدي، اش حضرت لنا dessert مالا هي؟"
+    },
+    {
+      "end_sec": 159,
+      "speaker": "Unknown",
+      "start_sec": 156,
+      "text": "Banane وطمصون!"
+    },
+    {
+      "end_sec": 178,
+      "speaker": "Slimen",
+      "start_sec": 172,
+      "text": "أه حقّا أمّي! باش نبدا بيك إنت توّة. قلّي اش تتمنّى بمناسبة العام الجديد؟"
+    },
+    {
+      "end_sec": 187,
+      "speaker": "Fadhila",
+      "start_sec": 179,
+      "text": "اش نتمنّى يا سيدي؟ تجيب لي تويمة يا خو، باش تسمّي حطّاب!"
+    },
+    {
+      "end_sec": 189,
+      "speaker": "Zina",
+      "start_sec": 187,
+      "text": "Non mais ça va pas?!"
+    },
+    {
+      "end_sec": 196,
+      "speaker": "Slimen",
+      "start_sec": 189,
+      "text": "علاش اش بيك زينة؟ اش بيك تنبّزت؟ Après tout أنا ويّاك... مزّلنا صغار!"
+    },
+    {
+      "end_sec": 199,
+      "speaker": "Slimen",
+      "start_sec": 196,
+      "text": "وأنت يا عزّة اش تتمنّى؟"
+    },
+    {
+      "end_sec": 206,
+      "speaker": "Azza",
+      "start_sec": 199,
+      "text": "تعرف اش تتمنّى خويا سليمان؟ الحق الحق... نتمنّى تكمّل تبني لنا الطاق الفوقاني!"
+    },
+    {
+      "end_sec": 213,
+      "speaker": "Slimen",
+      "start_sec": 207,
+      "text": "والآن ختامها مسك، مع سي السبوعي! سي السبوعي اش تتمنّى؟"
+    },
+    {
+      "end_sec": 221,
+      "speaker": "Sboui",
+      "start_sec": 214,
+      "text": "أمّي قلّو... نتمنّى تولّي تخلّصني كيما ددّو!"
+    },
+    {
+      "end_sec": 226,
+      "speaker": "Slimen",
+      "start_sec": 221,
+      "text": "شنية؟ ياخي اش بيك؟ ددّو وأنت... لا، قصدي ياخي يخدم كي ددّو هو؟!"
+    },
+    {
+      "end_sec": 228,
+      "speaker": "Slimen",
+      "start_sec": 226,
+      "text": "وأنت زينوبة اش تتمنّى؟"
+    },
+    {
+      "end_sec": 235,
+      "speaker": "Zina",
+      "start_sec": 228,
+      "text": "أنا مش حاجة كبيرة، نتمنّى العام الجاي ليلة رأس العام نعدّيها أنا وسلومة... راس راس!"
+    },
+    {
+      "end_sec": 237,
+      "speaker": "Fadhila",
+      "start_sec": 235,
+      "text": "إيه، هذا اللي بيك؟"
+    },
+    {
+      "end_sec": 239,
+      "speaker": "Slimen",
+      "start_sec": 237,
+      "text": "خلّيوها راس في راس..."
+    },
+    {
+      "end_sec": 242,
+      "speaker": "Zina",
+      "start_sec": 239,
+      "text": "والله لا يا أمّي فضيلة، والله قاصدة معاك والله!"
+    },
+    {
+      "end_sec": 245,
+      "speaker": "Zina",
+      "start_sec": 242,
+      "text": "ياخي شبيك جيت عليك وأنا نسلّم فيك يا أمّي؟!"
+    },
+    {
+      "end_sec": 247,
+      "speaker": "Fadhila",
+      "start_sec": 245,
+      "text": "بالعاني غمزتها، غمزت عليك!"
+    },
+    {
+      "end_sec": 252,
+      "speaker": "Unknown",
+      "start_sec": 247,
+      "text": "استنّى يا بابا نذوّقك من خبزة الـ gâteau، تاو تتفكّرني!"
+    },
+    {
+      "end_sec": 254,
+      "speaker": "Beji",
+      "start_sec": 252,
+      "text": "ايا باهي."
+    },
+    {
+      "end_sec": 257,
+      "speaker": "Beji",
+      "start_sec": 254,
+      "text": "شنو هو هالأخضر فوق الـ crème؟"
+    },
+    {
+      "end_sec": 263,
+      "speaker": "Unknown",
+      "start_sec": 257,
+      "text": "شبيه يا باجي الأخضر؟ اش تتصوّره باش يكون؟ ما يكون كان pistache!"
+    },
+    {
+      "end_sec": 271,
+      "speaker": "Beji",
+      "start_sec": 263,
+      "text": "أممم... الـ crème طلعت قارصة، والـ pistache متاعك طلع الخزّ متاع الخبزة!"
+    },
+    {
+      "end_sec": 274,
+      "speaker": "Unknown",
+      "start_sec": 271,
+      "text": "اش معناتها؟ معناتها غشّوني؟"
+    },
+    {
+      "end_sec": 285,
+      "speaker": "Beji",
+      "start_sec": 274,
+      "text": "لا، عملها قبل بشهر وقعد يستنّى في الـ réveillon! أنا كان جيت كيفك نرجّعها للـ pâtisserie، كان تحبّ تربح ثواب هزّها لجماعة الصحّة!"
+    },
+    {
+      "end_sec": 291,
+      "speaker": "Unknown",
+      "start_sec": 285,
+      "text": "بصراحة بصراحة باجي، أنا راو الخبزة gâteau ما خذيتهاش من الـ pâtisserie."
+    },
+    {
+      "end_sec": 292,
+      "speaker": "Beji",
+      "start_sec": 291,
+      "text": "نعم؟"
+    },
+    {
+      "end_sec": 298,
+      "speaker": "Unknown",
+      "start_sec": 292,
+      "text": "إيه، خذيتها من عند واحد نصبهم في نهج سيدي بومنديل."
+    },
+    {
+      "end_sec": 306,
+      "speaker": "Beji",
+      "start_sec": 298,
+      "text": "آه، مالا السيّد هذاكا تلقاه جايبها من الشينوة، في الثنية قراصت!"
+    },
+    {
+      "end_sec": 316,
+      "speaker": "Unknown",
+      "start_sec": 306,
+      "text": "ياخي باجي اش بيك تضحك؟ هي مش قراصت قراصت، اش بيك تهوّل فيها؟ تتّاكل اه! استنّى..."
+    },
+    {
+      "end_sec": 324,
+      "speaker": "Beji",
+      "start_sec": 319,
+      "text": "ماهيش قارصة؟ هاك كليتها!"
+    },
+    {
+      "end_sec": 332,
+      "speaker": "Beji",
+      "start_sec": 326,
+      "text": "ألو؟ أه عزيزتي!"
+    },
+    {
+      "end_sec": 339,
+      "speaker": "Beji",
+      "start_sec": 333,
+      "text": "وإنت زادة سامحني! إيه إيه، إنت زادة سامحني!"
+    },
+    {
+      "end_sec": 348,
+      "speaker": "Beji",
+      "start_sec": 340,
+      "text": "باهي باهي، إن شاء الله العام الجاي كان حيانا ربي، نعدّيو الـ réveillon في hôtel!"
+    },
+    {
+      "end_sec": 354,
+      "speaker": "Beji",
+      "start_sec": 349,
+      "text": "حاضر! حاضر! Tout de suite!"
+    }
+  ],
+  "scenes": [
+    {
+      "characters": [
+        "Slimen",
+        "Zina",
+        "Fadhila",
+        "Azza",
+        "Sboui",
+        "Guest"
+      ],
+      "end_sec": 82,
+      "location": "Restaurant",
+      "start_sec": 0,
+      "summary_en": "Slimen and his family sit at a restaurant on New Year's Eve, enjoying the ambiance while Slimen asks the waiter for tuna, olives, and pickles for Fadhila, and Azza asks to set aside an entrée for her mother Janet in case she joins them. As music plays, Sboui grows impatient about the food service, complains to the waiter about wanting a full plate, and stands up calling out to Zina until Fadhila scolds him for making a scene.",
+      "summary_fr": "Slimen et sa famille dînent au restaurant pour le réveillon du Nouvel An : Slimen commande du thon, des olives et des pickles pour Fadhila, tandis qu'Azza demande de garder une entrée pour sa mère Janet. Pendant que la musique joue, Sboui s'impatiente, réclame une assiette bien remplie au serveur et interpelle Zina bruyamment avant que Fadhila ne le rappelle à l'ordre.",
+      "tags": [
+        "restaurant",
+        "réveillon",
+        "New Year's Eve",
+        "dinner",
+        "Sboui hungry",
+        "رأس العام",
+        "سليمان",
+        "السبوعي",
+        "فضيلة",
+        "عزة",
+        "عشاء",
+        "ras el am",
+        "sboui"
+      ],
+      "title_en": "New Year's Eve Dinner at the Restaurant and Sboui's Impatience",
+      "title_fr": "Dîner du réveillon au restaurant et impatience de Sboui"
+    },
+    {
+      "characters": [
+        "Beji",
+        "Unknown"
+      ],
+      "end_sec": 160,
+      "location": "Beji's house",
+      "start_sec": 82,
+      "summary_en": "Beji's daughter wakes him up from a nap before dinner to reveal the special New Year's Eve menu she prepared: a Tunisian salad entrée, roast chicken with fries, lablabi, and bananas with Thomson oranges for dessert. To her growing annoyance, Beji admits he already ate a Tunisian sandwich at Am Lazhar's in the morning, quarter chicken for lunch, and bananas and oranges earlier in the day.",
+      "summary_fr": "La fille de Beji le réveille de sa sieste avant le dîner pour lui annoncer le menu du réveillon : entrée tunisienne, poulet rôti avec frites, lablabi, et bananes et oranges Thomson en dessert. À son grand agacement, Beji avoue avoir déjà mangé exactement les mêmes plats plus tôt dans la journée.",
+      "tags": [
+        "Beji",
+        "dinner menu",
+        "plat tunisien",
+        "lablabi",
+        "roast chicken",
+        "banane",
+        "الباجي",
+        "لبلابي",
+        "صحن تونسي",
+        "دجاجة مصلية",
+        "عشاء",
+        "beji matrix",
+        "diner"
+      ],
+      "title_en": "Beji Wakes Up to Hear Tonight's Dinner Menu",
+      "title_fr": "Beji se réveille et découvre le menu du dîner"
+    },
+    {
+      "characters": [
+        "Slimen",
+        "Fadhila",
+        "Zina",
+        "Azza",
+        "Sboui"
+      ],
+      "end_sec": 247,
+      "location": "Restaurant",
+      "start_sec": 160,
+      "summary_en": "Back at the restaurant after a song, Slimen goes around the table asking everyone for their New Year's wishes. Fadhila wishes for Slimen and Zina to have another child, shocking Zina (\"Non mais ça va pas?!\"), Azza wishes Slimen would finish building the upstairs floor, Sboui wishes for a salary as high as Dalenda's, and Zina wishes to spend next New Year's Eve alone with Slimen before teasingly reassuring Fadhila.",
+      "summary_fr": "De retour au restaurant, Slimen demande à chaque membre de la famille ses vœux pour la nouvelle année. Fadhila souhaite un autre bébé à Slimen et Zina, Azza veut que Slimen finisse de construire l'étage supérieur, Sboui réclame le même salaire que Dalenda, et Zina souhaite passer le prochain réveillon en tête-à-tête avec Slimen.",
+      "tags": [
+        "New Year wishes",
+        "vœux du Nouvel An",
+        "family dinner",
+        "upstairs floor",
+        "salary",
+        "أمنيات رأس العام",
+        "سليمان",
+        "زينة",
+        "فضيلة",
+        "عزة",
+        "السبوعي",
+        "الطاق الفوقاني",
+        "vœux",
+        "ras el am"
+      ],
+      "title_en": "New Year's Wishes Around the Family Table",
+      "title_fr": "Les vœux du Nouvel An autour de la table familiale"
+    },
+    {
+      "characters": [
+        "Beji",
+        "Unknown"
+      ],
+      "end_sec": 360,
+      "location": "Beji's house",
+      "start_sec": 247,
+      "summary_en": "Beji's daughter serves him a New Year's Eve cake, claiming the green topping is pistachio, only for Beji to taste it and realize the cream is sour and the green spots are mold. She admits she bought the cake from a street vendor in Nahj Sidi Boumendil rather than a pâtisserie and grimaces when she tastes it herself, right as Beji receives a phone call from his wife apologizing and promising to spend next New Year's Eve at a hotel.",
+      "summary_fr": "La fille de Beji lui sert un gâteau du réveillon en prétendant que la garniture verte est de la pistache, mais Beji découvre que la crème a tourné et que c'est de la moisissure. Elle avoue l'avoir acheté dans la rue à Nahj Sidi Boumendil et fait la grimace en y goûtant, juste avant que Beji ne reçoive un appel de sa femme promettant de fêter le prochain réveillon à l'hôtel.",
+      "tags": [
+        "Beji",
+        "moldy cake",
+        "gâteau moisi",
+        "Sidi Boumendil",
+        "pistachio",
+        "pâtisserie",
+        "hotel",
+        "الباجي",
+        "خبزة قاطو",
+        "سيدي بومنديل",
+        "ريفيون",
+        "gateau",
+        "beji matrix",
+        "reveillon"
+      ],
+      "title_en": "Beji's Moldy Street-Bought Cake and His Wife's Phone Call",
+      "title_fr": "Le gâteau moisi de Beji et l'appel téléphonique de sa femme"
+    }
+  ]
+}

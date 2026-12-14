@@ -1,0 +1,528 @@
+{
+  "lines": [
+    {
+      "end_sec": 5,
+      "speaker": "Slimen",
+      "start_sec": 0,
+      "text": "تعرف دلندة؟ أنا الحقيقة ما نعرفش ش نعمل بلاش بيك."
+    },
+    {
+      "end_sec": 12,
+      "speaker": "Dalenda",
+      "start_sec": 5,
+      "text": "حتى شكيب ديما يقول لي هكة docteur."
+    },
+    {
+      "end_sec": 16,
+      "speaker": "Dalenda",
+      "start_sec": 12,
+      "text": "أنا قلت لك اللي شكيب مشارك في برتمان في النصر؟"
+    },
+    {
+      "end_sec": 20,
+      "speaker": "Slimen",
+      "start_sec": 16,
+      "text": "إيه، إن شاء الله مبروك عليه."
+    },
+    {
+      "end_sec": 25,
+      "speaker": "Dalenda",
+      "start_sec": 20,
+      "text": "تحبش نسأله يقول لك كيفاش عمل باش حضّر dossier القرض مع البنكة؟"
+    },
+    {
+      "end_sec": 31,
+      "speaker": "Slimen",
+      "start_sec": 25,
+      "text": "لواه، لواه تقلّق في الراجل؟ لواه فاش قام؟ توا أنا العشية نمشي لبنكتي ونستفسر معاهم."
+    },
+    {
+      "end_sec": 36,
+      "speaker": "Dalenda",
+      "start_sec": 31,
+      "text": "حاضر docteur، على راحتك."
+    },
+    {
+      "end_sec": 44,
+      "speaker": "Unknown",
+      "start_sec": 38,
+      "text": "بربي يا فضيلة اش تحبني نعمل؟ ياخي ما تعرفش الصنايع وتكركيرهم؟"
+    },
+    {
+      "end_sec": 48,
+      "speaker": "Unknown",
+      "start_sec": 44,
+      "text": "باهي يا لالة، دوب ما يجي نخليه في البيرو ونجيك."
+    },
+    {
+      "end_sec": 54,
+      "speaker": "Unknown",
+      "start_sec": 48,
+      "text": "أيوة، ما طول عمره، هاو جا عز الشباب! اسمع، توا نوصيه ع الخدمة ونكلمك أيّ."
+    },
+    {
+      "end_sec": 57,
+      "speaker": "Unknown",
+      "start_sec": 54,
+      "text": "بربي بربي يا عرفي اش بيك لتو؟"
+    },
+    {
+      "end_sec": 60,
+      "speaker": "Unknown",
+      "start_sec": 57,
+      "text": "نعم؟ فاش قام كلمة عرفي كان إنت باش تفعّ فيا؟"
+    },
+    {
+      "end_sec": 65,
+      "speaker": "Unknown",
+      "start_sec": 60,
+      "text": "لا لا، ما نقصد شيء يا عرفي، لا، خاطر استبطيتك قلت اش بيه تو كاهو."
+    },
+    {
+      "end_sec": 71,
+      "speaker": "Unknown",
+      "start_sec": 65,
+      "text": "أنا تعديت لوحد الـ grossiste متاع أفلام piratés، باش نولي نتعامل معاه."
+    },
+    {
+      "end_sec": 77,
+      "speaker": "Unknown",
+      "start_sec": 71,
+      "text": "جو! جو يا عرفي! حتى إحنا قتلنا الكساد والقلق في هالحانوت."
+    },
+    {
+      "end_sec": 83,
+      "speaker": "Unknown",
+      "start_sec": 77,
+      "text": "باش ناخو أفلام بالـ gros، نغرافيهم، شيء نبيع وشيء نكري في الحانوت."
+    },
+    {
+      "end_sec": 90,
+      "speaker": "Unknown",
+      "start_sec": 83,
+      "text": "ملي تسكر الـ TPS، الدولاب نقص، لازمنا ندورو الزيرو، بينه وبين مولاه اللي عمل الكود الجديد متاع الـ TPS."
+    },
+    {
+      "end_sec": 100,
+      "speaker": "Unknown",
+      "start_sec": 90,
+      "text": "وحدك، وحدك يا عرفي في الـ commerce! تعرف، إنت حقك chef service في شركة كبيرة متاع تجارة."
+    },
+    {
+      "end_sec": 106,
+      "speaker": "Unknown",
+      "start_sec": 100,
+      "text": "واش خص، واش خص! وزيد يحطوني في poste حساس، هكاكة الواحد يتنفه على قاعدة."
+    },
+    {
+      "end_sec": 112,
+      "speaker": "Unknown",
+      "start_sec": 106,
+      "text": "علاش لا؟ ياخي إنت اش ناقصك يا عرفي؟ تبارك الله عليك، الخبرة عندك، وعندك حاسة الشم متاع العفاريت!"
+    },
+    {
+      "end_sec": 114,
+      "speaker": "Unknown",
+      "start_sec": 112,
+      "text": "صحيح، صحيح يا فوشيكة."
+    },
+    {
+      "end_sec": 119,
+      "speaker": "Unknown",
+      "start_sec": 114,
+      "text": "أيا مالا عرفي، هاك لهنا في الحانوت، خل نوصل بقضية ونرجع."
+    },
+    {
+      "end_sec": 121,
+      "speaker": "Unknown",
+      "start_sec": 119,
+      "text": "استنى الساعة، وين ماشي؟"
+    },
+    {
+      "end_sec": 127,
+      "speaker": "Unknown",
+      "start_sec": 121,
+      "text": "شنو يا عرفي؟ ياخي جب ربي قعدت نشكر فيك تو... كل يوم نقول لك راني ماشي نفركس على studio."
+    },
+    {
+      "end_sec": 135,
+      "speaker": "Unknown",
+      "start_sec": 127,
+      "text": "التو ما لقيت دار؟ ياخي فرغوا الستيديوات من البلاد؟ أنا اللي خارج، لازمني نتعدى للبنكة نعمل chèque certifié للـ grossiste."
+    },
+    {
+      "end_sec": 140,
+      "speaker": "Unknown",
+      "start_sec": 135,
+      "text": "يا عرفي، خليني نقضي قضيتي ونرجع، ومن بعد إنت امشي وين تحب."
+    },
+    {
+      "end_sec": 145,
+      "speaker": "Unknown",
+      "start_sec": 140,
+      "text": "قلت لك لا! الراجل يستنى فيا، لازمني نرجع له فيسع."
+    },
+    {
+      "end_sec": 148,
+      "speaker": "Unknown",
+      "start_sec": 145,
+      "text": "باهي يا سيدي باهي، هاني قعدت. آش تحبني نعمل آه؟"
+    },
+    {
+      "end_sec": 155,
+      "speaker": "Unknown",
+      "start_sec": 148,
+      "text": "لا ما تخافش، محضر لك برنامج هايل! تفرغ الترامات، وتخلي بلاصة الأفلام الجديدة، ومن بعد آش؟ تنظم الماكينات المكسرة."
+    },
+    {
+      "end_sec": 157,
+      "speaker": "Unknown",
+      "start_sec": 155,
+      "text": "أكا هو؟"
+    },
+    {
+      "end_sec": 160,
+      "speaker": "Unknown",
+      "start_sec": 157,
+      "text": "إي، وكان تفكرت حاجة توا نطلبك بالتيليفون."
+    },
+    {
+      "end_sec": 173,
+      "speaker": "Unknown",
+      "start_sec": 165,
+      "text": "ألو، فضيلة! اسمع راو باش نزيد نبطى عليك شوية. إي إي، جاني affaire وما ننجمش نضيعه."
+    },
+    {
+      "end_sec": 178,
+      "speaker": "Unknown",
+      "start_sec": 173,
+      "text": "ألو، فضيلة؟ ما نسمع فيك بالقدا راو! ألو؟ ظهر لي المكالمة باش تقص راو، فضيلة!"
+    },
+    {
+      "end_sec": 183,
+      "speaker": "Unknown",
+      "start_sec": 178,
+      "text": "آه؟ همم، جات خفيفة، الأخرى يبقى لي حق المكالمة الجاية."
+    },
+    {
+      "end_sec": 187,
+      "speaker": "Janet",
+      "start_sec": 185,
+      "text": "آشكون؟"
+    },
+    {
+      "end_sec": 189,
+      "speaker": "Fadhila",
+      "start_sec": 187,
+      "text": "هاني جيت."
+    },
+    {
+      "end_sec": 193,
+      "speaker": "Janet",
+      "start_sec": 189,
+      "text": "لا فضيلة، مرحبا! أيّ تفضل، تفضل للصالة."
+    },
+    {
+      "end_sec": 198,
+      "speaker": "Fadhila",
+      "start_sec": 193,
+      "text": "لا لا ما يسالش، جيت ننشد وبرة، الجماعة كلموكش؟"
+    },
+    {
+      "end_sec": 205,
+      "speaker": "Janet",
+      "start_sec": 198,
+      "text": "كل يوم يكلموني! الصباح بركة كلمتني عزة، أما كي سمعت صوتها تحيرت، حسيت كيف اللي ماهيش قد بعضها."
+    },
+    {
+      "end_sec": 208,
+      "speaker": "Janet",
+      "start_sec": 205,
+      "text": "سألتها شبيها، قالت لي سبوعي هناني!"
+    },
+    {
+      "end_sec": 212,
+      "speaker": "Fadhila",
+      "start_sec": 208,
+      "text": "بسم الله على ولدي، زعما شبيه؟"
+    },
+    {
+      "end_sec": 215,
+      "speaker": "Janet",
+      "start_sec": 212,
+      "text": "الطفلة ما كملتش جملتها، والتيليفون تقص."
+    },
+    {
+      "end_sec": 218,
+      "speaker": "Fadhila",
+      "start_sec": 215,
+      "text": "إنت زادة؟ حتى أنا الصباح قص."
+    },
+    {
+      "end_sec": 220,
+      "speaker": "Janet",
+      "start_sec": 218,
+      "text": "إيه، زعما لاباس؟"
+    },
+    {
+      "end_sec": 222,
+      "speaker": "Fadhila",
+      "start_sec": 220,
+      "text": "إن شاء الله لاباس."
+    },
+    {
+      "end_sec": 226,
+      "speaker": "Janet",
+      "start_sec": 222,
+      "text": "بالكشي تعاركوا؟ أنا عزة نعرفها، منوعرة وما عندهاش وسع البال."
+    },
+    {
+      "end_sec": 230,
+      "speaker": "Janet",
+      "start_sec": 226,
+      "text": "أنا ظهر لي كيف اللي هي حبت تشكى منه، يا لنضرا اش عمل لها."
+    },
+    {
+      "end_sec": 235,
+      "speaker": "Fadhila",
+      "start_sec": 230,
+      "text": "يا حسرة! ولدي مسكين ملايكة، لا يخبش لا يدبش!"
+    },
+    {
+      "end_sec": 241,
+      "speaker": "Fadhila",
+      "start_sec": 235,
+      "text": "خل نمشي نهوي هك القنارو، ثماشي ما ربي ينوب عليهم بدويرة تستر الوجه."
+    },
+    {
+      "end_sec": 244,
+      "speaker": "Janet",
+      "start_sec": 241,
+      "text": "إن شاء الله يا لالة فضيلة، من فمك لربي."
+    },
+    {
+      "end_sec": 251,
+      "speaker": "Fadhila",
+      "start_sec": 244,
+      "text": "كي تجي تشوف، ربي سبحانه ما يعمل كان الباهي، أما عباده اللي يوعدوا ما يشدوش كلمتهم."
+    },
+    {
+      "end_sec": 255,
+      "speaker": "Janet",
+      "start_sec": 251,
+      "text": "فهمتك راو اش تقصدي يا لالة فضيلة، من غير ما تشعل!"
+    },
+    {
+      "end_sec": 261,
+      "speaker": "Janet",
+      "start_sec": 255,
+      "text": "وه؟ ما نقعدش نعاود أنا كل مرة، دوب ما يفرغ برتمان نكري نسكنهم فيه."
+    },
+    {
+      "end_sec": 269,
+      "speaker": "Janet",
+      "start_sec": 261,
+      "text": "يا شومي! وه، ما نمشيش نخرج الناس من ديارها من وسط المكتب، لا وخيتي، حتى ضميري ما يعطينيش."
+    },
+    {
+      "end_sec": 274,
+      "speaker": "Fadhila",
+      "start_sec": 269,
+      "text": "هانا نستناو في الفرج من عند ربي."
+    },
+    {
+      "end_sec": 280,
+      "speaker": "Fadhila",
+      "start_sec": 274,
+      "text": "كل يوم نلقى الفرش مفرعز، يطلعش زادة مسكون؟"
+    },
+    {
+      "end_sec": 289,
+      "speaker": "Janet",
+      "start_sec": 280,
+      "text": "تهنى يا لالة فضيلة، ما يسكن حد إلا ما يكح كراه، حتى لو كان يبدأ من أهل بسم الله."
+    },
+    {
+      "end_sec": 297,
+      "speaker": "Fadhila",
+      "start_sec": 289,
+      "text": "بسم الله، بسم الله العظيم. أيا بخاطرك، بالكشي توا نرجع نعشي حداك."
+    },
+    {
+      "end_sec": 302,
+      "speaker": "Janet",
+      "start_sec": 297,
+      "text": "مرحبا بك يا لالة فضيلة، في كل وقت."
+    },
+    {
+      "end_sec": 308,
+      "speaker": "Janet",
+      "start_sec": 306,
+      "text": "يا طفلة، ما جاني حد؟"
+    },
+    {
+      "end_sec": 310,
+      "speaker": "Guest",
+      "start_sec": 308,
+      "text": "فجعتني يا لالة جنات!"
+    },
+    {
+      "end_sec": 318,
+      "speaker": "Janet",
+      "start_sec": 310,
+      "text": "فجعتك؟ بسم الله عليك يا لالة! كي إنت قلبك رقيق لهالدرجة لالة، ماو شدي دويرتكم خير، باش ما تتفجعش."
+    },
+    {
+      "end_sec": 323,
+      "speaker": "Guest",
+      "start_sec": 318,
+      "text": "وأنا؟ ماني قلت لك شادة دويرتك، وكي يجي client توا نبعثهولك."
+    },
+    {
+      "end_sec": 325,
+      "speaker": "Janet",
+      "start_sec": 323,
+      "text": "أيا باهي."
+    },
+    {
+      "end_sec": 334,
+      "speaker": "Janet",
+      "start_sec": 325,
+      "text": "جميلة! تي وينك، تي وينك هالغيبة يا بنتي؟ لاباس ما؟"
+    },
+    {
+      "end_sec": 344,
+      "speaker": "Client",
+      "start_sec": 334,
+      "text": "آش باش نقول لك؟ هكاكة وبرة. قد ما جيتك وشفت لي، شيء، لا مكتوب جاء لا عروس طل، الحق الحق بديت نأيّس."
+    },
+    {
+      "end_sec": 354,
+      "speaker": "Janet",
+      "start_sec": 344,
+      "text": "كلام هذا؟ أووو، الساعة أنا هالأيامات في فورمة! مالا، توا ثلاث أيام برك ملي عرست لوحدة كيفك هكا، قريب تأيس من العرس!"
+    },
+    {
+      "end_sec": 360,
+      "speaker": "Janet",
+      "start_sec": 354,
+      "text": "إيه لا شو! بعدت عليها التابعة، ونحيت لها عقدة الميّت، ودبرت لها سيفاتو وحيت..."
+    }
+  ],
+  "scenes": [
+    {
+      "characters": [
+        "Slimen",
+        "Dalenda"
+      ],
+      "end_sec": 36,
+      "location": "Slimen's clinic (cabinet)",
+      "start_sec": 0,
+      "summary_en": "At the clinic, Slimen tells his secretary Dalenda that he wouldn't know what to do without her, and she jokes that her partner Chakib says the same thing. Dalenda mentions Chakib bought a share in an apartment in Ennasr and offers to ask him how he prepared his bank loan file, but Slimen insists he will visit his own bank that afternoon to inquire directly.",
+      "summary_fr": "À son cabinet, Slimen confie à sa secrétaire Dalenda qu'il ne saurait quoi faire sans elle, ce à quoi elle répond en plaisantant que Chakib lui dit la même chose. Dalenda mentionne que Chakib a investi dans un appartement à Ennasr et propose de lui demander comment il a monté son dossier de crédit bancaire, mais Slimen préfère se renseigner lui-même auprès de sa banque l'après-midi.",
+      "tags": [
+        "Slimen",
+        "Dalenda",
+        "Chakib",
+        "bank loan",
+        "apartment Ennasr",
+        "credit bancaire",
+        "cabinet",
+        "سليمان",
+        "دلندة",
+        "قرض بنكي",
+        "برتمان النصر",
+        "9ardh banqui",
+        "bortmen Ennasr"
+      ],
+      "title_en": "Slimen and Dalenda discuss Chakib's apartment and bank loan",
+      "title_fr": "Slimen et Dalenda parlent de l'appartement de Chakib et du prêt bancaire"
+    },
+    {
+      "characters": [
+        "Unknown"
+      ],
+      "end_sec": 183,
+      "location": "Pirated DVD and satellite shop",
+      "start_sec": 36,
+      "summary_en": "A shop owner apologizes to Fadhila on the phone for being delayed by his worker's tardiness, before greeting his employee Fouchika as he arrives. Because TPS satellite broadcasts were shut down, the boss explains his new plan to buy pirated movies wholesale, burn and rent/sell them, and stops Fouchika from leaving to look for a studio apartment by assigning him to clear shelves and organize broken machines while he heads to the bank for a certified check; afterwards, he calls Fadhila again to postpone further and rejoices when the call drops early, saving his phone credit.",
+      "summary_fr": "Le patron d'une boutique s'excuse au téléphone auprès de Fadhila pour son retard dû à son employé, puis accueille son ouvrier Fouchika. Suite à la coupure de TPS, il explique son nouveau plan d'acheter des films piratés en gros pour les graver et les louer, et empêche Fouchika de partir chercher un studio en lui confiant le rangement des étagères et des appareils cassés pendant qu'il va à la banque faire un chèque certifié ; il rappelle ensuite Fadhila pour repousser encore leur rendez-vous et se réjouit quand l'appel coupe vite.",
+      "tags": [
+        "pirated movies",
+        "TPS satellite",
+        "video shop",
+        "Fouchika",
+        "Fadhila phone call",
+        "certified check",
+        "studio apartment",
+        "films piratés",
+        "أفلام مقرصنة",
+        "فوشيكة",
+        "شيك مصادق عليه",
+        "tps",
+        "flous tilifoun",
+        "chèque certifié"
+      ],
+      "title_en": "Shop owner and Fouchika plan pirated DVD business after TPS shutdown",
+      "title_fr": "Le patron et Fouchika lancent la vente de films piratés après l'arrêt de TPS"
+    },
+    {
+      "characters": [
+        "Janet",
+        "Fadhila"
+      ],
+      "end_sec": 306,
+      "location": "Janet's house",
+      "start_sec": 183,
+      "summary_en": "Fadhila stops by Janet's house to ask if Sboui and Azza have called, and both women worry after Azza sounded upset and said Sboui was driving her crazy before their phone calls cut off. Fadhila defends her son as harmless and subtly criticizes Janet for not keeping her promise to find them an apartment, prompting Janet to insist she cannot evict existing tenants from her building just yet. Before leaving, Fadhila asks if Janet's bed being messy means the place is haunted, and Janet jokes that even spirits have to pay rent in her house.",
+      "summary_fr": "Fadhila passe chez Janet pour savoir si Sboui et Azza ont appelé ; les deux femmes s'inquiètent car Azza semblait contrariée au téléphone avant que la ligne ne coupe. Fadhila défend son fils et reproche à demi-mot à Janet de ne pas tenir sa promesse de leur trouver un appartement, mais Janet réplique qu'elle ne peut pas expulser ses locataires actuels. Avant de partir, Fadhila demande si le lit défait signifie que la maison est hantée, et Janet plaisante que même les djinns doivent payer leur loyer chez elle.",
+      "tags": [
+        "Fadhila",
+        "Janet",
+        "Sboui and Azza",
+        "apartment promise",
+        "phone cut off",
+        "haunted house joke",
+        "rent",
+        "فضيلة",
+        "جنات",
+        "سبوعي وعزة",
+        "برتمان للكراء",
+        "مسكون",
+        "sbo3i w azza",
+        "kerya"
+      ],
+      "title_en": "Fadhila and Janet worry about Sboui and Azza and argue over an apartment",
+      "title_fr": "Fadhila et Janet s'inquiètent pour Sboui et Azza et parlent d'un appartement"
+    },
+    {
+      "characters": [
+        "Janet",
+        "Guest",
+        "Client"
+      ],
+      "end_sec": 360,
+      "location": "Janet's fortune-telling parlor",
+      "start_sec": 306,
+      "summary_en": "After Fadhila leaves, Janet startles her young assistant and teases her for being easily frightened while reminding her to send clients in. A returning client named Jamila arrives complaining that despite all of Janet's readings, no suitable match or suitor has appeared and she is losing hope of getting married. Janet enthusiastically reassures Jamila that she is in top form lately, bragging that just three days ago she removed a curse and arranged a marriage for another desperate woman.",
+      "summary_fr": "Après le départ de Fadhila, Janet fait sursauter sa jeune assistante et la taquine sur sa peur tout en lui rappelant de lui envoyer les clients. Une cliente habituée nommée Jamila arrive et se plaint que malgré toutes les consultations, aucun prétendant ne s'est présenté et qu'elle désespère de se marier. Janet la rassure avec enthousiasme en se vantant d'être en pleine forme et d'avoir marié une autre femme désespérée il y a trois jours après lui avoir enlevé le mauvais sort.",
+      "tags": [
+        "Janet",
+        "fortune teller",
+        "Jamila",
+        "marriage luck",
+        "curse removal",
+        "client",
+        "voyante",
+        "جنات",
+        "تطليع الفال",
+        "عرس ومكتوب",
+        "التابعة وعقدة الميت",
+        "ta3rifa",
+        "3ers w maktoub"
+      ],
+      "title_en": "Janet reassures a discouraged client looking to get married",
+      "title_fr": "Janet rassure une cliente découragée qui cherche à se marier"
+    }
+  ]
+}

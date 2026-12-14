@@ -1,0 +1,134 @@
+{
+  "lines": [
+    {
+      "end_sec": 2,
+      "speaker": "Unknown",
+      "start_sec": 0,
+      "text": "سبوعي يا باجي، سبوعي!"
+    },
+    {
+      "end_sec": 6,
+      "speaker": "Beji",
+      "start_sec": 2,
+      "text": "بشوية، بشوية، هاو جاك."
+    },
+    {
+      "end_sec": 10,
+      "speaker": "Beji",
+      "start_sec": 8,
+      "text": "آش بيك؟ آش تحب؟"
+    },
+    {
+      "end_sec": 18,
+      "speaker": "Unknown",
+      "start_sec": 10,
+      "text": "سامحني باجي، جيت نشوف من عندك حاجة... تنجم ترجعلي الحلقوم متاعي؟"
+    },
+    {
+      "end_sec": 26,
+      "speaker": "Beji",
+      "start_sec": 18,
+      "text": "آش قلنا؟ داكوردو!"
+    },
+    {
+      "end_sec": 34,
+      "speaker": "Unknown",
+      "start_sec": 26,
+      "text": "شوف شوف شوف، شوفلي حل (شوفلي حل)"
+    },
+    {
+      "end_sec": 42,
+      "speaker": "Unknown",
+      "start_sec": 34,
+      "text": "شوف شوف شوف، شوفلي حل (شوفلي حل)"
+    },
+    {
+      "end_sec": 50,
+      "speaker": "Unknown",
+      "start_sec": 42,
+      "text": "شوف شوف شوف، شوفلي حل، شوفلي حل"
+    },
+    {
+      "end_sec": 62,
+      "speaker": "Unknown",
+      "start_sec": 54,
+      "text": "شوف شوف شوف، شوفلي حل (شوفلي حل)"
+    },
+    {
+      "end_sec": 70,
+      "speaker": "Unknown",
+      "start_sec": 62,
+      "text": "شوف شوف شوف، شوفلي حل (شوفلي حل)"
+    },
+    {
+      "end_sec": 79,
+      "speaker": "Unknown",
+      "start_sec": 70,
+      "text": "شوف شوف شوف، شوفلي حل، شوفلي حل، شوف شوف شوف، شوفلي حل"
+    },
+    {
+      "end_sec": 100,
+      "speaker": "Unknown",
+      "start_sec": 94,
+      "text": "شوف، شوفلي حل (شوفلي حل)، شوف، شوفلي حل (شوفلي حل)"
+    }
+  ],
+  "scenes": [
+    {
+      "characters": [
+        "Beji",
+        "Unknown"
+      ],
+      "end_sec": 26,
+      "location": "Building hallway / entrance",
+      "start_sec": 0,
+      "summary_en": "Someone rushes up shouting for Sboui and Beji while Beji tells them to slow down and asks what they want. The nervous man politely asks Beji if he can give him back his halqoum (Turkish delight), which triggers a sudden blow, a slammed door, and Beji shouting \"Ach qolna? D'accordo!\" (What did we say? Deal!).",
+      "summary_fr": "Quelqu'un accourt en appelant Sboui et Beji pendant que Beji lui demande de se calmer et ce qu'il veut. L'homme nerveux demande poliment à Beji de lui rendre son halqoum (loukoum), ce qui déclenche un coup soudain, une porte claquée et Beji criant « Ach qolna ? D'accordo ! ».",
+      "tags": [
+        "Beji",
+        "halqoum",
+        "Turkish delight",
+        "d'accordo",
+        "Sboui",
+        "confrontation",
+        "door slam",
+        "loukoum",
+        "الباجي",
+        "الحلقوم",
+        "داكوردو",
+        "سبوعي",
+        "Beji Matrix",
+        "halqoum mte3i",
+        "ach qolna"
+      ],
+      "title_en": "Beji Refuses to Return the Halqoum",
+      "title_fr": "Beji refuse de rendre le halqoum"
+    },
+    {
+      "characters": [
+        "Unknown"
+      ],
+      "end_sec": 100,
+      "location": "Closing credits",
+      "start_sec": 26,
+      "summary_en": "The episode concludes with the signature Choufli Hal closing theme song (\"Chouf chouf chouf, chouf li hal\") and upbeat instrumental synth solo over the end credits.",
+      "summary_fr": "L'épisode se termine avec le générique de fin emblématique de Choufli Hal (« Chouf chouf chouf, chouf li hal ») accompagné d'un solo instrumental rythmé.",
+      "tags": [
+        "Choufli Hal",
+        "outro",
+        "closing credits",
+        "theme song",
+        "générique de fin",
+        "chanson",
+        "شوفلي حل",
+        "شوف شوف شوف",
+        "تتر النهاية",
+        "chouf li hal",
+        "generique",
+        "S2005E10"
+      ],
+      "title_en": "Choufli Hal Closing Theme and Credits",
+      "title_fr": "Générique de fin de Choufli Hal"
+    }
+  ]
+}

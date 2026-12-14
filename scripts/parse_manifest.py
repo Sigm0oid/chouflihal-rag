@@ -1,12 +1,11 @@
 #!/usr/bin/env python3
-"""Parse playlist_meta.json into a clean structured data/manifest.json."""
+"""Merge playlist metadata dumps (data/playlist*_meta.json) into data/manifest.json."""
 
 import json
 import re
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
-PLAYLIST_META = ROOT / "data" / "playlist_meta.json"
 OUT_MANIFEST = ROOT / "data" / "manifest.json"
 
 ARABIC_ORDINAL_MAP = [
@@ -69,53 +68,73 @@ def parse_season_and_episode(title: str | None, playlist_index: int) -> tuple[in
     return season, ep_num
 
 
-def main() -> None:
-    raw = json.loads(PLAYLIST_META.read_text(encoding="utf-8"))
-    entries = raw.get("entries", [])
-    episodes = []
-    unavailable = []
+# Playlists in priority order. The primary playlist defines the base episode set; later
+# playlists only ADD episodes whose code is missing (e.g. deleted/private in the primary).
+PLAYLISTS = [
+    ("PLGVCmnMvZA2_q2ee6Q2VSRiYfImKHwUhe", ROOT / "data" / "playlist_meta.json"),
+    ("PLPx6HWQk-A0h5Og71MXJnosuUkE_oPoJB", ROOT / "data" / "playlist2_meta.json"),
+]
 
+
+def parse_playlist(pl_id: str, meta_path: Path, special_start: int) -> tuple[list, list, dict]:
+    raw = json.loads(meta_path.read_text(encoding="utf-8"))
+    entries = raw.get("entries", [])
+    episodes, unavailable = [], []
+    special_n = special_start
     for idx, entry in enumerate(entries, start=1):
         vid = entry.get("id")
         title = entry.get("title")
         duration = entry.get("duration")
         if not title or not duration:
-            unavailable.append(
-                {
-                    "playlist_index": idx,
-                    "video_id": vid,
-                    "url": f"https://www.youtube.com/watch?v={vid}",
-                    "status": "unavailable",
-                    "raw_title": title,
-                }
-            )
+            unavailable.append({
+                "playlist_id": pl_id, "playlist_index": idx, "video_id": vid,
+                "url": f"https://www.youtube.com/watch?v={vid}", "status": "unavailable", "raw_title": title,
+            })
             continue
-
         season, ep_num = parse_season_and_episode(title, idx)
-        # Fallback season inference from neighbors if missing
-        if season is None and episodes:
-            season = episodes[-1]["season"]
+        if ep_num is None:
+            # Specials (e.g. New Year episode) have no episode ordinal -> season 0, SPxx code
+            special_n += 1
+            season, ep_num = 0, special_n
+            ep_code = f"SP{special_n:02d}"
+        else:
+            if season is None and episodes:
+                season = episodes[-1]["season"]
+            ep_code = f"S{season}E{ep_num:02d}"
+        episodes.append({
+            "playlist_id": pl_id, "playlist_index": idx, "video_id": vid, "episode_code": ep_code,
+            "season": season, "episode_number": ep_num, "title_ar": title.strip(),
+            "duration_sec": int(duration), "url": f"https://www.youtube.com/watch?v={vid}", "status": "available",
+        })
+    return episodes, unavailable, raw
 
-        ep_code = f"S{season}E{ep_num:02d}" if (season and ep_num) else f"P{idx:03d}"
-        episodes.append(
-            {
-                "playlist_index": idx,
-                "video_id": vid,
-                "episode_code": ep_code,
-                "season": season,
-                "episode_number": ep_num,
-                "title_ar": title.strip(),
-                "duration_sec": int(duration),
-                "url": f"https://www.youtube.com/watch?v={vid}",
-                "status": "available",
-            }
-        )
+
+def main() -> None:
+    episodes, unavailable, raws = [], [], []
+    for pl_id, meta_path in PLAYLISTS:
+        if not meta_path.exists():
+            continue
+        n_special = sum(1 for e in episodes if e["season"] == 0)
+        eps, unav, raw = parse_playlist(pl_id, meta_path, n_special)
+        raws.append(raw)
+        have_codes = {e["episode_code"] for e in episodes}
+        have_vids = {e["video_id"] for e in episodes}
+        have_titles = {e["title_ar"] for e in episodes}
+        for e in eps:
+            if e["video_id"] in have_vids or e["episode_code"] in have_codes:
+                continue
+            if e["season"] == 0 and e["title_ar"] in have_titles:
+                continue
+            episodes.append(e)
+        unavailable.extend(unav)
+    entries_total = sum(len(r.get("entries", [])) for r in raws)
 
     manifest = {
-        "playlist_id": raw.get("id"),
-        "playlist_title": raw.get("title"),
-        "playlist_url": "https://www.youtube.com/playlist?list=PLGVCmnMvZA2_q2ee6Q2VSRiYfImKHwUhe",
-        "total_entries": len(entries),
+        "playlist_id": PLAYLISTS[0][0],
+        "playlist_title": raws[0].get("title"),
+        "playlist_url": f"https://www.youtube.com/playlist?list={PLAYLISTS[0][0]}",
+        "source_playlists": [f"https://www.youtube.com/playlist?list={pid}" for pid, _ in PLAYLISTS],
+        "total_entries": entries_total,
         "available_count": len(episodes),
         "unavailable_count": len(unavailable),
         "total_duration_sec": sum(e["duration_sec"] for e in episodes),

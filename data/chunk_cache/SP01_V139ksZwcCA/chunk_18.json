@@ -1,0 +1,102 @@
+{
+  "lines": [
+    {
+      "end_sec": 7,
+      "speaker": "Sboui",
+      "start_sec": 0,
+      "text": "والله، والله جو! تعرف سيدي خويا مصاب نزيدو جمعة أخرى... والله جو!"
+    },
+    {
+      "end_sec": 26,
+      "speaker": "Sboui",
+      "start_sec": 18,
+      "text": "إيه... زعما... مشكلة؟"
+    },
+    {
+      "end_sec": 39,
+      "speaker": "Sboui",
+      "start_sec": 30,
+      "text": "همم؟ آآه أمي ويني!"
+    },
+    {
+      "end_sec": 46,
+      "speaker": "Unknown",
+      "start_sec": 40,
+      "text": "شوفلي حل!"
+    },
+    {
+      "end_sec": 90,
+      "speaker": "Unknown",
+      "start_sec": 71,
+      "text": "شوف، شوفلي حل! شوف، شوفلي حل! شوف، شوفلي حل! شوف، شوفلي حل!"
+    },
+    {
+      "end_sec": 108,
+      "speaker": "Unknown",
+      "start_sec": 90,
+      "text": "شوف شوف شوف، شوف شوف شوف، شوفلي حل شوف شوف، شوفلي حل! شوف شوف شوف، شوف شوف شوف، شوفلي حل شوف شوف، شوفلي حل!"
+    },
+    {
+      "end_sec": 131,
+      "speaker": "Unknown",
+      "start_sec": 108,
+      "text": "شوف، شوفلي حل! شوف، شوفلي حل! شوف، شوفلي حل! شوف، شوفلي حل!"
+    }
+  ],
+  "scenes": [
+    {
+      "characters": [
+        "Sboui"
+      ],
+      "end_sec": 39,
+      "location": "New Year getaway house",
+      "start_sec": 0,
+      "summary_en": "In the final moment of the New Year special episode, Sboui alternates between hysterical laughter and bitter crying while sarcastically praising the atmosphere and wishing they could stay another week. As dramatic music swells, he sniffles, wonders about the problem, and finally breaks down sobbing while calling out for his mother.",
+      "summary_fr": "Dans la scène finale de l'épisode spécial du Nouvel An, Sboui alterne entre rires hystériques et larmes amères en vantant sarcastiquement l'ambiance et en souhaitant rester une semaine de plus. Alors que la musique dramatique monte, il renifle, s'interroge sur le problème, puis éclate en sanglots en appelant sa mère.",
+      "tags": [
+        "Sboui",
+        "crying",
+        "sobbing",
+        "New Year",
+        "Ras el Am",
+        "mother",
+        "pleurs",
+        "sanglots",
+        "Nouvel An",
+        "السبوعي",
+        "يبكي",
+        "أمي ويني",
+        "راس العام",
+        "Sboui yebki"
+      ],
+      "title_en": "Sboui Breaks Down Crying and Calls for His Mother",
+      "title_fr": "Sboui éclate en sanglots et appelle sa mère"
+    },
+    {
+      "characters": [
+        "Unknown"
+      ],
+      "end_sec": 131,
+      "location": "Closing credits",
+      "start_sec": 39,
+      "summary_en": "The episode concludes with the signature Choufli Hal closing theme music and chorus repeatedly singing the title refrain over the end credits. No further dialogue takes place.",
+      "summary_fr": "L'épisode se termine sur le générique de fin classique de Choufli Hal avec la musique et les chœurs chantant le refrain. Aucun autre dialogue n'est prononcé.",
+      "tags": [
+        "closing credits",
+        "theme song",
+        "outro",
+        "music",
+        "Choufli Hal",
+        "générique de fin",
+        "musique",
+        "شوفلي حل",
+        "جينيريك",
+        "أغنية النهاية",
+        "generique",
+        "choufli hal"
+      ],
+      "title_en": "Choufli Hal Closing Credits and Theme Song",
+      "title_fr": "Générique de fin de Choufli Hal"
+    }
+  ]
+}

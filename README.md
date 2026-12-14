@@ -5,7 +5,9 @@ Searchable, timestamped, **verified Tunisian-dialect transcripts** of the Tunisi
 Built to **find the exact moment** of a discussion, e.g. *"Beji is fixing the lighting in
 Slimen's house"*, and **cut it as a short clip**.
 
-Source playlist: <https://www.youtube.com/playlist?list=PLGVCmnMvZA2_q2ee6Q2VSRiYfImKHwUhe>
+Source playlists (merged, deduplicated by episode code):
+- Primary: <https://www.youtube.com/playlist?list=PLGVCmnMvZA2_q2ee6Q2VSRiYfImKHwUhe>
+- Secondary, which fills episodes deleted/private in the primary: <https://www.youtube.com/playlist?list=PLPx6HWQk-A0h5Og71MXJnosuUkE_oPoJB>
 
 > [!NOTE]
 > All transcripts are committed to this repo. Cloning it is enough to search; nothing has
@@ -52,13 +54,13 @@ Example output:
 
 | Item | Count |
 |---|---|
-| Playlist entries | 130 (102 available, 28 private/deleted on YouTube) |
-| Seasons | 2005 (29 eps), 2006 (29), 2007 (29), 2009 (15) |
-| Verified episodes in this repo | **102 / 102** available (65.3 hours) |
-| Scenes (titled + summarized EN/FR) | 2,799 |
-| Timestamped dialogue lines | 47,059 |
-| 45 s overlapping clip windows | 11,387 |
-| Source | 31 from verified YouTube captions, 71 transcribed from audio |
+| Playlist entries | 130 + 134 (two playlists, merged into 106 unique episodes) |
+| Seasons | 2005 (31 eps), 2006 (29, E18 missing), 2007 (30), 2009 (15), plus special `SP01` (New Year, 1 h 50) |
+| Verified episodes in this repo | **106 / 106** available (69 hours) |
+| Scenes (titled + summarized EN/FR) | 2,947 |
+| Timestamped dialogue lines | 49,370 |
+| 45 s overlapping clip windows | 12,018 |
+| Source | 31 from verified YouTube captions, 75 transcribed from audio |
 
 ### Repository layout
 
@@ -69,7 +71,7 @@ requirements.txt
 scripts/
   choufli_hal_domain.py        characters, Arabic/Arabizi aliases, EN/FR/Tunisian concept expansions
   build_rag_index.py           data/verified -> SQLite (FTS5) + TF-IDF + MD/SRT exports
-  parse_manifest.py            playlist metadata -> data/manifest.json
+  parse_manifest.py            merges both playlist dumps -> data/manifest.json
   download_transcripts.py      YouTube ar auto-captions (json3)
   parse_raw_transcripts.py     json3 -> data/parsed
   prepare_episode_buckets.py   splits episodes into good captions vs broken ASR
@@ -81,15 +83,16 @@ data/
   verified/{EP}_{VID}.json     ★ SOURCE OF TRUTH: one file per episode
   transcripts/{EP}_{VID}.md    human-readable transcript with scene TOC + YouTube ?t= links
   transcripts/{EP}_{VID}.srt   subtitles (drop next to a video file)
-  manifest.json                all 130 playlist entries, episode codes, availability
-  playlist_meta.json           raw yt-dlp playlist dump
+  manifest.json                106 episodes (with source playlist) + unavailable entries
+  playlist_meta.json           raw yt-dlp dump, primary playlist
+  playlist2_meta.json          raw yt-dlp dump, secondary playlist
   episode_buckets.json         which episodes used captions vs audio
   raw_json3/, parsed/          original YouTube auto-captions (raw + parsed)
   good_cache/, chunk_cache/    raw per-slice / per-chunk LLM outputs (lets you resume or re-merge)
 ```
 
 **Not committed** (see `.gitignore`): `data/audio*` (~1.6 GB, re-downloadable),
-`data/videos/`, `clips/`, `bin/`, and the derived index `data/choufli_hal_rag.db` (~95 MB)
+`data/videos/`, `clips/`, `bin/`, and the derived index `data/choufli_hal_rag.db` (~100 MB)
 plus `data/scene_tfidf.npz`. The index is rebuilt automatically.
 
 ### Episode JSON schema (`data/verified/*.json`)
@@ -112,13 +115,13 @@ plus `data/scene_tfidf.npz`. The index is rebuilt automatically.
 
 ## How the transcripts were made
 
-1. **Fetch**: yt-dlp downloaded the Arabic auto-captions (`ar-orig`, json3) for all 102 available episodes.
-2. **Triage**: 31 episodes had usable captions (≥1000 words). 71 had **broken YouTube ASR**:
+1. **Fetch**: yt-dlp downloaded the Arabic auto-captions (`ar-orig`, json3) for all 106 available episodes.
+2. **Triage**: 31 episodes had usable captions (≥1000 words). 75 had **broken YouTube ASR**:
    mostly `[موسيقى]` ("[music]") tags and under 5% of the dialogue, because YouTube's ASR doesn't handle Tunisian Darija.
 3. **Verify (31 eps)**: Gemini Flash corrected the captions into authentic Tunisian dialect,
    with French terms in Latin script, speaker attribution, and scene segmentation.
    Source tag: `youtube_captions_verified`.
-4. **Transcribe (71 eps)**: the audio was split into 6-min chunks and Gemini Flash transcribed each chunk
+4. **Transcribe (75 eps)**: the audio was split into 6-min chunks and Gemini Flash transcribed each chunk
    (Tunisian Arabic script + inline French, speakers, scenes with EN/FR titles and summaries).
    Chunks were then merged with absolute timestamps. Source tag: `audio_transcribed`.
 5. **Index**: SQLite with FTS5 over scenes, 45 s/20 s-stride clip windows, and lines, plus a
@@ -127,12 +130,13 @@ plus `data/scene_tfidf.npz`. The index is rebuilt automatically.
 
 ### Status
 
-- ✅ All 102 available episodes verified and indexed (sanity-checked: timestamps within
+- ✅ All 106 available episodes verified and indexed (sanity-checked: timestamps within
   episode duration and in order, normal line density, Arabic-script dominant).
 - To re-run any part of the pipeline: the caches in `data/good_cache/` and `data/chunk_cache/`
   mean the workflows only process missing pieces. After editing `data/verified/`, run `python3 choufli_rag.py build`.
-- ❌ 28 playlist entries are private/deleted on YouTube (playlist indexes 47, 89–114, 125),
-  so they cannot be transcribed. See `data/manifest.json`.
+- ❌ Not available anywhere: **S2006E18** (missing from both playlists). The 58 unavailable
+  entries (28 + 30 private/deleted videos) are listed under `unavailable` in `data/manifest.json`.
+- Episode codes: `S{season}E{nn}`. Specials use `SP{nn}` with season `0` (`--season 0`).
 
 ---
 

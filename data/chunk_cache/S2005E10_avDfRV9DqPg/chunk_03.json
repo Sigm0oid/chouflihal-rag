@@ -1,0 +1,524 @@
+{
+  "lines": [
+    {
+      "end_sec": 3,
+      "speaker": "Sboui",
+      "start_sec": 0,
+      "text": "هات كاسكروت، شوا!"
+    },
+    {
+      "end_sec": 6,
+      "speaker": "Fadhila",
+      "start_sec": 3,
+      "text": "كاسكروت؟ اشكون اللي باش يشبع بالحلقوم؟"
+    },
+    {
+      "end_sec": 9,
+      "speaker": "Sboui",
+      "start_sec": 6,
+      "text": "أوه أمي، ربي يفضّلك، وحدك!"
+    },
+    {
+      "end_sec": 12,
+      "speaker": "Fadhila",
+      "start_sec": 9,
+      "text": "بالشفا والهنا لوليدي، هيّا ربي يعينك."
+    },
+    {
+      "end_sec": 17,
+      "speaker": "Slimen",
+      "start_sec": 12,
+      "text": "بالسلامة أمي. قلّي، الفيشة متاع mademoiselle رعد حاضرة؟"
+    },
+    {
+      "end_sec": 22,
+      "speaker": "Sboui",
+      "start_sec": 17,
+      "text": "شوف، صار هي مرا وموش راجل! أوو، وأنا جا في بالي عنده اسم راجل!"
+    },
+    {
+      "end_sec": 24,
+      "speaker": "Patient",
+      "start_sec": 22,
+      "text": "Docteur Slimen؟"
+    },
+    {
+      "end_sec": 25,
+      "speaker": "Slimen",
+      "start_sec": 24,
+      "text": "Oui."
+    },
+    {
+      "end_sec": 30,
+      "speaker": "Patient",
+      "start_sec": 25,
+      "text": "عسلامة، معاك رعد، أنا اللي عندي rendez-vous في الأربعة."
+    },
+    {
+      "end_sec": 36,
+      "speaker": "Slimen",
+      "start_sec": 30,
+      "text": "Ah oui oui oui oui, bien sûr, bien sûr! مرحبا بيك، هيّا تفضّل، تفضّل... آآ، تفضّل."
+    },
+    {
+      "end_sec": 38,
+      "speaker": "Patient",
+      "start_sec": 36,
+      "text": "Merci."
+    },
+    {
+      "end_sec": 42,
+      "speaker": "Slimen",
+      "start_sec": 38,
+      "text": "قلّي، حطّيت الفيشة متاع mademoiselle رعد على بيرويا كيما وصّيتك؟"
+    },
+    {
+      "end_sec": 48,
+      "speaker": "Sboui",
+      "start_sec": 42,
+      "text": "إنت وصّيتني؟ جامي داڤي! أنا ما قلتليش! وكيفاش تجي لبيروك قسما بالله!"
+    },
+    {
+      "end_sec": 52,
+      "speaker": "Slimen",
+      "start_sec": 48,
+      "text": "شنوة هذا؟ Qu'est-ce qu'il y a؟ اشبيك؟ Ça va pas؟ هات أعطيني الفيشة هات!"
+    },
+    {
+      "end_sec": 57,
+      "speaker": "Slimen",
+      "start_sec": 52,
+      "text": "أتّو ندبّر راسي وحدي، ما يسالش، صايب لهنا. الله يهديك ميمتي، الله يهديك!"
+    },
+    {
+      "end_sec": 61,
+      "speaker": "Slimen",
+      "start_sec": 57,
+      "text": "مرحبا بيك mademoiselle."
+    },
+    {
+      "end_sec": 65,
+      "speaker": "Patient",
+      "start_sec": 61,
+      "text": "يعيشك. يظهرلي فيك تحب برشا الموسيقى يا docteur، آه؟"
+    },
+    {
+      "end_sec": 71,
+      "speaker": "Slimen",
+      "start_sec": 65,
+      "text": "أنا نعشق الموسيقى. La grande musique, la musique classique."
+    },
+    {
+      "end_sec": 75,
+      "speaker": "Slimen",
+      "start_sec": 71,
+      "text": "قلّي mademoiselle، تحب نحطّو شوية موسيقى وقت الـ consultation؟"
+    },
+    {
+      "end_sec": 79,
+      "speaker": "Patient",
+      "start_sec": 75,
+      "text": "إي، علاش لا؟ حتى أنا نحب برشا الـ musique classique."
+    },
+    {
+      "end_sec": 84,
+      "speaker": "Slimen",
+      "start_sec": 79,
+      "text": "Ah ben, ça tombe bien! دقيقة برك. Alors... voilà... et voilà!"
+    },
+    {
+      "end_sec": 93,
+      "speaker": "Slimen",
+      "start_sec": 84,
+      "text": "C'est... vraiment désolé mademoiselle! منين جات الموسيقى هذي؟"
+    },
+    {
+      "end_sec": 100,
+      "speaker": "Slimen",
+      "start_sec": 93,
+      "text": "والحق نقول، نعرف منين جات الموسيقى هذي! Attends، تو تشوف!"
+    },
+    {
+      "end_sec": 104,
+      "speaker": "Slimen",
+      "start_sec": 100,
+      "text": "آه، تحب نحطّو disque آخر؟"
+    },
+    {
+      "end_sec": 110,
+      "speaker": "Patient",
+      "start_sec": 104,
+      "text": "لا لا، موش لازم. ما تقلّقش روحك docteur، حتى من غير موسيقى، ça va."
+    },
+    {
+      "end_sec": 115,
+      "speaker": "Slimen",
+      "start_sec": 110,
+      "text": "Bon... نبداو مالا. قلّي، أول مرة تجي لـ psy؟"
+    },
+    {
+      "end_sec": 124,
+      "speaker": "Patient",
+      "start_sec": 115,
+      "text": "لا، تنجم تقول إنت vous êtes le sixième. الحق الآخرين ما ساعدونيش، حتى واحد منهم ما فهمني."
+    },
+    {
+      "end_sec": 132,
+      "speaker": "Slimen",
+      "start_sec": 124,
+      "text": "Ah bon... d'accord, d'accord. مالا قبل ما نبداو mademoiselle رعد، ماذا بيك تعرّفني على روحك أكثر."
+    },
+    {
+      "end_sec": 136,
+      "speaker": "Patient",
+      "start_sec": 132,
+      "text": "باهي. اسمي الفنّي رعد، ونخدم mannequin."
+    },
+    {
+      "end_sec": 141,
+      "speaker": "Slimen",
+      "start_sec": 136,
+      "text": "Très bien. Ah, c'est bien!"
+    },
+    {
+      "end_sec": 145,
+      "speaker": "Patient",
+      "start_sec": 141,
+      "text": "واسمي الحقّاني مبروكة."
+    },
+    {
+      "end_sec": 148,
+      "speaker": "Slimen",
+      "start_sec": 145,
+      "text": "شنوة؟ مبروكة؟"
+    },
+    {
+      "end_sec": 155,
+      "speaker": "Patient",
+      "start_sec": 148,
+      "text": "إي مبروكة. وصحابي les intimes يعيطولي بروك، على خاطر ياسر كنت نشبّه لـ Brooke Shields."
+    },
+    {
+      "end_sec": 165,
+      "speaker": "Slimen",
+      "start_sec": 155,
+      "text": "Oh, tiens... Mais oui, mais oui! Bien sûr تشبّه لـ Brooke Shields، bien sûr! Surtout على مستوى الدقنونة."
+    },
+    {
+      "end_sec": 171,
+      "speaker": "Patient",
+      "start_sec": 165,
+      "text": "Mais non docteur! ما عادش نشبّه لها! ماني مشيت لـ Docteur حلمي."
+    },
+    {
+      "end_sec": 175,
+      "speaker": "Slimen",
+      "start_sec": 171,
+      "text": "شكون Docteur حلمي هذا؟ كان الطبيب النفساني متاعك؟"
+    },
+    {
+      "end_sec": 183,
+      "speaker": "Patient",
+      "start_sec": 175,
+      "text": "يااه، كيفاش ما تعرفش Docteur حلمي؟ تي أكبر chirurgien esthétique في البلاد! هاوكا عدّاوه هاك المرة في الـ M6."
+    },
+    {
+      "end_sec": 187,
+      "speaker": "Patient",
+      "start_sec": 183,
+      "text": "الحق متاع ربي، طبيب طيّارة!"
+    },
+    {
+      "end_sec": 192,
+      "speaker": "Slimen",
+      "start_sec": 187,
+      "text": "واش مدخّل Docteur حلمي في مشاكلك النفسية يا mademoiselle بروك؟"
+    },
+    {
+      "end_sec": 200,
+      "speaker": "Patient",
+      "start_sec": 192,
+      "text": "هاو باش نحكيلك. مو مشيت لـ Docteur حلمي باش يزيد يعملّي des retouches، ماني حبّيت نولّي نشبّه لـ Suzie، عرفتها؟"
+    },
+    {
+      "end_sec": 206,
+      "speaker": "Slimen",
+      "start_sec": 200,
+      "text": "لا لا لا لا، ما نعرفهاش! وDocteur حلمي هذا وافقلك على les retouches؟"
+    },
+    {
+      "end_sec": 212,
+      "speaker": "Patient",
+      "start_sec": 206,
+      "text": "ما حبّش! وقالّي موش باهي كي نزيد نبدّل حاجة أخرى في بدني."
+    },
+    {
+      "end_sec": 218,
+      "speaker": "Slimen",
+      "start_sec": 212,
+      "text": "آه يظهرلي عنده الحق، على خاطر عمليات التجميل كي يكثروا يولّي فيهم risque."
+    },
+    {
+      "end_sec": 224,
+      "speaker": "Patient",
+      "start_sec": 218,
+      "text": "تي علاش docteur؟ تي هاوكا النساء الكل لبرّا يعملوا في les opérations وشيء ما جرالهم!"
+    },
+    {
+      "end_sec": 232,
+      "speaker": "Slimen",
+      "start_sec": 224,
+      "text": "لا لا لا لا، أنا موافق الـ collègue متاعي. على خاطر بخلاف الخطر متاع العملية، فمّا خطر psychologique على شخصيتك."
+    },
+    {
+      "end_sec": 238,
+      "speaker": "Slimen",
+      "start_sec": 232,
+      "text": "فهمتني؟ ينجم يجي نهار تقف قدّام المراية، hop، ما تعقلش روحك!"
+    },
+    {
+      "end_sec": 246,
+      "speaker": "Patient",
+      "start_sec": 238,
+      "text": "والله كي جيت تشوف، صارتلي مرة. ماني قلتلك عاد كنت ياسر نشبّه لـ Brooke Shields."
+    },
+    {
+      "end_sec": 255,
+      "speaker": "Patient",
+      "start_sec": 246,
+      "text": "ياخي كي الكوطة متاعها طاحت، كرهتها، وكرهت معاها روحي! يااا هاك الليامات... صار فيّا!"
+    },
+    {
+      "end_sec": 264,
+      "speaker": "Slimen",
+      "start_sec": 255,
+      "text": "وهذاكا علاش Docteur حلمي متاعك هذايا بعثك ليا أنا، هاه؟ باش نعملو des séances، بعد ما ترجعله."
+    },
+    {
+      "end_sec": 271,
+      "speaker": "Patient",
+      "start_sec": 264,
+      "text": "باهي، ما تنجّمش تكلّم Docteur حلمي باش يعملّي les retouches؟ ومن بعد نوعدك، نوعدك باش نعملو des séances."
+    },
+    {
+      "end_sec": 277,
+      "speaker": "Slimen",
+      "start_sec": 271,
+      "text": "آه، je regrette mademoiselle، les séances قبل les retouches، ما كانش لا!"
+    },
+    {
+      "end_sec": 284,
+      "speaker": "Patient",
+      "start_sec": 277,
+      "text": "أما أمان، أمان! تي نحب نولّي نشبّه لهيفاء وهبي، قبل ما تطفى وتطلع واحدة أخرى في بلاصتها، أمان!"
+    },
+    {
+      "end_sec": 287,
+      "speaker": "Slimen",
+      "start_sec": 284,
+      "text": "لا لا لا لا، صدّقني عاد هذايا ماهوش حل."
+    },
+    {
+      "end_sec": 289,
+      "speaker": "Patient",
+      "start_sec": 287,
+      "text": "إمّالا شنوة الحل؟"
+    },
+    {
+      "end_sec": 297,
+      "speaker": "Slimen",
+      "start_sec": 289,
+      "text": "آه، الحل؟ يا إمّا تسمع كلامي وتدخل معايا في thérapie، وإلا تمشي تعرّس بـ Docteur حلمي متاعك!"
+    },
+    {
+      "end_sec": 300,
+      "speaker": "Patient",
+      "start_sec": 297,
+      "text": "باهي، نبداو الـ thérapie."
+    },
+    {
+      "end_sec": 307,
+      "speaker": "Slimen",
+      "start_sec": 300,
+      "text": "آه، très très bien. مالا قبل ما نبداو، نحب نعطيك دراسة تقراها، عملها طبيب نفساني مشهور برشا."
+    },
+    {
+      "end_sec": 314,
+      "speaker": "Slimen",
+      "start_sec": 307,
+      "text": "الدراسة هذي تتناول المشاكل الـ psychologique اللي تنجرّ على هالعمليات التجميل هذي. اقراها مليح مليح في الدار، والمرة الجاية نتناقشو فيها."
+    },
+    {
+      "end_sec": 317,
+      "speaker": "Patient",
+      "start_sec": 314,
+      "text": "باهي. آه! شنوة هذا؟!"
+    },
+    {
+      "end_sec": 322,
+      "speaker": "Slimen",
+      "start_sec": 317,
+      "text": "شنوة هذا؟! هذي قلتلهم اسكتوا هذي! سبوعي! سبوعي! جي لهوني!"
+    },
+    {
+      "end_sec": 328,
+      "speaker": "Sboui",
+      "start_sec": 323,
+      "text": "الباجي! يا الباجي! إنت وينو يا ربي! الباجي!"
+    },
+    {
+      "end_sec": 331,
+      "speaker": "Beji",
+      "start_sec": 328,
+      "text": "شبيك، ماك لاباس؟ شثمّة؟"
+    },
+    {
+      "end_sec": 334,
+      "speaker": "Sboui",
+      "start_sec": 331,
+      "text": "الباجي، طالب اللجوء العائلي!"
+    },
+    {
+      "end_sec": 336,
+      "speaker": "Beji",
+      "start_sec": 334,
+      "text": "آش عملت زادة؟"
+    },
+    {
+      "end_sec": 342,
+      "speaker": "Sboui",
+      "start_sec": 336,
+      "text": "حتى شيء! أما سيدي خويا يعمل ومزال باش يزيد يعمل! عيشك يا الباجي! عيشك خبّيني!"
+    },
+    {
+      "end_sec": 348,
+      "speaker": "Beji",
+      "start_sec": 342,
+      "text": "لا لا لا لا، فكّ عليّ من المشاكل! لا نخبّيك ولا تخلّيني في الدوانة مع سليمان! ماك تعرفه، نيرڤوزي وراسه صحيح الصراحة."
+    },
+    {
+      "end_sec": 351,
+      "speaker": "Sboui",
+      "start_sec": 348,
+      "text": "أمان الباجي عيشك!"
+    },
+    {
+      "end_sec": 353,
+      "speaker": "Beji",
+      "start_sec": 351,
+      "text": "عيشك ما تخلّينيش في المشاكل، عيشك يرحم والديك!"
+    },
+    {
+      "end_sec": 355,
+      "speaker": "Sboui",
+      "start_sec": 353,
+      "text": "الباجي ما تخلّيش بيّا عيش خويا!"
+    },
+    {
+      "end_sec": 357,
+      "speaker": "Beji",
+      "start_sec": 355,
+      "text": "يا السبوعي عيش خويا اختاني عاد!"
+    },
+    {
+      "end_sec": 359,
+      "speaker": "Sboui",
+      "start_sec": 357,
+      "text": "باجي، باجي، باجي... اسمع! لو كان تخبّيني عندك، نعطيك كيلو حلقوم!"
+    },
+    {
+      "end_sec": 360,
+      "speaker": "Beji",
+      "start_sec": 359,
+      "text": "هاه؟ كيلو حلقوم؟!"
+    }
+  ],
+  "scenes": [
+    {
+      "characters": [
+        "Sboui",
+        "Fadhila",
+        "Slimen",
+        "Patient"
+      ],
+      "end_sec": 57,
+      "location": "Slimen's Clinic Reception",
+      "start_sec": 0,
+      "summary_en": "At the clinic reception, Fadhila teases Sboui for eating Turkish delight (halkoum) while still demanding a sandwich (kaskrout). Slimen says goodbye to his mother and asks Sboui for Mademoiselle Raaed's patient file, surprising Sboui who assumed the name Raaed belonged to a man. When Raaed arrives for her 4 p.m. appointment, Slimen welcomes her inside and then quietly confronts Sboui for failing to place her file on his desk, sending Sboui into a flustered panic.",
+      "summary_fr": "À la réception du cabinet, Fadhila taquine Sboui qui mange du halkoum tout en réclamant un casse-croûte. Slimen salue sa mère et demande le dossier de Mademoiselle Raaed, surprenant Sboui qui pensait que c'était un prénom masculin. Lorsque Raaed arrive pour son rendez-vous de 16h, Slimen l'accueille puis réprimande Sboui de ne pas avoir posé la fiche sur son bureau, provoquant la panique de ce dernier.",
+      "tags": [
+        "halkoum",
+        "kaskrout",
+        "reception",
+        "patient file",
+        "rendez-vous",
+        "cabinet",
+        "fadhila",
+        "sboui",
+        "حلقوم",
+        "كاسكروت",
+        "فيشة",
+        "7alkoum",
+        "kaskrout"
+      ],
+      "title_en": "Halkoum, Kaskrout, and the Missing Patient File",
+      "title_fr": "Halkoum, casse-croûte et dossier manquant"
+    },
+    {
+      "characters": [
+        "Slimen",
+        "Patient"
+      ],
+      "end_sec": 322,
+      "location": "Slimen's Clinic Office",
+      "start_sec": 57,
+      "summary_en": "Inside his office, Slimen tries to play classical music for his patient Raaed, only to accidentally blast loud pop music and immediately blame Sboui for tampering with his CDs. Raaed—a model whose real name is Mabrouka, nicknamed Brooke after Brooke Shields—explains that Slimen is her sixth psychiatrist and that plastic surgeon Dr. Helmi refused her more cosmetic retouches to look like Suzie or Haifa Wehbe. Slimen warns her about the psychological danger of losing her identity in the mirror, insists on therapy before surgery, and hands her a study to read—only to discover Sboui swapped the document, sending Slimen screaming for Sboui.",
+      "summary_fr": "Dans son bureau, Slimen veut mettre de la musique classique pour sa patiente Raaed, mais lance par erreur une musique pop bruyante, accusant aussitôt Sboui. Raaed, mannequin de son vrai nom Mabrouka (surnommée Brooke en référence à Brooke Shields), explique que le chirurgien esthétique Dr Helmi a refusé de lui faire d'autres retouches pour ressembler à Suzie ou Haifa Wehbe. Slimen l'alerte sur les risques psychologiques de la chirurgie esthétique et lui remet une étude, mais s'aperçoit que Sboui a échangé les papiers, ce qui le rend furieux.",
+      "tags": [
+        "plastic surgery",
+        "therapy",
+        "classical music",
+        "Brooke Shields",
+        "Haifa Wehbe",
+        "chirurgien esthétique",
+        "retouches",
+        "musique classique",
+        "عمليات التجميل",
+        "مبروكة",
+        "رعد",
+        "دكتور حلمي",
+        "tadjmil"
+      ],
+      "title_en": "The Plastic Surgery Obsession and Swapped Study",
+      "title_fr": "Obsession de la chirurgie esthétique et étude échangée"
+    },
+    {
+      "characters": [
+        "Sboui",
+        "Beji"
+      ],
+      "end_sec": 360,
+      "location": "Beji's Workshop",
+      "start_sec": 322,
+      "summary_en": "Terrified of Slimen's rage over the swapped CD and study papers, Sboui rushes to Beji's workshop begging for \"family asylum\" and asking Beji to hide him. Beji refuses at first, unwilling to get caught in trouble with the hot-tempered and stubborn Slimen. Desperate, Sboui offers Beji a kilogram of Turkish delight (halkoum) in exchange for shelter, immediately catching Beji's attention.",
+      "summary_fr": "Terrifié par la colère de Slimen après les bévues du disque et du dossier, Sboui court chez Beji pour demander l'« asile familial » et le supplier de le cacher. Beji refuse d'abord par crainte des ennuis avec Slimen, qu'il juge nerveux et têtu. En dernier recours, Sboui lui promet un kilo de halkoum, ce qui éveille aussitôt l'intérêt de Beji.",
+      "tags": [
+        "family asylum",
+        "hiding",
+        "bribe",
+        "halkoum",
+        "beji",
+        "sboui",
+        "asile familial",
+        "الباجي",
+        "اللجوء العائلي",
+        "كيلو حلقوم",
+        "خوف",
+        "beji matrix",
+        "kilo 7alkoum"
+      ],
+      "title_en": "Sboui Seeks Asylum at Beji's for a Kilo of Halkoum",
+      "title_fr": "Sboui demande l'asile chez Beji contre un kilo de halkoum"
+    }
+  ]
+}
