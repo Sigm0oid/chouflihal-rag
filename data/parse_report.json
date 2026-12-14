@@ -1,8 +1,8 @@
 {
-  "parsed_episodes": 106,
+  "parsed_episodes": 135,
   "missing_episodes": [],
-  "total_lines": 27689,
-  "total_words": 110367,
+  "total_lines": 41754,
+  "total_words": 197924,
   "low_coverage": [
     {
       "episode_code": "S2005E04",
@@ -1606,6 +1606,267 @@
       "line_count": 406,
       "speech_line_count": 171,
       "word_count": 375,
+      "coverage_pct": 100.0
+    },
+    {
+      "episode_code": "S2008E30",
+      "video_id": "HyH6iH_E938",
+      "duration_sec": 2430,
+      "line_count": 572,
+      "speech_line_count": 562,
+      "word_count": 3678,
+      "coverage_pct": 100.0
+    },
+    {
+      "episode_code": "S2008E29",
+      "video_id": "-NIZ4ShQPoQ",
+      "duration_sec": 2202,
+      "line_count": 511,
+      "speech_line_count": 500,
+      "word_count": 3098,
+      "coverage_pct": 100.0
+    },
+    {
+      "episode_code": "S2008E28",
+      "video_id": "u2vznU4a-kM",
+      "duration_sec": 2050,
+      "line_count": 473,
+      "speech_line_count": 463,
+      "word_count": 3129,
+      "coverage_pct": 100.0
+    },
+    {
+      "episode_code": "S2008E27",
+      "video_id": "nschfArygZU",
+      "duration_sec": 2217,
+      "line_count": 536,
+      "speech_line_count": 520,
+      "word_count": 3306,
+      "coverage_pct": 100.0
+    },
+    {
+      "episode_code": "S2008E26",
+      "video_id": "8fToQmYAugc",
+      "duration_sec": 1938,
+      "line_count": 416,
+      "speech_line_count": 404,
+      "word_count": 2549,
+      "coverage_pct": 100.0
+    },
+    {
+      "episode_code": "S2008E25",
+      "video_id": "w4fUnD6rjgs",
+      "duration_sec": 2074,
+      "line_count": 437,
+      "speech_line_count": 422,
+      "word_count": 2575,
+      "coverage_pct": 100.0
+    },
+    {
+      "episode_code": "S2008E24",
+      "video_id": "erCQDQmyCLs",
+      "duration_sec": 2000,
+      "line_count": 449,
+      "speech_line_count": 424,
+      "word_count": 2477,
+      "coverage_pct": 100.0
+    },
+    {
+      "episode_code": "S2008E23",
+      "video_id": "SDNEnLaT7fA",
+      "duration_sec": 2363,
+      "line_count": 558,
+      "speech_line_count": 547,
+      "word_count": 3603,
+      "coverage_pct": 100.0
+    },
+    {
+      "episode_code": "S2008E22",
+      "video_id": "gITDNik9ccQ",
+      "duration_sec": 2015,
+      "line_count": 476,
+      "speech_line_count": 463,
+      "word_count": 3018,
+      "coverage_pct": 100.0
+    },
+    {
+      "episode_code": "S2008E21",
+      "video_id": "TydwCSifb7o",
+      "duration_sec": 2031,
+      "line_count": 480,
+      "speech_line_count": 467,
+      "word_count": 3117,
+      "coverage_pct": 100.0
+    },
+    {
+      "episode_code": "S2008E20",
+      "video_id": "moi-CLcRlkU",
+      "duration_sec": 2167,
+      "line_count": 503,
+      "speech_line_count": 492,
+      "word_count": 3114,
+      "coverage_pct": 100.0
+    },
+    {
+      "episode_code": "S2008E19",
+      "video_id": "MBcU7h_UhZY",
+      "duration_sec": 2270,
+      "line_count": 494,
+      "speech_line_count": 478,
+      "word_count": 2987,
+      "coverage_pct": 100.0
+    },
+    {
+      "episode_code": "S2008E18",
+      "video_id": "AWV3ur0rFdo",
+      "duration_sec": 2077,
+      "line_count": 510,
+      "speech_line_count": 496,
+      "word_count": 2991,
+      "coverage_pct": 100.0
+    },
+    {
+      "episode_code": "S2008E17",
+      "video_id": "m4zstvodeD0",
+      "duration_sec": 2344,
+      "line_count": 594,
+      "speech_line_count": 583,
+      "word_count": 3650,
+      "coverage_pct": 100.0
+    },
+    {
+      "episode_code": "S2008E16",
+      "video_id": "HyWhyG7yIJM",
+      "duration_sec": 2118,
+      "line_count": 511,
+      "speech_line_count": 496,
+      "word_count": 3323,
+      "coverage_pct": 100.0
+    },
+    {
+      "episode_code": "S2008E15",
+      "video_id": "VX1MikEuAh8",
+      "duration_sec": 2041,
+      "line_count": 471,
+      "speech_line_count": 454,
+      "word_count": 2880,
+      "coverage_pct": 100.0
+    },
+    {
+      "episode_code": "S2008E14",
+      "video_id": "p8Go074WQLc",
+      "duration_sec": 2062,
+      "line_count": 421,
+      "speech_line_count": 399,
+      "word_count": 2424,
+      "coverage_pct": 100.0
+    },
+    {
+      "episode_code": "S2008E13",
+      "video_id": "jpU4JUSHOVQ",
+      "duration_sec": 2176,
+      "line_count": 510,
+      "speech_line_count": 498,
+      "word_count": 3254,
+      "coverage_pct": 100.0
+    },
+    {
+      "episode_code": "S2008E11",
+      "video_id": "kr71lD8Kytg",
+      "duration_sec": 1977,
+      "line_count": 488,
+      "speech_line_count": 475,
+      "word_count": 3138,
+      "coverage_pct": 100.0
+    },
+    {
+      "episode_code": "S2008E10",
+      "video_id": "QRdSBD4o6xE",
+      "duration_sec": 2280,
+      "line_count": 555,
+      "speech_line_count": 543,
+      "word_count": 3467,
+      "coverage_pct": 100.0
+    },
+    {
+      "episode_code": "S2008E09",
+      "video_id": "RBO489P3PwQ",
+      "duration_sec": 2005,
+      "line_count": 453,
+      "speech_line_count": 440,
+      "word_count": 2867,
+      "coverage_pct": 100.0
+    },
+    {
+      "episode_code": "S2008E08",
+      "video_id": "EV_BrVIYbRw",
+      "duration_sec": 1969,
+      "line_count": 478,
+      "speech_line_count": 463,
+      "word_count": 3033,
+      "coverage_pct": 100.0
+    },
+    {
+      "episode_code": "S2008E07",
+      "video_id": "in7nycjvEHE",
+      "duration_sec": 1634,
+      "line_count": 220,
+      "speech_line_count": 213,
+      "word_count": 1451,
+      "coverage_pct": 99.2
+    },
+    {
+      "episode_code": "S2008E06",
+      "video_id": "QoeIYbT0Kc8",
+      "duration_sec": 2326,
+      "line_count": 527,
+      "speech_line_count": 506,
+      "word_count": 3035,
+      "coverage_pct": 100.0
+    },
+    {
+      "episode_code": "S2008E05",
+      "video_id": "JyjHrLO_Roo",
+      "duration_sec": 2302,
+      "line_count": 562,
+      "speech_line_count": 548,
+      "word_count": 3627,
+      "coverage_pct": 100.0
+    },
+    {
+      "episode_code": "S2008E04",
+      "video_id": "5Pk6Cz-EYy8",
+      "duration_sec": 2154,
+      "line_count": 455,
+      "speech_line_count": 438,
+      "word_count": 2825,
+      "coverage_pct": 100.0
+    },
+    {
+      "episode_code": "S2008E03",
+      "video_id": "zyXyinffou8",
+      "duration_sec": 1814,
+      "line_count": 451,
+      "speech_line_count": 435,
+      "word_count": 2991,
+      "coverage_pct": 100.0
+    },
+    {
+      "episode_code": "S2008E02",
+      "video_id": "enN5BsGBA-w",
+      "duration_sec": 2095,
+      "line_count": 477,
+      "speech_line_count": 465,
+      "word_count": 2883,
+      "coverage_pct": 100.0
+    },
+    {
+      "episode_code": "S2008E01",
+      "video_id": "n5LdImIIHN8",
+      "duration_sec": 1981,
+      "line_count": 477,
+      "speech_line_count": 467,
+      "word_count": 3067,
       "coverage_pct": 100.0
     }
   ]

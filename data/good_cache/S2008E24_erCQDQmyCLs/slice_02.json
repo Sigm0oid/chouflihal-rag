@@ -1,0 +1,178 @@
+{
+  "lines": [
+    {
+      "clean_text": "زوز، زوز... أيوا، توة توة، c'est fou شيء هكا! تمشي تلوج",
+      "id": 424,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "على المرا الأولانية وترجعلها فلوسها،",
+      "id": 425,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "ماكانش راني نعلّم عليك! — وانت أمان سيدي خويا،",
+      "id": 426,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "باش تعلّم عليّ؟ راني خوك الصغير! — أنا باش نعلّم",
+      "id": 427,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "عليك! الاستعجالي ما كفانيش، مازلت ما ارتحتش من",
+      "id": 428,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "العرافة الأولى، يطلعلي عرّاف فالصو! — سيدي",
+      "id": 429,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "خويا عيشك، ضرب الرمل وكل شيء لسيدي بوكرش! — ما",
+      "id": 430,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "كانش، والله، والله نورّي فيك! استنى حتى أنا نطيّح",
+      "id": 431,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "لك!",
+      "id": 432,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "مازالك خويا!",
+      "id": 433,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "آه، شوفلي حل",
+      "id": 434,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "شو، شوفلي",
+      "id": 435,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "حل، شوف، شوفلي",
+      "id": 436,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "حل، شوف، شوفلي",
+      "id": 437,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "حل",
+      "id": 438,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "شوف، شوفلي حل",
+      "id": 439,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "شوف، شوف، شوف، شوف، شوف، شوف، شوفلي حل، شوف، شوف",
+      "id": 441,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "شوفلي حل، شوف، شوف، شوف، شوف، شوف، شوف، شوفلي",
+      "id": 442,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "حل، شوف، شوف، شوفلي حل، شوف، شوفلي",
+      "id": 443,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "حل، شوف، شوف...",
+      "id": 444,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "حل، شوف",
+      "id": 445,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "شوف",
+      "id": 446,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "حل، شوف",
+      "id": 447,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "حل، شوفلي حل",
+      "id": 449,
+      "speaker": "Unknown"
+    }
+  ],
+  "scenes": [
+    {
+      "characters": [
+        "Slimen",
+        "Sboui"
+      ],
+      "end_sec": 1910,
+      "location": "Slimen's clinic",
+      "start_sec": 1868,
+      "summary_en": "Slimen confronts Sboui over posing as a fake fortune teller and taking money from a woman, demanding he immediately go find her and refund her cash or else he will report him. Sboui pleads with Slimen as his little brother and invokes sand divination (ضرب الرمل) and \"Sidi Boukerch,\" while Slimen complains he barely recovered from the emergency room and the first fortune teller before getting stuck with a bogus clairvoyant, ending in Slimen threatening and chasing Sboui.",
+      "summary_fr": "Slimen confronte Sboui pour s'être fait passer pour un faux voyant et avoir pris de l'argent à une femme, exigeant qu'il aille immédiatement la retrouver et la rembourser sous peine de le dénoncer. Sboui supplie son grand frère en évoquant la divination par le sable (ضرب الرمل) et « Sidi Boukerch », tandis que Slimen fulmine d'avoir à peine survécu aux urgences et à la première voyante pour se retrouver avec un charlatan, avant de le menacer et de le poursuivre.",
+      "tags": [
+        "fortune teller",
+        "fake clairvoyant",
+        "sand divination",
+        "Sidi Boukerch",
+        "refund money",
+        "voyant",
+        "divination",
+        "عراف",
+        "ضرب الرمل",
+        "سيدي بوكرش",
+        "عرافة",
+        "فلوس",
+        "3arraf",
+        "dharb errmel",
+        "choufli hal"
+      ],
+      "title_en": "Slimen Catches Sboui Playing Fake Fortune Teller",
+      "title_fr": "Slimen attrape Sboui en train de jouer au faux voyant"
+    },
+    {
+      "characters": [],
+      "end_sec": 1995,
+      "location": "End credits",
+      "start_sec": 1911,
+      "summary_en": "The Choufli Hal closing theme song plays over the end credits, repeating the signature refrain \"Choufli Hal\" (\"Find me a solution\") as the episode wraps up.",
+      "summary_fr": "Le générique de fin de Choufli Hal retentit avec le refrain emblématique « Choufli Hal » (« Trouve-moi une solution ») pour clôturer l'épisode.",
+      "tags": [
+        "closing theme",
+        "end credits",
+        "Choufli Hal song",
+        "outro",
+        "générique de fin",
+        "chanson",
+        "شوفلي حل",
+        "جينيريك",
+        "أغنية النهاية",
+        "choufli hal"
+      ],
+      "title_en": "Closing Theme Song and Credits",
+      "title_fr": "Générique de fin de Choufli Hal"
+    }
+  ]
+}

@@ -183,7 +183,7 @@ def merge_episode(ep: dict, parsed: dict) -> bool:
     return True
 
 
-phase("Prepare 31 good-caption episodes")
+phase(f"Prepare good-caption episodes")
 buckets = json.loads(BUCKETS_PATH.read_text(encoding="utf-8"))
 good_eps = buckets["good_captions"]
 

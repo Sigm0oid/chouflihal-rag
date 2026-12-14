@@ -1,0 +1,1222 @@
+{
+  "lines": [
+    {
+      "clean_text": "شوف شوف شوف شوفلي حل شوفلي حل شوف شوف",
+      "id": 2,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "شوف شوفلي حل شوفلي حل شوف شوف شوف شوف",
+      "id": 3,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "لي حل شوفلي حل شوف شوف شوف شوفلي حل",
+      "id": 4,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "شوف شوفلي حل شوف حل شوف شوف حل شوفلي حل",
+      "id": 6,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "شوف شوف حل شوفلي حل شوف شوفلي حل",
+      "id": 7,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "شوف شوف شوف شوفلي حل شوفلي حل شوف شوف",
+      "id": 9,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "شوف شوفلي حل شوفلي حل شوف شوف شوف",
+      "id": 10,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "شوفلي حل شوفلي حل شوف شوف شوف شوفلي حل",
+      "id": 11,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "شوف شوف شوفلي شوفلي",
+      "id": 13,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "حل شوف شوف شوفلي شوفلي",
+      "id": 14,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "حل شوف شوف شوف شوفلي",
+      "id": 15,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "حل شوف شوف شوف شوف",
+      "id": 16,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "حل شوف شوف شوف",
+      "id": 18,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "شوف شوف شوفلي شوف شوف شوفلي شوفلي",
+      "id": 19,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "حل شوف شوف شوفلي شوف شوف شوفلي شوف شوف",
+      "id": 20,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "شوفلي شوفلي",
+      "id": 21,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "حل شوف شوف شوفلي شوف شوف شوفلي شوف شوف",
+      "id": 22,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "شوفلي شوفلي",
+      "id": 23,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "شوف شوف شوفلي شوف شوف شوفلي شوف شوف",
+      "id": 24,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "شوفلي شوفلي حل",
+      "id": 25,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "تفضّل تفضّل، مرحبا بيك، ما تنساش موعدنا",
+      "id": 26,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "الجمعة الجاية.",
+      "id": 27,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "Disons نهار الاثنين، وزيد شوف مع الكاتبة.",
+      "id": 28,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "Docteur، ياسر قريب ليّ...",
+      "id": 29,
+      "speaker": "Patient"
+    },
+    {
+      "clean_text": "الـ rendez-vous؟ لا، عندك الحق تسأل على روحك، عندك",
+      "id": 30,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "الحق. Bon، هاو كيفاش نخدموا إحنا توّا، إن شاء",
+      "id": 31,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "الله داخلين في المرحلة الثانية، المرحلة",
+      "id": 32,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "الثانية هاذي تطلب calme...",
+      "id": 33,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "على خاطر أنا قاعد نخدم معاك في خدمة...",
+      "id": 34,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "الـ séance الجاية تولّي المرحلة الثالثة، إي.",
+      "id": 35,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "نحكيو على المرحلة الثالثة، المرحلة الثالثة",
+      "id": 36,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "ندخلوا طول في العلاج التطبيقي، أما أعطيني",
+      "id": 37,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "بالصبر، يعيّشك.",
+      "id": 38,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "نشكرك، نرجعلك الاثنين الجاية إن شاء الله.",
+      "id": 39,
+      "speaker": "Patient"
+    },
+    {
+      "clean_text": "إن شاء الله، مع الأربعة يساعدك، ça va؟",
+      "id": 40,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "الأربعة متاع العشية، مش متاع...",
+      "id": 41,
+      "speaker": "Patient"
+    },
+    {
+      "clean_text": "الصباح؟ يعطيك الصحّة، تعبتك معايا سامحني يعيّشك.",
+      "id": 42,
+      "speaker": "Patient"
+    },
+    {
+      "clean_text": "بالسلامة، الله يعيّشك.",
+      "id": 43,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "بالسلامة. يفضّلك، يفضّلك. كمّا رساتلي نعمل في",
+      "id": 44,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "des consultations في الليل، ويا ربّي بالله نخلط",
+      "id": 45,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "نخلّص الـ crédit إلّي عندي. — ما تخمّمش docteur، توّا",
+      "id": 46,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "يخلص إن شاء الله. — إن شاء الله، بسم",
+      "id": 47,
+      "speaker": "Dalenda"
+    },
+    {
+      "clean_text": "الله. قلّي، سي السبوعي تفركس على électricien ما",
+      "id": 48,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "لقاش؟ راهو قاعد يحوّس حتى جا وقت الفطور.",
+      "id": 49,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "Docteur، ياخي جا وقت الفطور، مازال يفركس...",
+      "id": 50,
+      "speaker": "Dalenda"
+    },
+    {
+      "clean_text": "مسكين!",
+      "id": 51,
+      "speaker": "Dalenda"
+    },
+    {
+      "clean_text": "على électricien، ربّي يجيبه على خير.",
+      "id": 52,
+      "speaker": "Dalenda"
+    },
+    {
+      "clean_text": "آخ، خمّمت...",
+      "id": 53,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "باش ناكل وحدي؟",
+      "id": 54,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "برّا روح، افطر على روحك، السبوعي جا؟",
+      "id": 55,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "لا docteur، مانيش خارجة، جبت حاجة من دارنا.",
+      "id": 56,
+      "speaker": "Dalenda"
+    },
+    {
+      "clean_text": "نفطر هوني. شهيّة طيّبة. — شهيّة طيّبة.",
+      "id": 57,
+      "speaker": "Dalenda"
+    },
+    {
+      "clean_text": "Docteur، شهيّة طيّبة! — شهيّة طيّبة. — سيدي خويا!",
+      "id": 58,
+      "speaker": "Beji"
+    },
+    {
+      "clean_text": "Docteur، بيك صاحبك وعشيرك وتفركس على électricien؟",
+      "id": 59,
+      "speaker": "Beji"
+    },
+    {
+      "clean_text": "ناسي إلّي أنا نابغة في الـ électronique؟ — Justement، مانيش",
+      "id": 60,
+      "speaker": "Beji"
+    },
+    {
+      "clean_text": "ناسي. — أما لا؟ أما لا فمّا؟ هاني العشية نكمّلك",
+      "id": 61,
+      "speaker": "Beji"
+    },
+    {
+      "clean_text": "الـ installation متاعك. — إي، مازال فيها",
+      "id": 62,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "شوية وفلسة ضو.",
+      "id": 63,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "أوووف، حكاية",
+      "id": 64,
+      "speaker": "Beji"
+    },
+    {
+      "clean_text": "فارغة يا سيدي، شدّ...",
+      "id": 65,
+      "speaker": "Beji"
+    },
+    {
+      "clean_text": "صحيح، معاك السبوعي يحلّك",
+      "id": 66,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "الباب ويحضّر روحه بعد الفطور، نقصد ربّي... ربّي",
+      "id": 67,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "يستر! — نعم؟ — لا لا شيء، قلت ربّي",
+      "id": 68,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "معاك.",
+      "id": 69,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "سي سليمان، الخلاص نحكيو فيه بعد. — بعد؟ يا أخي أنت",
+      "id": 70,
+      "speaker": "Beji"
+    },
+    {
+      "clean_text": "ناوي",
+      "id": 71,
+      "speaker": "Beji"
+    },
+    {
+      "clean_text": "تخلّص؟ برّا، أنت صاحبي وعشيري نحسبلك 50 دينار، شـ...",
+      "id": 72,
+      "speaker": "Beji"
+    },
+    {
+      "clean_text": "50 دينار تحسبلي الـ...",
+      "id": 73,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "فرنك؟",
+      "id": 74,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "صاحبك وديما تعملي هكّا؟",
+      "id": 75,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "يا",
+      "id": 76,
+      "speaker": "Beji"
+    },
+    {
+      "clean_text": "سيدي الله",
+      "id": 77,
+      "speaker": "Beji"
+    },
+    {
+      "clean_text": "يبارك! كلثوم، هاك العشية حضّري روحك نمشيو نكمّلوا",
+      "id": 78,
+      "speaker": "Zina"
+    },
+    {
+      "clean_text": "ننظّفوا الدار الجديدة.",
+      "id": 79,
+      "speaker": "Zina"
+    },
+    {
+      "clean_text": "تي البيوت كمّلتهم، مازال كان الصالة وبيت",
+      "id": 80,
+      "speaker": "Kalthoum"
+    },
+    {
+      "clean_text": "البانو معاك أمّي فضيلة، نكمّل خدمتي هنا ونروّح.",
+      "id": 81,
+      "speaker": "Kalthoum"
+    },
+    {
+      "clean_text": "أمان كلثوم، نحسبهم سوايع زادة هكّا؟ ما مزيّة فيّ؟",
+      "id": 82,
+      "speaker": "Zina"
+    },
+    {
+      "clean_text": "لا، هي حكاية فلوس؟ قدّاش باش تزيديني؟ — ما",
+      "id": 83,
+      "speaker": "Kalthoum"
+    },
+    {
+      "clean_text": "نعرفش علاش خلق ربّي الكلّ ما يلوّج كان على",
+      "id": 84,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "الزيادة! آش خلّيتي من الخيّاط، الجزّار، الخضّار، العطّار،",
+      "id": 85,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "ها كلّهم يحبّوا يزيدوا! سيدي علاش؟ سيدي داود",
+      "id": 86,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "قال حتى من كعبة زاد، يقول مال اللّي قاعد",
+      "id": 87,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "نبني! اسمع، فطّومة تعرف...",
+      "id": 88,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "ننصحكم يلزمكم تخمّموا من توّيكا، تلمّوا l'argent",
+      "id": 89,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "وتشريو من توّا السيمان والحديد والآجور والـ béton.",
+      "id": 90,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "أنا ما ناخذ راجل إلا ما يبدا",
+      "id": 91,
+      "speaker": "Fatma"
+    },
+    {
+      "clean_text": "بداره. — C'est pas ça، أما يا أخي مش في بالي باش تشري...",
+      "id": 92,
+      "speaker": "Zina"
+    },
+    {
+      "clean_text": "بالصباح ناخذ...",
+      "id": 93,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "العشية. باهي، نحبّ نطلب منك حاجة. — فلوس؟ — لا، حاجة",
+      "id": 94,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "أخرى، بعد",
+      "id": 95,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "الفطور. — قلّي، عملت فيسع...",
+      "id": 96,
+      "speaker": "Zina"
+    },
+    {
+      "clean_text": "السبوعي يشوف",
+      "id": 97,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "électricien! خمسة وخميس على ولدي، حطّ على الجرح يبرى! — لا",
+      "id": 98,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "يا أمّي، الجرح باقي محلول، على خاطر السبوعي ولدك",
+      "id": 99,
+      "speaker": "Zina"
+    },
+    {
+      "clean_text": "ما جابليش حتى صانع",
+      "id": 100,
+      "speaker": "Zina"
+    },
+    {
+      "clean_text": "électricien، ولّيت تفاهمت أنا والباجي.",
+      "id": 101,
+      "speaker": "Zina"
+    },
+    {
+      "clean_text": "تفضّل أخويا، حاجتك بحاجة؟ أنا العسّاس متاع",
+      "id": 103,
+      "speaker": "Guest"
+    },
+    {
+      "clean_text": "الـ place. — أهلا وسهلا، أنا جيت نسأل على",
+      "id": 104,
+      "speaker": "Client"
+    },
+    {
+      "clean_text": "الـ appartement، تكرى هو؟ — لا مازال، ما لقيناش فيه",
+      "id": 105,
+      "speaker": "Client"
+    },
+    {
+      "clean_text": "سوم. — قدّاش طالبين؟ — والله السوم",
+      "id": 106,
+      "speaker": "Guest"
+    },
+    {
+      "clean_text": "وصل 320، أما باقي السوم مش عاجبني. — باهي، ما",
+      "id": 107,
+      "speaker": "Guest"
+    },
+    {
+      "clean_text": "نطوّلوهاش، أنا مستعدّ ندفع 350 دينار، وإذا",
+      "id": 108,
+      "speaker": "Client"
+    },
+    {
+      "clean_text": "سهّلت الكرية عندك 100 دينار يا خويا.",
+      "id": 109,
+      "speaker": "Client"
+    },
+    {
+      "clean_text": "مبروك عليك الـ appartement! — شوية، الصوف تتباع",
+      "id": 110,
+      "speaker": "Guest"
+    },
+    {
+      "clean_text": "بالرزانة! شوف الـ appartement قبل. — حاضر، تفضّل معايا.",
+      "id": 111,
+      "speaker": "Client"
+    },
+    {
+      "clean_text": "أمان كرهبتي ما يهزّها لاهو... وقتاش معاها؟",
+      "id": 112,
+      "speaker": "Client"
+    },
+    {
+      "clean_text": "كرهبتك مرتاحة نص ساعة. أناهي؟ الـ Polo",
+      "id": 113,
+      "speaker": "Guest"
+    },
+    {
+      "clean_text": "الزرقاء؟ — لا لا، الـ X5",
+      "id": 114,
+      "speaker": "Client"
+    },
+    {
+      "clean_text": "الكحلة. — X5 الكحلة!",
+      "id": 115,
+      "speaker": "Client"
+    },
+    {
+      "clean_text": "إي خويا، أنت إلّي باش تكري هوني؟ — إيه، أنا إلّي",
+      "id": 116,
+      "speaker": "Guest"
+    },
+    {
+      "clean_text": "باش نكري، أما مش أنا إلّي باش نسكن. — آه فهمت، حتى",
+      "id": 117,
+      "speaker": "Client"
+    },
+    {
+      "clean_text": "هي X5 يا بابا! — لا فهمت ولا عندك ما",
+      "id": 118,
+      "speaker": "Guest"
+    },
+    {
+      "clean_text": "فهمت! يزّي م الغشّة! بنتي خذات الـ bac جاية باش تقرا في",
+      "id": 119,
+      "speaker": "Client"
+    },
+    {
+      "clean_text": "تونس، هذاكا علاش نلوّجلها على appartement. — سامحني",
+      "id": 120,
+      "speaker": "Client"
+    },
+    {
+      "clean_text": "أخويا، هايا تفضّل تفضّل نورّيك الـ appartement، تفضّل.",
+      "id": 121,
+      "speaker": "Guest"
+    },
+    {
+      "clean_text": "عزوزتي، قالتلي الطبيبة مازالوا على",
+      "id": 122,
+      "speaker": "Azza"
+    },
+    {
+      "clean_text": "الأقلّ",
+      "id": 123,
+      "speaker": "Azza"
+    },
+    {
+      "clean_text": "جمعتين... الحقّ عييت من هالكرش، ما طولهم هالتسعة",
+      "id": 124,
+      "speaker": "Azza"
+    },
+    {
+      "clean_text": "أشهر! — ريت أنا، عزوزتك قدّاشي خفيفة؟ قعدت سبعة أشهر",
+      "id": 125,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "في كرش أمّي.",
+      "id": 126,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "حقّا فكّرتني، آش قلت لأمّك على حكاية",
+      "id": 127,
+      "speaker": "Azza"
+    },
+    {
+      "clean_text": "الأسامي؟ فيش قاعد تـ...",
+      "id": 128,
+      "speaker": "Azza"
+    },
+    {
+      "clean_text": "تحبّهم يوصلوا للـ bac باسم عمران",
+      "id": 129,
+      "speaker": "Azza"
+    },
+    {
+      "clean_text": "والحطّاب؟ بعد الفطور تمشي تحكي مع",
+      "id": 130,
+      "speaker": "Azza"
+    },
+    {
+      "clean_text": "أمّك.",
+      "id": 131,
+      "speaker": "Azza"
+    },
+    {
+      "clean_text": "تتصرّف وحدها، أنا بالراحة حبّيتها تسكن في الـ",
+      "id": 132,
+      "speaker": "Client"
+    },
+    {
+      "clean_text": "fac،",
+      "id": 133,
+      "speaker": "Client"
+    },
+    {
+      "clean_text": "خير في وسط البلاد وهاكا.",
+      "id": 134,
+      "speaker": "Client"
+    },
+    {
+      "clean_text": "الـ appartement فارغ؟ — لا، ما هي مش فارغة،",
+      "id": 135,
+      "speaker": "Client"
+    },
+    {
+      "clean_text": "الجماعة في",
+      "id": 136,
+      "speaker": "Guest"
+    },
+    {
+      "clean_text": "الكراء. أختي كلثوم، هذا السيّد المرّة هاذي هو",
+      "id": 137,
+      "speaker": "Guest"
+    },
+    {
+      "clean_text": "باش يكري الـ appartement. — وقت فطور يا للا! سامحني، أنا",
+      "id": 138,
+      "speaker": "Client"
+    },
+    {
+      "clean_text": "ما في باليش بالـ appartement مسكون، ولّا راني ما",
+      "id": 139,
+      "speaker": "Client"
+    },
+    {
+      "clean_text": "حيّرتكمش وقت الفطور.",
+      "id": 140,
+      "speaker": "Client"
+    },
+    {
+      "clean_text": "ما يسالش، مش مشكلة، أعطيوني نعلّم سي سليمان.",
+      "id": 142,
+      "speaker": "Kalthoum"
+    },
+    {
+      "clean_text": "سامحوني عاد،",
+      "id": 143,
+      "speaker": "Client"
+    },
+    {
+      "clean_text": "سامحوني. — الله يهديك للخير! — أنا ما نحبّش",
+      "id": 144,
+      "speaker": "Client"
+    },
+    {
+      "clean_text": "ندخل على ناس ما نعرفهمش هكاكا، نزدم عليهم",
+      "id": 145,
+      "speaker": "Client"
+    },
+    {
+      "clean_text": "وخاصة وقت فطور. — يا ولدي normal ياسر، وزيد",
+      "id": 146,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "الغلطة غلطتهم هما الكرّاية، خاطر إحنا في",
+      "id": 147,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "بالنا بيهم يخرجوا عندهم أكثر من شهر، ما",
+      "id": 148,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "يخرجوش راس الشهر! — لا، بقدرة ربّي المرّة هاذي c'est sûr،",
+      "id": 149,
+      "speaker": "Guest"
+    },
+    {
+      "clean_text": "على خاطر دارهم حضرت، تتفرش بركا.",
+      "id": 150,
+      "speaker": "Guest"
+    },
+    {
+      "clean_text": "شوية، هايا تفضّلوا، تفضّلوا.",
+      "id": 151,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "صحّة فطوركم يا جماعة. — يعطيك الصحّة، كان",
+      "id": 152,
+      "speaker": "Client"
+    },
+    {
+      "clean_text": "علمنا بيكم جايين رانا قلنا بسم الله. — السلام",
+      "id": 153,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "عليكم. — وعليكم السلام ورحمة الله وبركاته.",
+      "id": 154,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "سامحوني على الإزعاج. — لا لا لا، ما فمّا حتى إزعاج، إن شاء",
+      "id": 155,
+      "speaker": "Client"
+    },
+    {
+      "clean_text": "الله بركا الدار تعجبك، تفضّل سي فوشيك، تفضّل.",
+      "id": 156,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "عسّاس، دور بيه في البيوت، بيتي حتى حد ما يدخلها!",
+      "id": 157,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "حاضر، حاضر يا حاجّة.",
+      "id": 158,
+      "speaker": "Guest"
+    },
+    {
+      "clean_text": "حاضر! يعجبك؟ يعجبك كلّ يوم دازّ علينا راجل",
+      "id": 159,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "غريب للدار؟ — الله غالب.",
+      "id": 160,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "والله متربّي،",
+      "id": 161,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "وإن شاء الله يعجبك، هذيكا هي الفائدة، خاطر إحنا ناويين",
+      "id": 162,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "نخلّيوهم على الكرية",
+      "id": 163,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "هوني. — سليمان، مش ناوي... سليمان، افطر معانا،",
+      "id": 164,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "بركا من",
+      "id": 165,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "الفطور! أنا مانيش فاهمة، شنوّا على التنقيل،",
+      "id": 166,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "نسلّم في السبوعي وتوأمه؟ — يا أمّي، يا أمّي يعيّشك،",
+      "id": 167,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "ربّي يفضّلك يا أمّي، أمان توّا نعاود معاك، موش",
+      "id": 168,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "تفاهمنا؟ ما قلنا ما نجّمش نبني الطاق متاع",
+      "id": 169,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "السبوعي خويا إلا ما نخلّص الـ crédit متاعنا؟ — تي",
+      "id": 170,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "يا سليمان وليدي، أنت صدمت على البني صدمت،",
+      "id": 171,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "ما كمّل فرد مرّة وارتاح! — يا أمّي، يا أمّي بجاه ربّي",
+      "id": 172,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "افهميني يعيّشك، يعيّشك يا أمّي، ما يلزمنا نربحوا",
+      "id": 173,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "الكراء متاع الدار هاذي، نسدّوا بها متاع السبوعي، هكاكا أنا",
+      "id": 174,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "نجّم نخلّص بقية الـ crédit متاع الدار الجديدة،",
+      "id": 175,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "ولّا؟ وهكاكا الطاق اللوطاني إلّي بنيناه نعاودوا",
+      "id": 176,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "نرهنوه وناخذوا تكملة، وكانك على السبوعي باش",
+      "id": 177,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "يسكن مع نسيبته العزيزة حتى ينوب ربّي.",
+      "id": 178,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "وأنا ما نخمّم في حتى حد؟ نسلّم في ولدي",
+      "id": 179,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "ووليدات ولدي؟ — سامحونا يا جماعة، إن شاء الله",
+      "id": 180,
+      "speaker": "Client"
+    },
+    {
+      "clean_text": "ما قلّقناكمش. — لا لا لا ما قلّقتوناش، إن شاء",
+      "id": 181,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "الله بركا الدار عجبتك؟ وكان نحكيو",
+      "id": 182,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "جملة... — لا، الـ appartement هايل كبير، لكن أنا نلوّج",
+      "id": 183,
+      "speaker": "Client"
+    },
+    {
+      "clean_text": "على حاجة صغيرة و meublé.",
+      "id": 184,
+      "speaker": "Client"
+    },
+    {
+      "clean_text": "Meublé؟ ساعة إحنا ناويين باش نبيعوا الـ meuble",
+      "id": 185,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "القديمة، إلا موبيليتي!",
+      "id": 186,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "يا جماعة، هذا وقته؟ هذا وقته؟",
+      "id": 187,
+      "speaker": "Client"
+    },
+    {
+      "clean_text": "سامحونا مرّة أخرى، بالسلامة. — اسمح، اسمح،",
+      "id": 188,
+      "speaker": "Client"
+    },
+    {
+      "clean_text": "مرحبا بيك في كلّ",
+      "id": 189,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "وقت. — الدنيا فلوس! الـ meuble الجديدة",
+      "id": 190,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "ناخذهم أنا باش نخلّص بيهم الـ crédit.",
+      "id": 191,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "توجور تعرف شكون تعطي فليسات، مالا إن شاء",
+      "id": 192,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "الله بركا نلقاو سوم باهي في الـ meuble القديمة",
+      "id": 193,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "باش يلقى الواحد يعاون روحه. — نعم نعم سي",
+      "id": 194,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "سليمان، يكون في علمك إلّي أنا بفلوسها",
+      "id": 195,
+      "speaker": "Zina"
+    },
+    {
+      "clean_text": "نكمّل نجهّز داري الجديدة، خاطر الفلوس إلّي تعطيهم ماما",
+      "id": 196,
+      "speaker": "Zina"
+    },
+    {
+      "clean_text": "ما",
+      "id": 197,
+      "speaker": "Zina"
+    },
+    {
+      "clean_text": "يكفّيوني! — كلثوم، يا",
+      "id": 198,
+      "speaker": "Zina"
+    },
+    {
+      "clean_text": "كلثوم، جيبلي الـ veste متاعي، جيبها. — إلّي كنت",
+      "id": 199,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "لابسها ولّا الجديدة؟ — لا، إلّي كنت لابسها، على خاطر",
+      "id": 200,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "الجديدة خلّيها على ما يأتي، لربّما نهار من",
+      "id": 201,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "النهارات نقف قدّام المحكمة على chèque ولّا",
+      "id": 202,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "كمبيالة! — لطف وليدي، الله لا يورّيني هاك النهار!",
+      "id": 203,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "بابا، وين ماشي؟ قلتلك نحبّ نحكي معاك شوية!",
+      "id": 204,
+      "speaker": "Amani"
+    },
+    {
+      "clean_text": "أخلط عليّ للـ bureau.",
+      "id": 205,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "كلثوم، جبتها الـ veste؟ هيّا...",
+      "id": 206,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "إي متفاهمين، هنّيني. — ما تنساش ها الـ portable!",
+      "id": 207,
+      "speaker": "Zina"
+    }
+  ],
+  "scenes": [
+    {
+      "characters": [],
+      "end_sec": 157,
+      "location": "Opening Credits",
+      "start_sec": 0,
+      "summary_en": "The episode opens with the iconic Choufli Hal theme song (\"شوفلي حل\") and opening title sequence introducing the cast.",
+      "summary_fr": "L'épisode s'ouvre sur le générique et la chanson thème culte de Choufli Hal (« شوفلي حل »).",
+      "tags": [
+        "Choufli Hal",
+        "شوفلي حل",
+        "opening credits",
+        "générique",
+        "theme song",
+        "Tunisian sitcom",
+        "choufli hal 2008",
+        "saison 4"
+      ],
+      "title_en": "Opening Credits and Theme Song",
+      "title_fr": "Générique d'ouverture de Choufli Hal"
+    },
+    {
+      "characters": [
+        "Slimen",
+        "Patient",
+        "Dalenda"
+      ],
+      "end_sec": 241,
+      "location": "Slimen's Clinic (Cabinet)",
+      "start_sec": 157,
+      "summary_en": "Slimen wraps up a therapy session with a patient, explaining that they are entering the second and third phases of applied therapy (`العلاج التطبيقي`) and scheduling his next appointment for Monday at 4 PM with his secretary Dalenda. After the patient leaves, Slimen complains that he has to run extra evening consultations (`des consultations في الليل`) to pay off his house loan (`crédit`), while Dalenda reassures him.",
+      "summary_fr": "Slimen termine une séance avec un patient, lui explique les phases suivantes de la thérapie appliquée et fixe le prochain rendez-vous à lundi 16h avec Dalenda. Après son départ, Slimen confie à Dalenda qu'il doit enchaîner les consultations tard le soir pour rembourser son crédit immobilier.",
+      "tags": [
+        "Slimen",
+        "Dalenda",
+        "cabinet",
+        "therapy session",
+        "rendez-vous",
+        "consultations",
+        "crédit",
+        "كريدي",
+        "دكتور سليمان",
+        "علاج تطبيقي",
+        "choufli hal clinic"
+      ],
+      "title_en": "Slimen's Therapy Session and Evening Consultations",
+      "title_fr": "Séance au cabinet de Slimen et consultations du soir"
+    },
+    {
+      "characters": [
+        "Slimen",
+        "Dalenda",
+        "Sboui",
+        "Beji"
+      ],
+      "end_sec": 370,
+      "location": "Slimen's Clinic (Cabinet)",
+      "start_sec": 241,
+      "summary_en": "At lunchtime, Slimen asks Dalenda why Sboui still hasn't found an electrician (`électricien`), and Dalenda stays in to eat the lunch she brought from home. Beji arrives, boasting that he is a genius in electronics (`نابغة في الـ électronique`), and offers to finish the electrical installation and light switches (`فلسة ضو`) at Slimen's new house after lunch for 50 dinars, making Slimen nervously mutter \"God protect us\" (`ربّي يستر`).",
+      "summary_fr": "À l'heure du déjeuner, Slimen s'inquiète que Sboui n'ait toujours pas trouvé d'électricien. Beji arrive au cabinet, se vantant d'être un génie en électronique, et propose de terminer l'installation électrique de la nouvelle maison de Slimen pour 50 dinars après le déjeuner, ce qui fait murmurer à Slimen « que Dieu nous protège ».",
+      "tags": [
+        "Beji",
+        "الباجي",
+        "Slimen",
+        "Sboui",
+        "Dalenda",
+        "electrician",
+        "électricien",
+        "électronique",
+        "installation électrique",
+        "50 dinars",
+        "فلسة ضو",
+        "rabbi yoster"
+      ],
+      "title_en": "Beji Volunteers as Electrician for Slimen's New House",
+      "title_fr": "Beji se propose comme électricien pour la nouvelle maison de Slimen"
+    },
+    {
+      "characters": [
+        "Zina",
+        "Kalthoum",
+        "Fadhila",
+        "Fatma"
+      ],
+      "end_sec": 496,
+      "location": "Slimen's House",
+      "start_sec": 370,
+      "summary_en": "Zina tells Kalthoum to prepare to finish cleaning the new house (`الدار الجديدة`), and Kalthoum asks for extra pay (`زيادة`) for the remaining living room and bathroom (`بيت البانو`), prompting Fadhila to lament rising prices everywhere. Fadhila advises Fatma (`فطّومة`) to save money (`l'argent`) early for cement, iron, and bricks while Fatma vows to marry only a man who already owns a house; Fadhila then praises Sboui for looking for an electrician, only for Zina to snap that Sboui failed and she already arranged with Beji.",
+      "summary_fr": "Zina demande à Kalthoum de finir le nettoyage de la nouvelle maison, mais celle-ci réclame une augmentation pour le salon et la salle de bain, poussant Fadhila à se plaindre de la hausse des prix. Fadhila conseille à Fatma d'épargner tôt pour les matériaux de construction, puis vante Sboui pour l'électricien avant que Zina ne réplique qu'elle a dû s'arranger elle-même avec Beji.",
+      "tags": [
+        "Zina",
+        "Kalthoum",
+        "Fadhila",
+        "Fatma",
+        "house cleaning",
+        "new house",
+        "الدار الجديدة",
+        "زيادة",
+        "Beji",
+        "électricien",
+        "فطومة",
+        "بيت البانو"
+      ],
+      "title_en": "Cleaning Plans, Rising Prices, and Sboui's Electrician Search",
+      "title_fr": "Ménage de la nouvelle maison, cherté de la vie et électricien"
+    },
+    {
+      "characters": [
+        "Guest",
+        "Client"
+      ],
+      "end_sec": 574,
+      "location": "Outside Slimen's Building",
+      "start_sec": 496,
+      "summary_en": "Outside the building, a wealthy prospective renter driving a black BMW X5 negotiates with the building caretaker (`العسّاس`), offering 350 dinars a month plus a 100-dinar tip for the apartment. The caretaker assumes he wants a secret bachelor pad (\"حتى هي X5 يا بابا\"), until the client angrily clarifies the apartment is for his daughter who just passed her baccalaureate (`bac`) and is moving to Tunis to study.",
+      "summary_fr": "Devant l'immeuble, un homme conduisant une BMW X5 noire négocie la location de l'appartement avec le gardien en proposant 350 dinars par mois et 100 dinars de commission. Le gardien soupçonne une garçonnière secrète, jusqu'à ce que le client précise qu'il loue pour sa fille bachelière venue étudier à Tunis.",
+      "tags": [
+        "appartement",
+        "rent",
+        "كراء",
+        "X5",
+        "BMW X5",
+        "bac",
+        "350 dinars",
+        "العساس",
+        "caretaker",
+        "Tunis student housing",
+        "garçonnière"
+      ],
+      "title_en": "Prospective Renter Negotiates with the Building Caretaker",
+      "title_fr": "Un futur locataire négocie avec le gardien de l'immeuble"
+    },
+    {
+      "characters": [
+        "Azza",
+        "Fadhila"
+      ],
+      "end_sec": 612,
+      "location": "Slimen's House",
+      "start_sec": 574,
+      "summary_en": "At lunch, a pregnant Azza complains to her mother-in-law Fadhila about the long nine months with two weeks still to go, while Fadhila boasts she was born prematurely at seven months. Azza then confronts Sboui (via message/asking him) about talking to Fadhila after lunch to stop her from naming the twins old-fashioned names like Imran and El-Hattab (`عمران والحطّاب`).",
+      "summary_fr": "À table, Azza enceinte se plaint de la longueur de sa grossesse auprès de sa belle-mère Fadhila, qui se vante d'être née à sept mois. Azza demande ensuite d'aller parler à Fadhila après le déjeuner au sujet des prénoms des jumeaux, refusant qu'ils s'appellent Imran et El-Hattab.",
+      "tags": [
+        "Azza",
+        "Fadhila",
+        "pregnancy",
+        "twins",
+        "baby names",
+        "عمران والحطاب",
+        "Imran et El-Hattab",
+        "عزة",
+        "كرش",
+        "grossesse"
+      ],
+      "title_en": "Azza's Pregnancy and the Imran and El-Hattab Baby Names Dispute",
+      "title_fr": "Grossesse d'Azza et dispute sur les prénoms Imran et El-Hattab"
+    },
+    {
+      "characters": [
+        "Client",
+        "Guest",
+        "Kalthoum",
+        "Fadhila",
+        "Slimen"
+      ],
+      "end_sec": 830,
+      "location": "Slimen's House",
+      "start_sec": 612,
+      "summary_en": "The caretaker brings the prospective renter (`سي فوشيك`) into Slimen's apartment right at lunchtime, and Fadhila orders the caretaker to keep him out of her bedroom while complaining about strangers barging in. Slimen and Fadhila clash over renting out the apartment to pay off the new house's loan (`crédit`) and sending Sboui to live temporarily with Janet (`نسيبته العزيزة`). When the client finishes viewing the flat, he declines because he needs a smaller furnished (`meublé`) place, and Fadhila snaps that nobody is selling her furniture (`إلا موبيليتي!`).",
+      "summary_fr": "Le gardien fait visiter l'appartement au locataire potentiel (« Si Fouchik ») en plein déjeuner, sous les protestations de Fadhila qui interdit l'accès à sa chambre. Une dispute éclate entre Slimen, qui veut louer l'appartement pour rembourser son crédit et installer Sboui chez Janet, et Fadhila, qui refuse de se séparer de son fils et de ses futurs petits-enfants. Le visiteur décline finalement l'offre car il cherche un logement plus petit et meublé, tandis que Fadhila refuse qu'on touche à ses meubles.",
+      "tags": [
+        "Slimen",
+        "Fadhila",
+        "Kalthoum",
+        "سي فوشيك",
+        "apartment tour",
+        "visite appartement",
+        "meublé",
+        "موبيليتي",
+        "crédit",
+        "family argument",
+        "خلاف عائلي",
+        "Sboui"
+      ],
+      "title_en": "Lunchtime Apartment Tour and Family Clash Over Renting and Furniture",
+      "title_fr": "Visite de l'appartement au déjeuner et dispute familiale sur la location"
+    },
+    {
+      "characters": [
+        "Slimen",
+        "Zina",
+        "Kalthoum",
+        "Fadhila",
+        "Amani"
+      ],
+      "end_sec": 894,
+      "location": "Slimen's House",
+      "start_sec": 830,
+      "summary_en": "After the renter leaves, Slimen hopes to sell the old furniture to cover his debts, but Zina declares she will use the proceeds to finish furnishing her new house (`نجهّز داري الجديدة`) since her mother's money isn't enough. Slimen asks Kalthoum for his worn jacket (`veste`)—joking he is saving the new one in case he ever appears in court over a bounced check (`chèque`) or promissory note (`كمبيالة`)—and tells his daughter Amani to meet him at his office (`bureau`) as he grabs his mobile phone (`portable`).",
+      "summary_fr": "Après le départ du visiteur, Slimen espère vendre les vieux meubles pour alléger ses dettes, mais Zina affirme qu'elle utilisera cet argent pour équiper sa nouvelle maison. Slimen demande à Kalthoum sa vieille veste en plaisantant qu'il garde la neuve au cas où il passerait au tribunal pour un chèque ou une traite, puis dit à Amani de le rejoindre à son bureau en prenant son portable.",
+      "tags": [
+        "Slimen",
+        "Zina",
+        "Kalthoum",
+        "Fadhila",
+        "Amani",
+        "meuble",
+        "veste",
+        "chèque",
+        "كمبيالة",
+        "court joke",
+        "portable",
+        "bureau"
+      ],
+      "title_en": "Furniture Money Dispute and Slimen Leaves for His Office",
+      "title_fr": "Dispute sur l'argent des meubles et départ de Slimen au cabinet"
+    }
+  ]
+}

@@ -1,0 +1,889 @@
+{
+  "lines": [
+    {
+      "clean_text": "شبيك باقي تتقلّش وهكّا حتى وقت الفطور؟ صحنك...",
+      "id": 408,
+      "speaker": "Azza"
+    },
+    {
+      "clean_text": "خلّي نحطّلك السلاطة، ما تحبّش؟ لا؟",
+      "id": 409,
+      "speaker": "Azza"
+    },
+    {
+      "clean_text": "آيا حطّلي direct الفطور، إن شاء الله ما",
+      "id": 410,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "يطلعش...",
+      "id": 411,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "شكشوكة! إيش بها الشكشوكة؟ هاذيكا اللّي حارّة...",
+      "id": 412,
+      "speaker": "Janet"
+    },
+    {
+      "clean_text": "يا بابا تتكلّف أكثر من الكسكسي، إنت في علمك؟",
+      "id": 413,
+      "speaker": "Janet"
+    },
+    {
+      "clean_text": "بسوم الفلفل والطماطم والبصل، في بالك بهم؟",
+      "id": 414,
+      "speaker": "Janet"
+    },
+    {
+      "clean_text": "قدّاه؟ هكّا علاش ما عادش تطيّبلنا كسكسي حتى كلّ يوم؟",
+      "id": 415,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "ما يسالش مادام يتكلّف أرخص، أرخص كي يبدا باللحم!",
+      "id": 416,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "ما يسالش، باقي خير من الشكشوكة، يزّي عاد!",
+      "id": 417,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "السبوعي إنت، أنا كي فطمت تعدّيت من حليب",
+      "id": 418,
+      "speaker": "Janet"
+    },
+    {
+      "clean_text": "الغبرة للشكشوكة، والحمد لله هاني هزّيت",
+      "id": 419,
+      "speaker": "Janet"
+    },
+    {
+      "clean_text": "بها صحّتي ولاباس! هات نغرفلك، كول واسكت",
+      "id": 420,
+      "speaker": "Janet"
+    },
+    {
+      "clean_text": "وشهية طيبة! عندو ذيك الشهية يا مرا باش يآكل",
+      "id": 421,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "حاجة من غير شهية؟! إنت الحقّ الحقّ أمّك ياسر...",
+      "id": 422,
+      "speaker": "Azza"
+    },
+    {
+      "clean_text": "دلّلتك! لا مانيش مدلّل، أما أمّي تطيّب خير منّك",
+      "id": 423,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "وحتى شكشوكتها أبان! يا هذا اللّي يقولولو يآكل",
+      "id": 424,
+      "speaker": "Janet"
+    },
+    {
+      "clean_text": "الغلّة ويسبّ الملّة! لا لا يقولولو يآكل في",
+      "id": 425,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "الشكشوكة كلّ يوم هاذيكا...",
+      "id": 426,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "...المحبوكة! ريت ريت راجلك آش يقول وآش يعمل؟",
+      "id": 427,
+      "speaker": "Janet"
+    },
+    {
+      "clean_text": "ريت هو يا نانا؟ والله عندو الحقّ راجلي،",
+      "id": 428,
+      "speaker": "Azza"
+    },
+    {
+      "clean_text": "بيناتنا هانا يبدا متغشّش ويكشكش وطالعتلو...",
+      "id": 429,
+      "speaker": "Azza"
+    },
+    {
+      "clean_text": "السبوعي! وين ماشي وقت فطور؟",
+      "id": 430,
+      "speaker": "Beji"
+    },
+    {
+      "clean_text": "ديقوتيت، عركة وخرجت!",
+      "id": 431,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "غاضّتك الشكشوكة ومرتك وخالتك وأمّك؟ من بعد",
+      "id": 432,
+      "speaker": "Beji"
+    },
+    {
+      "clean_text": "تولّي تشري في العرك وتتمثّل باش تقعد بلا",
+      "id": 433,
+      "speaker": "Beji"
+    },
+    {
+      "clean_text": "فطور؟ نفطر!",
+      "id": 434,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "نفطر ونعمل فطور قمقوم!",
+      "id": 435,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "منين؟ شنو السبوعي، مش قلتلي ما عندكش وتجري؟",
+      "id": 436,
+      "speaker": "Beji"
+    },
+    {
+      "clean_text": "بالله ما تقولّيش زادك في الشهريّة؟ آسكو ركّبت على",
+      "id": 437,
+      "speaker": "Beji"
+    },
+    {
+      "clean_text": "الزيادة وعلى التفقدية، وتغشّش وآش قالّي؟ برّا اشكي برّا",
+      "id": 438,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "وشدّ صحيح! تعرف شكون دبّر عليّ؟ ما تقولش لا!",
+      "id": 439,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "لا لا، راس الباجي! على خاطرك إنت بكري وقفت",
+      "id": 440,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "معايا وشجّعتني باش نطالب بحقّي، مش هكّا يا السبوعي؟",
+      "id": 441,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "إنت راك خويا راك، وبيناتنا حكاية التفقدية",
+      "id": 442,
+      "speaker": "Beji"
+    },
+    {
+      "clean_text": "أنا اللّي طلعت بها وما نعلّمش لحد، تعرف",
+      "id": 443,
+      "speaker": "Beji"
+    },
+    {
+      "clean_text": "علاش؟ خاطر أنا الوحيد نحسّ بكم، بمشاكلكم...",
+      "id": 444,
+      "speaker": "Beji"
+    },
+    {
+      "clean_text": "غير ما تقولّيش لا يا سيدي، تعرف كيفاه؟ باش",
+      "id": 445,
+      "speaker": "Beji"
+    },
+    {
+      "clean_text": "نمشي معاك اليوم نفطر معاك!",
+      "id": 446,
+      "speaker": "Beji"
+    },
+    {
+      "clean_text": "زيادة خسارة روحي، تخلّص ما تخلّصش؟",
+      "id": 447,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "تبارك الله، هاو ولدي الأستاذ...",
+      "id": 448,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "جا! عالسلامة madame، عالسلامة، الله يعينك.",
+      "id": 449,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "يعيشك يا أمّي. نقدّملك madame خولة،",
+      "id": 450,
+      "speaker": "Zina"
+    },
+    {
+      "clean_text": "سليمان راجلي. نتشرّف، يعيشك. وبك أكثر.",
+      "id": 451,
+      "speaker": "Guest"
+    },
+    {
+      "clean_text": "Merci.",
+      "id": 452,
+      "speaker": "Guest"
+    },
+    {
+      "clean_text": "يعيشك، تعرف سي سليمان، يلزمني نعرّفك على سي",
+      "id": 453,
+      "speaker": "Guest"
+    },
+    {
+      "clean_text": "المنذر،",
+      "id": 454,
+      "speaker": "Guest"
+    },
+    {
+      "clean_text": "راجلي سي المنذر.",
+      "id": 455,
+      "speaker": "Guest"
+    },
+    {
+      "clean_text": "راجلك؟! علاش، تعرف سي المنذر؟ نعرفو أنا وإيّاه...",
+      "id": 456,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "ما تعرفش راجل عملي، مشى شكا بيّا للبلدية وقت",
+      "id": 457,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "جيت نحلّ في شبّاك من جهتو هو، ومرّة أخرى",
+      "id": 458,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "حبيت نعلّي في السور، ومرّة ثالثة طلع على",
+      "id": 459,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "حكاية فارغة أفرغ من فارغة! كي جاه شويّة",
+      "id": 460,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "طشّ من البغلي متاعي على الحيط متاعو، شنوّة...",
+      "id": 461,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "سليمان، هاذو مشاكل يقعو في المرمّات الكلّ،",
+      "id": 462,
+      "speaker": "Zina"
+    },
+    {
+      "clean_text": "هكّا ولا لا؟ آ سي سليمان، المنذر راجلي ياسر باهي",
+      "id": 463,
+      "speaker": "Guest"
+    },
+    {
+      "clean_text": "وطيّب، أما عندو حاجة بركة: un défaut، قانونجي.",
+      "id": 464,
+      "speaker": "Guest"
+    },
+    {
+      "clean_text": "آه، صار يخدم في...",
+      "id": 465,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "فرقة؟ لا يا madame، قانونجي معناها يحبّ كلّ",
+      "id": 466,
+      "speaker": "Guest"
+    },
+    {
+      "clean_text": "شي منظّم، l'huissier...",
+      "id": 467,
+      "speaker": "Guest"
+    },
+    {
+      "clean_text": "notaire. شنوّ هذا l'huissier؟ يا خي حاشا المحلّ...",
+      "id": 468,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "لطف يا madame! بالعربي عدل منفّذ، ومكثر",
+      "id": 469,
+      "speaker": "Guest"
+    },
+    {
+      "clean_text": "خدمتو مع الشركات ويعمل زادة حتى الـ recouvrement عالشيك.",
+      "id": 470,
+      "speaker": "Guest"
+    },
+    {
+      "clean_text": "ياي، راجلها طلع l'huissier، أما في...",
+      "id": 471,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "الكبير! يظهرلي طوّلت عليكم شويّة، يلزمني",
+      "id": 472,
+      "speaker": "Guest"
+    },
+    {
+      "clean_text": "نروّح، وقيت فطور. ما يسالش madame خولة، إحنا رانا",
+      "id": 473,
+      "speaker": "Zina"
+    },
+    {
+      "clean_text": "بطبيعتنا نفطرو مأخّر. آيا سي سليمان، شهية",
+      "id": 474,
+      "speaker": "Guest"
+    },
+    {
+      "clean_text": "طيبة! شهية طيبة، بالله سلّم على سي المنذر.",
+      "id": 475,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "يبلّغ، إيجو زورونا، هيّا عيش بنتي",
+      "id": 476,
+      "speaker": "Guest"
+    },
+    {
+      "clean_text": "نروّحو. اسمعي زينب، يلزمنا نعملو عشاء وإلا",
+      "id": 477,
+      "speaker": "Guest"
+    },
+    {
+      "clean_text": "barbecue، آش قولك نهار الأحد؟ Oui، باهي، خلّيني",
+      "id": 478,
+      "speaker": "Zina"
+    },
+    {
+      "clean_text": "نشاور سليمان. OK، وما تنساش عاد تجيب فضيلة.",
+      "id": 479,
+      "speaker": "Guest"
+    },
+    {
+      "clean_text": "Bien sûr، إن شاء الله، إن شاء الله.",
+      "id": 480,
+      "speaker": "Zina"
+    },
+    {
+      "clean_text": "يعيشك.",
+      "id": 481,
+      "speaker": "Guest"
+    },
+    {
+      "clean_text": "مرحبا. لا وليدي، أنا ما نمشيش لدار الـ huissier!",
+      "id": 482,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "راني حتى أنا زادة! ياي علاش؟ المرا تعملّلنا",
+      "id": 483,
+      "speaker": "Zina"
+    },
+    {
+      "clean_text": "هذاكا استقبال؟ رجعتّلها الاستقبال؟ يعملّي",
+      "id": 484,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "راجلها وقت جيت نبني... قالت أمّي: عندي ما نقول،",
+      "id": 485,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "ولدي راجل وسيد الرجال، وما يغلبو حتى huissier!",
+      "id": 486,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "السبوعي! إنت وينك يا راجل، تحيّرت",
+      "id": 488,
+      "speaker": "Azza"
+    },
+    {
+      "clean_text": "عليك! مشيت نعمل دورة في الحومة، نبدّل ساعة بساعة",
+      "id": 489,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "أخرى. تعرف يا السبوعي، قبيلة...",
+      "id": 490,
+      "speaker": "Azza"
+    },
+    {
+      "clean_text": "قبيلة خرجت...",
+      "id": 491,
+      "speaker": "Azza"
+    },
+    {
+      "clean_text": "وتغشّشت، جيت باش نهبط قدّامك، قعدت وحدي...",
+      "id": 492,
+      "speaker": "Azza"
+    },
+    {
+      "clean_text": "عليك. يعيّشك يا عزوزتي!",
+      "id": 493,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "السبوعي، سكّر",
+      "id": 494,
+      "speaker": "Azza"
+    },
+    {
+      "clean_text": "الباب.",
+      "id": 495,
+      "speaker": "Azza"
+    },
+    {
+      "clean_text": "الباب؟ قدّاش ما أحلاك كي...",
+      "id": 496,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "تتغشّشي! كيفاش ما نعرفش؟",
+      "id": 497,
+      "speaker": "Azza"
+    },
+    {
+      "clean_text": "كيفاش، المرّة الأخرى في برنامج غرام ونغم...",
+      "id": 498,
+      "speaker": "Azza"
+    },
+    {
+      "clean_text": "ما تخلّيش madame زادة، وعلاش طلعت منّي؟",
+      "id": 499,
+      "speaker": "Azza"
+    },
+    {
+      "clean_text": "منّي، أنا مازلت نتشكّى من",
+      "id": 500,
+      "speaker": "Azza"
+    },
+    {
+      "clean_text": "راجلي، أما الطبيبة فسّرت قالت اللّي المرأة بعد ما",
+      "id": 501,
+      "speaker": "Azza"
+    },
+    {
+      "clean_text": "تولد، تولّي هكّا تخزر",
+      "id": 502,
+      "speaker": "Azza"
+    },
+    {
+      "clean_text": "لراجلها، تخزرلو بخزرة أخرى! آش بك راهو",
+      "id": 503,
+      "speaker": "Azza"
+    },
+    {
+      "clean_text": "بو...",
+      "id": 504,
+      "speaker": "Azza"
+    },
+    {
+      "clean_text": "ولادها، وتحبّو يبقى صحيح وباش يدافع على",
+      "id": 505,
+      "speaker": "Azza"
+    },
+    {
+      "clean_text": "عيلتو هو وباش يربّي أولادو",
+      "id": 506,
+      "speaker": "Azza"
+    },
+    {
+      "clean_text": "مليح. فهمتني يا",
+      "id": 507,
+      "speaker": "Azza"
+    },
+    {
+      "clean_text": "سوسو؟ ما فهمتش، كمّل!",
+      "id": 508,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "كمّللي! والله بالله من جدّك؟ اسأل خويا",
+      "id": 509,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "سليمان، نقلّك الحقّ، أنا",
+      "id": 510,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "ما صدّقتش. آش بك قاعد",
+      "id": 511,
+      "speaker": "Azza"
+    },
+    {
+      "clean_text": "بعيد؟",
+      "id": 512,
+      "speaker": "Azza"
+    },
+    {
+      "clean_text": "قرّب!",
+      "id": 513,
+      "speaker": "Azza"
+    },
+    {
+      "clean_text": "قرّب قلتلي؟",
+      "id": 514,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "الله على ولدي، عمري، ما شاء الله",
+      "id": 516,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "عليك! ننّي بابا ننّي ننّي بابا، ارقد، بسم",
+      "id": 517,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "الله بسم الله على ولدي! حقّنا سمّيناه عمر...",
+      "id": 518,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "حقّنا سمّيناه محرز فؤاد! عيشك يا السبوعي، قاعد يحلم",
+      "id": 519,
+      "speaker": "Azza"
+    },
+    {
+      "clean_text": "مسكين.",
+      "id": 520,
+      "speaker": "Azza"
+    },
+    {
+      "clean_text": "تلقاه... هاو آش كنّا نحكيو إحنا، كنّا نقولو...",
+      "id": 521,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "سامحوني سامحوني سامحوني سامحوني، ما فقتش",
+      "id": 523,
+      "speaker": "Janet"
+    },
+    {
+      "clean_text": "بالسبوعي كي روّح، كي سمعت الـ bébé يبكي قلت هذي",
+      "id": 524,
+      "speaker": "Janet"
+    },
+    {
+      "clean_text": "عزّة هزّها النوم، شصار؟",
+      "id": 525,
+      "speaker": "Janet"
+    },
+    {
+      "clean_text": "جنّات؟! شنوّ جنّات يا... ما تعلّمتش تدقّ على الباب قبل",
+      "id": 526,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "ما تدخل يا جنّات؟!",
+      "id": 527,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "عيب يا السبوعي! هكا تكلّم نانا؟! اسمع نقولّك،",
+      "id": 528,
+      "speaker": "Azza"
+    },
+    {
+      "clean_text": "ما تنساش اللّي هي في دارها ومن حقّها تدخل",
+      "id": 529,
+      "speaker": "Azza"
+    },
+    {
+      "clean_text": "وتخرج وين تحبّ ووقت اللّي تحبّ! مش خاطر",
+      "id": 530,
+      "speaker": "Azza"
+    },
+    {
+      "clean_text": "قبيلة سكتّلك على الشكشوكة راك تو تزيد",
+      "id": 531,
+      "speaker": "Azza"
+    },
+    {
+      "clean_text": "تتحلّ عليّ وتوّ تخرج عليّ!",
+      "id": 532,
+      "speaker": "Azza"
+    },
+    {
+      "clean_text": "ناس خرّجوني من خشمي! فاحت الريحة",
+      "id": 533,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "متاعهم!",
+      "id": 534,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "ماشي لأمّي!",
+      "id": 535,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "شوف...",
+      "id": 537,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "الحل...",
+      "id": 538,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "شوف، شوف لي",
+      "id": 539,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "حل",
+      "id": 540,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "شوف، شوف لي حل",
+      "id": 541,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "شوف، شوف لي",
+      "id": 542,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "حل",
+      "id": 543,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "شوف، شوف لي",
+      "id": 544,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "حل، شوف، شوف، شوف، شوف، شوف، شوف، شوف لي حل، شوف",
+      "id": 546,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "شوف، شوف لي حل، شوف، شوف، شوف، شوف، شوف، شوف",
+      "id": 547,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "شوف لي حل، شوف، شوف، شوف لي حل",
+      "id": 548,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "شوف، شوف",
+      "id": 549,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "حل",
+      "id": 550,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "شوف، شوف لي",
+      "id": 551,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "حل",
+      "id": 552,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "شوف، شوف لي",
+      "id": 553,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "حل، شوف",
+      "id": 554,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "حل، شوف لي حل",
+      "id": 555,
+      "speaker": "Unknown"
+    }
+  ],
+  "scenes": [
+    {
+      "characters": [
+        "Sboui",
+        "Azza",
+        "Janet"
+      ],
+      "end_sec": 1732,
+      "location": "Janet's house",
+      "start_sec": 1659,
+      "summary_en": "At lunch in Janet's house, Sboui refuses salad and complains when he realizes the meal is chakchouka again, demanding couscous with meat instead. Janet lectures him about the soaring cost of peppers, tomatoes, and onions, reminding him she grew up healthy on chakchouka after powdered milk, while Azza accuses him of being spoiled by Fadhila's cooking. Sboui mocks Janet's daily chakchouka with a proverb twist, leading to an argument before he storms out without eating.",
+      "summary_fr": "À l'heure du déjeuner chez Janet, Sboui refuse la salade et proteste en découvrant que le repas est encore de la chakchouka, réclamant plutôt du couscous à la viande. Janet lui reproche le prix élevé des poivrons, des tomates et des oignons, lui rappelant qu'elle a grandi en pleine forme avec la chakchouka, tandis qu'Azza lui dit que Fadhila l'a trop gâté. Sboui se moque du plat quotidien et l'altercation éclate avant qu'il ne sorte furieux sans manger.",
+      "tags": [
+        "chakchouka",
+        "lunch argument",
+        "couscous",
+        "food prices",
+        "Sboui angry",
+        "Janet house",
+        "شكشوكة",
+        "كسكسي",
+        "فطور",
+        "عركة",
+        "السبوعي",
+        "جنات",
+        "عزة",
+        "chakchouka dispute",
+        "repas de midi"
+      ],
+      "title_en": "Sboui Storms Out Over Chakchouka at Lunch",
+      "title_fr": "Sboui s'emporte à cause de la chakchouka au déjeuner"
+    },
+    {
+      "characters": [
+        "Beji",
+        "Sboui"
+      ],
+      "end_sec": 1806,
+      "location": "Street / Neighborhood",
+      "start_sec": 1746,
+      "summary_en": "Beji runs into Sboui in the street at lunchtime and teases him for picking a fight at home just to go out for a lavish meal. Sboui explains that Slimen got furious when he brought up a raise and the labor inspectorate, telling him to go complain, and credits Beji for encouraging him earlier to demand his rights. Claiming he is the only one who truly understands Sboui's struggles, Beji smoothly invites himself along to have lunch on Sboui's tab.",
+      "summary_fr": "Beji croise Sboui dans la rue à l'heure du déjeuner et le taquine d'avoir cherché la dispute chez lui pour aller s'offrir un bon repas. Sboui raconte que Slimen s'est fâché quand il a réclamé une augmentation et évoqué l'inspection du travail, tout en remerciant Beji de l'avoir poussé à défendre ses droits. Prétendant être le seul à comprendre ses soucis, Beji s'invite habilement à déjeuner aux frais de Sboui.",
+      "tags": [
+        "Beji",
+        "Sboui",
+        "salary raise",
+        "labor inspectorate",
+        "free lunch",
+        "street encounter",
+        "الباجي",
+        "السبوعي",
+        "التفقدية",
+        "الزيادة في الشهرية",
+        "فطور قمقوم",
+        "inspection du travail",
+        "augmentation de salaire",
+        "beji sboui"
+      ],
+      "title_en": "Beji Invites Himself to Lunch After Sboui's Raise Dispute",
+      "title_fr": "Beji s'invite à déjeuner après l'histoire de l'augmentation"
+    },
+    {
+      "characters": [
+        "Fadhila",
+        "Slimen",
+        "Zina",
+        "Guest"
+      ],
+      "end_sec": 1965,
+      "location": "Slimen's house",
+      "start_sec": 1814,
+      "summary_en": "Slimen comes home to find Zina and Fadhila hosting their neighbor Madame Khaoula, who introduces her husband Si Mondher. Slimen immediately recognizes Mondher as the overly litigious neighbor who repeatedly reported him to the municipality over opening a window, raising a wall, and minor mortar splashes during renovations. When Khaoula reveals Mondher is an huissier notaire (bailiff) handling corporate matters and check collection, Fadhila is horrified, and both Slimen and Fadhila refuse Zina's plan to attend Khaoula's Sunday barbecue.",
+      "summary_fr": "Slimen rentre chez lui et découvre que Zina et Fadhila reçoivent leur voisine Madame Khaoula, qui évoque son mari Si Mondher. Slimen reconnaît aussitôt le voisin procédurier qui l'a dénoncé à plusieurs reprises à la municipalité pour une fenêtre, un mur surélevé et des éclaboussures de mortier pendant les travaux. Apprenant que Mondher est huissier notaire spécialisé dans le recouvrement des chèques, Fadhila s'effraie et refuse, tout comme Slimen, d'aller au barbecue prévu dimanche chez Khaoula.",
+      "tags": [
+        "Madame Khaoula",
+        "Si Mondher",
+        "huissier notaire",
+        "municipality complaint",
+        "renovation dispute",
+        "barbecue invitation",
+        "عدل منفذ",
+        "البلدية",
+        "مرمات",
+        "مدام خولة",
+        "سي المنذر",
+        "سليمان",
+        "فضيلة",
+        "زينة",
+        "voisin procédurier"
+      ],
+      "title_en": "Neighbor Madame Khaoula's Husband Turns Out to Be an Huissier Notaire",
+      "title_fr": "Le mari de Madame Khaoula est huissier notaire"
+    },
+    {
+      "characters": [
+        "Sboui",
+        "Azza"
+      ],
+      "end_sec": 2116,
+      "location": "Janet's house",
+      "start_sec": 1983,
+      "summary_en": "Sboui returns to Janet's house and reconciles with Azza, who tells him she worried when he stormed out earlier and asks him to shut the door. Azza shares advice she heard on a radio or TV show about how mothers start seeing their husbands differently as strong protectors for their children, then playfully calls Sboui closer. Their romantic moment is interrupted when they coo over their sleeping baby in the crib, joking about the names they chose for him.",
+      "summary_fr": "Sboui rentre chez Janet et se réconcilie avec Azza, qui lui avoue s'être inquiétée après son départ et lui demande de fermer la porte. Azza lui rapporte les explications d'une médecin dans une émission sur le regard nouveau d'une mère envers le père de ses enfants, puis l'invite tendrement à s'approcher. Leur moment d'intimité s'interrompt devant leur bébé endormi dans son berceau, alors qu'ils plaisantent sur le prénom qu'ils lui ont donné.",
+      "tags": [
+        "Sboui Azza reconciliation",
+        "baby name",
+        "sleeping baby",
+        "romance interrupted",
+        "marriage advice",
+        "السبوعي وعزة",
+        "البيبي",
+        "غرام ونغم",
+        "نني بابا",
+        "تسمية المولود",
+        "réconciliation",
+        "bébé",
+        "sboui azza"
+      ],
+      "title_en": "Sboui and Azza Reconcile and Watch Over Their Baby",
+      "title_fr": "Sboui et Azza se réconcilient devant leur bébé"
+    },
+    {
+      "characters": [
+        "Janet",
+        "Sboui",
+        "Azza"
+      ],
+      "end_sec": 2185,
+      "location": "Janet's house",
+      "start_sec": 2132,
+      "summary_en": "Janet bursts into the room unannounced after hearing the baby cry, spoiling Sboui and Azza's quiet moment together. Sboui snaps at Janet for never knocking before entering, prompting Azza to defend her mother's right to come and go freely in her own house and warn Sboui not to push his luck after the chakchouka argument. Fed up with both of them, Sboui storms out again, declaring he is going back to his mother Fadhila's house.",
+      "summary_fr": "Janet entre brusquement dans la chambre sans frapper après avoir entendu le bébé pleurer, gâchant le moment complice de Sboui et Azza. Sboui reproche vivement à Janet son manque d'intimité, ce qui pousse Azza à défendre le droit de sa mère de circuler librement chez elle et à le menacer de le mettre à la porte après l'histoire de la chakchouka. Excédé, Sboui claque la porte et annonce qu'il retourne chez sa mère Fadhila.",
+      "tags": [
+        "Janet barges in",
+        "knocking on door",
+        "in-law conflict",
+        "Sboui leaves home",
+        "Fadhila house",
+        "خالتك جنات",
+        "دقان الباب",
+        "السبوعي متغشش",
+        "ماشي لأمي",
+        "عركة في الدار",
+        "conflit belle-mère",
+        "sboui janet"
+      ],
+      "title_en": "Janet Barges In and Sboui Walks Out to His Mother's House",
+      "title_fr": "Janet entre sans frapper et Sboui retourne chez sa mère"
+    },
+    {
+      "characters": [],
+      "end_sec": 2274,
+      "location": "Unknown",
+      "start_sec": 2192,
+      "summary_en": "The closing credits roll over the recurring Choufli Hal theme song.",
+      "summary_fr": "Le générique de fin défile sur le thème musical de Choufli Hal.",
+      "tags": [
+        "closing credits",
+        "theme song",
+        "outro",
+        "Choufli Hal song",
+        "شوفلي حل",
+        "جينيريك النهاية",
+        "générique de fin",
+        "choufli hal outro"
+      ],
+      "title_en": "Closing Credits and Choufli Hal Theme Song",
+      "title_fr": "Générique de fin de Choufli Hal"
+    }
+  ]
+}

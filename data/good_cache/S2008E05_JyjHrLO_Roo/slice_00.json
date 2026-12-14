@@ -1,0 +1,1223 @@
+{
+  "lines": [
+    {
+      "clean_text": "شوف شوف شوف شوفلي حل، شوفلي حل، شوف شوف",
+      "id": 2,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "شوف شوفلي حل، شوفلي حل، شوف شوف شوف شوف",
+      "id": 3,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "لي حل، شوفلي حل، شوف شوف شوف شوفلي حل",
+      "id": 4,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "شوف شوفلي حل، شوفلي حل، شوف شوف حل، شوفلي حل",
+      "id": 6,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "شوف شوف حل، شوفلي حل",
+      "id": 7,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "شوف شوفلي حل",
+      "id": 8,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "شوف شوف شوف شوفلي حل، شوفلي حل، شوف شوف",
+      "id": 10,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "شوف شوفلي حل، شوفلي حل، شوف شوف شوف شوفلي",
+      "id": 11,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "حل، شوفلي حل، شوف شوف شوف شوفلي حل",
+      "id": 12,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "شوف شوف شوفلي، شوفلي",
+      "id": 14,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "حل، شوف شوف شوفلي، شوفلي",
+      "id": 15,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "حل، شوف شوف شوف شوفلي",
+      "id": 16,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "حل، شوف شوف شوفلي، شوفلي",
+      "id": 17,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "حل، شوف شوف شوف",
+      "id": 19,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "شوف شوف شوفلي، شوف شوف شوفلي، شوفلي",
+      "id": 20,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "حل، شوف شوف شوفلي، شوف شوف شوفلي، شوف شوف",
+      "id": 21,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "شوفلي، شوفلي",
+      "id": 22,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "حل، شوف شوف شوفلي، شوف شوف شوفلي، شوف شوف",
+      "id": 23,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "شوفلي، شوفلي",
+      "id": 24,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "حل، شوف شوف شوفلي، شوف شوف شوفلي، شوف شوف",
+      "id": 25,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "شوفلي، شوفلي حل",
+      "id": 26,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "هاو يا سيدي هاني جبتلكم التاي طايب",
+      "id": 27,
+      "speaker": "Kalthoum"
+    },
+    {
+      "clean_text": "بالنعناع باش يهضم لكم النواصر. يا كلثوم،",
+      "id": 28,
+      "speaker": "Kalthoum"
+    },
+    {
+      "clean_text": "قداش قلتلك من مرة اللي التاي راهو ما يهضمش، ينجم...",
+      "id": 29,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "سلومة يا سلومة، باش تعملنا أطروحة علمية على",
+      "id": 30,
+      "speaker": "Zina"
+    },
+    {
+      "clean_text": "كاس تاي؟ ذوق الساعة وبنن، وطلع النعناع منين!",
+      "id": 31,
+      "speaker": "Zina"
+    },
+    {
+      "clean_text": "منين النعناع؟ لا يا سيدي، النعناع هذاكا قصيتو",
+      "id": 32,
+      "speaker": "Kalthoum"
+    },
+    {
+      "clean_text": "شخصيا من الجنينة! إيوه أرى هذا النعناع اللي",
+      "id": 33,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "متكلف بـ 50 دينار",
+      "id": 34,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "الربطة! وكلثوم جيبي شوية",
+      "id": 35,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "بندق. مشينا عشية لـ salon de thé، اسمع كرهتوني!",
+      "id": 36,
+      "speaker": "Amani"
+    },
+    {
+      "clean_text": "تي بيك في الدار؟ اش ناقصك؟ عندك وعندك...",
+      "id": 37,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "وعمرك؟ صدقني يا بابا النصر الكل درتها من",
+      "id": 38,
+      "speaker": "Amani"
+    },
+    {
+      "clean_text": "المنيهلة للنحلي، لا",
+      "id": 39,
+      "speaker": "Amani"
+    },
+    {
+      "clean_text": "فما لا مسرح لا سينما!",
+      "id": 40,
+      "speaker": "Amani"
+    },
+    {
+      "clean_text": "اش نعمل؟ ما مش أنا هريتك بالمصروف؟ منك يا بابا؟",
+      "id": 41,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "موش مني أنا، العيشة طالعة في",
+      "id": 42,
+      "speaker": "Amani"
+    },
+    {
+      "clean_text": "النصر، كان حومتنا القديمة... اسمع يا سيدي،",
+      "id": 43,
+      "speaker": "Amani"
+    },
+    {
+      "clean_text": "أماني تعرف هاذيكا، فيها قابل تعملك محاضرة في",
+      "id": 44,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "علم الاقتصاد وفي علم الاجتماع باش تنطر",
+      "id": 45,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "الفرنك! يلاه بيه...",
+      "id": 46,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "تفضل، هاو مية آلاف! اسمع، وbye-bye مصروف حتى",
+      "id": 47,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "للجمعة الداخلة كان عشنا! يا",
+      "id": 48,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "بابوتي! خلي سليمان، يكمل عليك بهالبنية!",
+      "id": 49,
+      "speaker": "Amani"
+    },
+    {
+      "clean_text": "والله ساعات اسمع، تحكي تقول سياسية، تطلعلك أفوكاتية!",
+      "id": 50,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "لا حشمت، وقتها كان نوخر عليها",
+      "id": 51,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "بالمصروف لما تبعثلي تنبيه! أنا ليا توا",
+      "id": 52,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "باش نشرب كويس تاي ونمشي نعمل تعسيلة أنا.",
+      "id": 53,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "أما تعسيلة متاعك؟ مش وعدتني باللي...",
+      "id": 54,
+      "speaker": "Zina"
+    },
+    {
+      "clean_text": "بالجنينة! وعدتك؟ نسيت؟ أمان سلومة! عمريش أنا",
+      "id": 55,
+      "speaker": "Zina"
+    },
+    {
+      "clean_text": "وعدتك بحاجة ونسيت؟",
+      "id": 56,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "باش نعملها الجنينة ومن بعد نمشي ناخذ غمضة.",
+      "id": 57,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "وزرب روحك خاطر سي الطيب وفوفة جايين باش",
+      "id": 58,
+      "speaker": "Zina"
+    },
+    {
+      "clean_text": "يباركولنا! شنوة؟ وقتاش جايين؟ العشية! شبيك ما",
+      "id": 59,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "قلتيليش من الصباح؟ ماني خفت نقولك لا تنسى!",
+      "id": 60,
+      "speaker": "Zina"
+    },
+    {
+      "clean_text": "ما نسيتش",
+      "id": 61,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "الجنينة! يا تبارك الله، يا تبارك الله على",
+      "id": 62,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "وليداتي، الشهية محلولة والكرش مرحية، يا ربي",
+      "id": 63,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "تبارك الله على بنيتي، حمايها يا ربي حمايها!",
+      "id": 64,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "وين السبوعي؟ يحجم في لحيتو، يحضر في روحو.",
+      "id": 65,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "قالك ماشي يعمل دورة هو وسيف وفوشيكا في",
+      "id": 66,
+      "speaker": "Azza"
+    },
+    {
+      "clean_text": "حي النصر. يا، وأنا عملت شوية ملاوي لسليمان،",
+      "id": 67,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "خليه يوصلهم لو!",
+      "id": 68,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "أمي فك، جاية نتفرج في",
+      "id": 69,
+      "speaker": "Janet"
+    },
+    {
+      "clean_text": "المسلسل، نكمل ونجي. بسم الله، بسم الله يا ربي.",
+      "id": 70,
+      "speaker": "Janet"
+    },
+    {
+      "clean_text": "أوبلا! أيوة كملنا كملنا... يا عزة، تحب نعاونك",
+      "id": 71,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "في حاجة؟ لا، أنا هاني كملت، أما كان تحب هز هاك",
+      "id": 72,
+      "speaker": "Azza"
+    },
+    {
+      "clean_text": "الساشي متاع الـ couches المسخ وحطو في",
+      "id": 73,
+      "speaker": "Azza"
+    },
+    {
+      "clean_text": "الـ poubelle! كملت، كملت، يزي ما تشوهها، يزي... لا اسمع،",
+      "id": 74,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "بونجور، قلك في زينة، والعين تحرزلك، جيت نافسة",
+      "id": 76,
+      "speaker": "Azza"
+    },
+    {
+      "clean_text": "وما نجمش نخرج، وعلى بقية ساقيا، ساقيا لازمني نخرج،",
+      "id": 77,
+      "speaker": "Azza"
+    },
+    {
+      "clean_text": "ما كانش يقولو بوستاس هذا يعمل في... باهي باهي!",
+      "id": 78,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "هز هاك الملاوي جابتهم أمك لخوك، قالتلك وصلهم",
+      "id": 79,
+      "speaker": "Azza"
+    },
+    {
+      "clean_text": "لو.",
+      "id": 80,
+      "speaker": "Azza"
+    },
+    {
+      "clean_text": "ش... حي النصر يا خويا، دبر راسك، هايك أمك قدامك،",
+      "id": 81,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "قلها ما نجمش! لا، حقا كي تجي جاي من بعد، جيبلي",
+      "id": 82,
+      "speaker": "Azza"
+    },
+    {
+      "clean_text": "حاجة في يدك. شنوة حاجة حلوة؟ دبر راسك، جيب اللي",
+      "id": 83,
+      "speaker": "Azza"
+    },
+    {
+      "clean_text": "يظهرلك. كل مرة نجيبلك حاجة تقعد غدوة الليل",
+      "id": 84,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "تتلوح! باهي جيبلي... جيبلي كعبتين mille-feuille!",
+      "id": 85,
+      "speaker": "Azza"
+    },
+    {
+      "clean_text": "اسمع، نحبهم من حي النصر، موش من عند عمك",
+      "id": 86,
+      "speaker": "Azza"
+    },
+    {
+      "clean_text": "رابح! زوز، إمشي، يزيو من عندي أنا، فك",
+      "id": 87,
+      "speaker": "Azza"
+    },
+    {
+      "clean_text": "عليك من البف! احشم يا راجل، احشم على روحك،",
+      "id": 88,
+      "speaker": "Azza"
+    },
+    {
+      "clean_text": "ما عادش يخرج عليك هالشي هذا، راك وليت بو!",
+      "id": 89,
+      "speaker": "Azza"
+    },
+    {
+      "clean_text": "آ عزة، قوي صوتك علي شوية، ما سمعتهاش!",
+      "id": 90,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "قالتلو، قالتلو...",
+      "id": 91,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "من الأول!",
+      "id": 92,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "بقى هنا، وينهم الملاوي؟",
+      "id": 93,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "بسم الله، رد",
+      "id": 94,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "بالك على...",
+      "id": 95,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "السبوعي! يا السبوعي! على الأقل دق الباب، استناني",
+      "id": 97,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "حتى",
+      "id": 98,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "نجاوبك! شوف، تصورني أنا",
+      "id": 99,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "نبدى...",
+      "id": 100,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "قاعد...",
+      "id": 101,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "عجبك...",
+      "id": 102,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "السبوعي في حي...",
+      "id": 103,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "هاو فشر...",
+      "id": 105,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "امسكو، طلع ريحة الـ eau de cologne متاعي الغالية يا...",
+      "id": 106,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "يا السبوعي، الـ cologne",
+      "id": 107,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "متاعي حطيت؟ يا جماعة، عندكم عرس ولا فما...",
+      "id": 108,
+      "speaker": "Beji"
+    },
+    {
+      "clean_text": "لا يا سي الباجي، عندنا عشية في حي النصر، يا",
+      "id": 109,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "بابا ولات محسوب حومتنا، وبحياة راسو يا",
+      "id": 110,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "سليمان وبحياة راسي زادة على قريب... صحة، صحة، صحة!",
+      "id": 111,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "ناوي تعمل شيشة غادي؟ يا خويا ما دام الدزة",
+      "id": 112,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "كاينة، موش شيشة برك، نعملو شيشة وجو وكازوز...",
+      "id": 113,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "كاسكروت، escalope، panini، وكل خير، وعندهم الـ...",
+      "id": 114,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "sandwich! هذا متاع الكاسكروت يعملوه جمعية",
+      "id": 115,
+      "speaker": "Beji"
+    },
+    {
+      "clean_text": "كاسكروت، وأنت بجبوج في عشرة آلاف! علاش يا خويا",
+      "id": 116,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "ما تجيش معانا وتعمل تفريدة يا خويا؟",
+      "id": 117,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "والحانوت شكون يخليه؟ يزي باجي يزي، حط راسك!",
+      "id": 118,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "ما تعرفش تفوت الـ stress؟ الله غالب، عشية السبت",
+      "id": 119,
+      "speaker": "Beji"
+    },
+    {
+      "clean_text": "نعمل شوية تنظيف... باهي، وكانك على الـ stress اللي",
+      "id": 120,
+      "speaker": "Beji"
+    },
+    {
+      "clean_text": "تحكي عليه، عندي نهار الأحد الكل على ذمتي!",
+      "id": 121,
+      "speaker": "Beji"
+    },
+    {
+      "clean_text": "الصباح مسجد، والعشية",
+      "id": 122,
+      "speaker": "Beji"
+    },
+    {
+      "clean_text": "استراحة!",
+      "id": 123,
+      "speaker": "Beji"
+    },
+    {
+      "clean_text": "Salut! على السلامة، على السلامة أختي سنية!",
+      "id": 124,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "هاذي صاحبتي نادية.",
+      "id": 125,
+      "speaker": "Guest"
+    },
+    {
+      "clean_text": "نتشرفو أختي نادية، وهذا خويا فوشيكا،",
+      "id": 126,
+      "speaker": "Guest"
+    },
+    {
+      "clean_text": "السمسار الأساسي متاع بابا، متاع البلاصة وصاحب بابا!",
+      "id": 127,
+      "speaker": "Guest"
+    },
+    {
+      "clean_text": "نتشرفو، وأنا زادة فوشيكا، على ذمتكم، راهو",
+      "id": 128,
+      "speaker": "Guest"
+    },
+    {
+      "clean_text": "تستحقو أي حاجة أنا موجود. يعيشك خويا",
+      "id": 129,
+      "speaker": "Guest"
+    },
+    {
+      "clean_text": "فوشيكا، justement نادية تفركس على دار تحب تكريها، اش خصلو",
+      "id": 130,
+      "speaker": "Guest"
+    },
+    {
+      "clean_text": "كان تدبر لها واحدة في الحومة",
+      "id": 131,
+      "speaker": "Guest"
+    },
+    {
+      "clean_text": "بحذانا. وأنت علاش ما تكلمش بوك، هكاكا تجيبها تسكن",
+      "id": 132,
+      "speaker": "Guest"
+    },
+    {
+      "clean_text": "بحذاك، منها تونسك ومنها تقسم معاك",
+      "id": 133,
+      "speaker": "Guest"
+    },
+    {
+      "clean_text": "المصاريف! ما يعرفهاش! أما لو كان تكلمو أنت يمكن",
+      "id": 134,
+      "speaker": "Guest"
+    },
+    {
+      "clean_text": "ياخذ بخاطرك، عندو فيك ثقة",
+      "id": 135,
+      "speaker": "Guest"
+    },
+    {
+      "clean_text": "كبيرة! صحيح بوك",
+      "id": 136,
+      "speaker": "Guest"
+    },
+    {
+      "clean_text": "صاحبي، أما أنا نقولو...",
+      "id": 137,
+      "speaker": "Guest"
+    },
+    {
+      "clean_text": "قولو بنت صاحبتي زادة، واللي هي عاقلة وتصلح",
+      "id": 138,
+      "speaker": "Guest"
+    },
+    {
+      "clean_text": "بيا! اش قلت؟ قلت حاضر! يعيشك، يعيشك يا فوشيكا!",
+      "id": 139,
+      "speaker": "Guest"
+    },
+    {
+      "clean_text": "حاضر،",
+      "id": 140,
+      "speaker": "Guest"
+    },
+    {
+      "clean_text": "حاضر حاضر أختي سنية!",
+      "id": 141,
+      "speaker": "Guest"
+    },
+    {
+      "clean_text": "السبوعي، إلى النصر يا...",
+      "id": 142,
+      "speaker": "Guest"
+    },
+    {
+      "clean_text": "اسمعوني، السبوعي، السبوعي! قلي الريحة اللي عندك",
+      "id": 143,
+      "speaker": "Guest"
+    },
+    {
+      "clean_text": "موش... لا لا لا موش من عندي، هذيكا القواسة متاع... في",
+      "id": 144,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "وجهك اللطف!",
+      "id": 145,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "غطيت يا ولدي منين",
+      "id": 146,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "يشري، قولي!",
+      "id": 147,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "الحبيب، يا سليمين! آه نعم؟",
+      "id": 148,
+      "speaker": "Zina"
+    },
+    {
+      "clean_text": "طلبتني فوفة توا وقالتلي اش تحب cadeau",
+      "id": 149,
+      "speaker": "Zina"
+    },
+    {
+      "clean_text": "للدار الجديدة، وشدت صحيح، قالتلي قلي شنوة",
+      "id": 150,
+      "speaker": "Zina"
+    },
+    {
+      "clean_text": "اللي ناقصك. كان قلتلها ناقصني راجل يمشيلي",
+      "id": 151,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "بهوايا ويرهن روحو على خاطر",
+      "id": 152,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "الشهواية! هذاكا عندي في",
+      "id": 153,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "الحساب! أما أنا من غير ما نشعر قلتلها",
+      "id": 154,
+      "speaker": "Zina"
+    },
+    {
+      "clean_text": "نحب تلفزة plasma! من بعد حشمت... حشمت؟ شنوة موش",
+      "id": 155,
+      "speaker": "Zina"
+    },
+    {
+      "clean_text": "حشمة هذي! اش قالتلك؟",
+      "id": 156,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "قالتلي هذاكا اللي عليك، من غدوة تكون عندك واحدة",
+      "id": 157,
+      "speaker": "Zina"
+    },
+    {
+      "clean_text": "من",
+      "id": 158,
+      "speaker": "Zina"
+    },
+    {
+      "clean_text": "الـ pack fermé! يعطيها الصحة، كي تجي تعرف راك",
+      "id": 159,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "قلتلها ناقصنا زادة الطابق الفوقاني متاع الفيلا،",
+      "id": 160,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "الـ cabinet ودار السبوعي، أبجل من تلفزة",
+      "id": 161,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "plasma إن شاء الله!",
+      "id": 162,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "على خير! الطيب...",
+      "id": 163,
+      "speaker": "Zina"
+    },
+    {
+      "clean_text": "فوفة زعما يقلي ناقصك زادة...",
+      "id": 164,
+      "speaker": "Zina"
+    },
+    {
+      "clean_text": "أوه خويا الطيب، أهلا بيك! Ça va؟",
+      "id": 165,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "إيه، لا لا ما",
+      "id": 166,
+      "speaker": "Guest"
+    },
+    {
+      "clean_text": "عنديش... مرحبا بيك في كل",
+      "id": 167,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "وقت! بالرجولية، هاهم الأصحاب ولا",
+      "id": 168,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "بلاش! سي الطيب، اش قالك سليمان؟ قلي، اش قالك؟ قاللي",
+      "id": 169,
+      "speaker": "Guest"
+    },
+    {
+      "clean_text": "سليمان، قلتلو نعم، قاللي عندك شكبة؟ قلتلو",
+      "id": 170,
+      "speaker": "Guest"
+    },
+    {
+      "clean_text": "لا ما عنديش، قاللي نجيب واحدة في يدي وربما",
+      "id": 171,
+      "speaker": "Guest"
+    },
+    {
+      "clean_text": "يزيدنا حيوط ورامي",
+      "id": 172,
+      "speaker": "Guest"
+    },
+    {
+      "clean_text": "زادة! وإيه، شي ورا",
+      "id": 173,
+      "speaker": "Guest"
+    },
+    {
+      "clean_text": "بعضو، دارنا القديمة! Allô؟ Oui أمي، على",
+      "id": 174,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "السلامة، لا بأس؟ لا بأس وراس ولدي، لا بأس.",
+      "id": 175,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "زينوبة سلملي عليها بنيتي يرحم والديها. حقا،",
+      "id": 176,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "بعثتلك شوية ملاوي مع السبوعي خوك.",
+      "id": 177,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "شو كي تجي تسخنهم، حطلهم شوية زبدة وحطهم على",
+      "id": 178,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "الـ gaz، تمشيش تعطي لمرتك تعملهم راهي ما",
+      "id": 179,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "تعرفش، تحطهم في الـ four حتى يشيحو! هاذوكا تقريبا...",
+      "id": 180,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "باهي باهي، ربي يعينك يا أمي! ربي",
+      "id": 181,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "يعينك. يا مرا، المسلسل أثر فيك! كيف اللي",
+      "id": 182,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "مناش قاعدين نراو الكنة اش عاملة في الحماة؟",
+      "id": 183,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "جاب ربي كنايني ماهمش هكا! آه، أنت عاد على",
+      "id": 184,
+      "speaker": "Janet"
+    },
+    {
+      "clean_text": "خاطر حماتهم قوية، يمكن تغير",
+      "id": 185,
+      "speaker": "Janet"
+    },
+    {
+      "clean_text": "كما أنا! أهلا",
+      "id": 186,
+      "speaker": "Janet"
+    },
+    {
+      "clean_text": "فوفة! Ça va؟ بيك وحدك؟ وينو سي الطيب؟ خليتو حذا",
+      "id": 187,
+      "speaker": "Zina"
+    },
+    {
+      "clean_text": "سلومة في الجنينة. اتفضل، اتفضل، سايس رويحتك،",
+      "id": 188,
+      "speaker": "Zina"
+    },
+    {
+      "clean_text": "بشوية!",
+      "id": 189,
+      "speaker": "Zina"
+    },
+    {
+      "clean_text": "بشوية! صحة، صحة، صحة الدويرة، إن شاء الله",
+      "id": 190,
+      "speaker": "Guest"
+    },
+    {
+      "clean_text": "مبروك عليك! يعيشك فوفة، إن شاء الله في",
+      "id": 191,
+      "speaker": "Zina"
+    },
+    {
+      "clean_text": "خلاص وحلك! يعيشك، يعيشك! مرحبا بـ madame فوفة! وك،",
+      "id": 192,
+      "speaker": "Kalthoum"
+    },
+    {
+      "clean_text": "وك، وك، اش حوالك؟",
+      "id": 193,
+      "speaker": "Kalthoum"
+    },
+    {
+      "clean_text": "لا بأس.",
+      "id": 194,
+      "speaker": "Guest"
+    },
+    {
+      "clean_text": "آه، أنت جبتي ولد هو! ريتي كرشها مسلوبة",
+      "id": 195,
+      "speaker": "Kalthoum"
+    },
+    {
+      "clean_text": "لقدام شوية! واه، هكا يظهرلكم كرشي مسلوبة",
+      "id": 196,
+      "speaker": "Guest"
+    },
+    {
+      "clean_text": "لقدام؟ يزي فوفة، تاخذ على كلثوم؟ واش، ما",
+      "id": 197,
+      "speaker": "Kalthoum"
+    },
+    {
+      "clean_text": "تاخذش على كلثوم، مهبولة هي؟ بين الكرش والكرش",
+      "id": 198,
+      "speaker": "Kalthoum"
+    },
+    {
+      "clean_text": "نجيب كرش! Madame فوفة ننصحك على ما يواتي",
+      "id": 199,
+      "speaker": "Kalthoum"
+    },
+    {
+      "clean_text": "حضري فاليزتك! لا يا كلثوم، أنا الـ professeur اللي",
+      "id": 200,
+      "speaker": "Guest"
+    },
+    {
+      "clean_text": "في الـ obstétrique متاع الـ clinique اللي باش نولد فيه في",
+      "id": 201,
+      "speaker": "Guest"
+    },
+    {
+      "clean_text": "سويسرا، أعطاني rendez-vous الـ quatre، قال تولد vers",
+      "id": 202,
+      "speaker": "Guest"
+    },
+    {
+      "clean_text": "midi! Ah bon؟ Midi هكا بالضبط؟ زينوبة، موش",
+      "id": 203,
+      "speaker": "Zina"
+    },
+    {
+      "clean_text": "باش نولد في سويسرا راهو! آه غادي ناس منظمين كيف",
+      "id": 204,
+      "speaker": "Guest"
+    },
+    {
+      "clean_text": "المنجالة! ياخي أنت وعلاش ماشية تولدي في سويسرا؟",
+      "id": 205,
+      "speaker": "Kalthoum"
+    },
+    {
+      "clean_text": "ياخي غادي يولدو من غير",
+      "id": 206,
+      "speaker": "Guest"
+    },
+    {
+      "clean_text": "حس! حتى كان شدني الحس، تفاهمت أنا والطبيب",
+      "id": 207,
+      "speaker": "Guest"
+    },
+    {
+      "clean_text": "على زريقة الـ... ياخي اش هي هاذي؟ هاذي زريقة...",
+      "id": 208,
+      "speaker": "Kalthoum"
+    }
+  ],
+  "scenes": [
+    {
+      "characters": [
+        "Unknown"
+      ],
+      "end_sec": 156,
+      "location": "Opening Credits",
+      "start_sec": 0,
+      "summary_en": "Opening title sequence and theme song of the Tunisian sitcom Choufli Hal (Season 2008, Episode 5).",
+      "summary_fr": "Générique d'ouverture et chanson thème de la sitcom tunisienne Choufli Hal (Saison 2008, Épisode 5).",
+      "tags": [
+        "Choufli Hal",
+        "شوفلي حل",
+        "generique",
+        "opening theme",
+        "saison 2008",
+        "S2008E05",
+        "choufli hal 2008",
+        "tunisian sitcom"
+      ],
+      "title_en": "Opening Theme Song",
+      "title_fr": "Générique d'ouverture"
+    },
+    {
+      "characters": [
+        "Kalthoum",
+        "Slimen",
+        "Zina",
+        "Amani"
+      ],
+      "end_sec": 300,
+      "location": "Slimen's Villa (Ennasr)",
+      "start_sec": 157,
+      "summary_en": "Kalthoum serves mint tea at Slimen's new villa in Ennasr while Slimen complains about how expensive the garden mint is (50 dinars) and asks for hazelnuts. Amani complains that Ennasr has no theaters, cinemas, or fun compared to their old neighborhood, negotiating a 100-dinar allowance from Slimen before Zina reminds him he promised to fix the garden before Taieb and Foufa visit.",
+      "summary_fr": "Kalthoum sert le thé à la menthe dans la nouvelle villa de Slimen à Ennasr tandis que Slimen se plaint du coût de la menthe du jardin. Amani se plaint qu'Ennasr manque de distractions et négocie 100 dinars d'argent de poche avec son père, avant que Zina ne rappelle à Slimen sa promesse d'arranger le jardin avant la visite de Taieb et Foufa.",
+      "tags": [
+        "Slimen",
+        "Zina",
+        "Amani",
+        "Kalthoum",
+        "Ennasr",
+        "حي النصر",
+        "تاي بالنعناع",
+        "مصروف",
+        "جنينة",
+        "garden",
+        "allowance",
+        "masrouf",
+        "jardin"
+      ],
+      "title_en": "Mint Tea, Garden Costs & Amani's Allowance in Ennasr",
+      "title_fr": "Thé à la menthe, jardin et argent de poche d'Amani à Ennasr"
+    },
+    {
+      "characters": [
+        "Fadhila",
+        "Janet",
+        "Azza",
+        "Sboui"
+      ],
+      "end_sec": 455,
+      "location": "Fadhila's House",
+      "start_sec": 301,
+      "summary_en": "At Fadhila's house, Fadhila has prepared mlawi for Slimen and wants Sboui to deliver them since he is heading to Ennasr with Seif and Fouchika. Janet sits down to watch her soap opera while Azza asks Sboui to throw out a bag of dirty diapers and bring back mille-feuille pastries from Ennasr rather than from Uncle Rabeh, teasing him for acting childish now that he is a father.",
+      "summary_fr": "Chez Fadhila, celle-ci a préparé des mlawi pour Slimen et demande à Sboui de les lui apporter lors de sa sortie à Ennasr avec Seif et Fouchika. Janet s'installe devant son feuilleton pendant qu'Azza demande à Sboui de jeter le sac de couches sales et de lui rapporter des mille-feuilles d'Ennasr plutôt que de chez l'oncle Rabeh.",
+      "tags": [
+        "Fadhila",
+        "Sboui",
+        "Azza",
+        "Janet",
+        "ملاوي",
+        "mlawi",
+        "mille-feuille",
+        "couches",
+        "مسلسل",
+        "حي النصر",
+        "السبوعي",
+        "عزة"
+      ],
+      "title_en": "Fadhila's Mlawi Errand & Azza's Mille-Feuille Request",
+      "title_fr": "Les mlawi de Fadhila et la commande de mille-feuilles d'Azza"
+    },
+    {
+      "characters": [
+        "Slimen",
+        "Sboui",
+        "Beji"
+      ],
+      "end_sec": 563,
+      "location": "Slimen's Villa (Ennasr)",
+      "start_sec": 456,
+      "summary_en": "Sboui bursts into Slimen's house without knocking, wearing Slimen's expensive eau de cologne, and chats with Beji about spending the afternoon hanging out in Ennasr with shisha, soda, escalope sandwiches, and paninis. Sboui invites Beji to join them to relieve his stress, but Beji declines because he has work at the shop on Saturday and spends Sunday mornings at the mosque and afternoons resting.",
+      "summary_fr": "Sboui entre chez Slimen sans frapper en portant sa précieuse eau de cologne et discute avec Beji de sa sortie prévue à Ennasr autour d'une chicha, de sandwichs escalope et de paninis. Sboui propose à Beji de les rejoindre pour évacuer son stress, mais Beji refuse pour garder sa boutique le samedi et se reposer le dimanche après la mosquée.",
+      "tags": [
+        "Sboui",
+        "Slimen",
+        "Beji",
+        "الباجي",
+        "eau de cologne",
+        "شيشة",
+        "كاسكروت",
+        "panini",
+        "stress",
+        "السبوعي",
+        "حي النصر",
+        "chicha"
+      ],
+      "title_en": "Sboui Wears Slimen's Cologne & Invites Beji to Ennasr",
+      "title_fr": "Sboui met l'eau de cologne de Slimen et invite Beji à Ennasr"
+    },
+    {
+      "characters": [
+        "Sboui",
+        "Guest"
+      ],
+      "end_sec": 655,
+      "location": "Ennasr Neighborhood",
+      "start_sec": 564,
+      "summary_en": "In Ennasr, Sboui and Seif introduce their friend Fouchika—described as a local broker and friend of Seif's father—to Sonia and her friend Nadia. Sonia asks Fouchika to help Nadia find an apartment to rent in the neighborhood, and Fouchika suggests she ask her father to let Nadia live near her to share expenses, promising to put in a good word before joking with Sboui about his cologne.",
+      "summary_fr": "À Ennasr, Sboui et Seif présentent leur ami Fouchika, courtier et ami du père de Seif, à Sonia et son amie Nadia. Sonia demande à Fouchika de trouver un appartement à louer pour Nadia dans le quartier, et Fouchika promet d'intercéder auprès du père de Sonia avant de plaisanter avec Sboui sur son parfum.",
+      "tags": [
+        "Sboui",
+        "Fouchika",
+        "فوشيكا",
+        "Seif",
+        "Sonia",
+        "Nadia",
+        "كراء دار",
+        "سمسار",
+        "Ennasr",
+        "حي النصر",
+        "location appartement"
+      ],
+      "title_en": "Fouchika Helps Nadia Look for a Rental in Ennasr",
+      "title_fr": "Fouchika aide Nadia à chercher un logement à Ennasr"
+    },
+    {
+      "characters": [
+        "Zina",
+        "Slimen",
+        "Guest"
+      ],
+      "end_sec": 769,
+      "location": "Slimen's Villa (Ennasr)",
+      "start_sec": 656,
+      "summary_en": "Zina tells Slimen that Foufa called to ask what housewarming gift she wants and that she shyly asked for a plasma TV, which Foufa promised to send brand new in the box; Slimen jokes they also need an upper floor, a clinic, and a room for Sboui. Taieb arrives to congratulate them, and jokes that Slimen asked him if he owned a garden rake and might soon put him to work building walls like in their old neighborhood.",
+      "summary_fr": "Zina raconte à Slimen que Foufa l'a appelée pour offrir un cadeau de crémaillère et qu'elle a demandé une télévision plasma, ce à quoi Slimen rétorque en plaisantant qu'il leur manque surtout un étage et un cabinet. Taieb arrive et plaisante sur le fait que Slimen lui ait déjà demandé d'apporter un râteau pour travailler au jardin.",
+      "tags": [
+        "Zina",
+        "Slimen",
+        "Taieb",
+        "plasma TV",
+        "تلفزة بلازما",
+        "cadeau",
+        "شكبة",
+        "housewarming",
+        "الطيب",
+        "فوفة",
+        "crémaillère"
+      ],
+      "title_en": "Plasma TV Housewarming Gift & Taieb's Garden Joke",
+      "title_fr": "Cadeau de télé plasma et arrivée de Taieb chez Slimen"
+    },
+    {
+      "characters": [
+        "Slimen",
+        "Fadhila",
+        "Janet"
+      ],
+      "end_sec": 818,
+      "location": "Slimen's Villa (Ennasr) / Fadhila's House",
+      "start_sec": 770,
+      "summary_en": "Fadhila calls Slimen to warn him to reheat the mlawi she sent with Sboui using butter on the gas stove rather than letting Zina dry them out in the oven. After hanging up, Fadhila remarks to Janet about how badly the daughter-in-law treats her mother-in-law in Janet's soap opera, prompting Janet to quip that the mother-in-law in the show is strong enough to make Fadhila jealous.",
+      "summary_fr": "Fadhila appelle Slimen pour lui recommander de réchauffer les mlawi avec du beurre sur le gaz plutôt que de laisser Zina les dessécher au four. Après avoir raccroché, Fadhila commente le feuilleton de Janet sur les conflits entre belle-mère et belle-fille, et Janet la taquine en retour.",
+      "tags": [
+        "Slimen",
+        "Fadhila",
+        "Janet",
+        "ملاوي",
+        "mlawi",
+        "gaz",
+        "four",
+        "مسلسل",
+        "حماة وكنة",
+        "phone call",
+        "appel téléphonique"
+      ],
+      "title_en": "Fadhila's Mlawi Heating Instructions & Soap Opera Banter",
+      "title_fr": "Conseils de Fadhila pour les mlawi et discussion sur le feuilleton"
+    },
+    {
+      "characters": [
+        "Zina",
+        "Kalthoum",
+        "Guest"
+      ],
+      "end_sec": 893,
+      "location": "Slimen's Villa (Ennasr)",
+      "start_sec": 819,
+      "summary_en": "Foufa arrives at Zina's villa while Taieb stays outside in the garden with Slimen, and Kalthoum inspects Foufa's pregnant belly, predicting she is having a boy and advising her to pack her hospital bag. Foufa boasts that she has an appointment to give birth in Switzerland at a punctual clinic where she arranged with the doctor to deliver painlessly using an epidural injection, leaving Kalthoum baffled.",
+      "summary_fr": "Foufa arrive chez Zina pendant que Taieb reste au jardin avec Slimen, et Kalthoum prédit d'après la forme de son ventre qu'elle attend un garçon tout en lui conseillant de préparer sa valise. Foufa se vante d'aller accoucher en Suisse dans une clinique ponctuelle où elle a prévu une péridurale sans douleur, ce qui intrigue Kalthoum.",
+      "tags": [
+        "Zina",
+        "Kalthoum",
+        "Foufa",
+        "فوفة",
+        "سويسرا",
+        "Switzerland",
+        "accouchement",
+        "ولادة",
+        "كلينيك",
+        "clinique",
+        "زريقة",
+        "pregnancy"
+      ],
+      "title_en": "Foufa Boasts About Giving Birth in Switzerland",
+      "title_fr": "Foufa se vante d'aller accoucher en Suisse"
+    }
+  ]
+}

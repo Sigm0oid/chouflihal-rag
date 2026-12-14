@@ -1,0 +1,986 @@
+{
+  "lines": [
+    {
+      "clean_text": "على راحتكم. دلندة، صباح الخير! صباح الخير madame.",
+      "id": 409,
+      "speaker": "Dalenda"
+    },
+    {
+      "clean_text": "جنات! على السلامة madame، على السلامة! — الـ...",
+      "id": 410,
+      "speaker": "Dalenda"
+    },
+    {
+      "clean_text": "...docteur وحده؟ — إيه، جايبة patient معاك؟ — لا، سي...",
+      "id": 411,
+      "speaker": "Janet"
+    },
+    {
+      "clean_text": "...عمران، مش patient.",
+      "id": 412,
+      "speaker": "Janet"
+    },
+    {
+      "clean_text": "خطيبي! — خطيبك؟! — إي، وجاي يقابل السي سليمان في...",
+      "id": 413,
+      "speaker": "Janet"
+    },
+    {
+      "clean_text": "...موضوع خاص. هيّا معايا! — استنى، استنى، مش لو كان...",
+      "id": 414,
+      "speaker": "Janet"
+    },
+    {
+      "clean_text": "...mademoiselle تعلّمه بالتليفون خير؟ — يا سيدي اطلبيه...",
+      "id": 415,
+      "speaker": "Guest"
+    },
+    {
+      "clean_text": "...بالتليفون! Docteur، madame جنات حاجتها بيك، معاها...",
+      "id": 416,
+      "speaker": "Dalenda"
+    },
+    {
+      "clean_text": "...سي عمران. الله يبارك، أهاو خارج لكم. — Merci.",
+      "id": 417,
+      "speaker": "Dalenda"
+    },
+    {
+      "clean_text": "يعيشك! — أهلا بلالة جنات!",
+      "id": 418,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "وبيك يعيشك! — ما تقوليش كملت كتبت أوراق البلاص...",
+      "id": 419,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "...اللي نتنفس فيه؟ يا عمران... — لا، عمران جاي يحبّ...",
+      "id": 420,
+      "speaker": "Janet"
+    },
+    {
+      "clean_text": "...يحكي...",
+      "id": 421,
+      "speaker": "Janet"
+    },
+    {
+      "clean_text": "...معاك. — إن شاء الله خير، ياخي ما هوش الحوار...",
+      "id": 422,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "...في البلاص؟",
+      "id": 423,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "سي سليمان، أنا جيت نحكي معاك في خصوص المواضيع...",
+      "id": 424,
+      "speaker": "Guest"
+    },
+    {
+      "clean_text": "...هاذي.",
+      "id": 425,
+      "speaker": "Guest"
+    },
+    {
+      "clean_text": "تفضّل، على اسم الله.",
+      "id": 426,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "تفضّل سي عمران، لا باس؟ عندك ما تقولّي؟ — والله...",
+      "id": 427,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "...يا docteur، جيتك باش تعاونّي! إنت تعرف جنات قدّاش...",
+      "id": 428,
+      "speaker": "Guest"
+    },
+    {
+      "clean_text": "...تعبت في جرّتي وقت مشيت وخلّيتها، وتوّة ما نحبش نزيد...",
+      "id": 429,
+      "speaker": "Guest"
+    },
+    {
+      "clean_text": "...نجرحها، والحشمة متاعي خلّتها تفهمني بالغلط! — و...",
+      "id": 430,
+      "speaker": "Guest"
+    },
+    {
+      "clean_text": "...يا عباد ربي جيت حشّام؟ تعرف ما هوش هذاكا، إنت غبت...",
+      "id": 431,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "...ها السنين الكل، ومن بعد وقت اللي رجعت، رجعت...",
+      "id": 432,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "...تصول وتجول، bravo عليك! — يا أستاذ، افهمني!",
+      "id": 433,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "أنا في الأصل جيت باش نسوّي وضعيتي ونطلّع...",
+      "id": 434,
+      "speaker": "Guest"
+    },
+    {
+      "clean_text": "...أوراق تأميني، ياخي تعدّيت للبلاص وبعثرت...",
+      "id": 435,
+      "speaker": "Guest"
+    },
+    {
+      "clean_text": "...الأوراق الكل! سامحني، أنا جيت باش نطلب...",
+      "id": 436,
+      "speaker": "Guest"
+    },
+    {
+      "clean_text": "...السماح من جنات ونرجّعلها فلوسها، أما هي...",
+      "id": 437,
+      "speaker": "Guest"
+    },
+    {
+      "clean_text": "...تحبّ ترجّع الماضي. — وإنت ما كنتش مانعك شيء!",
+      "id": 438,
+      "speaker": "Guest"
+    },
+    {
+      "clean_text": "عزري كيفك، مقبّل على la retraite، آش عندك خاسر؟",
+      "id": 439,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "بالعكس يا...",
+      "id": 440,
+      "speaker": "Guest"
+    },
+    {
+      "clean_text": "...أستاذ! صحيح مانيش معرّس، أما نعيش مع مرا...",
+      "id": 441,
+      "speaker": "Guest"
+    },
+    {
+      "clean_text": "...فرنساوية، عندي منها زوز صغار! — نعم، نعم؟! وتحبّ...",
+      "id": 442,
+      "speaker": "Guest"
+    },
+    {
+      "clean_text": "...تولّي polygame زادة؟! — لا، قتلك نعيش معاها مش معـ...",
+      "id": 443,
+      "speaker": "Guest"
+    },
+    {
+      "clean_text": "...ـرّس، أما نحبّو بعضنا، هذاكا علاش ما نجمش ناخو...",
+      "id": 444,
+      "speaker": "Guest"
+    },
+    {
+      "clean_text": "...جنات! شفت الورطة اللي عايش فيها يا أستاذ؟",
+      "id": 445,
+      "speaker": "Guest"
+    },
+    {
+      "clean_text": "استنى، استنى سي عمران، صار إنت ماكش ناوي ترجع...",
+      "id": 446,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "...لجنات؟ — Exact! هذاكا علاش أنا جيتك يا أستاذ باش...",
+      "id": 447,
+      "speaker": "Guest"
+    },
+    {
+      "clean_text": "...تعاونّي في الحكاية هاذي. — نعاونك، bien sûr،...",
+      "id": 448,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "...نعاونك tout...",
+      "id": 449,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "...de suite! Allô دلندة، برّى امشي لدار الجماعة...",
+      "id": 450,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "...وناديلي خالتك جنات توّة...",
+      "id": 451,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "...توّة! — يعطيك الصحة، بارك الله فيك يا docteur!",
+      "id": 452,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "شنوة اللعب هذا؟ مرا عايشة في الخيال هكّا؟",
+      "id": 453,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "يلزمها تفيق، توّة تهبط للواقع...",
+      "id": 454,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "...متاعها. — مالا يا أستاذ، نعوّل عليك باش تفسّرلها...",
+      "id": 455,
+      "speaker": "Guest"
+    },
+    {
+      "clean_text": "...الوضعية متاعي! — يا راجل اقعد، اقعد، اقعد، نحبّك...",
+      "id": 456,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "...إنت تحكي معاها! إلى متى باش تقعد هارب من...",
+      "id": 457,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "...مسؤولياتك؟ توّة راجل بعقله كيفك إنت باش تقعد...",
+      "id": 458,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "...ديما هكّا تخاف؟ الصراحة، وبعد، ساعات راهو...",
+      "id": 459,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "...كلمة توجع خير من ألف في الهمّ...",
+      "id": 460,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "...موتة! — والله يا docteur، يصعب عليّا باش نواجهها!",
+      "id": 461,
+      "speaker": "Guest"
+    },
+    {
+      "clean_text": "إيه، بقي وقت باش تسوّي الوضعية معاها، وهكّاكا...",
+      "id": 462,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "...تتخلّص من الحشمة الـ maladive...",
+      "id": 463,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "...متاعك! خالتي، هاو جينالك، يا الله، هاو سي عمران...",
+      "id": 464,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "...عنده ما يقولّك راس...",
+      "id": 465,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "...راس! إي يا سي عمران، courage، راك راجل!",
+      "id": 466,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "آه، شكون كان يتصوّر يجي نهار نكري عند...",
+      "id": 467,
+      "speaker": "Faouzi"
+    },
+    {
+      "clean_text": "...السبوعي! تعرف يا باجي، الحكاية هاذي تساعدنا!",
+      "id": 468,
+      "speaker": "Faouzi"
+    },
+    {
+      "clean_text": "أما خير: جنات اللي مرّرتنا على الكراء ولا...",
+      "id": 469,
+      "speaker": "Faouzi"
+    },
+    {
+      "clean_text": "...خونا وصاحبنا وحبيبنا السبوعي؟ شنوة تقول...",
+      "id": 470,
+      "speaker": "Faouzi"
+    },
+    {
+      "clean_text": "...إنت؟ ينقّصلنا في الكراء؟ لا، أما ينجّم يصبر...",
+      "id": 471,
+      "speaker": "Faouzi"
+    },
+    {
+      "clean_text": "...علينا في الخلاص مثلا، ولا ينجّم يغمّ وما...",
+      "id": 472,
+      "speaker": "Faouzi"
+    },
+    {
+      "clean_text": "...يزيدناش، وكان لزم مريرة بعد قدّاه نقدموله في...",
+      "id": 473,
+      "speaker": "Faouzi"
+    },
+    {
+      "clean_text": "...شهير كراء. — ظنّك يا سي فوشيكة؟ يستنّى يقبض الأشهر...",
+      "id": 474,
+      "speaker": "Beji"
+    },
+    {
+      "clean_text": "...الأولانيين وتفكّرني كان ما يولّيش ملهوف على...",
+      "id": 475,
+      "speaker": "Beji"
+    },
+    {
+      "clean_text": "...الفرنك أكثر من خالتك جنات! ما عادش تسمّيني...",
+      "id": 476,
+      "speaker": "Beji"
+    },
+    {
+      "clean_text": "...الباجي!",
+      "id": 477,
+      "speaker": "Beji"
+    },
+    {
+      "clean_text": "بعدك هو، هاوك خلّيته معاها في الـ bureau باش يكلّمها.",
+      "id": 478,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "هو فمّاش يا ندرا آش يصير فيها ها...",
+      "id": 479,
+      "speaker": "Zina"
+    },
+    {
+      "clean_text": "...التوّ؟ أهاوكا قيّمت وهو جاي، مالا ما زراقتش؟",
+      "id": 480,
+      "speaker": "Zina"
+    },
+    {
+      "clean_text": "الشباب بالطبيعة! قعدة كاملة وهو يغزل فيّا!",
+      "id": 481,
+      "speaker": "Dalenda"
+    },
+    {
+      "clean_text": "قلّي عزة، مالا باش تولّي شريكة معانا في الـ centre؟",
+      "id": 482,
+      "speaker": "Zina"
+    },
+    {
+      "clean_text": "إي، وحياة راس نانا! تعرف زينوبة أول حاجة...",
+      "id": 483,
+      "speaker": "Azza"
+    },
+    {
+      "clean_text": "...لازمنا نعملوها، نجيبو عرّافة أخرى، مالا!",
+      "id": 484,
+      "speaker": "Azza"
+    },
+    {
+      "clean_text": "باش الـ centre متاعنا يقعد...",
+      "id": 485,
+      "speaker": "Azza"
+    },
+    {
+      "clean_text": "...ماشي! — صباح الخير! — صباح الورد والياسمين...",
+      "id": 486,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "...سيدي! اسمع إنت، هاو ننبّه عليك من توّة، راهو حتى...",
+      "id": 487,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "...شيء ما تغيّر، كي البارح كي اليوم:",
+      "id": 488,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "إنت تخدم عندي أنا، وأنا المعلّم! — آش ها...",
+      "id": 489,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "...الكلام سي سليمان سيدي خويا! — ونعرفك توّة...",
+      "id": 490,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "...عاد، باش تطلّع جرياتك وتبدا قدّرني قدّرك...",
+      "id": 491,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "...الله، وتبدا تتكركر في الـ bureau! إنت من...",
+      "id": 492,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "...النهار الأولاني اللي سمعت فيه بالأملاك قمت...",
+      "id": 493,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "...مأخر! مش أول مرة مأخر؟ ونعرف زادة، نعرف باش...",
+      "id": 494,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "...تمرّرني على الكراء، 100% راك خمّمت باش...",
+      "id": 495,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "...تزيدني! — بالعكس خويا سليمان! الساعة البارح...",
+      "id": 496,
+      "speaker": "Azza"
+    },
+    {
+      "clean_text": "...في الليل نحكيو على...",
+      "id": 497,
+      "speaker": "Azza"
+    },
+    {
+      "clean_text": "...مشاريعنا، ياخي السبوعي قال باش يريّحك من...",
+      "id": 498,
+      "speaker": "Azza"
+    },
+    {
+      "clean_text": "...الكراء حتى يكمّل الـ crédit...",
+      "id": 499,
+      "speaker": "Azza"
+    },
+    {
+      "clean_text": "...متاعك! — السبوعي قال هكّا؟! — إي، وقال زادة مش لازم...",
+      "id": 500,
+      "speaker": "Zina"
+    },
+    {
+      "clean_text": "...نبنيو في النصر مادام عندنا الـ appartement هذا...",
+      "id": 501,
+      "speaker": "Zina"
+    },
+    {
+      "clean_text": "...واسع! السبوعي، يا أحلى سلف في العالم!",
+      "id": 502,
+      "speaker": "Zina"
+    },
+    {
+      "clean_text": "نانا، شنوة...",
+      "id": 503,
+      "speaker": "Azza"
+    },
+    {
+      "clean_text": "...عملت؟ — ما عملت شيء. — كيفاش ما عملت شيء؟ ما...",
+      "id": 504,
+      "speaker": "Janet"
+    },
+    {
+      "clean_text": "...فهمتش، حكى معاك عمران؟ — الحمد لله على كل حال، أوف...",
+      "id": 505,
+      "speaker": "Janet"
+    },
+    {
+      "clean_text": "...وتكلّم! نقص عقلي، ما طلع عنده مرا...",
+      "id": 506,
+      "speaker": "Janet"
+    },
+    {
+      "clean_text": "...وأولاد، وما رجعش باش يخطبني!",
+      "id": 507,
+      "speaker": "Janet"
+    },
+    {
+      "clean_text": "آه بوه!",
+      "id": 508,
+      "speaker": "Azza"
+    },
+    {
+      "clean_text": "خسارة! شوف الحلّوف، يكبّ كبّوبه إن شاء الله!",
+      "id": 509,
+      "speaker": "Azza"
+    },
+    {
+      "clean_text": "ما تدعيش بيه، مش منه، فهمته بالغلط. — والله...",
+      "id": 510,
+      "speaker": "Janet"
+    },
+    {
+      "clean_text": "...شمّيتها من الأول حكاية غريبة شوية! — مش مشكل،...",
+      "id": 511,
+      "speaker": "Janet"
+    },
+    {
+      "clean_text": "...هذاكا مكتوبي وأنا راضية...",
+      "id": 512,
+      "speaker": "Janet"
+    },
+    {
+      "clean_text": "...بيه. — المفيد المكتوب اللي باهي، الفايدة ربي، إي...",
+      "id": 513,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "...قصدي ربي، الـ centre متاعنا! ويا نانا، فاش قاعدة؟...",
+      "id": 514,
+      "speaker": "Azza"
+    },
+    {
+      "clean_text": "...اقعدي ارتاحي على روحك، أنا نمشي، وما تنساش...",
+      "id": 515,
+      "speaker": "Azza"
+    },
+    {
+      "clean_text": "...اللي إنت أعطيتني الـ part متاعي في الـ centre، يلزمني...",
+      "id": 516,
+      "speaker": "Azza"
+    },
+    {
+      "clean_text": "...نكون في المستوى! — علاش بنيتي؟ جنات مازالت...",
+      "id": 517,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "...صحيحة! الـ tante، الـ centre متاعها وعرّين، توفّى؟!",
+      "id": 518,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "شنوة؟ أنا ولا...",
+      "id": 519,
+      "speaker": "Janet"
+    },
+    {
+      "clean_text": "...إنت؟ أنا كالعادة، درّت في...",
+      "id": 520,
+      "speaker": "Janet"
+    },
+    {
+      "clean_text": "...الحياة عزوز!",
+      "id": 521,
+      "speaker": "Janet"
+    },
+    {
+      "clean_text": "صافي يا عاد جنّونة، ما نزيدش نوصّيك،",
+      "id": 522,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "وفنجانك والـ business...",
+      "id": 523,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "...خدّام! مالا أختي جنات، petite sœur، ما عادش بعتي...",
+      "id": 524,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "...البلاص؟ — أنا نبيع بلاصي؟ إي با...",
+      "id": 525,
+      "speaker": "Janet"
+    },
+    {
+      "clean_text": "...ـش هبلت؟ فكّرتني، فكّرك في الشهادة! زينب، اسبقني...",
+      "id": 526,
+      "speaker": "Janet"
+    },
+    {
+      "clean_text": "...إنت وعزّة للـ centre، أنا يلزمني نمشي نعمل...",
+      "id": 527,
+      "speaker": "Janet"
+    },
+    {
+      "clean_text": "...دورة على الكرايّة، اليوم راس...",
+      "id": 528,
+      "speaker": "Janet"
+    },
+    {
+      "clean_text": "...الشهر! سي سليمان، خلّيتلي في الـ bureau عند دلندة ولا...؟",
+      "id": 529,
+      "speaker": "Janet"
+    },
+    {
+      "clean_text": "آه يا خالتي...",
+      "id": 530,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "آه، سامحني، نسيت اللي أنا وعدتك...",
+      "id": 531,
+      "speaker": "Janet"
+    },
+    {
+      "clean_text": "...بالطابق! أما مادامني قاعدة بحذاكم، كل حاجة...",
+      "id": 532,
+      "speaker": "Janet"
+    },
+    {
+      "clean_text": "...تقعد كيما هي، ولا باش تستحقّوا لا بلاص ولا...",
+      "id": 533,
+      "speaker": "Janet"
+    },
+    {
+      "clean_text": "...centre!",
+      "id": 534,
+      "speaker": "Janet"
+    },
+    {
+      "clean_text": "بخاطركم! — شفت عزيزي كيف قلّبت حق، ندمت عليه شيء؟",
+      "id": 535,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "ما فمّاش خير من الاستمرارية، petit...",
+      "id": 536,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "...frère! — عزيزتي...",
+      "id": 537,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "...رانا عائلة واحدة وزيد ما ناش قاسمين! عزيزتي، قومي...",
+      "id": 538,
+      "speaker": "Zina"
+    },
+    {
+      "clean_text": "...قومي!",
+      "id": 539,
+      "speaker": "Zina"
+    },
+    {
+      "clean_text": "قوّم! آه سي السبوعي، مالا كنت ناوي تكريلي...",
+      "id": 540,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "...الـ bureau...",
+      "id": 541,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "...بلاش؟ — سيدي خويا، شمتّ...",
+      "id": 542,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "...فيّا! ما تكون كان إنت فسّدت على خالتي جنات...",
+      "id": 543,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "...وحطّمتلي...",
+      "id": 544,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "...مستقبلي! — والله ما فسّدت شيء! اسمع نقولّك:",
+      "id": 545,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "المستقبل اللي يدوم، سي السبوعي، هو اللي تقلعه...",
+      "id": 546,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "...بذراعك! والطابق اللي كنت معوّل عليه، ما هو...",
+      "id": 547,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "...إلا لقمة...",
+      "id": 548,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "...باردة! — عندك الحق، سيدي خويا! نوعدك باش نشمّر...",
+      "id": 549,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "...على ذراعتي! — أيوه، هكّاكا نحبّك! — باش نفركس على راجل...",
+      "id": 550,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "...آخر لخالتي جنات، باش تعاود تكتبلي الطابق، والمرة...",
+      "id": 551,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "...هاذي ما نيش مسامحك في...",
+      "id": 552,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "...الكراء! — يا جماعة، راني ما عادش ننجّم، شوفولي...",
+      "id": 553,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "...الحل...",
+      "id": 554,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "...معاه! شوفولي...",
+      "id": 555,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "...حل!",
+      "id": 556,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "شوف، شوفلي...",
+      "id": 557,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "...حل، شوف شوفلي حل!",
+      "id": 558,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "شوف شوفلي...",
+      "id": 559,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "...حل، شوف شوفلي...",
+      "id": 560,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "...حل، شوف شوف شوف شوف شوف شوف، شوفلي حل، شوف...",
+      "id": 562,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "...شوف شوفلي حل، شوف شوف شوف شوف شوف شوف...",
+      "id": 563,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "...شوفلي حل، شوف شوف شوفلي حل!",
+      "id": 564,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "شوف، شوفلي...",
+      "id": 565,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "...حل!",
+      "id": 566,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "شوف، شوفلي...",
+      "id": 567,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "...حل!",
+      "id": 568,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "شوف، شوفلي...",
+      "id": 569,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "...حل، شوفلي...",
+      "id": 571,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "...حل، شوفلي حل!",
+      "id": 572,
+      "speaker": "Unknown"
+    }
+  ],
+  "scenes": [
+    {
+      "characters": [
+        "Dalenda",
+        "Janet",
+        "Guest",
+        "Slimen"
+      ],
+      "end_sec": 1824,
+      "location": "Slimen's clinic reception",
+      "start_sec": 1752,
+      "summary_en": "Janet arrives at Slimen's clinic with her former fiancé Si Omrane, surprising Dalenda who assumes he is a new patient until Janet introduces him as her fiancé (\"خطيبي\") wanting a private meeting with Slimen. After Dalenda phones Slimen inside, Slimen comes out to greet Janet, teasingly asking if she already signed over the papers for her building (\"البلاص\"), before inviting Si Omrane into his office to speak.",
+      "summary_fr": "Janet arrive au cabinet de Slimen avec son ancien fiancé Si Omrane, surprenant Dalenda qui le prend pour un patient jusqu'à ce que Janet le présente comme son fiancé souhaitant parler en privé à Slimen. Dalenda prévient Slimen par téléphone ; celui-ci accueille Janet en la taquinant au sujet des papiers de son immeuble (« البلاص »), puis invite Si Omrane dans son bureau.",
+      "tags": [
+        "Choufli Hal",
+        "شوفلي حل",
+        "Si Omrane",
+        "سي عمران",
+        "Janet",
+        "جنات",
+        "Dalenda",
+        "دلندة",
+        "clinic reception",
+        "fiancé",
+        "خطيبي",
+        "البلاص",
+        "choufli hal S2008E30"
+      ],
+      "title_en": "Janet Brings Her Fiancé Si Omrane to Slimen's Clinic",
+      "title_fr": "Janet amène son fiancé Si Omrane au cabinet de Slimen"
+    },
+    {
+      "characters": [
+        "Slimen",
+        "Guest",
+        "Janet"
+      ],
+      "end_sec": 1981,
+      "location": "Slimen's clinic office",
+      "start_sec": 1843,
+      "summary_en": "Inside Slimen's office, Si Omrane confesses that he never intended to marry Janet—he only returned to Tunisia to sort out his retirement/insurance papers, stumbled upon her at her place, and wants to apologize and pay her back because he lives in France with a French partner and two children. Slimen scolds him for hiding behind his \"maladive shyness\" and immediately phones Dalenda to summon Aunt Janet from the family house so Si Omrane can face her directly (\"راس راس\") and tell her the truth.",
+      "summary_fr": "Dans le bureau de Slimen, Si Omrane avoue qu'il n'est pas revenu pour épouser Janet, mais seulement pour régler ses papiers de retraite ; il veut s'excuser et lui rendre son argent car il vit en France avec une compagne française et deux enfants. Slimen le réprimande pour sa timidité maladive et appelle Dalenda pour faire venir tante Janet afin qu'Omrane lui dise la vérité en face.",
+      "tags": [
+        "Slimen office",
+        "Si Omrane confession",
+        "سي عمران",
+        "la retraite",
+        "French partner",
+        "حشمة maladive",
+        "راس راس",
+        "Dalenda phone call",
+        "جنات",
+        "سليمان",
+        "choufli hal",
+        "S2008E30"
+      ],
+      "title_en": "Si Omrane Confesses His Secret to Slimen in the Office",
+      "title_fr": "Si Omrane avoue son secret à Slimen dans son bureau"
+    },
+    {
+      "characters": [
+        "Faouzi",
+        "Beji"
+      ],
+      "end_sec": 2021,
+      "location": "Building courtyard",
+      "start_sec": 1988,
+      "summary_en": "Faouzi (Fouchika) and Beji discuss the prospect of renting from Sboui instead of Aunt Janet. While Faouzi optimistically expects their friend Sboui to be flexible on rent payments and never raise the rent, Beji cynically bets that once Sboui pockets the first few months of rent, he will become even greedier for every franc than Janet ever was.",
+      "summary_fr": "Faouzi (Fouchika) et Beji discutent de la perspective de devenir locataires de Sboui plutôt que de tante Janet. Tandis que Faouzi espère que leur ami Sboui sera indulgent sur les paiements et n'augmentera pas le loyer, Beji prédit avec cynisme qu'une fois les premiers mois encaissés, Sboui deviendra encore plus âpre au gain que Janet.",
+      "tags": [
+        "Beji",
+        "الباجي",
+        "Faouzi",
+        "فوزي",
+        "فوشيكة",
+        "Fouchika",
+        "Sboui landlord",
+        "السبوعي",
+        "rent",
+        "الكراء",
+        "loyer",
+        "courtyard"
+      ],
+      "title_en": "Beji and Faouzi Debate Having Sboui as Their New Landlord",
+      "title_fr": "Beji et Faouzi débattent de Sboui comme nouveau propriétaire"
+    },
+    {
+      "characters": [
+        "Slimen",
+        "Zina",
+        "Dalenda",
+        "Azza",
+        "Sboui"
+      ],
+      "end_sec": 2117,
+      "location": "Slimen's clinic reception",
+      "start_sec": 2023,
+      "summary_en": "Slimen mentions he left Si Omrane and Janet alone in his office while Dalenda brags that Omrane couldn't stop staring at her, and Zina and Azza joke about hiring another fortune teller to keep their beauty centre thriving. When Sboui walks in late, Slimen warns him he is still the boss and accuses Sboui of slacking off and plotting to hike the rent after hearing about the properties, only for Azza and Zina to reveal Sboui actually offered to waive Slimen's rent until his bank loan is paid off so they don't need to build in Ennasr.",
+      "summary_fr": "Slimen explique qu'il a laissé Si Omrane et Janet seuls dans son bureau pendant que Dalenda se vante qu'Omrane n'arrêtait pas de la dévisager, et que Zina et Azza plaisantent sur l'idée d'embaucher une autre voyante pour leur centre. Lorsque Sboui arrive en retard, Slimen lui rappelle qu'il reste le patron et l'accuse de vouloir augmenter le loyer, mais Azza et Zina révèlent que Sboui a proposé d'exonérer Slimen de loyer jusqu'à la fin de son crédit afin qu'ils n'aient plus à construire à Ennasr.",
+      "tags": [
+        "Slimen clinic",
+        "Sboui late",
+        "السبوعي",
+        "Zina",
+        "زينوبة",
+        "Azza",
+        "عزة",
+        "beauty centre",
+        "السنتر",
+        "Ennasr loan",
+        "النصر والكريدي",
+        "الكراء",
+        "Dalenda"
+      ],
+      "title_en": "Slimen Warns Sboui About Boss-Employee Boundaries and Rent",
+      "title_fr": "Slimen recadre Sboui sur son retard et le loyer du cabinet"
+    },
+    {
+      "characters": [
+        "Azza",
+        "Janet",
+        "Fadhila",
+        "Zina",
+        "Slimen",
+        "Sboui"
+      ],
+      "end_sec": 2341,
+      "location": "Slimen's clinic reception and family area",
+      "start_sec": 2130,
+      "summary_en": "Janet emerges devastated that Si Omrane has a French partner and children and never returned to propose, leading Azza to curse him while Fadhila encourages Janet to stay strong and resume her coffee-cup fortune telling (\"فنجانك والـ business\"). Refusing to sell her building (\"البلاص\"), Janet revokes her promise to sign over the floor (\"الطابق\") to Sboui and asks Slimen for the month's rent; Slimen lectures Sboui about earning his own future instead of relying on an easy handout (\"لقمة باردة\"), and Sboui agrees—only to immediately vow to find Janet another husband so he still gets the floor and refuses to spare Slimen from rent, making Slimen yell for help (\"شوفولي الحل معاه!\").",
+      "summary_fr": "Janet sort bouleversée après avoir appris que Si Omrane a une compagne française et des enfants, ce qui pousse Azza à le maudire tandis que Fadhila encourage Janet à reprendre son activité de voyance au café. Refusant finalement de vendre son immeuble (« البلاص »), Janet annule sa promesse de céder l'étage (« الطابق ») à Sboui et réclame le loyer à Slimen ; Slimen fait la morale à Sboui sur le mérite par le travail plutôt qu'une « bouchée facile », mais Sboui jure aussitôt de trouver un autre mari à Janet pour récupérer l'étage et refuse d'exonérer Slimen du loyer, poussant Slimen à crier « شوفولي الحل معاه ! ».",
+      "tags": [
+        "Janet heartbroken",
+        "خالتي جنات",
+        "Fadhila",
+        "فضيلة",
+        "fortune telling",
+        "فنجانك والـ business",
+        "الطابق",
+        "البلاص",
+        "لقمة باردة",
+        "Sboui vs Slimen",
+        "شوفولي الحل معاه",
+        "season finale",
+        "choufli hal S2008E30"
+      ],
+      "title_en": "Janet Cancels Sboui's Floor Gift and Sboui Vows to Find Her Another Husband",
+      "title_fr": "Janet annule le don de l'étage à Sboui qui jure de lui trouver un autre mari"
+    },
+    {
+      "characters": [
+        "Unknown"
+      ],
+      "end_sec": 2425,
+      "location": "Closing credits",
+      "start_sec": 2359,
+      "summary_en": "The episode closes with the iconic Choufli Hal theme song (\"شوفلي حل\") playing over the end credits.",
+      "summary_fr": "L'épisode se termine sur la célèbre chanson du générique de fin de Choufli Hal (« شوفلي حل »).",
+      "tags": [
+        "Choufli Hal theme song",
+        "شوفلي حل",
+        "closing credits",
+        "جينييريك النهاية",
+        "choufli hal outro",
+        "choufli hal song",
+        "choufli hal S2008E30",
+        "Tunisian sitcom"
+      ],
+      "title_en": "Closing Theme Song (\"Choufli Hal\")",
+      "title_fr": "Générique de fin (« Choufli Hal »)"
+    }
+  ]
+}

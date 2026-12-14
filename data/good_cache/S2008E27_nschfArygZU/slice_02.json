@@ -1,0 +1,759 @@
+{
+  "lines": [
+    {
+      "clean_text": "البورصة! لا، ماعادش يا حسرة، الآن فهو رئيس مدير",
+      "id": 410,
+      "speaker": "Guest"
+    },
+    {
+      "clean_text": "عام شركة البورصة، وفي الشركة تعرفت على",
+      "id": 411,
+      "speaker": "Guest"
+    },
+    {
+      "clean_text": "مونيكا. مبروك، مبروك! تعرف فاكر...",
+      "id": 412,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "أنا جاي مع مشروع جدي، مش...",
+      "id": 413,
+      "speaker": "Guest"
+    },
+    {
+      "clean_text": "bien...",
+      "id": 415,
+      "speaker": "Guest"
+    },
+    {
+      "clean_text": "آه، أنا فهمت، فهمت من",
+      "id": 416,
+      "speaker": "Guest"
+    },
+    {
+      "clean_text": "خلالي... مرحباً، مرحباً بك في",
+      "id": 417,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "منزلنا! Gracias! البنات، أنتما محظوظتان...",
+      "id": 418,
+      "speaker": "Guest"
+    },
+    {
+      "clean_text": "mucho، أنا أتمنى أن يكون أبي أستاذ في علم",
+      "id": 419,
+      "speaker": "Guest"
+    },
+    {
+      "clean_text": "النفس. تعرفوا قيمتي ولا بلاش؟ تعرف يا...",
+      "id": 420,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "أب متفتح وعلاقتي ببناتي هي علاقة صداقة",
+      "id": 421,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "وثقة. صحيح صحيح، إن أبي phénoménal! بابا نحن",
+      "id": 422,
+      "speaker": "Amani"
+    },
+    {
+      "clean_text": "نحب الذهاب إلى",
+      "id": 423,
+      "speaker": "Amani"
+    },
+    {
+      "clean_text": "البحر. طاطا، أتريدين الذهاب",
+      "id": 424,
+      "speaker": "Amani"
+    },
+    {
+      "clean_text": "معنا؟",
+      "id": 425,
+      "speaker": "Fatma"
+    },
+    {
+      "clean_text": "Gracias! غداً، mañana، نذهب الكل مع بعض.",
+      "id": 426,
+      "speaker": "Guest"
+    },
+    {
+      "clean_text": "Yes! بابا، نجموا نمشيو وحدنا كان ما ثماش مانع؟",
+      "id": 427,
+      "speaker": "Fatma"
+    },
+    {
+      "clean_text": "مش وحدنا وحدنا، معنا les petits génies... آه bon، لا لا؟",
+      "id": 428,
+      "speaker": "Fatma"
+    },
+    {
+      "clean_text": "والله ما في بالي بشي، ما في باليش بـ...",
+      "id": 429,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "الحكاية، تو نسمع... bon اسمع، كما قالت مونيكا:",
+      "id": 430,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "mañana غدوة نمشيو الناس الكل مع بعضنا، عيش بابا يا",
+      "id": 431,
+      "speaker": "Amani"
+    },
+    {
+      "clean_text": "أحسن psy في",
+      "id": 432,
+      "speaker": "Amani"
+    },
+    {
+      "clean_text": "العالم. ¡Qué monos! ما",
+      "id": 433,
+      "speaker": "Guest"
+    },
+    {
+      "clean_text": "أظرفها، هي ظريفة",
+      "id": 434,
+      "speaker": "Amani"
+    },
+    {
+      "clean_text": "وأسكت! مهفة زادة.",
+      "id": 435,
+      "speaker": "Fatma"
+    },
+    {
+      "clean_text": "أنت... أنت أب متفتح وأنا أحب",
+      "id": 436,
+      "speaker": "Guest"
+    },
+    {
+      "clean_text": "ذلك. مالا على الفازة!",
+      "id": 437,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "بالبحر! آه ردوا بالكم على رواحكم. Merci",
+      "id": 438,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "بابوني، وحدك يا أحلى psy! اسمع، أنتِ المفاهمة",
+      "id": 439,
+      "speaker": "Amani"
+    },
+    {
+      "clean_text": "معاك من بعد! نعم بابا، آش قلتلي ما سمعتكش؟ لا شي،",
+      "id": 440,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "قلتلكم صحة العومة مسبقاً. Merci بابا،",
+      "id": 441,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "merci طاطا! اسمع، أنتِ عينك عليهم، ما نتهنى كان",
+      "id": 442,
+      "speaker": "Fatma"
+    },
+    {
+      "clean_text": "بيك. تتهنى، tonton! ما نتهنى كان تروحوا والله!",
+      "id": 443,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "بس، يا plaisante، يا plaisant!",
+      "id": 444,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "أولاً...",
+      "id": 445,
+      "speaker": "Zina"
+    },
+    {
+      "clean_text": "آه، آش قولك فيه؟ شنوة، آش قولك في الـ projet؟ هايل!",
+      "id": 446,
+      "speaker": "Zina"
+    },
+    {
+      "clean_text": "يعطيك الصحة زينوبة، bravo! Merci. هكا...",
+      "id": 447,
+      "speaker": "Guest"
+    },
+    {
+      "clean_text": "وشريكتها ما تقولهاش bravo سي فاكر؟ تو هذا",
+      "id": 448,
+      "speaker": "Janet"
+    },
+    {
+      "clean_text": "حديث؟ Bravo عليك يا جنات! يعيشك، يعيشك، وأنتوما",
+      "id": 449,
+      "speaker": "Janet"
+    },
+    {
+      "clean_text": "زادة bravo عليكم، أما الـ équipe متاعكم ظاهر فيها",
+      "id": 450,
+      "speaker": "Janet"
+    },
+    {
+      "clean_text": "efficace و...",
+      "id": 451,
+      "speaker": "Janet"
+    },
+    {
+      "clean_text": "برشا! هو هذا الكل مدام زينب عرفنا تبارك",
+      "id": 452,
+      "speaker": "Azza"
+    },
+    {
+      "clean_text": "الله عليها ما تدخر حتى جهد في حسن تسيير",
+      "id": 453,
+      "speaker": "Azza"
+    },
+    {
+      "clean_text": "الأمور، وإحنا كل يوم قاعدين نتعلموا",
+      "id": 454,
+      "speaker": "Azza"
+    },
+    {
+      "clean_text": "منها. حتى نحنا كل يوم قاعدين نتعلموا منك كل",
+      "id": 455,
+      "speaker": "Zina"
+    },
+    {
+      "clean_text": "أنواع الشكر والامتنان.",
+      "id": 456,
+      "speaker": "Zina"
+    },
+    {
+      "clean_text": "سي فاكر، تحب نعملك قهوة عربي؟ وأنا من ذيك",
+      "id": 457,
+      "speaker": "Azza"
+    },
+    {
+      "clean_text": "الملايح نجم نقول لا؟ يعيشك. شوف عزة،",
+      "id": 458,
+      "speaker": "Guest"
+    },
+    {
+      "clean_text": "لحقها علينا للـ bureau، أمشي. وفاكر بـ...",
+      "id": 459,
+      "speaker": "Zina"
+    },
+    {
+      "clean_text": "سامحوني...",
+      "id": 460,
+      "speaker": "Guest"
+    },
+    {
+      "clean_text": "سامحني، هاذي الخدمة",
+      "id": 461,
+      "speaker": "Guest"
+    },
+    {
+      "clean_text": "طالبتني. Allô؟ وين؟",
+      "id": 462,
+      "speaker": "Guest"
+    },
+    {
+      "clean_text": "Gracias، gracias مونيكا، gracias! إذن بعد",
+      "id": 463,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "الغداء سوف أريك... أريكم آثار قرطاج ثم متحف",
+      "id": 464,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "باردو والأسواق، ثم نسهر في سيدي بوسعيد،",
+      "id": 465,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "وبطبيعة الحال البحر، لا ننسى البحر، سوف",
+      "id": 466,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "نذهب إلى زمبرة، زمبرة، ونعوم، نعوم، نعوم.",
+      "id": 467,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "تفضلي.",
+      "id": 468,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "تفضلي.",
+      "id": 469,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "Gracias docteur سليمان، هذا البرنامج مغري",
+      "id": 470,
+      "speaker": "Guest"
+    },
+    {
+      "clean_text": "كثيراً، لكن هل لدينا متسع من الوقت؟ طبعاً يا",
+      "id": 471,
+      "speaker": "Guest"
+    },
+    {
+      "clean_text": "مونيكا، طبعاً. وأنتم لماذا لا تكملوا عطلتكم",
+      "id": 472,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "بحذانا هنا؟ لماذا هذا النزل؟ تبارك الله عندنا",
+      "id": 473,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "اتساع! هاو مونيكا، أهلاً! آه لا، على الآخر!",
+      "id": 474,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "اصبر، شنوة جايبك؟ كيفاش حليت الباب والجماعة وينهم؟",
+      "id": 475,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "جايبني ماني جبت القضية، وحليت الباب بمفتاح",
+      "id": 476,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "أمي، وأمي تعدت للكوشة تجيب الخبز وتجي، لا",
+      "id": 477,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "زعمة ها المرة... برا حط القفة في الكوجينة، شـ...",
+      "id": 478,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "استنى يا خويا، آش نرد النفس! آش كان أنا ما",
+      "id": 479,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "طلعت كان بالسيف! آه...",
+      "id": 480,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "للفوق، رصاتلي هكاكة بالقفة بالسيف لقيت",
+      "id": 481,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "الفرش!",
+      "id": 482,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "السلام عليكم! على السلامة سي فاكر!",
+      "id": 483,
+      "speaker": "Guest"
+    },
+    {
+      "clean_text": "ما طولش هكا... أهو عزيزتي، يجب أن نذهب إلى",
+      "id": 484,
+      "speaker": "Guest"
+    },
+    {
+      "clean_text": "النزل حالاً لجلب أمتعتنا. أحسن ما عملت يا",
+      "id": 485,
+      "speaker": "Guest"
+    },
+    {
+      "clean_text": "سي فاكر، تو هكا عندك دار بنت خالتك وساكن في",
+      "id": 486,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "الـ hôtel؟ لا بارك الله فيك يا سليمان، إحنا",
+      "id": 487,
+      "speaker": "Guest"
+    },
+    {
+      "clean_text": "لازم نروحوا توة لـ Montréal، طلبوني من الخدمة،",
+      "id": 488,
+      "speaker": "Guest"
+    },
+    {
+      "clean_text": "قالوا لي راهم أسوام الـ pétrole طايحين، وإحنا",
+      "id": 489,
+      "speaker": "Guest"
+    },
+    {
+      "clean_text": "عاملين برشا كساد.",
+      "id": 490,
+      "speaker": "Guest"
+    },
+    {
+      "clean_text": "شنوة، مروح؟! يا لطيف يا لطيف، ريت ما هيّت فاكر،",
+      "id": 491,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "عمره ما يسخن بلاصته! Dios mío، نحن متأسفون،",
+      "id": 492,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "تعرفون فاكر",
+      "id": 493,
+      "speaker": "Guest"
+    },
+    {
+      "clean_text": "والعمل. خسارة يا مونيكا، خسارة! حبيت نحكي لك",
+      "id": 494,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "شوية على علم النفس وأسراره.",
+      "id": 495,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "زينوبة، سامحيني، تشوفي خدمتك دقيقة؟",
+      "id": 496,
+      "speaker": "Guest"
+    },
+    {
+      "clean_text": "بحسابها. Bye! سلملي على أمي فضيلة وقلها",
+      "id": 497,
+      "speaker": "Guest"
+    },
+    {
+      "clean_text": "قالك فاكر أنساك...",
+      "id": 498,
+      "speaker": "Guest"
+    },
+    {
+      "clean_text": "الكسكسي فيّا!",
+      "id": 499,
+      "speaker": "Guest"
+    },
+    {
+      "clean_text": "نحن في تقاليدنا أربع",
+      "id": 500,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "قبلات من...",
+      "id": 501,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "وقتش... مونيكا، إلى اللقاء، إلى",
+      "id": 502,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "اللقاء!",
+      "id": 503,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "يا ريت يذوق...",
+      "id": 504,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "فضيلة في الكوجينة؟",
+      "id": 505,
+      "speaker": "Zina"
+    },
+    {
+      "clean_text": "أخوك!",
+      "id": 506,
+      "speaker": "Zina"
+    },
+    {
+      "clean_text": "روحنا محموس...",
+      "id": 508,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "عليها، تحملوا، الله غالب!",
+      "id": 509,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "غالب!",
+      "id": 510,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "بنادم الواحد ما تعرفش",
+      "id": 511,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "تقربه...",
+      "id": 512,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "ضرب...",
+      "id": 513,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "ولد خالتك وراسك يا زينب!",
+      "id": 514,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "شوف...",
+      "id": 516,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "حل!",
+      "id": 518,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "شوف، شوف لي",
+      "id": 519,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "حل! شوف، شوف يا...",
+      "id": 520,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "حل!",
+      "id": 521,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "شوف، شوف لي",
+      "id": 522,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "حل!",
+      "id": 523,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "شوف، شوف لي",
+      "id": 524,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "حل! شوف شوف شوف شوف شوف شوف، شوف لي حل! شوف",
+      "id": 526,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "شوف، شوف لي حل! شوف شوف شوف شوف شوف شوف",
+      "id": 527,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "شوف لي حل! شوف شوف، شوف لي حل! شوف شوف لي",
+      "id": 528,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "حل!",
+      "id": 529,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "شوف، شوف...",
+      "id": 531,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "حل!",
+      "id": 532,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "شوف، شوف...",
+      "id": 533,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "حل! شوف...",
+      "id": 535,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "حل! شوف لي حل!",
+      "id": 536,
+      "speaker": "Unknown"
+    }
+  ],
+  "scenes": [
+    {
+      "characters": [
+        "Slimen",
+        "Guest",
+        "Amani",
+        "Fatma"
+      ],
+      "end_sec": 1838,
+      "location": "Slimen's House",
+      "start_sec": 1673,
+      "summary_en": "Faker explains how he met Monica through a stock exchange company before Slimen welcomes Monica into his home. Speaking in Modern Standard Arabic mixed with French and Spanish, Slimen boasts about his close, open-minded relationship with his daughters Amani and Fatma, who call him \"phénoménal\" and the best \"psy\" in the world. The girls invite Monica to go to the beach tomorrow (\"mañana\"), and Slimen agrees to go together as a family while asking Monica to keep an eye on them.",
+      "summary_fr": "Faker explique comment il a rencontré Monica dans une société en bourse avant que Slimen n'accueille Monica chez lui. En arabe littéraire mêlé de français et d'espagnol, Slimen se vante de sa relation complice avec ses filles Amani et Fatma, qui le qualifient de « phénoménal » et de meilleur « psy » au monde. Les filles invitent Monica à la plage le lendemain, et Slimen accepte une sortie familiale en demandant à Monica de veiller sur elles.",
+      "tags": [
+        "Slimen",
+        "Amani",
+        "Fatma",
+        "Monica",
+        "Faker",
+        "beach trip",
+        "psychotherapist",
+        "mañana",
+        "Choufli Hal",
+        "شوفلي حل",
+        "سليمان",
+        "البحر",
+        "علم النفس",
+        "choufli hal",
+        "slimen bhar"
+      ],
+      "title_en": "Monica Visits Slimen's House and Plans a Beach Trip with the Girls",
+      "title_fr": "Monica rend visite à Slimen et planifie une sortie à la plage"
+    },
+    {
+      "characters": [
+        "Zina",
+        "Janet",
+        "Azza",
+        "Guest"
+      ],
+      "end_sec": 1906,
+      "location": "Zina and Janet's Office",
+      "start_sec": 1844,
+      "summary_en": "At their office, Zina asks her cousin Faker for his opinion on their new business project, and he praises her enthusiastically before Janet protests that he forgot to compliment her as co-partner. Azza flatters Zina as an exemplary boss who spares no effort managing the team, prompting Zina to respond with witty sarcasm. Azza offers Faker an Arabic coffee before Zina sends her to the office and Faker steps away to answer a work phone call.",
+      "summary_fr": "Au bureau, Zina demande à son cousin Faker son avis sur leur nouveau projet, et il la félicite chaleureusement avant que Janet ne lui reproche d'avoir oublié son associée. Azza couvre Zina d'éloges sur sa gestion exemplaire de l'équipe, ce à quoi Zina répond avec une politesse ironique. Azza propose un café arabe à Faker, puis Zina l'envoie au bureau tandis que Faker reçoit un appel professionnel.",
+      "tags": [
+        "Zina",
+        "Janet",
+        "Azza",
+        "Faker",
+        "business project",
+        "office",
+        "Arabic coffee",
+        "flattery",
+        "زينب",
+        "جنات",
+        "عزة",
+        "فاكر",
+        "قهوة عربي",
+        "zina janet",
+        "azza coffee"
+      ],
+      "title_en": "Faker Reviews Zina and Janet's Business Project",
+      "title_fr": "Faker examine le projet de Zina et Janet"
+    },
+    {
+      "characters": [
+        "Slimen",
+        "Sboui",
+        "Zina",
+        "Guest"
+      ],
+      "end_sec": 2086,
+      "location": "Slimen's House",
+      "start_sec": 1910,
+      "summary_en": "Slimen outlines an ambitious sightseeing itinerary for Monica covering Carthage, the Bardo Museum, the souks, Sidi Bou Said, and swimming at Zembra, and insists she stay at their house instead of a hotel. Sboui interrupts the conversation, arriving out of breath carrying groceries and the basket (\"qoffa\") after unlocking the door with Fadhila's key. Faker and Zina then arrive and announce they must return to Montreal immediately due to falling oil prices and business losses, leading to hasty farewells with four traditional Tunisian cheek kisses.",
+      "summary_fr": "Slimen détaille à Monica un programme touristique incluant Carthage, le musée du Bardo, les souks, Sidi Bou Saïd et Zembra, en lui proposant de loger chez eux plutôt qu'à l'hôtel. Sboui interrompt l'échange, essoufflé avec ses courses et son couffin après avoir ouvert la porte avec la clé de Fadhila. Faker et Zina arrivent alors et annoncent leur départ immédiat pour Montréal en raison de la baisse des prix du pétrole, provoquant des adieux précipités ponctués des quatre bises tunisiennes traditionnelles.",
+      "tags": [
+        "Slimen",
+        "Sboui",
+        "Zina",
+        "Monica",
+        "Faker",
+        "Carthage",
+        "Bardo",
+        "Sidi Bou Said",
+        "Zembra",
+        "Montreal",
+        "groceries",
+        "oil prices",
+        "سليمان",
+        "السبوعي",
+        "قرطاج",
+        "مونريال",
+        "قفة",
+        "sboui qoffa"
+      ],
+      "title_en": "Slimen Plans a Tour of Tunisia Before Faker and Monica Leave for Montreal",
+      "title_fr": "Slimen propose un circuit touristique avant le départ de Faker et Monica"
+    },
+    {
+      "characters": [
+        "Slimen",
+        "Zina",
+        "Sboui"
+      ],
+      "end_sec": 2129,
+      "location": "Slimen's House",
+      "start_sec": 2088,
+      "summary_en": "After Faker and Monica leave, Sboui, Zina, and Slimen talk at home about Fadhila in the kitchen and the commotion of the visit. Slimen expresses his frustration over Faker's unpredictable character, telling Zina that one can never figure out her cousin.",
+      "summary_fr": "Après le départ de Faker et Monica, Sboui, Zina et Slimen discutent à la maison de Fadhila dans la cuisine et de l'agitation de la visite. Slimen confie à Zina son exaspération face au caractère imprévisible de son cousin Faker.",
+      "tags": [
+        "Slimen",
+        "Zina",
+        "Sboui",
+        "Fadhila",
+        "kitchen",
+        "cousin",
+        "aftermath",
+        "سليمان",
+        "زينب",
+        "السبوعي",
+        "فضيلة",
+        "الكوجينة",
+        "ولد خالتك",
+        "slimen zina"
+      ],
+      "title_en": "Slimen and Zina React After Faker's Sudden Departure",
+      "title_fr": "Slimen et Zina réagissent après le départ brusque de Faker"
+    },
+    {
+      "characters": [
+        "Unknown"
+      ],
+      "end_sec": 2212,
+      "location": "Closing Credits",
+      "start_sec": 2146,
+      "summary_en": "The closing credits of the episode roll accompanied by the iconic \"Choufli Hal\" theme song chorus.",
+      "summary_fr": "Le générique de fin de l'épisode défile au son du refrain emblématique « Choufli Hal ».",
+      "tags": [
+        "Choufli Hal",
+        "outro",
+        "theme song",
+        "closing credits",
+        "chorus",
+        "شوفلي حل",
+        "جنييريك",
+        "أغنية النهاية",
+        "choufli hal",
+        "generique"
+      ],
+      "title_en": "Choufli Hal Closing Theme Song",
+      "title_fr": "Générique de fin de Choufli Hal"
+    }
+  ]
+}

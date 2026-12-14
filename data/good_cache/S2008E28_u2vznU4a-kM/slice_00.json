@@ -1,0 +1,1241 @@
+{
+  "lines": [
+    {
+      "clean_text": "شوف، شوف، شوف، شوف لي حل، شوف لي حل، شوف، شوف",
+      "id": 1,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "شوف، شوف لي حل، شوف لي حل، شوف، شوف، شوف، شوف",
+      "id": 2,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "لي حل، شوف لي حل، شوف، شوف، شوف، شوف لي حل",
+      "id": 3,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "شوف لي حل، شوف لي حل، شوف، شوف لي حل، شوف لي حل",
+      "id": 5,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "شوف لي حل، شوف لي حل",
+      "id": 6,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "شوف لي حل",
+      "id": 7,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "شوف، شوف، شوف، شوف لي حل، شوف لي حل، شوف، شوف، شوف",
+      "id": 9,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "شوف لي حل، شوف لي حل، شوف، شوف، شوف، شوف لي حل، شوف لي حل",
+      "id": 10,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "شوف، شوف، شوف، شوف لي حل",
+      "id": 11,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "شوف، شوف، شوف لي، شوف لي",
+      "id": 13,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "حل، شوف، شوف، شوف لي، شوف",
+      "id": 14,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "حل، شوف، شوف، شوف، شوف",
+      "id": 15,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "حل، شوف، شوف، شوف، شوف لي",
+      "id": 16,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "حل، شوف، شوف",
+      "id": 18,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "شوف، شوف، شوف، شوف لي، شوف، شوف، شوف لي، شوف لي",
+      "id": 19,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "حل، شوف، شوف، شوف لي، شوف، شوف، شوف لي، شوف، شوف",
+      "id": 20,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "شوف لي، شوف لي",
+      "id": 21,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "حل، شوف، شوف، شوف لي، شوف، شوف، شوف لي، شوف، شوف",
+      "id": 22,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "شوف لي، شوف لي",
+      "id": 23,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "حل، شوف، شوف، شوف لي، شوف، شوف، شوف لي، شوف، شوف",
+      "id": 24,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "شوف لي، شوف لي حل",
+      "id": 25,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "الحمد لله، صحّة أختي جنات، يعيّشك، يعطيك...",
+      "id": 26,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "...الصحة! تعرف، كان نبات هوني ياخي كيف اللي تتحلّ...",
+      "id": 27,
+      "speaker": "Janet"
+    },
+    {
+      "clean_text": "...الشهية! ياخي هو النصر يجوّع ولّا شنو؟",
+      "id": 28,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "هو يظهر لي هو البلاش هو اللي يحلّ...",
+      "id": 29,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "...الشهية! صباح الخير، صباح الخير، صباح الخير!",
+      "id": 30,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "إيه، ما أحلاها اللمة!",
+      "id": 31,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "إيه سي سليمان، كان إنت عجبتك اللمة، علاش ما...",
+      "id": 32,
+      "speaker": "Janet"
+    },
+    {
+      "clean_text": "...تكمّلش تستدعى الباجي وفوشيكا الـ weekend...",
+      "id": 33,
+      "speaker": "Janet"
+    },
+    {
+      "clean_text": "...الجاي بحذانا! — والله فكرة، نخمّم فيها. آ بابا!",
+      "id": 34,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "رقدت مليح؟ — خارق للعادة! وإنتوما كيفاش فايقين...",
+      "id": 35,
+      "speaker": "Amani"
+    },
+    {
+      "clean_text": "...بكري؟ — ما هو القراية قرّبت، قلت نبدا نسنّس روحنا على...",
+      "id": 36,
+      "speaker": "Amani"
+    },
+    {
+      "clean_text": "...القومان بكري.",
+      "id": 37,
+      "speaker": "Amani"
+    },
+    {
+      "clean_text": "آ أمي، ياخي بكري...",
+      "id": 38,
+      "speaker": "Fatma"
+    },
+    {
+      "clean_text": "ما قعدتش تاكل إنت؟ كول، كول!",
+      "id": 39,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "بسم الله عليك، مش باش تشرق قبل ما تبدا...",
+      "id": 40,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "...الماكلة هاذي! لازمها قعدة! تو نمشي نشوف أنا...",
+      "id": 41,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "...شكون! شوف الدار.",
+      "id": 42,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "آ سي الشباب، تو قمت؟ ياخي ما في بالكش...",
+      "id": 43,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "...الكاتبة في congé وإنت لازمك تعوّضها، كان...",
+      "id": 44,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "...صحّت الكلمة! صباح الخير، صباح...",
+      "id": 45,
+      "speaker": "Beya"
+    },
+    {
+      "clean_text": "...الخير! ça va؟ الحمد...",
+      "id": 46,
+      "speaker": "Beya"
+    },
+    {
+      "clean_text": "...لله! Bonjour عليكم الكل!",
+      "id": 47,
+      "speaker": "Beya"
+    },
+    {
+      "clean_text": "صباح الخير، شحوالكم؟ الحمد لله، كيفاش صابحين بكري؟",
+      "id": 48,
+      "speaker": "Beya"
+    },
+    {
+      "clean_text": "قلت نتعدى نهزّ معايا البنات نهير في الـ hôtel،",
+      "id": 49,
+      "speaker": "Beya"
+    },
+    {
+      "clean_text": "نعوموا في الـ piscine ونفطروا.",
+      "id": 50,
+      "speaker": "Beya"
+    },
+    {
+      "clean_text": "أيوا، وأنا قلت كالسبّة على خاطر القومان...",
+      "id": 51,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "...بكري ماهوش في طبعنا. باهي يالّا، très, très bien!",
+      "id": 52,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "هزّهم معاك على شرط المرواح juste بعد الفطور!",
+      "id": 53,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "لا، c'est promis! هيا البنات، حضّروا روحكم!",
+      "id": 54,
+      "speaker": "Beya"
+    },
+    {
+      "clean_text": "صحّة عليكم، ماشين...",
+      "id": 55,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "...تتبحبحوا! زينوبة، علاش ما تجيش معانا تشوفي نهار...",
+      "id": 56,
+      "speaker": "Beya"
+    },
+    {
+      "clean_text": "...شباب؟",
+      "id": 57,
+      "speaker": "Beya"
+    },
+    {
+      "clean_text": "والخدمة أهني؟ توفينا على الصدر؟",
+      "id": 58,
+      "speaker": "Zina"
+    },
+    {
+      "clean_text": "زعما حتى عزّة تنجم تمشي معاكم زادة؟ عزّة و...",
+      "id": 59,
+      "speaker": "Janet"
+    },
+    {
+      "clean_text": "...البيبيات تعملهم وأنا قاعدة نعمل... برّا أمي...",
+      "id": 60,
+      "speaker": "Janet"
+    },
+    {
+      "clean_text": "...برّا!",
+      "id": 61,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "تفرهد! جبت فكرة: هي لمّا تمشي، وأنا زادة نمشي معاكم!",
+      "id": 62,
+      "speaker": "Janet"
+    },
+    {
+      "clean_text": "السبوعي، ياك يلزمو يرتاح شويّة، إنت والخدمة...",
+      "id": 63,
+      "speaker": "Janet"
+    },
+    {
+      "clean_text": "...والبيرو! أمان سليمان، اعطيه congé اليوم برك!",
+      "id": 64,
+      "speaker": "Janet"
+    },
+    {
+      "clean_text": "لا، لا! — ملّا أنا بطّلت، مانيش...",
+      "id": 65,
+      "speaker": "Janet"
+    },
+    {
+      "clean_text": "...ماشية! — يا بابا، يا بابا! — صباح الخير يا باجي!",
+      "id": 66,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "صباح الخير يا فوشيكا! إيه يا خويا، شنوّة...",
+      "id": 67,
+      "speaker": "Beji"
+    },
+    {
+      "clean_text": "...رايك في السخانة اليوم؟ تعرف، على موتي ما...",
+      "id": 68,
+      "speaker": "Beji"
+    },
+    {
+      "clean_text": "...كنتش خارج من الدار! — ما غير ما تقول، نعرف يا باجي،",
+      "id": 69,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "الخبزة مرّة وساعات سخونة! لا، الخدمة...",
+      "id": 70,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "...بطبيعتها، كي بنادم بالضبط ما يطيقش السخانة،",
+      "id": 71,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "وأنا نرضى بالظلّي ونعدّي صبحية في الدار...",
+      "id": 72,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "أعجب! والله يا فوشيكا، ياخي ماكش مركّب climatiseur...",
+      "id": 73,
+      "speaker": "Beji"
+    },
+    {
+      "clean_text": "...في الدار؟ — إيه مركّب، أمّا المرأة مركّبة ampère ما...",
+      "id": 74,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "...يرفعش فوق من 100...",
+      "id": 75,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "...ديما سخانة سخانة...",
+      "id": 76,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "...تسخّط ربّي! قهوة؟ استنّى باجي، إيش قولك لو كان...",
+      "id": 77,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "...نمشيو نعملوا تبحيرة مع بعضنا؟ تهزّ...",
+      "id": 78,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "...الـ mobylette متاعك، وأنا يا خويا نصبّ لك إترتين...",
+      "id": 79,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "...mélange من عندي، لا ثلاثة إترات، نعم، وكاسكروت...",
+      "id": 80,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "...كاسكروت وكازوزة! — لا يا خويا، حدّك باش...",
+      "id": 81,
+      "speaker": "Beji"
+    },
+    {
+      "clean_text": "...تكلّفني نمشي للـ hôtel رخيص، رخّص لك خويا يهديك،",
+      "id": 82,
+      "speaker": "Beji"
+    },
+    {
+      "clean_text": "عندك مدّة ما حطّيتش ساقيك في الـ hôtel! — يا سيدي...",
+      "id": 83,
+      "speaker": "Beji"
+    },
+    {
+      "clean_text": "...مش مشكل، أخطاك، نهزّ دبّوزة ماء معايا مثلّجة، ملّا...",
+      "id": 84,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "...سيدي تفاهمنا، نمشي معاك، أمّا نمشي بعد نص النهار!",
+      "id": 85,
+      "speaker": "Beji"
+    },
+    {
+      "clean_text": "فمّاش ما تركّح اليوم ولّا تسلّي... إيش يا باجي، حتى...",
+      "id": 86,
+      "speaker": "Beji"
+    },
+    {
+      "clean_text": "...أنا شبيه ما نبيعش قطعة ولّا اثنين من النصبة! إيه، ما...",
+      "id": 87,
+      "speaker": "Beji"
+    },
+    {
+      "clean_text": "...قلتليش وين شاهي تعوم؟ — أنا قلت نمشيو...",
+      "id": 88,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "...لقمرت ولّا المرسى. — لا، لا، لا، بعيدة، بعيدة،",
+      "id": 89,
+      "speaker": "Beji"
+    },
+    {
+      "clean_text": "بعيدة! إيش قولك كان نمشيو لحلق الواد وإلّا...",
+      "id": 90,
+      "speaker": "Beji"
+    },
+    {
+      "clean_text": "...الكرم؟ — باهي يا باجي، كيف كيف، هو بحر، بحر!",
+      "id": 91,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "صباح الخير ميدو! — صباح الخير madame! — آه...",
+      "id": 92,
+      "speaker": "Zina"
+    },
+    {
+      "clean_text": "...إيش عندك اليوم؟ cours d'aérobic؟ شويّة اسمعني!",
+      "id": 93,
+      "speaker": "Zina"
+    },
+    {
+      "clean_text": "ها madame، صباح الخير! — صباح الخير!",
+      "id": 94,
+      "speaker": "Guest"
+    },
+    {
+      "clean_text": "اسمعوني، ماشية للبحر أنا وفوفا. — يا لطيفة...",
+      "id": 95,
+      "speaker": "Zina"
+    },
+    {
+      "clean_text": "madame، ما نجمش نجي معاكم، عندي cours d'aérobic اليوم!",
+      "id": 96,
+      "speaker": "Guest"
+    },
+    {
+      "clean_text": "أنا نجم... وأنا ما قلتلكمش تجيو معايا، أمّا...",
+      "id": 97,
+      "speaker": "Zina"
+    },
+    {
+      "clean_text": "...عينكم على الـ centre، نخلي madame جنات تعوّضني! — يا لطيف...",
+      "id": 98,
+      "speaker": "Zina"
+    },
+    {
+      "clean_text": "...madame، تعيّنها بلاصتك اليوم في الـ centre؟ قول إنت...",
+      "id": 99,
+      "speaker": "Guest"
+    },
+    {
+      "clean_text": "...madame، كان نهار تخلي بلاصتك، مريم قاعدة...",
+      "id": 100,
+      "speaker": "Guest"
+    },
+    {
+      "clean_text": "...فيها، زادك على مريم؟ تو مالّا تهنّوا، لاخر...",
+      "id": 101,
+      "speaker": "Zina"
+    },
+    {
+      "clean_text": "...نعمل... تهنّى madame، احسبني أنا عينيك...",
+      "id": 102,
+      "speaker": "Guest"
+    },
+    {
+      "clean_text": "...وأذنيك! — لطف أختي، شنوّة؟ أنا كخشمة الزاوش من...",
+      "id": 103,
+      "speaker": "Guest"
+    },
+    {
+      "clean_text": "...التنقير؟ توا شوفوا، من غير ما نزيد نوصّيكم، راهو...",
+      "id": 104,
+      "speaker": "Zina"
+    },
+    {
+      "clean_text": "...تهنّى madame، راني ماشية في الأمان، madame ما تبطاش...",
+      "id": 105,
+      "speaker": "Guest"
+    },
+    {
+      "clean_text": "...علينا! — اسمعي يا حنان، إنت نقصي من هزّان القفة...",
+      "id": 106,
+      "speaker": "Guest"
+    },
+    {
+      "clean_text": "...دير كوا بالمعاصر، هزّان القفة! وكي نحكي معاك...",
+      "id": 107,
+      "speaker": "Guest"
+    },
+    {
+      "clean_text": "...ازرلي في عينيّا! — يعني نغزّر في عينيك؟ — ازرلي لهنا!",
+      "id": 108,
+      "speaker": "Guest"
+    },
+    {
+      "clean_text": "اسمعي أختي، إنت كان تحب تحطّ عرفتك في...",
+      "id": 109,
+      "speaker": "Guest"
+    },
+    {
+      "clean_text": "...المكتوب، فمّا ألف ثنية وثنية أخرى توصل، مثلا...",
+      "id": 110,
+      "speaker": "Guest"
+    },
+    {
+      "clean_text": "استنّى، استنّى، ما تقوليش عليها، على طرطوش...",
+      "id": 111,
+      "speaker": "Guest"
+    },
+    {
+      "clean_text": "...لساني، نعرفها سمعتها: الخدمة ما تمسّك، هاذيك...",
+      "id": 112,
+      "speaker": "Guest"
+    },
+    {
+      "clean_text": "...هي الثنية اللي توصّل، ما فمّاش أختها! — إيه أمّا...",
+      "id": 113,
+      "speaker": "Guest"
+    },
+    {
+      "clean_text": "...ثنيتي أنا autoroute، أسرع! — إن شاء الله يشدّك...",
+      "id": 114,
+      "speaker": "Guest"
+    },
+    {
+      "clean_text": "...الـ radar يا ربّي!",
+      "id": 115,
+      "speaker": "Guest"
+    },
+    {
+      "clean_text": "شنوّة يا شغبر هذا على الصباح؟ — صباح الخير...",
+      "id": 116,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "...خويا سليمان، سامحني ما...",
+      "id": 117,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "...شفتكش! — رحمك سبوعي! وينك الغيبة يا راجل؟",
+      "id": 118,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "ويني؟ مانيش بعيد، محصور في النصر! — شنوّة هذا...",
+      "id": 119,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "...تعمل بيه؟",
+      "id": 120,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "هاني ماشي نعمل تبحيرة أنا وخوك الباجي!",
+      "id": 121,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "السبوعي، تخلط...",
+      "id": 122,
+      "speaker": "Beji"
+    },
+    {
+      "clean_text": "...علينا؟ — نخلط عليكم! وماشين مع نص النهار راهو،",
+      "id": 123,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "ماشين على موتور الباجي، كان تحب كي نوصلوا...",
+      "id": 124,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "...للبحر نعملك تليفون على الـ portable...",
+      "id": 125,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "...تخلط علينا للبحر! — يا سي السبوعي، وفيتش بالتحليق...",
+      "id": 126,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "...متاعك وجيت شدّيت خدمتك؟ يا سي السبوعي، أطلع بيروك،",
+      "id": 127,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "خالط عليك! — يعجبكش الواحد ماشي بالزربة؟",
+      "id": 128,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "يا ولدي، جاب ربي الـ taxi وصلت حتى لفمّ البلاصة!",
+      "id": 129,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "نعم، فمّ البلاصة؟ ورّيت الـ taxi كيفاش يسوق؟ يفنّن...",
+      "id": 130,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "...بالـ mobylettes بين الكراهب حتى تدوّرلي خواطري!",
+      "id": 131,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "تعرفش كيفاش؟ المرّة الجاية خوذ الكار،",
+      "id": 132,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "أرتحلك! — يا السبوعي، مازلت تجي؟ — قول يا سيدي، شوف...",
+      "id": 133,
+      "speaker": "Beji"
+    },
+    {
+      "clean_text": "...شوف، أنا نحاول نخلط عليكم...",
+      "id": 134,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "...بعد العصر تخلط عليّ! السبوعي، السبوعي!",
+      "id": 135,
+      "speaker": "Beji"
+    },
+    {
+      "clean_text": "وزيد vraiment زيد، الـ formidable staff خلط!",
+      "id": 136,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "يا شاب، أنا الحمد لله عليك! شدّ هاذي خلّتها لك...",
+      "id": 137,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "...دلندة باش تعرف شنوّة عندك خدمة الجمعة هاذي، وهاذوما...",
+      "id": 138,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "...الـ rendez-vous-ات، ما تمشيش تنسى موعد ناس، يا سيدي!",
+      "id": 139,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "سيدي خويا.",
+      "id": 140,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "وبجاه ربي، بجاه ربي، أي حاجة لازمك تشاورني...",
+      "id": 141,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "...عليها! ما تجيش في مخّك حاجة تظنّها اللي هي...",
+      "id": 142,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "...باهية وتحب تفرحني، أعلمني! — إيش...",
+      "id": 143,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "...يهمّك؟ ما نعمل شي كان ما...",
+      "id": 144,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "...نشاور! من تو سيدي خويا، ما دام ماشي بعد نص...",
+      "id": 145,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "...النهار نمشي مع...",
+      "id": 146,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "...الباجي. — على وضوئك يا سي خليفة كولور! والله...",
+      "id": 147,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "...العظيم، لو كان تعمل حتى عملة من هنا لنص النهار، لا...",
+      "id": 148,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "...نخلّيك تمشي مع أصحابك للبحر! — عيّشك...",
+      "id": 149,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "...سيدي خويا، وتهنّى!",
+      "id": 150,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "صباح الخير السبوعي! هيا جاب ربي خرجت في...",
+      "id": 151,
+      "speaker": "Beji"
+    },
+    {
+      "clean_text": "...congé كالشّنطة لاخر! نجي نطلّ... — لا خويا الباجي،",
+      "id": 152,
+      "speaker": "Beji"
+    },
+    {
+      "clean_text": "سامحني، ما تنجمش تقعد بحذايا اليوم! — شنوّة بابا؟",
+      "id": 153,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "ياخي تو عندي بوزقار؟ — لا يا باجي، سيدي...",
+      "id": 154,
+      "speaker": "Beji"
+    },
+    {
+      "clean_text": "...خويا أوعدني كان ما نعمل حتى عملة من هنا...",
+      "id": 155,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "...حتى لنص النهار يخلّيني نمشي معاكم للبحر! — إنت،",
+      "id": 156,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "إنت بوشويكة، مش دخلت عليكم للبحر؟ هاك من شيرة...",
+      "id": 157,
+      "speaker": "Beji"
+    },
+    {
+      "clean_text": "تردّني ومن شيرة أخرى تحب تمشي معايا للبحر؟ — بجاه...",
+      "id": 158,
+      "speaker": "Beji"
+    },
+    {
+      "clean_text": "...ربي هذا فسّرلي يا باجي، فهمني! كي جيت نشوف...",
+      "id": 159,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "نلقى روحي عندي فوق 97% من العمايل اللي...",
+      "id": 160,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "نعملهم إنت موجود فيهم، يا في قلب العملة...",
+      "id": 161,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "...يا في الحواشي متاعها! — داوود، ها داوود، داوود، داوود...",
+      "id": 162,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "...يا سيدي يا داوود، يا سيدي يا داوود، شخاص كان...",
+      "id": 163,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "...عرس...",
+      "id": 164,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "...عسيدي... يا كلثوم، تنفض في...",
+      "id": 165,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "...الغبرة، بابك مسكّر، هاوية الدنيا يا ديني! — يا...",
+      "id": 166,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "...فضيلة، تحب تهوّي شويّة؟ — لا أخويتي، استنست، ما...",
+      "id": 167,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "...نقضي كان بالـ climatiseur! — هاذي هي: بات ليلة...",
+      "id": 168,
+      "speaker": "Kalthoum"
+    },
+    {
+      "clean_text": "...في البرود، نسى قضية الجدود!",
+      "id": 169,
+      "speaker": "Kalthoum"
+    },
+    {
+      "clean_text": "تفضّل سي السبوعي، إيش حاجتك؟ — سيدي خويا، نحب...",
+      "id": 170,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "...نشاورك على حاجة. — حق، مش وصّيتك تناديلي docteur...",
+      "id": 171,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "...قدّام المرضى؟ — حذاك عبد؟ بشورك؟ — مالّا تهمّنا من...",
+      "id": 172,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "...وجهي نقعد نعيد لك؟",
+      "id": 173,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "Docteur! — إيش فمّا زادة؟ — Docteur، ماك أوعدتني تسيّبني...",
+      "id": 174,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "...بكري نمشي نعوم في البحر مع الجماعة؟ — إيه،",
+      "id": 175,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "هذا إذا قعدت عاقل وما عملت حتى عملة!",
+      "id": 176,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "على ذاك الحساب، حبّيت نشاورك على...",
+      "id": 177,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "...حاجة. — إن شاء الله خير، تفضّل. — سيدي... نفرضوا...",
+      "id": 178,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "نفرضوا يا السبوعي، نفرضوا، نفرضوا! — إيه، نفرضوا...",
+      "id": 179,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "...واحد طلب rendez-vous بعد نص النهار، أنا نقعد...",
+      "id": 180,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "...نستنّى حتى في الـ rendez-vous وكي تجي نص النهار، نخلي...",
+      "id": 181,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "...البلا في البلا ونمشي نعوم على روحي؟ — ما...",
+      "id": 182,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "...نجمش نجاوبك ما دام الحكاية ما صارتش. — باهي docteur،",
+      "id": 183,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "قوللي شنوّة نعمل؟ — تمشي تشدّ بيروك وتخمّم...",
+      "id": 184,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "...مليح، وإذا طلبك حدّ يحبّ على rendez-vous للي...",
+      "id": 185,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "...بعد نص النهار، إيجا ونشوفك إيش تعمل، ومن بعد...",
+      "id": 186,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "...نجاوبك! — حاضر، وسامحنا يا docteur، تعّبناك.",
+      "id": 187,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "ما فيها حاجة...",
+      "id": 188,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "...آه، شالحالة...",
+      "id": 189,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "...هاذي! — Docteur، نجم نشاورك على حاجة؟ — يا ولدي راك...",
+      "id": 190,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "...كثّرت عليّ، ما وصّيتكش راهو ياخي كل حاجة...",
+      "id": 191,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "...تشاور عليها؟ — Docteur، مش إنت قلت لي كل حاجة...",
+      "id": 192,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "...تشاورني عليها؟ — مثال، مايسالش، يا سيدي شاور، تفضّل!",
+      "id": 193,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "حبّيت نشاورك على من بعد! — لازم توا؟ ما لقيتش...",
+      "id": 194,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "...من بعد؟ اسمع، مازلت تشاورني على من بعد، ما...",
+      "id": 195,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "...فمّاش من بعد! — أمان عليك، إيش عندي عملت؟ ما...",
+      "id": 196,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "...عملت شي يا سيدي خويا، docteur! — مش إلى حد...",
+      "id": 197,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "...الآن لا،",
+      "id": 198,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "أمّا نشمّك قريب تعمل عملة من كار...",
+      "id": 199,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "Bon البنات، نورّيكم mouvement، تبّعوني بالضبط،",
+      "id": 200,
+      "speaker": "Guest"
+    },
+    {
+      "clean_text": "d'accord؟ وتعملوا كيفي!",
+      "id": 201,
+      "speaker": "Guest"
+    },
+    {
+      "clean_text": "Un, deux! Un, deux, trois, quatre! امشي! Un, deux! Un, deux, trois, quatre! كسّر، ما...",
+      "id": 202,
+      "speaker": "Guest"
+    },
+    {
+      "clean_text": "...تنيش! Deux, trois, quatre...",
+      "id": 203,
+      "speaker": "Guest"
+    },
+    {
+      "clean_text": "نحضر معاكم في الدرس... شوفي أختي عزّة!",
+      "id": 204,
+      "speaker": "Guest"
+    }
+  ],
+  "scenes": [
+    {
+      "characters": [
+        "Unknown"
+      ],
+      "end_sec": 147,
+      "location": "Opening Credits / Générique",
+      "start_sec": 0,
+      "summary_en": "The opening title sequence and theme song of Choufli Hal (\"شوف لي حل\") plays over the episode credits before the story begins.",
+      "summary_fr": "Le générique d'ouverture et la chanson thème de Choufli Hal (« شوف لي حل ») défilent au début de l'épisode.",
+      "tags": [
+        "Choufli Hal",
+        "intro",
+        "theme song",
+        "générique",
+        "شوفلي حل",
+        "مقدمة",
+        "choufli hal generique",
+        "s2008e28"
+      ],
+      "title_en": "Opening Theme Sequence",
+      "title_fr": "Générique d'ouverture"
+    },
+    {
+      "characters": [
+        "Fadhila",
+        "Janet",
+        "Slimen",
+        "Amani",
+        "Fatma",
+        "Beya",
+        "Zina",
+        "Sboui"
+      ],
+      "end_sec": 307,
+      "location": "Slimen's House (Dining Room)",
+      "start_sec": 156,
+      "summary_en": "During breakfast at Slimen's house, Fadhila and Janet joke about how sleeping over and free food open up the appetite, and Janet suggests inviting Beji and Sboui (Fouchika) for the weekend. Amani and Fatma wake up early to get used to the upcoming school routine, while Slimen reminds Sboui that his secretary Dalenda is on leave (\"congé\") and Sboui must replace her at the clinic. Beya arrives to take the girls for a day at the hotel pool (\"piscine\") and lunch; Slimen agrees on condition they return right after lunch, Zina declines because of work, and Janet fails to convince Slimen to give Sboui the day off.",
+      "summary_fr": "Au petit-déjeuner chez Slimen, Fadhila et Janet plaisantent sur l'appétit qu'ouvrent les repas gratuits, et Janet propose d'inviter Beji et Sboui pour le week-end. Amani et Fatma se lèvent tôt pour se préparer à la rentrée scolaire, tandis que Slimen rappelle à Sboui que Dalenda est en congé et qu'il doit la remplacer au cabinet. Beya passe prendre les filles pour la piscine à l'hôtel ; Slimen accepte à condition qu'elles rentrent juste après le déjeuner, Zina refuse pour travailler, et Janet n'obtient pas de congé pour Sboui.",
+      "tags": [
+        "breakfast",
+        "hotel pool",
+        "piscine",
+        "school routine",
+        "congé Dalenda",
+        "فطور الصباح",
+        "الوتيل",
+        "بيسين",
+        "فوشيكا",
+        "اللمة",
+        "ftour sbeh",
+        "Slimen house"
+      ],
+      "title_en": "Family Breakfast and Hotel Pool Plans",
+      "title_fr": "Petit-déjeuner familial et sortie à l'hôtel"
+    },
+    {
+      "characters": [
+        "Sboui",
+        "Beji"
+      ],
+      "end_sec": 401,
+      "location": "Neighborhood Street / Outside",
+      "start_sec": 322,
+      "summary_en": "Sboui meets Beji in the morning heat and they complain about working outside in the scorching sun; Beji teases Sboui about having an air conditioner (\"climatiseur\") at home, which Sboui says his wife restricts with a low amp limit. Sboui invites Beji to go swimming at the beach (\"تبحيرة\") after noon on Beji's moped (\"mobylette\"), offering to pay for three liters of fuel mixture (\"mélange\") and a sandwich and soda (\"كاسكروت وكازوزة\"). Beji initially hesitates to leave his stall (\"النصبة\") before agreeing to go after noon, and they pick La Goulette or Le Kram over Gammarth or La Marsa.",
+      "summary_fr": "Sboui croise Beji sous la chaleur écrasante du matin ; Beji se plaint de travailler dehors tandis que Sboui explique que sa femme limite l'ampérage de son climatiseur. Sboui propose une baignade l'après-midi sur la mobylette de Beji, en offrant trois litres de mélange, un sandwich et un soda. Après avoir hésité à quitter son étal, Beji accepte pour l'après-midi et ils préfèrent La Goulette ou Le Kram à Gammarth ou La Marsa.",
+      "tags": [
+        "heatwave",
+        "climatiseur",
+        "mobylette",
+        "mélange",
+        "beach plan",
+        "سخانة",
+        "تبحيرة",
+        "موبيلات",
+        "حلق الواد",
+        "الكرم",
+        "كاسكروت",
+        "tabhira"
+      ],
+      "title_en": "Sboui and Beji Plan an Afternoon Beach Trip",
+      "title_fr": "Sboui et Beji planifient une sortie à la plage"
+    },
+    {
+      "characters": [
+        "Zina",
+        "Guest"
+      ],
+      "end_sec": 489,
+      "location": "Zina's Fitness and Beauty Centre",
+      "start_sec": 410,
+      "summary_en": "Zina arrives at her centre, greets Midou and her staff, and announces she is heading to the beach with Foufa while leaving Madame Janet to replace her. One employee says she cannot join because she has an aerobics class (\"cours d'aérobic\"), and others grumble about Janet being put in charge instead of Meriem. Once Zina leaves, two employees argue sharply over brown-nosing and sucking up (\"هزّان القفة\") versus honest work, with one calling her method a faster \"autoroute\" and the other wishing the speed radar catches her.",
+      "summary_fr": "Zina arrive à son centre, salue Midou et son équipe, et annonce qu'elle part à la plage avec Foufa en laissant Madame Janet la remplacer. Une employée décline à cause de son cours d'aérobic, tandis que d'autres contestent le choix de Janet plutôt que Meriem. Après le départ de Zina, deux employées se disputent sur la flatterie (« هزّان القفة ») face au travail honnête, l'une comparant sa méthode à une autoroute et l'autre lui souhaitant de se faire flasher par le radar.",
+      "tags": [
+        "Zina centre",
+        "aerobics class",
+        "workplace argument",
+        "autoroute radar",
+        "هزان القفة",
+        "مدام جنات",
+        "مريم",
+        "فوفا",
+        "khedma",
+        "centre de beauté"
+      ],
+      "title_en": "Zina Leaves Her Centre in Charge and Staff Argue",
+      "title_fr": "Zina délègue son centre et ses employées se disputent"
+    },
+    {
+      "characters": [
+        "Slimen",
+        "Sboui",
+        "Beji"
+      ],
+      "end_sec": 564,
+      "location": "Outside Slimen's Clinic",
+      "start_sec": 492,
+      "summary_en": "Slimen catches Sboui arriving late outside the clinic with beach gear and asks where he has been; Sboui claims he was stuck in Ennasr and says he is going swimming with Beji at noon on Beji's moped. Slimen orders Sboui up to his desk immediately, prompting Sboui to complain about a reckless taxi driver weaving through mopeds and cars until he felt nauseous, while Slimen advises him to take the bus (\"الكار\") next time. Before heading inside, Sboui calls out to Beji that he will try to meet up with him later.",
+      "summary_fr": "Slimen intercepte Sboui arrivant en retard devant le cabinet avec ses affaires de plage ; Sboui prétend avoir été bloqué à Ennasr et annonce sa sortie à la plage à midi avec Beji en mobylette. Slimen lui ordonne de monter à son bureau, et Sboui se plaint d'un chauffeur de taxi imprudent slalomant entre les mobylettes et les voitures, ce à quoi Slimen rétorque de prendre le bus la prochaine fois. Sboui assure à Beji qu'il essaiera de le rejoindre plus tard.",
+      "tags": [
+        "late arrival",
+        "Ennasr",
+        "taxi driving",
+        "bus الكار",
+        "portable",
+        "السبعوي متأخر",
+        "النصر",
+        "تاكسي",
+        "الكار",
+        "retards",
+        "clinic entrance"
+      ],
+      "title_en": "Slimen Catches Sboui Late Outside the Clinic",
+      "title_fr": "Slimen attrape Sboui en retard devant le cabinet"
+    },
+    {
+      "characters": [
+        "Slimen",
+        "Sboui",
+        "Beji"
+      ],
+      "end_sec": 672,
+      "location": "Slimen's Clinic (Office & Reception)",
+      "start_sec": 582,
+      "summary_en": "Inside the clinic, Slimen sarcastically greets his \"formidable staff\", hands Sboui the appointment schedule left by Dalenda, and warns him to consult him on every single thing before acting. Slimen promises to let Sboui leave at noon for the beach only if he causes zero trouble all morning. When Beji drops by the reception, Sboui turns him away, explaining Slimen's condition and claiming that Beji is involved in over 97% of all the messes he gets into.",
+      "summary_fr": "Au cabinet, Slimen accueille ironiquement son « formidable staff », remet à Sboui le planning des rendez-vous laissé par Dalenda et lui ordonne de le consulter pour la moindre décision. Il lui promet de le laisser partir à la plage à midi s'il ne fait aucune bêtise d'ici là. Lorsque Beji passe à la réception, Sboui le renvoie en expliquant l'accord avec Slimen et en affirmant que Beji est impliqué dans plus de 97 % de ses bêtises.",
+      "tags": [
+        "clinic office",
+        "Dalenda schedule",
+        "rendez-vous",
+        "97 percent trouble",
+        "consultation warning",
+        "بيرو سليمان",
+        "دلندة",
+        "الباجي في الكابينيه",
+        "عمايل",
+        "cabinet médical"
+      ],
+      "title_en": "Slimen Warns Sboui and Sboui Turns Away Beji",
+      "title_fr": "Slimen avertit Sboui et Sboui renvoie Beji"
+    },
+    {
+      "characters": [
+        "Fadhila",
+        "Kalthoum",
+        "Unknown"
+      ],
+      "end_sec": 700,
+      "location": "Neighborhood Courtyard / Kalthoum's Doorstep",
+      "start_sec": 672,
+      "summary_en": "Following a brief traditional song (\"يا سيدي يا داوود\"), Fadhila chats with neighbor Kalthoum, who is dusting with her door shut despite the breeze outside. When Kalthoum asks if she wants to air out a bit, Fadhila insists she now only does chores with the air conditioner (\"climatiseur\"), prompting Kalthoum to tease her with a Tunisian proverb about forgetting the old ways after one night in the cool air.",
+      "summary_fr": "Après un bref chant traditionnel (« يا سيدي يا داوود »), Fadhila discute avec sa voisine Kalthoum qui fait la poussière porte fermée. Kalthoum lui propose d'aérer un peu, mais Fadhila affirme ne plus travailler qu'avec le climatiseur, ce qui pousse Kalthoum à la taquiner avec un proverbe tunisien sur ceux qui oublient les habitudes d'antan après une nuit au frais.",
+      "tags": [
+        "Fadhila and Kalthoum",
+        "dusting",
+        "climatiseur",
+        "Tunisian proverb",
+        "Sidi Daoud song",
+        "فضيلة وكلثوم",
+        "الغبرة",
+        "سيدي داوود",
+        "بات ليلة في البرود",
+        "proverbe tunisien"
+      ],
+      "title_en": "Fadhila and Kalthoum Debate Air Conditioning",
+      "title_fr": "Fadhila et Kalthoum discutent de la climatisation"
+    },
+    {
+      "characters": [
+        "Slimen",
+        "Sboui"
+      ],
+      "end_sec": 837,
+      "location": "Slimen's Clinic Office",
+      "start_sec": 714,
+      "summary_en": "Taking Slimen's order literally, Sboui repeatedly interrupts Slimen to consult him, first getting scolded for forgetting to address him as \"Docteur\" in front of patients. Sboui then poses a hypothetical (\"نفرضوا\") asking whether he should ditch an afternoon appointment at noon to go swim, which Slimen refuses to answer until it actually happens. Seconds later, Sboui knocks again to consult \"Docteur\" Slimen about \"later\" (\"من بعد\"), leaving Slimen exasperated and convinced Sboui is about to cause a disaster.",
+      "summary_fr": "Prenant la consigne de Slimen au pied de la lettre, Sboui l'interrompt sans cesse pour le consulter, se faisant d'abord réprimander pour avoir oublié de l'appeler « Docteur ». Il lui soumet ensuite une hypothèse pour savoir s'il peut partir nager à midi en cas de rendez-vous l'après-midi, ce à quoi Slimen refuse de répondre à l'avance. Quelques secondes plus tard, Sboui revient consulter le « Docteur » à propos de « plus tard », exaspérant Slimen qui sent venir une catastrophe.",
+      "tags": [
+        "Docteur Slimen",
+        "hypothetical question",
+        "نفرضوا",
+        "من بعد",
+        "afternoon rendez-vous",
+        "دكتور سليمان",
+        "تشاورني",
+        "مشكل جديد",
+        "cabinet Slimen",
+        "sboui annoyance"
+      ],
+      "title_en": "Sboui Over-Consults Docteur Slimen at the Clinic",
+      "title_fr": "Sboui consulte sans cesse le Docteur Slimen"
+    },
+    {
+      "characters": [
+        "Guest"
+      ],
+      "end_sec": 872,
+      "location": "Zina's Fitness Centre (Aerobics Studio)",
+      "start_sec": 845,
+      "summary_en": "Inside the fitness centre, an aerobics instructor counts out a French routine (\"Un, deux, trois, quatre\") while demonstrating movements for the women in class. Someone arrives or checks in on the session and points out Azza in the group.",
+      "summary_fr": "Dans la salle de sport du centre, une animatrice d'aérobic montre les mouvements en comptant en français (« Un, deux, trois, quatre ») pour les participantes. Quelqu'un intervient pendant le cours en mentionnant Azza.",
+      "tags": [
+        "aerobics class",
+        "fitness studio",
+        "Azza",
+        "mouvement",
+        "cours d'aérobic",
+        "درس رياضة",
+        "عزة",
+        "أون دو تروا كاتر",
+        "salle de sport",
+        "Zina centre"
+      ],
+      "title_en": "Aerobics Class at the Fitness Centre",
+      "title_fr": "Cours d'aérobic au centre de remise en forme"
+    }
+  ]
+}

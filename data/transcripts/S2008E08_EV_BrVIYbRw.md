@@ -1,0 +1,517 @@
+# S2008E08 — مسلسل شوفلي حل - الموسم 2008 - الحلقة الثامنة
+
+- **YouTube**: https://www.youtube.com/watch?v=EV_BrVIYbRw
+- **Season**: 2008 | **Episode**: 8 | **Duration**: 32:49
+- **Transcript Source**: `youtube_captions_verified`
+- **Characters**: Slimen, Fadhila, Kalthoum, Sboui, Beji, Client, Guest, Amani, Zina, Janet, Fouchika, Azza, Hamza, Foufa, Taieb, Douja
+
+**Summary (EN)**: Opening Theme Song ("Choufli Hal") Saturday Nap & Debating the Housewarming Sheep Sacrifice Sboui's Phone Call & Asking a Market Vendor for a Sheep Slimen Spoils Beji's DVD Player Sale & Sboui Brags About His Twins Amani Sneaks Out to Bowling & Zina Explains the Game to Fadhila Buying the Sheep at the Livestock Market (El Rahba) Sunday Prep, Aunt Janet Arrives by Bus & Sboui Brings the Sheep Packing Luggage and Taxi to Ennasr
+
+**Résumé (FR)**: Générique d'ouverture (« Choufli Hal ») Sieste du samedi et débat sur le sacrifice du mouton pour la nouvelle maison Appel de Sboui et recherche d'un mouton au marché Slimen gâche la vente du lecteur DVD de Beji et Sboui se vante de ses jumeaux Amani sort au bowling en cachette et Zina explique le jeu à Fadhila Achat du mouton au marché aux bestiaux (La Rahba) Préparatifs du dimanche, arrivée de tante Janet en bus et du mouton avec Sboui Départ en taxi vers Ennasr
+
+## Scenes Index
+
+- **[00:00–02:27](https://youtu.be/EV_BrVIYbRw?t=0)** — **Opening Theme Song ("Choufli Hal")** (Opening Credits; Unknown)
+  - The opening credits and iconic theme song of the Tunisian sitcom Choufli Hal (Season 2008, Episode 8).
+- **[02:43–05:14](https://youtu.be/EV_BrVIYbRw?t=163)** — **Saturday Nap & Debating the Housewarming Sheep Sacrifice** (Slimen's new villa in Ennasr (الدار الجديدة في النصر); Slimen, Fadhila, Kalthoum)
+  - Slimen wakes up from a Saturday afternoon nap in his newly moved-in Ennasr villa as Fadhila tells Kalthoum to bring him a glass of tea. Fadhila insists they must sacrifice a sheep (علوش) to bless the new home and says she already invited Janet and Azza for Sunday lunch, while Slimen argues it is unnecessary and suggests slaughtering a chicken instead. Fadhila explains she will split costs with Zina—covering the sheep while Zina handles osban groceries—and looks forward to testing their new barbecue, while Kalthoum asks about the twins not catching cold and Fadhila jokes she has forgotten what meat looks like since moving.
+- **[05:14–06:24](https://youtu.be/EV_BrVIYbRw?t=314)** — **Sboui's Phone Call & Asking a Market Vendor for a Sheep** (Ennasr Villa & Local Market Stall (النصبة); Slimen, Sboui, Unknown)
+  - Slimen takes a phone call from Sboui, who says he will finish his drink and come over later. Sent out to run errands on a Saturday afternoon, Slimen greets a friend working a market stall (نصبة) and asks if he sells sheep, but the vendor explains he only sources sheep from Ammi Naceur El Qachchar in El Fahs for Eid. Slimen invites the friend to Sunday's housewarming lunch with mechoui and osban, teasing him to come alone without bringing a girlfriend or fiancée.
+- **[06:24–08:51](https://youtu.be/EV_BrVIYbRw?t=384)** — **Slimen Spoils Beji's DVD Player Sale & Sboui Brags About His Twins** (Beji's Shop (حانوت الباجي); Beji, Slimen, Client, Sboui)
+  - At his electronics shop, Beji tries to sell an off-brand DivX and VCD player for 90 dinars, boasting it would even read a piece of mlaoui. Slimen walks in and ruins the sale by advising the customer to buy a branded player with a facture or pay at most 30 dinars, arguing he saved Beji from a future service après-vente dispute since Beji sells without a garantie. Sboui then arrives boasting he beat Slimen by having twins in one night, and Beji agrees to join Sunday's lunch and bring sweets.
+- **[08:51–09:42](https://youtu.be/EV_BrVIYbRw?t=531)** — **Amani Sneaks Out to Bowling & Zina Explains the Game to Fadhila** (Slimen's new villa in Ennasr (الدار الجديدة في النصر); Fadhila, Guest, Amani, Zina)
+  - Hamza arrives to pick up Amani while Fadhila invites him and his family to Sunday lunch. Asked where they are going, Hamza claims they are attending an intellectual seminar at the cultural center, before Amani quietly admits to Zina they are actually heading to bowling. Zina explains bowling to Fadhila by comparing its ten pins to the traditional five-stones game (خمسة كعيبات), leaving Fadhila horrified that a single round costs 5,000 millimes.
+- **[09:42–10:57](https://youtu.be/EV_BrVIYbRw?t=582)** — **Buying the Sheep at the Livestock Market (El Rahba)** (Livestock Market (الرحبة); Sboui, Slimen, Beji, Unknown)
+  - At the livestock market (الرحبة), Slimen refuses to get close to the sheep because of an allergy to sheep wool, while Sboui and Beji debate sheep breeds and joke about whether horns are needed to headbutt motorcycles in Ennasr. Slimen delegates picking a decent sheep to Beji and balks at the 200-dinar price before handing over an extra 50 dinars to cover the butcher and transport. Sboui mocks Slimen's stinginess, joking that if money runs short for transport, Sboui will have to walk the sheep up to Ennasr on foot.
+- **[10:57–13:41](https://youtu.be/EV_BrVIYbRw?t=657)** — **Sunday Prep, Aunt Janet Arrives by Bus & Sboui Brings the Sheep** (Slimen's new villa in Ennasr (الدار الجديدة في النصر); Fadhila, Zina, Kalthoum, Janet, Sboui, Slimen, Beji)
+  - On Sunday morning, Kalthoum picks fresh mint for the osban and Aunt Janet arrives after enjoying a rare seated bus ride while leaving Si Daoud sleeping at home. None of the women want to step outside to buy charcoal because they are dressed in messy house clothes (مشمّرة), so Fadhila assigns the errand to Sboui. Sboui arrives with the sheep and wakes Slimen with the noise, bragging that he will knock the sheep out himself with a "coup de poing" using knives and a pump before being ordered to take it to the kitchen terrace.
+- **[13:45–14:55](https://youtu.be/EV_BrVIYbRw?t=825)** — **Packing Luggage and Taxi to Ennasr** (Fadhila's house; Janet, Fadhila, Sboui, Fouchika, Azza)
+  - Janet, Fadhila, Sboui, and Fouchika load heavy luggage into a waiting taxi to head to Slimen's new villa in Ennasr for the housewarming. Fouchika complains about the huge amount of bags and extra taxi fare, joking he should have rented a camionnette, while Janet tells him to stop complaining and pay the course and surcharge. Meanwhile, Fadhila asks Sboui to buy olive-wood charcoal for the grill, and Sboui says it is sold at the hammas.
+- **[14:56–16:10](https://youtu.be/EV_BrVIYbRw?t=896)** — **Roof Pipe Leak and Garage Cleanup in Ennasr** (Slimen's new house in Ennasr; Slimen, Fadhila, Sboui, Zina, Kalthoum, Amani)
+  - At his new house in Ennasr, Slimen furiously confronts Fadhila and Sboui over a water leak (fuite) caused after Sboui tied the sacrificial sheep (علوش) to the roof water pipe and ripped it loose. Fadhila defends Sboui to avoid a morning fight, while Slimen jokes to his daughter Amani about how the housewarming blood-shedding tradition (تسييل الدم) began. Meanwhile, Zina tells Kalthoum to clean the messy garage and throw out junk, though Fadhila notes Slimen hoards scrap (خردة) thinking everything can be fixed.
+- **[16:11–18:17](https://youtu.be/EV_BrVIYbRw?t=971)** — **Hematophobia and Sboui's Shisha Charcoal Mistake** (Slimen's new house in Ennasr; Hamza, Fadhila, Zina, Slimen, Sboui)
+  - Hamza arrives early to help out and is shocked when Fadhila expects him to slaughter the sheep, prompting Fadhila to criticize men with weak hearts while Zina explains Slimen cannot stand the sight of blood. Slimen bonds with Hamza over sharing hematophobia (hématophobie) until Sboui arrives with charcoal—only for Slimen to discover it is shisha coal instead of normal grilling charcoal for their barbecue, joking it is a barbecue not a chicha party and deciding to call Beji or Fouchika.
+- **[18:18–19:38](https://youtu.be/EV_BrVIYbRw?t=1098)** — **Sboui Boasts He Will Slaughter the Sheep Himself** (Slimen's new house in Ennasr; Sboui, Fadhila, Slimen, Hamza)
+  - Fadhila sends Sboui for bread and tells him Beji will slaughter the sheep, but Sboui objects to Beji's rough manner and the butcher cost, insisting he will slaughter the sheep himself with Beji teaching him. Slimen and Hamza mock Sboui's bravado, predicting he will lose heart as soon as the sheep looks at him and calling him not just hematophobic but sentimental—which Sboui loudly denies with "pas du tout."
+- **[19:39–21:27](https://youtu.be/EV_BrVIYbRw?t=1179)** — **Guests Arrive and Si Taieb's Huge New Car** (Slimen's new house in Ennasr; Zina, Slimen, Foufa, Taieb, Azza, Fouchika)
+  - Guests begin arriving at the Ennasr house: Madame Foufa, Si Taieb, Azza, and Fouchika meet at the entrance, where Fouchika grumbles about carrying everyone's bags for Sboui. Si Taieb complains the garage is too narrow for his huge new car from the Frankfurt Auto Show—which Slimen jokes needs two rooms and a kitchen—before sending Fouchika to grab the glacière from the trunk for the barbecue while Slimen worries one sheep may not feed everyone.
+- **[21:28–23:05](https://youtu.be/EV_BrVIYbRw?t=1288)** — **Beji Grills, Sboui Weeps, and Douja Arrives** (Slimen's new house in Ennasr - Garage; Beji, Fouchika, Slimen, Sboui, Douja)
+  - In the garage, Beji grills the meat while Slimen jokes that Beji always takes a commission and suggests weighing him before and after the barbecue. Sboui walks in crying because he could not bring himself to slaughter the sheep, so Slimen tells him to guard the door and has Beji wash up to serve juice with ice from the glacière; moments later Zina's mother Douja arrives, startled by Sboui holding a knife like Jack l'Éventreur before praising Fouchika's grilled meat.
+- **[23:06–25:44](https://youtu.be/EV_BrVIYbRw?t=1386)** — **Family Reunion Inside the Villa and Twins Talk** (Slimen's new house in Ennasr - Living room; Slimen, Sboui, Douja, Zina, Fadhila, Janet, Foufa, Azza, Hamza, Fouchika, Beji)
+  - Douja greets Zina, Fadhila, Janet, and Foufa inside the grand Ennasr villa, playfully calling it a modest little house ("دويرة"), which Fadhila laughs off while Slimen jokes it is missing Sboui's absence and more blood. They ask Azza about the twins (التوامة), greet Hamza, and Slimen steps out for a phone call as Beji and Fouchika prepare juice and bring grilled meat inside for the guests.
+- **[25:45–28:09](https://youtu.be/EV_BrVIYbRw?t=1545)** — **Music, Dancing, and Barbecue Feast Celebration** (Slimen's new house in Ennasr - Living room; Azza, Foufa, Sboui, Slimen, Hamza, Zina, Fadhila, Beji, Fouchika)
+  - Azza reassures Foufa that both twins are healthy and strong before Sboui calls for music and dancing to liven up the party. Slimen welcomes everyone to the brightly lit house and gets the men dancing while Zina and Fadhila call for the grilled meat (المشوي) to be brought to the table, and Sboui complains he hasn't eaten yet as Hamza, Beji, and Fouchika join the playful banquet banter.
+- **[28:11–28:47](https://youtu.be/EV_BrVIYbRw?t=1691)** — **Sboui's Burnt Eid Barbecue and Lemon-Sand Joke** (Fadhila's House (Courtyard / Barbecue Area); Sboui, Amani, Fadhila, Slimen, Beji)
+  - Sboui serves the Eid grilled meat (méchoui) and lamb chops (les côtelettes), which got badly burnt because the fire was too strong. He jokes about removing the charred taste with lemon juice or scrubbing the burnt côtelettes with lemon and sand, then tells anyone unhappy with his grilling to cook their own meat. Fadhila urges Slimen to support his brother, while Beji reassures Lella Fadhila not to mind Sboui's behavior because he is just overly excited for Eid.
+- **[28:51–29:35](https://youtu.be/EV_BrVIYbRw?t=1731)** — **Beji Confesses Sboui Sneaked a Drink Before Eating Raw Osben** (Fadhila's House; Fadhila, Zina, Slimen, Beji)
+  - Fadhila remarks that she has never seen Sboui act like this, and Zina alerts her that Sboui is already eating the unfinished osben. Psychotherapist Slimen wonders if Sboui had a psychological reaction from failing to slaughter the Eid sheep, until Beji confesses that Sboui caught him off guard and drank a glass of alcohol. Shocked, Slimen thanks Beji for the truth while Fadhila scolds Sboui for eating the osben before it finished cooking.
+- **[29:42–31:15](https://youtu.be/EV_BrVIYbRw?t=1782)** — **Drunk Sboui's Animal Joke and Calling Fadhila 'Mama'** (Fadhila's House; Fadhila, Sboui, Slimen, Zina, Amani, Beji)
+  - When Fadhila warns Sboui that eating raw osben will put worms (حنوشة) in his stomach, a tipsy Sboui cheerfully replies that he loves animals and boasts that he fears no one while demanding the sheep. Slimen tries to calm Fadhila down by showing an empty glass and explaining Sboui's weakness for grilled meat, osben, and merguez. Sboui then slips up and calls his mother Fadhila 'Mama,' causing an exasperated Fadhila to kick him out of her sight while he laughs it off.
+- **[31:39–32:43](https://youtu.be/EV_BrVIYbRw?t=1899)** — **Closing Credits Theme Song** (End Credits; Unknown)
+  - The closing credits roll accompanied by the iconic Choufli Hal theme song repeating 'Choufli Hal' until the end of the episode.
+
+## Full Verified Transcript (Tunisian Dialect + French)
+
+- `[00:00]` شوف شوف شوف شوفلي حل شوفلي حل شوف شوف
+- `[00:05]` شوف شوفلي حل شوفلي حل شوف شوف شوف شوف
+- `[00:10]` شوفلي حل شوفلي حل شوف شوف شوف شوفلي حل
+- `[00:34]` شوف شوفلي حل شوفلي حل شوف شوف حل شوفلي حل
+- `[00:42]` شوف شوف حل شوفلي حل
+- `[00:46]` شوف شوفلي حل
+- `[01:07]` شوف شوف شوف شوف حل شوف حل شوف شوف شوف
+- `[01:12]` شوف حل شوف حل شوف شوف شوف شوفلي حل شوف
+- `[01:18]` حل شوف شوف شوف شوف حل
+- `[01:32]` شوف شوف شوفلي شوفلي
+- `[01:35]` حل شوف شوف شوفلي شوفلي
+- `[01:39]` حل شوف شوف شوف شوفلي
+- `[01:44]` حل شوف شوف شوف شوفني
+- `[01:56]` حل شوف شوف
+- `[01:58]` شوف شوف شوف شوفلي شوف شوف شوفني شوفني
+- `[02:05]` حل شوف شوف شوفلي شوف شوف شوفلي شوف شوف
+- `[02:10]` شوفلي شوفلي
+- `[02:13]` حل شوف شوف شوفلي شوف شوف شوفلي شوف شوف
+- `[02:19]` شوفلي شوفلي
+- `[02:21]` حل شوف شوف شوفلي شوف شوف شوفلي شوف شوف
+- `[02:27]` شوفلي شوفلي حل
+- `[02:43]` **Slimen**: صحة تعسيلة بابا. يعطيك الصحة يا أمي.
+- `[02:47]` **Fadhila**: والله ما كذب اللي سماها
+- `[02:50]` **Fadhila**: تعسيلة، سبت عشية وركشة في
+- `[02:53]` **Fadhila**: الدار. كلثوم، كلثوم، جيبي كويس تاي لخالك سليمان
+- `[02:58]` **Fadhila**: خليه يحل عينيه يا سخطي.
+- `[03:01]` **Fadhila**: وطّن...
+- `[03:04]` **Slimen**: وطّنها إن شاء الله.
+- `[03:07]` **Fadhila**: خير شوف سليمان، توا الدار إن شاء الله مبروكة،
+- `[03:12]` **Fadhila**: سكناها ودشنّاها، مازالت حويجة برك ما سيّلناش
+- `[03:17]` **Fadhila**: فيها الدم.
+- `[03:19]` **Slimen**: دم؟ كيفاش ما سيّلناش فيها الدم؟ ياي، أنا حطيت
+- `[03:23]` **Fadhila**: فيها دم قلبي، شيتسمى هذا؟ بسم الله على
+- `[03:26]` **Slimen**: ولدي وعلى قلبه يا بابا. يا أمي شوف، أنا حاجة
+- `[03:30]` **Slimen**: زايدة ومش
+- `[03:32]` **Fadhila**: وقته. إنت كيفاش سلومة، بربي مش وقته؟ رانا
+- `[03:35]` **Slimen**: يلزمنا نذبحوا فيها علوش للبركة. علوش؟ علوش
+- `[03:40]` **Slimen**: كامل؟ ذبيحة؟ ذبيحة؟ علاش ما ناخذوش فروج هكا
+- `[03:44]` **Fadhila**: ونذبحوه ويسيل دمه؟ هكا؟ فيلا في النصر نذبحوا
+- `[03:49]` **Fadhila**: فيها فروج؟ إيش بيني أنا بانين studio؟ آه،
+- `[03:53]` **Fadhila**: يا سليمان عايش ولدي ما تطيحليش كلمتي، حصلت
+- `[03:56]` **Fadhila**: استدعيت خالتك جنات وعزة باش يجيوا يفطروا بحذانا،
+- `[03:59]` **Slimen**: وإنت كان تحب تكلّم أصحابك زيادة. يا أمي،
+- `[04:02]` **Slimen**: الحق الحق ما قلتلك أنا راهو حاجة زايدة هذا الكل.
+- `[04:04]` **Kalthoum**: هكيكة، مش قلتلكم خالي سليمان وحده...
+- `[04:08]` **Fadhila**: كلثوم، كانك على المصروف، تفاهمت أنا وزنوبة
+- `[04:11]` **Fadhila**: باش نتقاسموا، ها يا سيدي أنا عليّ العلوش وهي
+- `[04:16]` **Fadhila**: عليها
+- `[04:18]` **Fadhila**: القضية، والقضية تاع العصبان ما هي عندي. آه، إيش
+- `[04:23]` **Fadhila**: قلت؟ والله كان تجي
+- `[04:26]` **Fadhila**: تشوف، فرصة باش نجربوا الـ barbecue تاعنا الجديد بابا.
+- `[04:31]` **Slimen**: ريتي يا أمي قداش عطاتك مصروف، فهمت علاش
+- `[04:34]` **Slimen**: ما طلعتش كيفها، هذاكا طالع لنسيبته خالتي
+- `[04:38]` **Slimen**: جنات، زيد تو تندموا.
+- `[04:42]` **Kalthoum**: تندموا. قلي نانا، زعما غدوة كي يخرجوا التوامة
+- `[04:46]` **Fadhila**: ما يستبردوش؟ منين باش يستبردوا، تبارك الله الدنيا
+- `[04:50]` **Fadhila**: دفات والشمس
+- `[04:52]` **Fadhila**: زارقة. توا نزمّت وناخذ تاكسي، شنوّة لكن حبيت ما
+- `[04:58]` **Fadhila**: تقوليش كنت ناوية باش نهزهم في الـ car؟ يلّا،
+- `[05:02]` **Fadhila**: مدام اللحم يستنى كل شي يهون. إيه قلت خلّي
+- `[05:07]` **Fadhila**: جدّاتك وما سمعتكش مليح، اللحم بربي ذكرني فيه
+- `[05:11]` **Fadhila**: خاطر من اللي سكنتوني نسيت منظره.
+- `[05:14]` **Slimen**: آلو، وي خويا شكون معايا؟ نعم شكون؟
+- `[05:19]` **Sboui**: سيدك، مش عرفتني؟ آه سيدي خويا، باش نكمل
+- `[05:24]` **Sboui**: الكاس متاعي ونجيك، ياخي طالع للنصر؟
+- `[05:27]` **Slimen**: لا لا.
+- `[05:29]` **Sboui**: سيدي خويا عشوية أو جاي
+- `[05:34]` **Slimen**: للبلاصة. خويا سليمان! كيفاش، ياخي ولّيت تخدم
+- `[05:39]` **Slimen**: السبت العشية؟ شفت شفت، هي هي وخرجوني
+- `[05:43]` **Slimen**: نقضي. تفضل خويا سليمان، حاجتك بحاجة من النصبة؟ إيه،
+- `[05:48]` **Slimen**: قلي ما فماش عندك
+- `[05:51]` علوش؟ علوش توا يا خويا سليمان؟ أما في العيد
+- `[05:54]` ارجعلي، أنا تفاهمت أنا وعمك الناصر القشّار،
+- `[05:57]` باش نطلعوا للفحص نجيبوا عللشات ندبّروا فيهم.
+- `[05:59]` **Slimen**: يا بون، très très bien! آه حقا، إنت مستدعي غدوة
+- `[06:03]` **Slimen**: للفطور في الدار الجديدة، أجي ماشي؟ OK، عندنا
+- `[06:07]` **Slimen**: شبعة مشوي وقصعة بالعصبان، وهاوكا كان عندك
+- `[06:12]` **Slimen**: copine ولاّ خطيبة... لا، مازلت. أحسن، أنا
+- `[06:15]` **Slimen**: بطبيعتي باش نقولك ما
+- `[06:20]` **Beji**: تجيبهاش. يا سيدي هذا يقرا DivX، الـ CDّات،
+- `[06:24]` **Beji**: VCD، شقولك تحطش فيه كعبة ملاوي
+- `[06:28]` **Beji**: يقراها! السلام عليكم. وعليكم السلام، وعليكم السلام.
+- `[06:31]` **Slimen**: آه سليمان! كيفاش... سقّد، سقّد الراجل تو نحكيوا من بعد.
+- `[06:35]` **Beji**: إيه، ها شقولك يا سيدي، نحسبهولك بـ 90، تاخذ؟
+- `[06:39]` **Client**: والله شقولك، راهي الـ marque متاعه ماهيش معروفة، أنا بصراحة خايف منها شوية.
+- `[06:42]` **Beji**: أحسن، ورد بالك من الـ marque المعروفة، الاسم العالي والسوم الغالي!
+- `[06:45]` **Slimen**: بالله سامحني يا سيدي ولو باش ندخل في أمور ما تعنينيش، تفضل. توا إنت تحب تشري سلعة de marque، امشي للبازار وخذها بالـ facture متاعها، على باز ومعناها...
+- `[06:48]` **Slimen**: بالله سامحني يا سيدي
+- `[06:52]` **Slimen**: ولو باش ندخل في أمور ما تعنينيش، تفضل. توا
+- `[06:55]` **Slimen**: إنت تحب تشري سلعة de marque، امشي للبازار
+- `[06:58]` **Slimen**: وخذها بالـ facture متاعها، على باز ومعناها... إيه،
+- `[07:02]` **Beji**: وأنا نخليه يمشي للبازار؟ يا سيدي مبروك عليك بـ 80!
+- `[07:05]` **Slimen**: اسمع اسمع، تعرفشي كيفاش يا باجي؟ احسبه بـ 30 دينار براسماله وفك عليك! صار هو بـ 30 دينار؟
+- `[07:09]` **Client**: ياخي طلع سلعة بدورو هذا؟ لا يا ودي، السلعة راهي باهية أما رخيصة خاطر اليد العاملة متاعهم رخيصة.
+- `[07:13]` **Client**: ياخي طلع سلعة بدورو هذا؟ لا يا
+- `[07:17]` **Beji**: ودي السلعة شنوّة باهية أما رخيصة خاطر اليد العاملة متاعهم رخيصة.
+- `[07:20]` **Client**: لا والله مدبّرين غادي، تعرف إحنا اليد متاعنا ماهيش عاملة برشا، ولاّ زيد غالية!
+- `[07:24]` **Client**: تعرف إحنا اليد متاعنا ماهيش عاملة برشا، ولاّ زيد غالية!
+- `[07:29]` **Beji**: سليمان اسكت خليني نسقّد الراجل، سقّد، سقّد!
+- `[07:33]` **Client**: ما يظهرلكش، شبيني أنا لوزة عندكم باش تجلدوني؟ يا سيدي بطّلت وغدوة نمشي لسوق منصف باي نشريه بشطر الحق!
+- `[07:37]` **Client**: لوزة عندكم باش تجلدوني؟ يا سيدي بطّلت وغدوة نمشي لسوق منصف باي نشريه بشطر الحق!
+- `[07:40]` **Beji**: يا سيدي أجي خوذه بشطر الحق، مبروك عليك بـ 50!
+- `[07:43]` **Beji**: لا ما عادش شاري! نخلّيك باش تدبّر في راسك؟ أعطيني قدري يا سي سليمان، ولّيت تهرب عليا في الـ clients هكا؟
+- `[07:47]` **Beji**: لا ما عادش شاري! انخلّيك باش تدبّر في راسك؟ أعطيني قدري يا سي سليمان، ولّيت تهرب عليا في الـ clients هكا؟
+- `[07:51]` **Beji**: قدري يا سي سليمان، ولّيت تهرب عليا في الـ clients هكا؟
+- `[07:55]` **Slimen**: يا باجي، هكا أنا نهرب عليك في الـ clients؟ نتسمّى منعتك من client!
+- `[07:59]` **Slimen**: منعتك من client! تصوّر لو كان شراه وروّح بيه فرحان شايخ، ويبدا يحط في الأفلام ورا بعضهم، والـ lecteur هذا يفيق بيه طلع حلوزي، بعد ما يحط الفيلم الثالث يتشوش ويتحرق، وإنت ماكش عامل service après-vente، ويرجعلك السيد لهنا، وتحصلك فيه حل وربط! مش نتسمى منعتك من مشكلة كبيرة؟
+- `[08:00]` **Slimen**: تصوّر لو كان شراه وروّح بيه فرحان شايخ، ويبدا يحط في الأفلام ورا بعضهم،
+- `[08:04]` **Slimen**: والـ lecteur هذا يفيق بيه طلع حلوزي، بعد ما يحط الفيلم الثالث يتشوش ويتحرق، وإنت ماكش عامل service après-vente، ويرجعلك السيد لهنا، وتحصلك فيه حل وربط! مش نتسمى منعتك من مشكلة كبيرة؟
+- `[08:06]` **Slimen**: والـ lecteur هذا يفيق بيه طلع حلوزي، بعد ما يحط الفيلم الثالث يتشوش ويتحرق، وإنت ماكش عامل service après-vente، ويرجعلك السيد لهنا، وتحصلك فيه حل وربط! مش نتسمى منعتك من مشكلة كبيرة؟
+- `[08:10]` **Slimen**: الفيلم الثالث يتشوش ويتحرق، وإنت ماكش عامل service après-vente، ويرجعلك السيد لهنا، وتحصلك فيه حل وربط! مش نتسمى منعتك من مشكلة كبيرة؟
+- `[08:13]` **Slimen**: ماكش عامل service après-vente، ويرجعلك السيد لهنا، وتحصلك فيه حل وربط! مش نتسمى منعتك من مشكلة كبيرة؟
+- `[08:17]` **Slimen**: وتحصلك فيه حل وربط! مش نتسمى منعتك من مشكلة كبيرة؟
+- `[08:21]` **Beji**: ما عليكش يا سيدي، اللي نبيعه من غير garantie يتحرق ولا يتشوش ما يهمنيش!
+- `[08:24]` **Beji**: garantie، يتحرق ولا يتشوش ما يهمنيش! سيدي خويا، سبقتني! الله يتولاك يا سبوعي، وإنت عمرك سبقتني في حاجة؟ لا، آه سي سي! جبت التوامة قبلك وفي ليلة! إيه ما ابنها هاذي يا سبوعي، والله فرحتني بيها! باهي... OK، تهنّى تهنّى ما نبطاش. باهي نعملوا قصعة بالعصبان ومشوي فيها البركة، وأنا نشري شوية حلو.
+- `[08:29]` **Sboui**: سيدي خويا، سبقتني! الله يتولاك يا سبوعي، وإنت عمرك سبقتني في حاجة؟ لا، آه سي سي! جبت التوامة قبلك وفي ليلة! إيه ما ابنها هاذي يا سبوعي، والله فرحتني بيها! باهي... OK، تهنّى تهنّى ما نبطاش. باهي نعملوا قصعة بالعصبان ومشوي فيها البركة، وأنا نشري شوية حلو.
+- `[08:33]` **Sboui**: وإنت عمرك سبقتني في حاجة؟ لا، آه سي سي! جبت التوامة قبلك وفي ليلة!
+- `[08:38]` **Slimen**: التوامة قبلك وفي ليلة! إيه ما ابنها هاذي يا سبوعي، والله فرحتني بيها! باهي...
+- `[08:42]` **Slimen**: والله فرحتني بيها! باهي... OK، تهنّى تهنّى ما نبطاش. باهي نعملوا قصعة بالعصبان ومشوي فيها البركة، وأنا نشري شوية حلو.
+- `[08:47]` **Beji**: OK، تهنّى تهنّى ما نبطاش. باهي نعملوا قصعة بالعصبان ومشوي فيها البركة، وأنا نشري شوية حلو.
+- `[08:51]` **Beji**: بالعصبان ومشوي فيها البركة، وأنا نشري شوية حلو. آه حمزة، أماني مازالت ما حضرتش؟
+- `[08:55]` **Fadhila**: مازالت، ماما تسلّم عليكم برشا. يسلّمك ويسلّمها، يعيشك. اسمع حمزة، غدوة الفطور راهو بحذانا. إن شاء الله أمي فضيلة، إن شاء الله. هيّا حمزة نمشيوا. إيه، ما قلتوليش وين ماشيين عاد؟ ثمّ ندوة فكرية في المركز الثقافي. ها، ندوة! الحق الحق، ماشيين للـ bowling! Ciao, ciao! شنوّة هي اللي قالت عليه توا؟ لعبة يا أمي فضيلة، كورة ترميها لازمك تطيّح بيها 10 عروسات صغار، كيف الخمسة كعيبات، تجم تقول! أما الفرق بيناتهم اللي الخمسة كعيبات بلاش، وطرح الـ bowling بـ 5000! يا شومك!
+- `[09:00]` **Guest**: مازالت، ماما تسلّم عليكم برشا. يسلّمك ويسلّمها، يعيشك.
+- `[09:03]` **Fadhila**: يعيشك. اسمع حمزة، غدوة الفطور راهو بحذانا. إن شاء الله أمي فضيلة، إن شاء الله.
+- `[09:06]` **Amani**: إن شاء الله أمي فضيلة، إن شاء الله. هيّا حمزة نمشيوا.
+- `[09:10]` **Fadhila**: نمشيوا. إيه، ما قلتوليش وين ماشيين عاد؟ ثمّ ندوة فكرية في المركز الثقافي. ها، ندوة!
+- `[09:15]` **Guest**: ندوة فكرية في المركز الثقافي. ها، ندوة!
+- `[09:19]` **Amani**: ندوة! الحق الحق، ماشيين للـ bowling! Ciao, ciao!
+- `[09:24]` **Zina**: Ciao! شنوّة هي اللي قالت عليه توا؟ لعبة يا أمي فضيلة، كورة ترميها لازمك تطيّح بيها 10 عروسات صغار، كيف الخمسة كعيبات، تجم تقول! أما الفرق بيناتهم اللي الخمسة كعيبات بلاش، وطرح الـ bowling بـ 5000! يا شومك!
+- `[09:28]` **Zina**: فضيلة، كورة ترميها لازمك تطيّح بيها 10 عروسات صغار، كيف الخمسة كعيبات، تجم تقول! أما الفرق بيناتهم اللي الخمسة كعيبات بلاش، وطرح الـ bowling بـ 5000! يا شومك!
+- `[09:32]` **Zina**: صغار، كيف الخمسة كعيبات، تجم تقول! أما الفرق بيناتهم اللي الخمسة كعيبات بلاش، وطرح الـ bowling بـ 5000! يا شومك!
+- `[09:37]` **Zina**: بيناتهم اللي الخمسة كعيبات بلاش، وطرح الـ bowling بـ 5000! يا شومك!
+- `[09:40]` **Fadhila**: الـ bowling بـ 5000! يا شومك!
+- `[09:42]` **Sboui**: سيدي خويا، شيمشي معايا للرحبة هكا؟ السبوعي، هكا يا أخي ما تعرفش خوك عندي حساسية لصوف العلالش؟ باهي تحب معشّعش؟ السبوعي، لا يعيشك، مشحّم؟ لا، شوفنا وحيد هكا كيف وشيكة، تحبّه plutôt عربي ولاّ غربي؟ شرقي، شرقي! باهي تحبّه بقرون ولاّ بلاش؟ سيدي خويا عيّا بابا، ياخي ناوي تنطح بيه في حي النصر؟ كانش مع الموتورات! يا باجي، باجي! OK، عينك ميزانك، شوفنا وحيد مرفّق واطلع بيه عاد. سامحني، تفضل، قداش؟ 200 دينار. 200 دينار؟ إيه عاد شوية 200 دينار، إنت ما يجيبوش bébé caniche! باهي très bien، هاهم 50 أخرى، أما دبّروا روسكم راهو فيهم حق الجزّار والـ transport! محلاك بقطوسي بعبع وزاد سكينته حافية! وكان ما بقالناش حق الـ transport تو يطلّعه السبوعي على ساقيه! نعم، باهي؟ باش تطلعوا لوين؟ لا، لحي النصر!
+- `[09:47]` **Slimen**: يا أخي ما تعرفش خوك عندي حساسية لصوف العلالش؟
+- `[09:51]` **Beji**: باهي تحب معشّعش؟ السبوعي، لا يعيشك، مشحّم؟ لا، شوفنا وحيد هكا كيف وشيكة، تحبّه plutôt عربي ولاّ غربي؟ شرقي، شرقي! باهي تحبّه بقرون ولاّ بلاش؟ سيدي خويا عيّا بابا، ياخي ناوي تنطح بيه في حي النصر؟ كانش مع الموتورات! يا باجي، باجي! OK، عينك ميزانك، شوفنا وحيد مرفّق واطلع بيه عاد. سامحني، تفضل، قداش؟ 200 دينار. 200 دينار؟ إيه عاد شوية 200 دينار، إنت ما يجيبوش bébé caniche! باهي très bien، هاهم 50 أخرى، أما دبّروا روسكم راهو فيهم حق الجزّار والـ transport! محلاك بقطوسي بعبع وزاد سكينته حافية! وكان ما بقالناش حق الـ transport تو يطلّعه السبوعي على ساقيه! نعم، باهي؟ باش تطلعوا لوين؟ لا، لحي النصر!
+- `[09:56]` **Slimen**: وحيد هكا كيف وشيكة، تحبّه plutôt عربي ولاّ غربي؟ شرقي، شرقي! باهي تحبّه بقرون ولاّ بلاش؟ سيدي خويا عيّا بابا، ياخي ناوي تنطح بيه في حي النصر؟ كانش مع الموتورات! يا باجي، باجي! OK، عينك ميزانك، شوفنا وحيد مرفّق واطلع بيه عاد. سامحني، تفضل، قداش؟ 200 دينار. 200 دينار؟ إيه عاد شوية 200 دينار، إنت ما يجيبوش bébé caniche! باهي très bien، هاهم 50 أخرى، أما دبّروا روسكم راهو فيهم حق الجزّار والـ transport! محلاك بقطوسي بعبع وزاد سكينته حافية! وكان ما بقالناش حق الـ transport تو يطلّعه السبوعي على ساقيه! نعم، باهي؟ باش تطلعوا لوين؟ لا، لحي النصر!
+- `[10:02]` **Beji**: غربي؟ شرقي، شرقي! باهي تحبّه بقرون ولاّ بلاش؟ سيدي خويا عيّا بابا، ياخي ناوي تنطح بيه في حي النصر؟ كانش مع الموتورات! يا باجي، باجي! OK، عينك ميزانك، شوفنا وحيد مرفّق واطلع بيه عاد. سامحني، تفضل، قداش؟ 200 دينار. 200 دينار؟ إيه عاد شوية 200 دينار، إنت ما يجيبوش bébé caniche! باهي très bien، هاهم 50 أخرى، أما دبّروا روسكم راهو فيهم حق الجزّار والـ transport! محلاك بقطوسي بعبع وزاد سكينته حافية! وكان ما بقالناش حق الـ transport تو يطلّعه السبوعي على ساقيه! نعم، باهي؟ باش تطلعوا لوين؟ لا، لحي النصر!
+- `[10:07]` **Sboui**: سيدي خويا عيّا بابا، ياخي ناوي تنطح بيه في حي النصر؟ كانش مع الموتورات! يا باجي، باجي! OK، عينك ميزانك، شوفنا وحيد مرفّق واطلع بيه عاد. سامحني، تفضل، قداش؟ 200 دينار. 200 دينار؟ إيه عاد شوية 200 دينار، إنت ما يجيبوش bébé caniche! باهي très bien، هاهم 50 أخرى، أما دبّروا روسكم راهو فيهم حق الجزّار والـ transport! محلاك بقطوسي بعبع وزاد سكينته حافية! وكان ما بقالناش حق الـ transport تو يطلّعه السبوعي على ساقيه! نعم، باهي؟ باش تطلعوا لوين؟ لا، لحي النصر!
+- `[10:10]` **Slimen**: حي النصر؟ كانش مع الموتورات! يا باجي، باجي! OK، عينك ميزانك، شوفنا وحيد مرفّق واطلع بيه عاد. سامحني، تفضل، قداش؟ 200 دينار. 200 دينار؟ إيه عاد شوية 200 دينار، إنت ما يجيبوش bébé caniche! باهي très bien، هاهم 50 أخرى، أما دبّروا روسكم راهو فيهم حق الجزّار والـ transport! محلاك بقطوسي بعبع وزاد سكينته حافية! وكان ما بقالناش حق الـ transport تو يطلّعه السبوعي على ساقيه! نعم، باهي؟ باش تطلعوا لوين؟ لا، لحي النصر!
+- `[10:13]` **Slimen**: الموتورات! يا باجي، باجي! OK، عينك ميزانك، شوفنا وحيد مرفّق واطلع بيه عاد. سامحني، تفضل، قداش؟ 200 دينار. 200 دينار؟ إيه عاد شوية 200 دينار، إنت ما يجيبوش bébé caniche! باهي très bien، هاهم 50 أخرى، أما دبّروا روسكم راهو فيهم حق الجزّار والـ transport! محلاك بقطوسي بعبع وزاد سكينته حافية! وكان ما بقالناش حق الـ transport تو يطلّعه السبوعي على ساقيه! نعم، باهي؟ باش تطلعوا لوين؟ لا، لحي النصر!
+- `[10:15]` **Slimen**: شوفنا وحيد مرفّق واطلع بيه عاد. سامحني، تفضل، قداش؟ 200 دينار. 200 دينار؟ إيه عاد شوية 200 دينار، إنت ما يجيبوش bébé caniche! باهي très bien، هاهم 50 أخرى، أما دبّروا روسكم راهو فيهم حق الجزّار والـ transport! محلاك بقطوسي بعبع وزاد سكينته حافية! وكان ما بقالناش حق الـ transport تو يطلّعه السبوعي على ساقيه! نعم، باهي؟ باش تطلعوا لوين؟ لا، لحي النصر!
+- `[10:19]` **Slimen**: واطلع بيه عاد. آه، سامحني. تفضل. قداش؟ 200 دينار. 200 دينار؟ إيه عاد شوية 200 دينار، إنت ما يجيبوش bébé caniche! باهي très bien، هاهم 50 أخرى، أما دبّروا روسكم راهو فيهم حق الجزّار والـ transport! محلاك بقطوسي بعبع وزاد سكينته حافية! وكان ما بقالناش حق الـ transport تو يطلّعه السبوعي على ساقيه! نعم، باهي؟ باش تطلعوا لوين؟ لا، لحي النصر!
+- `[10:24]` **Slimen**: سامحني. تفضل. قداش؟ 200 دينار. 200 دينار؟ إيه عاد شوية 200 دينار، إنت ما يجيبوش bébé caniche! باهي très bien، هاهم 50 أخرى، أما دبّروا روسكم راهو فيهم حق الجزّار والـ transport! محلاك بقطوسي بعبع وزاد سكينته حافية! وكان ما بقالناش حق الـ transport تو يطلّعه السبوعي على ساقيه! نعم، باهي؟ باش تطلعوا لوين؟ لا، لحي النصر!
+- `[10:25]` تفضل. قداش؟ 200 دينار. 200 دينار؟ إيه عاد شوية 200 دينار، إنت ما يجيبوش bébé caniche! باهي très bien، هاهم 50 أخرى، أما دبّروا روسكم راهو فيهم حق الجزّار والـ transport! محلاك بقطوسي بعبع وزاد سكينته حافية! وكان ما بقالناش حق الـ transport تو يطلّعه السبوعي على ساقيه! نعم، باهي؟ باش تطلعوا لوين؟ لا، لحي النصر!
+- `[10:27]` **Slimen**: قداش؟ 200 دينار. 200 دينار؟ إيه عاد شوية 200 دينار، إنت ما يجيبوش bébé caniche! باهي très bien، هاهم 50 أخرى، أما دبّروا روسكم راهو فيهم حق الجزّار والـ transport! محلاك بقطوسي بعبع وزاد سكينته حافية! وكان ما بقالناش حق الـ transport تو يطلّعه السبوعي على ساقيه! نعم، باهي؟ باش تطلعوا لوين؟ لا، لحي النصر!
+- `[10:32]` **Slimen**: دينار؟ إنت ما يجيبوش bébé caniche! باهي très bien، هاهم 50 أخرى، أما دبّروا روسكم راهو فيهم حق الجزّار والـ transport! محلاك بقطوسي بعبع وزاد سكينته حافية! وكان ما بقالناش حق الـ transport تو يطلّعه السبوعي على ساقيه! نعم، باهي؟ باش تطلعوا لوين؟ لا، لحي النصر!
+- `[10:35]` **Beji**: très bien، هاهم 50 أخرى، أما دبّروا روسكم راهو فيهم حق الجزّار والـ transport! محلاك بقطوسي بعبع وزاد سكينته حافية! وكان ما بقالناش حق الـ transport تو يطلّعه السبوعي على ساقيه! نعم، باهي؟ باش تطلعوا لوين؟ لا، لحي النصر!
+- `[10:36]` **Slimen**: bien! هاهم 50 أخرى، أما دبّروا روسكم راهو فيهم حق الجزّار والـ transport! محلاك بقطوسي بعبع وزاد سكينته حافية! وكان ما بقالناش حق الـ transport تو يطلّعه السبوعي على ساقيه! نعم، باهي؟ باش تطلعوا لوين؟ لا، لحي النصر!
+- `[10:40]` **Slimen**: حق الجزّار والـ transport! محلاك بقطوسي بعبع وزاد سكينته حافية! وكان ما بقالناش حق الـ transport تو يطلّعه السبوعي على ساقيه! نعم، باهي؟ باش تطلعوا لوين؟ لا، لحي النصر!
+- `[10:43]` **Sboui**: محلاك بقطوسي بعبع وزاد سكينته حافية! وكان ما بقالناش حق الـ transport تو يطلّعه السبوعي على ساقيه! نعم، باهي؟ باش تطلعوا لوين؟ لا، لحي النصر!
+- `[10:47]` **Sboui**: ما بقالناش حق الـ transport تو يطلّعه السبوعي على ساقيه! نعم، باهي؟ باش تطلعوا لوين؟ لا، لحي النصر!
+- `[10:50]` **Beji**: ساقيه! نعم، باهي؟ باش تطلعوا لوين؟ لا، لحي النصر!
+- `[10:57]` **Fadhila**: زنوبة، ياخي كلثوم شبيها ما جاتش نهار الأحد؟ أنت مازال بكري أمي فضيلة، ها هي جات! شوف نحّيتلك شوية نعناع للعصبان، هانا العصبان والله مشيحوه بالشوية، مش مشكل نحطوه في الـ... صباح الخير، نهاركم زين! إيش بيك توا يا بنيتي، تعرفي أول مرة نجي في الـ car قاعدة! ما باهم الكيران نهار الأحد! كي سي ماك تعرف سيدك داود، ماهو مسكين نهار الأحد يصبّح راقد أكثر شوية من العادة، قلتلوش يجهّز فطوره، وولده... ها أنا جبت شقالي معوّل عليكم في شكون ما تقعدش ترجع فيها حاجة. لا يا سيدي عبد القادر! راهي طايحة من الـ moral، نقعد معاكم في الحشمة برك. يزّي الدوّة، الكوجينة تستنى فيك والقضية مركّبة!
+- `[11:01]` **Zina**: نهار الأحد؟ إنت مازال بكري أمي فضيلة، عندك ها هي جات! شوف نحّيتلك شوية نعناع للعصبان، هانا العصبان والله مشيحوه بالشوية، مش مشكل نحطوه في الـ... صباح الخير، نهاركم زين! إيش بيك توا يا بنيتي، تعرفي أول مرة نجي في الـ car قاعدة! ما باهم الكيران نهار الأحد! كي سي ماك تعرف سيدك داود، ماهو مسكين نهار الأحد يصبّح راقد أكثر شوية من العادة، قلتلوش يجهّز فطوره، وولده... ها أنا جبت شقالي معوّل عليكم في شكون ما تقعدش ترجع فيها حاجة. لا يا سيدي عبد القادر! راهي طايحة من الـ moral، نقعد معاكم في الحشمة برك. يزّي الدوّة، الكوجينة تستنى فيك والقضية مركّبة!
+- `[11:03]` **Kalthoum**: ها هي جات! شوف نحّيتلك شوية نعناع للعصبان، هانا العصبان والله مشيحوه بالشوية، مش مشكل نحطوه في الـ... صباح الخير، نهاركم زين! إيش بيك توا يا بنيتي، تعرفي أول مرة نجي في الـ car قاعدة! ما باهم الكيران نهار الأحد! كي سي ماك تعرف سيدك داود، ماهو مسكين نهار الأحد يصبّح راقد أكثر شوية من العادة، قلتلوش يجهّز فطوره، وولده... ها أنا جبت شقالي معوّل عليكم في شكون ما تقعدش ترجع فيها حاجة. لا يا سيدي عبد القادر! راهي طايحة من الـ moral، نقعد معاكم في الحشمة برك. يزّي الدوّة، الكوجينة تستنى فيك والقضية مركّبة!
+- `[11:07]` **Zina**: للعصبان، والله مشّيحوه بالشويّة، مش مشكل نحطوه في الـ... صباح الخير، نهاركم زين! إيش بيك توا يا بنيتي، تعرفي أول مرة نجي في الـ car قاعدة! ما باهم الكيران نهار الأحد! كي سي ماك تعرف سيدك داود، ماهو مسكين نهار الأحد يصبّح راقد أكثر شوية من العادة، قلتلوش يجهّز فطوره، وولده... ها أنا جبت شقالي معوّل عليكم في شكون ما تقعدش ترجع فيها حاجة. لا يا سيدي عبد القادر! راهي طايحة من الـ moral، نقعد معاكم في الحشمة برك. يزّي الدوّة، الكوجينة تستنى فيك والقضية مركّبة!
+- `[11:10]` **Zina**: بالشويّة، مش مشكل نحطوه في الـ... صباح الخير، نهاركم زين! إيش بيك توا يا بنيتي، تعرفي أول مرة نجي في الـ car قاعدة! ما باهم الكيران نهار الأحد! كي سي ماك تعرف سيدك داود، ماهو مسكين نهار الأحد يصبّح راقد أكثر شوية من العادة، قلتلوش يجهّز فطوره، وولده... ها أنا جبت شقالي معوّل عليكم في شكون ما تقعدش ترجع فيها حاجة. لا يا سيدي عبد القادر! راهي طايحة من الـ moral، نقعد معاكم في الحشمة برك. يزّي الدوّة، الكوجينة تستنى فيك والقضية مركّبة!
+- `[11:13]` **Janet**: صباح الخير، نهاركم زين! إيش بيك توا يا بنيتي، تعرفي أول مرة نجي في الـ car قاعدة! ما باهم الكيران نهار الأحد! كي سي ماك تعرف سيدك داود، ماهو مسكين نهار الأحد يصبّح راقد أكثر شوية من العادة، قلتلوش يجهّز فطوره، وولده... ها أنا جبت شقالي معوّل عليكم في شكون ما تقعدش ترجع فيها حاجة. لا يا سيدي عبد القادر! راهي طايحة من الـ moral، نقعد معاكم في الحشمة برك. يزّي الدوّة، الكوجينة تستنى فيك والقضية مركّبة!
+- `[11:19]` **Janet**: بنيتي، تعرفي أول مرة نجي في الـ car قاعدة! ما باهم الكيران نهار الأحد! كي سي ماك تعرف سيدك داود، ماهو مسكين نهار الأحد يصبّح راقد أكثر شوية من العادة، قلتلوش يجهّز فطوره، وولده... ها أنا جبت شقالي معوّل عليكم في شكون ما تقعدش ترجع فيها حاجة. لا يا سيدي عبد القادر! راهي طايحة من الـ moral، نقعد معاكم في الحشمة برك. يزّي الدوّة، الكوجينة تستنى فيك والقضية مركّبة!
+- `[11:23]` **Fadhila**: ما باهم الكيران نهار الأحد! كي صباح ماك تعرف سيدك داود، ماهو مسكين نهار الأحد يصبّح راقد أكثر شوية من العادة، قلتلوش يجهّز فطوره، وولده... ها أنا جبت شقالي معوّل عليكم في شكون ما تقعدش ترجع فيها حاجة. لا يا سيدي عبد القادر! راهي طايحة من الـ moral، نقعد معاكم في الحشمة برك. يزّي الدوّة، الكوجينة تستنى فيك والقضية مركّبة!
+- `[11:26]` **Janet**: داود، ماهو مسكين نهار الأحد يصبّح راقد أكثر شوية من العادة، قلتلوش يجهّز فطوره، وولده... ها أنا جبت شقالي معوّل عليكم في شكون ما تقعدش ترجع فيها حاجة. لا يا سيدي عبد القادر! راهي طايحة من الـ moral، نقعد معاكم في الحشمة برك. يزّي الدوّة، الكوجينة تستنى فيك والقضية مركّبة!
+- `[11:29]` **Janet**: أكثر شوية من العادة، قلتلوش يجهّز فطوره، وولده... ها أنا جبت شقالي معوّل عليكم في شكون ما تقعدش ترجع فيها حاجة. لا يا سيدي عبد القادر! راهي طايحة من الـ moral، نقعد معاكم في الحشمة برك. يزّي الدوّة، الكوجينة تستنى فيك والقضية مركّبة!
+- `[11:33]` **Janet**: وولده... ها أنا جبت شقالي معوّل عليكم في شكون ما تقعدش ترجع فيها حاجة. لا يا سيدي عبد القادر! راهي طايحة من الـ moral، نقعد معاكم في الحشمة برك. يزّي الدوّة، الكوجينة تستنى فيك والقضية مركّبة!
+- `[11:37]` **Janet**: شكون ما تقعدش ترجع فيها حاجة. لا يا سيدي عبد القادر! راهي طايحة من الـ moral، نقعد معاكم في الحشمة برك. يزّي الدوّة، الكوجينة تستنى فيك والقضية مركّبة!
+- `[11:40]` **Fadhila**: لا يا سيدي عبد القادر! راهي طايحة من الـ moral، نقعد معاكم في الحشمة برك. يزّي الدوّة، الكوجينة تستنى فيك والقضية مركّبة!
+- `[11:42]` **Janet**: راهي طايحة من الـ moral، نقعد معاكم في الحشمة برك. يزّي الدوّة، الكوجينة تستنى فيك والقضية مركّبة!
+- `[11:45]` **Fadhila**: برك. يزّي الدوّة، الكوجينة تستنى فيك والقضية مركّبة!
+- `[11:48]` **Fadhila**: مركّبة!
+- `[11:59]` **Fadhila**: نعم سي السبوعي، شريتوه؟ صحّيت، ما قصّرتوش، لا بقّالكم حق الجزّار والـ transport؟ يا ودي مش العلوش، نحكي على الباجي! أمي تعرفيني ما نحملش الدومانات، الحسّ قيّمني قوّمني، ما نحملش نهار تذبحوا في دارك... شكون قالك ذبحوه؟ توا ناخذوا جزّار! يزّي إنتِ من ذاك وقولولي شكون منكم باش تعاونّي على قصّان الخضرة للعصبان؟ باهي، شكون منكم باش تخرج تشري الفحم؟ خضرة والفحم؟ أنا مانيش مشمّرة، وأنا زادة وكان يراني حد يعرفني ليه ليه. ها هاذي قالتلهم اسكتوا عاد، حتى شريان الفحم ولاّ عار؟ يمشي السبوعي! يا سيدي وصل العلوش قدامك وهاني جاي، ماشي... ماشي باش تجيب جزّار بلاش؟ لا، ماشي نشوف السكاكين والطرمبة. ياخي ما سمعتش خوك في التليفون؟ شدّ في يدّه صحيح باش نذبحوه، شنوّة تذبح علوش وحدك؟ نعم، ياخي على كبره هو؟ نمشيله بتاكل ونجيبه مفروش ونسقط عليه بـ coup de poing... يا شومك، يزّي عاد... آه، قول الخير مزيد، قول... السبوعي تعمل مزية تجيب العلوش على الجردينة متاعي... مازالت ختي زينة ذواقة برك! خرّج فيسع خرّج، امشي هزّه حطّه في السطيحة متاع الكوجينة، إيه.
+- `[12:02]` **Fadhila**: السبوعي، شريتوه؟ صحّيت، ما قصّرتوش، لا بقّالكم حق الجزّار والـ transport؟ يا ودي مش العلوش، نحكي على الباجي! أمي تعرفيني ما نحملش الدومانات، الحسّ قيّمني قوّمني، ما نحملش نهار تذبحوا في دارك... شكون قالك ذبحوه؟ توا ناخذوا جزّار! يزّي إنتِ من ذاك وقولولي شكون منكم باش تعاونّي على قصّان الخضرة للعصبان؟ باهي، شكون منكم باش تخرج تشري الفحم؟ خضرة والفحم؟ أنا مانيش مشمّرة، وأنا زادة وكان يراني حد يعرفني ليه ليه. ها هاذي قالتلهم اسكتوا عاد، حتى شريان الفحم ولاّ عار؟ يمشي السبوعي! يا سيدي وصل العلوش قدامك وهاني جاي، ماشي... ماشي باش تجيب جزّار بلاش؟ لا، ماشي نشوف السكاكين والطرمبة. ياخي ما سمعتش خوك في التليفون؟ شدّ في يدّه صحيح باش نذبحوه، شنوّة تذبح علوش وحدك؟ نعم، ياخي على كبره هو؟ نمشيله بتاكل ونجيبه مفروش ونسقط عليه بـ coup de poing... يا شومك، يزّي عاد... آه، قول الخير مزيد، قول... السبوعي تعمل مزية تجيب العلوش على الجردينة متاعي... مازالت ختي زينة ذواقة برك! خرّج فيسع خرّج، امشي هزّه حطّه في السطيحة متاع الكوجينة، إيه.
+- `[12:06]` **Fadhila**: قصّرتوش، ولا بقّالكم حق الجزّار والـ transport؟ يا ودي مش العلوش، نحكي على الباجي! أمي تعرفيني ما نحملش الدومانات، الحسّ قيّمني قوّمني، ما نحملش نهار تذبحوا في دارك... شكون قالك ذبحوه؟ توا ناخذوا جزّار! يزّي إنتِ من ذاك وقولولي شكون منكم باش تعاونّي على قصّان الخضرة للعصبان؟ باهي، شكون منكم باش تخرج تشري الفحم؟ خضرة والفحم؟ أنا مانيش مشمّرة، وأنا زادة وكان يراني حد يعرفني ليه ليه. ها هاذي قالتلهم اسكتوا عاد، حتى شريان الفحم ولاّ عار؟ يمشي السبوعي! يا سيدي وصل العلوش قدامك وهاني جاي، ماشي... ماشي باش تجيب جزّار بلاش؟ لا، ماشي نشوف السكاكين والطرمبة. ياخي ما سمعتش خوك في التليفون؟ شدّ في يدّه صحيح باش نذبحوه، شنوّة تذبح علوش وحدك؟ نعم، ياخي على كبره هو؟ نمشيله بتاكل ونجيبه مفروش ونسقط عليه بـ coup de poing... يا شومك، يزّي عاد... آه، قول الخير مزيد، قول... السبوعي تعمل مزية تجيب العلوش على الجردينة متاعي... مازالت ختي زينة ذواقة برك! خرّج فيسع خرّج، امشي هزّه حطّه في السطيحة متاع الكوجينة، إيه.
+- `[12:10]` **Sboui**: يا ودي مش العلوش، نحكي على الباجي! أمي تعرفيني ما نحملش الدومانات، الحسّ قيّمني قوّمني، ما نحملش نهار تذبحوا في دارك... شكون قالك ذبحوه؟ توا ناخذوا جزّار! يزّي إنتِ من ذاك وقولولي شكون منكم باش تعاونّي على قصّان الخضرة للعصبان؟ باهي، شكون منكم باش تخرج تشري الفحم؟ خضرة والفحم؟ أنا مانيش مشمّرة، وأنا زادة وكان يراني حد يعرفني ليه ليه. ها هاذي قالتلهم اسكتوا عاد، حتى شريان الفحم ولاّ عار؟ يمشي السبوعي! يا سيدي وصل العلوش قدامك وهاني جاي، ماشي... ماشي باش تجيب جزّار بلاش؟ لا، ماشي نشوف السكاكين والطرمبة. ياخي ما سمعتش خوك في التليفون؟ شدّ في يدّه صحيح باش نذبحوه، شنوّة تذبح علوش وحدك؟ نعم، ياخي على كبره هو؟ نمشيله بتاكل ونجيبه مفروش ونسقط عليه بـ coup de poing... يا شومك، يزّي عاد... آه، قول الخير مزيد، قول... السبوعي تعمل مزية تجيب العلوش على الجردينة متاعي... مازالت ختي زينة ذواقة برك! خرّج فيسع خرّج، امشي هزّه حطّه في السطيحة متاع الكوجينة، إيه.
+- `[12:18]` **Slimen**: أمي تعرفيني ما نحملش الدومانات، الحسّ قيّمني قوّمني، ما نحملش نهار تذبحوا في دارك... شكون قالك ذبحوه؟ توا ناخذوا جزّار! يزّي إنتِ من ذاك وقولولي شكون منكم باش تعاونّي على قصّان الخضرة للعصبان؟ باهي، شكون منكم باش تخرج تشري الفحم؟ خضرة والفحم؟ أنا مانيش مشمّرة، وأنا زادة وكان يراني حد يعرفني ليه ليه. ها هاذي قالتلهم اسكتوا عاد، حتى شريان الفحم ولاّ عار؟ يمشي السبوعي! يا سيدي وصل العلوش قدامك وهاني جاي، ماشي... ماشي باش تجيب جزّار بلاش؟ لا، ماشي نشوف السكاكين والطرمبة. ياخي ما سمعتش خوك في التليفون؟ شدّ في يدّه صحيح باش نذبحوه، شنوّة تذبح علوش وحدك؟ نعم، ياخي على كبره هو؟ نمشيله بتاكل ونجيبه مفروش ونسقط عليه بـ coup de poing... يا شومك، يزّي عاد... آه، قول الخير مزيد، قول... السبوعي تعمل مزية تجيب العلوش على الجردينة متاعي... مازالت ختي زينة ذواقة برك! خرّج فيسع خرّج، امشي هزّه حطّه في السطيحة متاع الكوجينة، إيه.
+- `[12:22]` **Slimen**: الحسّ قيّمني قوّمني، ما نحملش نهار تذبحوا في دارك... شكون قالك ذبحوه؟ توا ناخذوا جزّار! يزّي إنتِ من ذاك وقولولي شكون منكم باش تعاونّي على قصّان الخضرة للعصبان؟ باهي، شكون منكم باش تخرج تشري الفحم؟ خضرة والفحم؟ أنا مانيش مشمّرة، وأنا زادة وكان يراني حد يعرفني ليه ليه. ها هاذي قالتلهم اسكتوا عاد، حتى شريان الفحم ولاّ عار؟ يمشي السبوعي! يا سيدي وصل العلوش قدامك وهاني جاي، ماشي... ماشي باش تجيب جزّار بلاش؟ لا، ماشي نشوف السكاكين والطرمبة. ياخي ما سمعتش خوك في التليفون؟ شدّ في يدّه صحيح باش نذبحوه، شنوّة تذبح علوش وحدك؟ نعم، ياخي على كبره هو؟ نمشيله بتاكل ونجيبه مفروش ونسقط عليه بـ coup de poing... يا شومك، يزّي عاد... آه، قول الخير مزيد، قول... السبوعي تعمل مزية تجيب العلوش على الجردينة متاعي... مازالت ختي زينة ذواقة برك! خرّج فيسع خرّج، امشي هزّه حطّه في السطيحة متاع الكوجينة، إيه.
+- `[12:26]` **Fadhila**: شكون قالك ذبحوه؟ توا ناخذوا جزّار! يزّي إنتِ من ذاك وقولولي شكون منكم باش تعاونّي على قصّان الخضرة للعصبان؟ باهي، شكون منكم باش تخرج تشري الفحم؟ خضرة والفحم؟ أنا مانيش مشمّرة، وأنا زادة وكان يراني حد يعرفني ليه ليه. ها هاذي قالتلهم اسكتوا عاد، حتى شريان الفحم ولاّ عار؟ يمشي السبوعي! يا سيدي وصل العلوش قدامك وهاني جاي، ماشي... ماشي باش تجيب جزّار بلاش؟ لا، ماشي نشوف السكاكين والطرمبة. ياخي ما سمعتش خوك في التليفون؟ شدّ في يدّه صحيح باش نذبحوه، شنوّة تذبح علوش وحدك؟ نعم، ياخي على كبره هو؟ نمشيله بتاكل ونجيبه مفروش ونسقط عليه بـ coup de poing... يا شومك، يزّي عاد... آه، قول الخير مزيد، قول... السبوعي تعمل مزية تجيب العلوش على الجردينة متاعي... مازالت ختي زينة ذواقة برك! خرّج فيسع خرّج، امشي هزّه حطّه في السطيحة متاع الكوجينة، إيه.
+- `[12:29]` **Fadhila**: توا ناخذوا جزّار! يزّي إنتِ من ذاك وقولولي شكون منكم باش تعاونّي على قصّان الخضرة للعصبان؟ باهي، شكون منكم باش تخرج تشري الفحم؟ خضرة والفحم؟ أنا مانيش مشمّرة، وأنا زادة وكان يراني حد يعرفني ليه ليه. ها هاذي قالتلهم اسكتوا عاد، حتى شريان الفحم ولاّ عار؟ يمشي السبوعي! يا سيدي وصل العلوش قدامك وهاني جاي، ماشي... ماشي باش تجيب جزّار بلاش؟ لا، ماشي نشوف السكاكين والطرمبة. ياخي ما سمعتش خوك في التليفون؟ شدّ في يدّه صحيح باش نذبحوه، شنوّة تذبح علوش وحدك؟ نعم، ياخي على كبره هو؟ نمشيله بتاكل ونجيبه مفروش ونسقط عليه بـ coup de poing... يا شومك، يزّي عاد... آه، قول الخير مزيد، قول... السبوعي تعمل مزية تجيب العلوش على الجردينة متاعي... مازالت ختي زينة ذواقة برك! خرّج فيسع خرّج، امشي هزّه حطّه في السطيحة متاع الكوجينة، إيه.
+- `[12:30]` **Fadhila**: جزّار! يزّي إنتِ من ذاك وقولولي شكون منكم باش تعاونّي على قصّان الخضرة للعصبان؟ باهي، شكون منكم باش تخرج تشري الفحم؟ خضرة والفحم؟ أنا مانيش مشمّرة، وأنا زادة وكان يراني حد يعرفني ليه ليه. ها هاذي قالتلهم اسكتوا عاد، حتى شريان الفحم ولاّ عار؟ يمشي السبوعي! يا سيدي وصل العلوش قدامك وهاني جاي، ماشي... ماشي باش تجيب جزّار بلاش؟ لا، ماشي نشوف السكاكين والطرمبة. ياخي ما سمعتش خوك في التليفون؟ شدّ في يدّه صحيح باش نذبحوه، شنوّة تذبح علوش وحدك؟ نعم، ياخي على كبره هو؟ نمشيله بتاكل ونجيبه مفروش ونسقط عليه بـ coup de poing... يا شومك، يزّي عاد... آه، قول الخير مزيد، قول... السبوعي تعمل مزية تجيب العلوش على الجردينة متاعي... مازالت ختي زينة ذواقة برك! خرّج فيسع خرّج، امشي هزّه حطّه في السطيحة متاع الكوجينة، إيه.
+- `[12:35]` **Fadhila**: تعاونّي على قصّان الخضرة للعصبان؟ باهي، شكون منكم باش تخرج تشري الفحم؟ خضرة والفحم؟ أنا مانيش مشمّرة، وأنا زادة وكان يراني حد يعرفني ليه ليه. ها هاذي قالتلهم اسكتوا عاد، حتى شريان الفحم ولاّ عار؟ يمشي السبوعي! يا سيدي وصل العلوش قدامك وهاني جاي، ماشي... ماشي باش تجيب جزّار بلاش؟ لا، ماشي نشوف السكاكين والطرمبة. ياخي ما سمعتش خوك في التليفون؟ شدّ في يدّه صحيح باش نذبحوه، شنوّة تذبح علوش وحدك؟ نعم، ياخي على كبره هو؟ نمشيله بتاكل ونجيبه مفروش ونسقط عليه بـ coup de poing... يا شومك، يزّي عاد... آه، قول الخير مزيد، قول... السبوعي تعمل مزية تجيب العلوش على الجردينة متاعي... مازالت ختي زينة ذواقة برك! خرّج فيسع خرّج، امشي هزّه حطّه في السطيحة متاع الكوجينة، إيه.
+- `[12:39]` **Fadhila**: للعصبان؟ باهي، شكون منكم باش تخرج تشري الفحم؟ خضرة والفحم؟ أنا مانيش مشمّرة، وأنا زادة وكان يراني حد يعرفني ليه ليه. ها هاذي قالتلهم اسكتوا عاد، حتى شريان الفحم ولاّ عار؟ يمشي السبوعي! يا سيدي وصل العلوش قدامك وهاني جاي، ماشي... ماشي باش تجيب جزّار بلاش؟ لا، ماشي نشوف السكاكين والطرمبة. ياخي ما سمعتش خوك في التليفون؟ شدّ في يدّه صحيح باش نذبحوه، شنوّة تذبح علوش وحدك؟ نعم، ياخي على كبره هو؟ نمشيله بتاكل ونجيبه مفروش ونسقط عليه بـ coup de poing... يا شومك، يزّي عاد... آه، قول الخير مزيد، قول... السبوعي تعمل مزية تجيب العلوش على الجردينة متاعي... مازالت ختي زينة ذواقة برك! خرّج فيسع خرّج، امشي هزّه حطّه في السطيحة متاع الكوجينة، إيه.
+- `[12:40]` **Fadhila**: باهي، شكون منكم باش تخرج تشري الفحم؟ خضرة والفحم؟ أنا مانيش مشمّرة، وأنا زادة وكان يراني حد يعرفني ليه ليه. ها هاذي قالتلهم اسكتوا عاد، حتى شريان الفحم ولاّ عار؟ يمشي السبوعي! يا سيدي وصل العلوش قدامك وهاني جاي، ماشي... ماشي باش تجيب جزّار بلاش؟ لا، ماشي نشوف السكاكين والطرمبة. ياخي ما سمعتش خوك في التليفون؟ شدّ في يدّه صحيح باش نذبحوه، شنوّة تذبح علوش وحدك؟ نعم، ياخي على كبره هو؟ نمشيله بتاكل ونجيبه مفروش ونسقط عليه بـ coup de poing... يا شومك، يزّي عاد... آه، قول الخير مزيد، قول... السبوعي تعمل مزية تجيب العلوش على الجردينة متاعي... مازالت ختي زينة ذواقة برك! خرّج فيسع خرّج، امشي هزّه حطّه في السطيحة متاع الكوجينة، إيه.
+- `[12:44]` **Zina**: الفحم؟ خضرة والفحم؟ أنا مانيش مشمّرة، وأنا زادة وكان يراني حد يعرفني ليه ليه. ها هاذي قالتلهم اسكتوا عاد، حتى شريان الفحم ولاّ عار؟ يمشي السبوعي! يا سيدي وصل العلوش قدامك وهاني جاي، ماشي... ماشي باش تجيب جزّار بلاش؟ لا، ماشي نشوف السكاكين والطرمبة. ياخي ما سمعتش خوك في التليفون؟ شدّ في يدّه صحيح باش نذبحوه، شنوّة تذبح علوش وحدك؟ نعم، ياخي على كبره هو؟ نمشيله بتاكل ونجيبه مفروش ونسقط عليه بـ coup de poing... يا شومك، يزّي عاد... آه، قول الخير مزيد، قول... السبوعي تعمل مزية تجيب العلوش على الجردينة متاعي... مازالت ختي زينة ذواقة برك! خرّج فيسع خرّج، امشي هزّه حطّه في السطيحة متاع الكوجينة، إيه.
+- `[12:47]` **Janet**: والفحم؟ أنا مانيش مشمّرة، وأنا زادة، وكان يراني حد يعرفني ليه ليه. ها هاذي قالتلهم اسكتوا عاد، حتى شريان الفحم ولاّ عار؟ يمشي السبوعي! يا سيدي وصل العلوش قدامك وهاني جاي، ماشي... ماشي باش تجيب جزّار بلاش؟ لا، ماشي نشوف السكاكين والطرمبة. ياخي ما سمعتش خوك في التليفون؟ شدّ في يدّه صحيح باش نذبحوه، شنوّة تذبح علوش وحدك؟ نعم، ياخي على كبره هو؟ نمشيله بتاكل ونجيبه مفروش ونسقط عليه بـ coup de poing... يا شومك، يزّي عاد... آه، قول الخير مزيد، قول... السبوعي تعمل مزية تجيب العلوش على الجردينة متاعي... مازالت ختي زينة ذواقة برك! خرّج فيسع خرّج، امشي هزّه حطّه في السطيحة متاع الكوجينة، إيه.
+- `[12:52]` **Janet**: يراني حد يعرفني ليه ليه. ها هاذي قالتلهم اسكتوا عاد، حتى شريان الفحم ولاّ عار؟ يمشي السبوعي! يا سيدي وصل العلوش قدامك وهاني جاي، ماشي... ماشي باش تجيب جزّار بلاش؟ لا، ماشي نشوف السكاكين والطرمبة. ياخي ما سمعتش خوك في التليفون؟ شدّ في يدّه صحيح باش نذبحوه، شنوّة تذبح علوش وحدك؟ نعم، ياخي على كبره هو؟ نمشيله بتاكل ونجيبه مفروش ونسقط عليه بـ coup de poing... يا شومك، يزّي عاد... آه، قول الخير مزيد، قول... السبوعي تعمل مزية تجيب العلوش على الجردينة متاعي... مازالت ختي زينة ذواقة برك! خرّج فيسع خرّج، امشي هزّه حطّه في السطيحة متاع الكوجينة، إيه.
+- `[12:55]` **Fadhila**: اسكتوا عاد، حتى شريان الفحم ولاّ عار؟ يمشي السبوعي! يا سيدي وصل العلوش قدامك وهاني جاي، ماشي... ماشي باش تجيب جزّار بلاش؟ لا، ماشي نشوف السكاكين والطرمبة. ياخي ما سمعتش خوك في التليفون؟ شدّ في يدّه صحيح باش نذبحوه، شنوّة تذبح علوش وحدك؟ نعم، ياخي على كبره هو؟ نمشيله بتاكل ونجيبه مفروش ونسقط عليه بـ coup de poing... يا شومك، يزّي عاد... آه، قول الخير مزيد، قول... السبوعي تعمل مزية تجيب العلوش على الجردينة متاعي... مازالت ختي زينة ذواقة برك! خرّج فيسع خرّج، امشي هزّه حطّه في السطيحة متاع الكوجينة، إيه.
+- `[12:58]` **Fadhila**: السبوعي! يا سيدي وصل العلوش قدامك وهاني جاي، ماشي... ماشي باش تجيب جزّار بلاش؟ لا، ماشي نشوف السكاكين والطرمبة. ياخي ما سمعتش خوك في التليفون؟ شدّ في يدّه صحيح باش نذبحوه، شنوّة تذبح علوش وحدك؟ نعم، ياخي على كبره هو؟ نمشيله بتاكل ونجيبه مفروش ونسقط عليه بـ coup de poing... يا شومك، يزّي عاد... آه، قول الخير مزيد، قول... السبوعي تعمل مزية تجيب العلوش على الجردينة متاعي... مازالت ختي زينة ذواقة برك! خرّج فيسع خرّج، امشي هزّه حطّه في السطيحة متاع الكوجينة، إيه.
+- `[13:01]` **Sboui**: يا سيدي وصل العلوش قدامك وهاني جاي، ماشي... ماشي باش تجيب جزّار بلاش؟ لا، ماشي نشوف السكاكين والطرمبة. ياخي ما سمعتش خوك في التليفون؟ شدّ في يدّه صحيح باش نذبحوه، شنوّة تذبح علوش وحدك؟ نعم، ياخي على كبره هو؟ نمشيله بتاكل ونجيبه مفروش ونسقط عليه بـ coup de poing... يا شومك، يزّي عاد... آه، قول الخير مزيد، قول... السبوعي تعمل مزية تجيب العلوش على الجردينة متاعي... مازالت ختي زينة ذواقة برك! خرّج فيسع خرّج، امشي هزّه حطّه في السطيحة متاع الكوجينة، إيه.
+- `[13:05]` **Slimen**: ماشي باش تجيب جزّار بلاش؟ لا، ماشي نشوف السكاكين والطرمبة. ياخي ما سمعتش خوك في التليفون؟ شدّ في يدّه صحيح باش نذبحوه، شنوّة تذبح علوش وحدك؟ نعم، ياخي على كبره هو؟ نمشيله بتاكل ونجيبه مفروش ونسقط عليه بـ coup de poing... يا شومك، يزّي عاد... آه، قول الخير مزيد، قول... السبوعي تعمل مزية تجيب العلوش على الجردينة متاعي... مازالت ختي زينة ذواقة برك! خرّج فيسع خرّج، امشي هزّه حطّه في السطيحة متاع الكوجينة، إيه.
+- `[13:08]` **Fadhila**: ياخي ما سمعتش خوك في التليفون؟ شدّ في يدّه صحيح باش نذبحوه، شنوّة تذبح علوش وحدك؟ نعم، ياخي على كبره هو؟ نمشيله بتاكل ونجيبه مفروش ونسقط عليه بـ coup de poing... يا شومك، يزّي عاد... آه، قول الخير مزيد، قول... السبوعي تعمل مزية تجيب العلوش على الجردينة متاعي... مازالت ختي زينة ذواقة برك! خرّج فيسع خرّج، امشي هزّه حطّه في السطيحة متاع الكوجينة، إيه.
+- `[13:10]` **Slimen**: شدّ في يدّه صحيح باش نذبحوه، شنوّة تذبح علوش وحدك؟ نعم، ياخي على كبره هو؟ نمشيله بتاكل ونجيبه مفروش ونسقط عليه بـ coup de poing... يا شومك، يزّي عاد... آه، قول الخير مزيد، قول... السبوعي تعمل مزية تجيب العلوش على الجردينة متاعي... مازالت ختي زينة ذواقة برك! خرّج فيسع خرّج، امشي هزّه حطّه في السطيحة متاع الكوجينة، إيه.
+- `[13:13]` **Sboui**: نعم، ياخي على كبره هو؟ نمشيله بتاكل ونجيبه مفروش ونسقط عليه بـ coup de poing... يا شومك، يزّي عاد... آه، قول الخير مزيد، قول... السبوعي تعمل مزية تجيب العلوش على الجردينة متاعي... مازالت ختي زينة ذواقة برك! خرّج فيسع خرّج، امشي هزّه حطّه في السطيحة متاع الكوجينة، إيه.
+- `[13:17]` **Sboui**: مفروش ونسقط عليه بـ coup de poing... يا شومك، يزّي عاد... آه، قول الخير مزيد، قول... السبوعي تعمل مزية تجيب العلوش على الجردينة متاعي... مازالت ختي زينة ذواقة برك! خرّج فيسع خرّج، امشي هزّه حطّه في السطيحة متاع الكوجينة، إيه.
+- `[13:19]` **Sboui**: بـ coup de poing!
+- `[13:21]` **Sboui**: Coup de poing!
+- `[13:23]` **Fadhila**: يا شومك! يزّي عاد...
+- `[13:26]` **Fadhila**: حسّك جبتله يزّينا عاد.
+- `[13:29]` **Beji**: آه، قول الخير مزيد، قول...
+- `[13:33]` **Slimen**: قول للسبوعي تعمل مزية تجيب العلوش على الجردينة متاعي...
+- `[13:37]` **Fadhila**: مازال، ختي زينة ذوّاقة برك! خرّج فيسع خرّج، امشي هزّه حطّه في السطيحة متاع الكوجينة، إيه.
+- `[13:41]` **Fadhila**: خرّج، امشي هزّه حطّه في السطيحة متاع الكوجينة، إيه.
+- `[13:45]` **Fadhila**: إيه إيه.
+- `[13:49]` **Janet**: إيه، وعزّة وينو؟ جيب...
+- `[13:57]` **Janet**: أعجل هاو التاكسي قاعد يستنّى، فيسع فيسع ماشي...
+- `[14:03]` **Sboui**: بكري أنا وياك نهزّوا التوامة وفوشيكة يهبّط
+- `[14:06]` **Fouchika**: الدبش. شنوّة هالدبش هذا الكلّ؟ ياخي ناقلين للنصر؟
+- `[14:09]` **Fouchika**: تي ما قلتليش بربّي راني كريت كميونة هاك نهزّوا
+- `[14:13]` **Janet**: آدي في كميونة! بسم الله على ولادي، هيّا يا...
+- `[14:18]` **Janet**: هبّط الدبش ويزّي بلا تشكّي، وما تنساش باش
+- `[14:21]` **Fouchika**: تجبد الباب وراك. حاضر حاضر يا لالة جنات، أمّا
+- `[14:25]` **Fouchika**: راهو التاكسي باش يطلب الزيادة على الدبش هذا الكلّ.
+- `[14:28]` **Janet**: مش مشكلة، إنت ادفع الـ course وادفع
+- `[14:35]` **Janet**: الزيادة. هيّا إنتوما تحرّكوا، كمّلوا لمّوا الطاولة
+- `[14:39]` **Fadhila**: وادخلوا للكوجينة.
+- `[14:40]` **Fadhila**: يلاّ الحكر صحّة بابا، وإنت أخفف روحك عيّش
+- `[14:44]` **Fadhila**: ولدي، جيبو فحم زيتون، تهنّى، هاو الكلّ هوني...
+- `[14:49]` **Sboui**: متاع الشيشة 100% تلقاه عند الحمّاص، نعّتلك...
+- `[14:56]` **Slimen**: أمي!
+- `[14:58]` **Slimen**: هذا اللي جبته خدم لك خدمة ساقطة، شنيّة؟
+- `[15:01]` **Slimen**: إن شاء الله خير؟ عمل fuite في بلاصة الماء...
+- `[15:05]` **Slimen**: الجعبة متاع الماء راكبة مالسطح، شدّ في...
+- `[15:08]` **Slimen**: شعرك أ سبوعي! وكيفاش عرفت؟ إنت ربطت بيه العلوش
+- `[15:13]` **Slimen**: ياخي خلعت؟ أمان يا سبوعي برا يقلع ذرّك!
+- `[15:18]` **Fadhila**: بالزّرّ بالزّرّ عليه! ش تعمل يا سليمان، لازم من
+- `[15:22]` **Fadhila**: العرك على الصباح؟ دفعت البلاء، هيّا برا فيسع
+- `[15:24]` **Slimen**: يجيب الفحم. يا أمي راهو قلع جعبة الماء!
+- `[15:28]` **Fadhila**: وخيّي صغير ما يعرفش، وكانك على الجعبة ترجع...
+- `[15:31]` **Slimen**: و très très bien! باهي يا أمي، ربّي يعدّي هالنهار على خير.
+- `[15:35]` **Slimen**: على خير.
+- `[15:37]` **Amani**: حقا بابا بربّي، أصل عادة تسييل الدم هذي
+- `[15:41]` **Slimen**: منين جات؟ ما نعرفش، أمّا sûrement واحد مقلّي ما
+- `[15:45]` **Slimen**: يعرفوش يصرف اللحم، في نهار ظهرلو باش يدشّن
+- `[15:49]` **Slimen**: دار من ديارو الجدد، مشى ذبح علوش، ياخي ولاّو
+- `[15:52]` **Slimen**: تبعوه جيرانه وجيران جيرانه. أمّا خير ولاّ...
+- `[15:55]` **Zina**: تراسلهم يحاولوا بنارهم... الـ garage حالة يا
+- `[15:58]` **Zina**: كلثوم! ها الاثنين نظّفهم والزايد الكلّ لوحو. لا
+- `[16:01]` **Fadhila**: خويتي ما يلوح حتّى شي، سليمان يموت على الخردة،
+- `[16:04]` **Fadhila**: قال كلّ شي يصلح!
+- `[16:10]` **Hamza**: يصلح. أهلا!
+- `[16:12]` **Fadhila**: حمزة! صباح الخير يا حمزة، عسلامة...
+- `[16:17]` **Hamza**: متكّلين على ربّي، معقول طاطا نغلط في
+- `[16:20]` **Hamza**: روحي! أنا جيت بكري قلت نعاون، حسّكم في حاجة...
+- `[16:25]` **Fadhila**: إيه، معملين عليك باش تذبح العلوش.
+- `[16:31]` **Hamza**: أنا؟! والله ما نجم، شوفلك معاك... برا سليمان
+- `[16:36]` **Hamza**: في الصالون.
+- `[16:39]` **Fadhila**: ياخي ريت؟ تفليش، يتقذّف مسيكين صغير! شنوّة مسيكين صغير؟
+- `[16:45]` **Fadhila**: يا ناري، غير ذريّت قلوب رهيفة والله!
+- `[16:49]` **Fadhila**: يا سيدي داود، في عمره يتكّى على عصا! بربّي
+- `[16:52]` **Zina**: شمدخّل هذا في هذا؟ هو سليمان مثلا ما يذبحش
+- `[16:56]` **Fadhila**: وما يحملش الدم. لا لا يا مرا ما تقوليش هالكلام!
+- `[16:59]` **Zina**: الكلام! خويا يخاف من الدم؟ ما قلتلكش يخاف،
+- `[17:02]` **Zina**: أنا قلتلك ما يحملش منظر الدم. وما عمرك تسمع
+- `[17:05]` **Fadhila**: براجل ما يحملش الدم؟! باهي باهي، برّا توّا امشي
+- `[17:08]` **Fadhila**: نظّف السطح الفوقاني ونحّي الحوايج مالشريطة،
+- `[17:11]` **Fadhila**: نذبحو العلوش غادي، وأنا هاني ماشية نبدّل
+- `[17:14]` **Slimen**: الحوايج. تعرف حمزة، حتّى أنا كيفك بالضبط،
+- `[17:18]` **Hamza**: ما نحملش نشوف الدم. حتّى إنت hématophobe طاطا...؟
+- `[17:22]` **Slimen**: وتعرف الـ hématophobie
+- `[17:23]` **Hamza**: زادة؟ عاد شكون ما يعرفش مرض الخوف من الدم؟
+- `[17:27]` **Slimen**: فمّ السبوعي ما تحكي عليه! لا نحكيو على السبوعي، نحكيو على الـ
+- `[17:32]` **Slimen**: phobie اللي نعاني منها أنا ملّي تولّدت سيادتك!
+- `[17:36]` **Sboui**: جبت الفحم! هاني جايب معايا فحم spécial...
+- `[17:45]` **Slimen**: مالحمّاص؟ يا عباد ربّي، هذا باش نشويو بيه علوش؟!
+- `[17:51]` **Slimen**: علوش على كبره!
+- `[17:55]` **Slimen**: العلوش! فحم حجري شيشة مش فحم normal يا
+- `[18:00]` **Slimen**: ولدي! باش نعملو راهو barbecue، مش chicha party!
+- `[18:04]` **Sboui**: وكيما قاللك، يلزم فحم normal. ما لقيتش
+- `[18:07]` **Slimen**: منّه هوني! باهي، نكلّم الباجي وإلا فوشيكة، واحد
+- `[18:10]` **Slimen**: منهم نقلّو يجيب معاه
+- `[18:15]` **Fadhila**: الفحم. سبوعي جيت؟
+- `[18:18]` **Fadhila**: باهي، من بعد امشي اشري الخبز
+- `[18:21]` **Sboui**: والماء، وبعد الباجي يذبح العلوش. نمشي للباجي
+- `[18:25]` **Sboui**: يذبح؟ الباجي هو فالح هذاكا في الذبيحة؟ يا ولدي
+- `[18:30]` **Sboui**: مانيش على الذبيحة، أمّا الباجي عرق برّاني وحرش،
+- `[18:33]` **Sboui**: يعني بالعربي مرّقي، ناس الزرّ... قول بالعربي
+- `[18:37]` **Fadhila**: ما قلناش حق الجزّار هذا اللي بيك؟ علاش ما
+- `[18:41]` **Sboui**: قلتليش راهو زدت طرف فلوس يا أمي، هاني نذبح...
+- `[18:46]` **Sboui**: العلوش! هاو معايا الباجي يعلّمني، وناس ما حشّ...
+- `[18:50]` **Sboui**: العين، يا لله يسوّيني، يا لله يسوّيني!
+- `[18:54]` **Sboui**: ويحب يذبح! لا ما تخافش، مانيش خواف!
+- `[18:59]` **Slimen**: أنا قلت خواف؟ أنا قلت ما نحملش نشوفو، دمّك...
+- `[19:03]` **Fadhila**: والله عندو الحق، هاي فرصة باش يتعلّم يذبح
+- `[19:06]` **Slimen**: زادة! هيا اخلط عليّ، صحّ عليك، تو نشوفوك
+- `[19:12]` **Slimen**: تجي تسقط عليه وهو يغزرلك ويبدا خايف،
+- `[19:16]` **Slimen**: نشوفو وقتها عندك قلب باش تذبحو وإلا لا.
+- `[19:20]` **Sboui**: تشوف الرجال، إيه!
+- `[19:25]` **Hamza**: تعمل هكا... ما طلعتش hématophobe بركة، أمّا
+- `[19:29]` **Hamza**: sentimental!
+- `[19:31]` **Sboui**: شنيّة أنا sentimental؟ لا لا، pas du tout!
+- `[19:39]` **Zina**: مرحبا! مرحبا بـ madame فوفة، شحوالك لاباس؟
+- `[19:43]` **Foufa**: لاباس. خشّيتو مع بعضكم؟ إي والله تقابلنا قدّام
+- `[19:46]` **Zina**: الدار، شفت؟ القلب على القلب يا كنتو!
+- `[19:50]` **Slimen**: مرحبا مرحبا يا لالة، يا لالة فوفة!
+- `[19:55]` **Slimen**: شحوالك؟ والله لاباس. ياخي وين سي الطيّب؟
+- `[19:58]` **Foufa**: خلّيتو يڤاري في الكرهبة. اتفضّل، اتفضّل، مرحبا
+- `[20:02]` **Slimen**: بالقنوت، مرحبا بالنور، مرحبا بالوجه السمح، على
+- `[20:08]` **Azza**: السلامة!
+- `[20:09]` **Zina**: عزّة!
+- `[20:11]` **Fouchika**: بعيدك!
+- `[20:14]` **Slimen**: فوشيكة، راك رحمان في النزلة! الله غالب خويا
+- `[20:17]` **Fouchika**: سليمان، هذاكا حال اللي عندو صاحب اسمو
+- `[20:20]` **Fouchika**: سبوعي!
+- `[20:21]` **Taieb**: ادخل سي الطيّب! شحوالك خويا؟ الحمد لله.
+- `[20:29]` **Slimen**: شنوّة؟ ساعة تڤاري في الكرهبة؟ ما تقوليش
+- `[20:31]` **Taieb**: ماخذ بالعقل... يا خويا غالي، إنت الـ garage
+- `[20:34]` **Taieb**: متاعكم ضيّق وأنا الكرهبة الجديدة كبيرة شويّة. شنوّة؟
+- `[20:38]` **Taieb**: déjà طلعتلك؟ نعم يا سيدي، مازلت شريتها من
+- `[20:42]` **Taieb**: معرض فرانكفورت، والكعبة الأولى تحوّس في
+- `[20:44]` **Slimen**: البلاد. آه، هاذي لازمها زادة زوز بيوت وكوجينة!
+- `[20:48]` **Fouchika**: على الأكس، خويا سليمان وين الـ barbecue نشعلوه؟
+- `[20:53]` **Slimen**: يعطيك الصحّة يا فوشيكة، في الـ garage. والله
+- `[20:56]` **Taieb**: فكّرتني! فوشيكة، يعيّش ولدي، امشي للكرهبة
+- `[20:59]` **Fouchika**: متاعي وجيبنا الـ glacière مالـ malle. حاضر سي
+- `[21:02]` **Taieb**: الطيّب. الـ glacière شنوّة؟ يا سلومة ياخي
+- `[21:05]` **Slimen**: هو يجي barbecue من غير glacière؟ آه صحيح صحيح،
+- `[21:09]` **Slimen**: ما...
+- `[21:13]` **Slimen**: ...يجيش! تسمعوا بيها عيطة وشهود على ذبيحة؟ je m'en fous!
+- `[21:17]` **Taieb**: علاش؟ ثمّة صارت حاجة؟ لا، نحكي على علاش...
+- `[21:20]` **Slimen**: بيني وبينك ربّي، تقولي je m'en fous، زعمة يكفينا الكلّ؟
+- `[21:23]` **Taieb**: قولي زعمة؟ دورت كلّ شي ما تجيش عصبان!
+- `[21:28]` **Slimen**: صحّة عليكم! يعطيك الصحّة يا باجي! أها،
+- `[21:31]` **Beji**: اصبر فوشيكة بشويّة مالك لا...
+- `[21:35]` **Beji**: علاش تخاف؟ هذي الأثناء أوقات العمل...
+- `[21:39]` **Slimen**: لا يا أخي، ما تعرفوش هذا كي يعمل حاجة ياخذ
+- `[21:41]` **Slimen**: الـ commission متاعو. إنت شنيّة يا باجي، ياخي مشتاق
+- `[21:44]` **Slimen**: اللحم؟ أنا كيفك؟ آه، تعرفش كيفاش يا باجي؟
+- `[21:48]` **Slimen**: نوزنوه قبل المشوي وبعد المشوي ونشوفو
+- `[21:52]` **Slimen**: قدّاش! أهلا أهلا بالسبوعي! شنوّة يا بابا،
+- `[21:57]` **Slimen**: قدّيت روحك؟ علاه تبكي؟ ما تقوليش على خاطر
+- `[22:02]` **Beji**: العلوش! لا، يبكي على خاطر ما نجّمش يسقط عليه!
+- `[22:07]` **Sboui**: آه، مش قلتلي ما عندك كان الرجال؟ أما ما طاوعنيش
+- `[22:14]` **Slimen**: قلبي! باهي يزّي من النواحة وشوف الباب، باجي...
+- `[22:19]` **Slimen**: باجي، اغسل يديك وجي اعمل كويّس jus بالـ glaçons!
+- `[22:23]` **Beji**: جيب الـ glacière! آه فهمتك، هاني جاي.
+- `[22:30]` **Douja**: آه! شنوّة هالسكّينة؟! بسم الله
+- `[22:34]` **Douja**: العظيم! على سلامتكم! فجعني سبوعي، الله لا
+- `[22:38]` **Sboui**: يفجّعك يا لالة دوجة! ياخي ما فيبالكش اللي
+- `[22:40]` **Sboui**: مستدعين Jack l'Éventreur
+- `[22:43]` **Douja**: للفطور؟ الله يعينك يا فوشيكة! يعيّشك! ما أبنّ
+- `[22:47]` **Fouchika**: ريحة المشوي متاعك! يعيّشك يا لالة دوجة، تعرف على
+- `[22:50]` **Sboui**: الفازة هذي باش نخلّي لك أحسن لحمة. نعم؟ باش...
+- `[22:55]` **Sboui**: تاخذوا أحسن لحمة؟ ليّ أنا، شبيك إنت خالتي جنات؟
+- `[23:00]` **Douja**: وآه يا سيدي كول صحّة وشفاء.
+- `[23:06]` **Slimen**: سبوعي، يظهرلي ناقصين بلاصة. Salut tout
+- `[23:09]` **Zina**: le monde! أهلا ماما! أهلا أهلا أختي دوجة،
+- `[23:13]` **Douja**: ça va، إنت وينك؟ آه بيك، توحّشتك زينوبة! يا
+- `[23:17]` **Douja**: مرحبا بيك في دويرتك أختي
+- `[23:20]` **Fadhila**: فضيلة! شنوّة ماما، الكبر هذا بكلّو وتسمّي
+- `[23:23]` **Janet**: فيها دويرة؟! عندها الحق، ما تولّي دار وكاملة
+- `[23:27]` **Slimen**: إلا ما تتبارك... بناقص سبوعي! مالا إيه ونزيدو نسيّلو
+- `[23:30]` **Slimen**: الدم!
+- `[23:32]` **Janet**: جوجو! مرحبا بيك أختي!
+- `[23:36]` **Douja**: جنات! فوفة، وينك وينك هالـ
+- `[23:40]` **Foufa**: غيبة؟ والله هاك تشوف، حبّيت... ما عادش نتحرّك
+- `[23:45]` **Douja**: برشا. فوفة عزيزة، ربّي يوصّل بالسالم، ما
+- `[23:50]` **Fadhila**: يقولوها... وينهم الجداد؟ آه في بيتي ترقد فيه
+- `[23:54]` **Azza**: التوامة، جبتهم؟ لا، خلّيتهم يعسّو على الدار!
+- `[23:59]` **Azza**: وشوف قبل ما يعملو... أختي
+- `[24:08]` **Fadhila**: فضيلة! آه وحمزة! حاصله وحدك يا حمزة اتفضّل.
+- `[24:13]` خلّيه عندك...
+- `[24:14]` خلّيه عندك، ما حبّش، خلّيه.
+- `[24:22]` عنديش... صحّة!
+- `[24:24]` **Zina**: دبّرها! سليمان، عندك téléphone، إن شاء الله خير.
+- `[24:29]` **Slimen**: دقيقة...
+- `[24:30]` **Slimen**: اخرج سبوعي.
+- `[24:33]` **Beji**: جيبلي السخّانة.
+- `[24:42]` **Beji**: تشوّط اللحم...
+- `[25:11]` **Sboui**: شكون؟
+- `[25:12]` **Sboui**: شرب؟ شكون؟
+- `[25:14]` **Fouchika**: شرب...
+- `[25:17]` **Fouchika**: وكاس...
+- `[25:20]` **Beji**: الـ jus...
+- `[25:24]` **Sboui**: فوشيكة لا!
+- `[25:27]` **Fouchika**: ذوبح... هزّو للجماعة لداخل.
+- `[25:45]` **Foufa**: هاو نقولك الحق أختي عزّة، أنا خايفة شويّة.
+- `[25:50]` **Azza**: ما تخافش والله لا تخاف، هاني أنا اللي
+- `[25:53]` **Azza**: نقولك، زوز تبارك الله وصحتهم والحمد لله
+- `[25:57]` **Sboui**: لاباس. باهي يا أمي فضيلة، باهي زينوبة!
+- `[26:01]` **Sboui**: ياخي شبيكم؟ حطّلنا مزيكا فوفة، قوم حطّلنا حاجة...
+- `[26:11]` **Slimen**: قوم! مرحبا بيكم، مرحبا، الدار نوّرت، زارتنا
+- `[26:20]` **Slimen**: البركة! قوم قوم قوم، هزّ اشطح معانا شويّة! ماما
+- `[26:24]` **Hamza**: ما تحبّنيش يا لالة... يطلع من...
+- `[26:43]` **Zina**: حطّ غادي في الكوجينة وإنت هوني... الله غالب
+- `[26:48]` **Fadhila**: أخيتي نسمع...
+- `[26:49]` **Sboui**: ما تشدّش، اخرج، قلّي ما نشدّش!
+- `[26:59]` **Slimen**: وتوّا يا سيدي، عندنا رجال
+- `[27:01]` **Slimen**: يشطحو، رجال مصفّيين وما فيناش...
+- `[27:07]` **Sboui**: حدّدوه يا حوتة؟ قوم، يزّي عاد، لا يجي يا
+- `[27:12]` **Fadhila**: فضيلة! كلّم
+- `[27:14]` **Zina**: ولدك! المشوي على الطاولة!
+- `[27:19]` **Sboui**: يا خي محشوم أنا؟ أنا ما
+- `[27:22]` **Sboui**: كليتش!
+- `[27:24]` **Zina**: باهي أحسن، لا تستنّى ماللحم يعجبك!
+- `[27:29]` **Zina**: تشري، حطّ غادي واخرج!
+- `[27:35]` **Hamza**: ياخي شبيك طاطا؟ مش كالعادة، يظهرلي ريحة المشوي
+- `[27:39]` **Hamza**: مسّتو!
+- `[27:45]` **Beji**: مخّو! الجماعة لداخل جرّبو، صفي ما حطّ من...
+- `[27:49]` **Beji**: جرّبو! وإيه، معاكم الباجي!
+- `[27:54]` **Fouchika**: والباجي... الله يهديك يا سبوعي جبتها!
+- `[27:59]` **Sboui**: يا سخطة! ça va، ça va!
+- `[28:04]` **Sboui**: سيدي سيّد وصل معاك، هاذو الجماعة أكيد...
+- `[28:11]` **Sboui**: fourchette!
+- `[28:13]` **Amani**: تفضل. شنو هذا؟ يظهرلي عمّي السبوعي زادها على
+- `[28:17]` **Sboui**: المشوي! فاش كان يوصّي فيه... لا غالب، اللحمات
+- `[28:20]` **Sboui**: تحرقوا، النار قوات! عصرة قارص وما طعم حراق
+- `[28:23]` **Sboui**: يتنحّى، وإلا تو ناخذوا les côtelettes نحكّوها بالقارص
+- `[28:27]` **Sboui**: والرمل!
+- `[28:28]` **Sboui**: مشحّم!
+- `[28:30]` **Sboui**: بلا غنج، أحلى لغة يا خويا! اللي عجبه هكاكا
+- `[28:35]` **Sboui**: عجبه، واللي ما عجبوش هاو المشوي قدّامه يمشي يشوي
+- `[28:39]` **Fadhila**: وحده! سليمان، ما تخلّيش بخوك!
+- `[28:45]` **Slimen**: ياخي إنت فقت
+- `[28:47]` **Beji**: بيه؟ يا للا فضيلة، ما تاخذش عليه، هذاكا فرحان وكهو!
+- `[28:51]` **Fadhila**: سامحني عاد، ولادي ونعرفهم، عمري ما ريت السبوعي
+- `[28:55]` **Zina**: في هالحالة! أمّي فضيلة، راهو يجري وراء...
+- `[28:58]` **Zina**: السبوعي كلى في العصبان!
+- `[29:04]` **Slimen**: هو في العادة مش normal، أما اليوم
+- `[29:08]` **Slimen**: زاد على قياسه! ما نعرفش علاش، زعمة عمل réaction خاطر
+- `[29:11]` **Beji**: ما نجّمش يذبح العلّوش؟ لا لا لا سليمان، أنا
+- `[29:14]` **Beji**: أنا نعرف السبوعي علاش اليوم مش normal. إيه؟
+- `[29:18]` **Slimen**: يا خويا فسّرلي عاد، أفى، احكيلي ما هو!
+- `[29:21]` **Beji**: اسمعني، تو نحكيلك الصحيح: السبوعي غفل
+- `[29:25]` **Slimen**: الباجي وشرب كاس... شنو؟!
+- `[29:29]` **Slimen**: آه توّ فهمت، ما قصّرتش سي الباجي! تو نقول لأمّي...
+- `[29:35]` **Fadhila**: ما زلت ما خلّيتش العصبان حتى يطيب يا
+- `[29:42]` **Fadhila**: ولدي!
+- `[29:44]` **Fadhila**: آش مشى ياكل في النيّ، عمل حنوشة في كرشه أحسن!
+- `[29:49]` **Sboui**: حتى أنا نموت على الحيوانات! ما تزيدش
+- `[29:52]` **Fadhila**: نعيّطلك!
+- `[29:54]` **Sboui**: خويا، أنا ما نخاف من حد! وجيبولي العلّوش!
+- `[29:58]` **Fadhila**: تشوف! اسكت عليه، هاو جا، مانيش حابّ نزيد نقلق منك!
+- `[30:06]` **Slimen**: لا يا أمّي، حتى شيء ما فمّا، راهي فارغة!
+- `[30:11]` **Zina**: السبوعي بحذا الجنينة يا خالتي، يزّي فيه، خايف
+- `[30:14]` **Slimen**: منه! يا أمّي، آش باش نعملّو، تو ماك تعرفي يحبّ
+- `[30:19]` **Slimen**: اللحمات والعصبان والمرقاز وما ينجّمش يشدّ
+- `[30:22]` **Slimen**: روحه عليهم!
+- `[30:23]` **Sboui**: قلتلك! قلتلك خويا، وما تقولّي الأمر في يدي!
+- `[30:29]` **Fadhila**: ما فهمت حتى شيء! اخرجوا من قدّامي، حطّوني نرقد يا...
+- `[30:33]` **Amani**: سبوعي يا سبوعي، علاش هكّا تغشّي في
+- `[30:36]` **Sboui**: ماما!
+- `[30:38]` **Fadhila**: ماما؟! آش فيكم اليوم إنت ولّيت تعيّطلي
+- `[30:46]` **Sboui**: ماما؟ زلّة لسان وبرا، ما تخلّيش العباد وحدهم!
+- `[30:55]` **Fadhila**: أبرك عاد!
+- `[30:59]` **Fadhila**: اخرج اخرج من قدّامي، وتصيح فيّ وما
+- `[31:03]` **Fadhila**: تتحشّمش؟ شبيك؟!
+- `[31:05]` **Sboui**: شيخة والله العظيم!
+- `[31:08]` **Sboui**: عليك!
+- `[31:11]` **Sboui**: شيء صحّ!
+- `[31:13]` **Sboui**: عليك!
+- `[31:15]` **Beji**: يا فضيلة هاو...
+- `[31:39]` شوف، شوف لي
+- `[31:42]` حل!
+- `[31:43]` شوف، شوف لي
+- `[31:46]` حل!
+- `[31:48]` شوف، شوف لي
+- `[31:50]` حل!
+- `[31:52]` شوف، شوف لي حل!
+- `[32:00]` شوف شوف شوف شوف شوف شوف، شوف لي حل، شوف شوف
+- `[32:06]` شوف لي حل، شوف شوف شوف شوف شوف شوف، شوف لي
+- `[32:12]` حل، شوف شوف، شوف لي حل، شوف شوف لي
+- `[32:19]` حل، شوف شوف لي
+- `[32:24]` حل، شوف شوف لي حل!
+- `[32:32]` شوف لي حل!
+- `[32:43]` شوف لي حل، شوف لي حل!

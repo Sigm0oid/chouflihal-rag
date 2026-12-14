@@ -1,0 +1,973 @@
+{
+  "lines": [
+    {
+      "clean_text": "يا خويا ما تنساش ما تفاهمنا البارح، تمشي",
+      "id": 410,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "تقص عليها الضو، رد بالك تغلط في المحل!",
+      "id": 411,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "استنى استنى، قطعية بعت حوايج سليمان وما فقتش بيهم؟",
+      "id": 412,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "راسنا... تخلّطهم، قاللك ارجع موش بايع!",
+      "id": 413,
+      "speaker": "Fouchik"
+    },
+    {
+      "clean_text": "شنو بايع؟ هاو اللي بعتو للباجي ما زلت بايع موش",
+      "id": 414,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "هكا؟",
+      "id": 415,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "تبيع اليوم شوية، هذاك هو، آش تحب آخر بربي؟",
+      "id": 416,
+      "speaker": "Fouchik"
+    },
+    {
+      "clean_text": "السبوعي، ها سي... أنا اللي برّحت وبعت وشريت",
+      "id": 417,
+      "speaker": "Fouchik"
+    },
+    {
+      "clean_text": "وتعبت وأنت راقد مفشّخ في النوم وباقي",
+      "id": 418,
+      "speaker": "Fouchik"
+    },
+    {
+      "clean_text": "تتشرّط! بربي باش داخل أنت؟ خلّيلي أنا الحوايج",
+      "id": 419,
+      "speaker": "Fouchik"
+    },
+    {
+      "clean_text": "نبيع... تفضّل يا سيدي، إيجا نهار آخر، وفيسع قبل",
+      "id": 420,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "ما تكثر الحركة في وسط البلاد...",
+      "id": 421,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "ورا...",
+      "id": 424,
+      "speaker": "Fouchik"
+    },
+    {
+      "clean_text": "صباح الخير أختي سنية، سامحني فيّقتك من النوم.",
+      "id": 425,
+      "speaker": "Fouchik"
+    },
+    {
+      "clean_text": "سماح، لباس.",
+      "id": 426,
+      "speaker": "Sonia"
+    },
+    {
+      "clean_text": "ماك تعرفي اللي البوست قديم وناقل الضو متاعو",
+      "id": 427,
+      "speaker": "Fouchik"
+    },
+    {
+      "clean_text": "تاعب، ومن صبح ربي تشكي من الضو اللي قاعد",
+      "id": 428,
+      "speaker": "Fouchik"
+    },
+    {
+      "clean_text": "يقص، حتى قلت خلّيني نثبّت الضو مقصوص عندك ولا لا.",
+      "id": 429,
+      "speaker": "Fouchik"
+    },
+    {
+      "clean_text": "لا، موش مقصوص، أما مش مشكل مازلت راقدة...",
+      "id": 430,
+      "speaker": "Sonia"
+    },
+    {
+      "clean_text": "بالضبط، المهم على كيفك على كيفك.",
+      "id": 431,
+      "speaker": "Fouchik"
+    },
+    {
+      "clean_text": "أما تفضّلي، أنا على",
+      "id": 432,
+      "speaker": "Fouchik"
+    },
+    {
+      "clean_text": "ذمّتك الحاجة، تحب نجيبلك؟ — لا، نحب croissant وقهوة",
+      "id": 433,
+      "speaker": "Sonia"
+    },
+    {
+      "clean_text": "حليب مع نص... — حاضر.",
+      "id": 434,
+      "speaker": "Fouchik"
+    },
+    {
+      "clean_text": "نطلع بالمرّة نتقهوى معاها على فطور الصباح.",
+      "id": 435,
+      "speaker": "Fouchik"
+    },
+    {
+      "clean_text": "يا السبوعي، أنا حاشم نمشي بيدي فارغة!",
+      "id": 436,
+      "speaker": "Fouchik"
+    },
+    {
+      "clean_text": "فارغة؟ قهوة وحليب فكرة باهية، وcroissant...",
+      "id": 437,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "ووردة، علاش لا!",
+      "id": 438,
+      "speaker": "Fouchik"
+    },
+    {
+      "clean_text": "شبيك يا باجي؟ ملّي جيت من الصباح وفسد عليا...",
+      "id": 439,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "وباقي تشوّف، لا الحقيقة أنا تفجّعت عليك، قلت",
+      "id": 440,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "بالكشي الطرّارة متاعك خلاتك en panne! — الطرّارة متاعي",
+      "id": 441,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "لباس عليها سيدي! هاذي التلفزة اللي حرت في",
+      "id": 442,
+      "speaker": "Beji"
+    },
+    {
+      "clean_text": "تركيبها؟ — إي نعم، هذيكة! — يا عرفي يا عرفي، بربي قلّي",
+      "id": 443,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "شكون نصحك باش تاخذ الماركة هاذي؟ — نعم؟ نعم؟",
+      "id": 444,
+      "speaker": "Beji"
+    },
+    {
+      "clean_text": "البيّاع قالك هذيكة ماركة معروفة من البريما",
+      "id": 445,
+      "speaker": "Beji"
+    },
+    {
+      "clean_text": "وبرّت يا باجي هكا ملا وجه خير، باش تاخذ حاجة",
+      "id": 446,
+      "speaker": "Beji"
+    },
+    {
+      "clean_text": "ماهيش معروفة وبلاش garantie وبشطر السوم",
+      "id": 447,
+      "speaker": "Beji"
+    },
+    {
+      "clean_text": "وتاخذها زادة من عند خوك الباجي وإلا... — اسمع",
+      "id": 448,
+      "speaker": "Beji"
+    },
+    {
+      "clean_text": "اسمع، هذيكة يا سيدي الحقيقة هدية من عند سي",
+      "id": 449,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "الطيّب بمناسبة دارنا الجديدة. — صاحبك الطيّب",
+      "id": 450,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "هداك تلفزة plasma؟ — إي نعم، نعم! — هاهم الأصحاب وإلا",
+      "id": 451,
+      "speaker": "Beji"
+    },
+    {
+      "clean_text": "إلا",
+      "id": 452,
+      "speaker": "Beji"
+    },
+    {
+      "clean_text": "بلاش! — مرحبا سي الباجي! — وبيك، يعيش أختي، بارك",
+      "id": 453,
+      "speaker": "Zina"
+    },
+    {
+      "clean_text": "الله فيك. سامحني جيت يدي فارغة ما جبتش",
+      "id": 454,
+      "speaker": "Beji"
+    },
+    {
+      "clean_text": "معايا frigidaire وإلا climatiseur.",
+      "id": 455,
+      "speaker": "Beji"
+    },
+    {
+      "clean_text": "باجي، قل...",
+      "id": 456,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "...لي، يا أخي المريول هذا متاعك؟ — لا، سرقتو!",
+      "id": 457,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "شريتو، متاعك يجي داخل؟ بالطبيعة متاعي! — إيه سي الباجي،",
+      "id": 458,
+      "speaker": "Beji"
+    },
+    {
+      "clean_text": "تشرب قهوة؟ — يعيشك بارك الله فيك، مازلت شربت.",
+      "id": 459,
+      "speaker": "Zina"
+    },
+    {
+      "clean_text": "قلّي يا زينب، يا أخي موش عندي مريول خوه",
+      "id": 460,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "بالضبط؟ — لا، لا ما نتذكّرش عندك مريول يشبهلو.",
+      "id": 461,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "بربي قلّي سي الباجي، أنت منين شريتو؟ — من",
+      "id": 462,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "الفريب! — من الفريب يا لالّة زينب! — هذا خذيتو",
+      "id": 463,
+      "speaker": "Beji"
+    },
+    {
+      "clean_text": "البارح من البازار، وقالولي مازال كيف خرج",
+      "id": 464,
+      "speaker": "Beji"
+    },
+    {
+      "clean_text": "للموضة! — كان للموضة يا ولدي، متاعي اللي عندي",
+      "id": 465,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "أنا شريتو تقريبا 15 سنة! مستحيل الموديل",
+      "id": 466,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "هذا مازال كيف خرج! بالله يا زينب اسمع، برّا برّا",
+      "id": 467,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "جيبو المريول وورّيهولو! — توا؟ ياخي عندي",
+      "id": 468,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "الفطور والكوجينة والبنات قريب يفيقوا! — تري...",
+      "id": 469,
+      "speaker": "Zina"
+    },
+    {
+      "clean_text": "...très bien، أنا نموت على العناد راني، نمشي",
+      "id": 470,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "أنا بيدي! — ماكش باش تلقاه، يظهرلي راح في",
+      "id": 471,
+      "speaker": "Zina"
+    },
+    {
+      "clean_text": "التنقية! راح الله غالب، كردونة كاملة معبّية",
+      "id": 472,
+      "speaker": "Zina"
+    },
+    {
+      "clean_text": "بحوايج راحت يظهرلي تحت من المعونة هكا. — من",
+      "id": 473,
+      "speaker": "Zina"
+    },
+    {
+      "clean_text": "دون الحوايج الكل، ما راحو كان حوايجي أنا؟ جاب",
+      "id": 474,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "ربي مكثّرهم حوايج قدم وdémodés، قدم!",
+      "id": 475,
+      "speaker": "Zina"
+    },
+    {
+      "clean_text": "démodés!",
+      "id": 476,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "كردونة!",
+      "id": 477,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "باجي! — نعم؟ — قلّي، المريول هذاك شريتو من",
+      "id": 478,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "البازار ولا من عند...",
+      "id": 479,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "فوشيك، ما ثمّاش حسّها ياخي مازال...",
+      "id": 481,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "طريقتي... نحّي",
+      "id": 482,
+      "speaker": "Fouchik"
+    },
+    {
+      "clean_text": "يدك تسيّب! قلتلك لا يعني",
+      "id": 483,
+      "speaker": "Fouchik"
+    },
+    {
+      "clean_text": "لا، بس استنى، في نص النهار ماشي نتضيف عند",
+      "id": 484,
+      "speaker": "Fouchik"
+    },
+    {
+      "clean_text": "الفلاحة... السبوعي، سي سليمان فاق! — ألو أختي",
+      "id": 485,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "سنية! — نعم أخويا؟",
+      "id": 486,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "سليمان؟ سامحني أخويا سليمان، نحسابك سنية! — لا،",
+      "id": 487,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "لا سنية بنت خالتي... على...",
+      "id": 488,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "البلاد... حوايجي وينهم؟",
+      "id": 489,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "حوايجك؟ نعم إيه، للباجي وولاد",
+      "id": 490,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "الحومة...",
+      "id": 491,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "كيفاش؟ نحاول خويا سليمان، نحاول نلمّهم!",
+      "id": 492,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "إيش بيك، فاق بينا بعنالو الحوايج متاعو، هاوكا!",
+      "id": 493,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "هاو يجي... خطّي أخوك، أنا ما بعت شي! — آش شنوة؟",
+      "id": 494,
+      "speaker": "Fouchik"
+    },
+    {
+      "clean_text": "اسمع، خطّي أخوك؟ موش قسمت معايا المربوح؟ كانك",
+      "id": 495,
+      "speaker": "Fouchik"
+    },
+    {
+      "clean_text": "على فلوسك، أترجّعهم لك وتتحرّك! السبوعي، أخوك ما",
+      "id": 496,
+      "speaker": "Fouchik"
+    },
+    {
+      "clean_text": "حاجتوش بالفلوس، حاجتو بحوايجو! هيا خويا نمشيو",
+      "id": 497,
+      "speaker": "Fouchik"
+    },
+    {
+      "clean_text": "نصيدو ولاد الحومة، على الأقل أنت تلم شوية",
+      "id": 498,
+      "speaker": "Fouchik"
+    },
+    {
+      "clean_text": "وأنا شوية، لازمني نرجع قبل نص النهار!",
+      "id": 499,
+      "speaker": "Fouchik"
+    },
+    {
+      "clean_text": "وعرف شكون يا السبوعي؟ ها خويا ما عادش نقولك عليه.",
+      "id": 500,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "شكون يا باجي؟ يا باجي!",
+      "id": 501,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "يعيشك، المريول متاعي ما نسلّمش فيه حتى لو كان",
+      "id": 502,
+      "speaker": "Beji"
+    },
+    {
+      "clean_text": "تعطيني 100 ألف، بالرغم اللي أنا شاريه بـ",
+      "id": 503,
+      "speaker": "Beji"
+    },
+    {
+      "clean_text": "3000 من عند فوشيك! — نعم نعم؟ هذاك بـ 3000؟ هذا",
+      "id": 504,
+      "speaker": "Beji"
+    },
+    {
+      "clean_text": "بـ 3000؟ تعرف قداش... ما عادش نحسب فلوس",
+      "id": 505,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "بكري! باهي يا خويا، نعطيك 100 ألف وترجّعلي",
+      "id": 506,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "مريولي! — لا معناها لا! — توا بربي كان",
+      "id": 507,
+      "speaker": "Zina"
+    },
+    {
+      "clean_text": "يسمعوكم الجيران، تتعاركو في هالعمر على",
+      "id": 508,
+      "speaker": "Zina"
+    },
+    {
+      "clean_text": "مريول! إيش باش يقولو علينا؟ — توا ماكلّك منها ما",
+      "id": 509,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "تعطي في حوايجي! — تحب تعرف الرسمي علاش",
+      "id": 510,
+      "speaker": "Zina"
+    },
+    {
+      "clean_text": "عطيتو؟ أولاً المريول باهي عليه! بالعربي",
+      "id": 511,
+      "speaker": "Zina"
+    },
+    {
+      "clean_text": "لقيت فيه حيوانات صغار يقرصو هكا ولا ما ندري",
+      "id": 512,
+      "speaker": "Zina"
+    },
+    {
+      "clean_text": "كيفاش، وزيد ريحتو هكا كيف اللي",
+      "id": 513,
+      "speaker": "Zina"
+    },
+    {
+      "clean_text": "خامرة! بالعاني باش نحيّهو! — لا ما تحشموني وتوا",
+      "id": 514,
+      "speaker": "Beji"
+    },
+    {
+      "clean_text": "شوف شكون يركّبلك التلفزة بلاش! — أمان سي",
+      "id": 515,
+      "speaker": "Beji"
+    },
+    {
+      "clean_text": "الباجي، قلتلك أنا يفضّلك ما تخلّينيش من غير",
+      "id": 516,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "التلفزة، راهو على...",
+      "id": 517,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "...خاطرك السبوعي بربّك!",
+      "id": 519,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "توا هذاك... في وشك؟ آش بيك، كل واحد في",
+      "id": 520,
+      "speaker": "Fouchik"
+    },
+    {
+      "clean_text": "بقعة!",
+      "id": 521,
+      "speaker": "Fouchik"
+    },
+    {
+      "clean_text": "الله! شنو هذا؟ ما تقوليش لمّيت الفريب متاع",
+      "id": 522,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "الحومة",
+      "id": 523,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "الكل! الحوايج هاذوما ذكّر بعتهم؟ يا أخي لشكون",
+      "id": 524,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "مشيت؟ — شنو لشكون مشيت؟ مشيت للولاد اللي قلتلي",
+      "id": 525,
+      "speaker": "Fouchik"
+    },
+    {
+      "clean_text": "عليهم! — يا أخي كعدو عليك وحصلو وباعولك",
+      "id": 526,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "الحوايج الروبيكة متاعهم! هاذوما ماهمش",
+      "id": 527,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "حوايج خوك سليمان! — يا خويا أنا ما منيش ما",
+      "id": 528,
+      "speaker": "Fouchik"
+    },
+    {
+      "clean_text": "حبيتني نعاونك ولا؟ عاونتك...",
+      "id": 529,
+      "speaker": "Fouchik"
+    },
+    {
+      "clean_text": "مكتوبة بشريتك؟ نعم؟ نحّي يدك، قالو 100 ألف!",
+      "id": 530,
+      "speaker": "Fouchik"
+    },
+    {
+      "clean_text": "والله ماك سايب، عندي 5000 حطّيتها... ما تمشيش!",
+      "id": 531,
+      "speaker": "Fouchik"
+    },
+    {
+      "clean_text": "يا أختي سنية، تشتهي حاجة بعد الفطور؟ اسمع...",
+      "id": 532,
+      "speaker": "Fouchik"
+    },
+    {
+      "clean_text": "يا برّا امشي أنت رجّع الضو، وما تنساش باش تهز",
+      "id": 533,
+      "speaker": "Fouchik"
+    },
+    {
+      "clean_text": "حوايج خوك سليمان العشية!",
+      "id": 534,
+      "speaker": "Fouchik"
+    },
+    {
+      "clean_text": "شكون؟ سي فوشيك؟",
+      "id": 535,
+      "speaker": "Sonia"
+    },
+    {
+      "clean_text": "ولاباس؟ — لا، لاباس. — أما كي سمعتك من بيتي وليت",
+      "id": 536,
+      "speaker": "Fouchik"
+    },
+    {
+      "clean_text": "قلت عيب لازم نطلعلك فطورك، تفضّلي! — يا محلاها!",
+      "id": 537,
+      "speaker": "Fouchik"
+    },
+    {
+      "clean_text": "موش وقت قهوة وcroissant...",
+      "id": 538,
+      "speaker": "Fouchik"
+    },
+    {
+      "clean_text": "...ووردة زادة! بارك الله فيك، تحس تفرح بيا كل",
+      "id": 539,
+      "speaker": "Sonia"
+    },
+    {
+      "clean_text": "ما تجي! مصاب لو كان جا عندي ولد كيفك، عساس",
+      "id": 540,
+      "speaker": "Sonia"
+    },
+    {
+      "clean_text": "ثقة نعوّل عليه في كل شي!",
+      "id": 541,
+      "speaker": "Sonia"
+    },
+    {
+      "clean_text": "بالسلامة، نهارك طيب، سنية!",
+      "id": 542,
+      "speaker": "Fouchik"
+    },
+    {
+      "clean_text": "ما نجمتش؟ مش مشكل خويا، نقرّبلو بقدرة ربي، بقدرة",
+      "id": 543,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "ربي من هنا، تي...",
+      "id": 544,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "...شوفلي حل!",
+      "id": 545,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "شوف، شوفلي",
+      "id": 546,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "حل!",
+      "id": 547,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "شوف، شوفلي",
+      "id": 548,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "حل!",
+      "id": 549,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "شوف، شوفلي",
+      "id": 550,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "حل!",
+      "id": 551,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "شوف، شوفلي حل!",
+      "id": 552,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "شوف شوف شوف شوف شوف شوف شوفلي حل، شوف",
+      "id": 554,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "شوف شوفلي حل، شوف شوف شوف شوف شوف شوف",
+      "id": 555,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "شوفلي حل، شوف شوف شوفلي حل!",
+      "id": 556,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "شوف شوف",
+      "id": 557,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "حل!",
+      "id": 558,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "شوف شوف حل!",
+      "id": 559,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "شوف شوف",
+      "id": 560,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "حل، شوف...",
+      "id": 561,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "شوفلي حل!",
+      "id": 562,
+      "speaker": "Unknown"
+    }
+  ],
+  "scenes": [
+    {
+      "characters": [
+        "Sboui",
+        "Fouchik"
+      ],
+      "end_sec": 1700,
+      "location": "Neighborhood street",
+      "start_sec": 1658,
+      "summary_en": "Sboui reminds Fouchik of their plan from the night before to cut off Sonia's electricity without making a mistake in the apartment, then confronts him after realizing Fouchik accidentally sold Slimen's clothes. Fouchik pushes back, complaining that he did all the hard work hawking and selling the clothes at the market while Sboui slept in.",
+      "summary_fr": "Sboui rappelle à Fouchik leur plan de la veille pour couper l'électricité chez Sonia sans se tromper de logement, puis le confronte en réalisant qu'il a vendu les vêtements de Slimen par erreur. Fouchik s'emporte, reprochant à Sboui de dormir pendant que lui fait tout le travail pour vendre les affaires.",
+      "tags": [
+        "Sboui",
+        "Fouchik",
+        "Slimen clothes",
+        "electricity cut",
+        "fripe",
+        "argument",
+        "السبوعي",
+        "فوشيك",
+        "حوايج سليمان",
+        "الضو مقصوص",
+        "sboui",
+        "fouchik",
+        "7wayej slimen"
+      ],
+      "title_en": "Sboui and Fouchik Argue Over Selling Slimen's Clothes and the Power Cut Plan",
+      "title_fr": "Sboui et Fouchik se disputent au sujet des vêtements de Slimen et de la coupure d'électricité"
+    },
+    {
+      "characters": [
+        "Fouchik",
+        "Sboui",
+        "Sonia"
+      ],
+      "end_sec": 1789,
+      "location": "Sonia's building",
+      "start_sec": 1720,
+      "summary_en": "Fouchik greets neighbor Sonia and claims he came to check whether her old electrical panel caused her power to cut out, pretending to be concerned. When Sonia says she would like coffee with milk and a croissant, Fouchik tells Sboui he is embarrassed to show up empty-handed, so they decide to bring her breakfast and a rose.",
+      "summary_fr": "Fouchik salue la voisine Sonia et prétend être venu vérifier si son vieux compteur électrique provoquait des coupures de courant. Lorsque Sonia demande un café au lait et un croissant, Fouchik confie à Sboui qu'il a honte d'arriver les mains vides et décide d'apporter le petit-déjeuner avec une rose.",
+      "tags": [
+        "Fouchik",
+        "Sboui",
+        "Sonia",
+        "electricity",
+        "croissant",
+        "coffee",
+        "rose",
+        "فوشيك",
+        "سنية",
+        "قهوة وكرواسون",
+        "وردة",
+        "fouchik",
+        "sonia"
+      ],
+      "title_en": "Fouchik Checks on Sonia's Power and Plans a Breakfast and Rose Surprise",
+      "title_fr": "Fouchik vérifie l'électricité de Sonia et prépare un petit-déjeuner avec une rose"
+    },
+    {
+      "characters": [
+        "Slimen",
+        "Beji",
+        "Zina"
+      ],
+      "end_sec": 1935,
+      "location": "Slimen's house",
+      "start_sec": 1798,
+      "summary_en": "Beji arrives at Slimen's new house to install a plasma TV gifted by Slimen's friend Tayeb, joking about his own old vehicle breaking down and cheap warranty-free TVs. Slimen recognizes the shirt Beji is wearing as his own 15-year-old shirt, which Beji says he bought from the fripe/bazar; Zina admits she cleared out a whole cardboard box of Slimen's old démodé clothes during cleaning, and Slimen asks Beji if he bought it from Fouchik.",
+      "summary_fr": "Beji arrive chez Slimen pour installer une télévision plasma offerte par son ami Tayeb, plaisantant sur sa vieille voiture et les télés sans garantie. Slimen reconnaît son vieux t-shirt de 15 ans que Beji affirme avoir acheté à la fripe ; Zina avoue avoir jeté tout un carton de vieux vêtements démodés de Slimen en faisant le ménage.",
+      "tags": [
+        "Slimen",
+        "Beji",
+        "Zina",
+        "plasma TV",
+        "old shirt",
+        "fripe",
+        "cardboard box",
+        "الباجي",
+        "سليمان",
+        "زينة",
+        "تلفزة بلازما",
+        "مريول قديم",
+        "كردونة حوايج",
+        "slimen",
+        "beji"
+      ],
+      "title_en": "Beji Arrives to Install Slimen's Plasma TV Wearing Slimen's Missing Shirt",
+      "title_fr": "Beji vient installer la télé plasma de Slimen en portant le vieux t-shirt de ce dernier"
+    },
+    {
+      "characters": [
+        "Fouchik",
+        "Sboui",
+        "Slimen"
+      ],
+      "end_sec": 2014,
+      "location": "Neighborhood street",
+      "start_sec": 1946,
+      "summary_en": "While Fouchik argues with Sboui about needing to leave before noon for a lunch invitation at El-Fellaha's, Slimen calls Sboui, who mistakenly answers thinking it is Sonia. Once Slimen demands to know where his clothes are, Sboui panics and blames Fouchik, who insists they split the profits and urges Sboui to fan out through the neighborhood to buy the clothes back from local guys before noon.",
+      "summary_fr": "Alors que Fouchik se dispute avec Sboui à propos d'un déjeuner prévu chez El-Fellaha à midi, Slimen appelle Sboui qui répond en croyant parler à Sonia. Lorsque Slimen réclame ses vêtements, Sboui panique et accuse Fouchik, qui lui rappelle qu'ils ont partagé les bénéfices et le pousse à retrouver les acheteurs du quartier avant midi.",
+      "tags": [
+        "Sboui",
+        "Fouchik",
+        "Slimen",
+        "phone call",
+        "sold clothes",
+        "neighborhood",
+        "السبوعي",
+        "فوشيك",
+        "سليمان",
+        "حوايج سليمان",
+        "ولاد الحومة",
+        "sboui",
+        "fouchik"
+      ],
+      "title_en": "Slimen Confronts Sboui by Phone as Sboui and Fouchik Rush to Recover the Clothes",
+      "title_fr": "Slimen appelle Sboui au sujet de ses vêtements et sème la panique chez Sboui et Fouchik"
+    },
+    {
+      "characters": [
+        "Slimen",
+        "Beji",
+        "Zina"
+      ],
+      "end_sec": 2077,
+      "location": "Slimen's house",
+      "start_sec": 2020,
+      "summary_en": "Beji refuses to give back the shirt he bought for 3,000 millimes from Fouchik even when Slimen offers him 100 dinars (100,000 millimes) for it. Zina steps in to stop them from fighting in front of the neighbors and confesses she got rid of the shirt because it had tiny biting bugs and a musty smell, leaving Beji disgusted and threatening not to install Slimen's TV for free.",
+      "summary_fr": "Beji refuse de rendre le t-shirt acheté 3 000 millimes à Fouchik, même lorsque Slimen lui propose 100 dinars en échange. Zina intervient pour éviter un scandale devant les voisins et avoue s'être débarrassée du vêtement à cause de petits insectes piqueurs et d'une mauvaise odeur, ce qui vexe Beji qui menace de ne pas installer la télévision gratuitement.",
+      "tags": [
+        "Slimen",
+        "Beji",
+        "Zina",
+        "shirt dispute",
+        "100 dinars",
+        "TV installation",
+        "bugs",
+        "سليمان",
+        "الباجي",
+        "زينة",
+        "تلفزة بلازما",
+        "مريول",
+        "slimen",
+        "beji"
+      ],
+      "title_en": "Slimen Offers 100 Dinars for His Shirt While Zina Confesses Why She Threw It Out",
+      "title_fr": "Slimen offre 100 dinars pour son t-shirt pendant que Zina avoue pourquoi elle l'a jeté"
+    },
+    {
+      "characters": [
+        "Sboui",
+        "Fouchik",
+        "Sonia"
+      ],
+      "end_sec": 2139,
+      "location": "Neighborhood street",
+      "start_sec": 2092,
+      "summary_en": "Sboui inspects the pile of clothes Fouchik gathered after splitting up and realizes the neighborhood guys tricked Fouchik into buying back their own useless junk (roubika) instead of Slimen's clothes. After arguing over the money, Fouchik checks in with Sonia by phone and orders Sboui to go restore her electricity and collect Slimen's clothes later in the evening.",
+      "summary_fr": "Sboui examine le tas de vêtements rapportés par Fouchik et comprend que les jeunes du quartier l'ont dupé en lui vendant leurs propres vieilleries au lieu des affaires de Slimen. Après une dispute sur l'argent, Fouchik appelle Sonia puis envoie Sboui rétablir son électricité et récupérer les vêtements de Slimen dans la soirée.",
+      "tags": [
+        "Sboui",
+        "Fouchik",
+        "Sonia",
+        "roubika",
+        "fripe",
+        "electricity restore",
+        "السبوعي",
+        "فوشيك",
+        "روبيكة",
+        "حوايج سليمان",
+        "رجع الضو",
+        "sboui",
+        "fouchik"
+      ],
+      "title_en": "Fouchik Gets Tricked Into Buying Neighborhood Junk Instead of Slimen's Clothes",
+      "title_fr": "Fouchik se fait piéger en rachetant des vieilleries au lieu des vêtements de Slimen"
+    },
+    {
+      "characters": [
+        "Fouchik",
+        "Sonia",
+        "Unknown"
+      ],
+      "end_sec": 2204,
+      "location": "Sonia's apartment",
+      "start_sec": 2165,
+      "summary_en": "Fouchik arrives at Sonia's apartment door with coffee, croissants, and a rose, claiming he heard her from his room and felt compelled to bring up her breakfast. Touched by the gesture, Sonia warmly praises him and wishes she had a son like him—a trustworthy building guard she can rely on for everything—before a brief closing remark ends the episode.",
+      "summary_fr": "Fouchik frappe à la porte de Sonia avec du café, des croissants et une rose, affirmant l'avoir entendue depuis sa loge et avoir voulu lui monter son petit-déjeuner. Touchée, Sonia le remercie chaleureusement et souhaite avoir un fils comme lui, un gardien de confiance sur qui compter pour tout.",
+      "tags": [
+        "Fouchik",
+        "Sonia",
+        "breakfast delivery",
+        "croissant",
+        "rose",
+        "guard",
+        "فوشيك",
+        "سنية",
+        "عساس ثقة",
+        "قهوة وكرواسون",
+        "وردة",
+        "fouchik",
+        "sonia"
+      ],
+      "title_en": "Fouchik Delivers Breakfast and a Rose to a Grateful Sonia",
+      "title_fr": "Fouchik apporte le petit-déjeuner et une rose à Sonia qui le couvre d'éloges"
+    },
+    {
+      "characters": [
+        "Unknown"
+      ],
+      "end_sec": 2296,
+      "location": "End credits",
+      "start_sec": 2213,
+      "summary_en": "The end credits of Choufli Hal Season 2008 Episode 5 roll as the signature theme song repeats the chorus \"Choufli Hal\".",
+      "summary_fr": "Le générique de fin de l'épisode 5 de la saison 2008 de Choufli Hal défile sur la chanson thème « Choufli Hal ».",
+      "tags": [
+        "Choufli Hal",
+        "end credits",
+        "theme song",
+        "S2008E05",
+        "شوفلي حل",
+        "جينيريك النهاية",
+        "choufli hal",
+        "generique"
+      ],
+      "title_en": "Choufli Hal End Credits Theme Song",
+      "title_fr": "Générique de fin de Choufli Hal"
+    }
+  ]
+}

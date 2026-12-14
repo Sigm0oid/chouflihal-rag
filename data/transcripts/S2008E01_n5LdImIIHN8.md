@@ -1,0 +1,523 @@
+# S2008E01 — مسلسل شوفلي حل - الموسم 2008 - الحلقة الأولى
+
+- **YouTube**: https://www.youtube.com/watch?v=n5LdImIIHN8
+- **Season**: 2008 | **Episode**: 1 | **Duration**: 33:01
+- **Transcript Source**: `youtube_captions_verified`
+- **Characters**: Sboui, Slimen, Guest, Faouzi, Zina, Dalenda, Patient, Fadhila, Janet, Azza, Beji, Kalthoum
+
+**Summary (EN)**: Opening Credits and Theme Song Mint Tea in the Villa Garden and Slimen's Arrival Devis Dispute with Faouzi Over Extra Electrical Work Cracked Jacuzzi and Broken Tap Disaster in the Bathroom Shock Over the Red and Yellow Painted Bedroom Unplugging the Loud Marble Polisher in the Living Room Zina Arrives and Solves the 'Pêche Claire' Paint Mix-Up Slimen Phones Dalenda and Scrambles for Taxi Fare
+
+**Résumé (FR)**: Générique d'ouverture Thé à la menthe au jardin de la villa et arrivée de Slimen Litige sur le devis avec Faouzi pour les travaux électriques Le jacuzzi fissuré et la catastrophe du robinet dans la salle de bain Le choc de la chambre peinte en rouge et jaune Débranchement de la ponceuse à marbre bruyante au salon Zina arrive et résout le quiproquo du « pêche claire » Slimen appelle Dalenda et cherche de quoi payer le taxi
+
+## Scenes Index
+
+- **[00:00–02:30](https://youtu.be/n5LdImIIHN8?t=0)** — **Opening Credits and Theme Song** (Opening Credits; Unknown)
+  - The opening credits and signature theme song of Choufli Hal season 2008 play with the repeated chorus 'Choufli Hal'. No dialogue takes place during this sequence.
+- **[02:51–05:35](https://youtu.be/n5LdImIIHN8?t=171)** — **Mint Tea in the Villa Garden and Slimen's Arrival** (Slimen's Villa Garden (فيلا سليمان - الجنينة); Sboui, Slimen, Guest)
+  - Sboui sits relaxed in the garden of Slimen's new villa drinking mint tea from a teapot with gardener Am Lakhdhar, asking how to plant jasmine and Arabian jasmine before his twins are born. Slimen arrives angry at how Zina is turning the yard into a pricey botanical garden with bougainvillea, citron, olive, and ficus trees while Sboui lounges around. When Sboui brings up bricks and washing, Slimen jokes about pouring the hot teapot over Sboui's head to rinse off ghassoul in one go.
+- **[05:36–06:45](https://youtu.be/n5LdImIIHN8?t=336)** — **Devis Dispute with Faouzi Over Extra Electrical Work** (Slimen's Villa (فيلا سليمان); Slimen, Faouzi, Sboui)
+  - Slimen confronts contractor Faouzi over extra electrical wiring and lighting work in the garden and kitchen that Zina requested outside the original quote (devis). Faouzi demands another day of work and an extra 45 dinars, prompting Slimen to refuse any payment outside the agreed devis and tell Faouzi to pack his tools and leave. Slimen then snaps at Sboui to stay quiet before venting his frustration on him.
+- **[06:48–08:25](https://youtu.be/n5LdImIIHN8?t=408)** — **Cracked Jacuzzi and Broken Tap Disaster in the Bathroom** (Slimen's Villa Bathroom (فيلا سليمان - بيت البانو); Slimen, Sboui, Guest)
+  - Slimen inspects the finished rooms and learns from the plumber that Zina wants a third outdoor faucet in the garden. Checking the bathroom, Slimen discovers Sboui tried to save money on a new tap by having the plumber force the threading (filetage) with a hammer, cracking the brand-new jacuzzi. Furious at Sboui, Slimen is somewhat calmed when the plumber promises to repair the crack with silicone so it looks new.
+- **[08:26–09:22](https://youtu.be/n5LdImIIHN8?t=506)** — **Shock Over the Red and Yellow Painted Bedroom** (Slimen's Villa Bedroom (فيلا سليمان - بيت النوم); Slimen, Sboui, Guest)
+  - Slimen enters the master bedroom and is stunned to see painter Hammouda covering the walls in bright red and yellow paint. Hammouda insists he only followed Sboui's instructions, triggering a loud argument as Sboui blames Zina for choosing the color. Hammouda comments on modern wives making unilateral decisions as Slimen turns his attention to the noisy floor polisher in the living room.
+- **[09:23–10:16](https://youtu.be/n5LdImIIHN8?t=563)** — **Unplugging the Loud Marble Polisher in the Living Room** (Slimen's Villa Living Room (فيلا سليمان - الصالة); Slimen, Sboui, Guest)
+  - Shouting over the roaring marble-polishing machine in the living room, Slimen orders Sboui to unplug the cable so he can speak with marble worker Si Naouar. Si Naouar explains he had cotton in his ears and was delayed polishing the Thala marble floor to brighten it up. Just as Slimen sarcastically mocks his expertise, Zina arrives and Si Naouar warns Slimen not to argue about the marble in front of her.
+- **[10:17–11:53](https://youtu.be/n5LdImIIHN8?t=617)** — **Zina Arrives and Solves the 'Pêche Claire' Paint Mix-Up** (Slimen's Villa (فيلا سليمان); Slimen, Zina, Sboui)
+  - Zina arrives at the villa praising the workers and asks Slimen for a 30-dinar advance for the gardener, forcing Slimen to hand over his morning clinic recette meant for the plumber and painter while keeping only 10 dinars for his taxi. Slimen then confronts Zina about ordering red and yellow paint for their bedroom, only for Zina to reveal she asked for 'pêche claire' (light peach). Sboui hilariously admits he thought peaches are red and yellow and tells them they are lucky he didn't pick flat peaches (boutabgaya), which would have made the room red and green.
+- **[11:54–12:34](https://youtu.be/n5LdImIIHN8?t=714)** — **Slimen Phones Dalenda and Scrambles for Taxi Fare** (Slimen's Villa / Taxi / Clinic Phone Call; Slimen, Dalenda)
+  - After kicking Sboui out of his sight, Slimen phones his secretary Dalenda to let her know he will reach the clinic in half an hour by taxi. Dalenda reassures callers at the clinic about keeping their appointments, while Slimen checks his pockets for enough money to pay for his taxi ride.
+- **[12:35–14:07](https://youtu.be/n5LdImIIHN8?t=755)** — **Waiting Room Banter with Patient Najmeddine and Driver Barrawi** (Slimen's Clinic (الكابينيه - Cabinet de Slimen); Dalenda, Patient, Guest)
+  - In Slimen's clinic waiting room, patient Si Najmeddine complains about waiting at least half an hour while Dalenda offers him coffee. A dusty transport driver named Barrawi walks in asking for the remaining 70 dinars owed for hauling dirt and dust to Slimen's villa, annoying Dalenda with his smell. Najmeddine advises Barrawi to stay and wait to guarantee getting paid, so Barrawi takes a seat as Dalenda goes to make two coffees.
+- **[14:07–14:32](https://youtu.be/n5LdImIIHN8?t=847)** — **Fadhila and Janet Bless Pregnant Azza and Talk About Twins** (Fadhila's House (دار فضيلة); Fadhila, Janet, Azza)
+  - The scene shifts to Fadhila's house, where Fadhila and her sister Janet warmly bless pregnant Azza for a safe delivery. Fadhila tells Azza how envious she is in a loving way, saying she always dreamed of having twins herself, before Janet notices something involving amulets or necklaces.
+- **[14:32–16:39](https://youtu.be/n5LdImIIHN8?t=872)** — **Azza and Janet Return from Shopping for the Twins** (Fadhila's house; Beji, Azza, Janet, Fadhila)
+  - Beji greets a heavily pregnant Azza and Janet outside and jokes about not being forgotten for the upcoming birth feast. Inside Fadhila's house, Azza and Janet show off the baby clothes and bonnets they bought after walking through the markets all day. Fadhila asks about the twins' custom wooden cribs being made at the carpenter's, warns against bringing them into the house before birth due to superstition, and teases Janet not to eat everything at the Sabe3 like she did at the Outiya.
+- **[16:47–18:56](https://youtu.be/n5LdImIIHN8?t=1007)** — **Si Najmeddine Demands 70 Dinars and Critiques Sboui's Coffee** (Slimen's clinic; Sboui, Patient, Slimen, Dalenda)
+  - Si Najmeddine arrives at Slimen's clinic frustrated after a week of chasing the money owed to him and criticizes Sboui's coffee-making technique. Slimen admits he has no cash on him or in the register and tries to quiet Si Najmeddine down when he refuses to leave without his 70 dinars, eventually paying him half (35 dinars) now and promising the rest after his 10:00 AM appointment the next day. Slimen jokes that even if a bailiff hauled him away, Dalenda would hand over the money, and tells Sboui to make a fresh coffee following the man's instructions.
+- **[19:00–21:02](https://youtu.be/n5LdImIIHN8?t=1140)** — **Fouchik the Broker Clashes with Kalthoum and Debates Beji Matrix** (Apartment building hallway; Kalthoum, Guest, Beji)
+  - Kalthoum snaps at Fouchik when he brings a prospective tenant to view the apartment for the third time in one day, insisting the owners forbade her from letting anyone in while they are away and telling them to come back at 6:00 PM. After the client leaves worried the apartment might slip away, Beji Matrix mocks Fouchik's new job as an unlicensed real estate broker (semsar). Beji lectures Fouchik on rental law regarding notice and apartment viewings, while Fouchik warns him not to snitch to Slimen or Aunt Janet.
+- **[21:09–23:43](https://youtu.be/n5LdImIIHN8?t=1269)** — **Slimen Treats Si Najmeddine's Nosiness Before Janet Barges In** (Slimen's clinic; Slimen, Patient, Janet)
+  - During a therapy session in his office, Slimen advises Si Najmeddine to stop meddling in other people's business, explaining how normal curiosity turns into voyeurism and spying when he watches neighbors fight from his balcony and earns the nickname "Chef Clouf" at work. Si Najmeddine complains when Slimen ends the session after thirty minutes, asking if shorter sessions mean a lower price. Janet suddenly barges into the office without an appointment to warn Slimen about Kalthoum, sparking a loud argument with both Si Najmeddine and an embarrassed Slimen.
+- **[23:55–25:30](https://youtu.be/n5LdImIIHN8?t=1435)** — **Sboui Suggests Buying Azza a Cheap Bluetooth Phone from Moncef Bey** (Fadhila's house; Fadhila, Sboui)
+  - At home, Sboui and Fadhila brainstorm an original birth gift for Azza instead of ordinary clothes or a necklace. Sboui suggests buying a mobile phone with Bluetooth so Azza can call from Ennasr whenever she wants, claiming his acquaintance Si Daoud can get one for 50 dinars at Moncef Bey market instead of 100 dinars in regular shops. Fadhila heads off to Slimen's clinic to get the 50 dinars, while Sboui stays behind reading a magazine etiquette quiz about what to do when a host's phone rings.
+- **[25:40–27:15](https://youtu.be/n5LdImIIHN8?t=1540)** — **Fadhila Asks Slimen for 50 Dinars While Si Najmeddine Interrupts** (Slimen's clinic; Fadhila, Slimen, Patient, Dalenda, Zina)
+  - Fadhila rushes into Slimen's clinic asking for 50 dinars to buy Azza's birth gift, as Slimen teases Si Najmeddine for eavesdropping behind the door. When Si Najmeddine hears mention of money, he barges in demanding to be paid first, causing Slimen to lose his patience and tell him to wait. Hurt by the commotion and tired from walking, Fadhila leaves empty-handed, right before Zina calls Slimen complaining she was left with only three or four dinars after paying for a taxi.
+- **[27:24–28:11](https://youtu.be/n5LdImIIHN8?t=1644)** — **Sboui Serves Coffee and Mourns the Red-and-Yellow Paint** (Slimen's clinic; Sboui, Dalenda, Slimen)
+  - Sboui brings coffee for Dalenda and Slimen while boasting about tricks he learned from construction workers and masons, though Slimen declines and says he only drinks herbal tea. Dalenda and Sboui comment on a painter inside painting over the walls in white, with Sboui lamenting that the previous red-and-yellow paint looked much nicer. Dalenda teases Sboui, asking if he even got his taste in colors from the masons.
+- **[28:16–30:01](https://youtu.be/n5LdImIIHN8?t=1696)** — **Kalthoum Offers a Furniture Loan and Sboui Complains About Bus Fare** (Slimen and Zina's new house (Ennasr); Zina, Kalthoum, Sboui)
+  - Kalthoum arrives at Slimen and Zina's new house right after her massage to check on the renovations, where Zina says only the electrical installation remains and refuses to bring old furniture from their apartment. Since Slimen's bank account is drained by construction costs, Kalthoum offers to loan them money for new bedroom, living room, and dining room furniture, and Zina invites her to see her choices. As they leave, Zina instructs Sboui to lock the doors and windows and gives him only one dinar for the bus instead of a taxi, making Sboui complain about climbing up to Ennasr El Aali with no bus or moped.
+- **[30:02–31:32](https://youtu.be/n5LdImIIHN8?t=1802)** — **Patient Pays With an Unsigned Cheque and Dalenda Teases Slimen** (Slimen's clinic; Slimen, Dalenda, Patient)
+  - At Slimen's clinic, a patient named Nejmeddine finishes a long consultation for the usual 35 dinars and, lacking cash, pays by cheque made out 'au porteur' at Dalenda's direction. After he leaves, Dalenda notices Slimen looking stressed and on edge and jokingly offers to give him a therapy session to settle tomorrow's wages, quickly retracting her offer when Slimen glares at her. Moments later, while checking the 35-dinar cheque, Dalenda realizes the patient forgot to sign it, leaving Slimen exasperated and asking for coffee.
+- **[31:50–32:56](https://youtu.be/n5LdImIIHN8?t=1910)** — **Choufli Hal End Credits Theme Song** (End credits; Unknown)
+  - The episode concludes with the iconic Choufli Hal closing theme song and end credits rolling.
+
+## Full Verified Transcript (Tunisian Dialect + French)
+
+- `[00:00]` شوف شوف شوف شوف لي حلّ، شوف لي حلّ، شوف شوف
+- `[00:05]` شوف شوف لي حلّ، شوف لي حلّ، شوف شوف شوف شوف
+- `[00:10]` لي حلّ، شوف لي حلّ، شوف شوف شوف شوف لي حلّ
+- `[00:34]` شوف شوف لي حلّ، شوف لي حلّ، شوف شوف حلّ، شوف لي حلّ
+- `[00:42]` شوف شوف حلّ، شوف لي حلّ
+- `[00:46]` شوف شوف لي حلّ
+- `[01:07]` شوف شوف شوف شوف حلّ، شوف حلّ، شوف شوف شوف
+- `[01:12]` شوف حلّ، شوف حلّ، شوف شوف شوف شوف لي حلّ، شوف لي
+- `[01:18]` حلّ، شوف شوف شوف شوف لي حلّ
+- `[01:32]` شوف شوف شوف لي، شوف لي
+- `[01:35]` حلّ، شوف شوف شوف لي، شوف في
+- `[01:39]` حلّ، شوف شوف شوف شوف في
+- `[01:44]` حلّ، شوف شوف شوف لي، شوف لي
+- `[01:56]` حلّ، شوف شوف شوف
+- `[01:59]` شوف شوف شوفني، شوف شوف شوفني، شوفني
+- `[02:05]` حلّ، شوف شوف شوفني، شوف شوف شوف لي، شوف شوف
+- `[02:10]` شوف لي، شوف لي
+- `[02:13]` حلّ، شوف شوف شوف لي، شوف شوف شوف لي، شوف شوف
+- `[02:19]` شوف لي، شوف لي
+- `[02:21]` حلّ، شوف شوف شوف لي، شوف شوف شوفني، شوف شوف
+- `[02:27]` شوف لي، شوف لي حلّ
+- `[02:51]` **Sboui**: آه عمّي لخضر، آه كويّس تاي أخضر منعنع على كيف...
+- `[02:55]` **Guest**: كيف كيفك، خمسة وخميس على جوّك يا السبوعي!
+- `[03:04]` **Guest**: أنت عندك...
+- `[03:05]` **Guest**: تضرب في شربة تاي ومصبّح ربي بالبرّاد!
+- `[03:09]` **Sboui**: والخوخة زادة مِلّي خضُرت، تبارك الله عليك، الجردة...
+- `[03:13]` **Guest**: باش تحلو، ما لا علاش يسمّوني...
+- `[03:17]` **Sboui**: الأخضر! عمّي لخضر، علاش ما تعلّمنيش نزرع
+- `[03:21]` **Sboui**: كيفك؟ نحبّ نزرع فلّ لأمّي وياسمين ليّ أنا هكّاكا،
+- `[03:24]` **Sboui**: ما بين طلعوا التّوام متاعي يكونوا هما كبروا قبل.
+- `[03:28]` **Guest**: ما نعلّمكش، لازم تقول لي إيديك خضراء ولا لا لا.
+- `[03:31]` **Sboui**: والله لا.
+- `[03:33]` **Sboui**: تشوف يا راجل معناها الحاجة اللي تحطّ على...
+- `[03:36]` **Sboui**: إيديك تكبر وتخضار ولا؟
+- `[03:38]` **Guest**: لا، هذاكا ما كلّ حاجة يحطّ عليها إيده تغير...
+- `[03:43]` **Sboui**: ما عادش تسأل عليها جملة! يا عمّي لخضر ياخي
+- `[03:47]` **Sboui**: ما زلت تخدم؟ مش قلت لي تكمّل البارح؟
+- `[03:51]` **Guest**: حتّى حسابات يا خويا الله غالب، قال لي زيد هذاكا bougainvillier وقصّ كـ...
+- `[03:56]` **Sboui**: citron وزيتون والبرك... لا، أمّي وصّتني قالت زيتونة،
+- `[04:00]` **Sboui**: وثلاثة ولا هما أربعة.
+- `[04:03]` **Slimen**: اسكت اسكت يا ولدي اسكت، يا ولدي اسكت!
+- `[04:07]` **Guest**: إيش تفهم منّه؟ هذه شجرة اسمها...
+- `[04:10]` **Slimen**: ficus! هو سيادتها ناوية تعمل لي هوني جنان
+- `[04:13]` **Guest**: البلفيدير؟ وأنا دخلني؟ عملت حاجة بلاش؟ المدام هي
+- `[04:17]` **Slimen**: اللي قالت لي. ما لا منّك لها! هاني خالطة ورايا، قـ...
+- `[04:20]` **Slimen**: هي تخلّصك، في ساعتك...
+- `[04:26]` **Guest**: في الآخر ما تنساش روحك يا خويا...
+- `[04:30]` **Sboui**: وإيه، وخصّ كان مكتوب وقلّها، قال لها السبوعي!
+- `[04:34]` **Slimen**: السبوعي، باهي يعيّطلك، شوف برّة كان تمشي تشوفه...
+- `[04:39]` **Sboui**: فارغة، سمعته عيّط لي برّة برك والـ...
+- `[04:43]` **Sboui**: سيّحت ريقه ها...
+- `[04:49]` **Sboui**: جيتك تحبّ... بربّي بربّي تنجّمش تقول لي شنو
+- `[04:54]` **Slimen**: هذا؟ بيعوني الناس يكمّلوا الخدمة يا ولدي!
+- `[04:58]` **Sboui**: نحكي على الياجور...
+- `[05:00]` **Sboui**: فوقها...
+- `[05:02]` **Slimen**: وين؟
+- `[05:05]` **Sboui**: ياخي عندك فكرة تكلّـ...
+- `[05:12]` **Sboui**: هبط وحطّتها فوق...
+- `[05:20]` **Slimen**: الغاسول! شو قولك لو كان أنا البرّاد
+- `[05:23]` **Slimen**: نكبّه فوق راسك أنت يتحكّ الغاسول ضربة واحدة؟!
+- `[05:28]` **Sboui**: ما يسالش...
+- `[05:36]` **Slimen**: برّا اللهم قلت ما يسالش، أمّا الضو في الجردة ونقو...
+- `[05:41]` **Slimen**: الكوجينة، ما تفاهمنا عليهم في الـ devis! منين
+- `[05:46]` **Faouzi**: جاوني منّون؟ مرتك جابتهم لي البارح! شوف سي سليمان،
+- `[05:51]` **Faouzi**: أنا يلزمني على الأقل نهار آخر باش نجم نعدّي
+- `[05:54]` **Faouzi**: الخيوط اللي تزادوا، معناها يلزمك
+- `[05:58]` **Slimen**: تزيدني على الأقل 45 ألف. يا سي فوزي من فضلك، مش
+- `[06:03]` **Slimen**: تفاهمنا احنا؟ مش تفاهمنا اللي أنا ما نخلّص كان
+- `[06:06]` **Slimen**: الشي الموجود في الـ devis وبيناتنا شاهد؟ أنت
+- `[06:09]` **Slimen**: عدّيت عليّ وطلبت أكثر من اللازم، ولذا يا
+- `[06:12]` **Slimen**: خويا لمّ قشك والزيادات اللي بين إيديك،
+- `[06:14]` **Slimen**: وربي يلمّنا على بعضنا بالخير، هكّا ما تعرف...
+- `[06:18]` **Faouzi**: كيفاش، أنا ما نخدم كان الشي اللي تفاهمنا
+- `[06:20]` **Faouzi**: عليه في الـ devis و...
+- `[06:23]` **Slimen**: خلّصت، بالسلامة يا سي فوزي! تفاهموا...
+- `[06:29]` **Slimen**: يا خويا بطّلت، روّح!
+- `[06:33]` **Slimen**: شعملك الراجل؟ أنت اسكت أنت، أنت اسكت أنت،
+- `[06:37]` **Slimen**: خير من اللي توّا نفشّ فيك غيضي! إيش إيش...
+- `[06:41]` **Slimen**: نتفقّد...
+- `[06:48]` **Slimen**: لا باس، البيت هذه ça va، هاي كملت البيت...
+- `[06:51]` **Guest**: الكلّ كملوا ظهرلي، قعد ناقص الـ couloir والصالة
+- `[06:55]` **Slimen**: وبيت إيش...
+- `[06:57]` **Guest**: خلّيت صحّ عليك سي سليمان! آ نعم، جابك ربي إن
+- `[07:01]` **Guest**: شاء الله خير، يلزمني شوية سلعة، المدام متاعك
+- `[07:04]` **Slimen**: تحبّ تزيد سبّالة في الجنينة. نعم؟ وفاش قام؟ ما...
+- `[07:07]` **Slimen**: ركّبنا déjà زوز، يزّي فيه البركة! أنت أنت...
+- `[07:10]` **Slimen**: احكي لي إيش عملت في بيت البانو؟ آ قريب...
+- `[07:12]` **Guest**: تعرف، ركّبت الـ...
+- `[07:15]` **Sboui**: البانو! يا سي تحكي على الـ jacuzzi سيدي خويا؟
+- `[07:19]` **Sboui**: كان واحل فيه والحكاية كلّ مرهونة في...
+- `[07:22]` **Guest**: ضربة بالمطرقة! شفت...
+- `[07:25]` **Guest**: بالمطرقة الـ filetage شوية بالسبّالة يا خي...
+- `[07:29]` **Guest**: دخلت راسي بالمطرقة يا خويا، قلت له هيا
+- `[07:31]` **Guest**: نجيبوا سبّالة جديدة، ما حبّش، قال لي عليه المصروف
+- `[07:34]` **Guest**: الزايد، يزّي عليه الراجل! هي طقّت... لا سبّالة...
+- `[07:38]` **Slimen**: السبّالة دخلت، أمّا البانو شو هيه شو بيه؟
+- `[07:45]` **Slimen**: البانو تشقّق شوية. شنو الـ jacuzzi تشقّق؟! الله
+- `[07:49]` **Sboui**: يهلكك يا السبوعي! آ سيدي خويا هذاكا هو، يا...
+- `[07:52]` **Sboui**: حبّيت نربّحك حقّ...
+- `[07:54]` **Guest**: سبّالة. يا سي سليمان، يا سي سليمان هدّي روحك،
+- `[07:57]` **Guest**: توّا نمشي نعمل له ضريبة بالـ silicone يرجع
+- `[08:00]` **Slimen**: كأنّه جديد! والله يا...
+- `[08:03]` **Slimen**: السبوعي! يا سي سليمان! نعم؟ تعمل طوّلة وكمّلها
+- `[08:08]` **Slimen**: البيت ما عليش...
+- `[08:11]` **Slimen**: يا ربي العظيم! هذا حمّودة؟ نعم؟ شنو اللّون هذا؟!
+- `[08:17]` **Guest**: علاش هكّا؟ خوك هو قال لي على اللّون، أنا
+- `[08:21]` **Slimen**: ما نعملش حاجة من راسي. السبوعي!
+- `[08:24]` **Slimen**: السبوعي!
+- `[08:26]` **Slimen**: السبوعي يا السبوعي!
+- `[08:30]` **Slimen**: إيش فمّا؟ إيش عندي عملت؟ شنو اللّون هذا؟
+- `[08:35]` **Slimen**: إيش دخّلك في لون بيتي؟!
+- `[08:38]` **Sboui**: حقّ حبّيت، آ خويا راك غالط، أختي زينب، زينب!
+- `[08:44]` **Slimen**: أمّلت والله أختي زينب! يا ولدي كيفاش زينب
+- `[08:48]` **Slimen**: تقرّر تدهن البيت أحمر وأصفر من غير ما
+- `[08:51]` **Sboui**: تقول لي؟ معزّب جديد عليك؟ قدّ ما نعرف عليك ما قلت...
+- `[08:56]` **Sboui**: جاية...
+- `[08:59]` **Guest**: وسلامة ريت ماو سي سليمان، نساوين متاع وقتنا
+- `[09:02]` **Guest**: توّا يعملوا كلّ شيء من
+- `[09:04]` **Slimen**: رؤوسهم. قل لي، اللي يرحي في القاعة مازال ما
+- `[09:09]` **Slimen**: كمّلش؟ وزادة ما زالت بيت
+- `[09:17]` **Slimen**: واحدة! يا سي نوّار، يا سي نوّار، يا سي نوّار!
+- `[09:23]` **Slimen**: السبوعي، سيّب...
+- `[09:26]` **Slimen**: الفيشة يا ولدي! ما تدخّلش على...
+- `[09:30]` **Sboui**: عجّل هكّا يا جادور هكّا هكّا، أي بدّل فرتها، اخرج
+- `[09:35]` **Sboui**: عليّ اخرج اخرج!
+- `[09:37]` **Guest**: بشوية! والله العظيم أنت... سامحني يا عمّ
+- `[09:40]` **Guest**: سليمان، ما سمعتكش كي جيت، راني من حسّ
+- `[09:42]` **Slimen**: الماكينة حاطّ لك قطن في وذنيّ. ياخي مش
+- `[09:45]` **Slimen**: تفاهمنا تكمّل من البارح؟ شو قلت لي؟ قلت لك مش
+- `[09:48]` **Guest**: تفاهمنا تكمّل من البارح؟ ما راني تعطّلت في
+- `[09:51]` **Guest**: الصالة، الرخام متاع تالة يمشيش نحكّه نصقّله باش
+- `[09:54]` **Slimen**: ما يفتاح شوية. نعم نعم؟ ظاهر فيك تفهم ياسر
+- `[09:57]` **Slimen**: أنت في الرخام هذاكا يا سي الرخّام!
+- `[10:02]` **Guest**: منين... اللهم... شوف شوف عمّ سليمان!
+- `[10:05]` **Zina**: سليمان، سليمان!
+- `[10:09]` **Guest**: اسمع، مش لازم تجبد الرخام قدّام المدام كانش
+- `[10:14]` **Guest**: تقلّق.
+- `[10:17]` **Slimen**: ونعاود! يا مرحبا يا مرحبا، والله يعطيهم
+- `[10:22]` **Zina**: الصحّة الخدّامة فين وصلوا؟ ما تقوليش جايب...
+- `[10:26]` **Slimen**: liste في الزيادات الجدد! زيد كان اللازم في
+- `[10:30]` **Slimen**: اللازم، تعرف لالّا الجنينة متاعك هذيكا تكلّفت لي...
+- `[10:34]` **Zina**: بقدّاش الحسبة؟ حقّ فكّرتني، الجنّان يحبّ على تسبقة
+- `[10:37]` **Slimen**: بـ 30 ألف. أختي زينة تضرب كويّس؟ تضربني بـ 30
+- `[10:41]` **Sboui**: ألف خير، إيش حاجتي بها سيدي خويا، 30 ألف عندك؟
+- `[10:45]` **Slimen**: عندك؟ لا لا، موش آخر جمعة باش تخلّصي؟ طلّعتهم!
+- `[10:48]` **Sboui**: والله طلّعتك...
+- `[10:49]` **Slimen**: سكة، إيش قلت يا بنتي؟ باش تفهم يا بنتي باش
+- `[10:53]` **Slimen**: تفهم، أنا ما صدّقت ربي لمّيت الـ recette متاع
+- `[10:56]` **Slimen**: الصباح باش نخلّص الـ plombier والدهّان، شو ندبّر
+- `[10:59]` **Zina**: عليك؟ إيش قولك تعطيهم تسبقة تسبقة، واللي
+- `[11:02]` **Zina**: يفضل تعطي به تسبقة للجنّان؟ آ سي سلومة خلّي
+- `[11:05]` **Slimen**: يكمّل لي الجنينة! باهي تعرفش كيفاش؟ هذوما عشرة
+- `[11:11]` **Slimen**: دينارات للـ taxi متاعي، وهاهم البقيّة، وتفاهم
+- `[11:15]` **Slimen**: أنت وإيّاهم! merci سلومة ربي يفضّلك ليّ! إيجا إيجا،
+- `[11:19]` **Slimen**: قل لي ياخي بالحقّ قلت للسبوعي يمشي يقول
+- `[11:22]` **Zina**: للدهّان يعمل لنا بيتنا حمراء وصفراء؟ شنو؟ حمراء
+- `[11:26]` **Zina**: وصفراء؟ بيت نومي حمراء وصفراء؟! أنت قلت له...
+- `[11:29]` **Zina**: قلت له pêche claire!
+- `[11:31]` **Sboui**: شزح الكلّ في راسي، هي قالت pêche، مشيت بعثت pêche!
+- `[11:35]` **Sboui**: مش خوخ ولا؟ والخوخ شو لونه؟ مش أحمر وأصفر؟! آه
+- `[11:39]` **Zina**: يا
+- `[11:41]` **Sboui**: ربي! إيش بها إيش بها إيش بها؟ جاب ربي ما
+- `[11:45]` **Sboui**: قلت لكش خوخ بوطبقاية، ما كانش راك عملتها
+- `[11:48]` **Slimen**: حمراء وخضراء! زايد، اقلب على وجهك اقلب على
+- `[11:54]` **Slimen**: وجهك! oui ددو دلندة، oui، اسمع نصيف ساعة
+- `[11:58]` **Slimen**: بالـ taxi نكون بحذاك.
+- `[12:01]` **Dalenda**: يا شكون، لا لا، الناس الكلّ تحافظ على الـ rendez-vous
+- `[12:04]` **Dalenda**: متاعها.
+- `[12:05]` **Dalenda**: تجي...
+- `[12:12]` **Slimen**: خالتي وين؟ ما وصل...
+- `[12:15]` **Slimen**: حقّ السفر؟ حقّ الـ taxi! حقّ
+- `[12:20]` **Slimen**: الـ taxi، اضرب اضرب!
+- `[12:35]` **Dalenda**: شنو نستنّى ولا نمشي؟ إيه عاد، يزرب على خاطرك،
+- `[12:40]` **Patient**: توّا يكون هوني، تفضّل ارتاح. نعرفهم الرّاجلين...
+- `[12:45]` **Patient**: قول مش أقلّ من نصّ
+- `[12:48]` **Patient**: ساعة. نستنّى سي
+- `[12:55]` **Dalenda**: الـ docteur. سي نجم الدين، نعملك قهوة؟
+- `[12:59]` **Dalenda**: ما تحضر في...
+- `[13:00]` **Dalenda**: درجين تحضر.
+- `[13:03]` **Guest**: معليه سامحني، هذي حانوت الطبيب سليمان
+- `[13:07]` **Guest**: الأبيض؟ تفضّل، شكون سيادتك؟ أنا الـ chauffeur متاع
+- `[13:11]` **Guest**: سيّارتي، هزّيت التراب والغبار للفيلا متاعه، وأنا
+- `[13:14]` **Dalenda**: نقول وين نعرف
+- `[13:16]` **Guest**: هالريحة! تفضّل، إيش حاجتك؟ قل له جيت على بقيّة
+- `[13:20]` **Guest**: الفلوس، 70
+- `[13:22]` **Guest**: دينار. الـ docteur مش هوني، ارجع له غدوة. برّا عاد،
+- `[13:27]` **Guest**: جمعة كاملة نحصّل فيه! يلّا نرجع غدوة، حتّى كان
+- `[13:32]` **Guest**: غدوة عنده ما يقضي ولا عنده وين ماشي؟ الآخِر
+- `[13:34]` **Patient**: يخلّيهم عندك، بنيّة عمّي. خويا أنا في بلاصتك
+- `[13:38]` **Patient**: نستنّى، على القليلة تضمن على
+- `[13:42]` **Guest**: فلوسك. والله قلت الحقّ! صبرت صبرت، أنا البرّاوي
+- `[13:47]` **Patient**: chauffeur نقل جميع البضاعة. إيه، نتشرّف، برّا ها...
+- `[13:51]` **Dalenda**: كرسي فارغ،
+- `[13:53]` **Dalenda**: ارتاح. لا لا عاد مادام، ما دام الـ docteur نقوم نعمل...
+- `[13:59]` **Dalenda**: زوز...
+- `[14:07]` **Azza**: قهاوي! آه يا أمّي يا أمّي، ما أحلى النشـ...
+- `[14:14]` **Fadhila**: آه أهلاً، ها يا ربّي يوصّل بالسالم يا عزّة يا...
+- `[14:19]` **Fadhila**: عايشك، عايش أختي، أمّا صحّة ليك، أنا كنت...
+- `[14:23]` **Fadhila**: نموت على توامة أمّا الله غالب ربي ما حبّش.
+- `[14:28]` **Janet**: ربي كريم وهو حنين، بسم الله، شنو عقودات فيـ...
+- `[14:32]` **Beji**: عينين الحسّاد! على سلامتكم! أيوه... يا تبارك
+- `[14:36]` **Beji**: الله، يا تبارك الله! صلّي عالنبي عليك أختي
+- `[14:39]` **Azza**: عزّة. — يعيشك عمّي الباجي، يعيشك! — هكّا ما تنسونيش
+- `[14:42]` **Beji**: عاد في العزومة، راني نحطّ عليكم حتّى من
+- `[14:50]` **Fadhila**: النّصب! — عزّة، إنتِ جيتِ؟ — إي نانا، هايا أمّي!
+- `[14:55]` **Fadhila**: فضيلة معايا؟ زيد! هايا مرحبا، يا مرحبا، تفضّل،
+- `[14:58]` **Janet**: تفضّل اقعد. — يفضّل عندك كلّ خير يا خيتي، حتّى
+- `[15:02]` **Janet**: إحنا ساقينا تقطّعت في الأسواق! — آه يا ناري
+- `[15:05]` **Fadhila**: على بنيّتي، يا ناري راك تعبتِ! ما يسالش، اللي يشري
+- `[15:09]` **Fadhila**: لبيبيها يسهّل لها الولادة!
+- `[15:11]` **Azza**: ها، شريتوا؟ ورّوني! — درنا البلايص الكلّ! شو نانا،
+- `[15:17]` **Azza**: شو، شو ما أحلاها! يا ما أحلاها، يا ما
+- `[15:20]` **Fadhila**: أحلاها يا كبّوسة! ما أبنّها، تهفّ! توّا باش نورّيك
+- `[15:24]` **Azza**: حاجة مش normal! شو الـ bonnet يقتل!
+- `[15:29]` **Fadhila**: ما أزينها! ما أزينها! ما أزينها! شو هذا، زيد! إن شاء
+- `[15:34]` **Fadhila**: الله مبروكين عليك يا بنيّتي، إن شاء الله
+- `[15:36]` **Azza**: مبروكين! بحياة راس أمّي فضيلة، قلّي شريتهم لي؟
+- `[15:41]` **Fadhila**: صحّة لبنيّتي، مش خسارة فيكم! — أميمة يعطيها
+- `[15:44]` **Fadhila**: الصحّة. وهوكا هنا على فروشات التّوامة
+- `[15:49]` **Fadhila**: وسرايرهم، أختي جنّات، الفروشات باش تطلّعوهم
+- `[15:52]` **Janet**: تطليع ولّا تشريوهم؟ — قاعدين نطلّعوا فيهم عند
+- `[15:55]` **Janet**: النّجّار، هاو قريب يحضروا. — ما تمشيوش تخلّيوهم للدار
+- `[15:59]` **Janet**: قبل ما يجيو التّوام؟ — علاه وخيتي، فيهم السّوسة؟!
+- `[16:02]` **Fadhila**: لا، أمّا يقولوا مش مليح! — أختي فضيلة، ما فهمتوش،
+- `[16:07]` **Janet**: مش تهدي للنّافس بعد
+- `[16:11]` **Janet**: الولادة؟ أنا أحسن هدية عندي يتولدوا
+- `[16:15]` **Janet**: لاباس، أمّا وراس بنتي لاك مانعة من هدية أمّك
+- `[16:19]` **Janet**: فضيلة! خلّي نقوم، خلّي نقوم. — يلّا شنوّا عاد هكّا فيسع
+- `[16:24]` **Fadhila**: فيسع هالآخرة؟ نشربوك حاجة! — ما يسالش، إن شاء
+- `[16:28]` **Janet**: الله في السّابع متاعك نشربوا ونتعشّاو وناكلوا!
+- `[16:33]` **Fadhila**: كانش إذا كان أختي جنّات عاد مش باش تاكلنا في
+- `[16:35]` **Fadhila**: السّابع! أمّا بلّعتنا في الوطيّة. — هيّا فرّغلي
+- `[16:39]` **Janet**: القفّة خلّي نمشي.
+- `[16:47]` **Sboui**: آه أهلا سي نجم الدين! إن شاء الله ما
+- `[16:51]` **Sboui**: عطّلتكش؟
+- `[16:54]` **Patient**: برشا! — وإنتِ، إنتِ جيت هاك! — ياخي جمعة كاملة وأنا
+- `[16:59]` **Patient**: ماشي جاي على بقية الفلوس متاع
+- `[17:02]` **Patient**: الـ... غدوة تحطّك من
+- `[17:04]` **Sboui**: بعد؟ — تفضّل سي نجم الدين، ما فمّا حتّى مشكل، قلت له
+- `[17:08]` **Sboui**: إنتِ بالرّاجل وأنا نستنّى، ما يسالش يا سي نجم
+- `[17:10]` **Sboui**: الدين، تفضّل. — يعيشك. Oui.
+- `[17:17]` **Patient**: OK، merci على القهوة. — من غير مزية. — المرّة
+- `[17:22]` **Patient**: الجاية ما تخلّيش الماء يغلي برشا، تحطّ السكّر،
+- `[17:24]` **Patient**: تخلّطه مليح، تمّاش ما قهوتك تولّي تشبه للقهوة!
+- `[17:28]` **Sboui**: يا سي نجم الدين، تفضّل! — Oui.
+- `[17:36]` **Slimen**: سي نجم الدين...
+- `[17:38]` **Slimen**: اسمع، سامحني راهو بشرفك ما عنديش liquide لا
+- `[17:42]` **Patient**: فوقي ولا في الـ caisse. — ما يمشيش معايا الكلام هذا، وماني خارج
+- `[17:46]` **Slimen**: من هنا إلّا ما تعطيني 70 دينار! — يا ودي اسكت، يا ودي
+- `[17:48]` **Slimen**: اسكت، شنوّا...
+- `[17:51]` **Patient**: الشعب الكلّ يسمع؟! سرقة؟! أمّا يا
+- `[17:54]` **Slimen**: سيدي نعطيك الشطر توّا والشطر الآخر...
+- `[17:59]` **Patient**: دلندة، قلّي الـ rendez-vous الجاي متاعي وقتاش؟ — غدوة
+- `[18:03]` **Dalenda**: مع
+- `[18:04]` **Slimen**: العشرة. — غدوة مع
+- `[18:07]` **Patient**: العشرة ونصّ نعطيك البقية. — حتّى كان ما لقيتكش
+- `[18:12]` **Slimen**: خلّيهم لي عند الطفلة ذي. — لا لا، بقدرة ربي
+- `[18:15]` **Slimen**: تلقاني، حتّى لو كان جا هزّني l'huissier تلقاهم
+- `[18:19]` **Dalenda**: عندها. — لطف عليك
+- `[18:21]` **Dalenda**: دكتور، سامحني، خرجت
+- `[18:24]` **Dalenda**: وحدها!
+- `[18:27]` **Patient**: 35 crédit؟! بعد شوية، بعد شوية نزيد نستنّى مرّة
+- `[18:31]` **Slimen**: أخرى. — أيا فيسع، فيسع، فيسع، فيسع، اقعد، اقعد،
+- `[18:35]` **Slimen**: اقعد! دلندة، طيّب له
+- `[18:41]` **Sboui**: قهوة! — سيدي خويا، أنا نعمل لك قهوة أخرى؟ مش باش نعمل...
+- `[18:45]` **Sboui**: عمري ما...
+- `[18:50]` **Slimen**: ما يسالش.
+- `[18:52]` **Slimen**: إيه، ماذا بيك اعملها كيما قال لك السيد، تمّاش
+- `[18:56]` **Slimen**: ما تطلع خير من القهوة ذي!
+- `[19:00]` **Kalthoum**: آه يا محمّد، النهار
+- `[19:04]` **Kalthoum**: المبروك! واش... آش تحبّ؟ هذي ثالث خطرة تجي
+- `[19:09]` **Guest**: اليوم! — الله غالب أختي كلثوم، آش تحبّني
+- `[19:12]` **Guest**: نعمل؟ كلّ كاري يحبّ يجي يشوف قبل، normal!
+- `[19:14]` **Kalthoum**: يا خويا ما نجمّش نجوّز حدّ ومالي الدار
+- `[19:17]` **Guest**: مش هنا. — أخت كلثوم، ولّينا محسوب من مالي الدار!
+- `[19:21]` **Kalthoum**: سامحني وخيي، من فضلك! عندي ظروف،
+- `[19:25]` **Kalthoum**: منبّهين عليّ ما نجوّز حدّ وهم مش موجودين. — باهي،
+- `[19:30]` **Guest**: في العشية مأخّر، وقت يروحوا... وإنتِ تروّح؟
+- `[19:38]` **Kalthoum**: إيه خويا بربي سامحني، الله غالب! تنجّم
+- `[19:42]` **Guest**: ترجع لي العشية مع الستّة؟ — هاك تشوف قدّام
+- `[19:45]` **Guest**: عينيك، ما فمّاش ما أشوم من الكاري كي يجي خارج!
+- `[19:49]` **Guest**: يا سيدي نرجع لك مع الستّة، خاف تفلت عليّ!
+- `[19:53]` **Guest**: أكيد، كلّ شيّ بالمكتوب. — نعرف كلّ شيّ بالمكتوب،
+- `[19:59]` **Guest**: مكتوب يا سيدي المكتوب! هاك شفت، هذا حقّ سمسار كيفي
+- `[20:04]` **Guest**: أنا؟! — يا خويا اعذرني، اللي دفعته عربون،
+- `[20:07]` **Guest**: جيب لي برطمان! — تفضّل هنا!
+- `[20:09]` **Guest**: تفضّل هنا.
+- `[20:12]` **Beji**: هههه! مبروك الخدمة الجديدة سي فوشيك
+- `[20:16]` **Guest**: السّمسار! — يبارك فيك يا سي الباجي ماتريكس!
+- `[20:20]` **Guest**: قل لي، كالعادة تخدم غير رخصة؟ — علاه خويا، نحلّ
+- `[20:24]` **Beji**: l'agence متاع كراء أنا باش نعمل رخصة؟! — إيه، على خاطر
+- `[20:28]` **Guest**: ظاهر فيك ماكش ملمّ بقانون السّمسرة! — ترا أخي،
+- `[20:32]` **Beji**: منّك نسمع. — مثلا كلثوم ما عندهاش الحقّ تمنع
+- `[20:37]` **Guest**: دخول محلّ مجعول للكراء! — صار مش مزية؟ عندي
+- `[20:43]` **Guest**: حقّ باش نجيب الكاري
+- `[20:45]` **Beji**: يشوف؟ — القانون يقول: من نهارة الكاري يعلم
+- `[20:49]` **Beji**: باش يخرج، مولى المحلّ عنده الحقّ يورّي الدار للي
+- `[20:53]` **Beji**: ناوي
+- `[20:55]` **Guest**: يكري. — نقول لخالتي جنّات تنبّه على خويا
+- `[20:58]` **Beji**: سليمان على كلثوم. — صحّيت، أمّا ما تمشيش تقول لي اللي
+- `[21:02]` **Guest**: أنا قلت لك هكّا! — باجبوج، هو فمّا صبّاب يصبّ
+- `[21:09]` **Slimen**: بصبّابه؟ — لذا سي نجم الدين، وكيما تفاهمنا
+- `[21:13]` **Slimen**: المرّة الأخرى، حاول ديما باش ما تدخلش في
+- `[21:16]` **Patient**: اللي ما يعنيكش! — يا دكتور، حاولت، حاولت، الله غالب!
+- `[21:20]` **Patient**: كي نلقى هكّا accident في الثنية، ماذا بيّا
+- `[21:22]` **Patient**: نجري لحظة، أمّا كي نسمع عركة ما بين جيران،
+- `[21:25]` **Patient**: نتسمّر في الـ balcon باش نتفرّج ونتمتّع!
+- `[21:28]` **Slimen**: هو شوف، راهو في حدّ ذاته راهو شيء طبيعي عند
+- `[21:32]` **Slimen**: التوانسة، لكن المشكل وين؟ الخطر الكبير
+- `[21:34]` **Slimen**: هو الفضول هذا وقت اللي يتحوّل إلى
+- `[21:37]` **Slimen**: voyeurisme، هو التجسّس وتقييد الحوايج
+- `[21:42]` **Patient**: بالسّرقة. — أنا الحقّ دكتور، مشكلتي الأولى هي
+- `[21:46]` **Patient**: البلبلة اللي نعملها في العائلة كي نتدخّل
+- `[21:48]` **Patient**: في حاجة، ومشكلتي الثانية في خدمتي: حدّ من
+- `[21:52]` **Patient**: زملايا ما يطيقني! تعرف اللي فمّا شكون مسمّيني
+- `[21:56]` **Slimen**: الـ chef كلوف! — عندهم الحقّ.
+- `[21:59]` **Slimen**: Bon، تويكة سي نجم الدين، هانا عملنا نصيف ساعة... مازالت...
+- `[22:05]` **Patient**: تعدّات نصّ ساعة! — الوقت فيسع يتعدّى معاك دكتور!
+- `[22:09]` **Slimen**: والله ماك تعرف، في تونس، في طبّ
+- `[22:13]` **Slimen**: النّفس، الـ séances القصار هكّا ما تقلّقش، والـ patient يقعد ديما
+- `[22:18]` **Slimen**: متشوّق للـ séance الجاية.
+- `[22:20]` **Patient**: صار مادام الـ séance وقتها قصار، السّوم زادة ينقص!
+- `[22:26]` **Slimen**: شفتش، رجعت كلوف؟!
+- `[22:31]` **Slimen**: يلّا جنّات، يلّا جنّات، يعيشك من فضلك! ماهو
+- `[22:34]` **Slimen**: نبّهت عليك 200 مرّة ما عادش تهدّ عليّ
+- `[22:38]` **Janet**: في الـ cabinet! — برك! حفظناه الدّرس! أنا جيت ننبّه
+- `[22:44]` **Janet**: على كلثوم! كلثوم هالنهار عندك...
+- `[22:52]` **Patient**: الحقّ معاه! اللي يحبّ
+- `[22:55]` **Patient**: يزور طبيب، من المستحسن ياخو rendez-vous قبل ما
+- `[23:01]` **Janet**: يجي. — شمدخّلك إنتِ، سي الحاج كلوف، شمدخّلك؟! — لا،
+- `[23:05]` **Patient**: من فضلك، أنا الـ chef كلوف! — Bon،
+- `[23:08]` **Slimen**: برّا... إيجا جنّات، إيجا معايا، إيجا نحكيو، إيجا!
+- `[23:13]` **Patient**: دقيقة. — دكتور، دكتور، خلّي الباب
+- `[23:18]` **Slimen**: محلول! — هكّا جنّات، هكّا تحشّميني قدّام الـ patient
+- `[23:21]` **Slimen**: متاعي؟! — محسوب إحنا عيلة وحدة! — وجه ربي، وجه ربي خلّينا
+- `[23:25]` **Slimen**: نكمّل هالأيّامات هذوما من غير عركة، معروفة...
+- `[23:29]` **Janet**: كلّ مرّة توخّر... الآخر قال...
+- `[23:41]` **Janet**: محرقين...
+- `[23:43]` **Janet**: الله غالب، واش بقى منّي يا سي سليمان؟!
+- `[23:55]` **Sboui**: ما كسيناش هالقدّ... ما زال قدّ...
+- `[23:59]` **Sboui**: يلزم حاجة originale! شنوّا هذا، لبسة ولّا
+- `[24:06]` **Fadhila**: collier؟ — تقصد حاجة
+- `[24:08]` **Fadhila**: مش هذي؟
+- `[24:13]` **Sboui**: مثلا، يلزم حاجة...
+- `[24:18]` **Sboui**: لعزّة، هدية النّافس!
+- `[24:28]` **Sboui**: Portable!
+- `[24:30]` **Sboui**: زعمة؟ لا عزّة ولا tonton عندهم
+- `[24:33]` **Sboui**: portable، وهكّا تولّي في النّصر تنجّم تتّصل عليهم
+- `[24:36]` **Fadhila**: وقت اللي تحبّ! — والله فكرة باهية! قدّاش يعمل
+- `[24:42]` **Sboui**: سومه؟ — بالـ Bluetooth تلقى فيه
+- `[24:46]` **Sboui**: البركة يا أمّي! هذوكا مبيوعين في الحوانت بـ 100
+- `[24:49]` **Sboui**: ألف، وعلاش عليكم؟ اعطيوني 50 دينار، سي داود
+- `[24:54]` **Sboui**: يجيب لكم portable الحقّ من منصف باي بـ 50 دينار،
+- `[24:58]` **Fadhila**: يا بلّاش! — ما لا الأعمال على ربي وعليك، آه على سيدي
+- `[25:03]` **Sboui**: داود! لكن تعطيه حاجة؟ — علاه؟ هو اللي باش يبيع
+- `[25:05]` **Fadhila**: ويشري؟ ما يتفلّمش! — استنّى، استنّى، اقعد خلّي نمشي
+- `[25:09]` **Fadhila**: لسليمان نجيب لك الفلوس، خبّيهم عندك خير على ما
+- `[25:12]` **Fadhila**: نخبّيهم في الـ chantage آخر الشهر، وراس أمّك ما يمنع
+- `[25:16]` **Fadhila**: من سيدك داود
+- `[25:18]` **Sboui**: برك! — Bon، ننتقل للسّؤال الثامن: تصوّر روحك إنتِ
+- `[25:23]` **Sboui**: ضيف في دار، ومولى الدار خلّاك وحدك في الصّالة
+- `[25:26]` **Sboui**: وخرج، هكّاكا والتّليفون يضرب: شنوّا تعمل؟ تهزّ التّليفون
+- `[25:30]` **Sboui**: وتجاوب، وإلّا تفيّت تسكت، وإلّا تمشي
+- `[25:40]` **Fadhila**: تعلم؟ — مستعجلة
+- `[25:43]` **Fadhila**: برشا!
+- `[25:46]` **Dalenda**: أكيد...
+- `[25:49]` **Dalenda**: تدخل؟
+- `[25:57]` **Slimen**: تدخل! OK سي نجم الدين، مش لازم تحطّ وذنك ورا الباب على خاطره ما
+- `[26:01]` **Slimen**: يسمّعش!
+- `[26:05]` **Fadhila**: آه أمّي، لاباس؟ — لا وراس ولدي لاباس،
+- `[26:09]` **Fadhila**: مانيش مطوّلة عليك باش ترجع فيسع تخدم،
+- `[26:12]` **Fadhila**: أمّا تفكّرت اليوم اللي نسيت ما شريتش هدية
+- `[26:16]` **Slimen**: لعزّة كي تولد! — أمّي، أمّي، هذي حاجة أكيدة؟ توّا
+- `[26:21]` **Slimen**: ما خرجتني من الـ consultation... على راسي!
+- `[26:24]` **Fadhila**: آه مالا، أنا ما فوقيش فلوس، جيت ناخو من عندك
+- `[26:28]` **Patient**: 50 دينار. — سامحني يا حاجّة، أنا جيت قبلك! أنا
+- `[26:32]` **Slimen**: زادة جاي على فلوس! — وشبيه هذا؟ حتّى... كفّرني، كفّرني!
+- `[26:38]` **Patient**: يا ودي، مش قلت لك درجين ونخلّصك؟! — من بكري
+- `[26:42]` **Patient**: وإنتِ تقول لي درجين ونخلّصك، عندي ساعة ونصّ وأنا...
+- `[26:45]` **Slimen**: باهي، اقعد ارتاح، اقعد، اقعد! — الله غالب، تحبّني نعمل؟
+- `[26:49]` **Fadhila**: هو من قبيل أثّر عليّ المشي والجي! باهي، باهي
+- `[26:53]` **Fadhila**: يا سليمان، سامحني إذا كان قلّقتك! — يا أمّي، يا
+- `[26:56]` **Slimen**: أمّي يعيشك ما تفهمينيش بالغالط! والله العظيم...
+- `[27:00]` **Slimen**: والله ما كسّبتني كان ثلاثة ولا أربعة
+- `[27:02]` **Slimen**: دينارات، الباقي متاع التّاكسي! وعد ربي عليك،
+- `[27:06]` **Slimen**: قعدت منتّف! الله يهديك يا زينوبة! يا ودي اسمع،
+- `[27:10]` **Slimen**: اسمع، مش وقته، كي نجي للدار نكمّل
+- `[27:15]` **Sboui**: نحكيو. — دلندة ودكتور، زيدوا...
+- `[27:24]` **Sboui**: قهوة بعين غزالة، حضر فيسع!
+- `[27:29]` **Sboui**: شرّف بالخير إنتِ، لا حدّث لا حرج!
+- `[27:34]` **Dalenda**: برافو السبوعي! أمّا إنتِ عندك شوية... قل لي،
+- `[27:41]` **Sboui**: منين تعلّمت هالشيء؟ — في الـ... واحد من
+- `[27:44]` **Sboui**: البنّاية، تعرف خذيت déjà منهم برشا
+- `[27:49]` **Slimen**: حاجات! خوذ double express! — لا، merci السبوعي، تعرفني
+- `[27:53]` **Slimen**: نشرب كان في تيزانتي.
+- `[27:56]` **Sboui**: لداخل البنّاي قاعد يبدّل في اللّون، أبيض! خسارة، كان
+- `[28:00]` **Dalenda**: حلو، أحمر وأصفر لونه، أحمر وأصفر! — لا لا،
+- `[28:04]` **Dalenda**: السبوعي، ما تقولّيش حتّى ذوقك في الألوان
+- `[28:07]` **Sboui**: تعلّمته من عند البنّاية! — خذيته من عند
+- `[28:11]` **Sboui**: الـ... يا خويا لوجه ربي، خلّيت سليمان...
+- `[28:16]` **Zina**: مريڨلة.
+- `[28:18]` **Kalthoum**: زينوبة، زنوبتي!
+- `[28:24]` **Kalthoum**: ماما! كبدتي، دوب ما كملت الـ massage وجيتك نجري.
+- `[28:28]` **Kalthoum**: Alors، كل شي...
+- `[28:29]` **Zina**: كمل، مازالت كان الـ installation متاع الضو، قريب
+- `[28:33]` **Zina**: تكمل. Alors...
+- `[28:36]` **Zina**: مقلّقة! مشكلتي في الموبيليا، يا ماما!
+- `[28:39]` **Zina**: الصالون؟ ما هذا، هبال! شنو تحبّني نعملّها، تحبّني
+- `[28:44]` **Zina**: نجيب الموبيليا الخردة متاع البرطمان نحطّها
+- `[28:48]` **Kalthoum**: لهنا؟ — زوزو، علاش؟ باقي سلومة مش حابب؟ — والله
+- `[28:53]` **Zina**: عنده الحق، معذور، الـ compte فارغ، والفلوس اللي
+- `[28:56]` **Zina**: طايحة الكل قاعدين نصرفوا فيها على الناس. — اسمع، أنتِ...
+- `[29:00]` **Kalthoum**: إيه، تحب تبدّل موبيليا! حكاية فارغة: juste بيت
+- `[29:04]` **Kalthoum**: النوم، بيت الصالة وبيت الفطور.
+- `[29:07]` **Kalthoum**: خلّي يا لالّة، فلوس الموبيليا الجديدة أنا
+- `[29:11]` **Kalthoum**: نعطيهم يا بنتي.
+- `[29:13]` **Kalthoum**: ماما، ربّي يفضّلك! — سلف، حتى تتفرّج أموركم.
+- `[29:19]` **Zina**: Ça va، أنتِ، مش مشكل، المهم نبدّل الموبيليا، شوفي،
+- `[29:24]` **Zina**: تحبّ تمشي معايا نورّيك الموبيليا الجديدة
+- `[29:25]` **Zina**: اللي اخترتها؟
+- `[29:31]` **Zina**: سي السبوعي، إحنا مروّحين، كمّلوا الخدّامة؟ تفقّد
+- `[29:34]` **Sboui**: الشبابك وسكّر البيبان مليح. — تهنّى أختي زينب.
+- `[29:37]` **Zina**: نتهنّى، نتهنّى... ماما، هنّيتني على الدهن متاع بيت
+- `[29:41]` **Sboui**: النوم. — أعطيني حق تاكسي! — يظهرلك تاكسي؟
+- `[29:46]` **Sboui**: شدّ دينار، خوذ الكار! — دينار؟! شقّيت بحور وبرور
+- `[29:53]` **Sboui**: وطلعت للنصر العالي، لا كار صفرا ولا موتور،
+- `[29:58]` **Sboui**: وراسي رجعت
+- `[30:01]` **Sboui**: بالتوالي!
+- `[30:02]` **Slimen**: هاو، تفضّل سيدي، بارك الله فيك! تعرف سي نجم
+- `[30:07]` **Slimen**: الدين، أنت دبّرتها راك، عملت consultation أطول
+- `[30:10]` **Slimen**: بنفس السوم، 35 ألف كالعادة، معايا؟ — إيه نعم سيدي.
+- `[30:14]` **Slimen**: نعم؟ وتفضّل خلّص... — لا لا، خلّص الـ secrétaire.
+- `[30:18]` **Patient**: يا لالّة عيشك، سامحني ما فقتش، ما هزّيتش الـ cash، نخلّصك بالـ chèque؟
+- `[30:22]` **Dalenda**: لا لا، ما يسالش.
+- `[30:25]` **Slimen**: نعم؟ هوني هذا ياخي ما خلّصش؟ مازال؟ هاك
+- `[30:29]` **Dalenda**: عملت الـ reçu، ريت، عمّر الـ chèque سيدي، عمّر! — نكتب
+- `[30:34]` **Patient**: باسم الـ docteur سليمان الأبيض ولاّ بوراوي؟
+- `[30:36]` **Dalenda**: شوف، هو يتصرّف، حطّ حطّ حطّ au porteur!
+- `[30:42]` **Patient**: D'accord، تفضّل docteur، شكرا، بارك الله فيك، يعيشك.
+- `[30:45]` **Slimen**: في الأمان.
+- `[30:48]` **Dalenda**: بالسلامة! تفضّل سيدي، هاو فليساتك حاضرين عليك.
+- `[30:51]` **Slimen**: إحنا...
+- `[30:54]` **Slimen**: تفضّل، إيش بيك تغزرلي؟ أنتِ تحسّي في روحك
+- `[30:58]` **Dalenda**: لاباس؟ — لاباس، لاباس، لا، على خاطر ظهرتلي كيف اللي
+- `[31:02]` **Dalenda**: متقلّق شويّة هكّا وعلى أعصابك، قل لي، تحبّش
+- `[31:06]` **Dalenda**: نعملّك visite وهكّا نبداو خالصين في فلوس
+- `[31:09]` **Dalenda**: غدوة؟ — باهي، باهي، باهي... — Docteur، docteur، اعتبرني ما قلت
+- `[31:12]` **Dalenda**: حتّى
+- `[31:14]` **Slimen**: شيء. — هاك الـ chèque، 35 دينار
+- `[31:19]` **Dalenda**: و au porteur، لاباس! — Docteur، الشيك إيش بيه؟ نسى ما صحّحوش!
+- `[31:26]` **Slimen**: دلندة، وراسك تزيدني قهوة!
+- `[31:32]` **Slimen**: آخرتها شفت؟
+- `[31:50]` شوفلي حل!
+- `[31:52]` شوف، شوف،
+- `[31:54]` حل، شوف، شوفلي حل،
+- `[31:58]` حل، شوف، شوفلي،
+- `[32:03]` حل، شوف، شوف،
+- `[32:11]` حل، شوف، شوف، شوف، شوف، شوف، شوف، شوفلي حل، شوف،
+- `[32:17]` شوف، شوفلي حل، شوف، شوف، شوف، شوف، شوف، شوف،
+- `[32:24]` شوفلي حل، شوف، شوف، شوفلي حل، حل،
+- `[32:29]` شوف، شوف،
+- `[32:32]` حل!
+- `[32:33]` شوف، شوف،
+- `[32:36]` حل!
+- `[32:37]` شوف، شوف،
+- `[32:43]` حل، شوف،
+- `[32:56]` حل! شكرا.
