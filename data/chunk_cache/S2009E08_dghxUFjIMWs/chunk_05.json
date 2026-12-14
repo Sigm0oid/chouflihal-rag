@@ -1,0 +1,549 @@
+{
+  "lines": [
+    {
+      "end_sec": 3,
+      "speaker": "Beji",
+      "start_sec": 0,
+      "text": "قول المثل!"
+    },
+    {
+      "end_sec": 4,
+      "speaker": "Sboui",
+      "start_sec": 3,
+      "text": "أيوا!"
+    },
+    {
+      "end_sec": 6,
+      "speaker": "Beji",
+      "start_sec": 4,
+      "text": "حوت ياكل حوت وقليل الجهد..."
+    },
+    {
+      "end_sec": 7,
+      "speaker": "Sboui",
+      "start_sec": 6,
+      "text": "يموت!"
+    },
+    {
+      "end_sec": 10,
+      "speaker": "Beji",
+      "start_sec": 7,
+      "text": "لا! ياكل الـ escalope متاع دندوك. بربي وينو وينو؟"
+    },
+    {
+      "end_sec": 12,
+      "speaker": "Dalenda",
+      "start_sec": 10,
+      "text": "خرج."
+    },
+    {
+      "end_sec": 16,
+      "speaker": "Beji",
+      "start_sec": 12,
+      "text": "خرج؟ ها هوكا ريت! فيسع شبع من تصويرة أمه!"
+    },
+    {
+      "end_sec": 20,
+      "speaker": "Client",
+      "start_sec": 17,
+      "text": "سامحني يا madame، قداش يلزمك؟"
+    },
+    {
+      "end_sec": 23,
+      "speaker": "Dalenda",
+      "start_sec": 20,
+      "text": "40 دينار."
+    },
+    {
+      "end_sec": 26,
+      "speaker": "Client",
+      "start_sec": 23,
+      "text": "نعم نعم نعم؟ شنوة شنوة 40 دينار هذي؟"
+    },
+    {
+      "end_sec": 34,
+      "speaker": "Beji",
+      "start_sec": 26,
+      "text": "إيه، حتى أنا كيفك هكا، كي نهبط للمارشي متاع الحوت، نبهت في الأسوام!"
+    },
+    {
+      "end_sec": 40,
+      "speaker": "Beji",
+      "start_sec": 34,
+      "text": "يعني موش 40 دينار quand même! باللي الفزيتة أرخص من سوم الشلبة!"
+    },
+    {
+      "end_sec": 46,
+      "speaker": "Client",
+      "start_sec": 41,
+      "text": "تفضل."
+    },
+    {
+      "end_sec": 46,
+      "speaker": "Dalenda",
+      "start_sec": 43,
+      "text": "تعيشك."
+    },
+    {
+      "end_sec": 49,
+      "speaker": "Beji",
+      "start_sec": 46,
+      "text": "آه حقا يا، يا سي شلبة!"
+    },
+    {
+      "end_sec": 50,
+      "speaker": "Client",
+      "start_sec": 49,
+      "text": "Oui?"
+    },
+    {
+      "end_sec": 52,
+      "speaker": "Beji",
+      "start_sec": 50,
+      "text": "بربي أك القرصان... سامحني؟ لا لا لا ما يسالش، خوذ غرضك للثنية ما يسالش."
+    },
+    {
+      "end_sec": 56,
+      "speaker": "Client",
+      "start_sec": 55,
+      "text": "إيه."
+    },
+    {
+      "end_sec": 60,
+      "speaker": "Beji",
+      "start_sec": 57,
+      "text": "أيا اشرب اشرب!"
+    },
+    {
+      "end_sec": 64,
+      "speaker": "Client",
+      "start_sec": 60,
+      "text": "إي! إي! إي! إي!"
+    },
+    {
+      "end_sec": 68,
+      "speaker": "Beji",
+      "start_sec": 64,
+      "text": "تفضل. بالشفاء!"
+    },
+    {
+      "end_sec": 68,
+      "speaker": "Client",
+      "start_sec": 66,
+      "text": "يشفيك."
+    },
+    {
+      "end_sec": 72,
+      "speaker": "Beji",
+      "start_sec": 68,
+      "text": "شفت؟ شفت؟"
+    },
+    {
+      "end_sec": 80,
+      "speaker": "Beji",
+      "start_sec": 72,
+      "text": "آه! آه! آه!"
+    },
+    {
+      "end_sec": 94,
+      "speaker": "Beji",
+      "start_sec": 80,
+      "text": "آه! آه! آه!"
+    },
+    {
+      "end_sec": 99,
+      "speaker": "Sboui",
+      "start_sec": 94,
+      "text": "باجي! شد شد، الليلة عشانا الشلبة!"
+    },
+    {
+      "end_sec": 102,
+      "speaker": "Beji",
+      "start_sec": 99,
+      "text": "إي جاي أنا! إي جاي أنا!"
+    },
+    {
+      "end_sec": 108,
+      "speaker": "Beji",
+      "start_sec": 102,
+      "text": "توة كبش موش فلتت علينا الحوتة!"
+    },
+    {
+      "end_sec": 115,
+      "speaker": "Sboui",
+      "start_sec": 108,
+      "text": "اسكت اسكت! إن شاء الله نهار الأحد نشد لك كعبة في بحر حلق الواد!"
+    },
+    {
+      "end_sec": 120,
+      "speaker": "Guest",
+      "start_sec": 115,
+      "text": "ياخي اش بيه السيد هارب يجري، اش عملتولو؟"
+    },
+    {
+      "end_sec": 123,
+      "speaker": "Sboui",
+      "start_sec": 120,
+      "text": "حد شيء خويا صاحبي!"
+    },
+    {
+      "end_sec": 127,
+      "speaker": "Beji",
+      "start_sec": 123,
+      "text": "كيفاش؟ كنا باش نتعشاو، ياخي ما حبش وهرب!"
+    },
+    {
+      "end_sec": 135,
+      "speaker": "Sboui",
+      "start_sec": 127,
+      "text": "باجي! باجي! خويا صاحبي ما تاخوش عليه، هذاكا راهو الباجي يبزلك. السيد هذاكا راهو client عند سيدي خويا."
+    },
+    {
+      "end_sec": 149,
+      "speaker": "Guest",
+      "start_sec": 135,
+      "text": "صار هكا؟ تعرف يا سبوعي صحة ليك! المرضى اللي يجيو لخوك الكل، نتصورهم يعطيوك الإلهام هكا باش تفركس في العمق متاع ذاتك عالشخصيات اللي تشخص بيها تمثيلك."
+    },
+    {
+      "end_sec": 151,
+      "speaker": "Sboui",
+      "start_sec": 149,
+      "text": "إي، شنوة معناها؟"
+    },
+    {
+      "end_sec": 159,
+      "speaker": "Guest",
+      "start_sec": 151,
+      "text": "هذا الـ scénario متاع نصك في المسرحية. نحبك تحفظو مليح، وغدوة عندك العشية casting."
+    },
+    {
+      "end_sec": 168,
+      "speaker": "Sboui",
+      "start_sec": 159,
+      "text": "تهنى يا خويا صاحبي! الليلة نسهر عليه! ياخي هذا الـ scénario الكل؟"
+    },
+    {
+      "end_sec": 178,
+      "speaker": "Guest",
+      "start_sec": 168,
+      "text": "هذاكا دورك أنت برك. بشوية بشوية. كان تقد روحك المرة هذي بالقدا، المرة الجاية هكا تولي أوراق."
+    },
+    {
+      "end_sec": 183,
+      "speaker": "Sboui",
+      "start_sec": 178,
+      "text": "باهي خويا صاحبي، تهنى وغدوة تو تلقى عندك تشتر رجال!"
+    },
+    {
+      "end_sec": 185,
+      "speaker": "Guest",
+      "start_sec": 183,
+      "text": "المهم، الحفاظة!"
+    },
+    {
+      "end_sec": 190,
+      "speaker": "Sboui",
+      "start_sec": 185,
+      "text": "عاد التمثيل زادة عاد، فما عندك ما تقول فيه!"
+    },
+    {
+      "end_sec": 206,
+      "speaker": "Slimen",
+      "start_sec": 200,
+      "text": "شنية هذي حكاية دندوك تبع فيا حتى لداري؟"
+    },
+    {
+      "end_sec": 237,
+      "speaker": "Slimen",
+      "start_sec": 232,
+      "text": "شنوة هذا؟ أهلا خويا سليمان... يا ولدي شني ها اللبسة؟"
+    },
+    {
+      "end_sec": 241,
+      "speaker": "Sboui",
+      "start_sec": 237,
+      "text": "هاه؟ ريت فكرتي ما قواها؟"
+    },
+    {
+      "end_sec": 251,
+      "speaker": "Sboui",
+      "start_sec": 241,
+      "text": "وأختي زينب تقلي موش الفايدة في الحطة، الفائدة في الحس اللي تعملو ترتارة الباجي."
+    },
+    {
+      "end_sec": 254,
+      "speaker": "Sboui",
+      "start_sec": 252,
+      "text": "سامحني خويا سليمان."
+    },
+    {
+      "end_sec": 258,
+      "speaker": "Sboui",
+      "start_sec": 254,
+      "text": "خويا سليمان، تحل لك الباب؟"
+    },
+    {
+      "end_sec": 267,
+      "speaker": "Sboui",
+      "start_sec": 263,
+      "text": "عـ، عـ، عزوزتي، صـ، صـ، صايي حفظت!"
+    },
+    {
+      "end_sec": 272,
+      "speaker": "Janet",
+      "start_sec": 267,
+      "text": "آي الحمد لله! حتى أنت عشية كاملة محصور في بيتك تحفظ."
+    },
+    {
+      "end_sec": 278,
+      "speaker": "Sboui",
+      "start_sec": 272,
+      "text": "عزوزتي، تشد عليا، خل نشوف روحي حافظ عالقاعدة ولا لا؟ صـ، صـ، صـ..."
+    },
+    {
+      "end_sec": 281,
+      "speaker": "Janet",
+      "start_sec": 278,
+      "text": "هذي تسكر فيها؟"
+    },
+    {
+      "end_sec": 283,
+      "speaker": "Sboui",
+      "start_sec": 281,
+      "text": "آي خالتي جنات، تفرج!"
+    },
+    {
+      "end_sec": 286,
+      "speaker": "Janet",
+      "start_sec": 283,
+      "text": "باهي يا سيدي، هانا نتفرجو فيك، إي."
+    },
+    {
+      "end_sec": 292,
+      "speaker": "Sboui",
+      "start_sec": 286,
+      "text": "عزوزتي، توا أنا ناخذ الدورة وأنت عيط لي، آه؟"
+    },
+    {
+      "end_sec": 297,
+      "speaker": "Janet",
+      "start_sec": 292,
+      "text": "نعيط لك؟ إيه... آه إيه."
+    },
+    {
+      "end_sec": 303,
+      "speaker": "Sboui",
+      "start_sec": 301,
+      "text": "أنا هو!"
+    },
+    {
+      "end_sec": 305,
+      "speaker": "Janet",
+      "start_sec": 303,
+      "text": "سبوعي!"
+    },
+    {
+      "end_sec": 309,
+      "speaker": "Sboui",
+      "start_sec": 305,
+      "text": "وي يا عزوزتي! في المسرحية اسمي عمار!"
+    },
+    {
+      "end_sec": 311,
+      "speaker": "Janet",
+      "start_sec": 309,
+      "text": "آه، إيه!"
+    },
+    {
+      "end_sec": 316,
+      "speaker": "Sboui",
+      "start_sec": 314,
+      "text": "أنا هو!"
+    },
+    {
+      "end_sec": 318,
+      "speaker": "Janet",
+      "start_sec": 317,
+      "text": "عمار!"
+    },
+    {
+      "end_sec": 328,
+      "speaker": "Sboui",
+      "start_sec": 319,
+      "text": "آه! آه! آه! وي، وي madame!"
+    },
+    {
+      "end_sec": 331,
+      "speaker": "Janet",
+      "start_sec": 328,
+      "text": "يزي! شنقول؟"
+    },
+    {
+      "end_sec": 340,
+      "speaker": "Sboui",
+      "start_sec": 331,
+      "text": "كي نقلك أنا oui madame، قلي... كان طلبني حد في التلفون، قول مانيش هوني."
+    },
+    {
+      "end_sec": 342,
+      "speaker": "Janet",
+      "start_sec": 340,
+      "text": "باهي."
+    },
+    {
+      "end_sec": 347,
+      "speaker": "Janet",
+      "start_sec": 342,
+      "text": "كان طلبني حد في التلفون، ما تقولش اللي أنا هوني."
+    },
+    {
+      "end_sec": 349,
+      "speaker": "Sboui",
+      "start_sec": 347,
+      "text": "لا عاد..."
+    },
+    {
+      "end_sec": 351,
+      "speaker": "Janet",
+      "start_sec": 349,
+      "text": "ماني قلت عاد!"
+    },
+    {
+      "end_sec": 356,
+      "speaker": "Sboui",
+      "start_sec": 351,
+      "text": "قول مانيش هوني، مانيش هوني! نعاودو ماللول."
+    },
+    {
+      "end_sec": 358,
+      "speaker": "Janet",
+      "start_sec": 356,
+      "text": "باهي، هيا."
+    },
+    {
+      "end_sec": 360,
+      "speaker": "Sboui",
+      "start_sec": 358,
+      "text": "ألو!"
+    }
+  ],
+  "scenes": [
+    {
+      "characters": [
+        "Beji",
+        "Sboui",
+        "Dalenda",
+        "Client"
+      ],
+      "end_sec": 115,
+      "location": "Slimen's clinic reception",
+      "start_sec": 0,
+      "summary_en": "Beji jokes with Sboui about proverbs and Dandouk's escalope, then compares Dalenda's 40-dinar consultation fee to the price of fish (\"chelba\") while speaking to a departing client. After offering the client a drink, Beji and Sboui suddenly begin screaming and acting wild to scare the man away, laughing afterward about letting the \"chelba\" fish escape and planning to fish at La Goulette on Sunday.",
+      "summary_fr": "Béji plaisante avec Sbouï sur les proverbes et l'escalope de Dandouk, puis compare les 40 dinars de consultation demandés par Dalenda au prix du poisson (chelba) face à un client. Après lui avoir proposé de boire, Béji et Sbouï se mettent soudainement à hurler pour faire fuir le client, puis rient de l'avoir laissé s'échapper.",
+      "tags": [
+        "Beji",
+        "Sboui",
+        "Dalenda",
+        "clinic reception",
+        "40 dinars",
+        "chelba fish",
+        "screaming prank",
+        "Dandouk",
+        "la goulette",
+        "الباجي",
+        "السبوعي",
+        "شلبة",
+        "حلق الواد",
+        "sboui beji prank",
+        "clinique slimen"
+      ],
+      "title_en": "Beji and Sboui Scare Away a Client with Fish Jokes and Wild Screaming",
+      "title_fr": "Béji et Sbouï font fuir un client en criant au cabinet"
+    },
+    {
+      "characters": [
+        "Sboui",
+        "Beji",
+        "Guest"
+      ],
+      "end_sec": 190,
+      "location": "Slimen's clinic reception",
+      "start_sec": 115,
+      "summary_en": "Two theatre colleagues arrive at the clinic just as the terrified client flees, prompting Beji and Sboui to make humorous excuses. The female theatre director remarks that observing Slimen's psychiatric patients must inspire Sboui's acting, hands him his character's script (\"scénario\") for the next afternoon's casting, and urges him to memorize his lines carefully.",
+      "summary_fr": "Deux collègues de théâtre arrivent au cabinet au moment où le client s'enfuit, obligeant Béji et Sbouï à se justifier. La metteuse en scène explique à Sbouï que les patients de son frère l'inspirent sûrement, lui remet le scénario de son rôle pour le casting du lendemain après-midi et lui recommande de bien mémoriser son texte.",
+      "tags": [
+        "Sboui",
+        "theatre script",
+        "casting",
+        "scenario",
+        "acting inspiration",
+        "theatre troupe",
+        "psychiatric patients",
+        "مسرحية",
+        "السيناريو",
+        "كاستينغ",
+        "التمثيل",
+        "سبوعي مسرح",
+        "casting sboui"
+      ],
+      "title_en": "Theatre Guests Deliver Sboui's Play Script and Casting Notice",
+      "title_fr": "Remise du scénario et convocation au casting pour Sbouï"
+    },
+    {
+      "characters": [
+        "Slimen",
+        "Sboui"
+      ],
+      "end_sec": 259,
+      "location": "Slimen's house",
+      "start_sec": 190,
+      "summary_en": "Returning home, Slimen mutters in annoyance as he reads papers and wonders why the \"Dandouk\" affair keeps following him even to his house. Sboui enters in an eccentric costume and noisy shoes, proudly claiming that Zina said what truly counts is the loud sound of \"Beji's rattle\" before politely offering to open the door for Slimen.",
+      "summary_fr": "De retour chez lui, Slimen s'agace en parcourant des papiers et se demande pourquoi l'histoire de Dandouk le poursuit jusque chez lui. Sbouï apparaît dans une tenue étrange et bruyante, expliquant fièrement que Zina lui a dit que l'important est le bruit que fait la crécelle de Béji, avant de proposer à Slimen de lui ouvrir la porte.",
+      "tags": [
+        "Slimen",
+        "Sboui",
+        "Dandouk",
+        "Slimen house",
+        "strange costume",
+        "Zina",
+        "Beji rattle",
+        "دندوك",
+        "سليمان",
+        "لبسة السبوعي",
+        "ترتارة الباجي",
+        "slimen dari",
+        "costume sboui"
+      ],
+      "title_en": "Slimen Worries About Dandouk and Catches Sboui in a Strange Costume",
+      "title_fr": "Slimen s'inquiète de Dandouk et découvre le déguisement de Sbouï"
+    },
+    {
+      "characters": [
+        "Sboui",
+        "Janet"
+      ],
+      "end_sec": 360,
+      "location": "Slimen's house living room",
+      "start_sec": 259,
+      "summary_en": "After spending all afternoon locked in his room memorizing lines, Sboui asks his mother-in-law Janet to cue him for his theatre rehearsal. Janet mistakenly calls him \"Sboui\" instead of his character's name \"Ammar\", and when he makes a dramatic entrance shouting \"Oui, oui madame!\", she mixes up her cue about telling callers he is not home, forcing Sboui to restart the scene.",
+      "summary_fr": "Après s'être enfermé tout l'après-midi pour apprendre son texte, Sbouï demande à sa belle-mère Janet de lui donner la réplique pour sa répétition. Janet l'appelle par erreur « Sbouï » au lieu de son personnage « Ammar », puis se trompe dans sa réplique sur le coup de téléphone après l'entrée dramatique de Sbouï, l'obligeant à tout recommencer.",
+      "tags": [
+        "Sboui",
+        "Janet",
+        "theatre rehearsal",
+        "Ammar",
+        "oui madame",
+        "cue lines",
+        "memorizing script",
+        "خالتي جنات",
+        "عزوزتي",
+        "عمار",
+        "حفاظة المسرحية",
+        "sboui janet repetition",
+        "manich houni"
+      ],
+      "title_en": "Sboui Rehearses His Theatre Role \"Ammar\" with Janet",
+      "title_fr": "Sbouï répète son rôle d'Ammar avec Janet"
+    }
+  ]
+}

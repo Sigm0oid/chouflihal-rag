@@ -1,0 +1,862 @@
+{
+  "lines": [
+    {
+      "clean_text": "إيه، ماني مشيت لبنته نثبت ونسأل.",
+      "id": 627,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "واش طلعت الحكاية؟",
+      "id": 628,
+      "speaker": "Janet"
+    },
+    {
+      "clean_text": "طلع الراجل ما خرجش من البلاد جملة!",
+      "id": 629,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "يا قو عليهم ربي، شطلعوا؟",
+      "id": 630,
+      "speaker": "Janet"
+    },
+    {
+      "clean_text": "قال شنوة سافر، وهو المغبون في الحبس!",
+      "id": 631,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "يا مسيكين، في الحبس؟ اش عمل؟",
+      "id": 632,
+      "speaker": "Janet"
+    },
+    {
+      "clean_text": "قالك قاعدين يبحثوا فيه على تواكيل...",
+      "id": 633,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "...مدلسين باع بيهم ديار...",
+      "id": 634,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "...وحوانت!",
+      "id": 635,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "نانا!",
+      "id": 637,
+      "speaker": "Azza"
+    },
+    {
+      "clean_text": "لاباس، إن شاء الله، إن شاء الله لاباس.",
+      "id": 638,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "إن شاء الله.",
+      "id": 639,
+      "speaker": "Azza"
+    },
+    {
+      "clean_text": "وكيف ما قلت لك يا madame، في وقتنا هذايا...",
+      "id": 641,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "...برشا والدين نحاو حكاية الضرب وعوّضوا...",
+      "id": 642,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "...الضرب بالنقاش والحوار.",
+      "id": 643,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "ما أحلاها الـ visite يا docteur، آخ أما يلزمني نمشي...",
+      "id": 644,
+      "speaker": "Patient"
+    },
+    {
+      "clean_text": "...البنات يستناو فيا من بكري.",
+      "id": 645,
+      "speaker": "Patient"
+    },
+    {
+      "clean_text": "شنوة madame؟ شنوة ضربة ضربتين وأنت قاصة...",
+      "id": 646,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "...على الـ consultation، قال شنوة ماشية تتفقد في...",
+      "id": 647,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "...بناتك؟",
+      "id": 648,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "إيه، ماني خايفة عليهم docteur، خايفة عليهم!",
+      "id": 649,
+      "speaker": "Patient"
+    },
+    {
+      "clean_text": "D'accord يا madame، أما لكن كي تكثر يوليو هما...",
+      "id": 650,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "...يسيطرولك في حياتك، على حساب حياتك إنت...",
+      "id": 651,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "...وراجلك، وبطول المدة يوليو هما خانقينك...",
+      "id": 652,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "...وأنت خانقتهم.",
+      "id": 653,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "اللطف عليهم عاد!",
+      "id": 654,
+      "speaker": "Patient"
+    },
+    {
+      "clean_text": "واللطف عليك إنت زادة يا madame.",
+      "id": 655,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "Docteur، نجم نطلب منك حاجة؟ شنوة؟",
+      "id": 656,
+      "speaker": "Patient"
+    },
+    {
+      "clean_text": "تحبني نوكلهم البسكويتة؟ ليه لا!",
+      "id": 657,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "نحبك تدخلهم بحذاك، احكي معاهم شوية وحاول...",
+      "id": 658,
+      "speaker": "Patient"
+    },
+    {
+      "clean_text": "...تعرف اش يخمموا فيه.",
+      "id": 659,
+      "speaker": "Patient"
+    },
+    {
+      "clean_text": "شبيك خليت الأولاد وحدهم في الصالة؟",
+      "id": 660,
+      "speaker": "Azza"
+    },
+    {
+      "clean_text": "هاكا يلعبوا رايضين، وزيد بعدين خالتي جنات...",
+      "id": 661,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "...باقية غاطسة في أوراقها.",
+      "id": 662,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "شوف، غاطسة مسكينة، حاجة برك ما فهمتهاش، وين...",
+      "id": 663,
+      "speaker": "Azza"
+    },
+    {
+      "clean_text": "...تقوم باش تجيب توصيل الـ contrat من بيتها، تذكر...",
+      "id": 664,
+      "speaker": "Azza"
+    },
+    {
+      "clean_text": "...جديدة معاها.",
+      "id": 665,
+      "speaker": "Azza"
+    },
+    {
+      "clean_text": "هاذيكا تلقاها تستفأل بيها خير، أمالا أنا...",
+      "id": 666,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "...راني اللي هديتها لها! وحدك يا وجه الخير!",
+      "id": 667,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "يا وجه الخير، جبتلي اللي تفاهمنا فيه؟ موس...",
+      "id": 668,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "...الحجامة والـ dentifrice هاكم في الـ salle de...",
+      "id": 669,
+      "speaker": "Azza"
+    },
+    {
+      "clean_text": "...bain.",
+      "id": 670,
+      "speaker": "Azza"
+    },
+    {
+      "clean_text": "OK عزوزتي!",
+      "id": 671,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "شريتلك يا خويا، خليهم...",
+      "id": 674,
+      "speaker": "Azza"
+    },
+    {
+      "clean_text": "حمرة!",
+      "id": 675,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "إيه.",
+      "id": 676,
+      "speaker": "Azza"
+    },
+    {
+      "clean_text": "وينك عزوزتي؟",
+      "id": 677,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "عزوزتي!",
+      "id": 678,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "توا نوريهملك أما باش نخليهم لبعد العشاء.",
+      "id": 679,
+      "speaker": "Azza"
+    },
+    {
+      "clean_text": "شوف الحمورية!",
+      "id": 680,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "اللي في راسه!",
+      "id": 681,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "حتى هو الكيلو بقداه حسبه؟ نذوق شوية، طايب؟",
+      "id": 682,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "بالحق؟ شوف...",
+      "id": 683,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "قداه؟",
+      "id": 684,
+      "speaker": "Azza"
+    },
+    {
+      "clean_text": "أمي فضيلة، قديش...؟",
+      "id": 686,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "قل لي يا أخي، أنت عملت remise في الـ commande...",
+      "id": 688,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "...هاذي؟",
+      "id": 689,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "فاتورة باسم شكون؟",
+      "id": 690,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "باسم جلال المقاول.",
+      "id": 691,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "إيه.",
+      "id": 692,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "أمم.",
+      "id": 693,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "مسيكم بالخير!",
+      "id": 695,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "الله يعينك.",
+      "id": 696,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "أهلاً بيك.",
+      "id": 697,
+      "speaker": "Zina"
+    },
+    {
+      "clean_text": "الله يعينكم أنتوما زادة.",
+      "id": 698,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "يا أمي، واش باش نحكيلك يا أمي، قسماً على ربي...",
+      "id": 699,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "...قسماً على ربي من السوقان في تونس، العباد...",
+      "id": 700,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "...الكل ما تقولش عليهم ركبوهم بالتريسيتي!",
+      "id": 701,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "الناس الكل بالعصب، fou!",
+      "id": 702,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "يا جماعة، هيا تصبحوا على خير! تصبح على خير.",
+      "id": 703,
+      "speaker": "Guest"
+    },
+    {
+      "clean_text": "تصبح على خير وعافية.",
+      "id": 704,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "غير ما ريت، كان جا عندك موتور كي سيدي داود...",
+      "id": 705,
+      "speaker": "Guest"
+    },
+    {
+      "clean_text": "...راك تفنفن بين الكراهب!",
+      "id": 706,
+      "speaker": "Guest"
+    },
+    {
+      "clean_text": "على الموطورات...",
+      "id": 707,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "...واحد هاو شق عليك من اليمين، والآخر شق عليك...",
+      "id": 708,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "...من اليسار، خصهم باش يطلعولك من الـ malle متاع...",
+      "id": 709,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "...الكرهبة! شنوة؟",
+      "id": 710,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "توا يا سلومة، شكيت من الكيران وليت تاخذ في...",
+      "id": 711,
+      "speaker": "Zina"
+    },
+    {
+      "clean_text": "...الـ taxis، وشكيت من الـ taxis وليت تبارك...",
+      "id": 712,
+      "speaker": "Zina"
+    },
+    {
+      "clean_text": "...الله بكرهبتك، قل لي شتحب؟ تولي تمشي...",
+      "id": 713,
+      "speaker": "Zina"
+    },
+    {
+      "clean_text": "...لخدمتك...",
+      "id": 714,
+      "speaker": "Zina"
+    },
+    {
+      "clean_text": "...بصاروخ؟",
+      "id": 715,
+      "speaker": "Zina"
+    },
+    {
+      "clean_text": "تصبح على خير، ما توخرش غدوة كي اليوم!",
+      "id": 717,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "أمنا فضيلة، ملي كنا نشقوا الـ autoroute فيسع فيسع...",
+      "id": 718,
+      "speaker": "Guest"
+    },
+    {
+      "clean_text": "...ملي دنّاو لينا القنطرة، ولا يحبّلنا درجين...",
+      "id": 719,
+      "speaker": "Guest"
+    },
+    {
+      "clean_text": "...باش نطلعوا الدروج!",
+      "id": 720,
+      "speaker": "Guest"
+    },
+    {
+      "clean_text": "يا ما خير! عملولكم دروج ولا تشقوا...",
+      "id": 721,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "...الكياس والخطر!",
+      "id": 722,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "إيه، كانوا ينجموا يبنولنا داموس تحت...",
+      "id": 723,
+      "speaker": "Guest"
+    },
+    {
+      "clean_text": "...الكياس!",
+      "id": 724,
+      "speaker": "Guest"
+    },
+    {
+      "clean_text": "إيه، وهي الدروج لازم منهم.",
+      "id": 725,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "هيا تصبحوا على خير!",
+      "id": 726,
+      "speaker": "Guest"
+    },
+    {
+      "clean_text": "على خير.",
+      "id": 727,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "عزوزتي!",
+      "id": 729,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "جعت شي؟",
+      "id": 730,
+      "speaker": "Azza"
+    },
+    {
+      "clean_text": "هيا يا جماعة، العشاء حضر! كان حبيتو حتى أنتوما...",
+      "id": 732,
+      "speaker": "Azza"
+    },
+    {
+      "clean_text": "...حاضر، وسبحان الخالق!",
+      "id": 733,
+      "speaker": "Azza"
+    },
+    {
+      "clean_text": "عزوزتي، عملتلي عظمة في بريكتي؟ بربك قلت لك!",
+      "id": 734,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "تهنى يا سي السيد، بريكتك وبريكة نانا كيف...",
+      "id": 735,
+      "speaker": "Azza"
+    },
+    {
+      "clean_text": "...كيف!",
+      "id": 736,
+      "speaker": "Azza"
+    },
+    {
+      "clean_text": "أنا ما تقراوليش حسابي، مانيش متعشية.",
+      "id": 737,
+      "speaker": "Janet"
+    },
+    {
+      "clean_text": "وه، نانا كابسة! أف أف أف، خلي المرأة تعمل...",
+      "id": 738,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "...régime، يا خويا شتحب؟",
+      "id": 739,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "خالتي جنات، أمالا ناكل بريكتك، ما يسالش؟",
+      "id": 740,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "كول، كول بالشفاء، أنا ما عندي شهية لحتى...",
+      "id": 741,
+      "speaker": "Janet"
+    },
+    {
+      "clean_text": "...شيء.",
+      "id": 742,
+      "speaker": "Janet"
+    },
+    {
+      "clean_text": "نانا، لاباس؟",
+      "id": 743,
+      "speaker": "Azza"
+    },
+    {
+      "clean_text": "إن شاء الله تطلع حكاية عمك الساسي مش صحيحة.",
+      "id": 744,
+      "speaker": "Azza"
+    },
+    {
+      "clean_text": "بلاصتي، بلاصتي يا عزة! بلاصتي وفلوسي وعوايدي!",
+      "id": 745,
+      "speaker": "Janet"
+    },
+    {
+      "clean_text": "بلاصتي وفلوسي!",
+      "id": 746,
+      "speaker": "Janet"
+    },
+    {
+      "clean_text": "اللطف عليك يا نانا، اللطف!",
+      "id": 747,
+      "speaker": "Azza"
+    },
+    {
+      "clean_text": "وحدي يا سيدي...",
+      "id": 748,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "...وسّع بالك خالتي جنات، ما ثما شيء.",
+      "id": 749,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "اتفضل، اتفضل!",
+      "id": 751,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "اتفضل، وإن شاء الله...",
+      "id": 752,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "توا ما عينكش في الـ dessert، كله فواكه؟",
+      "id": 753,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "شحضر؟",
+      "id": 754,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "الحال...",
+      "id": 755,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "شوف...",
+      "id": 757,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "...لي حل!",
+      "id": 758,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "شوف، شوف لي حل!",
+      "id": 759,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "شوف...",
+      "id": 760,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "...شوف لي حل!",
+      "id": 761,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "شوف...",
+      "id": 762,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "...شوف لي حل!",
+      "id": 763,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "شوف، شوف...",
+      "id": 765,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "...لي حل، شوف!",
+      "id": 766,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "شوف لي حل، شوف، شوف!",
+      "id": 767,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "شوف...",
+      "id": 768,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "...لي حل، شوف!",
+      "id": 769,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "شوف لي حل، شوف لي حل!",
+      "id": 770,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "شوف لي حل!",
+      "id": 772,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "شوف لي حل!",
+      "id": 773,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "شوف لي حل!",
+      "id": 775,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "شوف لي حل!",
+      "id": 776,
+      "speaker": "Unknown"
+    }
+  ],
+  "scenes": [
+    {
+      "characters": [
+        "Fadhila",
+        "Janet",
+        "Azza"
+      ],
+      "end_sec": 2139,
+      "location": "Fadhila's house",
+      "start_sec": 2091,
+      "summary_en": "Fadhila reveals she went to verify the situation with the man's daughter and learned he never left the country but is actually in prison. Authorities are investigating him over forged powers of attorney used to fraudulently sell houses and shops, leaving Janet stunned as Azza and Fadhila rush to comfort her.",
+      "summary_fr": "Fadhila révèle qu'elle est allée vérifier auprès de la fille de l'homme et qu'il n'a jamais quitté le pays, mais qu'il est en prison. Il fait l'objet d'une enquête pour des procurations falsifiées ayant servi à vendre des maisons et des boutiques, laissant Janet sous le choc pendant qu'Azza et Fadhila la réconfortent.",
+      "tags": [
+        "scam",
+        "prison",
+        "forged documents",
+        "real estate fraud",
+        "escroquerie",
+        "faux papiers",
+        "تحيل",
+        "الحبس",
+        "تواكيل مدلسين",
+        "تونس",
+        "tahayol",
+        "7abs",
+        "janet",
+        "fadhila"
+      ],
+      "title_en": "Janet learns the scammer is in prison",
+      "title_fr": "Janet apprend que l'escroc est en prison"
+    },
+    {
+      "characters": [
+        "Slimen",
+        "Patient"
+      ],
+      "end_sec": 2197,
+      "location": "Slimen's clinic",
+      "start_sec": 2143,
+      "summary_en": "At his psychotherapy clinic, Slimen discusses modern parenting built on dialogue rather than hitting, while a mother tries to cut her consultation short to check on her daughters. Slimen warns her that excessive hovering will suffocate both her and her girls, before she asks him to speak with them directly and he jokes about offering them biscuits.",
+      "summary_fr": "Dans son cabinet, Slimen parle d'éducation moderne fondée sur le dialogue plutôt que sur les coups, tandis qu'une mère tente d'abréger la consultation pour surveiller ses filles. Slimen la met en garde contre un contrôle excessif qui finira par les étouffer mutuellement, puis elle lui demande de parler directement à ses filles.",
+      "tags": [
+        "psychotherapy",
+        "clinic",
+        "overprotective mother",
+        "parenting",
+        "consultation",
+        "psychiatre",
+        "éducation",
+        "طبيب نفساني",
+        "تربية",
+        "بنات",
+        "تونس",
+        "slimen",
+        "docteur",
+        "banet"
+      ],
+      "title_en": "Slimen advises an overprotective mother",
+      "title_fr": "Slimen conseille une mère trop protectrice"
+    },
+    {
+      "characters": [
+        "Sboui",
+        "Azza",
+        "Fadhila"
+      ],
+      "end_sec": 2324,
+      "location": "Fadhila's house",
+      "start_sec": 2205,
+      "summary_en": "Azza and Sboui talk about how Janet keeps poring over her papers and clutching the contract receipt from her room as a lucky charm, before checking on Sboui's razor and toothpaste in the bathroom. Later, Sboui eyes bright red fruit Azza is saving for after dinner and questions a discount on an order invoice under contractor Jalel's name.",
+      "summary_fr": "Azza et Sboui évoquent Janet qui reste plongée dans ses papiers et garde le reçu de son contrat comme porte-bonheur, tout en parlant du rasoir et du dentifrice dans la salle de bain. Plus tard, Sboui lorgne sur des fruits rouges gardés pour après le dîner et s'interroge sur une remise sur une facture au nom de l'entrepreneur Jalel.",
+      "tags": [
+        "contract receipt",
+        "bathroom",
+        "invoice",
+        "contractor",
+        "fruit",
+        "facture",
+        "remise",
+        "contrat",
+        "فاتورة",
+        "كونترا",
+        "رميز",
+        "جلال المقاول",
+        "sboui",
+        "azza",
+        "fadhila"
+      ],
+      "title_en": "Sboui and Azza check on Janet and a contractor invoice",
+      "title_fr": "Sboui et Azza veillent sur Janet et vérifient une facture"
+    },
+    {
+      "characters": [
+        "Slimen",
+        "Fadhila",
+        "Zina",
+        "Guest"
+      ],
+      "end_sec": 2415,
+      "location": "Fadhila's house",
+      "start_sec": 2334,
+      "summary_en": "Slimen comes home exhausted and rants to Fadhila about chaotic Tunis drivers acting electrified and aggressive, especially motorcycles weaving around cars from all sides. Zina teases him about never being satisfied with buses, taxis, or his own car, while a departing guest complains about climbing pedestrian bridge stairs over the highway instead of having an underpass.",
+      "summary_fr": "Slimen rentre chez lui et se plaint auprès de Fadhila de la conduite nerveuse à Tunis et des motos qui doublent de tous les côtés. Zina le taquine sur ses plaintes incessantes entre bus, taxis et voiture, tandis qu'un invité qui part râle contre les escaliers de la passerelle sur l'autoroute.",
+      "tags": [
+        "Tunis traffic",
+        "motorcycles",
+        "highway",
+        "pedestrian bridge",
+        "circulation",
+        "motos",
+        "autoroute",
+        "السوقان",
+        "تريسيتي",
+        "موطورات",
+        "أوطوروت",
+        "داموس",
+        "slimen",
+        "zina",
+        "karhba"
+      ],
+      "title_en": "Slimen complains about Tunis traffic and motorcycles",
+      "title_fr": "Slimen se plaint de la circulation à Tunis et des motos"
+    },
+    {
+      "characters": [
+        "Sboui",
+        "Azza",
+        "Janet",
+        "Fadhila",
+        "Unknown"
+      ],
+      "end_sec": 2530,
+      "location": "Fadhila's house",
+      "start_sec": 2438,
+      "summary_en": "Azza serves dinner and reassures Sboui that she put an egg in his brika as requested, while Janet refuses to eat because she has lost her appetite. Sboui playfully asks to eat Janet's brika, and when Azza mentions Ammek Essassi's case, Janet breaks down crying over her lost shop, money, and earnings.",
+      "summary_fr": "Azza sert le dîner et confirme à Sboui qu'elle a mis un œuf dans son brik comme demandé, tandis que Janet refuse de manger par manque d'appétit. Sboui propose de manger le brik de Janet, mais lorsqu'Azza évoque l'affaire d'Ammek Essassi, Janet éclate en sanglots en pleurant sa place, son argent et ses biens.",
+      "tags": [
+        "dinner",
+        "brika",
+        "egg",
+        "appetite",
+        "crying",
+        "dîner",
+        "brik",
+        "larmes",
+        "عشاء",
+        "بريك",
+        "عظمة",
+        "فلوسي",
+        "janet",
+        "sboui",
+        "azza"
+      ],
+      "title_en": "Dinner with brika and Janet's panic over her money",
+      "title_fr": "Dîner au brik et panique de Janet pour son argent"
+    },
+    {
+      "characters": [
+        "Unknown"
+      ],
+      "end_sec": 2602,
+      "location": "Outro",
+      "start_sec": 2548,
+      "summary_en": "The episode concludes with the iconic Choufli Hal closing theme song repeating its signature chorus as the credits roll.",
+      "summary_fr": "L'épisode se termine sur le célèbre générique de fin de Choufli Hal reprenant son refrain emblématique pendant le générique.",
+      "tags": [
+        "outro",
+        "theme song",
+        "credits",
+        "Choufli Hal",
+        "générique",
+        "chanson",
+        "شوفلي حل",
+        "جينيريك",
+        "أغنية",
+        "choufli hal",
+        "generique",
+        "musique"
+      ],
+      "title_en": "Closing theme song: Choufli Hal",
+      "title_fr": "Générique de fin : Choufli Hal"
+    }
+  ]
+}

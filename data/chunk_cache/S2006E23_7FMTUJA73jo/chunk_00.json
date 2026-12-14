@@ -1,0 +1,447 @@
+{
+  "lines": [
+    {
+      "end_sec": 127,
+      "speaker": "Patient",
+      "start_sec": 125,
+      "text": "صباح الخير يا صبية."
+    },
+    {
+      "end_sec": 128,
+      "speaker": "Dalenda",
+      "start_sec": 127,
+      "text": "صباح الخير."
+    },
+    {
+      "end_sec": 132,
+      "speaker": "Patient",
+      "start_sec": 128,
+      "text": "الدكتور موجود؟ عندي معاه rendez-vous توة."
+    },
+    {
+      "end_sec": 134,
+      "speaker": "Dalenda",
+      "start_sec": 132,
+      "text": "آآ... السي فتح الله، مش هكا؟"
+    },
+    {
+      "end_sec": 136,
+      "speaker": "Patient",
+      "start_sec": 134,
+      "text": "إي نعم، سي فتح الله."
+    },
+    {
+      "end_sec": 142,
+      "speaker": "Dalenda",
+      "start_sec": 136,
+      "text": "دقيقة الدكتور عندو مكالمة، تفضل ارتاح."
+    },
+    {
+      "end_sec": 146,
+      "speaker": "Patient",
+      "start_sec": 142,
+      "text": "ارتاح... ارتاح..."
+    },
+    {
+      "end_sec": 155,
+      "speaker": "Patient",
+      "start_sec": 152,
+      "text": "couche وحدة mastic، مش هكا؟"
+    },
+    {
+      "end_sec": 157,
+      "speaker": "Dalenda",
+      "start_sec": 155,
+      "text": "هاه؟ منين نعرف أنا؟"
+    },
+    {
+      "end_sec": 164,
+      "speaker": "Patient",
+      "start_sec": 157,
+      "text": "كيفاش منين تعرف؟ يلزم تعرف وشوف وشوف! تو نهار اللي تحل مرمة كيفي أنا، تو تعرف قيمة كلامي."
+    },
+    {
+      "end_sec": 167,
+      "speaker": "Dalenda",
+      "start_sec": 164,
+      "text": "مرمة؟ فاش قام مرمة؟"
+    },
+    {
+      "end_sec": 171,
+      "speaker": "Patient",
+      "start_sec": 167,
+      "text": "فاش قام مرمة؟! كيفاش فاش قام مرمة؟!"
+    },
+    {
+      "end_sec": 176,
+      "speaker": "Dalenda",
+      "start_sec": 171,
+      "text": "Oui, docteur... أه، الـ patient خلط، الله يبارك."
+    },
+    {
+      "end_sec": 179,
+      "speaker": "Dalenda",
+      "start_sec": 176,
+      "text": "تفضل، الدكتور يستنى فيك."
+    },
+    {
+      "end_sec": 182,
+      "speaker": "Patient",
+      "start_sec": 179,
+      "text": "بارك الله فيك."
+    },
+    {
+      "end_sec": 191,
+      "speaker": "Patient",
+      "start_sec": 186,
+      "text": "الركوبة هاذي deuxième choix، ما تقوليش لا زادة!"
+    },
+    {
+      "end_sec": 194,
+      "speaker": "Patient",
+      "start_sec": 191,
+      "text": "صباح الخير."
+    },
+    {
+      "end_sec": 196,
+      "speaker": "Slimen",
+      "start_sec": 194,
+      "text": "آي تفضل اقعد، تفضل."
+    },
+    {
+      "end_sec": 202,
+      "speaker": "Patient",
+      "start_sec": 196,
+      "text": "صباح الخير."
+    },
+    {
+      "end_sec": 213,
+      "speaker": "Patient",
+      "start_sec": 209,
+      "text": "ما يسالش docteur، نجم نسألك بلا غير حراجة؟"
+    },
+    {
+      "end_sec": 216,
+      "speaker": "Slimen",
+      "start_sec": 213,
+      "text": "لا لا، اسأل اسأل ما يسالش."
+    },
+    {
+      "end_sec": 219,
+      "speaker": "Patient",
+      "start_sec": 216,
+      "text": "الباب هذا... خذيتو مالاسينا؟"
+    },
+    {
+      "end_sec": 224,
+      "speaker": "Slimen",
+      "start_sec": 219,
+      "text": "لا يا سيد، أنا ما نشريش مالخردة، هذاكا طلعتو تطليع! علاش؟"
+    },
+    {
+      "end_sec": 233,
+      "speaker": "Patient",
+      "start_sec": 224,
+      "text": "على خاطر المسامر معوجين شوية. يا حسرة، كان لمباردينو نجار طلياني..."
+    },
+    {
+      "end_sec": 242,
+      "speaker": "Patient",
+      "start_sec": 233,
+      "text": "...كان يصنع في البيبان capitonné، عمرو بالعمرو ما جاب مسمار بعيد على خوه ولو بـ millimètre، كان يقيس فيهم بالـ pied à coulisse!"
+    },
+    {
+      "end_sec": 251,
+      "speaker": "Slimen",
+      "start_sec": 243,
+      "text": "لا سامحني خويا، هذاكا طلعتو عند نجار تونسي، في حومة سيسيليا الصغيرة، هاوكا على ريحة الطليان! آي تفضل اقعد، تفضل."
+    },
+    {
+      "end_sec": 254,
+      "speaker": "Patient",
+      "start_sec": 251,
+      "text": "يا دكتور، أنا راني نموت مالـ défaut-ات، خاصة في الـ finition!"
+    },
+    {
+      "end_sec": 261,
+      "speaker": "Slimen",
+      "start_sec": 254,
+      "text": "فما واحد يشد يدو باللي عندو، الله غالب، ويحاول بأقل défaut-ات ممكنة..."
+    },
+    {
+      "end_sec": 267,
+      "speaker": "Slimen",
+      "start_sec": 261,
+      "text": "...ما كانش يضيع، ويضيع وقتو."
+    },
+    {
+      "end_sec": 273,
+      "speaker": "Patient",
+      "start_sec": 267,
+      "text": "شوفوا على ذاك يا دكتور! وقتي ضاع ملي بديت المرمة، عشر سنين قبل التقاعد المبكر، وسبع سنين بعدو."
+    },
+    {
+      "end_sec": 277,
+      "speaker": "Patient",
+      "start_sec": 273,
+      "text": "كنت عايش متفرهد، سارح بعقلي ورايض، كنت شايخ، بالزودايخ!"
+    },
+    {
+      "end_sec": 279,
+      "speaker": "Slimen",
+      "start_sec": 277,
+      "text": "إي ياخي؟"
+    },
+    {
+      "end_sec": 283,
+      "speaker": "Patient",
+      "start_sec": 279,
+      "text": "ياخي جاني جواب مالـ AFH!"
+    },
+    {
+      "end_sec": 291,
+      "speaker": "Azza",
+      "start_sec": 285,
+      "text": "فوشيكة! بربي قلي، المرقاز نقليه مع البصل ولا لا؟"
+    },
+    {
+      "end_sec": 296,
+      "speaker": "Azza",
+      "start_sec": 291,
+      "text": "فوشيكة! ... فوشيكة!"
+    },
+    {
+      "end_sec": 301,
+      "speaker": "Sboui",
+      "start_sec": 296,
+      "text": "شكون؟! آه عزة! علاش عملتلك فجعتني علاه؟!"
+    },
+    {
+      "end_sec": 304,
+      "speaker": "Azza",
+      "start_sec": 301,
+      "text": "يا حسرة عليك، أنا نفجع آه؟"
+    },
+    {
+      "end_sec": 310,
+      "speaker": "Sboui",
+      "start_sec": 304,
+      "text": "لا، أما أنا ما زلت كي خذاتني عيني وأنت فيقتني! تفضل لالة، آش حاجتك؟"
+    },
+    {
+      "end_sec": 314,
+      "speaker": "Azza",
+      "start_sec": 310,
+      "text": "حبيت نعرف: المرقاز نجم نقليه مع البصل ولا لا؟"
+    },
+    {
+      "end_sec": 315,
+      "speaker": "Sboui",
+      "start_sec": 314,
+      "text": "نعم؟"
+    },
+    {
+      "end_sec": 321,
+      "speaker": "Azza",
+      "start_sec": 315,
+      "text": "إي، ياخي موش أنت طباخ وبشهايدك؟ جيت باش نسألك، على خاطر كي نقليه يجي يابس، وكي ما نقليهوش يجي ني!"
+    },
+    {
+      "end_sec": 327,
+      "speaker": "Sboui",
+      "start_sec": 321,
+      "text": "يا بنتي أنا شهايدي في الطبخ السوري! والطبخ السوري ما يطيبوش بالمرقاز! Ça va؟ خليني نرقد على روحي!"
+    },
+    {
+      "end_sec": 331,
+      "speaker": "Azza",
+      "start_sec": 327,
+      "text": "واه! شبيك سخنت؟ مش في بالي تفهم في الماكلة الكل! كي طلعت ما تعرفش، مش لازم! أتو نمشي نسأل أمي فضيلة، ربي يفضلهالي!"
+    },
+    {
+      "end_sec": 335,
+      "speaker": "Zina",
+      "start_sec": 333,
+      "text": "صباح الخير عم الباجي."
+    },
+    {
+      "end_sec": 338,
+      "speaker": "Beji",
+      "start_sec": 335,
+      "text": "صباح الخير..."
+    },
+    {
+      "end_sec": 341,
+      "speaker": "Zina",
+      "start_sec": 338,
+      "text": "آه، آش بيك عرفي لاباس؟"
+    },
+    {
+      "end_sec": 343,
+      "speaker": "Beji",
+      "start_sec": 341,
+      "text": "راسي صباح كي العظمة المروبة!"
+    },
+    {
+      "end_sec": 348,
+      "speaker": "Zina",
+      "start_sec": 343,
+      "text": "لطف عليك يا عرفي، لطف عليك! هاو دقيقة أنا جيتك، سايس روحك عرفي، إيجا ارتاح."
+    },
+    {
+      "end_sec": 352,
+      "speaker": "Beji",
+      "start_sec": 348,
+      "text": "عيشك."
+    },
+    {
+      "end_sec": 354,
+      "speaker": "Zina",
+      "start_sec": 352,
+      "text": "سايس روحك، هذاكا مالصيام عرفي! استنى، استنى نحضرلك كرسي."
+    },
+    {
+      "end_sec": 357,
+      "speaker": "Zina",
+      "start_sec": 354,
+      "text": "اقعد عرفي، تفضل."
+    },
+    {
+      "end_sec": 360,
+      "speaker": "Zina",
+      "start_sec": 357,
+      "text": "ارتاح. ما تحبش نجيبلك كويس ماء نعطيك حربوشة...؟"
+    }
+  ],
+  "scenes": [
+    {
+      "characters": [],
+      "end_sec": 125,
+      "location": "Opening Credits / Générique",
+      "start_sec": 0,
+      "summary_en": "The episode opens with the classic Choufli Hal theme song and opening credits sequence before transitioning to Dr. Slimen's clinic.",
+      "summary_fr": "L'épisode s'ouvre sur le générique et la chanson thème classique de Choufli Hal avant de passer au cabinet du Dr Slimen.",
+      "tags": [
+        "Choufli Hal",
+        "opening theme",
+        "générique",
+        "شوفلي حل",
+        "جينيريك البداية",
+        "S2006E23",
+        "sitcom tunisienne",
+        "choufli hal song"
+      ],
+      "title_en": "Opening Theme Song and Credits",
+      "title_fr": "Générique d'ouverture de Choufli Hal"
+    },
+    {
+      "characters": [
+        "Patient",
+        "Dalenda"
+      ],
+      "end_sec": 192,
+      "location": "Slimen's Clinic - Reception (Cabinet / Salle d'attente)",
+      "start_sec": 125,
+      "summary_en": "A fussy new patient named Si Fathallah arrives for his appointment and waits with Dalenda while Slimen finishes a phone call. Obsessed with construction quality, Fathallah inspects the waiting room wall, claiming it only has one coat of putty (mastic), and criticizes the door lock as second-grade hardware before heading into Slimen's office.",
+      "summary_fr": "Un nouveau patient pointilleux nommé Si Fathallah arrive pour son rendez-vous et patiente avec Dalenda pendant que Slimen termine un appel. Obsédé par les travaux de bâtiment, Fathallah inspecte le mur de la salle d'attente en affirmant qu'il n'y a qu'une seule couche de mastic, puis critique la serrure de la porte comme étant du deuxième choix avant d'entrer dans le bureau.",
+      "tags": [
+        "Dalenda",
+        "Fathallah",
+        "waiting room",
+        "mastic",
+        "construction critique",
+        "door lock",
+        "مرمة",
+        "ماستيك",
+        "دالندة",
+        "عيادة سليمان",
+        "cabinet Slimen",
+        "marma"
+      ],
+      "title_en": "Fathallah Critiques the Clinic Waiting Room Paint and Door Lock",
+      "title_fr": "Fathallah critique le mastic et la serrure de la salle d'attente"
+    },
+    {
+      "characters": [
+        "Patient",
+        "Slimen"
+      ],
+      "end_sec": 284,
+      "location": "Slimen's Clinic - Consultation Office (Bureau de Slimen)",
+      "start_sec": 192,
+      "summary_en": "Inside Slimen's consultation office, Fathallah immediately scrutinizes the wooden door's crooked nails, asking if it was bought second-hand and praising an Italian carpenter named Lombardino who measured nails with a vernier caliper (pied à coulisse). Slimen explains his door was custom-made in Petite Sicile, while Fathallah begins recounting how 17 years of his life were consumed by house construction after receiving an AFH land response.",
+      "summary_fr": "Dans le bureau de Slimen, Fathallah examine aussitôt les clous tordus de la porte en bois, demandant si elle vient d'occasion et vantant un menuisier italien nommé Lombardino qui mesurait au pied à coulisse. Slimen explique que sa porte a été fabriquée sur mesure à la Petite Sicile, tandis que Fathallah commence à raconter comment 17 ans de sa vie ont été perdus dans les travaux après une réponse de l'AFH.",
+      "tags": [
+        "Slimen",
+        "Fathallah",
+        "carpentry",
+        "pied à coulisse",
+        "Lombardino",
+        "AFH",
+        "Petite Sicile",
+        "finitions",
+        "سليمان",
+        "مرمة",
+        "نجار طلياني",
+        "ملاسينا",
+        "marma"
+      ],
+      "title_en": "Fathallah Inspects Slimen's Door and Starts His Construction Story",
+      "title_fr": "Fathallah inspecte la porte de Slimen et raconte son chantier"
+    },
+    {
+      "characters": [
+        "Azza",
+        "Sboui"
+      ],
+      "end_sec": 332,
+      "location": "Slimen's House - Living Room (Salon)",
+      "start_sec": 284,
+      "summary_en": "At Slimen's house, Azza repeatedly calls Sboui by his nickname \"Fouchika\" and wakes him from a nap on the couch to ask whether she should fry merguez sausages with onions. Sboui grumpily snaps back that his culinary diplomas are in Syrian cuisine, which does not use merguez, prompting Azza to leave and ask Fadhila instead.",
+      "summary_fr": "Chez Slimen, Azza appelle Sboui par son surnom « Fouchika » et le réveille de sa sieste sur le canapé pour lui demander si elle doit frire les merguez avec des oignons. Sboui réplique sèchement que ses diplômes concernent la cuisine syrienne qui n'utilise pas de merguez, poussant Azza à aller demander conseil à Fadhila.",
+      "tags": [
+        "Azza",
+        "Sboui",
+        "Fouchika",
+        "merguez",
+        "Syrian cuisine",
+        "cooking advice",
+        "فوشيكة",
+        "السبوعي",
+        "عزة",
+        "مرقاز",
+        "طبخ سوري",
+        "fouchika merguez"
+      ],
+      "title_en": "Azza Wakes Sboui to Ask About Frying Merguez",
+      "title_fr": "Azza réveille Sboui pour lui demander comment cuire les merguez"
+    },
+    {
+      "characters": [
+        "Zina",
+        "Beji"
+      ],
+      "end_sec": 360,
+      "location": "Slimen's House (Dar Slimen)",
+      "start_sec": 332,
+      "summary_en": "Beji arrives at Slimen's house groaning with a terrible morning headache, comparing his head to a soft-boiled egg (azma mrawba). Zina sympathetically blames his fasting, brings him a chair to sit down, and absentmindedly offers him a glass of water and a pill.",
+      "summary_fr": "Beji arrive chez Slimen en gémissant d'un terrible mal de tête matinal, comparant sa tête à un œuf à la coque. Zina compatit en mettant cela sur le compte du jeûne, lui installe une chaise pour s'asseoir et lui propose machinalement un verre d'eau et un comprimé.",
+      "tags": [
+        "Zina",
+        "Beji",
+        "headache",
+        "fasting",
+        "Ramadan",
+        "pill and water",
+        "عم الباجي",
+        "زينة",
+        "صيام",
+        "عظمة مروبة",
+        "حربوشة",
+        "beji matrix"
+      ],
+      "title_en": "Beji Arrives with a Fasting Headache and Zina Helps Him Sit",
+      "title_fr": "Beji arrive avec un mal de tête de jeûne et Zina l'aide à s'asseoir"
+    }
+  ]
+}

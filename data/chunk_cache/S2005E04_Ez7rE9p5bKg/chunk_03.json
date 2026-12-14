@@ -1,0 +1,447 @@
+{
+  "lines": [
+    {
+      "end_sec": 6,
+      "speaker": "Patient",
+      "start_sec": 0,
+      "text": "بيني وبينك، مش في بالك اللعبة متاع الأموال هاذيكا، آخر التقرير وشيّارة؟"
+    },
+    {
+      "end_sec": 9,
+      "speaker": "Slimen",
+      "start_sec": 6,
+      "text": "أها، آخر قرار!"
+    },
+    {
+      "end_sec": 16,
+      "speaker": "Patient",
+      "start_sec": 9,
+      "text": "يعطيك الصحة! الخسارة ما ربحت شيء! أيا ولّو بعثوني ليك إنت هوني، أما مانيش مريض راهو."
+    },
+    {
+      "end_sec": 21,
+      "speaker": "Slimen",
+      "start_sec": 16,
+      "text": "قل لي ساعة قبل كل شيء، إنت شتخدم؟"
+    },
+    {
+      "end_sec": 24,
+      "speaker": "Patient",
+      "start_sec": 21,
+      "text": "فالـ frigo!"
+    },
+    {
+      "end_sec": 31,
+      "speaker": "Slimen",
+      "start_sec": 24,
+      "text": "آه؟ frigo؟ آ بون! معنتها حطّوك فالـ frigo بعد ما جاوبت عالأسئلة هاذوما؟"
+    },
+    {
+      "end_sec": 37,
+      "speaker": "Patient",
+      "start_sec": 31,
+      "text": "لا! أول ما دخلت نخدم، دخلت طول نخدم فالـ frigo."
+    },
+    {
+      "end_sec": 40,
+      "speaker": "Slimen",
+      "start_sec": 37,
+      "text": "قل لي ياخي شتخدم إنت؟"
+    },
+    {
+      "end_sec": 44,
+      "speaker": "Patient",
+      "start_sec": 40,
+      "text": "أنا نخدم في معمل الثلج الغذائي."
+    },
+    {
+      "end_sec": 55,
+      "speaker": "Slimen",
+      "start_sec": 44,
+      "text": "أي، باهي. نبدوا بالسؤال الأولاني إذا: قال لك كيف يمكن الزيادة في الإنتاج؟ إنت جاوبت يزيدو للراجل باش يزيد، أنا يديا بردت عالخدمة. علاش جاوبت هكا؟"
+    },
+    {
+      "end_sec": 67,
+      "speaker": "Patient",
+      "start_sec": 55,
+      "text": "تعرف، أنا أول ما دخلت نخدم، يدي هاذي تجمد الماء. نخدم والثلج يزيد، أنا نخدم والثلج يزيد، والثلج يزيد... والشهرية مجمدة! أيواه، شقال الدكتور؟"
+    },
+    {
+      "end_sec": 70,
+      "speaker": "Slimen",
+      "start_sec": 67,
+      "text": "لا، معقول معقول."
+    },
+    {
+      "end_sec": 73,
+      "speaker": "Patient",
+      "start_sec": 70,
+      "text": "آه، ما قلتلكش مانيش مريض!"
+    },
+    {
+      "end_sec": 76,
+      "speaker": "Slimen",
+      "start_sec": 73,
+      "text": "لا لا، ماكش مريض، ماك مريض حتى طرف."
+    },
+    {
+      "end_sec": 78,
+      "speaker": "Patient",
+      "start_sec": 76,
+      "text": "الحمد لله."
+    },
+    {
+      "end_sec": 87,
+      "speaker": "Slimen",
+      "start_sec": 78,
+      "text": "باهي، السؤال الثاني: قال لك ما هو طموحك في العمل؟ جاوبت إنت: التقاعد المبكر! علاش؟ لها الدرجة عفت الخدمة؟ آه؟"
+    },
+    {
+      "end_sec": 97,
+      "speaker": "Patient",
+      "start_sec": 87,
+      "text": "ما عفتش الخدمة، كيفاش واحد يعيف في رزقو! أنا عشرين سنة نخدم، عشرين سنة سوايع زايدة من غير ما نخلص. كي لميتهم يجيو خمس سنين سوايع زايدة!"
+    },
+    {
+      "end_sec": 102,
+      "speaker": "Patient",
+      "start_sec": 97,
+      "text": "أيا قلت بيني وبينهم... سلاكات! شقال الدكتور؟"
+    },
+    {
+      "end_sec": 105,
+      "speaker": "Patient",
+      "start_sec": 102,
+      "text": "ما قلتلكش مانيش مريض!"
+    },
+    {
+      "end_sec": 109,
+      "speaker": "Slimen",
+      "start_sec": 105,
+      "text": "دوبلاش هكا névrosé!"
+    },
+    {
+      "end_sec": 120,
+      "speaker": "Sboui",
+      "start_sec": 110,
+      "text": "ما لقيتهاش... ما لقيتهاش..."
+    },
+    {
+      "end_sec": 133,
+      "speaker": "Azza",
+      "start_sec": 129,
+      "text": "عسلامة!"
+    },
+    {
+      "end_sec": 140,
+      "speaker": "Sboui",
+      "start_sec": 133,
+      "text": "يا مرحبا، يا مرحبا! عملت fiche؟ سامحني، عندك rendez-vous؟"
+    },
+    {
+      "end_sec": 145,
+      "speaker": "Azza",
+      "start_sec": 140,
+      "text": "واه! من وقتاش خالتي جنات ولات بالـ rendez-vous؟"
+    },
+    {
+      "end_sec": 152,
+      "speaker": "Sboui",
+      "start_sec": 145,
+      "text": "أوف! سامحني يا بنت خالتي جنات، سحابك جيت لسيدي خويا للـ psy!"
+    },
+    {
+      "end_sec": 158,
+      "speaker": "Azza",
+      "start_sec": 152,
+      "text": "ترا غزر لي مليح، هاذي هيئة متاع وحدة جاية للـ psy؟ Mais ça va pas la tête!"
+    },
+    {
+      "end_sec": 165,
+      "speaker": "Sboui",
+      "start_sec": 158,
+      "text": "لا لا، la tête ça va، و les yeux الحمد لله زادة! تفضل تفضل، اقعد ارتاح توة."
+    },
+    {
+      "end_sec": 170,
+      "speaker": "Sboui",
+      "start_sec": 165,
+      "text": "آ يدك لعزة... آ عزة ديجا..."
+    },
+    {
+      "end_sec": 176,
+      "speaker": "Amani",
+      "start_sec": 171,
+      "text": "ماماتي! صار إنت هوني؟"
+    },
+    {
+      "end_sec": 187,
+      "speaker": "Amani",
+      "start_sec": 176,
+      "text": "أووه! يقتل يقتل ماكياجك! تقول ما زلت jeune fille! توا فهمت علاش كي يشوفوك صحابي معايا يقولو أختي الكبيرة!"
+    },
+    {
+      "end_sec": 194,
+      "speaker": "Zina",
+      "start_sec": 187,
+      "text": "هات هات هات من لخر، شحاجتك؟ شعملت ساعة اليوم فالمكتب؟"
+    },
+    {
+      "end_sec": 203,
+      "speaker": "Amani",
+      "start_sec": 194,
+      "text": "لاي، والله gentille! وتفاهمنا عاد، تفصعة ما عادش. أما اليوم عيد ميلاد صاحبتي، أعز وحدة في صحاباتي."
+    },
+    {
+      "end_sec": 207,
+      "speaker": "Zina",
+      "start_sec": 203,
+      "text": "شكون؟ منال؟"
+    },
+    {
+      "end_sec": 216,
+      "speaker": "Amani",
+      "start_sec": 207,
+      "text": "لا، نورس! إنت ما يلحم ما بيناتنا أنا ومنال؟ donc لازم نعطي cadeau لنورس."
+    },
+    {
+      "end_sec": 228,
+      "speaker": "Zina",
+      "start_sec": 216,
+      "text": "شكوني هاذي نورس؟ أنا والله مخي خبلتوه لي! كل جمعة عندك أعز صاحبة جديدة! شنوا ذنبي أنا وقتها ولت أعز وحدة في صحاباتي جمعة عيد ميلادها؟"
+    },
+    {
+      "end_sec": 239,
+      "speaker": "Zina",
+      "start_sec": 228,
+      "text": "عاد بنيتي مو طول شوية فالعشرة! لخرة فوت عيد ميلادك ورجع الـ cadeau، وبعد خليها تتنجر بيناتكم!"
+    },
+    {
+      "end_sec": 244,
+      "speaker": "Amani",
+      "start_sec": 239,
+      "text": "ما، قول تلحم، مش تتنجر!"
+    },
+    {
+      "end_sec": 251,
+      "speaker": "Zina",
+      "start_sec": 244,
+      "text": "وأنا ما زلت نفهم كلامكم ولا توا؟ لطف! تقول تتكلمو بالقجوي!"
+    },
+    {
+      "end_sec": 257,
+      "speaker": "Amani",
+      "start_sec": 251,
+      "text": "باهي بركا، أعطيني 20 dinars تو نولي نتكلم بالعربية الفصحى."
+    },
+    {
+      "end_sec": 269,
+      "speaker": "Zina",
+      "start_sec": 257,
+      "text": "ما فوقيش! أنا يدوب نلم كراء الحانوت والشهرية متاع الطفلة. شوف، في جمعة هاذي ثاني مرة نبدل لو الـ élastique متاع السروال، مانيش فاهمتو شيعمل!"
+    },
+    {
+      "end_sec": 275,
+      "speaker": "Fatma",
+      "start_sec": 269,
+      "text": "أمي زينة، إنت هوني ومحتاجتك!"
+    },
+    {
+      "end_sec": 285,
+      "speaker": "Zina",
+      "start_sec": 275,
+      "text": "ما تحتيكش! ماك صبية 20 dinars الصباح عطيتهم للسبوعي، قعد ترفر! شنوا توا؟ وحدة ما فوقيش، ولخرة ما تحتيك! الحكاية ما عادش فيها!"
+    },
+    {
+      "end_sec": 294,
+      "speaker": "Amani",
+      "start_sec": 285,
+      "text": "Bon، هاني شديت بيتي. أما كي يجي بابا تعيطو لي."
+    },
+    {
+      "end_sec": 301,
+      "speaker": "Zina",
+      "start_sec": 294,
+      "text": "زيدو برّا! فالدنيا هاذيا ما ندبلك كان ظفرك! لشكون جات ها الطفلة؟"
+    },
+    {
+      "end_sec": 312,
+      "speaker": "Slimen",
+      "start_sec": 308,
+      "text": "ألو، إيجاني هوني، إيجا!"
+    },
+    {
+      "end_sec": 317,
+      "speaker": "Sboui",
+      "start_sec": 312,
+      "text": "سيدي خويا! شبيك المرة هاذي تعلق عليا؟ ما يزيش ما تسلمش؟"
+    },
+    {
+      "end_sec": 322,
+      "speaker": "Slimen",
+      "start_sec": 317,
+      "text": "كيفاش حابني نعلق عليك؟ فما ألف طريقة و technique متاع تعليق تليفون آه!"
+    },
+    {
+      "end_sec": 327,
+      "speaker": "Sboui",
+      "start_sec": 322,
+      "text": "تي لا، أنا نقصد ياسر تتكلم شايح هكايا تعقدها تقولش عليك مدير تسمى جديد!"
+    },
+    {
+      "end_sec": 339,
+      "speaker": "Slimen",
+      "start_sec": 327,
+      "text": "لوجوه ربي قل لي، هاه قل لي، التيليفون هذايا لواش مجعول؟ مو الأمور استعجالية ولا؟ وإنتوما النهار الكل فالتيليفون: ألو، آه ça va، وإنت ça va، آه شكون، قلت لي ça va مالا، ولوخرين ça va مالا! وإنتوما تفرّتو في فلوسكم النهار الكل في كلمة ça va!"
+    },
+    {
+      "end_sec": 344,
+      "speaker": "Sboui",
+      "start_sec": 339,
+      "text": "أي، ça va، ça va، علاش عيطت لي؟"
+    },
+    {
+      "end_sec": 349,
+      "speaker": "Slimen",
+      "start_sec": 344,
+      "text": "شنوا علاش عيطت لك؟ الـ fiche هاذيا، هاه! شبيه الشاعر خليتو يكتب الشعر متاعو عالـ fiche هاذيا؟"
+    },
+    {
+      "end_sec": 354,
+      "speaker": "Sboui",
+      "start_sec": 349,
+      "text": "آه، شاعر؟ سي بوعزة؟ سيدي خويا، الشعر اللي لقيتو مكتوب، قلت ما يكون كاتبو كان شاعر!"
+    },
+    {
+      "end_sec": 358,
+      "speaker": "Slimen",
+      "start_sec": 354,
+      "text": "عندك شك في هذا توا يا رسول الله؟ عندك شك؟ بر مشي فيسع بدل الـ fiche هاذيا واعمل fiche جديدة للـ patient اللي كان بحذايا، ورجع لي الشاعر!"
+    },
+    {
+      "end_sec": 360,
+      "speaker": "Sboui",
+      "start_sec": 358,
+      "text": "حسنا، سأذهب إلى مكتبي بين فيشاتي وكتبي!"
+    }
+  ],
+  "scenes": [
+    {
+      "characters": [
+        "Slimen",
+        "Patient"
+      ],
+      "end_sec": 110,
+      "location": "Slimen's Clinic - Consultation Room",
+      "start_sec": 0,
+      "summary_en": "The factory worker patient finishes explaining to Slimen how his company sent him to therapy after he answered an employee questionnaire saying workers need raises to increase output and that his main ambition is early retirement after 20 years of unpaid overtime in the cold storage freezer. Slimen reassures him that he is completely sane and justified, though the patient's frozen-salary remarks leave Slimen muttering that he is doubly neurotic.",
+      "summary_fr": "Le patient ouvrier explique à Slimen que son usine de glace alimentaire l'a envoyé consulter après ses réponses franches à un questionnaire sur la productivité, le froid du frigo et son souhait de retraite anticipée après 20 ans d'heures supplémentaires impayées. Slimen le rassure qu'il n'est pas malade du tout, même s'il le trouve doublement névrosé.",
+      "tags": [
+        "Slimen",
+        "Patient",
+        "ice factory worker",
+        "frigo",
+        "unpaid overtime",
+        "early retirement",
+        "psychotherapy session",
+        "névrosé",
+        "معمل الثلج",
+        "التقاعد المبكر",
+        "سليمان لبيض",
+        "سوايع زايدة",
+        "slimen labyedh",
+        "choufli hal"
+      ],
+      "title_en": "Frozen Salary and Early Retirement Consultation",
+      "title_fr": "Consultation de l'ouvrier de l'usine de glace"
+    },
+    {
+      "characters": [
+        "Sboui",
+        "Azza"
+      ],
+      "end_sec": 170,
+      "location": "Clinic Reception",
+      "start_sec": 110,
+      "summary_en": "While Sboui searches the reception desk muttering that he cannot find a missing file, Azza arrives and Sboui absentmindedly greets her as a psychiatry patient, asking if she has a fiche and a rendez-vous. Azza sharply reminds him she is there to see her mother Janet—not Slimen the therapist—and questions his sanity, leaving Sboui flustered and stammering compliments about her eyes.",
+      "summary_fr": "Alors que Sboui cherche une fiche perdue à l'accueil, Azza arrive et il la prend par erreur pour une patiente de Slimen en lui demandant sa fiche et son rendez-vous. Azza le rabroue en lui rappelant que sa mère Janet ne reçoit pas sur rendez-vous, laissant Sboui tout confus.",
+      "tags": [
+        "Sboui",
+        "Azza",
+        "Janet",
+        "rendez-vous",
+        "missing fiche",
+        "clinic reception",
+        "السبوعي",
+        "عزة",
+        "خالتي جنات",
+        "عيادة سليمان",
+        "sboui",
+        "azza",
+        "rendez vous"
+      ],
+      "title_en": "Sboui Mistakes Azza for a Psychiatric Patient",
+      "title_fr": "Sboui confond Azza avec une patiente"
+    },
+    {
+      "characters": [
+        "Zina",
+        "Amani",
+        "Fatma"
+      ],
+      "end_sec": 308,
+      "location": "Slimen's House - Living Room",
+      "start_sec": 170,
+      "summary_en": "At home, Amani flatters Zina's makeup and youthful appearance to ask for 20 dinars to buy a birthday gift for her new best friend Nawres, while Zina repairs the elastic of Slimen's pants. Zina refuses, scolding Amani for switching best friends weekly and using confusing teen slang, and shuts down Fatma's request too by complaining she already gave 20 dinars to Sboui, sending Amani storming off to wait for Slimen.",
+      "summary_fr": "À la maison, Amani flatte le maquillage de sa mère Zina pour lui soutirer 20 dinars afin d'acheter un cadeau d'anniversaire à sa nouvelle meilleure amie Nawres, tandis que Zina recoud l'élastique du pantalon de Slimen. Zina refuse, reproche à Amani ses amitiés éphémères et son jargon, puis éconduit aussi Fatma en rappelant qu'elle a déjà donné 20 dinars à Sboui.",
+      "tags": [
+        "Zina",
+        "Amani",
+        "Fatma",
+        "20 dinars",
+        "birthday gift",
+        "sewing pants elastic",
+        "mother daughter argument",
+        "زينة",
+        "أماني",
+        "فاطمة",
+        "عيد ميلاد",
+        "ماكياج",
+        "zina",
+        "amani",
+        "fatma"
+      ],
+      "title_en": "Amani and Fatma Ask Zina for Money",
+      "title_fr": "Amani et Fatma demandent de l'argent à Zina"
+    },
+    {
+      "characters": [
+        "Slimen",
+        "Sboui"
+      ],
+      "end_sec": 360,
+      "location": "Slimen's Clinic - Consultation Room",
+      "start_sec": 308,
+      "summary_en": "Slimen calls Sboui into his office and scolds him for complaining about his brisk phone manner, lecturing Sboui on wasting the clinic's emergency phone line chatting \"ça va\" all day. Slimen then demands to know why a patient's fiche is covered in poetry by \"Si Bouazza\", ordering Sboui to make a fresh fiche for the ice factory patient and return the poet's file, which Sboui dramatically promises to do in Classical Arabic.",
+      "summary_fr": "Slimen convoque Sboui dans son bureau et le réprimande pour ses conversations téléphoniques interminables à base de « ça va » sur la ligne d'urgence du cabinet. Il lui reproche ensuite de lui avoir donné une fiche remplie de poèmes de Si Bouazza, lui ordonnant de refaire une fiche pour le patient et de lui rendre celle du poète.",
+      "tags": [
+        "Slimen",
+        "Sboui",
+        "telephone etiquette",
+        "ça va",
+        "Si Bouazza poetry",
+        "patient fiche",
+        "Classical Arabic joke",
+        "سليمان",
+        "السبوعي",
+        "فيشة",
+        "سي بوعزة",
+        "تيليفون",
+        "slimen",
+        "sboui"
+      ],
+      "title_en": "Slimen Scolds Sboui Over Phone Calls and the Poet's Fiche",
+      "title_fr": "Slimen sermonne Sboui sur le téléphone et la fiche du poète"
+    }
+  ]
+}

@@ -1,0 +1,2306 @@
+{
+  "wireMagic": "pb3",
+  "pens": [ {
+  
+  } ],
+  "wsWinStyles": [ {
+  
+  }, {
+    "mhModeHint": 2,
+    "juJustifCode": 0,
+    "sdScrollDir": 3
+  } ],
+  "wpWinPositions": [ {
+  
+  }, {
+    "apPoint": 6,
+    "ahHorPos": 20,
+    "avVerPos": 100,
+    "rcRows": 2,
+    "ccCols": 40
+  } ],
+  "events": [ {
+    "tStartMs": 0,
+    "dDurationMs": 2097510,
+    "id": 1,
+    "wpWinPosId": 1,
+    "wsWinStyleId": 1
+  }, {
+    "tStartMs": 1630,
+    "dDurationMs": 14850,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "[موسيقى]"
+    } ]
+  }, {
+    "tStartMs": 19520,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 19530,
+    "dDurationMs": 33299,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "[موسيقى]"
+    } ]
+  }, {
+    "tStartMs": 57720,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 57730,
+    "dDurationMs": 15350,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "[موسيقى]"
+    } ]
+  }, {
+    "tStartMs": 74480,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 74490,
+    "dDurationMs": 8150,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "ام",
+      "acAsrConf": 183
+    } ]
+  }, {
+    "tStartMs": 74650,
+    "dDurationMs": 7990,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 74660,
+    "dDurationMs": 7980,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "[موسيقى]"
+    } ]
+  }, {
+    "tStartMs": 85520,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 85530,
+    "dDurationMs": 33359,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "[موسيقى]"
+    } ]
+  }, {
+    "tStartMs": 123010,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 123020,
+    "dDurationMs": 6960,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "[موسيقى]"
+    } ]
+  }, {
+    "tStartMs": 147250,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 147260,
+    "dDurationMs": 4920,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "[ضحك]"
+    } ]
+  }, {
+    "tStartMs": 182819,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 182829,
+    "dDurationMs": 3000,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "اه",
+      "acAsrConf": 0
+    } ]
+  }, {
+    "tStartMs": 209670,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 209680,
+    "dDurationMs": 4789,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "اسمح",
+      "acAsrConf": 200
+    }, {
+      "utf8": " لي",
+      "tOffsetMs": 1009,
+      "acAsrConf": 188
+    }, {
+      "utf8": " حيطه",
+      "tOffsetMs": 2009,
+      "acAsrConf": 183
+    } ]
+  }, {
+    "tStartMs": 217520,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 217530,
+    "dDurationMs": 4030,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "وربما",
+      "acAsrConf": 0
+    } ]
+  }, {
+    "tStartMs": 219360,
+    "dDurationMs": 2200,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 219370,
+    "dDurationMs": 5629,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "على",
+      "acAsrConf": 207
+    } ]
+  }, {
+    "tStartMs": 221550,
+    "dDurationMs": 3449,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 221560,
+    "dDurationMs": 3439,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "هي",
+      "acAsrConf": 213
+    }, {
+      "utf8": " الحقيقه",
+      "tOffsetMs": 989,
+      "acAsrConf": 209
+    } ]
+  }, {
+    "tStartMs": 230699,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 230709,
+    "dDurationMs": 2931,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "الخاصه",
+      "acAsrConf": 104
+    }, {
+      "utf8": " بالعالم",
+      "tOffsetMs": 540,
+      "acAsrConf": 206
+    } ]
+  }, {
+    "tStartMs": 237420,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 237430,
+    "dDurationMs": 4339,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "من",
+      "acAsrConf": 175
+    }, {
+      "utf8": " احيانا",
+      "tOffsetMs": 240,
+      "acAsrConf": 235
+    }, {
+      "utf8": " بشكل",
+      "tOffsetMs": 690,
+      "acAsrConf": 212
+    }, {
+      "utf8": " الزيت",
+      "tOffsetMs": 1500,
+      "acAsrConf": 214
+    }, {
+      "utf8": " الروايه",
+      "tOffsetMs": 2069,
+      "acAsrConf": 194
+    } ]
+  }, {
+    "tStartMs": 242239,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 242249,
+    "dDurationMs": 7990,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "وطبعا",
+      "acAsrConf": 0
+    }, {
+      "utf8": " كامل",
+      "tOffsetMs": 1000,
+      "acAsrConf": 181
+    }, {
+      "utf8": " الثانيين",
+      "tOffsetMs": 1300,
+      "acAsrConf": 202
+    }, {
+      "utf8": " كانت",
+      "tOffsetMs": 2380,
+      "acAsrConf": 226
+    }, {
+      "utf8": " تحت",
+      "tOffsetMs": 3190,
+      "acAsrConf": 218
+    } ]
+  }, {
+    "tStartMs": 246379,
+    "dDurationMs": 3860,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 246389,
+    "dDurationMs": 6180,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "الكامل",
+      "acAsrConf": 205
+    }, {
+      "utf8": " انا",
+      "tOffsetMs": 1121,
+      "acAsrConf": 195
+    }, {
+      "utf8": " استمعت",
+      "tOffsetMs": 1630,
+      "acAsrConf": 197
+    }, {
+      "utf8": " الخشب",
+      "tOffsetMs": 2291,
+      "acAsrConf": 235
+    }, {
+      "utf8": " البيت",
+      "tOffsetMs": 2591,
+      "acAsrConf": 229
+    }, {
+      "utf8": " ولا",
+      "tOffsetMs": 2800,
+      "acAsrConf": 88
+    }, {
+      "utf8": " وجه",
+      "tOffsetMs": 3641,
+      "acAsrConf": 74
+    } ]
+  }, {
+    "tStartMs": 250229,
+    "dDurationMs": 2340,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 250239,
+    "dDurationMs": 2330,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "غادي",
+      "acAsrConf": 183
+    } ]
+  }, {
+    "tStartMs": 260210,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 260220,
+    "dDurationMs": 5640,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "حاجه",
+      "acAsrConf": 228
+    }, {
+      "utf8": " بيني",
+      "tOffsetMs": 1000,
+      "acAsrConf": 245
+    }, {
+      "utf8": " وبين",
+      "tOffsetMs": 1239,
+      "acAsrConf": 240
+    } ]
+  }, {
+    "tStartMs": 262850,
+    "dDurationMs": 3010,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 262860,
+    "dDurationMs": 3000,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "اعطيك",
+      "acAsrConf": 210
+    } ]
+  }, {
+    "tStartMs": 270510,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 270520,
+    "dDurationMs": 3210,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "[موسيقى]"
+    } ]
+  }, {
+    "tStartMs": 279190,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 279200,
+    "dDurationMs": 3210,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "[موسيقى]"
+    } ]
+  }, {
+    "tStartMs": 321870,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 321880,
+    "dDurationMs": 3180,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "[موسيقى]"
+    } ]
+  }, {
+    "tStartMs": 339340,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 339350,
+    "dDurationMs": 5520,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "والله",
+      "acAsrConf": 194
+    } ]
+  }, {
+    "tStartMs": 341860,
+    "dDurationMs": 3010,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 341870,
+    "dDurationMs": 3000,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "فيها",
+      "acAsrConf": 184
+    } ]
+  }, {
+    "tStartMs": 350000,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 350010,
+    "dDurationMs": 5970,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "ام",
+      "acAsrConf": 227
+    } ]
+  }, {
+    "tStartMs": 352820,
+    "dDurationMs": 3160,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 352830,
+    "dDurationMs": 3150,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "صباح",
+      "acAsrConf": 247
+    }, {
+      "utf8": " الخير",
+      "tOffsetMs": 1000,
+      "acAsrConf": 247
+    } ]
+  }, {
+    "tStartMs": 357920,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 357930,
+    "dDurationMs": 4050,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "اذا",
+      "acAsrConf": 240
+    }, {
+      "utf8": " كان",
+      "tOffsetMs": 1000,
+      "acAsrConf": 245
+    }, {
+      "utf8": " الغر",
+      "tOffsetMs": 1120,
+      "acAsrConf": 0
+    }, {
+      "utf8": " على",
+      "tOffsetMs": 1720,
+      "acAsrConf": 55
+    }, {
+      "utf8": " الكل",
+      "tOffsetMs": 1840,
+      "acAsrConf": 188
+    } ]
+  }, {
+    "tStartMs": 390600,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 390610,
+    "dDurationMs": 3990,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "[ضحك]"
+    } ]
+  }, {
+    "tStartMs": 408559,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 408569,
+    "dDurationMs": 3000,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "ام",
+      "acAsrConf": 211
+    } ]
+  }, {
+    "tStartMs": 455570,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 455580,
+    "dDurationMs": 4670,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "[موسيقى]"
+    } ]
+  }, {
+    "tStartMs": 479520,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 479530,
+    "dDurationMs": 3050,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "[موسيقى]"
+    } ]
+  }, {
+    "tStartMs": 532250,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 532260,
+    "dDurationMs": 3110,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "[موسيقى]"
+    } ]
+  }, {
+    "tStartMs": 547570,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 547580,
+    "dDurationMs": 2900,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "اه",
+      "acAsrConf": 188
+    } ]
+  }, {
+    "tStartMs": 558240,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 558250,
+    "dDurationMs": 3200,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "[موسيقى]"
+    } ]
+  }, {
+    "tStartMs": 581790,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 581800,
+    "dDurationMs": 3110,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "[موسيقى]"
+    } ]
+  }, {
+    "tStartMs": 595940,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 595950,
+    "dDurationMs": 6089,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "[ضحك]"
+    } ]
+  }, {
+    "tStartMs": 598990,
+    "dDurationMs": 3049,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 599000,
+    "dDurationMs": 3039,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "[موسيقى]"
+    } ]
+  }, {
+    "tStartMs": 619050,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 619060,
+    "dDurationMs": 5040,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "[موسيقى]"
+    } ]
+  }, {
+    "tStartMs": 643100,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 643110,
+    "dDurationMs": 2449,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "ام",
+      "acAsrConf": 68
+    } ]
+  }, {
+    "tStartMs": 662710,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 662720,
+    "dDurationMs": 3990,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "الفضيله",
+      "acAsrConf": 198
+    }, {
+      "utf8": " على",
+      "tOffsetMs": 1300,
+      "acAsrConf": 236
+    }, {
+      "utf8": " حاجه",
+      "tOffsetMs": 1630,
+      "acAsrConf": 244
+    } ]
+  }, {
+    "tStartMs": 669410,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 669420,
+    "dDurationMs": 2660,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "البلاد",
+      "acAsrConf": 196
+    } ]
+  }, {
+    "tStartMs": 672079,
+    "dDurationMs": 1,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 672089,
+    "dDurationMs": 6771,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "ثلاثه",
+      "acAsrConf": 231
+    }, {
+      "utf8": " مرات",
+      "tOffsetMs": 331,
+      "acAsrConf": 206
+    } ]
+  }, {
+    "tStartMs": 673640,
+    "dDurationMs": 5220,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 673650,
+    "dDurationMs": 5210,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "السابقه",
+      "acAsrConf": 125
+    }, {
+      "utf8": " مشكلتهم",
+      "tOffsetMs": 780,
+      "acAsrConf": 180
+    }, {
+      "utf8": " منعش",
+      "tOffsetMs": 1800,
+      "acAsrConf": 135
+    }, {
+      "utf8": " قد",
+      "tOffsetMs": 2490,
+      "acAsrConf": 115
+    }, {
+      "utf8": " يشمل",
+      "tOffsetMs": 2640,
+      "acAsrConf": 136
+    }, {
+      "utf8": " مره",
+      "tOffsetMs": 2879,
+      "acAsrConf": 201
+    } ]
+  }, {
+    "tStartMs": 778630,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 778640,
+    "dDurationMs": 4379,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "ان",
+      "acAsrConf": 198
+    }, {
+      "utf8": " شاء",
+      "tOffsetMs": 1000,
+      "acAsrConf": 191
+    }, {
+      "utf8": " الله",
+      "tOffsetMs": 1090,
+      "acAsrConf": 211
+    } ]
+  }, {
+    "tStartMs": 780650,
+    "dDurationMs": 2369,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 780660,
+    "dDurationMs": 2359,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "ام",
+      "acAsrConf": 0
+    } ]
+  }, {
+    "tStartMs": 877490,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 877500,
+    "dDurationMs": 4430,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "[موسيقى]"
+    } ]
+  }, {
+    "tStartMs": 879800,
+    "dDurationMs": 2130,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 879810,
+    "dDurationMs": 2120,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "اه",
+      "acAsrConf": 0
+    } ]
+  }, {
+    "tStartMs": 965140,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 965150,
+    "dDurationMs": 3159,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "[موسيقى]"
+    } ]
+  }, {
+    "tStartMs": 983330,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 983340,
+    "dDurationMs": 5370,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "[ضحك]"
+    } ]
+  }, {
+    "tStartMs": 985769,
+    "dDurationMs": 2941,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 985779,
+    "dDurationMs": 2931,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "يعني",
+      "acAsrConf": 204
+    } ]
+  }, {
+    "tStartMs": 992880,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 992890,
+    "dDurationMs": 6080,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "تشوف",
+      "acAsrConf": 0
+    }, {
+      "utf8": " تشوف",
+      "tOffsetMs": 1190,
+      "acAsrConf": 0
+    }, {
+      "utf8": " تشوف",
+      "tOffsetMs": 2190,
+      "acAsrConf": 0
+    }, {
+      "utf8": " اسمه",
+      "tOffsetMs": 3360,
+      "acAsrConf": 85
+    } ]
+  }, {
+    "tStartMs": 999620,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 999630,
+    "dDurationMs": 8820,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "غلبت",
+      "acAsrConf": 227
+    }, {
+      "utf8": " عليها",
+      "tOffsetMs": 1000,
+      "acAsrConf": 225
+    }, {
+      "utf8": " الدائر",
+      "tOffsetMs": 1360,
+      "acAsrConf": 181
+    }, {
+      "utf8": " وفتيات",
+      "tOffsetMs": 1950,
+      "acAsrConf": 204
+    }, {
+      "utf8": " كنت",
+      "tOffsetMs": 2980,
+      "acAsrConf": 200
+    }, {
+      "utf8": " تشوفي",
+      "tOffsetMs": 3790,
+      "acAsrConf": 204
+    }, {
+      "utf8": " انتي",
+      "tOffsetMs": 4570,
+      "acAsrConf": 203
+    } ]
+  }, {
+    "tStartMs": 1004460,
+    "dDurationMs": 3990,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 1004470,
+    "dDurationMs": 3980,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "بمعرفه",
+      "acAsrConf": 193
+    }, {
+      "utf8": " انه",
+      "tOffsetMs": 480,
+      "acAsrConf": 119
+    }, {
+      "utf8": " جيشنا",
+      "tOffsetMs": 720,
+      "acAsrConf": 154
+    }, {
+      "utf8": " القوه",
+      "tOffsetMs": 1020,
+      "acAsrConf": 188
+    }, {
+      "utf8": " قبل",
+      "tOffsetMs": 1559,
+      "acAsrConf": 211
+    } ]
+  }, {
+    "tStartMs": 1009700,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 1009710,
+    "dDurationMs": 6150,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "الفضيله",
+      "acAsrConf": 193
+    }, {
+      "utf8": " انا",
+      "tOffsetMs": 1000,
+      "acAsrConf": 190
+    }, {
+      "utf8": " في",
+      "tOffsetMs": 1720,
+      "acAsrConf": 213
+    }, {
+      "utf8": " ذلك",
+      "tOffsetMs": 1870,
+      "acAsrConf": 243
+    }, {
+      "utf8": " ما",
+      "tOffsetMs": 2050,
+      "acAsrConf": 84
+    }, {
+      "utf8": " تقولش",
+      "tOffsetMs": 2440,
+      "acAsrConf": 87
+    }, {
+      "utf8": " بيهمها",
+      "tOffsetMs": 2830,
+      "acAsrConf": 193
+    } ]
+  }, {
+    "tStartMs": 1013010,
+    "dDurationMs": 2850,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 1013020,
+    "dDurationMs": 5580,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "الحكايه",
+      "acAsrConf": 220
+    }, {
+      "utf8": " هو",
+      "tOffsetMs": 560,
+      "acAsrConf": 213
+    }, {
+      "utf8": " في",
+      "tOffsetMs": 1560,
+      "acAsrConf": 245
+    }, {
+      "utf8": " الحقيقه",
+      "tOffsetMs": 1800,
+      "acAsrConf": 199
+    } ]
+  }, {
+    "tStartMs": 1015850,
+    "dDurationMs": 2750,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 1015860,
+    "dDurationMs": 4470,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "ماكين",
+      "acAsrConf": 188
+    }, {
+      "utf8": " ناس",
+      "tOffsetMs": 1000,
+      "acAsrConf": 212
+    }, {
+      "utf8": " الكل",
+      "tOffsetMs": 1240,
+      "acAsrConf": 196
+    }, {
+      "utf8": " وقت",
+      "tOffsetMs": 1450,
+      "acAsrConf": 207
+    }, {
+      "utf8": " التوفيق",
+      "tOffsetMs": 1810,
+      "acAsrConf": 195
+    }, {
+      "utf8": " بهم",
+      "tOffsetMs": 2169,
+      "acAsrConf": 245
+    }, {
+      "utf8": " الدنيا",
+      "tOffsetMs": 2500,
+      "acAsrConf": 247
+    } ]
+  }, {
+    "tStartMs": 1018590,
+    "dDurationMs": 1740,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 1018600,
+    "dDurationMs": 4160,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "يشهدوا",
+      "acAsrConf": 189
+    }, {
+      "utf8": " حتى",
+      "tOffsetMs": 840,
+      "acAsrConf": 216
+    } ]
+  }, {
+    "tStartMs": 1020320,
+    "dDurationMs": 2440,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 1020330,
+    "dDurationMs": 6550,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "نهايه",
+      "acAsrConf": 115
+    }, {
+      "utf8": " عدنا",
+      "tOffsetMs": 1000,
+      "acAsrConf": 171
+    } ]
+  }, {
+    "tStartMs": 1022750,
+    "dDurationMs": 4130,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 1022760,
+    "dDurationMs": 6360,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "تعمل",
+      "acAsrConf": 134
+    }, {
+      "utf8": " اللي",
+      "tOffsetMs": 1230,
+      "acAsrConf": 181
+    }, {
+      "utf8": " عم",
+      "tOffsetMs": 2230,
+      "acAsrConf": 187
+    }, {
+      "utf8": " بيتحسن",
+      "tOffsetMs": 2290,
+      "acAsrConf": 113
+    }, {
+      "utf8": " ليس",
+      "tOffsetMs": 2620,
+      "acAsrConf": 128
+    }, {
+      "utf8": " قضيه",
+      "tOffsetMs": 3010,
+      "acAsrConf": 224
+    }, {
+      "utf8": " مهمه",
+      "tOffsetMs": 3189,
+      "acAsrConf": 206
+    }, {
+      "utf8": " احنا",
+      "tOffsetMs": 3549,
+      "acAsrConf": 0
+    } ]
+  }, {
+    "tStartMs": 1026870,
+    "dDurationMs": 2250,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 1026880,
+    "dDurationMs": 2240,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "جيد",
+      "acAsrConf": 80
+    } ]
+  }, {
+    "tStartMs": 1032770,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 1032780,
+    "dDurationMs": 4090,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "الصين",
+      "acAsrConf": 174
+    } ]
+  }, {
+    "tStartMs": 1034750,
+    "dDurationMs": 2120,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 1034760,
+    "dDurationMs": 4350,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "تقدم",
+      "acAsrConf": 176
+    }, {
+      "utf8": " يعني",
+      "tOffsetMs": 1000,
+      "acAsrConf": 182
+    } ]
+  }, {
+    "tStartMs": 1036860,
+    "dDurationMs": 2250,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 1036870,
+    "dDurationMs": 7910,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "قضيه",
+      "acAsrConf": 189
+    } ]
+  }, {
+    "tStartMs": 1039100,
+    "dDurationMs": 5680,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 1039110,
+    "dDurationMs": 5670,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "سامي",
+      "acAsrConf": 212
+    }, {
+      "utf8": " باسم",
+      "tOffsetMs": 1000,
+      "acAsrConf": 224
+    }, {
+      "utf8": " القبيله",
+      "tOffsetMs": 1329,
+      "acAsrConf": 139
+    }, {
+      "utf8": " الله",
+      "tOffsetMs": 1949,
+      "acAsrConf": 186
+    }, {
+      "utf8": " الرحمان",
+      "tOffsetMs": 2949,
+      "acAsrConf": 199
+    }, {
+      "utf8": " الرحيم",
+      "tOffsetMs": 3339,
+      "acAsrConf": 231
+    } ]
+  }, {
+    "tStartMs": 1045559,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 1045569,
+    "dDurationMs": 10851,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "ابدى",
+      "acAsrConf": 188
+    }, {
+      "utf8": " ولا",
+      "tOffsetMs": 811,
+      "acAsrConf": 226
+    }, {
+      "utf8": " بديله",
+      "tOffsetMs": 1081,
+      "acAsrConf": 189
+    }, {
+      "utf8": " اختكم",
+      "tOffsetMs": 1851,
+      "acAsrConf": 49
+    }, {
+      "utf8": " القل",
+      "tOffsetMs": 2851,
+      "acAsrConf": 50
+    }, {
+      "utf8": " يشوفوا",
+      "tOffsetMs": 3151,
+      "acAsrConf": 171
+    }, {
+      "utf8": " حد",
+      "tOffsetMs": 3661,
+      "acAsrConf": 182
+    }, {
+      "utf8": " ك",
+      "tOffsetMs": 3781,
+      "acAsrConf": 241
+    } ]
+  }, {
+    "tStartMs": 1049690,
+    "dDurationMs": 6730,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 1049700,
+    "dDurationMs": 6720,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "حتى",
+      "acAsrConf": 247
+    }, {
+      "utf8": " حتى",
+      "tOffsetMs": 1000,
+      "acAsrConf": 243
+    }, {
+      "utf8": " عقد",
+      "tOffsetMs": 1740,
+      "acAsrConf": 97
+    }, {
+      "utf8": " النيه",
+      "tOffsetMs": 2740,
+      "acAsrConf": 0
+    }, {
+      "utf8": " بقى",
+      "tOffsetMs": 3010,
+      "acAsrConf": 173
+    }, {
+      "utf8": " شو",
+      "tOffsetMs": 3460,
+      "acAsrConf": 195
+    }, {
+      "utf8": " بدك",
+      "tOffsetMs": 4000,
+      "acAsrConf": 196
+    }, {
+      "utf8": " واقفه",
+      "tOffsetMs": 4210,
+      "acAsrConf": 146
+    } ]
+  }, {
+    "tStartMs": 1083770,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 1083780,
+    "dDurationMs": 3089,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "[موسيقى]"
+    } ]
+  }, {
+    "tStartMs": 1095200,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 1095210,
+    "dDurationMs": 4159,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "اه",
+      "acAsrConf": 217
+    } ]
+  }, {
+    "tStartMs": 1096290,
+    "dDurationMs": 3079,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 1096300,
+    "dDurationMs": 3069,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "[موسيقى]"
+    } ]
+  }, {
+    "tStartMs": 1102740,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 1102750,
+    "dDurationMs": 2300,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "ان",
+      "acAsrConf": 207
+    }, {
+      "utf8": " شاء",
+      "tOffsetMs": 150,
+      "acAsrConf": 213
+    }, {
+      "utf8": " الله",
+      "tOffsetMs": 270,
+      "acAsrConf": 247
+    } ]
+  }, {
+    "tStartMs": 1108050,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 1108060,
+    "dDurationMs": 2930,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "وانا",
+      "acAsrConf": 214
+    } ]
+  }, {
+    "tStartMs": 1111460,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 1111470,
+    "dDurationMs": 4050,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "دكتور",
+      "acAsrConf": 200
+    }, {
+      "utf8": " والله",
+      "tOffsetMs": 1050,
+      "acAsrConf": 229
+    } ]
+  }, {
+    "tStartMs": 1117870,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 1117880,
+    "dDurationMs": 10180,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "[موسيقى]"
+    } ]
+  }, {
+    "tStartMs": 1125050,
+    "dDurationMs": 3010,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 1125060,
+    "dDurationMs": 3000,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "اه",
+      "acAsrConf": 192
+    } ]
+  }, {
+    "tStartMs": 1139210,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 1139220,
+    "dDurationMs": 3120,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "قلت",
+      "acAsrConf": 58
+    }, {
+      "utf8": " لك",
+      "tOffsetMs": 1000,
+      "acAsrConf": 82
+    } ]
+  }, {
+    "tStartMs": 1193090,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 1193100,
+    "dDurationMs": 2900,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "هذا",
+      "acAsrConf": 197
+    }, {
+      "utf8": " يشوفوا",
+      "tOffsetMs": 449,
+      "acAsrConf": 176
+    } ]
+  }, {
+    "tStartMs": 1211980,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 1211990,
+    "dDurationMs": 5340,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "وتزيد",
+      "acAsrConf": 176
+    }, {
+      "utf8": " من",
+      "tOffsetMs": 1000,
+      "acAsrConf": 240
+    }, {
+      "utf8": " قلق",
+      "tOffsetMs": 1120,
+      "acAsrConf": 222
+    } ]
+  }, {
+    "tStartMs": 1214380,
+    "dDurationMs": 2950,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 1214390,
+    "dDurationMs": 5640,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "غائبه",
+      "acAsrConf": 185
+    }, {
+      "utf8": " شهرين",
+      "tOffsetMs": 1000,
+      "acAsrConf": 227
+    }, {
+      "utf8": " على",
+      "tOffsetMs": 1510,
+      "acAsrConf": 241
+    }, {
+      "utf8": " ايه",
+      "tOffsetMs": 1659,
+      "acAsrConf": 206
+    } ]
+  }, {
+    "tStartMs": 1217320,
+    "dDurationMs": 2710,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 1217330,
+    "dDurationMs": 5550,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "محصوره",
+      "acAsrConf": 241
+    }, {
+      "utf8": " ما",
+      "tOffsetMs": 1000,
+      "acAsrConf": 239
+    }, {
+      "utf8": " بين",
+      "tOffsetMs": 1330,
+      "acAsrConf": 217
+    }, {
+      "utf8": " تصف",
+      "tOffsetMs": 1660,
+      "acAsrConf": 0
+    } ]
+  }, {
+    "tStartMs": 1220020,
+    "dDurationMs": 2860,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 1220030,
+    "dDurationMs": 8550,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "اللقاء",
+      "acAsrConf": 0
+    }, {
+      "utf8": " قلب",
+      "tOffsetMs": 1000,
+      "acAsrConf": 119
+    }, {
+      "utf8": " وحده",
+      "tOffsetMs": 1870,
+      "acAsrConf": 188
+    } ]
+  }, {
+    "tStartMs": 1222870,
+    "dDurationMs": 5710,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 1222880,
+    "dDurationMs": 5700,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "اشك",
+      "acAsrConf": 128
+    }, {
+      "utf8": " ونحن",
+      "tOffsetMs": 1000,
+      "acAsrConf": 209
+    }, {
+      "utf8": " على",
+      "tOffsetMs": 1360,
+      "acAsrConf": 223
+    }, {
+      "utf8": " والدي",
+      "tOffsetMs": 1659,
+      "acAsrConf": 199
+    }, {
+      "utf8": " من",
+      "tOffsetMs": 1960,
+      "acAsrConf": 187
+    }, {
+      "utf8": " قلبهم",
+      "tOffsetMs": 2110,
+      "acAsrConf": 44
+    }, {
+      "utf8": " معناتها",
+      "tOffsetMs": 2700,
+      "acAsrConf": 138
+    } ]
+  }, {
+    "tStartMs": 1233940,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 1233950,
+    "dDurationMs": 6660,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "الباقي",
+      "acAsrConf": 216
+    }, {
+      "utf8": " بنيتي",
+      "tOffsetMs": 1000,
+      "acAsrConf": 72
+    }, {
+      "utf8": " في",
+      "tOffsetMs": 1450,
+      "acAsrConf": 242
+    }, {
+      "utf8": " اقل",
+      "tOffsetMs": 1630,
+      "acAsrConf": 204
+    }, {
+      "utf8": " من",
+      "tOffsetMs": 1810,
+      "acAsrConf": 237
+    }, {
+      "utf8": " غير",
+      "tOffsetMs": 1990,
+      "acAsrConf": 217
+    }, {
+      "utf8": " المفيد",
+      "tOffsetMs": 2400,
+      "acAsrConf": 241
+    }, {
+      "utf8": " من",
+      "tOffsetMs": 3400,
+      "acAsrConf": 231
+    } ]
+  }, {
+    "tStartMs": 1237640,
+    "dDurationMs": 2970,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 1237650,
+    "dDurationMs": 2960,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "قبلنا",
+      "acAsrConf": 229
+    } ]
+  }, {
+    "tStartMs": 1259830,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 1259840,
+    "dDurationMs": 3000,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "الوقت",
+      "acAsrConf": 170
+    } ]
+  }, {
+    "tStartMs": 1277260,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 1277270,
+    "dDurationMs": 4920,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "حتى",
+      "acAsrConf": 78
+    }, {
+      "utf8": " ما",
+      "tOffsetMs": 1000,
+      "acAsrConf": 77
+    }, {
+      "utf8": " نحاول",
+      "tOffsetMs": 1920,
+      "acAsrConf": 184
+    } ]
+  }, {
+    "tStartMs": 1283340,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 1283350,
+    "dDurationMs": 3110,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "[موسيقى]"
+    } ]
+  }, {
+    "tStartMs": 1288220,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 1288230,
+    "dDurationMs": 5600,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "يعني",
+      "acAsrConf": 186
+    }, {
+      "utf8": " الامر",
+      "tOffsetMs": 630,
+      "acAsrConf": 180
+    }, {
+      "utf8": " اه",
+      "tOffsetMs": 900,
+      "acAsrConf": 159
+    } ]
+  }, {
+    "tStartMs": 1290919,
+    "dDurationMs": 2911,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 1290929,
+    "dDurationMs": 2901,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "والخاصه",
+      "acAsrConf": 44
+    } ]
+  }, {
+    "tStartMs": 1321190,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 1321200,
+    "dDurationMs": 3000,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "اه",
+      "acAsrConf": 140
+    } ]
+  }, {
+    "tStartMs": 1353160,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 1353170,
+    "dDurationMs": 3179,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "[موسيقى]"
+    } ]
+  }, {
+    "tStartMs": 1362030,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 1362040,
+    "dDurationMs": 3090,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "[موسيقى]"
+    } ]
+  }, {
+    "tStartMs": 1432299,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 1432309,
+    "dDurationMs": 4190,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "الله",
+      "acAsrConf": 43
+    } ]
+  }, {
+    "tStartMs": 1433430,
+    "dDurationMs": 3069,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 1433440,
+    "dDurationMs": 3059,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "[موسيقى]"
+    } ]
+  }, {
+    "tStartMs": 1469460,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 1469470,
+    "dDurationMs": 3079,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "[موسيقى]"
+    } ]
+  }, {
+    "tStartMs": 1546480,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 1546490,
+    "dDurationMs": 3180,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "[موسيقى]"
+    } ]
+  }, {
+    "tStartMs": 1582600,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 1582610,
+    "dDurationMs": 3000,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "ام",
+      "acAsrConf": 215
+    } ]
+  }, {
+    "tStartMs": 1589790,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 1589800,
+    "dDurationMs": 4799,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "[موسيقى]"
+    } ]
+  }, {
+    "tStartMs": 1611720,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 1611730,
+    "dDurationMs": 3099,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "[موسيقى]"
+    } ]
+  }, {
+    "tStartMs": 1627420,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 1627430,
+    "dDurationMs": 4279,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "[موسيقى]"
+    } ]
+  }, {
+    "tStartMs": 1636060,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 1636070,
+    "dDurationMs": 14739,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "[موسيقى]"
+    } ]
+  }, {
+    "tStartMs": 1654080,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 1654090,
+    "dDurationMs": 3070,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "[موسيقى]"
+    } ]
+  }, {
+    "tStartMs": 1680789,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 1680799,
+    "dDurationMs": 3000,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "انا",
+      "acAsrConf": 200
+    } ]
+  }, {
+    "tStartMs": 1698670,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 1698680,
+    "dDurationMs": 3109,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "[موسيقى]"
+    } ]
+  }, {
+    "tStartMs": 1722710,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 1722720,
+    "dDurationMs": 3160,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "[موسيقى]"
+    } ]
+  }, {
+    "tStartMs": 1755690,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 1755700,
+    "dDurationMs": 5079,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "اه",
+      "acAsrConf": 199
+    } ]
+  }, {
+    "tStartMs": 1757650,
+    "dDurationMs": 3129,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 1757660,
+    "dDurationMs": 3119,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "[موسيقى]"
+    } ]
+  }, {
+    "tStartMs": 1811330,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 1811340,
+    "dDurationMs": 6939,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "[موسيقى]"
+    } ]
+  }, {
+    "tStartMs": 1824500,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 1824510,
+    "dDurationMs": 3079,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "[موسيقى]"
+    } ]
+  }, {
+    "tStartMs": 1849150,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 1849160,
+    "dDurationMs": 3059,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "[موسيقى]"
+    } ]
+  }, {
+    "tStartMs": 1875510,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 1875520,
+    "dDurationMs": 3140,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "[موسيقى]"
+    } ]
+  }, {
+    "tStartMs": 1884980,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 1884990,
+    "dDurationMs": 3039,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "[موسيقى]"
+    } ]
+  }, {
+    "tStartMs": 1985240,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 1985250,
+    "dDurationMs": 3039,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "[موسيقى]"
+    } ]
+  }, {
+    "tStartMs": 2006690,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 2006700,
+    "dDurationMs": 3099,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "[موسيقى]"
+    } ]
+  }, {
+    "tStartMs": 2015070,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 2015080,
+    "dDurationMs": 3060,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "[موسيقى]"
+    } ]
+  }, {
+    "tStartMs": 2021190,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 2021200,
+    "dDurationMs": 4380,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "والله",
+      "acAsrConf": 243
+    }, {
+      "utf8": " الحقيقه",
+      "tOffsetMs": 1380,
+      "acAsrConf": 78
+    } ]
+  }, {
+    "tStartMs": 2029660,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 2029670,
+    "dDurationMs": 3179,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "[موسيقى]"
+    } ]
+  }, {
+    "tStartMs": 2046440,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 2046450,
+    "dDurationMs": 4439,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "[موسيقى]"
+    } ]
+  }, {
+    "tStartMs": 2056260,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 2056270,
+    "dDurationMs": 3090,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "[موسيقى]"
+    } ]
+  }, {
+    "tStartMs": 2064360,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 2064370,
+    "dDurationMs": 33140,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "[موسيقى]"
+    } ]
+  } ]
+}

@@ -1,0 +1,1316 @@
+{
+  "lines": [
+    {
+      "clean_text": "شوف شوف شوف، شوف لي حل، شوف لي حل، شوف شوف",
+      "id": 1,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "شوف شوف لي حل، شوف لي حل، شوف شوف شوف شوف",
+      "id": 2,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "لي حل، شوف لي حل، شوف شوف شوف، شوف لي حل",
+      "id": 3,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "شوف، شوف لي حل، شوف لي حل، شوف، شوف لي حل، شوف",
+      "id": 5,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "لي حل، شوف شوف شوف، شوف لي حل، شوف لي حل، شوف",
+      "id": 6,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "شوف لي",
+      "id": 7,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "حل، شوف شوف شوف، شوف لي حل، شوف لي حل، شوف",
+      "id": 9,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "شوف شوف شوف لي حل، شوف لي حل، شوف شوف شوف",
+      "id": 10,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "شوف لي حل، شوف لي حل، شوف شوف شوف، شوف لي",
+      "id": 11,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "حل، شوف، شوف لي حل، شوف لي حل، شوف، شوف لي حل",
+      "id": 13,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "شوف لي حل",
+      "id": 14,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "شوف شوف لي حل، شوف لي حل، شوف شوف لي",
+      "id": 15,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "حل... ريت هاك الحال؟ رجع خوه للخدمة، مش نوليو",
+      "id": 16,
+      "speaker": "Dalenda"
+    },
+    {
+      "clean_text": "فرد bureau!",
+      "id": 17,
+      "speaker": "Dalenda"
+    },
+    {
+      "clean_text": "هاو اليوم يرجع، أما أنت ماك...",
+      "id": 18,
+      "speaker": "Dalenda"
+    },
+    {
+      "clean_text": "ما حاسبو... يعطيك يا نرجس قداش تموت على",
+      "id": 19,
+      "speaker": "Dalenda"
+    },
+    {
+      "clean_text": "التقطيع والترييش!",
+      "id": 20,
+      "speaker": "Dalenda"
+    },
+    {
+      "clean_text": "الله يبارك، الـ rendez-vous متاعك هاني قيدتو.",
+      "id": 21,
+      "speaker": "Dalenda"
+    },
+    {
+      "clean_text": "في الأمان. صباح الخير السبوعي! - صباح الخير، أما",
+      "id": 22,
+      "speaker": "Dalenda"
+    },
+    {
+      "clean_text": "عاود عيط لي سي السبوعي، merci. - حاضر يا",
+      "id": 23,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "السبوعي! Bureau جديد هاك هو؟ - دبرتو من عند واحد",
+      "id": 24,
+      "speaker": "Dalenda"
+    },
+    {
+      "clean_text": "يبيع في الـ mobilier occasion.",
+      "id": 25,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "قل لي، سيدي خويا جاء؟ - ما جاشي، شدينا التكركير من نهار",
+      "id": 26,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "الأول! - صباح الخير mademoiselle. - صباح الخير",
+      "id": 27,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "docteur. - Bon، تويكة مش نعملو جلسة عمل نحدد",
+      "id": 28,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "فيها مهام كل حد. أنت mademoiselle تتلهى بالـ fiches",
+      "id": 29,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "والمرضى وأمور الـ bureau الكل. - حاضر، حاضر. - وأنت",
+      "id": 30,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "يا",
+      "id": 31,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "سي السبوعي، تتلهى بالمسائل الإدارية خارج",
+      "id": 32,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "الـ bureau. - شنوة ما عنديش... - لا لا، خير، شوية",
+      "id": 33,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "courses، مش هكاكا؟ وفي أوقات الفراغ متاعك تتلهى",
+      "id": 34,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "بالـ clientèle متاع",
+      "id": 35,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "نسيبتك! متفاهمين؟ وأنت mademoiselle دلندة تتفرغي",
+      "id": 36,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "لـ les séances متاعي. - OK، حاضر docteur. - متفاهمين",
+      "id": 37,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "ولا؟ متفاهمين",
+      "id": 38,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "ولا؟ OK. اسمع، بالله عليك ما ترجعليش للفضايح متاع",
+      "id": 39,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "المرة الأخرى! أنت رد",
+      "id": 40,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "بالك وكح شح! - لا لا، ما نقولوش كحت شح،",
+      "id": 41,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "نقولو مسمار",
+      "id": 42,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "شحدي، نعملوها، كنا نعملو فيها هاذي.",
+      "id": 43,
+      "speaker": "Dalenda"
+    },
+    {
+      "clean_text": "شنوة، جلسة شعرية؟",
+      "id": 44,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "رجعنا",
+      "id": 46,
+      "speaker": "Dalenda"
+    },
+    {
+      "clean_text": "لخوك. اسمع، أنت لازمك شوية نصايح باش أمورك تركح",
+      "id": 47,
+      "speaker": "Dalenda"
+    },
+    {
+      "clean_text": "مع خوك. أنا ندبر عليك، تبعني",
+      "id": 48,
+      "speaker": "Dalenda"
+    },
+    {
+      "clean_text": "وتفكرني.",
+      "id": 49,
+      "speaker": "Dalenda"
+    },
+    {
+      "clean_text": "نتبعك معناها؟ - اسمع كلامي وتشوف، كان ما توليش أنت",
+      "id": 50,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "وخوك في صحفة العسل ما عادش اسمي",
+      "id": 51,
+      "speaker": "Dalenda"
+    },
+    {
+      "clean_text": "دلندة! - يعطيك الصحة، ددو، وكيفاش يقولوها... sympathique!",
+      "id": 52,
+      "speaker": "Dalenda"
+    },
+    {
+      "clean_text": "آه معاك عسل، شنوة فرد عسل؟ هاو هو في",
+      "id": 53,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "الصحفة. قل لي يا خي في بالك بروحك اللي أنت",
+      "id": 54,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "تضامر",
+      "id": 55,
+      "speaker": "Dalenda"
+    },
+    {
+      "clean_text": "برشا؟ خمسة حقك!",
+      "id": 57,
+      "speaker": "Dalenda"
+    },
+    {
+      "clean_text": "طماطم... زعما ما نسيت شيء؟ - ما نسيت شيء يا أمي",
+      "id": 58,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "فضيلة، القضية هاذي تعشي ثلاثة عائلات جمعة",
+      "id": 59,
+      "speaker": "Zina"
+    },
+    {
+      "clean_text": "كاملة! - يا زينب، راهي خطبة السبوعي، وما أدراك!",
+      "id": 60,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "نحب الناس يقعدو يهدرو بيها عشر سنين. - على",
+      "id": 61,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "ما تخافش، هاو يقعدو يجريو من غدوة عند طبيب الـ...",
+      "id": 62,
+      "speaker": "Zina"
+    },
+    {
+      "clean_text": "المعدة! قيدتي اللحم ولا ليه؟",
+      "id": 63,
+      "speaker": "Zina"
+    },
+    {
+      "clean_text": "قيدت، قعد اللحم، واحنا راجعين ناخذوه من",
+      "id": 64,
+      "speaker": "Zina"
+    },
+    {
+      "clean_text": "عند الجزار اللي في راس النهج.",
+      "id": 65,
+      "speaker": "Zina"
+    },
+    {
+      "clean_text": "هكا. والله أنا مانيش فاهمة علاش القضية هاذي",
+      "id": 66,
+      "speaker": "Zina"
+    },
+    {
+      "clean_text": "الكل! يا خي موش سليمان تفاهم هو ولالة جنات",
+      "id": 67,
+      "speaker": "Zina"
+    },
+    {
+      "clean_text": "اللي العشاء عليها هي؟",
+      "id": 68,
+      "speaker": "Zina"
+    },
+    {
+      "clean_text": "جنات تحبها تطيب لنا شكشوكة ومرمز؟ العشاء",
+      "id": 69,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "على صنفة أمك فضيلة، شبيك!",
+      "id": 70,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "بعقلها يا أمي! هي قالت لك تحب تخفف عليك،",
+      "id": 71,
+      "speaker": "Zina"
+    },
+    {
+      "clean_text": "تعرفك أنت لاهية وعندك ضيوفك وعندك أمورك، و...",
+      "id": 72,
+      "speaker": "Zina"
+    },
+    {
+      "clean_text": "خير ما نقلك مصروف هكا لا... حاقريني ما نعرفش",
+      "id": 73,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "نطيب، وزيد قارين في النقص ما قد مصروف متاع",
+      "id": 74,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "عشاء! زينة، يا خي بيناتنا؟ احنا جيران",
+      "id": 75,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "ومحسوب عائلة واحدة، أما جنات ما أدراك، وما",
+      "id": 76,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "يكبر في عيني حد!",
+      "id": 77,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "والعشاء أنا عملته، ما كانش حال ربطة، ويا",
+      "id": 78,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "نانا، أنت علاش هكا، آش بيك شديدة صحيح؟ كلمة",
+      "id": 79,
+      "speaker": "Zina"
+    },
+    {
+      "clean_text": "واحدة وما نفهم شيء! هيا تو امشي للصالة.",
+      "id": 80,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "شوف، زايد، قول لها أمي",
+      "id": 81,
+      "speaker": "Zina"
+    },
+    {
+      "clean_text": "فضيلة خاف لا تتغشش.",
+      "id": 82,
+      "speaker": "Zina"
+    },
+    {
+      "clean_text": "وسع، آش جبت قدام القعدة في",
+      "id": 84,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "فضيحة! ظهر لي الخدمة معاك مش تولي فيها الجو",
+      "id": 85,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "يا السبوعي، يا",
+      "id": 86,
+      "speaker": "Dalenda"
+    },
+    {
+      "clean_text": "تحفة! - صباح الخير عزوزتي!",
+      "id": 87,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "صباح الخير يا تحفة، مش هكا؟ هاو نراك شايخ",
+      "id": 88,
+      "speaker": "Azza"
+    },
+    {
+      "clean_text": "كي رجعت لخدمتك! - آه يا عزة، شنوة شايخ، كنت نحكي",
+      "id": 89,
+      "speaker": "Azza"
+    },
+    {
+      "clean_text": "على... كنت نقول ددو... - ددو؟ شكون ددو",
+      "id": 90,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "هاذي؟",
+      "id": 91,
+      "speaker": "Azza"
+    },
+    {
+      "clean_text": "زميلتي...",
+      "id": 92,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "السبوعي، وأنت ما صدقت ربي رجعت للـ bureau حتى",
+      "id": 93,
+      "speaker": "Azza"
+    },
+    {
+      "clean_text": "تحلق؟ - أختي عزة،",
+      "id": 94,
+      "speaker": "Azza"
+    },
+    {
+      "clean_text": "والله ما نقصد شيء، كان بـ...",
+      "id": 95,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "اسألكم الحق، أنا ما ريتوش قدامي يحكي...",
+      "id": 96,
+      "speaker": "Azza"
+    },
+    {
+      "clean_text": "تفضلي معايا يا",
+      "id": 97,
+      "speaker": "Dalenda"
+    },
+    {
+      "clean_text": "madame، mademoiselle.",
+      "id": 98,
+      "speaker": "Dalenda"
+    },
+    {
+      "clean_text": "سامحني، حمارو عينيك في ساعة!",
+      "id": 99,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "هذاك هو، ظهر في وجعتي، أما هي ظاهرة من",
+      "id": 100,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "عوينات لفعة كبيرة!",
+      "id": 101,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "عسل!",
+      "id": 102,
+      "speaker": "Dalenda"
+    },
+    {
+      "clean_text": "منين نحط عيني يولي في العسل!",
+      "id": 103,
+      "speaker": "Dalenda"
+    },
+    {
+      "clean_text": "يا زينب، حضرتشي؟ ربع ساعة وأنا نستنى فيك يا",
+      "id": 104,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "بنتي! - سامحني يا أمي فضيلة، هاني جيت هاني جيت! - ما أطول",
+      "id": 105,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "حبالك يا بنيتي! جاب ربي ما جيناش كل يوم",
+      "id": 106,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "نخرجو نقضيو مع بعضنا، ولا حتى فطور ما",
+      "id": 107,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "يحضر في وقتو! شنوة هاللبسة هاذي؟ قلت لك ماشيين",
+      "id": 108,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "نقضيو، موش ماشيين نتعشاو في المرسى! - أنا؟ آه يا",
+      "id": 109,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "أمي فضيلة، كان يعرضني حد نعرفو في الـ super-",
+      "id": 110,
+      "speaker": "Zina"
+    },
+    {
+      "clean_text": "-marché، مش نبدأ روحي خيره؟ - هيا هيا بركة، راهو",
+      "id": 111,
+      "speaker": "Zina"
+    },
+    {
+      "clean_text": "تو يجي سليمان وما يلقاش فطور، أطبع الحميص",
+      "id": 112,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "يشد بيه قلبه.",
+      "id": 113,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "أخرج، امشي امشي امشي!",
+      "id": 114,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "شيء، madame",
+      "id": 115,
+      "speaker": "Client"
+    },
+    {
+      "clean_text": "جنات، كل مرة أنت...",
+      "id": 116,
+      "speaker": "Client"
+    },
+    {
+      "clean_text": "ونزيد نشوف لك بالكارطة، وإن شاء الله تتفسر...",
+      "id": 117,
+      "speaker": "Janet"
+    },
+    {
+      "clean_text": "فيسع! أنا فديت من الكارطة والفنجان، تنجم تقرا لي",
+      "id": 118,
+      "speaker": "Client"
+    },
+    {
+      "clean_text": "بحاجة أخرى؟ ما نعرفش أنا،",
+      "id": 119,
+      "speaker": "Client"
+    },
+    {
+      "clean_text": "tarot، tarot، لا؟ ما عندكش boule de",
+      "id": 120,
+      "speaker": "Client"
+    },
+    {
+      "clean_text": "cristal؟ لا؟",
+      "id": 121,
+      "speaker": "Client"
+    },
+    {
+      "clean_text": "Coquillage زادة؟ ليه، madame جنات، أنت حاشاك، معون",
+      "id": 122,
+      "speaker": "Client"
+    },
+    {
+      "clean_text": "الصنعة ما عندكش! - أنا الـ clientes الكل راضيين",
+      "id": 123,
+      "speaker": "Client"
+    },
+    {
+      "clean_text": "بالكارطة وفنجان القهوة متاعي! - أنا الحق،",
+      "id": 124,
+      "speaker": "Janet"
+    },
+    {
+      "clean_text": "الحق الحق، فديت من الكارطة والفنجان متاعك",
+      "id": 125,
+      "speaker": "Client"
+    },
+    {
+      "clean_text": "هاذوما! كل مرة نفس الحكاية وما يصير شيء.",
+      "id": 126,
+      "speaker": "Client"
+    },
+    {
+      "clean_text": "يظهر لي الكارطة متاعك والفنجان متاعك معايا",
+      "id": 127,
+      "speaker": "Client"
+    },
+    {
+      "clean_text": "أنا ما يمشيوش. - بالكشي أنت ماكش عاقدة النية؟",
+      "id": 128,
+      "speaker": "Client"
+    },
+    {
+      "clean_text": "أنت زادة، madame جنات، ما زلت تآمن أنت بالنية",
+      "id": 129,
+      "speaker": "Client"
+    },
+    {
+      "clean_text": "والحكايات الفارغة متاعك؟",
+      "id": 130,
+      "speaker": "Client"
+    },
+    {
+      "clean_text": "والـ tarot والـ cristal آش تسميهم؟ - Bon،",
+      "id": 131,
+      "speaker": "Janet"
+    },
+    {
+      "clean_text": "c'est nul، نلوحوهم؟ Bon، نعطيك 30 دينار، وبربي حاول",
+      "id": 132,
+      "speaker": "Client"
+    },
+    {
+      "clean_text": "المرة الجاية au moins دبر لي",
+      "id": 133,
+      "speaker": "Client"
+    },
+    {
+      "clean_text": "tarot! - حاضر يا لالة، تو نشوف الحماص المقابل",
+      "id": 134,
+      "speaker": "Client"
+    },
+    {
+      "clean_text": "البلاصة، ما نلقاوش عندو هالـ tarot",
+      "id": 135,
+      "speaker": "Janet"
+    },
+    {
+      "clean_text": "هاذي!",
+      "id": 136,
+      "speaker": "Janet"
+    },
+    {
+      "clean_text": "حسيتها ما يقولهاش...",
+      "id": 137,
+      "speaker": "Janet"
+    },
+    {
+      "clean_text": "وينك يا هرابة؟ ما تتشافيش...",
+      "id": 139,
+      "speaker": "Guest"
+    },
+    {
+      "clean_text": "ما تعرفوش هذا؟",
+      "id": 140,
+      "speaker": "Guest"
+    },
+    {
+      "clean_text": "قداش...",
+      "id": 141,
+      "speaker": "Patient"
+    },
+    {
+      "clean_text": "برشا، ماهوش معروف برشا.",
+      "id": 142,
+      "speaker": "Patient"
+    },
+    {
+      "clean_text": "آش حال عزيزي؟ ما",
+      "id": 143,
+      "speaker": "Guest"
+    },
+    {
+      "clean_text": "تشربش معاه؟",
+      "id": 144,
+      "speaker": "Guest"
+    },
+    {
+      "clean_text": "معاه؟ بالعكس، الساعة ارتحت، وهو اختار يعيش",
+      "id": 145,
+      "speaker": "Patient"
+    },
+    {
+      "clean_text": "معاها، ربي...",
+      "id": 146,
+      "speaker": "Patient"
+    },
+    {
+      "clean_text": "يخلي العز ويتبع في",
+      "id": 147,
+      "speaker": "Patient"
+    },
+    {
+      "clean_text": "الوزة! هي من ناحية وزة، وزة! شفتها",
+      "id": 148,
+      "speaker": "Patient"
+    },
+    {
+      "clean_text": "ياما حطت collagène في فمها، ولى منقار",
+      "id": 149,
+      "speaker": "Patient"
+    },
+    {
+      "clean_text": "الوزة! خلي عاد ذاك الـ cellulite، بغلي هكا، تولي شخص...",
+      "id": 150,
+      "speaker": "Patient"
+    },
+    {
+      "clean_text": "غير بلا ما نطيل، تو الـ rendez-vous متاعي مع docteur",
+      "id": 151,
+      "speaker": "Patient"
+    },
+    {
+      "clean_text": "سليمان، ما نحبش نخليه يستنى. - Bon، نشوفوك عاد.",
+      "id": 152,
+      "speaker": "Patient"
+    },
+    {
+      "clean_text": "إن شاء الله عزيزة! كلمني من بعد واحكي لي",
+      "id": 153,
+      "speaker": "Guest"
+    },
+    {
+      "clean_text": "على الـ psy، تعرف شهيتني في consultation!",
+      "id": 154,
+      "speaker": "Guest"
+    },
+    {
+      "clean_text": "تعرف كيفاش، بجاي نهار السبت عاملة سهرة! - وشنوة",
+      "id": 155,
+      "speaker": "Guest"
+    },
+    {
+      "clean_text": "المناسبة؟",
+      "id": 156,
+      "speaker": "Patient"
+    },
+    {
+      "clean_text": "المناسبة...",
+      "id": 157,
+      "speaker": "Guest"
+    },
+    {
+      "clean_text": "تفضل! صباح الخير، مرحبا بك. - صباح الخير، أنا",
+      "id": 158,
+      "speaker": "Dalenda"
+    },
+    {
+      "clean_text": "madame حنان، عندي مع docteur سليمان. - أي نعم، تفضل",
+      "id": 159,
+      "speaker": "Patient"
+    },
+    {
+      "clean_text": "docteur يستنى فيك.",
+      "id": 160,
+      "speaker": "Dalenda"
+    },
+    {
+      "clean_text": "هاذي واحدة اسمها madame",
+      "id": 161,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "حنان.",
+      "id": 162,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "مومو، بيك تضحك يا خي؟",
+      "id": 163,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "تعرفها؟",
+      "id": 164,
+      "speaker": "Dalenda"
+    },
+    {
+      "clean_text": "نعرفها، كل جمعة تجي عند سيدي خويا، أختي بالتص...",
+      "id": 165,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "ما دخل أختك زينة",
+      "id": 166,
+      "speaker": "Dalenda"
+    },
+    {
+      "clean_text": "في حكايتها؟",
+      "id": 167,
+      "speaker": "Dalenda"
+    },
+    {
+      "clean_text": "السبوعي، عايش خويا، ما عيطتليش، بارك الله",
+      "id": 168,
+      "speaker": "Beji"
+    },
+    {
+      "clean_text": "فيك. - فيها قضية، سي",
+      "id": 169,
+      "speaker": "Beji"
+    },
+    {
+      "clean_text": "الباجي! ما يهمكش، قضية العشاء، الخطبة، ما تنساش",
+      "id": 170,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "تجيب الـ madame وتجيب حنانة. - إن شاء الله، وقتاش",
+      "id": 171,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "هو؟ - الأحد! سليمان ما قال لكش؟",
+      "id": 172,
+      "speaker": "Beji"
+    },
+    {
+      "clean_text": "لا، تقول نسى هذاك أكيد! نعدي بحذاه من بعد تو",
+      "id": 173,
+      "speaker": "Beji"
+    },
+    {
+      "clean_text": "يجبد لي. بخاطركم، يرحم",
+      "id": 174,
+      "speaker": "Beji"
+    },
+    {
+      "clean_text": "والديكم. - كيفاش أنت تنسى صاحب راجلك؟ عيب راهو ما",
+      "id": 175,
+      "speaker": "Beji"
+    },
+    {
+      "clean_text": "يجيش منو. - واه، يا خي بيك تكبر فيها؟ الباجي",
+      "id": 176,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "جارنا ومحسوب من العائلة! دبرو ريوسكم أنت",
+      "id": 177,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "وراجلك، إن شاء الله برك ما يطلعش ما عيطش...",
+      "id": 178,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "السبت!",
+      "id": 179,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "زعما؟ تعرف كيفاش؟ ماشي لسليمان نسأله!",
+      "id": 180,
+      "speaker": "Zina"
+    },
+    {
+      "clean_text": "صباح الخير madame.",
+      "id": 181,
+      "speaker": "Dalenda"
+    },
+    {
+      "clean_text": "قالك...",
+      "id": 182,
+      "speaker": "Dalenda"
+    },
+    {
+      "clean_text": "جاء! آش بيكم، شكون اللي جاء؟ - Madame حنان، جات عليك؟",
+      "id": 183,
+      "speaker": "Zina"
+    },
+    {
+      "clean_text": "متفاهمين على فرد",
+      "id": 184,
+      "speaker": "Zina"
+    },
+    {
+      "clean_text": "rendez-vous، الحسانة؟ Ah bon، حنان هوني؟ وقتاش خذات",
+      "id": 185,
+      "speaker": "Zina"
+    },
+    {
+      "clean_text": "rendez-vous؟ - ثبت لك، madame. تفضل madame.",
+      "id": 186,
+      "speaker": "Zina"
+    },
+    {
+      "clean_text": "الكل هذا زادة اسمها حنان، اسمها حنان وعندي من",
+      "id": 187,
+      "speaker": "Zina"
+    },
+    {
+      "clean_text": "وين بربي...",
+      "id": 188,
+      "speaker": "Zina"
+    },
+    {
+      "clean_text": "حنان؟ - زينب، من فضلك، لو كان عندك ما تحكي معاها بره...",
+      "id": 189,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "تتفضلو... دخلت عليها؟ هاني نستنى",
+      "id": 190,
+      "speaker": "Zina"
+    },
+    {
+      "clean_text": "فيك! تعرف أنت يا سي السبوعي، نهار من النهارات",
+      "id": 191,
+      "speaker": "Dalenda"
+    },
+    {
+      "clean_text": "إلا ما تهزني...",
+      "id": 192,
+      "speaker": "Dalenda"
+    },
+    {
+      "clean_text": "الفين، بخلني بخلني! مسكين docteur سليمان، يا",
+      "id": 193,
+      "speaker": "Dalenda"
+    },
+    {
+      "clean_text": "أخي مرته ديما هكا تغير عليه حتى",
+      "id": 194,
+      "speaker": "Dalenda"
+    },
+    {
+      "clean_text": "من الـ patientes!",
+      "id": 195,
+      "speaker": "Dalenda"
+    },
+    {
+      "clean_text": "وجها، منين خرطت عليه ما عادش عندو...",
+      "id": 196,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "وخر خلينا فيه!",
+      "id": 197,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "احنا ما في بالكش حتى خطبتي، تمشيشي ما تجيشي؟ راهم",
+      "id": 198,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "عاملين عشاء! - نقوم نجي، علاش ما نجيش؟ والله",
+      "id": 199,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "نفرح لك من قلبي، ربي يهنيك وربي يطيحني",
+      "id": 200,
+      "speaker": "Dalenda"
+    },
+    {
+      "clean_text": "بواحد كيفك يفهمني",
+      "id": 201,
+      "speaker": "Dalenda"
+    },
+    {
+      "clean_text": "ويحبني. - الله يحبك، تحبكم الرحمة الكل، وعلى",
+      "id": 202,
+      "speaker": "Dalenda"
+    },
+    {
+      "clean_text": "فكرة، نحس موش كيفها، هكا تعطي قيمة للراجل وتقدرو!",
+      "id": 203,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "واه، يا خي عزة ما تقدركش؟ - لا لا لا، هاذي حكاية",
+      "id": 204,
+      "speaker": "Dalenda"
+    },
+    {
+      "clean_text": "ما جاتش على... - أنت، أنت راك شكون، موش هكا ولا أنا",
+      "id": 205,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "نسيت، أختي...",
+      "id": 206,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "عزة! عزوزتي، أنت جيت؟ - أي نعم جيت، آش قلقتكم؟",
+      "id": 207,
+      "speaker": "Sboui"
+    }
+  ],
+  "scenes": [
+    {
+      "characters": [],
+      "end_sec": 125,
+      "location": "Intro / Credits",
+      "start_sec": 9,
+      "summary_en": "The opening title sequence and theme song for the Tunisian sitcom Choufli Hal (S2005E20). The recurring chorus repeats \"Choufli Hal\" over the opening credits before transitioning into Slimen's clinic.",
+      "summary_fr": "Le générique d'ouverture et la chanson thème de la sitcom tunisienne Choufli Hal (S2005E20). Le refrain « Choufli Hal » accompagne le générique avant la transition vers le cabinet de Slimen.",
+      "tags": [
+        "Choufli Hal",
+        "intro",
+        "theme song",
+        "générique",
+        "شوفلي حل",
+        "جينيريك",
+        "choufli hal intro",
+        "Tunisian sitcom"
+      ],
+      "title_en": "Opening Theme Song (Choufli Hal Intro)",
+      "title_fr": "Générique d'ouverture (Choufli Hal)"
+    },
+    {
+      "characters": [
+        "Dalenda",
+        "Sboui",
+        "Slimen"
+      ],
+      "end_sec": 262,
+      "location": "Slimen's Clinic (Reception)",
+      "start_sec": 132,
+      "summary_en": "Dalenda gossips on the phone with Narjess about Sboui returning to share the reception office before Sboui arrives with a secondhand desk and insists she address him respectfully as Si Sboui. Dr. Slimen enters and holds a task-assignment meeting, putting Dalenda in charge of client files, patients, and his sessions while assigning Sboui outside administrative errands and teasing him about handling his future mother-in-law Janet's clientele. Slimen warns Sboui not to repeat past scandals, while Sboui and Dalenda break into playful wordplay that Slimen mocks as a poetry session.",
+      "summary_fr": "Dalenda discute au téléphone avec Narjess du retour de Sboui au bureau, puis Sboui arrive avec un bureau d'occasion et exige qu'elle l'appelle Si Sboui. Le docteur Slimen organise une réunion pour répartir les tâches : Dalenda s'occupe des fiches, des patients et des séances, tandis que Sboui est chargé des courses administratives à l'extérieur et, par taquinerie, de la clientèle de sa future belle-mère Janet. Slimen le met en garde contre de nouveaux scandales pendant que Sboui et Dalenda plaisantent avec des jeux de mots.",
+      "tags": [
+        "clinic reception",
+        "secondhand desk",
+        "work meeting",
+        "Sboui returns",
+        "cabinet Slimen",
+        "réunion de travail",
+        "mobilier occasion",
+        "السبوعي",
+        "سليمان",
+        "دلندة",
+        "جلسة عمل",
+        "sboui",
+        "dedou"
+      ],
+      "title_en": "Sboui Returns to the Clinic and Slimen Assigns Roles",
+      "title_fr": "Le retour de Sboui au cabinet et la répartition des tâches"
+    },
+    {
+      "characters": [
+        "Dalenda",
+        "Sboui"
+      ],
+      "end_sec": 310,
+      "location": "Slimen's Clinic (Reception)",
+      "start_sec": 271,
+      "summary_en": "After Slimen steps away, Dalenda coaches Sboui on how to get along smoothly with his brother at work. She promises him that if he follows her advice, he and Slimen will become inseparable \"like a bowl of honey,\" and Sboui jokes back that she is remarkably witty and charming.",
+      "summary_fr": "Après le départ de Slimen, Dalenda conseille Sboui pour qu'il s'entende bien avec son frère au travail. Elle lui promet que s'il suit ses conseils, lui et Slimen seront inséparables comme un bol de miel, et Sboui la complimente avec humour sur son esprit.",
+      "tags": [
+        "advice",
+        "bowl of honey",
+        "office banter",
+        "conseils",
+        "bol de miel",
+        "complicité",
+        "صحفة العسل",
+        "نصايح",
+        "دلندة والسبوعي",
+        "sahfet el aassal"
+      ],
+      "title_en": "Dalenda Coaches Sboui on Getting Along with Slimen",
+      "title_fr": "Dalenda conseille Sboui pour s'entendre avec Slimen"
+    },
+    {
+      "characters": [
+        "Fadhila",
+        "Zina"
+      ],
+      "end_sec": 412,
+      "location": "Market / Street",
+      "start_sec": 316,
+      "summary_en": "Fadhila and Zina shop for massive quantities of groceries, including tomatoes and meat from the butcher at the end of the street, for Sboui's engagement celebration. Zina jokes that the haul could feed three families for a week and send guests straight to the stomach doctor, and questions why Fadhila is buying everything when Slimen agreed Janet would host dinner. Fadhila indignantly refuses to let Janet serve simple shakshuka and marmez, insisting on cooking a grand feast herself so nobody looks down on her.",
+      "summary_fr": "Fadhila et Zina font d'énormes courses, notamment des tomates et de la viande chez le boucher, pour les fiançailles de Sboui. Zina plaisante en disant que cela nourrirait trois familles pendant une semaine et enverrait les invités chez le gastro-entérologue, tout en demandant pourquoi Fadhila dépense autant alors que Janet devait préparer le dîner. Fadhila refuse catégoriquement que Janet serve une simple chakchouka et du marmez, voulant prouver sa valeur avec un grand festin.",
+      "tags": [
+        "engagement dinner",
+        "grocery shopping",
+        "shakshuka and marmez",
+        "butcher",
+        "fiançailles Sboui",
+        "courses",
+        "chakchouka",
+        "خطبة السبوعي",
+        "فضيلة وزينة",
+        "شكشوكة ومرمز",
+        "khotbet sboui",
+        "9adhya"
+      ],
+      "title_en": "Fadhila and Zina Shop for Sboui's Engagement Feast",
+      "title_fr": "Fadhila et Zina font les courses pour le dîner des fiançailles"
+    },
+    {
+      "characters": [
+        "Sboui",
+        "Dalenda",
+        "Azza"
+      ],
+      "end_sec": 505,
+      "location": "Slimen's Clinic (Reception)",
+      "start_sec": 424,
+      "summary_en": "Sboui and Dalenda are laughing together at the reception desk when Azza walks in and catches Sboui in high spirits back at work. Azza immediately grows suspicious upon hearing Sboui affectionately refer to Dalenda as \"Dedou,\" questioning who she is and accusing him of flirting. After Dalenda steps away, Sboui remarks that Azza's sharp, jealous eyes are like a big viper's, while Dalenda playfully teases him about it.",
+      "summary_fr": "Sboui et Dalenda plaisantent à l'accueil lorsque Azza arrive et remarque la grande joie de Sboui de retour au travail. Azza devient aussitôt jalouse en l'entendant appeler Dalenda « Dedou » et l'accuse de flirter. Une fois Dalenda éloignée, Sboui compare les yeux jaloux d'Azza à ceux d'une grande vipère.",
+      "tags": [
+        "jealousy",
+        "Azza visits clinic",
+        "Dedou nickname",
+        "viper eyes",
+        "jalousie",
+        "surnom Dedou",
+        "عزة تغير",
+        "ددو",
+        "عوينات لفعة",
+        "azza jalousie",
+        "dedou"
+      ],
+      "title_en": "Azza Gets Jealous of Sboui Calling Dalenda Dedou",
+      "title_fr": "Azza est jalouse en entendant Sboui appeler Dalenda Dedou"
+    },
+    {
+      "characters": [
+        "Fadhila",
+        "Zina"
+      ],
+      "end_sec": 544,
+      "location": "Slimen's House",
+      "start_sec": 511,
+      "summary_en": "Fadhila waits impatiently for fifteen minutes for Zina to get ready to head out for errands. She scolds Zina for dressing up too nicely as if they were dining in La Marsa, while Zina defends herself in case she runs into someone she knows at the supermarket. Fadhila hurries Zina out the door, worried Slimen will come home to find no lunch except a quick hmis to tide him over.",
+      "summary_fr": "Fadhila attend impatiemment pendant quinze minutes que Zina soit prête pour sortir faire les courses. Elle critique la tenue élégante de Zina en lui rappelant qu'elles ne vont pas dîner à La Marsa, tandis que Zina craint de croiser une connaissance au supermarché. Fadhila la presse de sortir avant que Slimen ne rentre sans déjeuner.",
+      "tags": [
+        "getting dressed",
+        "La Marsa",
+        "supermarket",
+        "hmis",
+        "supermarché",
+        "tenue élégante",
+        "المرسى",
+        "حميص",
+        "سوبيرمارشي",
+        "supermarche",
+        "fadhila zina"
+      ],
+      "title_en": "Fadhila Criticizes Zina's Outfit Before Leaving for Errands",
+      "title_fr": "Fadhila critique la tenue de Zina avant de partir faire les courses"
+    },
+    {
+      "characters": [
+        "Client",
+        "Janet"
+      ],
+      "end_sec": 643,
+      "location": "Janet's House (Fortune-telling Room)",
+      "start_sec": 548,
+      "summary_en": "A frustrated female client complains to Janet that her traditional card readings and coffee-cup divination never produce results. She demands modern fortune-telling tools like tarot cards, a crystal ball, or seashells, accusing Janet of lacking proper equipment while Janet blames the client's lack of faith. The client pays 30 dinars and insists Janet find tarot cards for next time, prompting Janet to joke about checking if the chickpea seller across the street sells tarot.",
+      "summary_fr": "Une cliente mécontente reproche à Janet que ses cartes et son marc de café ne prédisent rien de concret. Elle réclame des méthodes modernes comme le tarot, la boule de cristal ou les coquillages, accusant Janet de manquer d'outils tandis que cette dernière invoque le manque de foi. La cliente paie 30 dinars et lui demande de se procurer un tarot, amenant Janet à plaisanter qu'elle ira voir chez le vendeur de pois chiches d'en face.",
+      "tags": [
+        "fortune teller",
+        "tarot cards",
+        "crystal ball",
+        "coffee cup reading",
+        "boule de cristal",
+        "coquillage",
+        "voyante Janet",
+        "خالتي جنات",
+        "كارطة وفنجان",
+        "تارو",
+        "الحماص",
+        "tunisian fortune telling"
+      ],
+      "title_en": "Dissatisfied Client Demands Tarot Cards and Crystal Ball from Janet",
+      "title_fr": "Une cliente mécontente réclame un tarot et une boule de cristal à Janet"
+    },
+    {
+      "characters": [
+        "Patient",
+        "Guest"
+      ],
+      "end_sec": 726,
+      "location": "Street / Outside Slimen's Clinic",
+      "start_sec": 660,
+      "summary_en": "Madame Hanen runs into an old female friend on the street who asks how things are going with her ex. Hanen says she is relieved he left her for a woman she mocks as a \"goose\" with collagen-filled lips and cellulite, before hurrying off so she does not keep Dr. Slimen waiting for her appointment. Her friend asks her to call afterward to describe the psychiatrist and invites her to a Saturday night party.",
+      "summary_fr": "Madame Hanen croise une ancienne amie dans la rue qui prend des nouvelles de son ex. Hanen affirme être soulagée qu'il l'ait quittée pour une femme qu'elle qualifie de « dinde » aux lèvres gonflées au collagène et pleine de cellulite, puis s'excuse pour ne pas faire attendre le docteur Slimen à son rendez-vous. Son amie lui demande de lui raconter sa consultation et l'invite à une soirée samedi.",
+      "tags": [
+        "street encounter",
+        "collagen lips",
+        "cellulite",
+        "psychiatrist appointment",
+        "collagène",
+        "consultation psy",
+        "سهرة السبت",
+        "كولاجين",
+        "الوزة",
+        "rendez-vous slimane",
+        "psy"
+      ],
+      "title_en": "Madame Hanen Gossips with a Friend Before Her Appointment with Slimen",
+      "title_fr": "Madame Hanen discute avec une amie avant son rendez-vous chez Slimen"
+    },
+    {
+      "characters": [
+        "Dalenda",
+        "Patient",
+        "Sboui",
+        "Beji"
+      ],
+      "end_sec": 820,
+      "location": "Slimen's Clinic (Reception)",
+      "start_sec": 734,
+      "summary_en": "Madame Hanen arrives at the clinic reception and is shown in to see Dr. Slimen, leading Sboui and Dalenda to gossip about her cheerful demeanor and wonder how she knows Zina. Beji then drops by the clinic, and Sboui reminds him to attend his engagement dinner on Sunday with his wife and Hanana. Realizing Slimen forgot to tell him, Beji says he will stop by Slimen's later to check in before heading out.",
+      "summary_fr": "Madame Hanen arrive au cabinet et est reçue par le docteur Slimen, tandis que Sboui et Dalenda spéculent sur ses liens avec Zina. Beji passe ensuite à l'accueil et Sboui lui rappelle de venir au dîner de fiançailles dimanche avec sa femme et Hanana. Constatant que Slimen a oublié de l'avertir, Beji dit qu'il passera le voir plus tard avant de partir.",
+      "tags": [
+        "Beji visits clinic",
+        "engagement invitation",
+        "Madame Hanen",
+        "Sunday dinner",
+        "invitation fiançailles",
+        "الباجي في الكابينيه",
+        "عشاء الخطبة",
+        "الأحد",
+        "مدام حنان",
+        "beji matrix",
+        "khotba"
+      ],
+      "title_en": "Madame Hanen Arrives and Beji Learns About Sboui's Engagement Dinner",
+      "title_fr": "Arrivée de Madame Hanen et visite de Beji au cabinet"
+    },
+    {
+      "characters": [
+        "Fadhila",
+        "Zina"
+      ],
+      "end_sec": 834,
+      "location": "Slimen's House",
+      "start_sec": 820,
+      "summary_en": "Fadhila and Zina argue over whether Beji was properly invited to Sboui's engagement dinner. Fadhila insists it is shameful to forget Slimen's friend because Beji is their neighbor and practically family, telling Zina and her husband to sort it out, so Zina decides to go directly to Slimen's clinic to ask him.",
+      "summary_fr": "Fadhila et Zina se disputent pour savoir si Beji a bien été invité au dîner de fiançailles de Sboui. Fadhila affirme qu'il serait honteux d'oublier l'ami de Slimen car Beji est un voisin considéré comme de la famille, ce qui pousse Zina à partir au cabinet pour interroger Slimen directement.",
+      "tags": [
+        "Beji invitation",
+        "family neighbor",
+        "Zina and Fadhila argue",
+        "dispute familiale",
+        "الباجي جارنا",
+        "محسوب من العائلة",
+        "فضيلة وزينة",
+        "beji invitation"
+      ],
+      "title_en": "Fadhila Scolds Zina About Inviting Beji to the Engagement",
+      "title_fr": "Fadhila reproche à Zina de ne pas avoir invité Beji aux fiançailles"
+    },
+    {
+      "characters": [
+        "Dalenda",
+        "Zina",
+        "Slimen"
+      ],
+      "end_sec": 900,
+      "location": "Slimen's Clinic (Reception)",
+      "start_sec": 846,
+      "summary_en": "Zina arrives at the clinic reception and immediately becomes jealous when she learns Madame Hanen is already inside with Slimen. Suspicious about when Hanen booked her appointment and whether they coordinated their timing, Zina starts questioning the staff until Slimen steps out and politely asks Zina to talk outside or wait while he finishes with his patient.",
+      "summary_fr": "Zina arrive à l'accueil du cabinet et devient aussitôt jalouse en apprenant que Madame Hanen est avec Slimen. Soupçonnant un rendez-vous arrangé, elle interroge l'équipe jusqu'à ce que Slimen sorte de son bureau pour lui demander poliment d'attendre ou de parler dehors.",
+      "tags": [
+        "Zina jealous",
+        "clinic confrontation",
+        "Madame Hanen appointment",
+        "jalousie Zina",
+        "confrontation cabinet",
+        "غيرة زينة",
+        "مدام حنان",
+        "كابينيه سليمان",
+        "zina jalouse"
+      ],
+      "title_en": "Zina Confronts the Clinic Staff Over Madame Hanen's Appointment",
+      "title_fr": "Zina fait une scène au cabinet à propos du rendez-vous de Madame Hanen"
+    },
+    {
+      "characters": [
+        "Dalenda",
+        "Sboui",
+        "Azza"
+      ],
+      "end_sec": 981,
+      "location": "Slimen's Clinic (Reception)",
+      "start_sec": 908,
+      "summary_en": "After Zina's outburst, Dalenda and Sboui sympathize with poor Dr. Slimen over how intensely jealous his wife gets even of his female patients. Sboui then invites Dalenda to his engagement dinner, and she warmly wishes him happiness while hoping to find a man like him who understands and appreciates her. Sboui contrasts Dalenda's appreciation with Azza's attitude right before Azza walks in and catches them talking.",
+      "summary_fr": "Après l'éclat de Zina, Dalenda et Sboui plaignent le pauvre docteur Slimen face à la jalousie maladive de sa femme envers ses patientes. Sboui invite ensuite Dalenda à son dîner de fiançailles ; touchée, elle lui souhaite le bonheur et espère rencontrer un homme attentif comme lui. Sboui compare son attitude à celle d'Azza juste au moment où cette dernière entre dans le bureau.",
+      "tags": [
+        "Zina jealousy",
+        "female patients",
+        "Sboui invites Dalenda",
+        "Azza walks in",
+        "patientes",
+        "invitation Dalenda",
+        "تغير من الباسيونت",
+        "خطبة السبوعي",
+        "دلندة وعزة",
+        "sboui dalenda",
+        "azza arrives"
+      ],
+      "title_en": "Sboui Invites Dalenda to His Engagement Before Azza Walks In",
+      "title_fr": "Sboui invite Dalenda à ses fiançailles juste avant l'arrivée d'Azza"
+    }
+  ]
+}

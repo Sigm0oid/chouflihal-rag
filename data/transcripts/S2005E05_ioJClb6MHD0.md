@@ -1,0 +1,602 @@
+# S2005E05 — مسلسل شوفلي حل - الحلقة الخامسة
+
+- **YouTube**: https://www.youtube.com/watch?v=ioJClb6MHD0
+- **Season**: 2005 | **Episode**: 5 | **Duration**: 32:19
+- **Transcript Source**: `youtube_captions_verified`
+- **Characters**: Slimen, Zina, Fadhila, Janet, Azza, Sboui, Guest, Fatma, Client, Amani
+
+**Summary (EN)**: Choufli Hal Opening Theme Fish Couscous & Central Heating Debate Zina Pleads with Janet for Central Heating Freezing Sboui & Azza's Satellite Dish Request Fadhila Clashes with Lella Douja Over Baboucha Slimen complains about Zina, the girls, and Babouchka the poodle Zina brings Babouchka to Fadhila's while Sboui starves Sboui bundles up like Superman before lunch
+
+**Résumé (FR)**: Générique de Choufli Hal Couscous au poisson et débat sur le chauffage central Zina supplie Janet pour le chauffage central Sboui frigorifié et la parabole d'Azza Fadhila se dispute avec Lella Douja à cause de Baboucha Slimen se plaint de Zina, des filles et de la caniche Babouchka Zina amène Babouchka chez Fadhila pendant que Sboui meurt de faim Sboui s'emmitoufle comme Superman avant le déjeuner
+
+## Scenes Index
+
+- **[00:07–00:54](https://youtu.be/ioJClb6MHD0?t=7)** — **Choufli Hal Opening Theme** (Opening Credits; )
+  - The iconic opening theme song and title sequence of the Tunisian sitcom Choufli Hal plays, introducing the show's cast and comedic atmosphere.
+- **[01:12–04:42](https://youtu.be/ioJClb6MHD0?t=72)** — **Fish Couscous & Central Heating Debate** (Slimen's Apartment; Slimen, Zina, Fadhila)
+  - On a freezing Sunday morning, Zina teases Slimen for skipping his fishing trip with Beji, while Fadhila returns from the fish market to make fish couscous—prompting Slimen to joke the fish came from the "Mediterranean freezer." Zina and Fadhila bicker over cooking techniques, with Zina suggesting quince (سفرجل) and Fadhila warning her never to serve leben (لبن) with fish couscous. Shivering from the cold, Zina demands central heating (chauffage central), but Slimen refuses to ask their landlady Janet, joking she would tell them to fix a falling ceiling with scotch tape, so Zina decides to confront Janet herself.
+- **[04:57–08:14](https://youtu.be/ioJClb6MHD0?t=297)** — **Zina Pleads with Janet for Central Heating** (Janet's Apartment; Janet, Zina, Azza)
+  - Zina visits her landlady Janet on Sunday, complaining about the biting wind that knocked out their satellite dish (parabole), forcing them to use a regular antenna after Sboui spent all night on the roof. Janet asks Azza to brew Arabic coffee so she can read the grounds (قاع الفنجان) and teases Zina about Slimen's female clients who call him at night. Zina pleads with Janet to install central heating across the three rented apartments, but Janet complains about her slow curio shop, recommends traditional braziers (كانون), and waits for Beji Matrix to repair the TV signal.
+- **[08:35–09:47](https://youtu.be/ioJClb6MHD0?t=515)** — **Freezing Sboui & Azza's Satellite Dish Request** (Building Hallway; Sboui, Azza)
+  - Azza greets a shivering, feverish Sboui after he spent the freezing night on the roof trying to adjust his mother's satellite dish (parabole). When she touches him to check for a fever, Sboui yelps in surprise, then eagerly agrees to climb back up onto the roof to realign Azza and Janet's parabole so she won't miss television. Azza promises to prepare him a hot herbal tea (tisane) and tells him to put on a heavy coat (capote) or jacket (blouson) first.
+- **[09:56–11:34](https://youtu.be/ioJClb6MHD0?t=596)** — **Fadhila Clashes with Lella Douja Over Baboucha** (Slimen's Apartment; Slimen, Fadhila, Guest)
+  - Slimen sits down to enjoy Fadhila's hot fish couscous before Zina gets back, praising her cooking. When the doorbell rings, Zina's mother (Lella Douja) arrives carrying her pampered dog Baboucha, sparking an immediate clash with Fadhila, who refuses to tolerate dogs in a praying household. Douja defends Baboucha as a clean dog washed daily with special shampoo and luxury perfume—unlike stray dogs rummaging in trash bins (les poubelles)—and quotes Brigitte Bardot, prompting Fadhila to snap back "Ça tombe bien!" that she likes neither Brigitte Bardot nor dogs.
+- **[11:38–12:46](https://youtu.be/ioJClb6MHD0?t=698)** — **Slimen complains about Zina, the girls, and Babouchka the poodle** (Slimen's apartment; Slimen, Fadhila, Zina)
+  - Slimen complains to Fadhila about Zina and her dog, while Fadhila reminds him he is a psychotherapist and points out that Amani went out for pizza and Fatma is still sleeping. When Slimen asks where Zina went, Fadhila reveals she went to neighbor Janet the fortune teller, leading Slimen to ask if it is about the central heating. Zina worries the freezing apartment will make her poodle Babouchka sick right after her grooming brushing.
+- **[13:08–15:00](https://youtu.be/ioJClb6MHD0?t=788)** — **Zina brings Babouchka to Fadhila's while Sboui starves** (Fadhila's apartment; Fadhila, Zina, Fatma, Sboui, Azza)
+  - Zina arrives at Fadhila's apartment with her poodle Babouchka, calling the dog her little girl and asking to feed her expensive mnen fish. Starving Sboui protests that the crocodiles in his stomach are chirping and refuses to let a dog eat mnen while he waits for lunch. Fadhila tells him to wait for the table to be set and sends Azza to call everyone to eat.
+- **[15:01–16:20](https://youtu.be/ioJClb6MHD0?t=901)** — **Sboui bundles up like Superman before lunch** (Fadhila's apartment and stairwell; Fadhila, Sboui, Azza)
+  - Bundled up heavily against the biting cold to head up to the roof, Sboui tells Fadhila he will drink his tisane after lunch. In the stairwell, Azza bursts out laughing at his outfit, nicknames him "Superman," and teases him about flying before telling him the family is waiting for him to eat couscous with mnen and fried peppers. Sboui promises to follow right behind.
+- **[16:34–17:40](https://youtu.be/ioJClb6MHD0?t=994)** — **Slimen prefers waiting for Beji Matrix as Sboui heads to the roof** (Slimen's apartment and stairwell; Slimen, Zina, Sboui, Fadhila)
+  - With the TV signal out, Slimen refuses Zina's idea to call Momo, a university student from the second floor, insisting they wait until tomorrow for handyman Beji Matrix because he cannot stand students. Determined to restore the picture immediately, Sboui climbs toward the roof and instructs them to watch the TV and shout from their apartment window as soon as the signal comes back.
+- **[17:43–18:27](https://youtu.be/ioJClb6MHD0?t=1063)** — **Janet warns a shopkeeper off his neighbor's kafteji** (Janet's apartment; Janet, Client)
+  - At her apartment, fortune teller Janet advises a struggling shopkeeper that his business slump is caused by food from his next-door neighbor, either the grocer or the sandwich seller. When he confesses to eating a kafteji casse-croûte with tastira there every day, Janet warns him not to eat even a single olive from that shop anymore for fear of a hex.
+- **[18:30–19:35](https://youtu.be/ioJClb6MHD0?t=1110)** — **Sboui freezes on the roof adjusting the satellite dish** (Apartment rooftop and window; Fadhila, Sboui)
+  - Realizing they forgot Sboui up on the roof, Fadhila shouts from the window to tell him there is still no picture on the TV. Freezing in the harsh wind, Sboui complains that the wind nearly blew him and the loose wire-held satellite dish off the roof, begging her to double-check while Fadhila flatters him into persisting.
+- **[19:44–22:02](https://youtu.be/ioJClb6MHD0?t=1184)** — **Zina clashes with Janet over central heating installments** (Janet's apartment and rooftop window; Zina, Janet, Fadhila, Sboui)
+  - Zina visits Janet, who tries to blame Zina's household troubles on her mother-in-law Fadhila before Zina brings up splitting the cost of central heating (chauffage). Janet flatly refuses even a 36-month installment plan, sparking a sharp argument where Zina mocks Janet's fortune-telling gossip and Janet sarcastically offers free monthly readings until the heating is paid off. Meanwhile, a brief cut shows Fadhila shouting from the window to guide Sboui on the roof as the TV image flickers on and off.
+- **[22:06–22:44](https://youtu.be/ioJClb6MHD0?t=1326)** — **Sboui falls off the roof while fixing the TV dish** (Apartment building courtyard and stairwell; Fatma, Fadhila, Slimen, Zina, Sboui)
+  - Panic and screams break out when Sboui falls off the roof while trying to fix the family's TV satellite dish. Fadhila rushes to her son reciting prayers of protection while Slimen checks Sboui's aching head. Seeing that his brother is alive and well, Slimen breaks up the gathered crowd like a circus and sends Fatma and Amani back inside to study.
+- **[22:47–23:32](https://youtu.be/ioJClb6MHD0?t=1367)** — **Janet and Azza Leave Sboui to Rest** (Slimen's house (living room); Janet, Azza, Slimen, Fadhila, Zina)
+  - Janet and Azza prepare to leave Slimen's house so that Sboui can rest after his accident, while Slimen politely invites them to stay if they wish. Azza apologizes to Sboui for causing the mishap, and Zina tells someone to hurry and wash their mouth and hands with soap and water.
+- **[23:38–24:20](https://youtu.be/ioJClb6MHD0?t=1418)** — **Fadhila Fusses Over Sboui's Satellite Dish Fall While Slimen Mocks Him** (Slimen's house (living room); Fadhila, Slimen, Sboui)
+  - Fadhila fusses over Sboui, worrying that he is still stiff and groaning in pain after the antenna cable wrapped around his legs and sent him crashing onto the satellite dish while wearing a helmet. Slimen scoffs that Sboui is putting on a theatrical act and jokes that Sboui's head only hurts because it took them a full hour to pry the helmet off.
+- **[24:25–25:12](https://youtu.be/ioJClb6MHD0?t=1465)** — **Janet Introduces Her Dog Babouchka and Asks Where to Leave Her** (Slimen's house (living room); Janet, Fadhila, Azza, Slimen, Sboui)
+  - Janet excitedly tells Zineb and Fadhila that she met a serious new suitor named Hocine who gifted her a dog named Babouchka. Since Hocine is coming by to take her out, Janet asks where to leave Babouchka; Azza reminds her Slimen hates dogs and Slimen flatly refuses, while Sboui offers to hide Babouchka in his studio if Janet keeps her out of sight.
+- **[25:28–26:43](https://youtu.be/ioJClb6MHD0?t=1528)** — **Amani and Fadhila Scheme to Trick Beji Matrix into Fixing the Satellite Dish for Free** (Slimen's house; Amani, Fadhila)
+  - Amani asks Fadhila to call local handyman Beji Matrix to fix their broken satellite dish, but Fadhila refuses because Beji always demands full payment regardless of neighborly ties and she prefers living without TV rather than risking Sboui falling off the roof again. Amani tries to scheme by suggesting they tell Beji the dish belongs to Slimen so he fixes it for free thinking it's his friend's, which Fadhila dismisses as trickery and tells Amani to finish ironing and ask Sboui instead.
+- **[26:50–29:35](https://youtu.be/ioJClb6MHD0?t=1610)** — **Janet Brings Her Elderly Suitor Houssi for Tea with Slimen and Fadhila** (Slimen's house (living room); Janet, Guest, Slimen, Zina, Fadhila, Azza)
+  - Janet brings her elderly, hard-of-hearing suitor Houssi (Hocine) to meet Slimen, Zina, and Fadhila, leading to comedic misunderstandings when Houssi mishears Slimen's profession of psychothérapeute as psychopathe and calls Fadhila an old woman. Fadhila serves sugar-free green mint tea while Slimen quietly cracks jokes about blue tea for clots and warns Janet not to drag Houssi too hard on their way out lest he fall apart; as he leaves to take his daily pill, Azza jokes she hopes God keeps him alive until the wedding.
+- **[29:38–30:49](https://youtu.be/ioJClb6MHD0?t=1778)** — **Sboui Refuses to Climb Back on the Roof as Azza Urges Him to Fix the Satellite Dish** (Outside / courtyard of Slimen's house; Sboui, Azza)
+  - Sboui complains to Azza for dragging him out into the cold and insists he is more important than her television and satellite dish, flatly refusing to climb back onto the roof. Even while rambling about Janet's dog Babouchka, Sboui tries to avoid going up, but Azza points out that the wind has finally died down and pushes him to climb up and fix the satellite dish right away.
+- **[31:00–31:47](https://youtu.be/ioJClb6MHD0?t=1860)** — **Closing Credits and Theme Song 'Choufli Hal'** (Closing credits; Unknown)
+  - The episode concludes with the end credits rolling over the iconic Choufli Hal theme song repeating the refrain 'Chouf li hal'.
+
+## Full Verified Transcript (Tunisian Dialect + French)
+
+- `[00:07]` شوف شوفلي حل [موسيقى]
+- `[00:09]` شوفلي حل
+- `[00:11]` شوف شوفلي حل شوفلي حل
+- `[00:15]` شوف شوف [موسيقى] لي حل شوفلي حل شوف شوف
+- `[00:21]` لي
+- `[00:40]` شوف شوفلي حل [موسيقى]
+- `[00:43]` شوفلي حل
+- `[00:44]` شو
+- `[00:46]` فلي حل شوفلي حل
+- `[00:48]` شو
+- `[00:50]` فلي [موسيقى] حل
+- `[00:51]` شوفلي حل
+- `[00:52]` شوف
+- `[00:54]` شوفلي حل
+- `[01:12]` **Zina**: غريبة نهار حد قاعد في الدار، مش قلتلي
+- `[01:15]` **Zina**: ماشي تصطاد إنت والباجي؟
+- `[01:19]` **Slimen**: أولاً يا madame اللبيض نقولوا صباح الخير.
+- `[01:24]` **Slimen**: ثانياً اليوم الصباح الطقس حوموم والدنيا
+- `[01:27]` **Slimen**: باردة ياسر، البحر ما فيش حوت يا...
+- `[01:32]` **Slimen**: أوي!
+- `[01:32]` **Zina**: ياخي الحوت زادة يبرد في الشتاء؟
+- `[01:36]` **Slimen**: بجاه ربي يا ميمتي، بجاه ربي أش مخرجك في
+- `[01:39]` **Slimen**: طقس كيما اليوم؟
+- `[01:42]` **Fadhila**: يا وليدي كان ما نخرجش أنا شكون باش يخرج،
+- `[01:44]` **Fadhila**: يعني زينب؟
+- `[01:47]` **Zina**: أش تقصد يا أمي فضيلة، أنا حتى شيء؟ قلت
+- `[01:52]` **Zina**: اليوم نعملوا كسكسي بولد البحر.
+- `[01:54]` **Fadhila**: إيه،
+- `[01:54]` **Fadhila**: تعديت لسوق الحوت اللهم صلي على النبي يا
+- `[01:57]` **Fadhila**: وليدي، اللهم صلي على النبي تقول البحر
+- `[02:00]` **Fadhila**: رحلة!
+- `[02:02]` **Zina**: واه! ياخي مش قلتلي ما فماش حوت في
+- `[02:05]` **Slimen**: البرد؟ لا، الحوت اللي تقصد فيه أمي اصطادوه
+- `[02:09]` **Slimen**: من الـ congélateur الأبيض المتوسط!
+- `[02:12]` **Slimen**: بجاه ربي قوللي شكون هو الصياد البارع
+- `[02:15]` **Slimen**: هذايا باش يخرج في هالسقنتري والموجة تقلب
+- `[02:19]` **Slimen**: على كعبتين تريلية يتقذو!
+- `[02:21]` **Zina**: باردة برشا لبرا.
+- `[02:24]` **Fadhila**: بالنسبة ليا أنا الطقس عادي، أما إنت برد ما
+- `[02:27]` **Fadhila**: توقوش.
+- `[02:30]` **Fadhila**: اسمعني، كان تحب تتعلم تطيب الكسكسي
+- `[02:33]` **Fadhila**: بالحوت تبعني للكوجينة، أما هاو قدام بيتك
+- `[02:37]` **Fadhila**: ما تمس حتى شيء!
+- `[02:42]` **Zina**: ريت ريت ميمك ترمي في المعنى على تطييبي!
+- `[02:46]` **Zina**: بربي كيفاش تحبني ما ننساش إذا كان نهار
+- `[02:49]` **Zina**: طوله وهي مكبشة في الكوجينة!
+- `[02:51]` **Slimen**: تي يزي يزي، أش بيك منقورة؟ تفدلك معاك!
+- `[02:54]` **Zina**: لا لا ما هياش قاعدة تفدلك، أنا نعلمك
+- `[02:57]` **Zina**: ونعلمها!
+- `[02:59]` **Zina**: عندي صفة كسكسي بالحوت والسفرجل، بالله
+- `[03:03]` **Zina**: يسكت الصغير!
+- `[03:03]` **Slimen**: سفرجل؟!
+- `[03:06]` **Slimen**: يغصص هذا، c'est normal يسكت الصغير!
+- `[03:10]` **Zina**: عجبك الكسكسي بالمسلال متاعكم؟
+- `[03:12]` **Fadhila**: نعم؟ شنوة بالمسلال يا بنتي؟ يقولوا
+- `[03:16]` **Fadhila**: بالمسلان! آه...
+- `[03:18]` **Zina**: المفيد كسكسي ميدوم يبقبق في الخشم!
+- `[03:21]` **Zina**: يبقبق في الخشم يبقبق في الخشم! عجبتكم عين
+- `[03:24]` **Zina**: السبنيورية متاعكم قد ما هكا، تخش عليها عين
+- `[03:26]` **Zina**: حوتة طالعة في سياق كركدن!
+- `[03:29]` **Zina**: هكا عجبكم الملفوث بالراس متاعكم!
+- `[03:34]` **Zina**: بسم الله!
+- `[03:35]` **Slimen**: شنوة بسم الله؟ شبيك زادة لاباس؟ شنوة...
+- `[03:39]` **Zina**: بيّا باش نموت بالبرد!
+- `[03:41]` **Slimen**: آه!
+- `[03:42]` **Zina**: مانيش فاهمة علاش ما نركبوش chauffage central!
+- `[03:45]` **Slimen**: chauffage central؟ ماال chauffage central!
+- `[03:48]` **Slimen**: ما كفاكمش chauffage électrique في كل بيت؟
+- `[03:51]` **Slimen**: غيركم يدفى على كانون وما هوش عامل هالزنانة
+- `[03:54]` **Zina**: هذي! إيه، مش كيف، ياكل برشا ضو وزيد ما يسخنش!
+- `[03:59]` **Zina**: أما الـ chauffage central...
+- `[04:00]` **Slimen**: يا خويا أنا ما ننجمش!
+- `[04:02]` **Zina**: ياخي إنت اللي باش تركبه؟ ما برا امشي كلم
+- `[04:05]` **Zina**: الملاكة!
+- `[04:06]` **Slimen**: ملاكة؟ هاكم ما تعرفلهاش الملاكة هذي إنت!
+- `[04:10]` **Slimen**: كان تمشيلها تقولولها السقف باش يطيح
+- `[04:12]` **Slimen**: على راسي، تقولك حاول كيفاش تصلحه
+- `[04:15]` **Slimen**: بالـ scotch! تحب تكلمها إنت؟ أنا ما نمشيلهاش!
+- `[04:18]` **Zina**: إيه نمشي نكلمها، مالا ما نكلمهاش! أش...
+- `[04:21]` **Zina**: بيّ خايفة ولا حاشمة منها؟
+- `[04:24]` **Slimen**: أش...
+- `[04:24]` **Zina**: باش ترد روحها...
+- `[04:26]` **Fadhila**: ها؟
+- `[04:26]` **Fadhila**: وين ماشية؟
+- `[04:28]` **Fadhila**: الكسكسي راهو بالحوت يا بنتي!
+- `[04:29]` **Zina**: في بالي بيه كسكسي بالحوت، علاش؟
+- `[04:33]` **Fadhila**: آه لا، مشى في بالي ماشية تجيب اللبن، حبيت
+- `[04:36]` **Fadhila**: نقولك مرة أخرى اللي الكسكسي بالحوت ما يجيش معاه
+- `[04:39]` **Fadhila**: اللبن!
+- `[04:42]` **Slimen**: يظهرلي الدار بدات تسخن!
+- `[04:57]` **Janet**: تي سيس خالص ليس خبار...
+- `[05:00]` **Janet**: ما يطلعش زادة الكراء وما هوش واصل...
+- `[05:08]` **Azza**: اطلع واصل!
+- `[05:09]` **Janet**: على الشور.
+- `[05:12]` **Azza**: عيوني.
+- `[05:20]` **Azza**: شعامل فيك البرد؟
+- `[05:22]` **Zina**: برد واسكت، وشفت الريح!
+- `[05:24]` **Zina**: آه خلّي عاد من الريح، حتى من الـ parabole هربت،
+- `[05:28]` **Zina**: نتفرجوا بالـ antenne!
+- `[05:30]` **Zina**: كان شفت قصعة حماتي البارح دارت راسات،
+- `[05:33]` **Zina**: السبوعي ليلة كاملة وهو ساهر فوق السطح!
+- `[05:37]` **Azza**: قل...
+- `[05:38]` **Azza**: إيه عسلامة تفضّل.
+- `[05:43]` **Azza**: ننا شوف شكون جاي!
+- `[05:46]` **Janet**: يا مرحبا يا مرحبا!
+- `[05:52]` **Janet**: عسلامة تفضّل يا للا تفضّل!
+- `[05:55]` **Zina**: عندي مديدة ملي نحب نتعدالك، قلت اليوم حد
+- `[05:58]` **Janet**: راك متفاضية. جاب ربي فمة نهير حد نتنفسوا
+- `[06:02]` **Janet**: فيه، وأنا هكاك ويجيوني الـ clients!
+- `[06:06]` **Janet**: صحة عليكم إنتوما، سي سليمان client-اتو ما
+- `[06:09]` **Zina**: يقلقوش بالكل، حتى في سائر الأيام... لا يا للا جنات، حتى
+- `[06:14]` **Zina**: سليمان الـ clients يقلقوه،
+- `[06:17]` **Zina**: يطلبوه حتى في الليل، خاصة وحدة منهم ما...
+- `[06:21]` **Janet**: ما تقوليش إنت زادة تحب تولي من client-اتي تاع
+- `[06:24]` **Zina**: نهار الأحد؟ لا لا ما جيتكش على هذاك، جيتك على
+- `[06:28]` **Zina**: حاجة أخرى.
+- `[06:29]` **Janet**: لا على خاطر جبدتلي على المرأة قلت يمكن شيء...
+- `[06:34]` **Zina**: ما يمكنش!
+- `[06:37]` **Janet**: الشيء متاعك... الحق الحق
+- `[06:40]` **Zina**: ما نقولش بيه.
+- `[06:41]` **Janet**: تعملوا هكا من الأول، وبعد كي تجربوا تحصلوا!
+- `[06:46]` **Janet**: عزة، برا اعمللنا زويز قهاوي عربي، ولا تحب
+- `[06:50]` **Janet**: تشرب حاجة أخرى؟
+- `[06:51]` **Zina**: لا ما يسالش، قهوة عربي.
+- `[06:56]` **Janet**: خاطر قلت بالكشي قاع الفنجان يصلحلنا من بعد ما...
+- `[07:03]` **Zina**: للا جنات أموري عال العال، حاجة وحدة ناقصتني:
+- `[07:08]` **Zina**: الدفا!
+- `[07:09]` **Janet**: علاش، شبيك؟
+- `[07:11]` **Zina**: الدار يا للا جنات glace! سخّنا زمرنا شي، ماك تعرف
+- `[07:15]` **Zina**: البنية قديمة وتشد الندا.
+- `[07:19]` **Zina**: للا جنات تركبلنا chauffage central!
+- `[07:21]` **Janet**: chauffage central؟!
+- `[07:23]` **Janet**: بنيتي أش...
+- `[07:25]` **Janet**: خير من الكانون؟ اعمل حياة في كل بيت
+- `[07:28]` **Janet**: وتفكرني بخير.
+- `[07:29]` **Janet**: ريت ما هو ترزينا في التلفزة باش تراسيلنا
+- `[07:33]` **Janet**: هكا لغدوة حتى يجي يعمله الباجي ماتريكس.
+- `[07:38]` **Janet**: إنت كي تخرج سكر الباب وراك على الضو.
+- `[07:49]` **Zina**: إيه يا للا جنات باش تركبلنا chauffage؟
+- `[07:53]` **Janet**: وراهو يعطيها إن شاء الله... قهوة جابتها تشوشت!
+- `[07:58]` **Zina**: يا للا جنات رانا كارين من عندك ثلاثة
+- `[08:01]` **Zina**: appartements تبارك الله، راهو مش خسارة فينا
+- `[08:04]` **Zina**: الـ chauffage! إنت عندك حانوت متاع تحف علاش ما
+- `[08:08]` **Zina**: تعاونش راسك وتدخله هالـ chauffage المحنون؟
+- `[08:11]` **Janet**: بربي خليني يا جنات، الحانوت متاعي ما هوش ماشي
+- `[08:14]` **Janet**: بالكل، عليه أحكي!
+- `[08:35]` **Sboui**: صباح الخير السبوعي! صباح الخير عزة [لهاث].
+- `[08:40]` **Sboui**: ياخي عمرك ما تحل الشباك؟
+- `[08:44]` **Sboui**: الدنيا باردة والعاصفة...
+- `[08:46]` **Azza**: عندك سخانة؟
+- `[08:48]` **Azza**: آرا نشوف!
+- `[08:49]` **Sboui**: يا... [صراخ]
+- `[08:50]` **Sboui**: يدي يا ميمتي! ياك شارجيت الـ batterie! ياخي أش
+- `[08:55]` **Sboui**: كنت تعمل؟ [ضحك] كنت نصلّح، ما شفتهاش البارح؟
+- `[08:59]` **Sboui**: طلعت نرقّل في الـ parabole متاع أمي، ياخي
+- `[09:01]` **Sboui**: بطّفة...
+- `[09:06]` **Azza**: [ضحك] السبوعي،
+- `[09:08]` **Azza**: أنا جيتك على خاطر أنا زادة عندي مشكل،
+- `[09:12]` **Azza**: ونعرفك ما تحلو كان إنت يا سي...
+- `[09:18]` **Sboui**: المشكل؟
+- `[09:20]` **Azza**: تطلع للسطح ترقللنا الـ parabole!
+- `[09:23]` **Sboui**: عودة باش تراصيلي في السطح مرة أخرى؟!
+- `[09:27]` **Azza**: أمان يا السبوعي ترضاني نقعد من غير تلفزة؟
+- `[09:33]` **Sboui**: ياخي على خاطرك حتى القمرة! [ضحك]
+- `[09:40]` **Azza**: آه، إنت يلزمك tisane سخونة! تعرفش كيفاش؟ شـ...
+- `[09:44]` **Azza**: برا امشي البس capote ولا blouson مادام أنا
+- `[09:47]` **Azza**: طيبت الـ tisane وجيت. آه [ضحك]
+- `[09:56]` **Fadhila**: يعطيني الصحة!
+- `[09:58]` **Slimen**: زايد، كسكسي وحدة!
+- `[10:00]` **Slimen**: عاد تقولي لي أنا يا أمي؟
+- `[10:03]` **Fadhila**: صحة عليك صحة، والله عملت بالراي قعدت
+- `[10:05]` **Fadhila**: تفطر.
+- `[10:06]` **Fadhila**: وليدي سامحني، جعت الله غالب، تحب نهزلك توا؟
+- `[10:10]` **Slimen**: لا يا أمي، إش علينا مشاكل، نفطر قبل ما تجي
+- `[10:13]` **Fadhila**: زينب. عليك كسكسي مازال سخون وبالحوت تو يدفيك!
+- `[10:19]` **Fadhila**: كان على زينب، باها يستنى فيها والكسكسي
+- `[10:22]` **Fadhila**: تبارك الله بزايد تجمر وتاكل.
+- `[10:24]` **Slimen**: زعما؟
+- `[10:27]` **Slimen**: هاو جات، هاو جات!
+- `[10:29]` **Fadhila**: عاد سامحني علاش ما تهزش مفتاحها معاها؟
+- `[10:32]` **Slimen**: يا أمي شكون قاللك قوم؟
+- `[10:35]` **Fadhila**: أنا...
+- `[10:36]` **Slimen**: لا ما تقومش إنت، تو نقوم أنا. [موسيقى][جرس]
+- `[10:44]` **Guest**: عسلامة!
+- `[10:47]` **Fadhila**: أش جابك للدار؟!
+- `[10:49]` **Guest**: خدمت يا بن عروس؟
+- `[10:50]` **Fadhila**: فضيلة تستقبلني في دار بنتي؟! مانيش عليك،
+- `[10:55]` **Fadhila**: على المكلبة اللي في شونك!
+- `[10:56]` **Guest**: اسكت بشوية، هذيك بابوشة تفهم كل شيء!
+- `[11:01]` **Fadhila**: أنا لا نفهم شكشوكة ولا بابوشة، أنا مرا
+- `[11:04]` **Guest**: نصلي، ما نحملش الكلاب! أويلي يا فضيلة تحسبها
+- `[11:07]` **Guest**: سايبة بوشكة هكا سايبة في الشارع تفرّث في
+- `[11:10]` **Guest**: les poubelles؟ هذيك كل يوم تغسل بـ shampoing
+- `[11:13]` **Guest**: spécial وتفوح بـ parfum signé لا شو!
+- `[11:19]` **Fadhila**: نسيت...
+- `[11:22]` **Slimen**: يا للا دوجا يا للا دوجا، من فضلك عايشك أمي، يرجيك...
+- `[11:25]` **Slimen**: للكلاب!
+- `[11:26]` **Guest**: تعرف يا سليمان أش قالت Brigitte Bardot؟ قالت:
+- `[11:29]` **Guest**: اللي ما يحبش الحيوانات ما يحبش العباد!
+- `[11:34]` **Fadhila**: Ça tombe bien! أنا لا نحب Brigitte Bardot لا نحب...
+- `[11:38]` **Slimen**: أفلامها! لا نحب كلامها لا كلابها، سليمان.
+- `[11:42]` **Fadhila**: تي إنت طبيب راك، ما يخرجش عليك الكلام هذا.
+- `[11:45]` **Slimen**: هاو قلتها بفمّك أنا ياللا، طبيب نفساني مانيش...
+- `[11:49]` **Slimen**: vétérinaire!
+- `[11:51]` **Slimen**: ما تقولوليش فينهم البنات؟
+- `[11:53]` **Fadhila**: أماني مشات مع صاحباتها تاكل pizza وفاطمة...
+- `[11:57]` **Fadhila**: ما زالت راقدة.
+- `[11:58]` **Slimen**: بجاه ربي قولولي شكون خلّاها تخرج في...
+- `[12:02]` **Slimen**: نهار كيما اليوم، هالبرد هذا، باش تاكل...
+- `[12:04]` **Slimen**: الـ pizza المحنونة اللي باش تكلّفلي بقفّة...
+- `[12:06]` **Slimen**: دوا!
+- `[12:07]` **Fadhila**: شكون اللي خلّاها تخرج وتمشي مع اللي تحبّ
+- `[12:10]` **Fadhila**: وتقعد مع اللي تحبّ وتكلّم اللي تحبّ غير...
+- `[12:12]` **Fadhila**: مرتك!
+- `[12:13]` **Slimen**: ياخي فينهي زينب هي؟
+- `[12:16]` **Fadhila**: ما نعرفش، كي الطفلة كي أمّها، يخرجوا ما يقولوش.
+- `[12:19]` **Fadhila**: هاي وصّات قضية للجارة، تو تجي.
+- `[12:21]` **Slimen**: آنا جارة؟
+- `[12:23]` **Fadhila**: جنات العرافة!
+- `[12:26]` **Slimen**: عرافة؟!
+- `[12:27]` **Zina**: سليمان، إيش عملت لبنتي؟
+- `[12:29]` **Slimen**: لا لا ما تخافش، تهنّى، الدوا تمام، صاغ سليم.
+- `[12:32]` **Slimen**: مشيت باش تكلّمها على الـ chauffage central ولّا...
+- `[12:34]` **Slimen**: شنو؟
+- `[12:35]` **Zina**: والله بالحق الدار باردة!
+- `[12:38]` **Zina**: وعلّي وعلّي، ربي يستر بابوشكا، إن شاء الله ما...
+- `[12:41]` **Zina**: تمرضليش، ما زالت كي قامت من brushing مسكينة.
+- `[12:44]` **Zina**: مغبونة تسخّف!
+- `[12:46]` **Zina**: تسمع تسمع بابوشكا؟
+- `[13:08]` **Fadhila**: يا مرحبا يا مرحبا.
+- `[13:09]` **Zina**: على السلامة.
+- `[13:10]` **Fadhila**: يسلّمك.
+- `[13:11]` **Fatma**: يا مامي وقتاش جيت؟
+- `[13:17]` **Fatma**: واه ما أحلاه الـ caniche!
+- `[13:19]` **Zina**: Caniche تقتل، مش هكا؟
+- `[13:22]` **Fadhila**: هذيكا هدية؟
+- `[13:26]` **Zina**: اسمعني إنت، ما قلتلكش ما تخرجش في هالبرد وفي...
+- `[13:29]` **Zina**: الحالة هذي حتى كان جيت لابسة سروال...
+- `[13:31]` **Zina**: و cache-col!
+- `[13:34]` **Fadhila**: شكون خلّاه كل يوم يفطر وحده يستنّى في...
+- `[13:39]` **Sboui**: أمّي، أني جعت!
+- `[13:41]` **Sboui**: أمّي، نقوللك الحقيقة،
+- `[13:44]` **Sboui**: يعيشك راهو التماسيح متاع كرشي تزقزق، حطّلي نفطر...
+- `[13:47]` **Sboui**: في الكوجينة يعيشك.
+- `[13:48]` **Fadhila**: علاه تفطر في الكوجينة؟ إنت استنّيت استنّيت،
+- `[13:51]` **Fadhila**: هاني كمّلت، تو نحطّ الطاولة وتفطروا الكل مع...
+- `[13:55]` **Fadhila**: بعضكم، حتى دوجة هاي محسوب جات في الوقت.
+- `[13:59]` **Sboui**: أمّي قلتلك يعيشك حطّلي توّا توّا، كان تزيد...
+- `[14:02]` **Sboui**: تبطى سيادتها تو نطيح بالجوع!
+- `[14:07]` **Zina**: سلّم لي يعيشك،
+- `[14:09]` **Zina**: خلّي طريف حوت لبابوشكا!
+- `[14:12]` **Zina**: وجيبولي لبابوشكا أمانك، من فطور الصباح...
+- `[14:15]` **Zina**: وهي على ريقها مسكينة! شنوّ؟ شنوّ نعطيها؟
+- `[14:19]` **Fadhila**: المنّان! بابوشكا تاكلو تموت عليه.
+- `[14:23]` **Sboui**: الله يبارك! شنوّ سومو هو المنّان؟ بابوشكا ما...
+- `[14:27]` **Sboui**: تاكلش منّو هالنهار الأزرق!
+- `[14:31]` **Fatma**: مامي، مش باش تاكل الحوت؟ — Bien sûr!
+- `[14:35]` **Zina**: هذيّ، اللي قال تاكل حتى الـ saumon...
+- `[14:37]` **Zina**: والـ crevettes!
+- `[14:38]` **Zina**: Mamy bonjour! آه عيشها عيشها بنوتي عيشها!
+- `[14:44]` **Azza**: ياه ما أحلاه كلبك!
+- `[14:47]` **Zina**: لا ذيك بنوتة واسمها بابوشكا.
+- `[14:50]` **Azza**: بابوشكا؟
+- `[14:51]` **Zina**: ويني bijou بابوشكا؟
+- `[14:54]` **Fadhila**: ما تبوسش الكلاب!
+- `[14:57]` **Fadhila**: إيجا هزّي هالبنية يا عزة وعيّط لعمّك باش...
+- `[15:00]` **Fadhila**: يفطر، ياللا!
+- `[15:01]` **Fadhila**: أوه يا ربي سيدي على هالخلوط!
+- `[15:07]` **Sboui**: احكيليش!
+- `[15:09]` **Fadhila**: تحكيلي؟
+- `[15:15]` **Sboui**: يا...
+- `[15:16]` **Fadhila**: إيش بيك إنت؟ مش...
+- `[15:20]` **Fadhila**: إيش بيك لابس هكا؟
+- `[15:22]` **Sboui**: عندك الحق، ما تعرفش البرد اللي شلّف؟
+- `[15:26]` **Fadhila**: والـ tisane كيفاش تشربها؟ خلّيها بعد عالـ...
+- `[15:32]` **Sboui**: هذيكا بعد الفطور.
+- `[15:38]` **Sboui**: فهمت؟
+- `[15:39]` **Sboui**: على السلامة، على السلامة عزة.
+- `[15:44]` **Azza**: أوب!
+- `[15:45]` **Azza**: يا عيش Superman!
+- `[15:47]` **Azza**: وين ماشي؟
+- `[15:51]` **Sboui**: ما هي نسات اللي Superman يطير زيادة! [ضحك]
+- `[15:56]` **Sboui**: عزة، هاذي بعثتلكم يا عيشهم...
+- `[15:59]` **Sboui**: فضيلة؟
+- `[16:01]` **Azza**: هاو تو ش نقولّلهم أنا اللي يستنّاو فيك...
+- `[16:04]` **Azza**: للفطور؟
+- `[16:05]` **Sboui**: قولّلهم خالط!
+- `[16:07]` **Azza**: OK.
+- `[16:08]` **Azza**: تفضّل مالا.
+- `[16:09]` **Sboui**: آه!
+- `[16:09]` **Sboui**: استنّى، شنوّ هو الفطور؟
+- `[16:13]` **Azza**: الفطور...
+- `[16:15]` **Azza**: كسكسي بالمنّاني!
+- `[16:18]` **Azza**: وفلفل مقلي [ضحك]
+- `[16:20]` **Sboui**: وريحة فلفل أكحل!
+- `[16:34]` **Slimen**: إنت مزروبة في التلفزة؟
+- `[16:39]` **Zina**: أوه!
+- `[16:40]` **Slimen**: ما دام الكسكسي، أرجل منّي برّا...
+- `[16:44]` **Slimen**: نستنّى غدوة كي يجي عمّ الباجي ماتريكس!
+- `[16:49]` **Zina**: آه!
+- `[16:51]` **Zina**: لقيت الحلّ، تعرف كيفاش؟
+- `[16:55]` **Zina**: امشي افطر تو نعيّط لمومو. — شكون؟ شكون مومو هذا؟
+- `[17:01]` **Zina**: مومو المنجي، l'étudiant متاع الـ deuxième، شي آخر!
+- `[17:07]` **Slimen**: كرهتهم les étudiants، كرهتهم!
+- `[17:10]` **Zina**: ليه عاد، هذا تبارك الله عليه ذكي وقرّاي، ما...
+- `[17:14]` **Zina**: يحيرش في تصليح الـ parabole، وزيد قوي وبدنو...
+- `[17:19]` **Zina**: صحيح، ما ظهرلي كان باش يخاف من شوية ريح...
+- `[17:22]` **Slimen**: فوق السطح. باهي باهي، وين ماشية؟ باهي باهي.
+- `[17:30]` **Sboui**: صعيب! [لهاث]
+- `[17:33]` **Sboui**: أني طالع، إنت تقعد تستنّاني، كي تجي التصويرة...
+- `[17:36]` **Sboui**: تكلّمني م اللوطة، d'accordo؟
+- `[17:40]` **Fadhila**: نكلّمك م الشباك متاع دارنا.
+- `[17:43]` **Janet**: الكساد اللي ضارب حانوتك من جارك اللي لاصقك!
+- `[17:48]` **Client**: الـ casse-croûte-جي ولّا العطّار؟ الشي جايك من حاجة...
+- `[17:52]` **Client**: فيها ماكلة. الـ casse-croûte-جي حتى هو نهار كامل...
+- `[17:57]` **Client**: يملّي ويفرّغ، العباد اعطيهم الماكلة وسيّبهم!
+- `[18:01]` **Janet**: اللطف!
+- `[18:02]` **Janet**: ما كليتش مرّة من عندو؟
+- `[18:06]` **Client**: كل يوم نعمل هكا وحيد casse-croûte كفتاجي عندو،
+- `[18:09]` **Client**: تسطيرة ما فمّاش!
+- `[18:12]` **Janet**: يا عاد بالسيف أمورك معطّلة، ها ساهل باش...
+- `[18:15]` **Janet**: يلوحولك فيه!
+- `[18:17]` **Janet**: اسمع، من هكا ما عادش تاكل في حانوتك، ما...
+- `[18:21]` **Janet**: تبداش كعبة زيتون، لا!
+- `[18:25]` **Client**: يا لطيف!
+- `[18:27]` **Client**: والتسطيرة؟!
+- `[18:30]` **Fadhila**: آه نسيت الراجل فوق السطح!
+- `[18:34]` **Fadhila**: وعلى سعدي راهو جمد بالبرد!
+- `[18:39]` **Fadhila**: أوه، ما فمّا شي!
+- `[18:44]` **Fadhila**: آه السبوعي!
+- `[18:47]` **Fadhila**: يا السبوعي!
+- `[18:49]` **Fadhila**: ما فمّا شي راهو!
+- `[18:54]` **Sboui**: بيه!
+- `[18:56]` **Sboui**: صمّتها!
+- `[19:03]` **Sboui**: إحنا...
+- `[19:07]` **Sboui**: إيش بيك ما كلّمتنيش من قبيلة؟ — سامحني السبوعي،
+- `[19:10]` **Fadhila**: بالريح ما سمعتكش!
+- `[19:12]` **Sboui**: ريح هو ريح وسكت؟ هو شطر طيّرني أنا والقصعة...
+- `[19:17]` **Sboui**: متاعكم مرخوفة هكاكا بالسلك! برّا شوف...
+- `[19:20]` **Sboui**: التصويرة رجعت، برّا!
+- `[19:22]` **Fadhila**: تي توّا برك كنت نشوف ما لقيت حتى شي.
+- `[19:26]` **Sboui**: برّا تثبّت!
+- `[19:27]` **Fadhila**: لا لا ما تساعدنيش، تعبت!
+- `[19:30]` **Sboui**: صبّروني عيشك!
+- `[19:32]` **Fadhila**: يا خويا استنى، اطلع اطلع [صراخ] ياسر!
+- `[19:35]` **Fadhila**: برّبي يا السبوعي، شكون عندنا غيرك؟
+- `[19:44]` **Zina**: خالة، رجعت لي توّا واللّغة...
+- `[19:47]` **Janet**: علاه؟
+- `[19:50]` **Janet**: ردّي بالك على روحك، هاني ماشية نشوف...
+- `[19:55]` **Janet**: تعرف شكون معطّلتك في دارك؟
+- `[19:59]` **Zina**: شنوّ؟ باش تقولي حماتي؟!
+- `[20:05]` **Zina**: Impossible! المرأة ناس طيّبة، شوية فوعة أمّا...
+- `[20:09]` **Zina**: قلبها أبيض، أنا نقوللك.
+- `[20:12]` **Janet**: الأشياء هذي ما تعدّاتش عليّ، فمّا ناس ما...
+- `[20:16]` **Janet**: تجيبهاش فيهم، ويجيوني يقولولي اعمل واعمل،
+- `[20:20]` **Janet**: وزيد اعمل واعمل واعمل!
+- `[20:22]` **Zina**: والله كي تجي تشوف يظهرلي عندك الحق إنت...
+- `[20:26]` **Zina**: أكثرش منّي أنا، شكون قال نهار من نهارات...
+- `[20:29]` **Zina**: باش نجي بحذاك وتقرا لي الفنجان؟ إحنا جيران...
+- `[20:32]` **Zina**: توّ تبارك الله قدّاش من عام.
+- `[20:33]` **Janet**: تبارك الله مديدة!
+- `[20:36]` **Zina**: لا عمرها صارت بيناتنا كلمة عوجة،
+- `[20:38]` **Zina**: القدر هو الكلّ الحمد لله، الفائدة في الكلمة...
+- `[20:42]` **Zina**: الطيّبة وصحّة البدن، يعطيك الصحّة يا جنات.
+- `[20:48]` **Zina**: وعلى ذكر صحّة البدن، إيش عملنا في حكاية الـ chauffage؟
+- `[20:58]` **Fadhila**: يا السبوعي، ارجع ارجع شوية كيف ما كنت!
+- `[21:01]` **Fadhila**: من ساعة التصويرة جات وبعد مشات.
+- `[21:04]` **Sboui**: علاه زادت؟
+- `[21:06]` **Sboui**: إنت ماك تعرفني ما تفرّزش كيفاش بالعربي!
+- `[21:10]` **Sboui**: إيه، شوية أخرى، برّا شوف!
+- `[21:16]` **Janet**: ذاك علاش أنا ما نحبّش نطيّح القدر مع الجيران،
+- `[21:18]` **Janet**: على خاطر ديما يتحلّوا في الحديد تجي حكاية...
+- `[21:21]` **Zina**: الفلوس! — ياخي مخّك كان في الفلوس؟ ما...
+- `[21:23]` **Zina**: قلتلكش يخلّصوا على 36 شهر؟
+- `[21:26]` **Janet**: لا معناها لا.
+- `[21:28]` **Zina**: باهي، حتى نلقاو حلّ وحدنا.
+- `[21:34]` **Zina**: برّبي قولّي قدّاش يلزمك على تقشقش الحناك...
+- `[21:37]` **Zina**: متاع بكري؟ كي نلحق عيني نشرمها أنا...
+- `[21:42]` **Zina**: الناس هاكا بالصفّ! شكون وشكون يا خالتي على...
+- `[21:47]` **Zina**: تقشقيشة من تقشقاق، تشقيقة من تشقاق، توقف...
+- `[21:50]` **Janet**: على rendez-vous معايا!
+- `[21:52]` **Zina**: علاش هذا الكلّ؟ باش تعمّرهم على حماواتهم...
+- `[21:55]` **Zina**: ولّا باش تجبدهم في الشبوك مع جيرانهم؟ اسمع...
+- `[21:59]` **Janet**: علاش ما تجينيش كل شهر مرّة نقرالك بختك...
+- `[22:02]` **Janet**: بلاش، تو بعد 36 شهر يخلص الـ chauffage! — يا ننّا!
+- `[22:06]` **Fatma**: اجري لي!
+- `[22:07]` **Fadhila**: إيش بيه؟
+- `[22:08]` **Fatma**: يا ننّا اجري لي يا ننّا! السبوعي يا ننّا!
+- `[22:12]` **Fatma**: السبوعي يا بيه! السبوعي يا أمّي!
+- `[22:15]` **Fadhila**: طلع باش يقدّلنا القصعة متاع تلفزتنا!
+- `[22:19]` **Zina**: ياخي إيش بيه؟ ياخي طاح من فوق السطح؟!
+- `[22:22]` يا الله! [صراخ]
+- `[22:26]` **Fadhila**: بسم الله عليك، بسم الله ولدي، بسم الله...
+- `[22:28]` **Fadhila**: عليك، بسم الله!
+- `[22:31]` **Fatma**: بابا!
+- `[22:32]` **Slimen**: ما زال راسك يوجع فيك؟ ما زال يا خويا، ما زال؟
+- `[22:36]` **Slimen**: ها يا سيدي فرّقوا علينا هالحضرة،
+- `[22:39]` **Slimen**: هالـ cirque!
+- `[22:41]` **Slimen**: هايا ما صار شي، تنجّموا تمشيوا، إلّا فاطمة،
+- `[22:44]` **Slimen**: إلّا أماني، ما عندكمش ما تراجعوا ها؟
+- `[22:47]` **Janet**: سامحوني مالا
+- `[22:52]` **Janet**: أنا جنات قلت راهو صار شي، تنجموا تمشيو
+- `[23:00]` **Slimen**: آه لا، تحبوا تقعدوا bien sûr اقعدوا على
+- `[23:02]` **Janet**: رواحكم. لا لا خلّينا الدار وحدها، عزة
+- `[23:07]` **Janet**: هيّا خلّي الراجل يرتاح
+- `[23:09]` **Fadhila**: أختي...
+- `[23:12]` **Azza**: الكل منّي، سامحني السبوعي، إن شاء الله ما
+- `[23:15]` **Janet**: عندك سو. عزة هيّا امشي نروّحوا برّا، روّح برّا
+- `[23:26]` **Fadhila**: بسم الله، بسم الله عليك، زلبطتني
+- `[23:31]` **Zina**: برّا فيسع اغسل فمك وإيديك بالماء
+- `[23:32]` **Zina**: والصابون
+- `[23:38]` **Fadhila**: يا مّي يا ميمتي على ولدي
+- `[23:41]` **Fadhila**: يا ميمتي على ولدي مازال جامد يا وخيّاني
+- `[23:45]` **Fadhila**: بسم الله على ولدي، اسم الله
+- `[23:47]` **Slimen**: بالله العظيم ولّينا كراكوز في ها الدار، تي
+- `[23:49]` **Slimen**: هاوك يمثّل عليكم وإنتوما كلّكم غاطفين معاه، تو
+- `[23:52]` **Slimen**: بربّي كان يسمع واحد يقول بالحقّ هذايا طاح
+- `[23:55]` **Slimen**: من السطح، وشنوّية الحكاية؟
+- `[23:58]` **Fadhila**: الـ câble متاع l'antenne تلوّى له في ساقيه، تصلّب
+- `[24:01]` **Fadhila**: على القصعة وتربّع فوق منها
+- `[24:05]` **Fadhila**: يا سليمان يزّي، أخطى خوك وقول الحمد لله جا
+- `[24:07]` **Fadhila**: لابس الـ casque، ماكش تسمع فيه يئنّ بالوجيعة؟
+- `[24:13]` **Slimen**: هذاك راسه يوجع فيه على خاطر قعدنا ساعة
+- `[24:17]` **Slimen**: كاملة وإحنا نفارعوا في الـ casque باش قلّعناه
+- `[24:20]` **Slimen**: من فوق راسه
+- `[24:25]` **Janet**: زينب، إنتِ ماني تعرّفت على واحد
+- `[24:30]` **Fadhila**: يا مرحبا، مبروك إن شاء الله
+- `[24:34]` **Janet**: يعيّشك يبارك فيك فضيلة
+- `[24:36]` **Janet**: أمّا المرّة هذي c'est sérieux، هو اللّي هدى لي بابوشكا
+- `[24:42]` **Azza**: إنتِ علاش هكّا يا أمّي بربّي علاش، ماك تعرف
+- `[24:44]` **Azza**: سليمان ما يحبّش الكلاب justement
+- `[24:48]` **Janet**: على خاطر حسين باش يتعدّى لي بعد شويّة باش
+- `[24:51]` **Janet**: يخرجني من هوني، alors قلت فين باش نخلّيها
+- `[24:54]` **Janet**: بابوشكا، فين باش نخلّيها بابوشكا؟
+- `[24:58]` **Slimen**: لا مانيش موافق، و point barre
+- `[25:01]` **Janet**: فين زعمة باش نخلّيها بابوشكا؟
+- `[25:06]` **Sboui**: تحبّ تخلّيها عندي وترجع اليوم تهزّها ما يسالش
+- `[25:09]` **Sboui**: وإذا كان زادة تحبّ تخلّيها تبات في الـ studio
+- `[25:12]` **Sboui**: متاعي ما عليك كان تزيد تخبّيها شويّة
+- `[25:28]` **Amani**: أمان نانا ما تنساش باش غدوة تقول لعمّ
+- `[25:30]` **Amani**: الباجي ماتريكس يريقل لنا الـ parabole
+- `[25:33]` **Fadhila**: إنتِ ما تعرفوش الباجي ماتريكس، هذاك دهّان
+- `[25:36]` **Fadhila**: فلوس، يقول لك خلّصوني، شبيك
+- `[25:39]` **Fadhila**: هاذيكة خدمته
+- `[25:40]` **Fadhila**: ولو، ما يقولش بالجورة والعشرة
+- `[25:45]` **Amani**: أحسن حلّ يركح الريح، برّا قل للسبوعي يعاود
+- `[25:49]` **Amani**: يطلع يريقل القصعة
+- `[25:51]` **Fadhila**: ووه، الراجل مازال مدقدق، لا يا بابا فكّ عليّ
+- `[25:55]` **Fadhila**: ترسّيليشي مطلوبة زادة
+- `[25:57]` **Amani**: دبّر راسك
+- `[25:59]` **Fadhila**: أنا الباجي ماتريكس ما نخلّصوش، والله يقعد
+- `[26:02]` **Fadhila**: الـ parabole دهره كامل مقصوص
+- `[26:06]` **Fadhila**: نجم نعيش من غير تلفزة، إنتِ اللّي تحشّش على
+- `[26:10]` **Fadhila**: المنوّعات والمسلسلات
+- `[26:13]` **Fadhila**: باهي تو نتصرّف. آج هوني، آش معناها تتصرّف؟
+- `[26:21]` **Amani**: آه؟
+- `[26:23]` **Amani**: شقولك نانا كان غدوة نقول لعمّ الباجي
+- `[26:26]` **Amani**: ماتريكس اللّي قصعة سي سليمان دارت ونورّيه
+- `[26:29]` **Amani**: قصعتنا، هكّايكة يريقلنا القصعة وهو ماشي
+- `[26:32]` **Amani**: في بالو قصعة صاحبه، وهكّاك يريقلها لنا من غير
+- `[26:35]` **Amani**: ما ياخذ فلوس
+- `[26:37]` **Fadhila**: يزّي م التخلويض متاعك وبرّا قل للسبوعي، مش خاطر
+- `[26:41]` **Fadhila**: طاح مرّة باش يقعد يعاود يطيح
+- `[26:43]` **Amani**: باهي نكمّل الحديد ونمشي له، يقدّر عليّ ربّي
+- `[26:50]` **Slimen**: تفضّل، مرحبا
+- `[26:52]` **Zina**: مرحبا
+- `[26:54]` **Janet**: تفضّل، تفضّل، آه
+- `[27:00]` **Janet**: تفضّل حوسي
+- `[27:01]` **Slimen**: حوسي؟ آش مازال فيه من حوسي هذا؟ نقدّم لكم
+- `[27:06]` **Janet**: حسين، تفضّل
+- `[27:08]` **Guest**: السلام عليكم
+- `[27:10]` **Slimen**: يا مرحبا، يا مرحبا
+- `[27:13]` **Janet**: Docteur سليمان الأبيض
+- `[27:15]` **Guest**: آه؟
+- `[27:16]` **Slimen**: إيوا، وزيد ما يسمعش
+- `[27:19]` **Janet**: Docteur سليمان الأبيض، راجل بنت دوجة
+- `[27:23]` **Slimen**: إنت الـ psychopathe؟ أنا psychothérapeute، طبيب نفساني
+- `[27:30]` **Guest**: ويني زينب؟ تعرّف...
+- `[27:34]` **Guest**: ويني العزوزة أمّ الطبيب؟ عزوز ركبته واحلة في...
+- `[27:39]` **Janet**: ...وكحّة! نقدّم لك فضيلة أمّ سي سليمان
+- `[27:44]` **Guest**: آه، نتشرّفوا، نتشرّفوا، إرتاح
+- `[27:48]` **Guest**: يظهر لي فضيلة شفتها، واقفة شويّة
+- `[27:51]` **Fadhila**: آه، تحبّ تشرب كاس تاي؟
+- `[27:55]` **Fadhila**: أحمر ولّا أخضر؟
+- `[27:56]` **Slimen**: أزرق، باش ينحّي لك الـ gélatine
+- `[27:58]` **Guest**: ها؟
+- `[27:59]` **Zina**: أخضر، أخضر ومنعنع من إيدين أمّي فضيلة
+- `[28:03]` **Zina**: الملاح
+- `[28:06]` **Guest**: على خاطر الأحمر قال لي الطبيب يطلّع الدم. تفضّل
+- `[28:13]` **Guest**: إنتِ تفضّلي
+- `[28:13]` **Janet**: إنت ذوقه قبل، كان لقيته قوي ما تشربوش
+- `[28:19]` **Janet**: ما يطلعش حلو ياسر على خاطر الطبيبة زادة
+- `[28:23]` **Janet**: قالت...
+- `[28:24]` **Janet**: السكّر لا
+- `[28:26]` **Fadhila**: كان حلو نزيدوه الماء، كان حلو نزيدوه
+- `[28:29]` **Fadhila**: الماء
+- `[28:30]` **Janet**: إيه، زيد من فضلك، يا فضيلة موش...
+- `[28:34]` **Guest**: إي
+- `[28:37]` **Guest**: لا لا يعطيك الصحّة، هايل ياسر هذا، موش
+- `[28:42]` **Guest**: كيماك التاي متاعك...
+- `[28:45]` **Guest**: آه، تبارك الله على صبيعاتك يا فضيلة
+- `[28:51]` **Guest**: التاي متاعك يعشّق
+- `[28:55]` **Janet**: إي عاد يا حوسي، يلزمنا نخرجوا بكري
+- `[28:59]` **Guest**: يا بنتي مازال بكري، هانا قاعدين، إنتِ ما
+- `[29:01]` **Guest**: أحلاها قعيدة
+- `[29:03]` **Janet**: إنت قلت لي يلزمك تروّح بكري
+- `[29:07]` **Guest**: ما نجمش، ما يلزمنيش نقطع على حربوشتي
+- `[29:11]` **Janet**: voilà
+- `[29:11]` **Guest**: إيه، تعرف كيفاش؟ إيه... نخلّيكم في هداية ربّي
+- `[29:15]` **Slimen**: طبعا
+- `[29:16]` **Janet**: فين سمّاعتك؟
+- `[29:19]` **Guest**: إي ياسر
+- `[29:20]` **Slimen**: ما أحلاها قعيدة، كركرو معاك
+- `[29:23]` **Janet**: يعيّشك
+- `[29:25]` **Slimen**: ما تكركروش برشا، تخافوا لا يتهرا
+- `[29:31]` **Azza**: والله غير يا أمّي، ربّي بركة يطوّل في أنفاسه
+- `[29:35]` **Azza**: للعرس
+- `[29:38]` **Sboui**: اسمع عزة، موش تقول خاطر نحبّك ونموت عليك
+- `[29:41]` **Sboui**: تقوم تخرّجني في البرد؟ après tout أنا أبجل
+- `[29:45]` **Sboui**: من التلفزة والـ parabole متاعك، اسمع، هذي
+- `[29:48]` **Sboui**: حكاية السطح تنساها، فهمتني ولّا تتعبني نتغشّش
+- `[29:53]` **Sboui**: آش قال لك بابوشكا، موش حقّي قلت لها هكّا، كي تجي
+- `[29:57]` **Sboui**: تشوف بابوشكا تنساه الكلّ، وهي كلبة وتعرف
+- `[30:01]` **Sboui**: راهم يحبّوا الراجل تصحيبك
+- `[30:03]` **Azza**: عندو حقّ، وين الريح؟ الريح رسي
+- `[30:10]` **Sboui**: شكون؟
+- `[30:12]` **Azza**: عزة!
+- `[30:15]` **Azza**: ياخي راقد؟
+- `[30:17]` **Sboui**: لا لا، حاسّ حاسّ
+- `[30:20]` **Azza**: لا، قلت مادام الريح ركح تنجّم تطلع تريقلنا
+- `[30:24]` **Azza**: الـ parabole
+- `[30:27]` **Sboui**: زيد ما تفهمني، تقدرني كان إنتِ، جاكشي...
+- `[30:49]` تشكيله
+- `[31:00]` شوف شوف لي حل، شوف لي حل
+- `[31:04]` شوف شوف لي حل، شوف لي حل
+- `[31:08]` شوف شوف لي حل، شوف شوف لي حل، شوف شوف لي
+- `[31:33]` شوف شوف لي حل
+- `[31:36]` شوف لي حل
+- `[31:37]` شوف
+- `[31:39]` لي حل
+- `[31:40]` شوف لي حل
+- `[31:41]` شوف
+- `[31:43]` لي حل
+- `[31:44]` شوف لي حل
+- `[31:45]` شوف
+- `[31:47]` شوف لي حل

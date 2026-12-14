@@ -1,0 +1,534 @@
+{
+  "lines": [
+    {
+      "end_sec": 5,
+      "speaker": "Patient",
+      "start_sec": 0,
+      "text": "لقيت الـ cabinet متاعك هي أقرب وحدة للدار، وليت جيتك."
+    },
+    {
+      "end_sec": 8,
+      "speaker": "Slimen",
+      "start_sec": 5,
+      "text": "Ah bon! وخسارة ما نعتوكش عليّ؟"
+    },
+    {
+      "end_sec": 10,
+      "speaker": "Patient",
+      "start_sec": 8,
+      "text": "والله بالزهر... بالزهر."
+    },
+    {
+      "end_sec": 16,
+      "speaker": "Slimen",
+      "start_sec": 11,
+      "text": "Très très bien. Bon، إن شاء الله نلقاو حل لمشكلتك في أقرب وقت ممكن."
+    },
+    {
+      "end_sec": 19,
+      "speaker": "Patient",
+      "start_sec": 16,
+      "text": "إن شاء الله، إن شاء الله."
+    },
+    {
+      "end_sec": 21,
+      "speaker": "Slimen",
+      "start_sec": 19,
+      "text": "سامحني دقيقة بركة."
+    },
+    {
+      "end_sec": 24,
+      "speaker": "Patient",
+      "start_sec": 21,
+      "text": "تفضل، تفضل، خوذ راحتك."
+    },
+    {
+      "end_sec": 30,
+      "speaker": "Slimen",
+      "start_sec": 24,
+      "text": "Oui Dalenda? Professeur Ben Amor؟ أيا باهي باهي، بعثو ربي. إيه."
+    },
+    {
+      "end_sec": 36,
+      "speaker": "Slimen",
+      "start_sec": 31,
+      "text": "آ أهلا أستاذ، لاباس؟ Oui."
+    },
+    {
+      "end_sec": 40,
+      "speaker": "Slimen",
+      "start_sec": 36,
+      "text": "باهي باهي، اليوم العشية يكون عندك. D'accord."
+    },
+    {
+      "end_sec": 50,
+      "speaker": "Slimen",
+      "start_sec": 40,
+      "text": "اسمع قلي أستاذ، بالله سامحني، عندي مريض قدامي توا الحالة متاعو ما تعرضتلاش قبل الحقيقة، إيه."
+    },
+    {
+      "end_sec": 56,
+      "speaker": "Slimen",
+      "start_sec": 50,
+      "text": "قالك عالغفلة يرقد. La narcolepsie!"
+    },
+    {
+      "end_sec": 60,
+      "speaker": "Slimen",
+      "start_sec": 56,
+      "text": "إيه، حتى أنا قلت هكا زادة."
+    },
+    {
+      "end_sec": 68,
+      "speaker": "Slimen",
+      "start_sec": 60,
+      "text": "نعم؟ كان قريت عندك étude راني طلعتها! الله يسامحك يا أستاذ، الله يسامحك."
+    },
+    {
+      "end_sec": 74,
+      "speaker": "Slimen",
+      "start_sec": 68,
+      "text": "باهي باهي d'accord، العشية العشية. Merci."
+    },
+    {
+      "end_sec": 77,
+      "speaker": "Slimen",
+      "start_sec": 74,
+      "text": "اسمع سيدي الـ..."
+    },
+    {
+      "end_sec": 86,
+      "speaker": "Slimen",
+      "start_sec": 80,
+      "text": "أيا خير، خير! باش هكاكا نحل عليه الكتاب."
+    },
+    {
+      "end_sec": 101,
+      "speaker": "Sboui",
+      "start_sec": 94,
+      "text": "سيدي خويا، هاوكا خلصت الفاتورة! وتعرفهم جماعة التليفون شقالولي؟ قالولي حتى وكان مش خالصة ما نقصوش عليك التليفون خاطرك طبيب، تعرفها هاذي ولاّ؟"
+    },
+    {
+      "end_sec": 104,
+      "speaker": "Patient",
+      "start_sec": 101,
+      "text": "إيه صحيح، الطبة ما يقصوش عليهم التليفونات بالكل!"
+    },
+    {
+      "end_sec": 108,
+      "speaker": "Sboui",
+      "start_sec": 104,
+      "text": "سمعت؟ هاوكا مريض ومقربع ويعرفها! ههه euh شنوة؟"
+    },
+    {
+      "end_sec": 111,
+      "speaker": "Slimen",
+      "start_sec": 108,
+      "text": "هكا؟ هكا؟ ما يزيش داخل عليّ عالغفلة من غير ما تشاور، وزيد شاعل فيّ وتسمّع في الكلام للراجل؟"
+    },
+    {
+      "end_sec": 116,
+      "speaker": "Sboui",
+      "start_sec": 111,
+      "text": "سيدي خويا حبيت نقلك..."
+    },
+    {
+      "end_sec": 116,
+      "speaker": "Slimen",
+      "start_sec": 112,
+      "text": "لا تقلي لا نقلك! فيسع، كبّ عليه واطلب منو السماح! فيسع!"
+    },
+    {
+      "end_sec": 121,
+      "speaker": "Sboui",
+      "start_sec": 116,
+      "text": "يا سيدي... هو رقد، باهي تو نفيقو، سيدي خويا..."
+    },
+    {
+      "end_sec": 125,
+      "speaker": "Slimen",
+      "start_sec": 121,
+      "text": "ما تفيقوش! خلّيه، خلّيه راقد! أخرج، أخرج، تو نتفاهمو من بعد آه!"
+    },
+    {
+      "end_sec": 133,
+      "speaker": "Slimen",
+      "start_sec": 125,
+      "text": "La narcolepsie, la narcolepsie, la narcolepsie, la narcolepsie... N, N, N, N, N..."
+    },
+    {
+      "end_sec": 138,
+      "speaker": "Slimen",
+      "start_sec": 133,
+      "text": "آيا، إن شاء الله ما يفيقش برك! La narcolepsie, la narcolepsie..."
+    },
+    {
+      "end_sec": 147,
+      "speaker": "Slimen",
+      "start_sec": 145,
+      "text": "شنوة؟ شنوة؟"
+    },
+    {
+      "end_sec": 152,
+      "speaker": "Sboui",
+      "start_sec": 147,
+      "text": "شد هاي الفاتورة، ثبت فيها، ما عندكش فيها ثيقة، شد!"
+    },
+    {
+      "end_sec": 154,
+      "speaker": "Slimen",
+      "start_sec": 152,
+      "text": "سيّب!"
+    },
+    {
+      "end_sec": 159,
+      "speaker": "Slimen",
+      "start_sec": 154,
+      "text": "بربي قلي، ش عندك في قبّك؟ مخ ولاّ شيفونة منفخة بالبهامة؟"
+    },
+    {
+      "end_sec": 161,
+      "speaker": "Sboui",
+      "start_sec": 159,
+      "text": "أنا بهيم؟"
+    },
+    {
+      "end_sec": 163,
+      "speaker": "Slimen",
+      "start_sec": 161,
+      "text": "إيه بهيم، ومسطّك زادة!"
+    },
+    {
+      "end_sec": 165,
+      "speaker": "Sboui",
+      "start_sec": 163,
+      "text": "إيه نعم."
+    },
+    {
+      "end_sec": 172,
+      "speaker": "Slimen",
+      "start_sec": 165,
+      "text": "شد، برّا أعطيها لدلندة تحطها في الـ archive. Au moins هي مهنيتني وما عندهاش النسوة كيفك. سيّب!"
+    },
+    {
+      "end_sec": 183,
+      "speaker": "Patient",
+      "start_sec": 179,
+      "text": "شقلتلي الحالة متاعي اش اسمها؟"
+    },
+    {
+      "end_sec": 189,
+      "speaker": "Slimen",
+      "start_sec": 183,
+      "text": "اسمها... اسمها... la narcolepsie!"
+    },
+    {
+      "end_sec": 198,
+      "speaker": "Zina",
+      "start_sec": 195,
+      "text": "ياخي أختك لتوا ما روحت من بحذا صاحبتها؟"
+    },
+    {
+      "end_sec": 200,
+      "speaker": "Amani",
+      "start_sec": 198,
+      "text": "لتوا."
+    },
+    {
+      "end_sec": 203,
+      "speaker": "Zina",
+      "start_sec": 200,
+      "text": "والـ Internet مازال مقصوص؟"
+    },
+    {
+      "end_sec": 208,
+      "speaker": "Amani",
+      "start_sec": 203,
+      "text": "مازال. ماني قتلك التليفون مازال مقصوص عاد!"
+    },
+    {
+      "end_sec": 210,
+      "speaker": "Zina",
+      "start_sec": 208,
+      "text": "Ça y est خالص!"
+    },
+    {
+      "end_sec": 213,
+      "speaker": "Amani",
+      "start_sec": 210,
+      "text": "تلقاهم عندهم panne."
+    },
+    {
+      "end_sec": 220,
+      "speaker": "Amani",
+      "start_sec": 213,
+      "text": "هذاكا بزهري أنا! عندي بحوث باش نعملها. برّا عاد توا، باش ترسيلي نقعد نقرا في الكتب!"
+    },
+    {
+      "end_sec": 223,
+      "speaker": "Zina",
+      "start_sec": 220,
+      "text": "وهي ثمّة حاجة أحسن من الكتب؟"
+    },
+    {
+      "end_sec": 228,
+      "speaker": "Amani",
+      "start_sec": 223,
+      "text": "ثمّة يا ماما، الـ Internet تعوّض مكتبات العالم الكل!"
+    },
+    {
+      "end_sec": 232,
+      "speaker": "Zina",
+      "start_sec": 228,
+      "text": "تي خلينا توا من الكتب والـ Internet."
+    },
+    {
+      "end_sec": 237,
+      "speaker": "Zina",
+      "start_sec": 232,
+      "text": "قلي، شقولك كان تحكيلي على جوّك؟"
+    },
+    {
+      "end_sec": 241,
+      "speaker": "Amani",
+      "start_sec": 237,
+      "text": "جوّي؟ شبيه جوّي؟"
+    },
+    {
+      "end_sec": 248,
+      "speaker": "Zina",
+      "start_sec": 241,
+      "text": "تي معناها ش عاملة في دنيتك؟ فماش حاجات هكا تحب تعرفهم وما لقيتش شكون تسأل؟"
+    },
+    {
+      "end_sec": 250,
+      "speaker": "Amani",
+      "start_sec": 248,
+      "text": "ما فهمتكش."
+    },
+    {
+      "end_sec": 258,
+      "speaker": "Zina",
+      "start_sec": 250,
+      "text": "يعني حاجاتك الشخصية هكا. احسبني صاحبتك وما تخبي عليّ حتى شي."
+    },
+    {
+      "end_sec": 262,
+      "speaker": "Amani",
+      "start_sec": 258,
+      "text": "كي نقلك، تقعد الحكاية ما بيناتنا؟"
+    },
+    {
+      "end_sec": 266,
+      "speaker": "Zina",
+      "start_sec": 262,
+      "text": "وهذا كلام؟ Mais bien sûr!"
+    },
+    {
+      "end_sec": 271,
+      "speaker": "Amani",
+      "start_sec": 266,
+      "text": "باهي. هاك النهار مشيت لـ salon de thé مع البنات في النصر."
+    },
+    {
+      "end_sec": 274,
+      "speaker": "Zina",
+      "start_sec": 271,
+      "text": "أينا نهار؟ ياخي إنت تمشي للنصر؟"
+    },
+    {
+      "end_sec": 282,
+      "speaker": "Amani",
+      "start_sec": 274,
+      "text": "ما هو عزيز، تي ولد كلاسي، ديما يحوس بالكرهبة متاع أمو ويجي بيها للـ lycée. هكا بعد القراية هزّنا نشربو حاجة في النصر."
+    },
+    {
+      "end_sec": 284,
+      "speaker": "Zina",
+      "start_sec": 282,
+      "text": "إيه إيه، كمّل."
+    },
+    {
+      "end_sec": 289,
+      "speaker": "Amani",
+      "start_sec": 284,
+      "text": "حتى قتلك، أنا قاعدة مع البنات ودخل واحد..."
+    },
+    {
+      "end_sec": 292,
+      "speaker": "Amani",
+      "start_sec": 289,
+      "text": "يا ماما، يقتل، يقتل، يقتل!"
+    },
+    {
+      "end_sec": 294,
+      "speaker": "Zina",
+      "start_sec": 292,
+      "text": "وليّد؟"
+    },
+    {
+      "end_sec": 297,
+      "speaker": "Amani",
+      "start_sec": 294,
+      "text": "شنوّة وليّد؟ محسوب راجل!"
+    },
+    {
+      "end_sec": 301,
+      "speaker": "Amani",
+      "start_sec": 297,
+      "text": "يعمل عمرو يدوب خمسة وتلاتين سنة."
+    },
+    {
+      "end_sec": 308,
+      "speaker": "Amani",
+      "start_sec": 301,
+      "text": "لابس كسوة طاليان وعامل لروحو genre ياسر مواتيه."
+    },
+    {
+      "end_sec": 313,
+      "speaker": "Amani",
+      "start_sec": 308,
+      "text": "اللحية مسيّفة، والشعر بالـ gomina..."
+    },
+    {
+      "end_sec": 316,
+      "speaker": "Zina",
+      "start_sec": 313,
+      "text": "إيه إيه إيه، كمّلي إيه!"
+    },
+    {
+      "end_sec": 323,
+      "speaker": "Amani",
+      "start_sec": 316,
+      "text": "كي فاق بيّ نغزرلو، قرّبلي ومدّلي carte visite وكتبلي نومرو الـ portable متاعو فوق الكارطة."
+    },
+    {
+      "end_sec": 325,
+      "speaker": "Zina",
+      "start_sec": 323,
+      "text": "إيه وش صار؟"
+    },
+    {
+      "end_sec": 328,
+      "speaker": "Amani",
+      "start_sec": 325,
+      "text": "Justement، قعدت حايرة، نكلمو ولا لا؟"
+    },
+    {
+      "end_sec": 339,
+      "speaker": "Zina",
+      "start_sec": 328,
+      "text": "تكلمو؟ كان حبلك ربي تكلمو، وتوا تعطيني النومرو، خليني أنا نكلمو ونوريك فيه كيفاش قاعد يقلق في بنات الناس!"
+    },
+    {
+      "end_sec": 346,
+      "speaker": "Amani",
+      "start_sec": 339,
+      "text": "Oh maman، شبيك فحت فيّ؟ هذا احسبني صاحبتك، احكيلي، أعطيني ثيقتك هاه؟"
+    },
+    {
+      "end_sec": 356,
+      "speaker": "Zina",
+      "start_sec": 346,
+      "text": "إيه أنا للّة خايفة عليك، وهالسيد آه اللي يتبع في بنية صغيرة مازالت تقرا في الـ lycée، ها تو نمشيلو ونوريك فيه! تراه مد النومرو، مد النومرو ولا نمشي نقول لبوك!"
+    },
+    {
+      "end_sec": 360,
+      "speaker": "Amani",
+      "start_sec": 356,
+      "text": "أمّالا نعلمك ماما، إني الحكاية لا عندها لا ساس لا..."
+    }
+  ],
+  "scenes": [
+    {
+      "characters": [
+        "Slimen",
+        "Patient"
+      ],
+      "end_sec": 94,
+      "location": "Slimen's Clinic (Consultation Room)",
+      "start_sec": 0,
+      "summary_en": "A patient suffering from sudden sleep attacks visits Slimen's clinic because it is the closest one to his house. When Dalenda transfers a phone call from Professeur Ben Amor, Slimen secretly asks his former professor about the unfamiliar symptom and learns it is narcolepsy (\"la narcolepsie\"), laughing off a jab about skipping lectures. While Slimen wraps up the call, the patient falls asleep in his chair, giving Slimen a chance to pull out a medical textbook to look up the condition.",
+      "summary_fr": "Un patient souffrant d'endormissements soudains consulte Slimen parce que son cabinet est le plus proche de chez lui. Profitant d'un appel téléphonique du professeur Ben Amor transféré par Dalenda, Slimen se renseigne discrètement sur ce symptôme qu'il ne connaît pas et découvre qu'il s'agit de narcolepsie. Le patient s'endort sur sa chaise pendant l'appel, ce qui permet à Slimen d'ouvrir un manuel médical pour se documenter.",
+      "tags": [
+        "Slimen",
+        "Patient",
+        "cabinet",
+        "narcolepsy",
+        "narcolepsie",
+        "Professeur Ben Amor",
+        "medical textbook",
+        "falling asleep",
+        "سليمان",
+        "الناركوليبسي",
+        "يرقد عالغفلة",
+        "طبيب",
+        "cabinet Slimen",
+        "tbib"
+      ],
+      "title_en": "Slimen Calls Professeur Ben Amor About a Narcoleptic Patient",
+      "title_fr": "Slimen appelle le professeur Ben Amor au sujet d'un patient narcoleptique"
+    },
+    {
+      "characters": [
+        "Slimen",
+        "Sboui",
+        "Patient"
+      ],
+      "end_sec": 192,
+      "location": "Slimen's Clinic (Consultation Room)",
+      "start_sec": 94,
+      "summary_en": "Sboui barges into the consultation room announcing he paid the phone bill and boasting that the phone company never cuts off doctors' lines, accidentally waking the patient who agrees before nodding right back off. Furious at Sboui's intrusion and bluntness, Slimen orders him out while repeatedly whispering \"la narcolepsie\" to memorize the diagnosis. Sboui lingers to insist Slimen inspect the invoice and give it to Dalenda for the archive, earning a sharp insult about having a rag stuffed with stupidity instead of a brain before the patient wakes up and asks for his diagnosis.",
+      "summary_fr": "Sboui fait irruption dans le cabinet pour annoncer qu'il a payé la facture de téléphone, réveillant brièvement le patient avant qu'il ne se rendorme aussitôt. Furieux de cette intrusion, Slimen le met à la porte tout en chuchotant « la narcolepsie » en boucle pour mémoriser le diagnostic. Sboui insiste encore pour que Slimen vérifie la facture avant d'aller la remettre à Dalenda pour les archives, se faisant traiter d'imbécile avant que le patient ne se réveille pour demander le nom de sa maladie.",
+      "tags": [
+        "Slimen",
+        "Sboui",
+        "Patient",
+        "phone bill",
+        "invoice",
+        "archive",
+        "Dalenda",
+        "narcolepsie",
+        "السبوعي",
+        "سليمان",
+        "الفاتورة",
+        "بهيم",
+        "شيفونة",
+        "sboui",
+        "fatoura"
+      ],
+      "title_en": "Sboui Interrupts with the Phone Bill While Slimen Memorizes \"La Narcolepsie\"",
+      "title_fr": "Sboui interrompt la consultation avec la facture pendant que Slimen mémorise « la narcolepsie »"
+    },
+    {
+      "characters": [
+        "Zina",
+        "Amani"
+      ],
+      "end_sec": 360,
+      "location": "Slimen's House (Living Room)",
+      "start_sec": 192,
+      "summary_en": "At home, Amani complains that the phone and internet are still disconnected due to an apparent outage, forcing her to use books for her school research instead of the web. Zina shifts the conversation to pry into Amani's personal life, promising to listen like a best friend and keep everything strictly between them. Amani then spins a dramatic story about going to a salon de thé in Ennasr with her classmate Aziz and receiving a business card and mobile number from a stylish 35-year-old man in an Italian suit, causing Zina to blow her cover, rage at the man, and threaten to tell Slimen before Amani starts admitting the whole story is made up.",
+      "summary_fr": "À la maison, Amani se plaint que le téléphone et Internet soient toujours coupés à cause d'une panne, ce qui l'oblige à faire ses recherches scolaires dans des livres. Zina change de sujet pour sonder la vie personnelle de sa fille, lui promettant de l'écouter comme une amie et de garder ses secrets. Amani raconte alors qu'un séduisant homme de 35 ans en costume italien lui a donné sa carte de visite et son numéro dans un salon de thé à Ennasr ; Zina explose aussitôt de colère et menace d'en parler à Slimen, poussant Amani à avouer que l'histoire est inventée.",
+      "tags": [
+        "Zina",
+        "Amani",
+        "internet outage",
+        "Ennasr",
+        "salon de thé",
+        "carte visite",
+        "Italian suit",
+        "mother daughter",
+        "زينة",
+        "أماني",
+        "الأنترنت مقصوص",
+        "النصر",
+        "كسوة طاليان",
+        "اماني وزينة",
+        "salon de the"
+      ],
+      "title_en": "Zina Tricks Amani Into Confessing a Made-Up Ennasr Café Story",
+      "title_fr": "Zina pousse Amani à raconter une histoire inventée dans un salon de thé à Ennasr"
+    }
+  ]
+}

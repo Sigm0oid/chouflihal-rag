@@ -1,0 +1,1210 @@
+{
+  "lines": [
+    {
+      "clean_text": "شوف شوف، شوف شوفلي حل، شوفلي حل، شوف شوف",
+      "id": 1,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "شوف شوفلي حل، شوفلي حل، شوف شوف، شوف شوفلي",
+      "id": 2,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "حل، شوفلي حل، شوف شوف، شوف شوفلي حل",
+      "id": 3,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "شوف شوفلي حل، شوفلي حل، شوف شوفلي حل",
+      "id": 5,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "شوفلي حل",
+      "id": 6,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "شوف شوفلي حل، شوفلي حل، شوف شوفلي حل",
+      "id": 7,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "خويا خويا، تفضل، أه تفضل، سامحني من فضلك",
+      "id": 9,
+      "speaker": "Client"
+    },
+    {
+      "clean_text": "عندك stylo؟",
+      "id": 10,
+      "speaker": "Client"
+    },
+    {
+      "clean_text": "عندي، سامحني، تنجم تسلف...",
+      "id": 11,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "لي؟",
+      "id": 12,
+      "speaker": "Client"
+    },
+    {
+      "clean_text": "خذ، تفضل، تفضل",
+      "id": 13,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "السعد يا...",
+      "id": 14,
+      "speaker": "Client"
+    },
+    {
+      "clean_text": "...ربّار...",
+      "id": 15,
+      "speaker": "Client"
+    },
+    {
+      "clean_text": "...وزهرك!",
+      "id": 16,
+      "speaker": "Client"
+    },
+    {
+      "clean_text": "أخ، سامحني مرّة أخرى، تفهم في الكورة؟ لا لا",
+      "id": 17,
+      "speaker": "Client"
+    },
+    {
+      "clean_text": "الكورة لا، كعبة لا، في الحقيقة!",
+      "id": 18,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "هايل، هايل!",
+      "id": 19,
+      "speaker": "Client"
+    },
+    {
+      "clean_text": "ياسر، تنجّم تعمّرلي ها الـ colonne؟",
+      "id": 20,
+      "speaker": "Client"
+    },
+    {
+      "clean_text": "colonne sport؟ لا عمري...",
+      "id": 21,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "لعبت محسوب، في علم الدنيا بزايد X شويّة و 2!",
+      "id": 22,
+      "speaker": "Client"
+    },
+    {
+      "clean_text": "ولاّ وين؟ في يدك هي!",
+      "id": 23,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "الحكاية خفّ...",
+      "id": 24,
+      "speaker": "Client"
+    },
+    {
+      "clean_text": "نبلبز؟",
+      "id": 25,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "ما عرفتهم، ماكش باش تبلبز أكثر من اللي جات، برّا برّا!",
+      "id": 26,
+      "speaker": "Client"
+    },
+    {
+      "clean_text": "سمّي بسم الله وعمّر، اسمع ما تنساش باش تحطّ",
+      "id": 27,
+      "speaker": "Client"
+    },
+    {
+      "clean_text": "لـ l'équipe متاعي خاسرة، هذاكا آش ربحت منها ديما!",
+      "id": 28,
+      "speaker": "Client"
+    },
+    {
+      "clean_text": "خلاص حطّيتها!",
+      "id": 29,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "خاسرة؟ استنى، شبيك انت هكّاكا طالع في المريول؟",
+      "id": 30,
+      "speaker": "Client"
+    },
+    {
+      "clean_text": "أنا ما نعرفش!",
+      "id": 31,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "شبيك تدخّل فيها بـ 2؟",
+      "id": 32,
+      "speaker": "Client"
+    },
+    {
+      "clean_text": "آه حاشى، خاطر ديما...",
+      "id": 33,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "خاسرة هاها عادي، عمّر الـ colonne حطّ ومضمونة!",
+      "id": 34,
+      "speaker": "Client"
+    },
+    {
+      "clean_text": "كثّر زبونة، أنا ميمونة... يا زعزع!",
+      "id": 35,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "ميمونة، ميمونة حبيبتي!",
+      "id": 36,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "صرت أنا ناديك يا دكتور، انت صديقي انت!",
+      "id": 38,
+      "speaker": "Patient"
+    },
+    {
+      "clean_text": "صديقي، كمّل نعيم كمّل، نسمع فيك. وكانت أمّي كلّ",
+      "id": 39,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "عام في عيد ميلادي تهزّني معاها لحديقة",
+      "id": 40,
+      "speaker": "Patient"
+    },
+    {
+      "clean_text": "الحيوانات بالبلفيدير، وتاخذلي تصويرة مع",
+      "id": 41,
+      "speaker": "Patient"
+    },
+    {
+      "clean_text": "بامبي! بامبي؟ إيه شكون بامبي؟ بامبي ما",
+      "id": 42,
+      "speaker": "Patient"
+    },
+    {
+      "clean_text": "عرفتهاش؟ آه oui bien sûr، بامبي الغزالة هي؟ لا!",
+      "id": 43,
+      "speaker": "Patient"
+    },
+    {
+      "clean_text": "بامبي الفيلة متاع البلفيدير! الفيلة؟ عرفت آك اللي",
+      "id": 44,
+      "speaker": "Patient"
+    },
+    {
+      "clean_text": "ديما تبدا تلوّح في راسها؟ آه هذيك الفيلة!",
+      "id": 45,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "الفيلة، سامحني أنا عندي برشا ما مشيتش",
+      "id": 46,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "للبلفيدير، قلّي آك الصيد الشارف بربي آك اللي",
+      "id": 47,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "يبدا ياكل في الكاكي توا مازال حيّ؟ مازال؟",
+      "id": 48,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "أما أنا السنا يا docteur ما خذيتش تصويرة مع بامبي،",
+      "id": 49,
+      "speaker": "Patient"
+    },
+    {
+      "clean_text": "على خاطر بامبي، الدوام لله، بامبي...",
+      "id": 50,
+      "speaker": "Patient"
+    },
+    {
+      "clean_text": "ماتت! بامبي ماتت، ماتت! أوه لا إله إلّا الله، لا حول",
+      "id": 51,
+      "speaker": "Patient"
+    },
+    {
+      "clean_text": "ولا قوّة إلّا بالله، بامبي ماتت، ماتت! وأنا",
+      "id": 52,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "نحس في روحي متقلّق وما عادش قدّ بعضي، تعرف",
+      "id": 53,
+      "speaker": "Patient"
+    },
+    {
+      "clean_text": "حتى من عيد ميلادي أنا",
+      "id": 54,
+      "speaker": "Patient"
+    },
+    {
+      "clean_text": "كرهته! آه لا، ما تعرفش باش ماتت ها؟ مرضت؟ كبرت؟",
+      "id": 55,
+      "speaker": "Patient"
+    },
+    {
+      "clean_text": "تعبت؟ حتى شي، هي راهي كانت صحيحة وفي ثنيتها،",
+      "id": 56,
+      "speaker": "Patient"
+    },
+    {
+      "clean_text": "تعرف هي صغيرة راهي، صغيرة مازالت قافلة 42",
+      "id": 57,
+      "speaker": "Patient"
+    },
+    {
+      "clean_text": "سنة! 42 سنة؟ لا، مازالت صغيرة، تلقاها لازم",
+      "id": 58,
+      "speaker": "Patient"
+    },
+    {
+      "clean_text": "ماتت crise cardiaque، طلع لها الـ cholestérol ولاّ",
+      "id": 59,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "حاجة، خاطر أنا نثبت عليها كانت سمينة شويّة!",
+      "id": 60,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "لا docteur، تعرف العسّاس قالك الأيامات اللخرانية",
+      "id": 61,
+      "speaker": "Patient"
+    },
+    {
+      "clean_text": "متاعها، على خاطر ما عادش يجيو برشا عباد للبلفيدير، حسّت",
+      "id": 62,
+      "speaker": "Patient"
+    },
+    {
+      "clean_text": "هي بالـ côte متاعها نقصت! آه d'accord. وكي حسّت",
+      "id": 63,
+      "speaker": "Patient"
+    },
+    {
+      "clean_text": "بالـ côte متاعها نقصت، قلقت، ولّت توخّر وتقدّم",
+      "id": 64,
+      "speaker": "Patient"
+    },
+    {
+      "clean_text": "وتحب تنقّز الـ fosse اللي قدّامها، ياخي نهار",
+      "id": 65,
+      "speaker": "Patient"
+    },
+    {
+      "clean_text": "هي جات باش تنقّز، طاحت، جات على مخّها، ياخي",
+      "id": 66,
+      "speaker": "Patient"
+    },
+    {
+      "clean_text": "ماتت! قلتلك، قلتلك من السمن هذاكا، هاو كان",
+      "id": 67,
+      "speaker": "Patient"
+    },
+    {
+      "clean_text": "جات كيما بامبي الغزالة خفيفة راهي نقّزت الـ fosse!",
+      "id": 68,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "بالحق مالّا قلتلي الفيلة ماتت؟ ماتت، والصيد مطيّح،",
+      "id": 69,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "والقرودة ولّاو يرجّعوا في الكاكي على العباد،",
+      "id": 70,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "مالّا آش بقى في الـ zoo؟ ما بقى فيه ولات... آه هما قالوا",
+      "id": 71,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "المدّة هذي باش يلمّوا شوية فلوس باش يشريو فيلة أخرى.",
+      "id": 72,
+      "speaker": "Patient"
+    },
+    {
+      "clean_text": "علاش هما عندهم برشا علالش، علاش ما يهزّوهمش",
+      "id": 73,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "للرحبة ويبيعوهم؟ مالّا بامبي",
+      "id": 74,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "ماتت والله باش تخلّي",
+      "id": 75,
+      "speaker": "Patient"
+    },
+    {
+      "clean_text": "بلاصتها بامبي، ما... باهي سي نعيم، لازمنا نتبعوا",
+      "id": 76,
+      "speaker": "Patient"
+    },
+    {
+      "clean_text": "هذي حكاية بامبي...",
+      "id": 77,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "هذي سي... تكنّز فليّس، فليّس،",
+      "id": 78,
+      "speaker": "Janet"
+    },
+    {
+      "clean_text": "فليّس،",
+      "id": 79,
+      "speaker": "Janet"
+    },
+    {
+      "clean_text": "واحد،",
+      "id": 80,
+      "speaker": "Janet"
+    },
+    {
+      "clean_text": "هذي سي",
+      "id": 81,
+      "speaker": "Janet"
+    },
+    {
+      "clean_text": "الهاشمي كيف ما يقولوها،",
+      "id": 82,
+      "speaker": "Janet"
+    },
+    {
+      "clean_text": "تبعني ها، هات، هات، استنّى،",
+      "id": 83,
+      "speaker": "Janet"
+    },
+    {
+      "clean_text": "استنّى سيدي، سي السبوعي تكتب على الخوا؟ يا",
+      "id": 84,
+      "speaker": "Janet"
+    },
+    {
+      "clean_text": "بابا ما تخافش، لمخّك يتشلّ لطف! لا لا أنا",
+      "id": 85,
+      "speaker": "Janet"
+    },
+    {
+      "clean_text": "خلّيته باش يعمّرلي الـ colonne متاع الـ Promosport!",
+      "id": 86,
+      "speaker": "Client"
+    },
+    {
+      "clean_text": "السبوعي يعمّرلك الـ Promosport؟ ده أنا نفهم",
+      "id": 87,
+      "speaker": "Janet"
+    },
+    {
+      "clean_text": "خير منه في الكورة! علاش، من وقتاش مغرومة",
+      "id": 88,
+      "speaker": "Janet"
+    },
+    {
+      "clean_text": "بالكورة؟ مغرومة خاصة خاصة بالكوارجية،",
+      "id": 89,
+      "speaker": "Janet"
+    },
+    {
+      "clean_text": "ومغرومة زيد باللي يلعبوا في الـ",
+      "id": 90,
+      "speaker": "Janet"
+    },
+    {
+      "clean_text": "Promosport ويربحوا، bien sûr، إن شاء الله!",
+      "id": 91,
+      "speaker": "Janet"
+    },
+    {
+      "clean_text": "إن شاء الله، bien sûr، على قريب!",
+      "id": 92,
+      "speaker": "Client"
+    },
+    {
+      "clean_text": "سامحني،",
+      "id": 93,
+      "speaker": "Patient"
+    },
+    {
+      "clean_text": "الـ cabinet متاع docteur سليمان؟ عندي معاه",
+      "id": 94,
+      "speaker": "Patient"
+    },
+    {
+      "clean_text": "موعد! سامحني تفضل، عندو client.",
+      "id": 96,
+      "speaker": "Patient"
+    },
+    {
+      "clean_text": "آش عامل؟ باقي مغروم",
+      "id": 97,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "بالكورة؟ الكورة راهي في دمي، قبل مرتي، قبل",
+      "id": 98,
+      "speaker": "Client"
+    },
+    {
+      "clean_text": "ولادي! آش بيك رانا كي نخسر نبدا مريض، وكي نربح",
+      "id": 99,
+      "speaker": "Client"
+    },
+    {
+      "clean_text": "الدنيا نحفّلها!",
+      "id": 100,
+      "speaker": "Client"
+    },
+    {
+      "clean_text": "آه راني نشوف فيك مريض برشا هالأيامات!",
+      "id": 101,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "الكل من l'entraîneur الجديد! طردوا l'entraîneur",
+      "id": 102,
+      "speaker": "Client"
+    },
+    {
+      "clean_text": "اللولاني وجبنا واحد بلغاري كان يـ entraîner في",
+      "id": 103,
+      "speaker": "Client"
+    },
+    {
+      "clean_text": "الكاميرون،",
+      "id": 104,
+      "speaker": "Client"
+    },
+    {
+      "clean_text": "الـ équipe دخّلها في بعضها، ولّينا كي نخسروا أربعة بلاش",
+      "id": 105,
+      "speaker": "Client"
+    },
+    {
+      "clean_text": "نفرحوا! لا الأولاد اليوم لعبوا مليح،",
+      "id": 106,
+      "speaker": "Client"
+    },
+    {
+      "clean_text": "défense باهية، goal باهي، خسرنا أربعة برك!",
+      "id": 107,
+      "speaker": "Client"
+    },
+    {
+      "clean_text": "هاني نشوف في... ما",
+      "id": 108,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "تشوفيش، من غير ما تشوفي! الـ équipe متاعنا طايحة،",
+      "id": 109,
+      "speaker": "Client"
+    },
+    {
+      "clean_text": "طايحة كي نجيب لها عشرين عزّام! انت هو المدلّك",
+      "id": 110,
+      "speaker": "Client"
+    },
+    {
+      "clean_text": "متاعنا يلزم يحلّ كتاب على روحه! أه يا...",
+      "id": 111,
+      "speaker": "Client"
+    },
+    {
+      "clean_text": "ما تدورش، الأمور مضعضعة، خلّيني ساكتة برّا!",
+      "id": 112,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "اسمع، أنا ما كنتش مغروم بالـ Promosport، كنت",
+      "id": 113,
+      "speaker": "Client"
+    },
+    {
+      "clean_text": "نحب الكورة للكرة، مغروم بالكورة هواية، جيت",
+      "id": 114,
+      "speaker": "Client"
+    },
+    {
+      "clean_text": "نشوف نلقى joueur قدّك يتشرى بالملايين، وين",
+      "id": 115,
+      "speaker": "Client"
+    },
+    {
+      "clean_text": "السوايع اللي ضيّعتها في الـ terrains،",
+      "id": 116,
+      "speaker": "Client"
+    },
+    {
+      "clean_text": "في القهاوي نحكي على الكورة، كان",
+      "id": 117,
+      "speaker": "Client"
+    },
+    {
+      "clean_text": "حسبوهم سوايع زايدة، صدّقيني راني نحوس في كرهبة!",
+      "id": 118,
+      "speaker": "Client"
+    },
+    {
+      "clean_text": "ما تقوليش انت زادة تحب تولّي كوارجي؟",
+      "id": 119,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "من وقتاش حسب رايك حسّيت بروح المبادرة متاعك",
+      "id": 120,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "طلعت؟ سامحني، انقطعت منذ أن عيّنت الإدارة",
+      "id": 121,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "شابّا في منصب رئيس قسم عوضا عنّي. أم، صحيح.",
+      "id": 122,
+      "speaker": "Patient"
+    },
+    {
+      "clean_text": "هذا الشاب له شهائد عليا أكثر منّي، ولكني",
+      "id": 123,
+      "speaker": "Patient"
+    },
+    {
+      "clean_text": "أنا أكثر منه أقدمية وخبرة في منصبي. أم.",
+      "id": 124,
+      "speaker": "Patient"
+    },
+    {
+      "clean_text": "وبربي قلّي الشاب هذا...",
+      "id": 125,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "واصل. زد إلى ذلك أنه لا يحسن العربية مثلي!",
+      "id": 126,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "أفتتصوّر يا docteur كيف يمكن له أن يبدي رأيا",
+      "id": 127,
+      "speaker": "Patient"
+    },
+    {
+      "clean_text": "في تقرير لا يحسن قراءته؟ يا سبحان الله!",
+      "id": 128,
+      "speaker": "Patient"
+    },
+    {
+      "clean_text": "لربّما عنده des idées neuves! أرجوك docteur، خاطبني",
+      "id": 129,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "بلغة الأجداد! سامحني سامحني، تفضل واصل،",
+      "id": 130,
+      "speaker": "Patient"
+    },
+    {
+      "clean_text": "سيدي واصل! وتفاقمت وتكاثفت الخلافات بيني",
+      "id": 131,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "وبين رئيس القسم",
+      "id": 132,
+      "speaker": "Patient"
+    },
+    {
+      "clean_text": "الجديد، فنُعِتّ بالرجعية...",
+      "id": 133,
+      "speaker": "Patient"
+    },
+    {
+      "clean_text": "وبالركون إلى الراحة إلى أن يأتي ما يخالف",
+      "id": 134,
+      "speaker": "Patient"
+    },
+    {
+      "clean_text": "ذلك! أيوا، مالّا انت توا في الـ frigo؟ سامحني؟",
+      "id": 135,
+      "speaker": "Patient"
+    },
+    {
+      "clean_text": "نقصد في...",
+      "id": 136,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "في congé منذ ستة أشهر! أيوا، بالله ورغم انعدام",
+      "id": 137,
+      "speaker": "Patient"
+    },
+    {
+      "clean_text": "روح المبادرة اللي عندك قاعد تخلّص؟ من حسن",
+      "id": 138,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "حظّي. إذا أنت تشكو من انعدام روح المبادرة؟",
+      "id": 139,
+      "speaker": "Patient"
+    },
+    {
+      "clean_text": "لا يا docteur، لقد استرجعتها منذ مدّة، ويا",
+      "id": 140,
+      "speaker": "Patient"
+    },
+    {
+      "clean_text": "ليته ما حصل، في اليوم الوحيد الذي استرجعت",
+      "id": 141,
+      "speaker": "Patient"
+    },
+    {
+      "clean_text": "فيه روح المبادرة! إيه، نعم؟ ذهبت مباشرة إلى",
+      "id": 142,
+      "speaker": "Patient"
+    },
+    {
+      "clean_text": "رئيس",
+      "id": 143,
+      "speaker": "Patient"
+    },
+    {
+      "clean_text": "القسم...",
+      "id": 144,
+      "speaker": "Patient"
+    },
+    {
+      "clean_text": "فنطحته! نعم، ضربته برأسي ضربة أفقدته أسنانه",
+      "id": 145,
+      "speaker": "Patient"
+    },
+    {
+      "clean_text": "الأربعة، فنصحني المحامي",
+      "id": 146,
+      "speaker": "Patient"
+    },
+    {
+      "clean_text": "بالذهاب مباشرة ورأسا إلى طبيب",
+      "id": 147,
+      "speaker": "Patient"
+    },
+    {
+      "clean_text": "نفساني كي يثبت في تقرير طبي أني أشكو من",
+      "id": 148,
+      "speaker": "Patient"
+    },
+    {
+      "clean_text": "اضطرابات نفسية وأني في حالة كآبة وإحباط،",
+      "id": 149,
+      "speaker": "Patient"
+    },
+    {
+      "clean_text": "وهذا منذ أن خرجت في عطلة إجبارية. خرجت في",
+      "id": 150,
+      "speaker": "Patient"
+    },
+    {
+      "clean_text": "عطلة إجبارية بعد ما ضربت الراجل، دخلته للسبيطار،",
+      "id": 151,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "وبعثك لـ l'avocat متاعك باش نعطيك certificat",
+      "id": 152,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "médical؟ docteur، أنا لم أطلب منك سوى القيام",
+      "id": 153,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "بعملك، وأنا إنسان واضح. par contre انت عندك",
+      "id": 154,
+      "speaker": "Patient"
+    },
+    {
+      "clean_text": "شوية بزايد كروح المبادرة في الـ coup de boule،",
+      "id": 155,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "وعاملي فيها مؤدّب وتتكلم بالعربية، اخرج، اخرج!",
+      "id": 156,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "docteur، لا أسمح لك بذلك، من فضلك! قلتلك اخرج!",
+      "id": 157,
+      "speaker": "Patient"
+    },
+    {
+      "clean_text": "كل شي نعدّيه إلّا يجي واحد يستعملني في",
+      "id": 158,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "مضرة، بالسياسة يا سي الصالح، شبيك...",
+      "id": 159,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "صالح، تحب تفلّم عليّ؟ تعملي فيها عمر",
+      "id": 160,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "الشريف تمثّل؟ أنا شريف ونصّ! يا سيدي، نصّ ساعة",
+      "id": 161,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "نسمع فيك بكلّ جوارحي ومن بعد...",
+      "id": 162,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "مخّك يسلّم عليك العقل! حسبي الله ونعم",
+      "id": 163,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "الوكيل، حسبي الله ونعم الوكيل!",
+      "id": 164,
+      "speaker": "Patient"
+    },
+    {
+      "clean_text": "سيّدتي،",
+      "id": 165,
+      "speaker": "Client"
+    },
+    {
+      "clean_text": "كيف نحب نولّي مليونير، مليونير ضربة واحدة؟",
+      "id": 166,
+      "speaker": "Client"
+    },
+    {
+      "clean_text": "شدّ، شوفي وراق الـ Promosport فيهم",
+      "id": 167,
+      "speaker": "Client"
+    },
+    {
+      "clean_text": "حاجة؟ هاني نشوف على...",
+      "id": 168,
+      "speaker": "Client"
+    },
+    {
+      "clean_text": "آش؟ يا هاشمي، ما ريت شي!",
+      "id": 169,
+      "speaker": "Janet"
+    },
+    {
+      "clean_text": "ما حطّيت colonne واحدة شي وتقول يا هاشمي",
+      "id": 170,
+      "speaker": "Janet"
+    },
+    {
+      "clean_text": "شي؟ آش نعمل ها، نعمل وريقات آخرين؟ لا، زيد...",
+      "id": 171,
+      "speaker": "Client"
+    },
+    {
+      "clean_text": "المشكلة مش في الأوراق، مالّا في الشيء، فيك انت!",
+      "id": 172,
+      "speaker": "Janet"
+    },
+    {
+      "clean_text": "آش؟ المرّة هذي يديك يا هاشمي، يديك ما همش عاقدين",
+      "id": 173,
+      "speaker": "Janet"
+    },
+    {
+      "clean_text": "النيّة! وكيفاش يعقدوها النيّة؟ تعطي حاجة باش",
+      "id": 174,
+      "speaker": "Janet"
+    },
+    {
+      "clean_text": "تربح! نعطي حاجة؟ نتصدّق بحاجة باش نربح الـ Promosport",
+      "id": 175,
+      "speaker": "Janet"
+    },
+    {
+      "clean_text": "انت؟ لا ما فهمتنيش، نقصد تعطي قطعة من",
+      "id": 176,
+      "speaker": "Client"
+    },
+    {
+      "clean_text": "حوايجك اللي شايدتك التابعة، مريولك هذا",
+      "id": 177,
+      "speaker": "Janet"
+    },
+    {
+      "clean_text": "مثلا، وزيد خايب، مخيّب منظره عاد، بلا",
+      "id": 178,
+      "speaker": "Janet"
+    },
+    {
+      "clean_text": "بخصك! المريول متاع الجمعية متاعي نسلّم فيه؟",
+      "id": 179,
+      "speaker": "Janet"
+    },
+    {
+      "clean_text": "تاو ترتاح، وشكون يعرف، حتى من التابعة للـ équipe",
+      "id": 180,
+      "speaker": "Janet"
+    },
+    {
+      "clean_text": "متاعك تتنحّى! هذاكا نبات نصبح بيه، حتى للخدمة",
+      "id": 181,
+      "speaker": "Janet"
+    },
+    {
+      "clean_text": "نمشي بيه، شبيك؟ راهو حتى في الغسلان نغسله",
+      "id": 182,
+      "speaker": "Client"
+    },
+    {
+      "clean_text": "بالماء بركة باش ما يبلاش بالصابون، والفرك",
+      "id": 183,
+      "speaker": "Client"
+    },
+    {
+      "clean_text": "ما نفركش باش ما يتهرّاش، إيه، ررر...",
+      "id": 184,
+      "speaker": "Client"
+    },
+    {
+      "clean_text": "نشمّ، نقصد نفهم، نفهم في مشاعرك وأحاسيسك،",
+      "id": 185,
+      "speaker": "Janet"
+    },
+    {
+      "clean_text": "أمّا هاني قلتلك!",
+      "id": 186,
+      "speaker": "Janet"
+    },
+    {
+      "clean_text": "قلتلك...",
+      "id": 187,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "إيه انت...",
+      "id": 188,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "صديقك...",
+      "id": 189,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "مسّيك...",
+      "id": 190,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "عسلامة، أنا اللي جيتك الجمعة اللي فاتت،",
+      "id": 191,
+      "speaker": "Client"
+    },
+    {
+      "clean_text": "عمّرتلي ورقة الـ Promosport، تفكّرني؟",
+      "id": 192,
+      "speaker": "Client"
+    },
+    {
+      "clean_text": "تذكّرتك، وعندك برشا تستنّى فيّ؟",
+      "id": 193,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "ويني؟",
+      "id": 194,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "تعرف...",
+      "id": 195,
+      "speaker": "Client"
+    },
+    {
+      "clean_text": "ربحنا! الورقة اللي عمّرتها انت ربحت! ما ربحتش",
+      "id": 196,
+      "speaker": "Client"
+    },
+    {
+      "clean_text": "برشا...",
+      "id": 197,
+      "speaker": "Client"
+    },
+    {
+      "clean_text": "ربحت، وهاو جبتلك",
+      "id": 198,
+      "speaker": "Client"
+    },
+    {
+      "clean_text": "cadeau!",
+      "id": 199,
+      "speaker": "Client"
+    },
+    {
+      "clean_text": "وزادة نحب نستدعاك تتعشّى معايا الليلة في",
+      "id": 200,
+      "speaker": "Client"
+    },
+    {
+      "clean_text": "أعزّ restaurant! يا راجل حشّمتني، ياخي أنا آش",
+      "id": 201,
+      "speaker": "Client"
+    },
+    {
+      "clean_text": "عملت معاك؟ إيه شوف،",
+      "id": 202,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "شوف!",
+      "id": 203,
+      "speaker": "Client"
+    },
+    {
+      "clean_text": "هاولك! والله حشّمتني، مش حشّمتني برك، حرقتني، آش...",
+      "id": 204,
+      "speaker": "Sboui"
+    }
+  ],
+  "scenes": [
+    {
+      "characters": [],
+      "end_sec": 47,
+      "location": "Title Sequence",
+      "start_sec": 5,
+      "summary_en": "The opening title sequence of Choufli Hal Episode 6 plays with the iconic theme song.",
+      "summary_fr": "Le générique d'ouverture de l'épisode 6 de Choufli Hal passe avec la chanson emblématique.",
+      "tags": [
+        "Choufli Hal",
+        "opening theme",
+        "intro",
+        "générique",
+        "شوفلي حل",
+        "جينيريك",
+        "choufli hal ep 6",
+        "Tunisian sitcom"
+      ],
+      "title_en": "Choufli Hal Opening Theme",
+      "title_fr": "Générique d'ouverture de Choufli Hal"
+    },
+    {
+      "characters": [
+        "Sboui",
+        "Client"
+      ],
+      "end_sec": 180,
+      "location": "Slimen's Clinic - Reception",
+      "start_sec": 73,
+      "summary_en": "Hachmi, a football-obsessed client wearing his team's jersey, borrows a pen (stylo) from Sboui at the clinic reception and begs him to fill out a Promosport betting column. Although Sboui insists he knows nothing about football, Hachmi forces him to guess randomly and tells him to always mark his favorite team as losing.",
+      "summary_fr": "Hachmi, un client passionné de football portant le maillot de son équipe, emprunte un stylo à Sboui à l'accueil du cabinet et le supplie de remplir une colonne de Promosport. Bien que Sboui avoue ne rien connaître au football, Hachmi le pousse à cocher au hasard en lui demandant de toujours mettre son équipe perdante.",
+      "tags": [
+        "Sboui",
+        "Hachmi",
+        "Promosport",
+        "football",
+        "stylo",
+        "السبوعي",
+        "بروموسبور",
+        "كورة",
+        "مريول",
+        "sboui promosport",
+        "kouret koura"
+      ],
+      "title_en": "Hachmi Asks Sboui to Fill Out His Promosport Ticket",
+      "title_fr": "Hachmi demande à Sboui de remplir son bulletin Promosport"
+    },
+    {
+      "characters": [
+        "Slimen",
+        "Patient"
+      ],
+      "end_sec": 358,
+      "location": "Slimen's Clinic - Office",
+      "start_sec": 195,
+      "summary_en": "In Slimen's office, patient Si Naim mourns the death of Bambi, the 42-year-old elephant at Tunis's Belvedere Zoo whom he visited every birthday for a photo, explaining she died after falling into the enclosure ditch (fosse) due to declining popularity. Slimen comically speculates about cholesterol and heart failure while reminiscing about the old lion eating persimmons, monkeys throwing persimmons at visitors, and suggesting the zoo sell its extra sheep at the livestock market (Rahba).",
+      "summary_fr": "Dans le cabinet de Slimen, le patient Si Naim pleure la mort de Bambi, l'éléphante de 42 ans du zoo du Belvédère à Tunis avec qui il prenait une photo à chaque anniversaire, expliquant qu'elle est tombée dans la fosse par tristesse face à la baisse de fréquentation. Slimen évoque avec humour le cholestérol, le vieux lion qui mange du kaki, les singes qui jettent des fruits sur les visiteurs, et suggère au zoo de vendre ses moutons à la Rahba.",
+      "tags": [
+        "Slimen",
+        "Si Naim",
+        "Belvedere Zoo",
+        "Bambi elephant",
+        "persimmon kaki",
+        "سليمان",
+        "البلفيدير",
+        "بامبي الفيلة",
+        "الرحبة",
+        "slimen naim belfidir",
+        "fosse"
+      ],
+      "title_en": "Si Naim Mourns Bambi the Belvedere Zoo Elephant",
+      "title_fr": "Si Naim pleure la mort de Bambi, l'éléphante du Belvédère"
+    },
+    {
+      "characters": [
+        "Janet",
+        "Sboui",
+        "Client",
+        "Patient"
+      ],
+      "end_sec": 438,
+      "location": "Slimen's Clinic - Reception",
+      "start_sec": 360,
+      "summary_en": "While counting coins and doing fortune-telling, Janet mocks Sboui for filling out Hachmi's Promosport ticket, boasting that she understands football and footballers far better than Sboui and hoping Hachmi wins. Meanwhile, a new formal patient arrives at the clinic reception asking for Doctor Slimen's office for his appointment.",
+      "summary_fr": "En comptant des pièces lors d'une séance de voyance, Janet se moque de Sboui qui remplit le bulletin Promosport de Hachmi, se vantant de mieux s'y connaître que lui en football et en joueurs. Pendant ce temps, un nouveau patient très formel arrive à l'accueil en demandant le cabinet du docteur Slimen pour son rendez-vous.",
+      "tags": [
+        "Janet",
+        "Sboui",
+        "Hachmi",
+        "Promosport",
+        "appointment",
+        "خالتي جنات",
+        "السبوعي",
+        "كوارجية",
+        "موعد",
+        "janet promosport",
+        "cabinet slimen"
+      ],
+      "title_en": "Janet Boasts About Football Knowledge as a Patient Arrives",
+      "title_fr": "Janet se vante de connaître le foot tandis qu'un patient arrive"
+    },
+    {
+      "characters": [
+        "Client",
+        "Unknown"
+      ],
+      "end_sec": 528,
+      "location": "Slimen's Clinic - Waiting Room",
+      "start_sec": 457,
+      "summary_en": "Hachmi complains passionately about how his football team collapsed after sacking their coach and hiring a Bulgarian coach from Cameroon, joking that losing 4-0 now feels like a great result and that their masseur needs a spiritual amulet. He explains that he was never a gambler by nature, only someone who loved football as a hobby and spent countless hours in stadiums and cafés.",
+      "summary_fr": "Hachmi se plaint avec passion de la chute de son équipe de football après le renvoi de l'entraîneur et le recrutement d'un technicien bulgare passé par le Cameroun, plaisantant qu'une défaite 4-0 est devenue une victoire et que le masseur a besoin d'un talisman. Il explique qu'il n'était pas joueur de Promosport à l'origine mais un vrai passionné de ballon rond.",
+      "tags": [
+        "Hachmi",
+        "football team",
+        "Bulgarian coach",
+        "Cameroon",
+        "4-0 loss",
+        "كورة",
+        "بلغاري",
+        "مدلك",
+        "عزام",
+        "koura promosport",
+        "entraineur bulgare"
+      ],
+      "title_en": "Hachmi Vents About His Losing Football Team and Coach",
+      "title_fr": "Hachmi se plaint de son équipe et du nouvel entraîneur"
+    },
+    {
+      "characters": [
+        "Slimen",
+        "Patient"
+      ],
+      "end_sec": 713,
+      "location": "Slimen's Clinic - Office",
+      "start_sec": 532,
+      "summary_en": "Si Salah, a pompous bureaucrat who insists Slimen speak strictly in Classical Arabic, complains that management sidelined him (في الـ frigo) by appointing a younger department head with weak Arabic. When Slimen learns Si Salah \"regained his initiative\" by headbutting his boss (coup de boule) and knocking out four teeth, and was sent by his lawyer to obtain a fake psychiatric medical certificate, Slimen furiously kicks him out of his office.",
+      "summary_fr": "Si Salah, un bureaucrate rigide exigeant que Slimen s'exprime uniquement en arabe littéraire, se plaint d'avoir été mis au placard (frigo) au profit d'un jeune chef de service maîtrisant mal l'arabe. En apprenant que Si Salah a « retrouvé l'esprit d'initiative » en donnant un coup de boule à son supérieur et que son avocat l'envoie obtenir un faux certificat médical, Slimen le met dehors avec colère.",
+      "tags": [
+        "Slimen",
+        "Si Salah",
+        "Classical Arabic",
+        "headbutt coup de boule",
+        "certificat médical",
+        "سليمان",
+        "لغة الأجداد",
+        "نطحة",
+        "فريجو",
+        "slimen arabe littéraire",
+        "coup de boule"
+      ],
+      "title_en": "The Classical-Arabic Bureaucrat Who Headbutted His Boss",
+      "title_fr": "Le bureaucrate arabophone qui a donné un coup de boule à son chef"
+    },
+    {
+      "characters": [
+        "Client",
+        "Janet"
+      ],
+      "end_sec": 815,
+      "location": "Slimen's Clinic",
+      "start_sec": 722,
+      "summary_en": "Desperate to become a millionaire overnight, Hachmi shows Janet his Promosport tickets, and she diagnoses that bad luck (التابعة) is blocking him because he won't give away a personal item to break the curse. Janet points at his smelly, unwashed football jersey—which Hachmi refuses to part with and only rinses in plain water without soap—leading to a comic slip where Janet says \"I smell—I mean I understand your feelings.\"",
+      "summary_fr": "Désespéré de devenir millionnaire d'un coup, Hachmi montre ses tickets Promosport à Janet, qui affirme que la poisse (tabaa) le poursuit tant qu'il ne donne pas un vêtement personnel pour conjurer le sort. Janet cible son maillot de football sale et malodorant—que Hachmi refuse de laver au savon pour ne pas l'abîmer—provoquant un lapsus hilarant de Janet qui dit « je sens... enfin je comprends tes sentiments ».",
+      "tags": [
+        "Janet",
+        "Hachmi",
+        "fortune teller",
+        "Promosport",
+        "unwashed jersey",
+        "جنات",
+        "التابعة",
+        "مريول الجمعية",
+        "نشم نفهم",
+        "janet hachmi meryoul",
+        "tabaa"
+      ],
+      "title_en": "Janet Tells Hachmi's Fortune and Targets His Smelly Jersey",
+      "title_fr": "Janet lit l'avenir de Hachmi et vise son maillot sale"
+    },
+    {
+      "characters": [
+        "Client",
+        "Sboui"
+      ],
+      "end_sec": 892,
+      "location": "Slimen's Clinic - Reception",
+      "start_sec": 822,
+      "summary_en": "A week later, an ecstatic Hachmi returns to the clinic reception to tell Sboui that the Promosport ticket Sboui filled out for him actually won. Hachmi presents Sboui with a gift (cadeau) and invites him to dinner at a top restaurant, leaving Sboui deeply flattered and bashful.",
+      "summary_fr": "Une semaine plus tard, Hachmi revient ravi à l'accueil du cabinet annoncer à Sboui que le bulletin Promosport qu'il avait rempli a gagné. Hachmi lui offre un cadeau et l'invite à dîner le soir même dans un grand restaurant, laissant Sboui tout gêné et ému.",
+      "tags": [
+        "Sboui",
+        "Hachmi",
+        "Promosport win",
+        "gift cadeau",
+        "restaurant invitation",
+        "السبوعي",
+        "كادو",
+        "ربحنا",
+        "حشمتني",
+        "sboui cadeau promosport",
+        "hachmi dinner"
+      ],
+      "title_en": "Hachmi Returns With a Gift After Winning Promosport",
+      "title_fr": "Hachmi revient avec un cadeau après avoir gagné au Promosport"
+    }
+  ]
+}

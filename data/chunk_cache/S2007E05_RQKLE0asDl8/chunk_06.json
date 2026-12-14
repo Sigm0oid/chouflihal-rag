@@ -1,0 +1,77 @@
+{
+  "lines": [
+    {
+      "end_sec": 4,
+      "speaker": "Slimen",
+      "start_sec": 0,
+      "text": "تي عزوزي زادة تبارك الله عليك! ما سكتليش..."
+    },
+    {
+      "end_sec": 7,
+      "speaker": "Slimen",
+      "start_sec": 4,
+      "text": "وشفتني أنا كيفاش زادة... حي! أوو! شعملتلك!"
+    },
+    {
+      "end_sec": 11,
+      "speaker": "Zina",
+      "start_sec": 7,
+      "text": "الليلة هاذي، ما نعرفش كيفاش باش نبرّد ويجيني النوم!"
+    }
+  ],
+  "scenes": [
+    {
+      "characters": [
+        "Slimen",
+        "Zina"
+      ],
+      "end_sec": 16,
+      "location": "Slimen and Zina's bedroom",
+      "start_sec": 0,
+      "summary_en": "In their bedroom at night at the end of the episode, Slimen chuckles nervously while teasing Zina about not keeping quiet, then yelps in pain and asks what he did to her when she hits or nudges him. Frustrated and wide awake, Zina complains that she has no idea how she will calm down and manage to fall asleep tonight as Slimen lets out a tired sigh.",
+      "summary_fr": "Dans leur chambre à coucher la nuit à la fin de l'épisode, Slimen rit nerveusement en taquinant Zina sur le fait qu'elle ne s'est pas tue, puis pousse un cri de douleur en lui demandant ce qu'il lui a fait lorsqu'elle le frappe ou le pousse. Exaspérée, Zina se plaint de ne pas savoir comment elle va se calmer et réussir à s'endormir ce soir, tandis que Slimen soupire.",
+      "tags": [
+        "Slimen",
+        "Zina",
+        "bedroom",
+        "argument",
+        "sleep",
+        "insomnia",
+        "couple banter",
+        "chambre à coucher",
+        "dispute",
+        "sommeil",
+        "سليمان",
+        "زينة",
+        "النوم",
+        "nawm",
+        "rقد",
+        "bit noum"
+      ],
+      "title_en": "Slimen and Zina's Late-Night Bedroom Banter and Sleeplessness",
+      "title_fr": "Dispute nocturne et insomnie de Slimen et Zina dans la chambre"
+    },
+    {
+      "characters": [],
+      "end_sec": 120,
+      "location": "Closing credits",
+      "start_sec": 16,
+      "summary_en": "The episode transitions into the closing credits accompanied by the upbeat Choufli Hal instrumental and vocal theme song featuring the repeated chorus \"Choufli Hal.\"",
+      "summary_fr": "L'épisode se termine sur le générique de fin accompagné de la chanson thématique entraînante de Choufli Hal avec le refrain répété « Choufli Hal ».",
+      "tags": [
+        "Choufli Hal",
+        "closing credits",
+        "theme song",
+        "outro music",
+        "générique de fin",
+        "musique",
+        "شوفلي حل",
+        "شارة النهاية",
+        "choufli hal",
+        "generique"
+      ],
+      "title_en": "Closing Credits and Choufli Hal Theme Song",
+      "title_fr": "Générique de fin et chanson thème de Choufli Hal"
+    }
+  ]
+}

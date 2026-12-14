@@ -1,0 +1,127 @@
+{
+  "lines": [
+    {
+      "end_sec": 4,
+      "speaker": "Slimen",
+      "start_sec": 0,
+      "text": "باهي... على كلّ، اش بش نعمل؟"
+    },
+    {
+      "end_sec": 11,
+      "speaker": "Slimen",
+      "start_sec": 4,
+      "text": "موش كاتبة، موش كاتبة، لعلّ فيها خير. إن شاء الله مرّة أخرى. باهي، merci."
+    },
+    {
+      "end_sec": 17,
+      "speaker": "Slimen",
+      "start_sec": 12,
+      "text": "آي، تهنّى يا سيدي! ريت جرايركم؟!"
+    },
+    {
+      "end_sec": 24,
+      "speaker": "Slimen",
+      "start_sec": 17,
+      "text": "بطّلت المشية، annulée! على خاطر الطلاين بعثوا الاستدعاءات مخرّ، و les visas ما يحضروش. طالع!"
+    },
+    {
+      "end_sec": 35,
+      "speaker": "Zina",
+      "start_sec": 32,
+      "text": "سامحني سليمان، أنا غالطة."
+    },
+    {
+      "end_sec": 42,
+      "speaker": "Zina",
+      "start_sec": 36,
+      "text": "اش قولك كان نفديوها ونخرجوا نتعشّاو مع بعضنا راس راس؟ أه؟ وأنا اللي نخلّص."
+    },
+    {
+      "end_sec": 48,
+      "speaker": "Slimen",
+      "start_sec": 43,
+      "text": "الليلة؟ الليلة ما نجمش، راسي يوجع."
+    },
+    {
+      "end_sec": 51,
+      "speaker": "Slimen",
+      "start_sec": 48,
+      "text": "عندي... une migraine."
+    },
+    {
+      "end_sec": 73,
+      "speaker": "Unknown",
+      "start_sec": 63,
+      "text": "شوف شوف شوف، شوف لي حل! شوف لي حل! شوف شوف شوف، شوف لي حل! شوف لي حل!"
+    },
+    {
+      "end_sec": 83,
+      "speaker": "Unknown",
+      "start_sec": 73,
+      "text": "شوف شوف شوف، شوف لي حل! شوف لي حل! شوف شوف شوف، شوف لي حل!"
+    },
+    {
+      "end_sec": 106,
+      "speaker": "Unknown",
+      "start_sec": 96,
+      "text": "شوف، شوف لي حل! شوف لي حل! شوف، شوف لي حل! شوف لي حل!"
+    },
+    {
+      "end_sec": 115,
+      "speaker": "Unknown",
+      "start_sec": 106,
+      "text": "شوف، شوف لي حل! شوف لي حل! شوف، شوف لي حل!"
+    }
+  ],
+  "scenes": [
+    {
+      "characters": [
+        "Slimen",
+        "Zina"
+      ],
+      "end_sec": 51,
+      "location": "Slimen's house (living room / stairs)",
+      "start_sec": 0,
+      "summary_en": "On the phone in his living room, Slimen learns his trip to Italy is canceled because the invitations arrived late and the visas will not be ready in time, grumbling about the fallout before heading toward the stairs. Zina walks down the stairs in heels, apologizes to Slimen, and suggests making up for it with a one-on-one dinner where she pays. Slimen declines for the evening, claiming his head hurts and he has a migraine.",
+      "summary_fr": "Au téléphone dans son salon, Slimen apprend que son voyage en Italie est annulé car les invitations sont arrivées en retard et les visas ne seront pas prêts à temps, râlant contre la situation avant de se diriger vers l'escalier. Zina descend les escaliers, s'excuse et propose de se rattraper avec un dîner en tête-à-tête où elle paie. Slimen refuse pour ce soir en disant qu'il a mal à la tête et une migraine.",
+      "tags": [
+        "canceled trip",
+        "Italy visa",
+        "apology dinner",
+        "migraine excuse",
+        "voyage annulé",
+        "dîner en tête-à-tête",
+        "بطلت المشية",
+        "فيزا الطلاين",
+        "نتعشاو راس راس",
+        "عندي ميقران",
+        "visas annulés",
+        "sliimen w zina"
+      ],
+      "title_en": "Canceled Italy Trip and Slimen's Migraine Excuse",
+      "title_fr": "Voyage en Italie annulé et l'excuse de la migraine de Slimen"
+    },
+    {
+      "characters": [
+        "Unknown"
+      ],
+      "end_sec": 115,
+      "location": "Closing credits",
+      "start_sec": 51,
+      "summary_en": "The episode wraps up with the upbeat closing credits sequence featuring the signature 'Choufli Hal' theme song, complete with synthesizer riffs and the recurring chorus vocals.",
+      "summary_fr": "L'épisode se termine sur le générique de fin accompagné de la chanson phare « Choufli Hal », avec ses rythmes entraînants et ses refrains en chœur.",
+      "tags": [
+        "closing credits",
+        "theme song",
+        "générique de fin",
+        "chanson Choufli Hal",
+        "جينيريك شوفلي حل",
+        "شوف لي حل",
+        "choufli hal outro",
+        "mosalsel tunsi"
+      ],
+      "title_en": "Closing Credits and Choufli Hal Theme Song",
+      "title_fr": "Générique de fin et chanson Choufli Hal"
+    }
+  ]
+}

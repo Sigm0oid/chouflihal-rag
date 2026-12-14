@@ -1,0 +1,665 @@
+{
+  "lines": [
+    {
+      "clean_text": "زعما ما يجيش مقال؟",
+      "id": 413,
+      "speaker": "Guest"
+    },
+    {
+      "clean_text": "هذا يا سي سليمان، ونعرفك ضيوف... نعم، نعم، نعم.",
+      "id": 414,
+      "speaker": "Guest"
+    },
+    {
+      "clean_text": "تقصد لي شكون فك صاحبو؟ وشكون ياها اللي يجيوني",
+      "id": 415,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "بالصف ويلقاو راحتهم ويمشيو؟",
+      "id": 416,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "ساعات يرتاحولي. على كل حال ها هو احكي مع الراجل وارتاح",
+      "id": 417,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "مني ضربة وحدة، آه contrat أو حاجة",
+      "id": 418,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "تخصني. اسمع يا أستاذ، كانك ناوي باش تعمل لي",
+      "id": 419,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "هالـ interview، تبعني ما عنديش برشا وقت.",
+      "id": 420,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "Bon docteur، في وديعة ربي، يخرج الـ article تو",
+      "id": 421,
+      "speaker": "Guest"
+    },
+    {
+      "clean_text": "نكلمك",
+      "id": 422,
+      "speaker": "Guest"
+    },
+    {
+      "clean_text": "بالتليفون.",
+      "id": 423,
+      "speaker": "Guest"
+    },
+    {
+      "clean_text": "تفضلي خالتي جنات. نعم؟ قبيلي قعدت نعمر شوية",
+      "id": 424,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "في الـ fichette بتاعك، وما حبتش تعاونني، هكاكا كي تبدى ثمة",
+      "id": 425,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "حاجة مش حاطة فيها خشمها تزيد تعطلها، تسمع",
+      "id": 426,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "في كلام بالعاني عليك؟ اسكت!",
+      "id": 427,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "كان لا، زيد تعطل ونتفاهم معاك!",
+      "id": 428,
+      "speaker": "Dalenda"
+    },
+    {
+      "clean_text": "من فضلك، طلبني حد؟ — ذكّرني، ذكّرك...",
+      "id": 429,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "إيه، طلبوك! وتوا تحل فمك؟ شبيك ما دخلتهاش في الـ",
+      "id": 430,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "bureau؟",
+      "id": 431,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "تكونشي في consultation! — لا، محسوب كان جيت في",
+      "id": 432,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "consultation تمنعها انت من الدخول؟ باهي، واللي طلبك",
+      "id": 433,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "شوصاك؟ — قالت لي: الدكتور هوني؟ قلت لها: تراه... علاش",
+      "id": 434,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "علقت؟",
+      "id": 435,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "شكون؟ مش المريض بتاع الصباح هو اللي طلبني؟",
+      "id": 436,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "لا لا، يظهر لي هذي مدام حنان. — شنوة، مدام حنان؟!",
+      "id": 437,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "هذاك اللي ناقصني توا، هذاك اللي ناقصني! وزيد",
+      "id": 438,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "قلت لها هوني؟ ما تنجمش تشاور قبل؟ ها برا للدار!",
+      "id": 439,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "برا فيسع، امشي لأمي اسألها: طلبني حد غادي؟",
+      "id": 440,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "فيسع!",
+      "id": 441,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "أما ما طلبنيش، تو قدّر",
+      "id": 442,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "ربي ونرتاح منهم.",
+      "id": 443,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "ألو؟ على",
+      "id": 444,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "السلامة docteur سليمان، لبيض معاك، حبيت",
+      "id": 445,
+      "speaker": "Patient"
+    },
+    {
+      "clean_text": "نكلمك على...",
+      "id": 446,
+      "speaker": "Patient"
+    },
+    {
+      "clean_text": "الكذب؟ علّق؟ لا، التليفون قص!",
+      "id": 447,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "مية في المية!",
+      "id": 448,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "أمي!",
+      "id": 449,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "أمي، أختي زينب، أمي هوني؟ — خرجت، مشات للحمام.",
+      "id": 450,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "علاه انت؟ — لا لا شيء، سيدي خويا بعثني باش",
+      "id": 451,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "نسأل على حاجة. — على شنوة؟ — ما نجمش نقول لك، هو",
+      "id": 452,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "قال لي اسأل أمي. — ياخي",
+      "id": 453,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "أنا مرته وما يخبي علي شيء، توا تقول لي",
+      "id": 454,
+      "speaker": "Zina"
+    },
+    {
+      "clean_text": "على شنوة يسأل! — مدخلني بيناتكم أنا؟ يا أختي جا شي",
+      "id": 455,
+      "speaker": "Zina"
+    },
+    {
+      "clean_text": "تليفون؟ — هو، وهو شنوة التليفون؟ المهم",
+      "id": 456,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "حضرة جنابه اللي يسأل عليه وريقو شايح! ما",
+      "id": 457,
+      "speaker": "Zina"
+    },
+    {
+      "clean_text": "نعرفش، منين نعرف أنا! توا أجا هنا، وين هارب؟",
+      "id": 458,
+      "speaker": "Zina"
+    },
+    {
+      "clean_text": "يا بنتي مانيش هارب، أنا لازمني نرجع للـ bureau",
+      "id": 459,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "قبل ما تجي مدام حنان! — حنان؟! حنان؟! بالله يا",
+      "id": 460,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "سليمان، صار هكا؟ تجيك السخطة!",
+      "id": 461,
+      "speaker": "Zina"
+    },
+    {
+      "clean_text": "حنان! الله يعينك يا باجي! سي سليمان، كيفاش",
+      "id": 462,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "ما جيت بداية وقت",
+      "id": 463,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "الخدمة، لازم عندك قضية هكا يا باجي؟ — مستستانس",
+      "id": 464,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "نجيك على قضيتي أنا؟ آه، ما جيت بطبيعتي يا",
+      "id": 465,
+      "speaker": "Beji"
+    },
+    {
+      "clean_text": "سيدي سامحني، لا فما واحد من قبيلي نكلم فيه",
+      "id": 466,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "بالتليفون وما نجمتش نتحصل عليه حتى على",
+      "id": 467,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "الـ fixe. — وشي هذاك؟ لازم تسالو فلوس وقاعد يتلمّص",
+      "id": 468,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "منك! — لا يا ولدي، هذا حكاية البشارة اللي",
+      "id": 469,
+      "speaker": "Beji"
+    },
+    {
+      "clean_text": "حبيت نحكي لك عليها وما خلتنيش سيادتك. — تزيد",
+      "id": 470,
+      "speaker": "Beji"
+    },
+    {
+      "clean_text": "تقول لي عليها توا؟ لا لا، نحكي لك عليها بعد",
+      "id": 471,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "الخدمة، وزيدك حنان جايتني! هات هات تليفونك",
+      "id": 472,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "عيش خويا، فما حاجة نحب نتثبت فيها. — قلت لك على قضـ...",
+      "id": 473,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "يا باجي عاد!",
+      "id": 474,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "بربي ألو؟ أهلاً بيك، على السلامة! سامحني قبيلي",
+      "id": 475,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "طلبتك على تليفوني ما نجمتش نتحصل عليك، وليت",
+      "id": 476,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "طلبتك على تليفون صاحبي. لا لا، أنا docteur",
+      "id": 477,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "سليمان...",
+      "id": 478,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "لبيض؟ عاود قص!",
+      "id": 479,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "سامحني باجي، عاود قص! — قص عليك docteur؟ ما فهمتهاش",
+      "id": 480,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "هذي، تلفّة بالطبع تاع المواصفات",
+      "id": 481,
+      "speaker": "Beji"
+    },
+    {
+      "clean_text": "التونسية! — توا فهمت، فهمت! السيد هذا يظهر لي",
+      "id": 482,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "طلع",
+      "id": 483,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "mythomane. — حاجة تتاكل؟ — لا يا باجي، الـ mythomanie هذي",
+      "id": 484,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "مرض الكذب، عفانا وعفاكم الله! — صح عليه،",
+      "id": 485,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "عداها!",
+      "id": 486,
+      "speaker": "Beji"
+    },
+    {
+      "clean_text": "ها ها يا docteur، عليك انت مهفّ هالأمراض!",
+      "id": 487,
+      "speaker": "Beji"
+    },
+    {
+      "clean_text": "هذي اسمها قلت لي عليها مطمان؟ علاش",
+      "id": 488,
+      "speaker": "Beji"
+    },
+    {
+      "clean_text": "ولى...",
+      "id": 489,
+      "speaker": "Beji"
+    },
+    {
+      "clean_text": "شبيك انت؟ — سيدي خويا، جيت جيت! اللطف، مدام",
+      "id": 490,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "حنان، الباب محلول على طول! — وانت وينك، سيدي؟ — سيدي",
+      "id": 491,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "خويا، عسكري كرتونة؟ شفت",
+      "id": 492,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "ترا، جاتك وأختي زينب تبكّي في الباب",
+      "id": 493,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "وبعد... وبعد بدا العياط والناس تتحايل فيك!",
+      "id": 494,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "يظهر لي باش تأكل لك قلبك! — آه، أمال هي تأكل لي قلبي",
+      "id": 495,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "أنا وأنا نأكل قلبك انت، يا سبوعي! متثبت ولا",
+      "id": 496,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "طلعت mythomane طاش مخك زادة؟ والله أنا المهبول",
+      "id": 497,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "اللي نسمع فيكم الزوز، والأخرى عاملة لي شطح",
+      "id": 498,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "بطح غادي في",
+      "id": 499,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "الـ bureau! يا سبوعي، اصبر... لا لا اصبر، باش نشوف",
+      "id": 500,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "حكاية الـ mythomane اللي خذالي... طلعت لي",
+      "id": 501,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "مخي! لا هاذولي إيه، ما عنديش أنا!",
+      "id": 502,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "أهو شوف شوف شوف، شوف لي حل، شوف لي حل، شوف",
+      "id": 503,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "شوف شوف، شوف لي حل، شوف لي حل، شوف شوف شوف",
+      "id": 504,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "شوف لي حل، شوف لي حل، شوف شوف شوف، شوف لي",
+      "id": 505,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "حل.",
+      "id": 506,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "شوف شوف لي حل، شوف لي حل، شوف شوف لي حل",
+      "id": 508,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "شوف لي حل",
+      "id": 509,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "شوف، شوف لي حل، شوف لي حل، شوف لي",
+      "id": 510,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "حل.",
+      "id": 513,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "[موسيقى]",
+      "id": 514,
+      "speaker": "Unknown"
+    }
+  ],
+  "scenes": [
+    {
+      "characters": [
+        "Slimen",
+        "Guest"
+      ],
+      "end_sec": 1664,
+      "location": "Slimen's Clinic",
+      "start_sec": 1622,
+      "summary_en": "Slimen speaks with a visitor about his patients lining up for appointments, a contract, and a planned interview. Short on time, Slimen tells the visitor to follow him, and the man says goodbye, promising to call by phone once the article is published.",
+      "summary_fr": "Slimen discute avec un visiteur de ses patients qui attendent à la file, d'un contrat et d'une interview prévue. Pressé par le temps, Slimen lui demande de le suivre, puis l'homme prend congé en promettant de l'appeler par téléphone dès que l'article sortira.",
+      "tags": [
+        "Slimen",
+        "interview",
+        "article",
+        "contrat",
+        "clinic",
+        "cabinet",
+        "سليمان",
+        "مقال",
+        "تليفون",
+        "Choufli Hal",
+        "choufli hal",
+        "S2005E11"
+      ],
+      "title_en": "Interview and Article Discussion at the Clinic",
+      "title_fr": "Discussion sur une interview et un article au cabinet"
+    },
+    {
+      "characters": [
+        "Slimen",
+        "Sboui",
+        "Janet",
+        "Dalenda",
+        "Patient"
+      ],
+      "end_sec": 1775,
+      "location": "Slimen's Clinic",
+      "start_sec": 1665,
+      "summary_en": "At the clinic reception, Sboui welcomes Aunt Janet while complaining that Dalenda refuses to help him fill out Janet's file (fichette) and deliberately stalls. Slimen comes out asking if anyone called him; furious to learn Madame Hanen rang without Sboui telling him properly, he sends Sboui rushing to Fadhila's house to check for calls, just before a caller named Labiadh rings Slimen and abruptly hangs up.",
+      "summary_fr": "À l'accueil du cabinet, Sboui accueille tata Janet en se plaignant que Dalenda refuse de l'aider à remplir la fichette et fait exprès de ralentir le travail. Slimen sort demander si quelqu'un l'a appelé ; furieux d'apprendre que Madame Hanen a téléphoné sans que Sboui le prévienne correctement, il envoie Sboui chez Fadhila vérifier les appels, juste avant qu'un certain Labiadh n'appelle Slimen puis raccroche brusquement.",
+      "tags": [
+        "Sboui",
+        "Janet",
+        "Dalenda",
+        "Slimen",
+        "Madame Hanen",
+        "fichette",
+        "telephone",
+        "السبوعي",
+        "خالتي جنات",
+        "مدام حنان",
+        "دلندة",
+        "sboui",
+        "khalti janet"
+      ],
+      "title_en": "Reception Tension and Madame Hanen's Phone Call",
+      "title_fr": "Tensions à l'accueil et appel de Madame Hanen"
+    },
+    {
+      "characters": [
+        "Sboui",
+        "Zina"
+      ],
+      "end_sec": 1818,
+      "location": "Fadhila's House",
+      "start_sec": 1776,
+      "summary_en": "Sboui arrives at the house looking for his mother Fadhila, but Zina tells him she is out at the hammam. Refusing to reveal why Slimen sent him, Sboui tries to ask if anyone called, prompting Zina to demand answers and mock him; when Sboui slips that he must get back before Madame Hanen arrives, Zina erupts with jealousy at Hanen's name.",
+      "summary_fr": "Sboui arrive à la maison à la recherche de sa mère Fadhila, mais Zina lui apprend qu'elle est partie au hammam. Sboui refusant de dire pourquoi Slimen l'a envoyé, Zina exige de savoir ce que lui cache son mari ; lorsqu'il lâche qu'il doit rentrer avant l'arrivée de Madame Hanen, Zina explose de jalousie.",
+      "tags": [
+        "Zina",
+        "Sboui",
+        "Fadhila's house",
+        "hammam",
+        "jealousy",
+        "Madame Hanen",
+        "زينة",
+        "السبوعي",
+        "مدام حنان",
+        "الحمام",
+        "jalousie",
+        "zina",
+        "sboui"
+      ],
+      "title_en": "Zina's Jealousy Over Madame Hanen",
+      "title_fr": "La jalousie de Zina à propos de Madame Hanen"
+    },
+    {
+      "characters": [
+        "Slimen",
+        "Beji",
+        "Patient"
+      ],
+      "end_sec": 1928,
+      "location": "Slimen's Clinic",
+      "start_sec": 1819,
+      "summary_en": "Beji drops by the clinic at the start of work hours hoping to share good news (bchara), but Slimen borrows Beji's phone to check if Labiadh is screening his calls. Labiadh answers politely until Slimen gives his name and then hangs up again, leading Slimen to diagnose him with mythomania (mythomane)—which Beji hilariously mistakes for something edible before mangling the term.",
+      "summary_fr": "Beji passe au cabinet en début de journée pour annoncer une bonne nouvelle (bchara), mais Slimen lui emprunte son téléphone pour vérifier si Labiadh filtre ses appels. Labiadh répond aimablement avant de raccrocher dès que Slimen se présente, ce qui pousse Slimen à le diagnostiquer comme mythomane—un mot que Beji prend d'abord pour un plat avant de le déformer.",
+      "tags": [
+        "Beji",
+        "Slimen",
+        "mythomane",
+        "mythomania",
+        "phone prank",
+        "fixe",
+        "الباجي",
+        "سليمان",
+        "ميتومان",
+        "تليفون",
+        "beji matrix",
+        "slimen"
+      ],
+      "title_en": "Beji's Phone Call Exposes the Mythomaniac Patient",
+      "title_fr": "L'appel avec le téléphone de Beji révèle le patient mythomane"
+    },
+    {
+      "characters": [
+        "Slimen",
+        "Sboui",
+        "Beji"
+      ],
+      "end_sec": 1989,
+      "location": "Slimen's Clinic",
+      "start_sec": 1929,
+      "summary_en": "Sboui bursts back into the clinic, reporting that the door was wide open, Madame Hanen is inside, and Zina arrived crying and shouting at the entrance while bystanders tried to intervene. Driven to distraction by Sboui, Zina's scene, Hanen causing a commotion in his office, and the mythomaniac driving him crazy, Slimen loses his temper and heads in to confront the chaos.",
+      "summary_fr": "Sboui revient en panique au cabinet et raconte que la porte était grande ouverte, que Madame Hanen est arrivée et que Zina s'est mise à pleurer et crier à l'entrée sous les yeux des passants. Excédé par Sboui, l'esclandre de Zina, l'agitation de Hanen dans son bureau et le mythomane qui lui fait perdre la tête, Slimen explose et part gérer le chaos.",
+      "tags": [
+        "Sboui",
+        "Slimen",
+        "Zina",
+        "Madame Hanen",
+        "clinic chaos",
+        "argument",
+        "السبوعي",
+        "سليمان",
+        "زينب",
+        "البيرو",
+        "مدام حنان",
+        "عياط"
+      ],
+      "title_en": "Chaos at the Clinic Entrance with Zina and Hanen",
+      "title_fr": "Chaos à l'entrée du cabinet entre Zina et Hanen"
+    },
+    {
+      "characters": [],
+      "end_sec": 2072,
+      "location": "Outro / Closing Credits",
+      "start_sec": 1990,
+      "summary_en": "The classic Choufli Hal closing theme song plays repeatedly over the end credits of episode 11.",
+      "summary_fr": "Le générique de fin emblématique de Choufli Hal retentit sur le générique de l'épisode 11.",
+      "tags": [
+        "Choufli Hal",
+        "outro",
+        "theme song",
+        "credits",
+        "music",
+        "شوفلي حل",
+        "أغنية النهاية",
+        "تتر النهاية",
+        "générique",
+        "choufli hal"
+      ],
+      "title_en": "Choufli Hal Closing Theme Song",
+      "title_fr": "Générique de fin de Choufli Hal"
+    }
+  ]
+}

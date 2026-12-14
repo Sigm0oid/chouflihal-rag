@@ -1,0 +1,397 @@
+# S2006E03 — مسلسل شوفلي حل - الموسم 2006 - الحلقة الثالثة
+
+- **YouTube**: https://www.youtube.com/watch?v=b1aMRo4XhIU
+- **Season**: 2006 | **Episode**: 3 | **Duration**: 33:38
+- **Transcript Source**: `audio_transcribed`
+- **Characters**: Sboui, Beji, Slimen, Dalenda, Guest, Fatma, Fadhila, Janet, Azza, Amani, Zina
+
+**Summary (EN)**: Choufli Hal Opening Theme Song Beji Feeds His Pet Mice Cheese After Bantering with Sboui Dalenda Teaches Slimen How to Use Patient Folders and Internal Messaging Sboui Intercepts and Replies to Messages on Dalenda's Computer Slimen Confronts Dalenda Over the Misunderstood Message Mouse Scare in the Clinic and Dalenda Scolding Sboui Slimen Questions Fatma and Overhears Fadhila's Friendly Call with Zina Late Lunch, Chicken Pun, and Sharing the Crashed Car
+
+**Résumé (FR)**: Générique d'ouverture de Choufli Hal Beji nourrit ses souris avec du fromage après avoir plaisanté avec Sboui Dalenda montre à Slimen comment utiliser les dossiers et la messagerie interne Sboui répond aux messages sur l'ordinateur de Dalenda Slimen s'explique avec Dalenda au sujet du message Panique à cause d'une souris et réprimande de Dalenda Slimen à la maison et l'appel complice entre Fadhila et Zina Déjeuner en retard, blague du poulet et partage de la voiture accidentée
+
+## Scenes Index
+
+- **[00:00–01:24](https://youtu.be/b1aMRo4XhIU?t=0)** — **Choufli Hal Opening Theme Song** (Intro; Unknown)
+  - The opening credits and iconic theme song of the Tunisian sitcom Choufli Hal play, repeating the catchy refrain 'Chouf, chouf, chouf, chouflihal' over upbeat instrumental music.
+- **[01:24–02:47](https://youtu.be/b1aMRo4XhIU?t=84)** — **Beji Feeds His Pet Mice Cheese After Bantering with Sboui** (Street / Beji's workshop; Sboui, Beji)
+  - Sboui stops Beji outside and teases him about his new 'friends'—pet mice gifted by Dr. Wassim—asking if he buys them coffee too. Beji says Wassim told him to feed them only cheese, while Sboui mocks both of them and sends his regards. Inside, Beji greets his two mice, Jaou and Jaouna, urges them to have babies, feeds them cheese (even setting a piece aside 'for Sboui'), and snacks on a biscuit himself.
+- **[02:47–06:00](https://youtu.be/b1aMRo4XhIU?t=167)** — **Dalenda Teaches Slimen How to Use Patient Folders and Internal Messaging** (Slimen's clinic; Slimen, Dalenda)
+  - Slimen calls Dalenda into his office because he cannot find the stored patient files on his computer. Dalenda shows him how to open the Dalenda folder to view visit dates and patient names, then walks him through sending an internal message via 'courrier interne' and suggests testing it. Alone at his desk, Slimen jokingly considers writing a flirty message ('Ma ahlak ya tahfouna') before switching to a serious test message; Dalenda confirms it arrives on the intercom and mentions Sboui stepped out for coffee.
+- **[06:00–07:03](https://youtu.be/b1aMRo4XhIU?t=360)** — **Sboui Intercepts and Replies to Messages on Dalenda's Computer** (Slimen's clinic reception (عيادة سليمان); Sboui)
+  - Sboui sits at Dalenda's computer in the clinic reception and reads incoming flirty messages sent by Slimen, unaware that his brother is the sender. Suspecting a random creep ("واحد زوفري") is harassing Dalenda, Sboui playfully impersonates her and types teasing replies, ending with the insult "يا مكبوب السعد" before accidentally hitting send.
+- **[07:04–08:14](https://youtu.be/b1aMRo4XhIU?t=424)** — **Slimen Confronts Dalenda Over the Misunderstood Message** (Slimen's clinic office (مكتب سليمان); Slimen, Dalenda)
+  - Slimen calls Dalenda into his office to nervously explain that his complimentary message was merely a test, and asks why she responded with the rude phrase "يا مكبوب السعد". Dalenda insists she was in the kitchen and never touched her computer, leaving Slimen panicking as he realizes Sboui was behind the reply and might spread gossip about him.
+- **[08:14–09:34](https://youtu.be/b1aMRo4XhIU?t=494)** — **Mouse Scare in the Clinic and Dalenda Scolding Sboui** (Slimen's clinic waiting room (قاعة الانتظار بالعيادة); Guest, Slimen, Sboui, Dalenda)
+  - A woman in the clinic screams in panic after seeing a mouse ("فار") scurry past her, sending Slimen and Sboui into a frantic search. Sboui corners and grabs the mouse just as Dalenda returns to scold him for touching her computer and remind him to buy bread—before the trapped mouse bites Sboui's hand in pain.
+- **[09:35–12:00](https://youtu.be/b1aMRo4XhIU?t=575)** — **Slimen Questions Fatma and Overhears Fadhila's Friendly Call with Zina** (Slimen's house living room (دار سليمان); Slimen, Fatma, Fadhila, Unknown)
+  - At home with French television playing in the background, Slimen tries to talk to his daughter Fatma about Zina, lunch, and school, getting only terse answers before the doorbell and phone ring. Fatma passes the phone to her grandmother Fadhila, and Slimen is shocked to hear his mother speaking warmly with Zina while advising her to buy twelve meters of Kabbari fabric and six meters of Parma cloth without getting cheated.
+- **[12:00–13:55](https://youtu.be/b1aMRo4XhIU?t=720)** — **Late Lunch, Chicken Pun, and Sharing the Crashed Car** (Slimen's house (living room); Slimen, Fadhila, Sboui, Fatma)
+  - Slimen complains to Fadhila about lunch being late, and she blames helping Zina sew cushions while promising Zina is bringing cooked chicken. Sboui arrives asking to leave early to buy hot bread from the bakery and cracks a pun mixing up chicken ('djaja') with Béja, then Fatma complains the noise stops her from watching TV. When Slimen tells Fatma and Amani to share the computer and internet, Sboui suggests splitting the car like brothers, and Slimen roasts him for crashing it into a wall and splitting it in two.
+- **[13:56–15:33](https://youtu.be/b1aMRo4XhIU?t=836)** — **Janet and Azza Panicking Over a Mouse on the Bed** (Janet's house (bedroom); Janet, Azza)
+  - Janet screams for Azza in terror after spotting a white mouse with red features creeping along the wall. Both women refuse to leave the bed, arguing over calling Sboui—whom Janet mocks as being afraid of his own shadow—or screaming for the neighbors. Janet pushes Azza to make a dash for the door while the mouse is quiet, but Azza freezes in fear and cries that she cannot do it.
+- **[15:33–17:06](https://youtu.be/b1aMRo4XhIU?t=933)** — **Amani's Online Chat and Fatma's Plan to Invite Anis** (Slimen's house (girls' bedroom); Fatma, Amani)
+  - Fatma asks Amani to teach her how to use the computer, while Amani brags about chatting online with a 17-year-old Brazilian footballer and receiving an email from Anis. Fatma teases Amani about 'Ronaldinho', threatens to snitch to Anis (making Amani call her a 'qawada'), and then proposes inviting Anis—an IT whiz—over to tutor them. Amani reminds Fatma that Slimen strictly forbids any boys in the house, and asks for details before agreeing to help.
+- **[17:07–18:00](https://youtu.be/b1aMRo4XhIU?t=1027)** — **Sboui's Growling Stomach and Hunger Laughs** (Slimen's house (living room); Slimen, Sboui)
+  - Slimen notices a weird rumbling noise and asks Sboui if he has been making it, which Sboui denies while singing silly rhymes to mask the sound. When Slimen presses him, Sboui's stomach growls loudly, and he bursts out laughing, confessing that his stomach is howling from hunger. Slimen laughs in disbelief that Sboui starts laughing whenever he gets hungry.
+- **[18:00–19:48](https://youtu.be/b1aMRo4XhIU?t=1080)** — **Zina's Urgent Cushion Order and Lunch Banter** (Slimen's house; Slimen, Sboui, Zina, Fadhila)
+  - Sboui laughs uncontrollably while Slimen questions him, just as Zina arrives exhausted from scouring Nahj El Bellar for fabric. Zina explains she has an urgent cushion sample order for a hotel that could make her boutique thrive, while Slimen jokes about helping her sew and gets teased for not even knowing how to sew a button. When Zina brings out lunch in a bag—a rich tajine—Sboui boasts about getting his own whole chicken, prompting Slimen to grumble and head to his studio to eat.
+- **[19:48–21:11](https://youtu.be/b1aMRo4XhIU?t=1188)** — **Janet and Azza Scared to Step on the Floor** (Janet's house; Janet, Azza)
+  - Sitting with cramped, numb legs, Janet and Azza refuse to put their feet on the floor because Azza still hears rustling noises under the bed. As Janet urges Azza to walk to the living room, the telephone suddenly rings and startles them both. Azza gets the idea to call Sboui at Slimen's house for help, but neither woman is willing to climb down and cross the floor to reach the phone.
+- **[21:11–21:56](https://youtu.be/b1aMRo4XhIU?t=1271)** — **Patchwork Cushion Ideas and Slimen's Hunger** (Slimen's house; Fadhila, Zina, Slimen)
+  - Fadhila suggests to Zina that they mix leftover fabric scraps from every cut to make colorful patchwork cushions, and Zina agrees to do it as a new collection once current orders are finished. Starving Slimen begs them to finish serving him lunch instead, complaining that his stomach is chirping. Fadhila and Zina scold him for having less patience than Sboui, prompting Slimen to retort that Sboui only ran off with a whole chicken to eat before everyone else.
+- **[21:56–24:00](https://youtu.be/b1aMRo4XhIU?t=1316)** — **Computer Screen Scolding, IT Lessons, and the Beji Joke** (Slimen's house; Slimen, Amani, Fatma, Zina, Fadhila)
+  - Slimen scolds Amani for getting bloodshot eyes from staring at the computer screen and hilariously confuses sending digital messages with printing association letters on the PC to mail via the post office. When Fatma says she needs proper IT lessons because high school only teaches theory, Amani warns that private courses are very expensive and Slimen compares buying a computer to buying a sacrificial sheep with endless extra costs. Zina jokingly suggests having Beji teach them—which Fadhila vetoes as a recipe for disaster—so Fatma proposes bringing her friend's tech-whiz brother to tutor them for free, earning Fadhila's and Slimen's enthusiastic approval.
+- **[24:00–24:57](https://youtu.be/b1aMRo4XhIU?t=1440)** — **Slimen Questions Fatma and Catches Amani Talking About Anis** (Slimen's House (Dining Room); Slimen, Amani, Fatma, Zina)
+  - At the dining table, Slimen tells Amani and Fatma they cannot be alone and objects when Amani offers to call Fatma's friend right away, while Zina calls them over to finish their meal and Amani says she already ate a pâté pastry at eleven. Slimen praises the internet for studying and casually asks Fatma how old the boy Anis is. When Fatma slips up and says to ask Amani because she knows him better, Slimen immediately snaps and summons Amani over.
+- **[24:57–29:05](https://youtu.be/b1aMRo4XhIU?t=1497)** — **Sboui's Escaped White Mouse Jaou Terrifies Fadhila and Janet** (Janet's Apartment (El Palais); Janet, Fadhila, Sboui)
+  - Starving in Janet's apartment, Janet and Fadhila argue about whether a scratching sound is a mouse or Fadhila's growling stomach, and bicker over the building's cleanliness and complaining tenants. When Sboui arrives, he quietly warns his pet mouse in his pocket not to scare his mother-in-law, only to find both women huddled on top of the bed terrified after spotting a white mouse with red ears that Fadhila nicknames Jaou. Sboui admits Beji's nephew Wassim gave him two "Syrian" fancy mice to raise, frantically searches the room until he catches Jaou—getting chased and hit by Janet and Fadhila—and then walks out lecturing the mouse in the hallway for embarrassing him in front of his in-laws.
+- **[29:05–29:48](https://youtu.be/b1aMRo4XhIU?t=1745)** — **Slimen Complains About Sharing One Chicken While Sboui Eats Whole One** (Slimen's House (Dining Room); Zina, Sboui, Slimen, Fadhila, Fatma)
+  - Back at Slimen's house after a meal, Zina clears up while Slimen asks his mother Fadhila for tea and Sboui cheerfully praises the chicken they just ate. Slimen explodes in frustration because five people had to share one chicken—leaving him only a wing and a bit of neck—while Fadhila's pampered son Sboui devoured a whole chicken by himself. Fadhila scolds Slimen for forgetting all the elaborate dishes she has cooked for him over the years, but Slimen insists it is unfair.
+- **[29:48–30:00](https://youtu.be/b1aMRo4XhIU?t=1788)** — **Amani Blames Fatma While Both Girls Are Punished** (Girls' Bedroom (Slimen's House); Fatma, Amani)
+  - Punished by Slimen after the Anis revelation, Fatma complains that she thought she was too old to be punished anymore. Amani angrily tells her to shut up, blaming Fatma for not being able to hold her tongue.
+- **[30:00–30:47](https://youtu.be/b1aMRo4XhIU?t=1800)** — **Amani and Fatma Grounded in Their Bedroom** (Amani and Fatma's bedroom at Slimen's house; Amani, Fatma)
+  - Amani complains to her younger sister Fatma about being grounded in their bedroom for a whole week and having her mobile phone (portable) confiscated. Fatma reassures her that their mother and grandmother will soon forgive "Manoucha", which annoys Amani because she dislikes being called "Minoucha" like a cat. Fatma suggests faking an emergency to gain sympathy, but Amani rejects her sister's scheming.
+- **[30:48–31:26](https://youtu.be/b1aMRo4XhIU?t=1848)** — **Mouse Panic in Slimen's House** (Slimen's house; Zina, Slimen, Amani, Fadhila, Azza)
+  - Zina screams in terror and calls Slimen for help after a mouse runs right over her foot. Slimen, Amani, Fadhila, and Azza rush in and join the commotion as everyone tries to figure out where the mouse went. Taking charge of the situation, Slimen orders everyone out of the room so he can deal with the mouse on his own.
+- **[31:27–32:44](https://youtu.be/b1aMRo4XhIU?t=1887)** — **Slimen and Sboui Catch the Mouse** (Bedroom at Slimen's house; Slimen, Sboui, Zina)
+  - Sboui mocks the family's fear of a mere mouse and attempts to corner it inside the room, triggering a crash and more panicked screaming. Refusing to walk out empty-handed, Slimen stays behind and playfully coaxes the mouse out by calling it "Jaadouna" before finally grabbing it with his bare hands. Slimen reassures the frightened family that the mouse is harmless, tells them to climb down, and orders Sboui to throw it outside—only for Zina to scream again, prompting Slimen to ask if there is yet another mouse.
+- **[32:45–33:38](https://youtu.be/b1aMRo4XhIU?t=1965)** — **Choufli Hal Closing Credits and Theme Song** (Closing credits; Unknown)
+  - The episode wraps up with the upbeat "Choufli Hal" closing theme song playing over the end credits. The vocalists repeatedly sing the title refrain as the episode finishes.
+
+## Full Verified Transcript (Tunisian Dialect + French)
+
+- `[00:00]` شوف شوف شوف، شوفلي حل (شوفلي حل)
+- `[00:12]` شوف شوف شوف، شوفلي حل (شوفلي حل)
+- `[00:22]` شوف شوف شوف، شوفلي حل
+- `[00:44]` شوف، شوفلي حل (شوفلي حل)
+- `[00:55]` شوف، شوفلي حل (شوفلي حل)
+- `[01:05]` شوف شوف شوف، شوفلي حل (شوفلي حل)
+- `[01:15]` شوف، شوفلي حل
+- `[01:24]` **Sboui**: باجي! زح!
+- `[01:26]` **Beji**: السبوعي!
+- `[01:27]` **Sboui**: صحة باجي!
+- `[01:28]` **Beji**: شنوة؟
+- `[01:29]` **Sboui**: أشنوة أحوال صحابك الجدد؟
+- `[01:31]` **Beji**: والله الحمد لله، ياكلين شاربين شايخين، شوف! حسب القضية مشيت جبتلهم توا مالسوق.
+- `[01:38]` **Sboui**: ما تقوليش قاعد تشرب فيهم في القهوة زادة!
+- `[01:40]` **Beji**: لا، ماهوش بنّي لا، بصفك لهالدرجة! ماو docteur وسيم وصاني قالي ما توكلهم كان الجبن.
+- `[01:47]` **Sboui**: حسيلو نشهدلكم إنت ووسيم! إنت ما لقيت ما تسكن معاك، ووسيم ماخذك على قد عقلك وجايبهم لك! ملا سلملي عليهم وبوسهم لي.
+- `[01:55]` **Beji**: يبلغ، يبلغ يا باجي!
+- `[02:00]` **Beji**: جعّو، جعجونة! عمكم الباجي يسلم عليكم!
+- `[02:04]` **Beji**: هيا، زيزا هيا زيزا، Oh là là، هيا!
+- `[02:09]` **Beji**: هيا عاد توا يلزمكم تخممو عاد، نحبكم تكبرولي وتجيبولي bébés صغار!
+- `[02:15]` **Beji**: هيا جعّ، هيا نعرفكم راكم جعتو.
+- `[02:21]` **Beji**: هيا، هذيّ ليك جعّ، هيا خوذ هيا.
+- `[02:25]` **Beji**: هذيّ لجعجونة، جعجونة، تيزي جعجونة، هيا هيا باش تكبرو عاد تقولولي...
+- `[02:31]` **Beji**: هذيّ للسبوعي! كل، كل، تو تشبع بابا كل!
+- `[02:37]` **Beji**: آش جاب فيهم كيكس!
+- `[02:48]` **Slimen**: Allô دلندة، توصلني عيشك؟
+- `[02:57]` **Dalenda**: Oui docteur.
+- `[02:59]` **Slimen**: بربي سامحني يا دلندة، من قبيلة وأنا مفارع في l'ordinateur وشيء! حبيت ندخل لك الـ dossiers stockés اللي عندنا وما نجمتش.
+- `[03:07]` **Dalenda**: Ah bon?
+- `[03:10]` **Slimen**: Oui.
+- `[03:11]` **Dalenda**: هوني، تمشي للـ dossier دلندة... قاعد تشوف؟
+- `[03:17]` **Slimen**: إيه إيه، قاعد نشوف.
+- `[03:19]` **Dalenda**: باهي. بعداش تـ cliquer على دلندة.
+- `[03:23]` **Slimen**: هاه؟ إيه إيه، نـ cliquer.
+- `[03:26]` **Dalenda**: Ça y est، هاوكا الـ fichier كلو قدامك، بالـ dates والأسامي متاع الـ visites.
+- `[03:34]` **Slimen**: Merci.
+- `[03:38]` **Slimen**: آه دلندة دلندة، بربي سامحني أنت جيت جيت. ساعات نحب نبعث message من ordinateurي لـ ordinateurك وما يخطفش.
+- `[03:47]` **Dalenda**: Ah، باهي. هوني...
+- `[03:51]` **Slimen**: Oui.
+- `[03:52]` **Dalenda**: تمشي للـ courrier interne...
+- `[03:54]` **Slimen**: Oui.
+- `[03:55]` **Dalenda**: وتعاود تـ cliquer على دلندة.
+- `[03:58]` **Slimen**: آه، عاد هذي حافظها.
+- `[04:00]` **Dalenda**: باهي، تكتب الـ message اللي تحب عليه، و juste تعمل envoyer، هكاكا يخلطلي الـ message في وقتها.
+- `[04:07]` **Slimen**: الساعة ديما نعمل هكا أنا، وساعات ما يخطفش.
+- `[04:12]` **Dalenda**: لا، ما فماش علاش ما يخطفش. تعرفش كيفاش؟ خلينا نجربو ونشوفو.
+- `[04:16]` **Slimen**: باهي.
+- `[04:26]` **Slimen**: شنوة الـ message باش نبعثولها؟
+- `[04:30]` **Slimen**: ما أحلاك يا تحفونة! لا لا شنوة ما أحلاك يا تحفونة، يزّي! Message sérieux.
+- `[04:36]` **Slimen**: Bien. Voilà.
+- `[04:40]` **Slimen**: دلندة، كي يخلطلك الـ message، كلمني.
+- `[04:51]` **Slimen**: Voilà.
+- `[04:59]` **Slimen**: Oui دلندة؟
+- `[05:01]` **Slimen**: آه ça y est خلطلك هاه؟ Très très bien.
+- `[05:06]` **Slimen**: قولي دلندة، السبوعي بحذاك؟ هاه؟ مشى يشرب القهوة؟ هايا tant mieux. باهي.
+- `[05:47]` **Fadhila**: حكاية بيني وبينها.
+- `[05:50]` **Slimen**: إييه، سبحان الله مغير الأحوال! قولّي يا أمّي، ياخي من وقتاش ولّيت تقضيّاتك مع زينب؟
+- `[05:58]` **Fadhila**: سكتوشي توّا، منين نسكون في حتّى شيء يرى...
+- `[06:00]` **Sboui**: شنوّة؟ محلاك اليوم الصباح يا تحفونة!
+- `[06:07]` **Sboui**: شنوّة؟ شكون هذايا السيّد اللي قاعد يبعثلها في الميساجات؟
+- `[06:11]` **Sboui**: آه، والله لنشيخ عليك! أيوا... يحلّي أيامك، ابعث ابعث!
+- `[06:18]` **Sboui**: شو! مزروب زادة! تراش رجّعلها تراش!
+- `[06:25]` **Sboui**: موش مجاملة، كي ريتك الصباح تبهّرت!
+- `[06:33]` **Sboui**: كي ريتك الصباح... وين راها؟ ويعطك عماها! ما تطلعشي زادة واحد زوفري قاعد يقلّق فيها؟
+- `[06:41]` **Sboui**: هيّا bébé، ها يزيد يزّي هاني جيتك! أيواش، وين ريتني؟
+- `[06:50]` **Sboui**: يا... يا... يا ربي خويا! يا مكبوب السعد! وبعث! أوخ!
+- `[07:04]` **Dalenda**: السبوعي ما طلب حدّ؟
+- `[07:06]` **Slimen**: لا لا لا... دلندة، إيجا حاجتي بيك إيجا.
+- `[07:14]` **Dalenda**: لاباس docteur؟
+- `[07:17]` **Slimen**: اسمع mademoiselle دلندة، شوف، أنا الكلام اللي بعثتولك راني نجرّب في الـ message راو أكهو، juste كلام et c'est tout.
+- `[07:25]` **Slimen**: وانتِ فاش قام الكلام الماسط؟ surtout الكلمة اللخرانية هذيكا... يا مكبوب السعد ولا شنوّة؟
+- `[07:34]` **Dalenda**: أنا نقول لعرفي مكبوب السعد؟ تي على أنا message تحكي docteur؟ راني كنت في الكوجينة!
+- `[07:41]` **Slimen**: شنوّة؟ كنتِ في الكوجينة؟ آه، تاخذت!
+- `[07:46]` **Slimen**: هذا ما يكون كان السبوعي مالا! bien sûr! آش باش نقولّو توّا؟ surtout بالبهامة متاعو تو يمشي يفوّحها!
+- `[07:56]` **Dalenda**: آه، docteur، ياخي علاش تاخذت؟ إيه انتِ شنوّ كتبتلي؟
+- `[08:02]` **Slimen**: ف... c'est vrai أنا كتبتلك هكّا كلام فيه... نوع من المدح.
+- `[08:14]` **Guest**: يا ميمتي! أوووه! يا ميمتي يا ميمتي ريت فار دار وطلع من هوني! يقبّ سعدو فجعني!
+- `[08:21]` **Slimen**: لا لاباس ما تخافش madame ما تخافش. تيجي تيجي، زعمة ما يطلعش... برّا ثبّت انتِ!
+- `[08:30]` **Sboui**: أوووه! هاوّا رجع! برّا عاد توّا وين باش نلقاه أنا! توّا يا ربي، هكّا تسيّبو؟
+- `[08:39]` **Sboui**: قولّي فاش، ما يرجعشي وحدو؟ لا، موش لازم! ما تمشيشي زادة تعمل كيفو! أيوا!
+- `[08:50]` **Sboui**: والله ما نعرفش كيفاش... نهزّك معايا خير! هاي تيسيسيسي... كاوو... إيجا إيجا إيجا... هوبلا هايي جاي! هوبلا!
+- `[09:03]` **Sboui**: أهلا ددّو!
+- `[09:05]` **Dalenda**: يا سبوعي، آخر مرّة ننبّه عليك ما عادش تمسّ l'ordinateur متاعي في غيابي!
+- `[09:12]` **Sboui**: آه! أنا مسّيتلك l'ordinateur متاعك؟ وقتاش ترا؟
+- `[09:17]` **Dalenda**: السبوعي، موش لازم تنكر، في علمي بكلّ شيء! Bon، قالّك خوك ما تنساش تشري الخبز.
+- `[09:28]` **Sboui**: باهي... أوخ!
+- `[09:30]` **Dalenda**: إيش بيك؟
+- `[09:31]` **Sboui**: ها؟ آه، لا لا، شيء، أوخ! تو...
+- `[09:35]` ...d'en parler avec sa femme. Sûrement mardi elle voyait ses copines.
+- `[09:44]` **Slimen**: آه فطّومة لاباس؟
+- `[09:47]` **Fatma**: Ça va.
+- `[09:50]` **Slimen**: ياخي أمّك وين؟
+- `[09:54]` **Fatma**: ما نعرفش.
+- `[09:57]` **Slimen**: وشنوّة الفطور؟
+- `[10:01]` **Fatma**: ما نعرفش.
+- `[10:05]` **Slimen**: وشنوّة القراية اليوم لاباس؟
+- `[10:08]` **Fatma**: كالعادة يا با.
+- `[10:12]` **Slimen**: سامحني يا لالة فاطمة كاني قاعد نقلّق فيك، آه؟
+- `[10:16]` **Fatma**: سماح، سماح.
+- `[10:22]` **Slimen**: شنوّة هذايا توّا؟ باش تخلّيه ينبح هكّا حتّى لين يتحرق الناقوز؟
+- `[10:29]` **Fatma**: أماني! أماني! تي إيجا التليفون! آو شكون؟ أنيسة هسّة صاحبتي آه!
+- `[10:45]` **Fatma**: Allô؟ آه، ماما! نعم؟ إي هوني هوني.
+- `[10:51]` **Slimen**: عليّ أنا؟
+- `[10:54]` **Fatma**: أمي يا أمّي! أمي يا أمّي! التليفون!
+- `[11:00]` **Fadhila**: نعم؟
+- `[11:05]` **Slimen**: تي السيّدة زينب طالبة أمّي! ههه!
+- `[11:08]` **Fadhila**: Allô؟ كيفاش؟
+- `[11:14]` **Fadhila**: باهي، خوذ اطناش الميترو مالقماش الكبّاري، وستّة ميترو ماكلّي تسمّيه انتِ بارما.
+- `[11:23]` **Fadhila**: أي. ما يسالش في عقلك.
+- `[11:31]` **Fadhila**: باهي، المفيد ما تخلّيهاش تغشّك. هيّا في الأمان، آه.
+- `[11:42]` **Slimen**: سامحني يا أمّي، إيش بيها زينب؟
+- `[12:00]` **Slimen**: قولي يمي، ياخي مقرفعة التطييب إنت؟
+- `[12:05]` **Fadhila**: سامحني وليدي، الكوسانات متاع مرتك ما خلاوليش باع. لو كان مش وعدتها اللي باش نساعدها، ولا راني تلهيت في تركيب الفطور.
+- `[12:12]` **Slimen**: قول كان ما جيتش تصوّر في تستوفة على كل coussin.
+- `[12:16]` **Fadhila**: أيا شوف سيدي بنادم! كان عاونت مرتك يا ويح، وكان ربعت إيديّ وقعدت رايضة يا ويحي!
+- `[12:23]` **Slimen**: لا يا يمي ما نقصدش ما نقصدش. أما الجوع يعمل...
+- `[12:29]` **Fadhila**: توة ماكش ديما إنت تقولي يا أمي عيشك وسع بالك وتفاهم إنت ومرتي؟
+- `[12:34]` **Slimen**: إي صحيح.
+- `[12:36]` **Fadhila**: أي ما لا وسع بالك إنت يا بابا على الفطور، هاي باش تجيب دجاجة طايبة معاها.
+- `[12:42]` **Slimen**: دجاجة؟ Quoi؟
+- `[12:44]` **Fadhila**: إيه، هايدي هايدي، إيجي إيجي... هايك طولت فرسودها، مش لهني يرتاحلك؟ هايدي بشوي، خوذ خوذ خوذ.
+- `[12:54]` Madame Coline ? Mariette, est-ce que vous pouvez...
+- `[12:56]` **Slimen**: وآخر صبة يجيب في الخبز من باب الخضرة.
+- `[13:00]` **Sboui**: سيدي خويا، منه هكايا سيبني بكري، هكاكا نجيب لكم خبز سخون من كوشتنا!
+- `[13:05]` **Slimen**: ياخي الفطور مازال ما حضرش! آه، قالك زينب باش تجيبلنا دجاجة.
+- `[13:11]` **Sboui**: من باجة؟ أش خاص، راهي déjà وصلت، هي وقتاش تجي يا أختي زينب؟
+- `[13:16]` **Fatma**: هاه! معادش متفرجة! خاطرني ما نجمش نتفرج في الجوجمة!
+- `[13:20]` **Slimen**: وإنت إلى متى تتفرج في التلفزة؟ برا هكا دخلتلكم l'internet، برا تثقف شوية.
+- `[13:26]` **Fatma**: ما نعرفش نستعملها أنا l'internet، en plus أماني ديما قدام l'ordinateur.
+- `[13:31]` **Slimen**: آه ردوا بالكم أه! إنتوما راكم خوات ولازمكم تقسموا كل شيء، l'ordinateur مرة عندها ومرة عندك.
+- `[13:37]` **Sboui**: آه سيدي خويا، ما لا ما دامنا أنا وياك خوات، مثلا نجموا نقسموا... الكرهبة!
+- `[13:45]` **Slimen**: على أنا كرهبة تحكي سيادتك؟ اللي دخلت بيها في حيط قسمتها على زوز؟ آش تحب تقسم آخر؟
+- `[13:56]` **Janet**: عزة! يا عزة أجريني! يا عزة أجريني!
+- `[14:00]` **Azza**: إيش في؟ إيش بيك؟
+- `[14:03]` **Janet**: ريته، ريته يتسرسب مع الحيط وخرج من جهتك إنت!
+- `[14:08]` **Azza**: شنو اللي ريته؟
+- `[14:10]` **Janet**: فار! يا ميمتي، يا ميمتي نموت منهم الفيران!
+- `[14:15]` **Janet**: فار أبيض، وذيلو أحمر، خشمه أحمر وساقيه...
+- `[14:20]` **Azza**: خيت، خيت يا أنا نخاف وغدني! أوف!
+- `[14:24]` **Azza**: برّة شوف السبوعي يجي يشدو أمان، أمان!
+- `[14:28]` **Janet**: لا لا لا لا لا لا! لا أنا مانيش متحركة من هوني!
+- `[14:33]` **Janet**: وكنجي خارجة وينقز عليا؟ وزيد داك السبوعي يخاف من ضلو، خلي عاد من فار! فار!
+- `[14:41]` **Azza**: إيه وشو الحل؟ نقعدوش واقفين هوني نهار كامل فوق الفرش؟
+- `[14:48]` **Janet**: اسمع، نقعدوا نصيحوا ونعيطوا من هوني، حتى لين يسمعنا حد ويجي يمنعنا.
+- `[14:55]` **Azza**: صحيتك لالا، تحب تفزع علينا الجيران وتشمتهم فينا على جرة فار؟
+- `[15:03]` **Janet**: ثبت اسم الله أمان، برا اعمل جرية للباب، هيا.
+- `[15:08]` **Azza**: باهي، أما أمان أمان خلينا نزيدوا نستناو شوية.
+- `[15:12]` **Azza**: هيه، باش نتأكدوا اللي الفار ما عادش باش يعاود يخرج.
+- `[15:16]` **Janet**: إنت برّة، برّة مادامو بيت الحس.
+- `[15:20]` **Janet**: ما تخافش، ما تخافش هاني معاك... بشوية... بشوية... بشوية بشوية... صحيت، هكاك...
+- `[15:27]` **Azza**: أوف! ما نجمش، ما نجمش!
+- `[15:33]` **Fatma**: شنوة لالا أماني؟ ماكش باش تخلينا نتعلموا معاك شوية؟
+- `[15:39]` **Amani**: إنت حتى نتعلم أنا وبعد تو نعلمك، برّة برّة.
+- `[15:43]` **Fatma**: طيارة عاد باش نتعلم عليها...
+- `[15:47]` **Fatma**: اسمع، أنا من رايي جيب واحد يعلمنا راهو...
+- `[15:51]` **Amani**: اسمع، بكري ثم واحد دخل معايا على الخط، تعرف منين؟ مالـ Brésil.
+- `[15:58]` **Amani**: قالك عمرو 17 سنين ويكوّر مليح.
+- `[16:02]` **Fatma**: وحليته؟ منين نعرف عليه... أما إن شاء الله برك ما يطلعش يشبه لـ Ronaldinho.
+- `[16:09]` **Amani**: Ah bon؟ يجيك شوية Ronaldinho؟ والله الحق عيني... ممم...
+- `[16:15]` **Amani**: تعرف بعد شكون بعثلي e-mail؟ أنيس!
+- `[16:20]` **Fatma**: مخبول! على قلبو قالو وإنت قاعدة تـchatti مع سي Ronaldinho هذا؟
+- `[16:25]` **Amani**: لا، أما حب يسأل آش قاعدة نعمل أنا توة.
+- `[16:30]` **Fatma**: قتلو فاش قاعدة تعمل؟ ولا نقولكش كيفاش؟ تو كي نراه أنا نقلو فاش قاعدة تعمل!
+- `[16:38]` **Amani**: شنوة فطومة؟ طلعتي قوادة وأنا حاسبتك صاحبتي!
+- `[16:44]` **Fatma**: استنى استنى! تعرفو؟ جتني فكرة! أنيس طيارة متاع informatique، آش قولك نقولولو يجي يعلمنا؟ هاه؟
+- `[16:51]` **Amani**: Oui... ونيه؟ تحلم إنت؟ مالا ما تعرفش بابا ما يحبش حتى طفل يدور في الدار؟
+- `[16:57]` **Fatma**: إي أما كان تعاوني إنت، تو يولي بابا يحب!
+- `[17:01]` **Amani**: لا، احكيلي الساعة قبل وبعد تو نقولك كان نجم نعاونك ولا لا.
+- `[17:16]` **Slimen**: بربي قولي... إنت مالقبيلة تعمل في ها الحس هذا؟
+- `[17:24]` **Sboui**: حس؟ لا ما سمعتش!
+- `[17:27]` **Sboui**: جعجع... جعجوعنا... زعزع زعزوعنا... دب الفار وعيونا...
+- `[17:41]` **Slimen**: قولي... بشكون قاعد تبنن؟
+- `[17:44]` **Sboui**: لا لا، ما تعدلي...
+- `[17:46]` **Slimen**: ياك مالقبيلة وإنت تجعجع!
+- `[17:50]` **Slimen**: ياخي شبيك تضحك؟
+- `[17:52]` **Sboui**: سيدي خويا، كرشي تزوي م الجوع!
+- `[17:56]` **Slimen**: Ah bon! صار إنت كي تجوع تقوم تضحك؟
+- `[18:00]` **Slimen**: تقولي بلّغ بالبكاء... جا ربي قلي، ياخي تستبلهت يا؟
+- `[18:09]` **Sboui**: والله لا، إي خويا والله!
+- `[18:12]` **Slimen**: يا مرحبا يا مرحبا! قلي ياللا زينب ياخي شبيك لتوا؟
+- `[18:17]` **Zina**: أوه! ساقيا تقطعت بالمشي، تعرف خفت لا نروح إيديا فارغة. أكا نهج البلار فليتو باش لقيت سلعة باهية.
+- `[18:26]` **Slimen**: وأنت فاش قام عليك ها الزربة هاذي كلها؟ خليت لغدوة.
+- `[18:30]` **Zina**: وه! منين غدوة؟ تي الكماندا يلزمها تحضر قبل غدوة لعشية.
+- `[18:34]` **Slimen**: كماندا؟ أما كماندا؟
+- `[18:37]` **Zina**: همم! الكوسانات ماشيين مليح هالأيامات، الـ boutique متاعي اتسميت عليهم.
+- `[18:44]` **Zina**: تعرف، فما hôtel طلب échantillon، وكان تخطف يا سلومة، أنا وأمي فضيلة إلا ما نتبحبحو.
+- `[18:51]` **Slimen**: إي عاد كان هاكا الحكاية، عاد تاو نولي نخيط معاكم حتى أنا زادة.
+- `[18:55]` **Zina**: إي يظهرلك، تي إنت في الفلسة ما تعرفش تركبها!
+- `[18:59]` **Zina**: خليني نمشي نبدل حوايجي ونرتح سويقاتي شوية.
+- `[19:04]` **Slimen**: هيا ياللا زينب! والفطور وينو؟ السبوعي عدو مات بالضحك!
+- `[19:09]` **Zina**: مات بالضحك؟ ما فهمت شي، الفطور هاو كا في الـ sachet، تاو نجي نحط الطاولة.
+- `[19:12]` **Slimen**: أوب! عالحس يقسم الباي! أيوة، هاو الفطور طاجين مبر اليوم!
+- `[19:18]` **Sboui**: وأنا لقيت دجاجة!
+- `[19:21]` **Fadhila**: ياخي قولولي، مش كأني سمعت حس زينوبة؟
+- `[19:25]` **Slimen**: إي يا أمي، شريكتك جات وهاي كا تبدل في حوايجها، وولدك عدو كمل الفطور.
+- `[19:31]` **Sboui**: لا أمي، أنا لقيت دجاجة أخرى هاي!
+- `[19:34]` **Fadhila**: آيا ذيكا ليك إنت، احنا الدجاجة تكفينا.
+- `[19:37]` **Slimen**: شنوة؟ إيه أمي، مالا تعرفش كيفاش؟ أنا نمشي نفطر في الـ studio متاعي، ما عادش نجم نصبر أنا.
+- `[19:43]` **Fadhila**: صحة لولدي.
+- `[19:45]` **Slimen**: دجاجة وحدو!
+- `[19:48]` **Janet**: أباي أباي أباي أباي، ساقيا نملت، ساقيا نملت! آي!
+- `[19:54]` **Azza**: وكان ترا أنا، ساقيا عكشت! آح!
+- `[19:58]` **Janet**: إيه، وشخرتها معاك؟ امشي خطفت روحك وعيط للطفل.
+- `[20:06]` **Azza**: واه يا نانا! مازلت نسمع في تحطويش تحت الفرش!
+- `[20:11]` **Janet**: هذاكا موذنيك! أنا ماني نسمع في حتى تحطويش!
+- `[20:17]` **Janet**: صلي عالنبي واوصل للصالة هيا!
+- `[20:20]` **Azza**: واه عليا يا ربي! تي شنوة توا؟ راس لحنينة تعيشي... باهي باهي، ماني ماشية آه!
+- `[20:33]` **Janet**: يوه! يوه! جريتي يزي عاد واه! تخاصمت نقز التليفون!
+- `[20:42]` **Azza**: أوه يا نانا! فجعني واه!
+- `[20:46]` **Azza**: آه! التليفون جابلي فكرة! كان نطلبو السبوعي في التليفون، توا راهو في دار خوه، نقولولو يجينا!
+- `[20:53]` **Janet**: إي؟ والله فكرة!
+- `[20:56]` **Azza**: إي، أما شكون باش تهبط تمشي للتليفون؟
+- `[21:00]` **Janet**: آه، وشكون لي فينا الخفيفة والصغيرة؟
+- `[21:03]` **Azza**: لا، أنا ساقي ما عادش نحطها في القاع!
+- `[21:08]` **Janet**: إيه مالا شتحبنا نعملو؟
+- `[21:12]` **Fadhila**: شقولك زينوبة؟ طروف القماش لي يفضلو من كل قصة، نخلطوهم ونعملوهم كوسانات ملونين.
+- `[21:19]` **Zina**: ياه، والله فكرة أمي فضيلة! استنى نسقدو السلعة متاع الكمندات لي عندنا ومن بعد نعملو collection جديدة.
+- `[21:29]` **Slimen**: والله لو كان تسقدوني أنا خير! على خاطر العصافير متاع كرشي قريب يبحو متزقزيق.
+- `[21:36]` **Fadhila**: شنوة هاذا سليمان؟ ما عندكش صبر؟ شنية التربية هاذي؟
+- `[21:40]` **Zina**: ريت ماو أمي فضيلة، الصبر ما يعرفوش! تقولش عليه ما قعدش تسعة شهور في كرش أمو! خوه لي سبوعي يصبر أكثر منو.
+- `[21:51]` **Slimen**: باللهي؟ هذاكا علاش هو هرب بدجاجة وحدو باش يفطر قبل الناس الكل!
+- `[21:57]` **Slimen**: إيه صحيت... شفت ماو، شفت ماو كيفاش عينيك ولاو جمر من l'écran!
+- `[22:04]` **Slimen**: مش قتلك رتح روحك شوية باش أختك تستعملو معاك؟
+- `[22:08]` **Amani**: ماني مازلت نذعذع بالـ ordinateur، وزيد برشا حاجات ما نعرفش نعملهم، هاذاك عليه نضيع في برشا وقت.
+- `[22:19]` **Slimen**: وأنت للا آش مزربك؟ ماو بشوية بشوية، حتى لين توا تولي تجنقل بالـ messages، كيفي أنا!
+- `[22:31]` **Amani**: Ah bon؟ وأنت لشكون قاعد تبعث في les messages؟
+- `[22:35]` **Slimen**: لا ما قصدتش أنا في les messages، les messages متاع الجمعية! قاعد نطبع فيهم على l'ordinateur وبعد نجبدهم ونبعثهم على طريق البوسطة.
+- `[22:44]` **Fatma**: تعرف papa، يلزمني نعمل دروس على قاعدة باش نتعلم l'informatique.
+- `[22:52]` **Slimen**: صحيح، صحيح! والله خير ملي تتعلم بالغلط.
+- `[22:58]` **Slimen**: وعلاش انتوما للا ياخي مش قاعدين يقريو فيكم في l'informatique في الـ lycée؟
+- `[23:04]` **Fatma**: إيه أما نظري.
+- `[23:07]` **Slimen**: باهي للا، وبقداش ها les cours هاذوما؟
+- `[23:10]` **Fatma**: ما نعرفش. تعرفشي إنت بقداش؟
+- `[23:13]` **Amani**: أنا ما نعرفش، en principe les cours يبداو غاليين غاليين غاليين عالآخر.
+- `[23:18]` **Slimen**: هاوكا ريت ياللا زينب! الواحد يكون قاعد يهبط عليه مصروف جديد! فاك هاو، ها l'ordinateur هاذايا باش يولي كي العلوش، تشريه هو ومتابعه: القرضة والساتور!
+- `[23:24]` **Amani**: وكان جا واحد فيكم يفهم l'informatique راو فهمنا.
+- `[23:27]` **Zina**: أنا من رايي كلم الباجي يعطيهم دروس.
+- `[23:29]` **Fadhila**: الباجي في الدار؟ ليش يا بنيتي؟ كل درس بمصيبة!
+- `[23:32]` **Fatma**: إي والله عندك الحق أميامي! أنا عندي فكرة: خو صاحبتي طيارة متاع informatique.
+- `[23:38]` **Fatma**: كان تحبو نجمو نقولولو يجي يعلمنا. بلاش راهو!
+- `[23:42]` **Slimen**: Ah bon! إذا بلاش... ما نراش مانع أنا. ها؟ شقالت maman؟
+- `[23:48]` **Fadhila**: كي الطفل متربي وولد عايلة ما فيها باس.
+- `[23:53]` **Slimen**: Très bien! مالا توا فطومة تكلم صاحبتها، وكان خوها موافق، ينجم يتفضل مرحبا بيه في كل وقت.
+- `[24:00]` **Slimen**: على شرط، ما يلزمكمش تبقوا وحدكم هانا في الدار.
+- `[24:05]` **Amani**: ثمّا نكلّمو توّا، عندي نومرو صاحبت فاطمة راهو.
+- `[24:09]` **Slimen**: اش مزرّبك؟ أيّ أيّ أيّ! الطفل لا تعرفو لا يعرفك!
+- `[24:12]` **Amani**: ماو كيف ما تقول انتي بابا، خير البرّ عاجله.
+- `[24:15]` **Zina**: إيجي، إيجي لهنا، كمّل بايك فالدّجير!
+- `[24:19]` **Amani**: لا والله صحّة أمّي، ماني كليت كعبة pâté على الحداش وتوّا هضمتو.
+- `[24:24]` **Slimen**: أممم، très très bien! تعرفوا يا جماعة، أحسن حاجة للقراية هي l'internet.
+- `[24:33]` **Amani**: صحيح صحيح بابا، l'internet تقرّب كلّ شيء.
+- `[24:39]` **Slimen**: قلّي فطّومة، الوليّد أنيس هذايا، قدّاش عمرو؟
+- `[24:44]` **Fatma**: اسأل أماني، تعرفو أكثر منّي.
+- `[24:49]` **Slimen**: شنوّة؟ أماني! أماني! إيجالي هوني إيجا!
+- `[24:58]` **Janet**: نانا! عندك شوية بسكويت فيك القجر؟ باش نموت بالجوع!
+- `[25:06]` **Fadhila**: منين جايني أنا البسكويت؟
+- `[25:09]` **Janet**: اصص اصص اصص! قاعدة تسمع في التحتويس متاع الفار؟
+- `[25:16]` **Fadhila**: لا، هذاك حسّ التغرويت متاع كرشي مالجوع!
+- `[25:20]` **Janet**: حتى أنا زادة باش نموت بالشرّ لّلا، ماكش وحدك!
+- `[25:25]` **Fadhila**: الكلّو منّك انتي! قد ما نبّهوا عليك الكرّاي وقالولك اللي البلاص يغلي بالفيران، وانتي ما عملت شيء!
+- `[25:34]` **Janet**: أوّلا لّلا، الفيران موجودين من أوّل الدنيا، وفي بلاصات العالم الكلّ!
+- `[25:41]` **Janet**: ثانيا، ماشي في بالي موجودين في ديارهم، موش في داري! في بالي داري نظيفة ما يعسّوش فيها الفيران!
+- `[25:51]` **Fadhila**: أمّان! معنتها أنا ما نيش قاعدة ننظّف في الدار مليح؟ إيه يا نانا، بارك الله فيك!
+- `[25:56]` **Fadhila**: يا ربّي سيدي، باش نموت بالجوع! وهك السختة السبوعي ما طلّش! في العادة غير بضربة ما هو ماشي جاي! هاو دقّ عليّا، هاو قلّق فيّا!
+- `[26:13]` **Sboui**: شكون دقّ هذا؟ سمعت عزوزتي حاسّة بيّا؟ اسمع يا رجولة، هاو باش نمشيو، أما ردّ بالك تخرج تفجعلي عزوزتي آه، تفاهمنا؟
+- `[26:24]` **Janet**: لا نانا، قلتلك لا، ما نمشيش، الله غالب، شيء يقوى منّي!
+- `[26:30]` **Fadhila**: شكون؟ السبوعي! أدخل يا السبوعي، الباب محلول!
+- `[26:36]` **Sboui**: ياخي وينكم؟
+- `[26:37]` **Fadhila**: هانا في البيت! هانا في البيت!
+- `[26:43]` **Janet**: سبوعتي هانا هوني، إيجا!
+- `[26:45]` **Sboui**: اش تعملوا فوق الفرش؟
+- `[26:48]` **Janet**: نانا رأت فار في بيتها!
+- `[26:52]` **Fadhila**: فار! أيّ فار إيّ! ريتو كيما أنا قاعدة نرى فيك توّا! فار أبيض وذنيه حمر! هذا ما يكون كان كالحلوف جعو!
+- `[27:03]` **Janet**: شكون جعو؟
+- `[27:05]` **Sboui**: ما هو وسيم ولد أخت الباجي عطاني زوز فيران باش نربّيهم!
+- `[27:09]` **Fadhila**: وه عليّا! نعم بابا؟ تربي في الفيران في البلاصي؟!
+- `[27:14]` **Sboui**: لا لا لا، خالتي جنات، هاذوما موش فيران كي الفيران الآخرين! هاذوما فيران سوري، موش عربي!
+- `[27:21]` **Fadhila**: الفار فار لو كان يبداو عينيه زرق! إيّ! وتوّا يلزمك تشدّ الفار متاعك وتخرج عليّا من داري!
+- `[27:28]` **Sboui**: باهي، باهي! جعو! يا جعو! تفيق نفركس غادي، سمعتو قبيلة في الصالة!
+- `[27:36]` **Janet**: يا سبوعي، ربّي يهديك على ها العمايل اللي تعمل فيهم! جورتك انتي باش نموت بالشرّ!
+- `[27:44]` **Fadhila**: وأنا يلزمني نمشي للدويريا...
+- `[27:48]` **Sboui**: تغيب عندو التوبة تلقاه الجعتود راهو يتغرّق!
+- `[27:55]` **Fadhila**: وين عندو يتغرّق وين؟ ما نفهم فيك كان توّا تلقى الفار متاعك وتخرج عليّا!
+- `[28:00]` **Sboui**: باهي، باهي خالتي جنات.
+- `[28:07]` **Sboui**: انتي وينك يا جعو؟ جعو! جعو! جعو! جعو!
+- `[28:19]` **Sboui**: خالتي جنات! عالسريع! هاني لقيتو! جعو! جعو! جعو!
+- `[28:26]` **Janet**: وينو؟ وينو وينو؟! هاهو! هاهو!
+- `[28:30]` **Sboui**: أخرج عليّ! ساعة اش بيك خالتي جنات؟ هاني ماشي!
+- `[28:35]` **Janet**: والله، والله إلا ما نتفاهم معاك، والله!
+- `[28:41]` **Fadhila**: لا لا لا لا! الراجل هذا موش normal!
+- `[28:45]` **Sboui**: تو يعجبك العمايل اللي عامل فيهم راجلك؟ هكّا باش تحشّمني قدّام الجيران؟ هاذوكم نسابي أنا، تفاهمنا؟
+- `[28:54]` **Sboui**: اسمع، أنا راو متغشّش عليكم ياسر! آه oui، oui! أنا نوكّل ونشرّب ونمشي ونجي، زرتو وبقيتو في المستوى، oui! والفار يقعد ديما فار!
+- `[29:08]` **Zina**: هاي صحّة فطوركم، باهي!
+- `[29:10]` **Sboui**: يا خي صحّة!
+- `[29:12]` **Slimen**: أمي، ثمّا شوية تاي؟
+- `[29:14]` **Fatma**: إي بابا، مدلّلة!
+- `[29:16]` **Sboui**: آه سيدي خويا، اش قولك فك الدجاجة هايلا؟
+- `[29:20]` **Slimen**: دجاجة؟! دجاجة؟! ما صحّلي منها أنا الدجاجة؟ جناح وشوية مالعنكوش! خمسة مالناس رانا متحاميين فيها مسكينة!
+- `[29:29]` **Fadhila**: أوه، سليمان وليدي! نهار ما فطرتش بالقدا الدنيا خربتها! نسيت قدّ ما طيّبتلك وصنّفتلك؟
+- `[29:37]` **Slimen**: لا يا أمّي، لا ما نسيتش، أما الحيلة ما هيش باهية! اش معناتها توّا احنا خمسة مالناس نشمّو دجاجة شمّان، وسي ولدك المدلّل يضرب الدجاجة كاملة وحدو! هذا ما قالش بيه ربّي!
+- `[29:50]` **Fatma**: إيه، وأنا ماشي في بالي كبرت وما عدتش نتعاقب...
+- `[29:55]` **Amani**: اسكت انتي اسكت! الكلّو منّك! ما تنجّمش تشدّ لسانك للآخر؟ باهي برك، تو تع...
+- `[30:00]` **Amani**: بنا الزوز، باش نقعدو جمعة كاملة ما نخرجوش من بيتنا، القهرة كي فكولي الportable، ما نجمش نقعد بلاش ما نجمش.
+- `[30:11]` **Fatma**: وسع بالك، إنت ماك تعرفهم كلمة من عند مامي وكلمة من عند أمي أمي، ويهبط العفو على منوشة.
+- `[30:18]` **Amani**: شنوة؟ مش قلتلك معادش راهو شي باهي تعيطلي مينوشة؟ قطوس أنا؟ منوش، مش مينوش.
+- `[30:25]` **Fatma**: باهي برك ça va! اسمع، شقولك كان نعملو رواحنا جراتلنا حاجة؟ تو يسخفو علينا.
+- `[30:34]` **Amani**: إنت دبارك وطلعاتك خليها عندك، ياخي ما يزيكش إلي إحنا فيه؟
+- `[30:48]` **Zina**: ووه! ووه يا سليمان! يا سليمان اجريلي!
+- `[30:54]` **Slimen**: شبيك زينب؟ ما لاباس؟ هاه؟
+- `[30:56]` **Zina**: فار! فار! فار! فار توة تعدالي فوق ساقيا!
+- `[31:03]` **Slimen**: Ah bon؟ شوف ثمة؟ فار! فار! اركدوه! ووه! وينو؟ وينو؟
+- `[31:09]` **Zina**: شنوة إلي وينو وينو؟
+- `[31:11]` **Amani**: يا بابا اجريلي، فار في بيتنا! واه!
+- `[31:14]` **Fadhila**: فار؟ جبتلنا فار للدار بسم الله العظيم!
+- `[31:18]` **Azza**: وين زعمة؟ وين؟ توة ريتو هوني يا طونطون والله!
+- `[31:23]` **Slimen**: هات ندبر راسي، أخرجوا! أخرجوا!
+- `[31:27]` **Slimen**: جعا؟ أي أخرج يا جعا، أي!
+- `[31:30]` **Sboui**: توة هكا توة، خايفين من جرد فار؟
+- `[31:34]` **Sboui**: إيه، هاو السبوعي يحصر فيه في البيت، عدّو شدّو!
+- `[31:38]` **Slimen**: واااه! شنوة هذا؟ أش فيك؟
+- `[31:43]` **Zina**: بلستخايل يا بلستخايل!
+- `[31:47]` **Slimen**: مرة عاد، كان نخرجلهم إيديا فارغة الجماعة لا ما تصير فيهم... ووه!
+- `[31:52]` **Slimen**: ريت عبالك يا جعا؟
+- `[31:56]` **Slimen**: يا جعدي! يا جعدون... يا جعدونة! ايجي! ايجي! دزيد دزيد! جعدونة!
+- `[32:04]` **Slimen**: جعدونة اسمع... صار تزيد زادة نمثلو عليهم كيما مثلنا على عسوخة الجنات، هاه؟ فاهمني؟
+- `[32:12]` **Slimen**: أما بيناتنا، راجلك راهو طلع مش لازم بالله!
+- `[32:18]` **Slimen**: آي! آيا يا ويلتي... آي صايي! صايي! هاني شديتو!
+- `[32:25]` **Zina**: واااه!
+- `[32:29]` **Slimen**: ما تخافوش، ما تخافوش، هذا ما يعمل شي، عندي أنا، عندي أنا! هيا اهبطو! اهبطو! اهبطو ما تخافوش!
+- `[32:34]` **Slimen**: برا سيدي، برا هز عليا هالهم طيشو لبرا!
+- `[32:37]` **Sboui**: OK سيدي خويا!
+- `[32:39]` **Slimen**: ووه! شنوة، شثمة؟ ما تقولوليش فار زادة!
+- `[32:45]` شوف شوف شوف، شوفلي حل (شوفلي حل)، شوف شوف شوف، شوفلي حل (شوفلي حل).
+- `[32:57]` شوف شوف شوف، شوفلي حل (شوفلي حل)، شوف شوف شوف، شوفلي حل.
+- `[33:23]` شوف، شوفلي حل (شوفلي حل)، شوف، شوفلي حل (شوفلي حل)، شوف، شوفلي حل (شوفلي حل)، شوف، شوفلي حل.

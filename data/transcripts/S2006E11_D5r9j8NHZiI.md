@@ -1,0 +1,456 @@
+# S2006E11 — مسلسل شوفلي حل - الموسم 2006 - الحلقة الحادية عشر
+
+- **YouTube**: https://www.youtube.com/watch?v=D5r9j8NHZiI
+- **Season**: 2006 | **Episode**: 11 | **Duration**: 35:55
+- **Transcript Source**: `audio_transcribed`
+- **Characters**: Zina, Slimen, Janet, Azza, Sboui, Dalenda, Fadhila, Beji, Guest
+
+**Summary (EN)**: Opening Credits and Choufli Hal Theme Song Slimen Forgets Valentine's Day and Argues with Zina Janet Prepares Coffee for Valentine's Clients and Warns Azza Sboui Tells Dalenda About Slimen's Morning Fight at the Clinic Fadhila hands Slimen a rose before he leaves for work Slimen rants about Valentine's Day to Beji who bought flowers for his wife Beji receives a Valentine's Day gift ultimatum on the phone from his wife Sboui misinterprets Slimen giving Dalenda a rose and asks for gift advice for Azza
+
+**Résumé (FR)**: Générique d'ouverture de Choufli Hal Slimen oublie la Saint-Valentin et se dispute avec Zina Janet prépare le café pour les clientes et met Azza en garde Sboui raconte à Dalenda la dispute de Slimen au cabinet Fadhila remet une rose à Slimen avant son départ au travail Slimen peste contre la Saint-Valentin face à Beji qui a acheté des fleurs à sa femme Beji reçoit un ultimatum téléphonique de sa femme pour son cadeau de Saint-Valentin Sboui soupçonne une intrigue autour de la rose de Dalenda et cherche un cadeau pour Azza
+
+## Scenes Index
+
+- **[00:00–02:10](https://youtu.be/D5r9j8NHZiI?t=0)** — **Opening Credits and Choufli Hal Theme Song** (Opening Credits; )
+  - The episode opens with the classic Choufli Hal theme song ("Chouf, chouf, chouf, chouf li hal") playing over the opening credits before transitioning into the first scene.
+- **[02:10–03:49](https://youtu.be/D5r9j8NHZiI?t=130)** — **Slimen Forgets Valentine's Day and Argues with Zina** (Slimen and Zina's Bedroom; Zina, Slimen)
+  - Zina wakes Slimen up in the morning and tests him on what special day it is, prompting him to guess their wedding anniversary, engagement anniversary, and the day they first met (which she reminds him was September 11, while their engagement was August 13). When she reveals it is Valentine's Day (Saint-Valentin), Slimen dismisses it as a commercial holiday full of unnecessary gifts and dinners, joking that Tunisians should instead celebrate Sidi El Bechir who lowered dowries to 69 francs, leading Zina to call him hopelessly old-fashioned ("antika").
+- **[03:50–04:56](https://youtu.be/D5r9j8NHZiI?t=230)** — **Janet Prepares Coffee for Valentine's Clients and Warns Azza** (Janet's House; Janet, Azza)
+  - Janet calls out to Azza to make sure they still have coffee and aren't late because it is Valentine's Day, expecting a surge of fortune-telling clients dealing with relationship problems. Janet reminds Azza to make sure Sboui does not pretend to forget buying her a nice luxury Valentine's gift, and Azza furiously vows to make Sboui regret it if he dares to forget.
+- **[04:56–06:00](https://youtu.be/D5r9j8NHZiI?t=296)** — **Sboui Tells Dalenda About Slimen's Morning Fight at the Clinic** (Slimen's Clinic; Sboui, Dalenda, Unknown)
+  - Sboui arrives at Slimen's clinic eating breakfast and tells Dalenda about the morning fight between Slimen and Zina over Valentine's Day, which he heard about secondhand from his mother Fadhila. Dalenda complains that she hates Valentine's Day and calls it "Fight Day" instead of Love Day, while Sboui smugly boasts that Azza has never even heard of Valentine's Day, right before someone arrives at the clinic calling for Slimen.
+- **[06:00–06:14](https://youtu.be/D5r9j8NHZiI?t=360)** — **Fadhila hands Slimen a rose before he leaves for work** (Slimen's house (entrance/hallway); Slimen, Fadhila)
+  - As Slimen is leaving for his clinic, Fadhila stops him because he forgot the rose she prepared for him. Slimen asks her to spare him the flowers, but Fadhila insists he take it to decorate his office desk and appease his wife Zina.
+- **[06:15–07:53](https://youtu.be/D5r9j8NHZiI?t=375)** — **Slimen rants about Valentine's Day to Beji who bought flowers for his wife** (Outside / Clinic building entrance; Slimen, Beji)
+  - Slimen runs into Beji holding flowers and sarcastically asks if he is celebrating Valentine's Day (mocking it as "Saint-Clafaz"). Slimen vents about fighting with Zina at breakfast and blames TV for inventing expensive romantic holidays, only to be shocked when Beji admits he bought flowers in a vase and booked a romantic dinner out for his wife.
+- **[07:54–09:10](https://youtu.be/D5r9j8NHZiI?t=474)** — **Beji receives a Valentine's Day gift ultimatum on the phone from his wife** (Outside / Clinic building entrance; Beji, Unknown)
+  - Beji's wife ("Azouzti") calls him on the phone and delivers an ultimatum: either he brings her a Valentine's Day gift by the end of the afternoon, or she will leave until the next holiday. Beji tries to argue against the emotional blackmail, asks what gift she wants, and jokingly compares the deadline to defusing a ticking bomb in an action movie.
+- **[09:11–11:25](https://youtu.be/D5r9j8NHZiI?t=551)** — **Sboui misinterprets Slimen giving Dalenda a rose and asks for gift advice for Azza** (Slimen's clinic (reception); Slimen, Dalenda, Sboui)
+  - At the clinic, Slimen awkwardly hands Dalenda the rose just as Sboui walks in, quickly clarifying she should put it in a vase on his desk. Once Slimen goes inside, Sboui accuses Dalenda of flirting behind his back and threatens to expose them, prompting Dalenda to snap back about Azza giving him a hard time; Sboui then asks what to buy Azza for Valentine's Day, and Dalenda sarcastically suggests a weighing scale ("mizen") to measure excess weight.
+- **[11:26–12:00](https://youtu.be/D5r9j8NHZiI?t=686)** — **Fadhila offers to cook a special one-on-one dinner for Zina and Slimen** (Slimen's house (living room); Fadhila, Zina)
+  - Fadhila consoles an upset Zina after her morning fight with Slimen on Valentine's Day. Zina complains that Slimen refuses to take her out for a romantic dinner, so Fadhila reminds her that Slimen is a homebody and offers to cook a lavish dinner so the couple can dine one-on-one at home.
+- **[12:00–13:13](https://youtu.be/D5r9j8NHZiI?t=720)** — **Fadhila funds Sboui's bathroom scale Valentine's gift for Azza** (Slimen and Fadhila's house; Fadhila, Sboui)
+  - Fadhila sends Zina off to reconcile with Slimen, then checks with Sboui whether Slimen is alone with Dalenda or has a consultation. Noticing Sboui left his clinic desk looking shy, Fadhila guesses he wants money for a Saint-Valentin gift for Azza, invites Azza over for dinner, and enthusiastically approves his plan to buy an orange bathroom scale to match the bath towels she has saved for him.
+- **[13:13–14:41](https://youtu.be/D5r9j8NHZiI?t=793)** — **Slimen and Zina make up and plan a surprise Valentine's dinner at home** (Slimen's clinic office; Slimen, Zina)
+  - Zina visits Slimen in his clinic office to make up after their quarrel, leading to playful teasing as she calls him black-hearted and he jokes about her sharp tongue. Slimen humorously surrenders by admitting fault and bleating like a sheep, which makes Zina smile. She tells him to have a light lunch because dinner at home will be a Saint-Valentin surprise, and reminds him not to forget their traditional rose.
+- **[14:41–16:07](https://youtu.be/D5r9j8NHZiI?t=881)** — **Beji directs Sboui to a hardware store to buy a bathroom scale gift** (Slimen's clinic reception; Beji, Sboui)
+  - Beji enters the clinic reception singing and initially brushes off Sboui, who tries to ask him for shopping advice for Azza's Valentine's Day gift. Softening out of respect for Fadhila, Beji listens as Sboui asks where to buy a bathroom scale in the market. Shocked and amused that Sboui is giving Azza a bathroom scale for Saint-Valentin, Beji directs him to Ammek Boujemaa's quincaillerie opposite the bakery and reminds him to get gift wrapping paper.
+- **[16:07–17:11](https://youtu.be/D5r9j8NHZiI?t=967)** — **Zina gifts Fadhila fabric and laughs at her idea of European dinner dishes** (Slimen and Fadhila's house; Zina, Fadhila)
+  - Zina gifts Fadhila a length of fabric at home, and Fadhila admires it warmly while Zina jokingly warns her not to re-gift it to her favorite daughter-in-law Azza. Zina remarks that Azza has not shown her true colors before the wedding yet, then asks what Fadhila is preparing for dinner. Fadhila says she is making "Syrian" (European-style) food—nwasser, macaroni tajine, and Russian salad—joking that any dry dish without sauce counts as foreign food to her.
+- **[17:11–18:00](https://youtu.be/D5r9j8NHZiI?t=1031)** — **Janet criticizes Zina's quiet Valentine's plans and insists she is going out alone** (Slimen and Fadhila's house; Janet, Fadhila, Zina)
+  - Janet arrives at the house, greets Fadhila and Zina, and asks Zina what she has planned for Saint-Valentin. Horrified to hear Zina plans only dinner at home, a little TV, and plenty of snoring, Janet protests that she refuses to stay cooped up indoors on the fête de l'amour. When Fadhila and Zina tease her about spending the evening with Houssem (Houssi), Janet insists she is celebrating alone.
+- **[18:00–19:47](https://youtu.be/D5r9j8NHZiI?t=1080)** — **Janet boasts about Si Behi and their Saint-Valentin dinner at Restaurant El Zriba** (Slimen's house (living room); Fadhila, Janet, Azza)
+  - Janet tells Fadhila and Azza about her new Turkish-descended admirer, Si Behi Talat Sekendar from Izmir, boasting that although he is nearly 70, he looks under 50 and never asks a woman's age. Fadhila and Azza playfully tease Janet about her real age and poke fun at his unusual name, joking that he sounds like a house-grabber. Janet then announces he is picking her up from Azza's house for a Saint-Valentin dinner at a supposedly chic restaurant in the suburbs called 'El Zriba' (The Barn), leaving Fadhila howling with laughter.
+- **[19:48–21:36](https://youtu.be/D5r9j8NHZiI?t=1188)** — **Sboui gifts Azza a bathroom scale from the hardware store for Saint-Valentin** (Slimen's house; Sboui, Azza)
+  - Sboui excitedly brings Azza a homemade wrapped Saint-Valentin gift that he got with the help of Boujemaa the hardware store owner. When Azza unwraps it and discovers a peach-colored bathroom scale meant to match her trousseau towels, she becomes furious, asking if he thinks she is fat and rejecting the gift outright. She sarcastically tells him to exchange it for a spirit level, rubber tubing, or matching peach slippers and a washbasin, and refuses Fadhila's dinner invitation by snapping that he only wants her to eat more so he can gift her an industrial scale next time.
+- **[21:39–22:31](https://youtu.be/D5r9j8NHZiI?t=1299)** — **Slimen finishes work and learns Dalenda has no Saint-Valentin date** (Slimen's psychotherapy clinic; Slimen, Dalenda)
+  - At the end of the workday at the clinic, Dalenda confirms there are no more patients and reminds Slimen that his first appointment the next morning is at 9:30. Before leaving, Slimen asks Dalenda about her evening plans and is surprised to learn she is going out to dinner with her mother rather than a partner. When Slimen asks if she knows it is Saint-Valentin, Dalenda quietly replies that she knows, but currently has no one in her life, before they wish each other goodnight.
+- **[22:32–24:00](https://youtu.be/D5r9j8NHZiI?t=1352)** — **Slimen returns home, Zina admits buying her own rose, and Sboui confesses his scale gift** (Slimen's house (living room); Fadhila, Sboui, Slimen, Zina, Azza)
+  - Fadhila heads off to get Azza for dinner as Slimen arrives home wishing everyone a happy holiday and joking with Zina that they will end up dining alone while everyone else watches. Zina tells him she is waiting for her 'amoureux' to take her out, Sboui says he is dining with Azza in the kitchen, and the daughters are out with friends. When Zina asks Slimen for her Saint-Valentin rose, he rushes to his office to fetch it, prompting Zina to reveal to Azza that she actually bought the rose herself for Slimen to give back to her, before bursting into laughter when Sboui confesses he gave Azza a scale.
+- **[24:00–24:40](https://youtu.be/D5r9j8NHZiI?t=1440)** — **Azza Confronts Sboui Over His Gift and Sboui Panics About Saint-Valentin** (Slimen's Clinic (Reception); Azza, Sboui)
+  - Azza confronts Sboui about his Valentine's Day gift, taking it as an insult implying she gained weight and needs to watch her body, while Sboui insists it is the thought that counts. Left alone, Sboui panics after realizing Dalenda accidentally took the gift thinking it was for her, borrows a flower from Beji, and curses Saint-Valentin.
+- **[24:40–26:35](https://youtu.be/D5r9j8NHZiI?t=1480)** — **Slimen Loses Zina's Flower as Fadhila and Azza Arrive** (Slimen's House (Living Room); Zina, Slimen, Janet, Fadhila, Sboui, Azza)
+  - While waiting for Janet's guest, Zina and Slimen wonder why everyone is late as Janet praises Beha Tal'a Skandar for always being punctual. Slimen searches for the flower he left in a vase on his desk, suspects his secretary Dalenda threw it in the trash, and argues with Zina until Fadhila, Sboui, and Azza arrive, with Azza pointedly ignoring Sboui's greeting.
+- **[26:35–28:15](https://youtu.be/D5r9j8NHZiI?t=1595)** — **Janet Introduces Her Gentleman Date Beha Tal'a Skandar to the Family** (Slimen's House (Living Room); Janet, Guest, Sboui, Slimen, Zina, Fadhila)
+  - Janet's date Beha Tal'a Skandar arrives right on time and is introduced to Slimen, Zina, Fadhila, and a jealous Sboui who mocks his aristocratic name. After inviting the family to visit his garden in Sidi Bou Said and leaving for a restaurant dinner with Janet, Zina admires his gentlemanly courtesy while Slimen dismisses him as overly flashy and too old for Saint-Valentin.
+- **[28:15–29:05](https://youtu.be/D5r9j8NHZiI?t=1695)** — **Zina Plans a Candlelight Dinner While Slimen Just Wants to Eat** (Slimen's House (Dining Room); Zina, Slimen)
+  - Alone at last after Fadhila leaves for Janet's house, Zina tries to create a romantic Saint-Valentin evening with a candlelight dinner, dimmed lights, and music. A starving Slimen immediately ruins the mood by rushing to eat and asking if they are supposed to just sit and stare at the food.
+- **[29:05–30:00](https://youtu.be/D5r9j8NHZiI?t=1745)** — **Fadhila and Janet Compare Old-Fashioned Marriage Respect With Modern Saint-Valentin** (Janet's House (Living Room); Fadhila, Janet)
+  - At Janet's house, Fadhila and Janet contrast traditional respect in marriage with modern Valentine's Day celebrations, with Fadhila joking that neither of her two late husbands ever said the word "l'amour". Janet complains that Saint-Valentin has turned love into a paid commercial holiday, yet Fadhila playfully admits at the end that love is wonderful when fortune smiles on you.
+- **[30:00–30:24](https://youtu.be/D5r9j8NHZiI?t=1800)** — **Janet Teases Fadhila About Romance** (Fadhila's house / living room; Janet, Fadhila)
+  - Janet laughs and playfully teases Fadhila about her aches and whether she is getting ready for romance at her age. Fadhila scolds her for being shameless, while Janet jokes that a little garden romance never hurts and sings "Ana w habibi fi jnina."
+- **[30:24–31:23](https://youtu.be/D5r9j8NHZiI?t=1824)** — **Sboui and Azza's Romantic Dinner Joke** (Fadhila's house / dining room; Sboui, Azza)
+  - Sboui flirts sweetly with Azza at their candlelit table and asks to see her lovely smile, while Azza bashfully brings up Fadhila. Sboui insists they start eating before dinner gets cold, eagerly serves her with his bare hands ("c'est volontiers"), and makes her burst out laughing when he admits he washed them with soap and water earlier that morning.
+- **[31:24–31:58](https://youtu.be/D5r9j8NHZiI?t=1884)** — **Slimen and Zina's Tense Dinner Argument** (Fadhila's house / dining area; Slimen, Zina)
+  - Slimen asks Zina if they are going to have dinner and offers her salade blanquette, tajine, and salad. Angry and sulking, Zina repeatedly refuses every dish ("ma aynich"), prompting Slimen to angrily slam his utensil down and declare they do not need dinner at all.
+- **[31:58–33:43](https://youtu.be/D5r9j8NHZiI?t=1918)** — **Sboui Raids Slimen and Zina's Table** (Fadhila's house / dining area; Sboui, Azza, Slimen, Zina)
+  - Sboui laughs uncontrollably at Slimen and Zina's dinner quarrel, joking about salty humor. When Azza asks for the salt shaker, Sboui sneaks over to Slimen's table and shamelessly asks to take the salt, some tajine, the salade blanquette, and even their candle, annoying Slimen while Zina tells Sboui to take the whole plate so food is not wasted.
+- **[33:44–34:32](https://youtu.be/D5r9j8NHZiI?t=2024)** — **Saint-Valentin Dancing and Argument** (Fadhila's house / living and dining room; Slimen, Zina, Sboui)
+  - Festive Tunisian music plays as the family celebrates Saint-Valentin, and Slimen complains about the loud singing and dancing instead of eating quietly. Zina scolds Slimen for ignoring Valentine's Day and trying to spoil everyone's mood, urging Sboui to keep dancing while she and Slimen trade sharp remarks.
+- **[34:33–35:22](https://youtu.be/D5r9j8NHZiI?t=2073)** — **Slimen Caught Dancing Alone and Reconciles** (Fadhila's house / living room and terrace; Sboui, Azza, Zina, Slimen)
+  - Azza tells Sboui that she feels guilty leaving Slimen alone outside brooding while everyone else is partying inside. Zina steps out and catches Slimen awkwardly dancing by himself, and Slimen sheepishly asks if he can come join the rest of the family.
+- **[35:23–35:55](https://youtu.be/D5r9j8NHZiI?t=2123)** — **Choufli Hal Closing Theme Song** (Fadhila's house / end credits; Unknown)
+  - The episode ends with the upbeat "Choufli Hal" closing theme song playing over the credits.
+
+## Full Verified Transcript (Tunisian Dialect + French)
+
+- `[02:11]` **Zina**: سلومة... سلومة...
+- `[02:14]` **Slimen**: بسم الله العظيم، بسم الله المانع الستار، بسم الله المانع الستار، تو هكا تخلخلني عالصباح؟
+- `[02:21]` **Zina**: هكا سلومة تنسى عيدنا؟
+- `[02:25]` **Slimen**: عيدنا؟ آها! ما تقوليش زادة نسيت عيد ميلاد عرسنا؟
+- `[02:29]` **Zina**: لا.
+- `[02:30]` **Slimen**: آه، عيد ميلاد خطبتنا؟
+- `[02:32]` **Zina**: لا.
+- `[02:33]` **Slimen**: آه برا برا برا عرفت ça va ça va! هذايا أول نهار تعرفنا فيه على بعضنا.
+- `[02:39]` **Zina**: تي لا عاد! تعرفنا على بعضنا في 11 septembre...
+- `[02:42]` **Slimen**: بسم الله الرحمن الرحيم.
+- `[02:44]` **Zina**: وخطبتني في 13 août، وعرسنا...
+- `[02:48]` **Slimen**: برا عاد تو هاوكا ولا برنامج في مثل هذا اليوم!
+- `[02:53]` **Zina**: هكا سلومة تنسى ال Saint-Valentin؟
+- `[02:56]` **Slimen**: Saint-Valentin؟ ماك تعرفني أنا الأعياد التجارية هاذوما الكل ما نحبهمش.
+- `[03:04]` **Zina**: علاش أعياد تجارية؟ ياخي Saint-Valentin راهو عيد الحب.
+- `[03:09]` **Slimen**: بجاه ربي قول لي، Saint-Valentin هذايا أش عمل للحب، ها؟ بخلاف ال cadeaux والمصروف الزايد والعشوات؟
+- `[03:18]` **Zina**: أمان! معناتها الواحد كي يخرج مريتو ويفرهدها يتسمى مصروف زايد؟
+- `[03:25]` **Slimen**: Bien sûr! كي يبدا ملزوم عليه يتسمى مصروف زايد وتكسير كرايم زادة!
+- `[03:30]` **Slimen**: علاش مثلاً ما نحتفلوش بسيدي البشير، اللي رجع المهر 69 فرنك وسهل العرس على الشباب، ونحى عالروايق البارد هذايا متاع هالهدايا والموسم، عڨيرة والبيبولاك؟
+- `[03:41]` **Zina**: تعرف... الزايد إنت الحديث معاك! أنتيكا وتقعد ديما أنتيكا.
+- `[03:47]` **Slimen**: شنو هو؟
+- `[03:53]` **Janet**: عزة! عزة! مازال عندنا قهوة؟ اليوم ما يلزمناش نتعوقو راهو.
+- `[04:01]` **Azza**: وعليه؟ شبيه نهار اليوم spécial؟
+- `[04:04]` **Janet**: إيه، spécial اليوم! اليوم عيد هذاكا ال Saint... تشي يقولولو Saint-Valentin ولا شاسمو... تاع عيد الحب!
+- `[04:12]` **Janet**: اليوم باش يجونا برشا clients، ماك تعرف في المناسبات هاذوما يكثرو برشا المشاكل.
+- `[04:18]` **Azza**: آه صارة هو اليوم؟ عندهم يجي جمعة وهما يهتريو عليه في الراديو!
+- `[04:25]` **Janet**: إن شاء الله عاد سي السبوعي ما ينساش ويهدي لك cadeau.
+- `[04:30]` **Azza**: ياخي هو عيد الحب فيه موسم؟
+- `[04:33]` **Janet**: موسم و luxe زادة! ورد بالك تفلتو.
+- `[04:39]` **Janet**: نقصد عمرو هكا ما ودك بـ cadeau باهي، عامل فيها زعمة زعمة ناسي؟
+- `[04:46]` **Azza**: ناسي؟ مالا يجرب روحو ينسى المرة هاذيا! لمّا ننسيه في الريع نتاعو!
+- `[05:02]` **Sboui**: صباح الخير ددو.
+- `[05:04]` **Dalenda**: صباح الخير سوسو. شنوة كالعادة ما لقيتش وقت لفطور الصباح؟ جيت تكمل فيه هوني في ال bureau؟
+- `[05:11]` **Sboui**: تصابحت لحمة في الدار بين سيدي خويا ومرتو على حكايتك ال Saint-Valentin!
+- `[05:17]` **Dalenda**: ليه؟ احكي لي احكي لي شصار!
+- `[05:20]` **Sboui**: أنا ما سمعتهمش، أمي حكات لي! قالت لي تسمع فيهم عالصباح قول لي ونقلّك، وصبّت لي صبّة الكل!
+- `[05:30]` **Dalenda**: تعرف سوسو، أنا كرهتو ها ال Saint-Valentin! مرة نعديه وحدي، ومرة نتعارك فيه. تي حقهم يسميوه عيد العرك، موش عيد الحب!
+- `[05:39]` **Sboui**: هذا خوك مرتاح! كالغسيرة اللي عندي ما تقرّش بالحكايات هاذوما. وبيناتنا... بنت المومّش... عمرها ما سمعت بيهم!
+- `[05:49]` **Dalenda**: صحة ليك!
+- `[05:56]` **Zina**: باهي، toutes les façons ما عندي حتى حـ...
+- `[05:57]` سليمان؟
+- `[05:59]` **Sboui**: آ...
+- `[06:00]` **Slimen**: نعم يامي.
+- `[06:02]` **Fadhila**: نسيت ما هزيتش الوردة نتاعك.
+- `[06:05]` **Slimen**: بربي يا أمي خطاني من هالورد.
+- `[06:07]` **Fadhila**: صلي عالنبي يعيش ولدي، زين بيها بيروك وخذ بخاطر مرتك.
+- `[06:11]` **Slimen**: باهي يامي، باهي.
+- `[06:16]` **Slimen**: صباح الخير يا باجي!
+- `[06:17]` **Beji**: صباح... صباح الخير يا سي سليمان! ههه لا لا، شنوة، منور يا سيدي! نور ذاتك عيشك.
+- `[06:26]` **Slimen**: ما تقوليش إنت محتفل بصان كلافاز؟
+- `[06:29]` **Beji**: ليه، حتى شيء توكا عندكشي عندي، على عينيك لا وناس.
+- `[06:34]` **Slimen**: أنا عمري ما ريت عيد منافق وماضي ونمس كي هالعيد هذايا!
+- `[06:40]` **Slimen**: الصباح حليت عينيا على فجعة، ومن بعد عركة، ومن بعد قحرة وسط الفطور، ورميان معنى في بيت الصالة، وفاتة بنفسة في الكولوار.
+- `[06:48]` **Beji**: أنا ما نعرفش شكون جابولنا هالكادو، الله يسامحو، الله يسامحو والله!
+- `[06:52]` **Slimen**: تلقاه واحد تلاهي النهار كلو وهو يتنابز ويتعارك هو ومرتو، حب tout simplement ينتقم مالكوبلوات! Voilà!
+- `[07:01]` **Slimen**: شفت، كل مرة يجيبولها بدعة، وإحنا نتبعو فيها كي الهوايش، هاكا! مو بالتلفزة! مو بالتلفزة! هي اللي قاعدة تحل في العينين!
+- `[07:10]` **Slimen**: ولا فاش قام ها Saint-Valentin هذايا؟ والله! موش خير واحد قدام تلفزتو قاعد راكش، ولا قاعد يتقضرب في البرد في الشارع وشاد بوكي نوار كلو شوك، وللا مرتو قاعدة تكمل في الـ maquillage متاعها؟!
+- `[07:21]` **Beji**: أنا خذيت احتياطاتي مالصباح، مك تعرف لهفة العباد على النوار... كأنهم أول مرة يراو عيد فحل! هههه
+- `[07:31]` **Slimen**: ما تقوليش النوار هذايا شاريه للمدام متاعك!
+- `[07:35]` **Beji**: مالا شكون، للحانوت؟ إيه، هوكا حطتو في vase باش ما يذبلش، وفي الليل نهديهولها خاطر خارجين نتعشاو لبرا راس راس.
+- `[07:53]` **Slimen**: أيوااااه! صار إنت طلعت مالجمايعة اللي مغلين علينا العيشة، هاه؟ تو إنت بتاع Saint-Valentin إنت؟ إنت بتاع Saint-Valentin، Valentin، Valen-Valentin إنت؟!
+- `[07:54]` **Beji**: بربي عزوزتي، ياخي مش سادّتك تزيد تسرح في حكاية فارغة كما هاذي؟
+- `[08:01]` إيه يا سيدي، جيت ومليت من مدان يديا للريح! يا تجيبلي الموسم متاعي، يا تقعد تستنى موسم ولا اثنين حتى نرجع أنا، نرجع عليك!
+- `[08:10]` **Beji**: شبيك هكايا يا عزوزتي؟ ما ثماش حب هكايا بالـ chantage إيه!
+- `[08:15]` ما يهمنيش! وهاو نزيد نعلمك رسمياً، في يدك من هوني لآخر العشية، يا تجيبلي الـ cadeau متاعي، ما كانش...
+- `[08:24]` **Beji**: يزي يزي ما كانش وخواتها هاذيا، علاش بكري؟ فديت منهم راني!
+- `[08:30]` **Beji**: قولي عزوزتي باهي، شنيا الـ cadeau اللي تحب عليه؟
+- `[08:34]` ما نعرفش عليك أنا! تصرف، فركس، اعمل كيما تعمل العباد وكيما تعمل الناس الكل!
+- `[08:42]` **Beji**: ما غلطتش أنا كي قلت واحد فيكم مشكلتو، مشكلتو، مشكلتي!
+- `[08:47]` تتمتم؟
+- `[08:48]` **Beji**: آه؟ هههه، عزوزتي، ما هي هاذيا فاصتك يلزم يجي قبل آخر العشية، ذكرتني فيك الفيلم إيه، ساعة تبدا قنبلة هكايا، ويلزم البطل يخلط قبل ما تطرشق عليه! هههه
+- `[08:59]` إيه... هاك فهمت مقصودي! مالا يا سي البطل، حاول تزرب روحك من هوني لآخر العشية، ما كانش أنا اللي باش نطرشق عليك!
+- `[09:11]` **Slimen**: صباح الخير يا دلندة.
+- `[09:14]` **Dalenda**: صباح الخير docteur.
+- `[09:16]` **Slimen**: شبيك وحدك؟ وينو السبوعي؟
+- `[09:18]` **Dalenda**: وصل لدار خالتي جنات وتو راجع.
+- `[09:21]` **Slimen**: دلندة، خو هاذيا...
+- `[09:24]` **Dalenda**: ليا أنا docteur؟ Merci!
+- `[09:27]` **Slimen**: لا لا، حبيتك... أحم أحم.
+- `[09:33]` **Slimen**: قلي سي الشباب، شكنت تعمل بحذا خالتك جنات؟
+- `[09:38]` **Sboui**: كنت نتفرج في العجايب والغرايب!
+- `[09:41]` **Slimen**: شنوة شنوة؟ أما عجايب وغرايب؟
+- `[09:43]` **Sboui**: لا لا، حتى شيء! ههه
+- `[09:46]` **Slimen**: دلندة! يعيشك النوارة هاذيكا شوفلها vase وحطها فوق بيرويا، d'accord؟ كيما كنت نقلك توا توا، juste قبل ما يجي السبوعي.
+- `[09:55]` **Dalenda**: حاضر docteur. Très très bien.
+- `[10:00]` **Sboui**: أهم أهم... ها شنوة دادو؟ هههه بسكري من ورايا؟!
+- `[10:05]` **Dalenda**: واه؟ شمعناها؟
+- `[10:07]` **Sboui**: شمعناها؟ أنا فهمت وإنت فهمت والفاهم يفهم! هههه
+- `[10:11]` **Dalenda**: شتقصد؟ هاه؟ شتقصد، شتفهمت؟
+- `[10:14]` **Sboui**: شتقصد؟ يا أنا فاهم اللي إنت فاهمة وأنا فاهم اللي فهمتو، كل واحد ما فهم فتو، تشوف شني فيها! هههه
+- `[10:21]` **Sboui**: قلي ساعة، من وين سيدي خويا هاذي النوارة؟!
+- `[10:25]` **Dalenda**: يا بابا، تكلم بشوية لا يسمعنا حد وتولي الحكاية بالمنجد! عطاهالي باش يزين بيها البيرو متاعو.
+- `[10:32]` **Sboui**: وش تعمل الوردة عندك؟!
+- `[10:34]` **Dalenda**: واه، باش نشوفلها فازة! اسمع، فك عليا، تعرفشي كيفاش؟ هاوكا خوك كان عينك برا إسألو!
+- `[10:41]` **Sboui**: صح عليك، ما تسمع، هاني قاعد نعس ونرصد لصق، هكا ولا هكا، الصوص نباصيكم الزوز!
+- `[10:49]` **Dalenda**: آه يا بابا! شبيك شاعل فيا يا بابا؟ عامل فيها متغشش، وش عزة تعملك صابونية وتجي تسيب غشك فيا؟ سمعتني ولا لا؟!
+- `[10:58]` **Sboui**: دادو، إنت هاكا صار، ما نفدلك معاك راني!
+- `[11:03]` **Dalenda**: لا لا، تفدليك هذا ما نحبوش أنا!
+- `[11:05]` **Sboui**: وذكرتني في عزة! تعرف دودو شنوة طلعت وعتلي بيها عزة؟ قالتلي يلزمك تهديلي حاجة Saint-Valentin اليوم قبل غدوة، زعما شنهديلها؟
+- `[11:15]` **Dalenda**: أهديلها ميزان، هكاكا توزن بيه الشيء الفايض.
+- `[11:19]` **Sboui**: ميزان؟ والله فكرة موش خايبة هاذيا! ههه كيما يقولو جماعة الموضة، original! هههه
+- `[11:26]` **Fadhila**: زينوب، هيا عيش بنتي نعل الشيطان عاد، هكا، ليلة عيد العشرة تتعاركو إنت وراجلك؟
+- `[11:33]` **Zina**: بربي يا أمي فضيلة هاك ترافيا، ما قلتش حاجة عيب، علاش ما نخرجوش نتعشاو راس راس، هاه؟ حرام فيا أنا سهرية لبرا؟!
+- `[11:42]` **Fadhila**: يا بنتي كوني أعقل منك، ما تعرفو سليمان، ماذا بيه ديما كارك في الدار، همم؟ تعرف كيفاش؟ تو نعمللكم عشية قمقوم، وتتعشى إنت وياه راس راس، شقولك في الفكرة؟
+- `[12:00]` **Fadhila**: لخر. قوم عاد. هيا قوم برة تراضاو أنت وراجلك، هيا أنعل الشيطان.
+- `[12:13]` **Fadhila**: قلّي، خوك وحدو؟
+- `[12:16]` **Sboui**: لا لا مع دلندة.
+- `[12:19]` **Fadhila**: ماني عارفتو معاه دلندة، نقصد عندو consultation؟
+- `[12:23]` **Sboui**: آه لا، هكاكة وحدو مالا.
+- `[12:27]` **Fadhila**: وأنت شبيك خليت بيروك وجيت؟ جعت؟
+- `[12:31]` **Sboui**: لا يا أمي ماني... ما عنديش ليه.
+- `[12:35]` **Fadhila**: تحب هدية Saint-Valentin، هاكا ولا لا؟
+- `[12:40]` **Fadhila**: تهدي يا بابا، شبيه سليمان خير منك؟ لكلكم وليداتي.
+- `[12:46]` **Fadhila**: اسمعني، قول لعزة الليلة باش تتعشى بحذانا.
+- `[12:49]` **Sboui**: بحذانا؟ وربي يفضّلك يا أمي!
+- `[12:52]` **Fadhila**: خلّي نمشي نجيبلك الفلوس. خمّم أنت شنوّة اللي باش تشري باش نعرف أنا قدّاش.
+- `[12:57]` **Sboui**: ايه، باش ناخذلها ميزان متاع بيت حمام.
+- `[13:03]` **Fadhila**: فكرة هايلة! اسمع، خوذو بردقاني باش يخرج على النشاف اللي مخبّيتهم لك.
+- `[13:09]` **Fadhila**: يا حيّ، ولّيت تعرف تختار وتخمّم ع الزاز!
+- `[13:13]` **Slimen**: Très très bien، باهي يا لالة، طاح الكف على ظلو. وعلى كل حال أنا وياك، هههه، ما بيناتناش.
+- `[13:20]` **Zina**: هاها، أحنا ديما ما بيناتناش. أما الرسمي، أنت قلبك أكحل.
+- `[13:25]` **Slimen**: شنوّة شنوّة؟ أنا قلبي أكحل؟ أنا قلبي أكحل؟ زعمة شكون اللي يبدا يقرقش في المشاكل من الحيط؟
+- `[13:33]` **Zina**: أمان يا سليمان، معناتها أنا جيت نراضي فيك وليت لي عيرود؟
+- `[13:41]` **Slimen**: آها، عيرود! وصلنا لعيرود؟ لخرة أنا لساني ماهوش طويل وداير بال... بالبيرو!
+- `[13:52]` **Zina**: هكا يا سليمان؟ معناتها أنت شادد صحيح باش نهار اليوم تنكدهولي؟
+- `[13:57]` **Slimen**: توا شنوّة زينب توا؟ توا شنوّة زينب؟ بجاه ربي قلّي شنوّة؟ شنوّة اللي عندي أنا عاملهولك؟
+- `[14:05]` **Slimen**: اش تحب توا؟ تحبني نقولك سامحني؟ قولي أنا غالط؟ يالا سامحني وأنا غالط. بااااع! باهي هكا؟
+- `[14:11]` **Zina**: باهي. اسمع، افطر خفيف، خاطر العشاء... surprise.
+- `[14:18]` **Slimen**: شنوّة شنوّة؟ وين على خير؟
+- `[14:22]` **Zina**: ما تخافش، باش نتعشاو في الدار.
+- `[14:26]` **Slimen**: آه، bon، d'accord، الحمد لله.
+- `[14:33]` **Zina**: حقة، ما تنساش الوردة متاعنا.
+- `[14:37]` **Slimen**: ايه مالا، هاكا... هي الأولى هاذيكا. هاذيكا هي الأولانية.
+- `[14:41]` **Beji**: برة يا سانتا بالا، برة يا سانتا بالا يا راك ممروج كيما أنا ممروج!
+- `[14:50]` **Sboui**: أهلا بالبوش!
+- `[14:52]` **Beji**: طيي! التربيجة هاذي خلّيها عندك يا سي المسبوع.
+- `[14:56]` **Sboui**: شنوّة باجي؟ تتبزّ منّي في عيد الحب؟ هههه، الساعة أنا جاي باش نشاورك على حاجة.
+- `[15:03]` **Beji**: برة شاور حد آخر، فهمت توا؟
+- `[15:06]` **Sboui**: يا باجي، حاجة بيني أنا وعزة راو.
+- `[15:09]` **Sboui**: أمان توفي ذا... bon، مش لازم، خاطر نمشي نشاور دلندة.
+- `[15:16]` **Beji**: استنى استنى! والله على خاطر خالتي فضيلة، بقيت نخليك وحدك تبرّص. باهي، اشكي، اش تحب؟
+- `[15:23]` **Sboui**: باجي، ماك أنت ديما هايم في السوق...
+- `[15:26]` **Beji**: نعم؟
+- `[15:28]` **Sboui**: تي نقصد ماك أنت ولد سوق، وتعرف وين يبيعو بالغول الرايب.
+- `[15:33]` **Sboui**: حبيت نشاورك، وين لازم نلقى أكل الميزان متاع بيت الحمام؟
+- `[15:37]` **Beji**: على هذا باش تشاورني؟ واش مدخّل عزة في الميزان؟
+- `[15:41]` **Sboui**: هاو سيدي باش نشريلها cadeau للـ Saint-Valentin!
+- `[15:44]` **Beji**: آه، cadeau! ايه تمشي تاخذو من عند أي quincaillerie، مثلاً الـ quincaillerie متاع عمّك بوجمعة.
+- `[15:51]` **Beji**: عرفتها؟ هايكا في الدورة، دوب ما تمشي طرف هكاك، مقابلة الكوشة بالضبط.
+- `[15:56]` **Sboui**: ثبتّ بالضبط، واه بالضبط!
+- `[15:59]` **Beji**: ايه، ما تنساش الـ papier cadeau.
+- `[16:01]` **Sboui**: ودعتك ربي، يعطيك الصحة يا صاحبي!
+- `[16:03]` **Beji**: ميزان؟ باش يهديلها ميزان؟ ربي معاك يا سبوعي، هاكا الناس الطيبة.
+- `[16:07]` **Zina**: أمي فضيلة، هاذي قسّة متاع قماش، cadeau ليك أنت.
+- `[16:14]` **Fadhila**: بجدّك؟ أيجا نبوسك، أيجا.
+- `[16:18]` **Fadhila**: يعطيك الصحة، يعطيك الصحة، ترا نشوف.
+- `[16:23]` **Fadhila**: الشّه، الشّه، الشّه، محلاها، لا، خارقة للعادة.
+- `[16:27]` **Zina**: ما تمشيش عاد تعطيها لكنّتك المفضّلة عزة! اسمع، الهدية ما تتهدّاش راهو!
+- `[16:34]` **Fadhila**: خسارتك يا زينوبة، وراس بنتي كيفك كيف عزة. أما غير بركا هي جديدة مزلت نافحة بيها.
+- `[16:39]` **Zina**: ايه، مزلت ما تعرفش تدهك. توا بعد العرس فكّرني.
+- `[16:46]` **Zina**: قتلك، اش باش تعمللنا للعشاء؟
+- `[16:48]` **Fadhila**: انتوما ماكم تحبو الماكلة السوري.
+- `[16:51]` **Fadhila**: قلت نعمللكم يا لالة نواصر، وطاجين مقرون، وسلاطة روص.
+- `[16:57]` **Zina**: توا نواصر وطاجين ماكلة سورية؟
+- `[17:04]` **Fadhila**: بنيتي، بالنسبة ليا أنا، إذا كان ماكلة شايحة وما فيهاش مرق... سوري!
+- `[17:15]` **Janet**: عسلامة مومّا!
+- `[17:17]` **Fadhila**: عسلامة يا بنات!
+- `[17:20]` **Janet**: وين ترى فيهم البنات؟ مازالو يقراو!
+- `[17:24]` **Fadhila**: هههه، على سلامتك.
+- `[17:26]` **Janet**: يسلمك أختي فضيلة. تي أنا نحكي عليكم نتوما، la jeunesse! آه، تحفونتي!
+- `[17:30]` **Janet**: Alors، اش محضّرة للـ Saint-Valentin؟
+- `[17:33]` **Zina**: اش محضّرة؟ عشاء في الدار، شوية تلفزة، وبرشا شخير.
+- `[17:37]` **Janet**: Oh là là! شنوّة هاذيا، سان كوبي؟ لا لا أنا ما نجمش! Alors là، عيد الحب، la fête de l'amour،
+- `[17:43]` **Janet**: ما نجمش نقعد محصورة في داري. أنت ما تنجمش تقعد محصورة في دارك نهارين على بعضهم!
+- `[17:48]` **Fadhila**: مالا مع شكون ناوية باش تعدّيه؟
+- `[17:51]` **Zina**: اسمع، ما تقولّيشي مع حوسي!
+- `[17:55]` **Fadhila**: مالا مع شكون؟
+- `[17:57]` **Janet**: لا، مش مع حوسي، وحدي.
+- `[18:01]` **Fadhila**: وشكونو ها الـ Don Juan الجديد؟
+- `[18:04]` **Janet**: آيه، سي باهي طلعت سكنداش.
+- `[18:08]` **Fadhila**: اسمو ولا اسم كتاب هذا؟
+- `[18:10]` **Janet**: لا، اسمو أختي فضيلة، من عايلة أكادر، أصلو من إزمير.
+- `[18:15]` **Azza**: أما انتي يا أمي، ساقيك طوالت آه!
+- `[18:19]` **Fadhila**: وهذا سي فاكك دار ولا...
+- `[18:23]` **Janet**: لا لا، سيكندار أختي فضيلة.
+- `[18:26]` **Fadhila**: إيه كيفاش هيئتو؟ كبير، صغير، يعملشي في التسعين؟
+- `[18:30]` **Janet**: هو عمرو presque سبعين، أما كي تراه أختي فضيلة تبارك الله عليه، تعطيه ما يفوتش الخمسين.
+- `[18:37]` **Azza**: وانتي يا أمي اللي را أعمالك، ما يعطيكش فوق العمي.
+- `[18:42]` **Janet**: Merci ma chérie!
+- `[18:46]` **Fadhila**: عيشها للصحيح! قداش قلت لو عمرك آي؟
+- `[18:51]` **Janet**: لا أنا ما سألنيش على عمري أختي فضيلة. Il est très galant، يعرف اللي المرا ما يلزمش يسألوها على عمرها.
+- `[18:58]` **Fadhila**: مالا ندبر عليك، قل لو عمري ستين ونحب نظهر في الأربعين، أما الله غالب ديما ظاهرة الستين!
+- `[19:08]` **Janet**: انتي شحاصرة أختي فضيلة، هاو جاي من بعد، قل لو وحدك.
+- `[19:13]` **Azza**: صار باش يكمل يجي زادة؟ هذايا باش يتعدى Saint-Valentin ما يتنساش!
+- `[19:18]` **Janet**: Mais bien sûr، قلت لو باش يتعدى لي يخرجني من دار بنتي، باش نمشيو نتعشاو.
+- `[19:24]` **Fadhila**: يا لطيف! صار موش باش تتعشاو معانا؟
+- `[19:28]` **Janet**: لا أختي فضيلة، سي باهي طلعت عامل réservation في restaurant très chic، مضخم ياسر، اسمو يا دوجة اسمو اسمو...
+- `[19:35]` **Azza**: دار زوين؟
+- `[19:37]` **Janet**: لا، voilà، restaurant الزريبة، في الـ banlieue.
+- `[19:42]` **Fadhila**: أمك باش تتعشى في الزريبة!
+- `[19:48]` **Sboui**: بق بق بق باع! شقولك عزوزتي؟ وعد الحر دين! قلت لكشي الليلة ما تبات كان عندك الـ cadeau!
+- `[19:57]` **Azza**: إيه، أما ظاهر فيك انتي اللي عامل الـ papier cadeau!
+- `[20:01]` **Sboui**: تنجم تقول، أما عاوني فيه عمك بوجمعة.
+- `[20:07]` **Azza**: عم بوجمعة؟
+- `[20:10]` **Sboui**: إيه، بوجمعة الـ quincaillerie!
+- `[20:13]` **Azza**: Quincaillerie؟ جايب لي cadeau من الـ quincaillerie؟
+- `[20:20]` **Sboui**: إيه إيه، حلّ حلّ وشوف، حلّ!
+- `[20:24]` **Azza**: شنوة هذا؟ ميزان؟!
+- `[20:28]` **Sboui**: شقولك؟ متفكّرك!
+- `[20:32]` **Azza**: شتقصد؟ شفتني بوطيّة ولا بطّيّة؟
+- `[20:36]` **Sboui**: لا لا، ما نقصد شي أنا! ها عزوزتي جبتو لك للزهاز متاعك، وزيد يخرج assorti على المناشف تاع بيت الحمام!
+- `[20:46]` **Azza**: مخبّي لي زادة مناشف برقداني؟ لا عاد، هذايا قتلهم وسكتو!
+- `[20:52]` **Sboui**: استنى، شبيك عزوزتي ما عجبكش الـ cadeau؟
+- `[20:55]` **Azza**: ما عجبنيش الـ cadeau! وعزوزتي هذايا تعرفني زادة ما تعجبنيش! ولذا، شد ميزانك وما حشتيش بالـ cadeau متاعك!
+- `[21:03]` **Sboui**: باهي، توا نتفاهم مع بوجمعة، نحاول نبدلو بحاجة أخرى.
+- `[21:08]` **Azza**: تبدلو؟ واش تجيب لي في عوضو تراه؟ ميزان ماء، ولا عشرة ميترو caoutchouc؟
+- `[21:15]` **Azza**: آه، تعرفشي كيفاش؟ شوف تلقاشي عندو سبابل وبانو برقداني، هكاكة يوليو assorti على المناشف اللي مخبيهم لي!
+- `[21:23]` **Sboui**: حقا عزوزتي ما تنساش، أمي استدعاتك للعشاء!
+- `[21:28]` **Azza**: عليه يا بابا؟ تحبني ناكل باش نزيد نسمن باش المرة الجاية تهدي لي bascule؟!
+- `[21:41]` **Slimen**: آه دلندة، مازال عندنا شكون جاي؟
+- `[21:45]` **Dalenda**: لا، ça y est كملنا docteur. وحبّيت نذكرك أول rendez-vous غدوة التسعة ونص.
+- `[21:51]` **Slimen**: Très bien. Bon، تصبح على خير.
+- `[21:56]` **Dalenda**: تصبح على خير docteur.
+- `[22:00]` **Slimen**: حقا، قل لي دلندة.
+- `[22:03]` **Dalenda**: Oui؟
+- `[22:04]` **Slimen**: عندك برنامج الليلة؟
+- `[22:07]` **Dalenda**: عندي، باش نخرج نتعشى أنا و...
+- `[22:09]` **Slimen**: أوه!
+- `[22:10]` **Dalenda**: أنا وأمي، قلت نخرج نفرهدها شوية.
+- `[22:14]` **Slimen**: شنوة ياخي ما في بالكش اللي اليوم Saint-Valentin؟
+- `[22:18]` **Dalenda**: في بالي، أما في الوقت الحالي ما عندي حتى حد.
+- `[22:25]` **Slimen**: تصبح على خير دلندة.
+- `[22:28]` **Dalenda**: تصبح على خير docteur.
+- `[22:32]` **Fadhila**: باهي باهي باهي، هاني ماشية لها يا ولدي.
+- `[22:38]` **Sboui**: ربي يفضلك يا أمي!
+- `[22:40]` **Fadhila**: يزي بركة.
+- `[22:41]` **Slimen**: على السلامة يا جماعة!
+- `[22:44]` **Fadhila**: على سلامتك، وعيدكم مبروك، وفارحين ديما يا بابا.
+- `[22:48]` **Slimen**: يعيشك يا أمي يعيشك.
+- `[22:53]` **Slimen**: آه شنوة madame؟ باش ترصّى لنا نتعشاو أنا وياك راس راس وحدنا؟
+- `[22:58]` **Slimen**: إيه، والبقية galerie ياخي؟ أحنا ناكلو وهما يصفقو ويزفرو؟
+- `[23:02]` **Zina**: لا سلام لم، أنا خارجة باش نتعشى لبرا، نستنى في mon amoureux قريب يجي.
+- `[23:09]` **Sboui**: وأنا باش نتعشى أنا وعزة في الكوجينة، أمي حضرت لنا العشاء راس راس.
+- `[23:17]` **Slimen**: خدمت! وينهم البنات؟
+- `[23:26]` **Zina**: البنات خرجو باش يتعشاو لبرا مع صاحباتهم.
+- `[23:31]` **Zina**: قل لي.
+- `[23:33]` **Slimen**: آه؟
+- `[23:34]` **Zina**: ياخي وين الوردة؟
+- `[23:35]` **Slimen**: أوه، حقا الوردة إيه، هاي في الـ bureau، هاي في الـ bureau، أتو نمشي نجيبها توا توا.
+- `[23:40]` **Azza**: Tiens! ياخي سليمان تفكر باش يهدي لك وردة في الـ Saint-Valentin؟
+- `[23:45]` **Zina**: يهدي لي هاه! تي أنا اللي هديتها لو باش من بعد يعاود يهديها لي!
+- `[23:49]` **Azza**: C'est pas vrai! تعرف سليمان ما هوش باش يتبدل.
+- `[23:52]` **Zina**: وانتي يا سبوعي، باش تطلع لخوك allergique لـ les cadeaux؟
+- `[23:55]` **Sboui**: لا لا، أنا هديت لعزة ميزان، ياخي تغششت وغضبت.
+- `[23:58]` **Zina**: شنوة؟ ميزان؟! كيفاش تهدي ميزان للمرا...
+- `[24:00]` **Azza**: ما تعرف شنو معناتها؟ ها؟
+- `[24:03]` **Azza**: معناتها يا عزة راك سمنت، وبرّ امشي رد بالك على بدنك!
+- `[24:07]` **Sboui**: شوف فيسع شيتو معاها! الفايدة في الهدية راهو موش في النية.
+- `[24:14]` **Sboui**: كيفاش باش نعمل تو؟ كيفاش؟
+- `[24:19]` **Sboui**: هاوكا، لالا دلندة على الزهر هي هزّتها، مشا في بالها اللي أنا هديتها لها.
+- `[24:28]` **Sboui**: Voilà، حتى م الباجي روّح، والله راني مشيت سلّفت من عندو نوّارة. عارفها الليلة... عارفها الليلة مزكّحة.
+- `[24:35]` **Sboui**: برّ يا Saint-Valentin، يا راك تعاني كيما أنا قاعد نعاني!
+- `[24:40]` **Zina**: ياخي سليمان شبيه بطى؟
+- `[24:43]` **Slimen**: غريب، ما هو حتى أمي زادة بطات. زعمة تبطاش عزة ما زالت متغشّشة؟
+- `[24:49]` **Janet**: تعرفو، il est formidable! بهاء طلعة سكندر عمرو ما وخّر في rendez-vous، ياسر ponctuel.
+- `[25:20]` **Slimen**: ما لقيتهاش.
+- `[25:23]` **Zina**: كيفاش ما لقيتهاش؟
+- `[25:25]` **Slimen**: أنا في بالي حطيتها في الـ vase فوق بيرويا، ياخي توا مشيت ما لقيتهاش.
+- `[25:31]` **Slimen**: يمكن الـ secrétaire هزّتها ولا طيّحتهاش في الـ poubelle ولا... ولا وين نعرف أنا؟
+- `[25:36]` **Zina**: برّبي، كيفاش الـ secrétaire تهزّلك حاجة من فوق بيروك من غير ما تشاورك؟
+- `[25:45]` **Slimen**: توا يا زينب أنا نقولّك ما لقيتهاش، وانت تقولّي سبعة من ستّاش!
+- `[25:53]` **Slimen**: توا كان النوّارة هذيا هامّة برشا و vitale، أتو نجيبلك نوّارة أخرى.
+- `[26:01]` **Zina**: لا لا، موش لازم.
+- `[26:05]` **Fadhila**: ها سيدي، اشبيك انت تفرفط تقولش عليك حوتة؟ ماو لاباس؟
+- `[26:09]` **Slimen**: لا لا، لاباس.
+- `[26:11]` **Sboui**: عزوزتي!
+- `[26:13]` **Azza**: عسلامة خويا سليمان!
+- `[26:17]` **Slimen**: عسلامة عزة.
+- `[26:18]` **Azza**: عسلامة طاطا دوجة!
+- `[26:20]` **Fadhila**: عسلامة عزية.
+- `[26:22]` **Azza**: عسلامة أختي زينب!
+- `[26:24]` **Zina**: أهلا عزة.
+- `[26:25]` **Sboui**: وسبوعي نسيتو؟
+- `[26:28]` **Fadhila**: إيجا معايا للكوجينة، إيجا.
+- `[26:38]` **Janet**: Pile à l'heure! آ هذيا ما يكون كان هو. عن إذنكم يا جماعة.
+- `[26:48]` **Janet**: Oh, bonsoir عزيزي!
+- `[26:51]` **Guest**: Bonsoir, ça va bien?
+- `[26:53]` **Janet**: يعيّشك. Alors، تفضّل نقدّمك للجماعة. Oui, avec plaisir.
+- `[26:55]` **Janet**: سي بهاء طلعة سكندر.
+- `[26:57]` **Sboui**: سبوعي الطّلعة، وساكن في studio!
+- `[27:00]` **Slimen**: وخر فوت سي سبوعي، تفضل.
+- `[27:02]` **Janet**: راجل بنتي...
+- `[27:04]` **Slimen**: Docteur سليمان الأبيض، psychothérapeute. نتشرّفو خويا، نتشرّفو.
+- `[27:07]` **Zina**: Madame زينب الأبيض. أهلا، enchanté madame، نتشرّفو.
+- `[27:10]` **Slimen**: نقدّم لك الوالدة متاعي. لالا فضيلة.
+- `[27:13]` **Guest**: عاشت الأسامي، نتشرّفو الوالدة. مرحبا سيدي، حشّاك أوه!
+- `[27:16]` **Slimen**: تفضّلو، تفضّلو اشربو حاجة، إيجاو!
+- `[27:19]` **Janet**: Merci سليمان، إن شاء الله مرّة أخرى، ماك تعرف ما يلزمناش نوخّرو على الـ restaurant، آه؟
+- `[27:23]` **Guest**: في فرصة أخرى، تجيو بحذايا في سيدي بوسعيد عندي جنينة أكيد تعجبكم.
+- `[27:28]` **Fadhila**: إن شاء الله، إن شاء الله.
+- `[27:31]` **Guest**: وما تنساوش باش تجيبو معاكم لالا فضيلة.
+- `[27:33]` **Fadhila**: إن شاء الله، إن شاء الله، حتى أنا عندي سنين ما حطّيتش سويقتي في جنينة.
+- `[27:38]` **Janet**: يظهر لي وقيت آه؟ Allez، allez. تصبحو على خير، زارتنا البركة.
+- `[27:45]` **Zina**: ها... هاو الـ gentleman ولا لوّح!
+- `[27:48]` **Zina**: ملا فخامة وملا courtoisie! ظاهر فيه من وهرتو آه، يعرف قيمة وقدار المرا.
+- `[27:59]` **Slimen**: أنا الحق يظهر لي محلول هكّا شوية... تو هذا عمرو متاع Saint-Valentin وعشويات في الجرد؟
+- `[28:06]` **Zina**: في جنينة يا سليمان، جنينة!
+- `[28:09]` **Fadhila**: سبوعي، هاوكا عشاكم محطوط، أنا هاني حذا أختي جنّات.
+- `[28:16]` **Zina**: أخيراً قعدنا وحدنا.
+- `[28:21]` **Slimen**: صحيح، صحيح. تعرف... أنا باش نموت بالجوع! هيّا نقومو نتعشّاو.
+- `[28:28]` **Zina**: بسم الله. آي اقعد، اقعد!
+- `[28:32]` **Zina**: زيد، انت لا ينفع معاك لا dîner aux chandelles ولا Saint-Valentin!
+- `[28:40]` **Slimen**: عجب! ياخي اش عندي قلت أنا؟ ها؟ فاي لله ها... Voilà! موش لازم منّو العشاء!
+- `[28:47]` **Zina**: راهو عشاء spécial، راس راس. نحكيو، نطفّيو الضوّ، نشعّلو الشمع، نحطّو شوية موزيكا...
+- `[28:59]` **Slimen**: إي والماكلة؟ نقعدو نتفرّجو فيها؟
+- `[29:05]` **Fadhila**: يا حسرة، يا حسرة على قبل، لا كان هذا شيسـمو... لا سيدي ذكري.
+- `[29:13]` **Janet**: آيه، الوقت تبدّل! حتى هاك اللي يقولو لو l'amour، ولّى بالمناسبات!
+- `[29:18]` **Fadhila**: ما تفكّرنيش! قبل كان القدر هو الكل. انت اش بيك؟ أنا عرّست مرّتين، كل مرّة صاحب الأمانة ياخذ أمانتو، عمرو واحد منهم ما ذكر ها الكلمة على فمّو!
+- `[29:34]` **Fadhila**: تحكي على l'amour آه؟ تي هي الكلمة كانت عيب، أمّا توا على ما شلّكوها حتى البركة طارت ما عادش تدوم.
+- `[29:42]` **Janet**: إي، إي، هاوكا كمّلو عاد عملو لها عيد! وقريب يولي ها السّامالوطا هذيا كل شي خالص!
+- `[29:52]` **Fadhila**: يا بنتي كل وقت ووقتو. أمّا بيناتنا... l'amour ما حلاه كيف تساعدو!
+- `[30:00]` **Janet**: شنوة للّا فضيلة؟ حيرتك مواجعك؟ قولّي ناوية عالزين انت يا حلوفة!
+- `[30:08]` **Fadhila**: يا حشومك، يا حشومك في هالعمر هذايا!
+- `[30:11]` **Janet**: وش بيه؟ مع شوية في جنينة ما تضرّش!
+- `[30:16]` **Janet**: أنا وحبيبي في جنينة!
+- `[30:25]` **Sboui**: عزّة، عزوزتي، انت يا عزوزتي، أمان ورّيني الضحكة البنينة متاعك.
+- `[30:34]` **Azza**: يحرزلك أمّي فضيلة، باقي ها والله، والله لا نجي.
+- `[30:40]` **Sboui**: بهّي يزّينا عاد، هاينا نبداو ناكلو لا يبردلنا العشاء.
+- `[30:48]` **Azza**: باهي، عبّيلي انت.
+- `[30:50]` **Sboui**: أوه، حاضر، c'est volontiers! هيّا.
+- `[30:55]` **Azza**: واه! هكاكا بيديك آه؟
+- `[30:58]` **Sboui**: لا لا ما تخافش، دونك غسلتهم بالماء والصابون.
+- `[31:01]` **Azza**: آيا باهي.
+- `[31:04]` **Sboui**: اليوم الصباح! آه؟ اليوم الصباح!
+- `[31:24]` **Slimen**: آه شنوة زينب توة؟ نتعشّاو وإلّا ما نتعشّاوشي؟
+- `[31:35]` **Slimen**: تحبّ نحطّلك سلطة blanquette؟
+- `[31:41]` **Slimen**: نحطّلك طاجين؟
+- `[31:46]` **Slimen**: تحبّ سلطة؟
+- `[31:48]` **Zina**: ما عينيش! ما عينيش ما عينيش! تسقّمت، ما عادش عيني.
+- `[31:53]` **Slimen**: Très très bien. Bon، مش لازم منّو هالعشاء هذايا.
+- `[32:04]` **Sboui**: C'est du sport! تبربّيلي نكتة تضحّك وقت الماكلة، أوه عليّا!
+- `[32:14]` **Sboui**: حبيت بالسوري نسمّيوه نكتة مالحة!
+- `[32:22]` **Azza**: ياخي الملّاحة ويني؟
+- `[32:24]` **Sboui**: ياخي الملّاحة، يظهرلي عند خويا، تو نجيبلك.
+- `[32:28]` **Azza**: لا، إجا لهنا، وين ماشي؟
+- `[32:31]` **Sboui**: استنّى، خوك ومرت خوك يحبّو يتعشّاو وحدهم!
+- `[32:35]` **Azza**: ايه، ترى نشوف.
+- `[32:38]` **Sboui**: يظهرلي كمّلو.
+- `[32:43]` **Sboui**: آه، سامحوني، نجم نهزّ الملّاحة؟
+- `[32:56]` **Sboui**: سامحوني، نجم ناخذ شوية طاجين؟
+- `[32:59]` **Zina**: هزّ الصحن الكلّ كان تحبّ.
+- `[33:06]` **Sboui**: سلطة blanquette وفيتو منها؟
+- `[33:09]` **Slimen**: وانت فيتش م الطلبة!
+- `[33:11]` **Sboui**: الشمعة...
+- `[33:13]` **Slimen**: خلّي ثمّ!
+- `[33:19]` **Zina**: بربّي خلّيتو يهزّ؟ آه؟ كي ماكش متعشّي علاش العشاء يقعد حرام هكاكا؟
+- `[33:24]` **Slimen**: ما تدبّرش عليّا! كلّ واحد وعشاه!
+- `[33:33]` **Sboui**: بالله سيدي خويا!
+- `[33:38]` **Azza**: شوف انت وخلّي، يزّي عليك.
+- `[33:44]` **Slimen**: باللاهي قولّي، آه؟ شنوة هالغناء والشطيح والرديح؟ ما تنجمش تتعشّى رايض؟
+- `[33:51]` **Zina**: بربّي كي انت مكيّلها وماكش مستعرف بالـ Saint-Valentin، تي خلّي العباد تشيخ وتتفرهد! وإلّا تحبّ تنغّص عليهم؟
+- `[33:59]` **Zina**: سبوعي! اشطح على روحك!
+- `[34:02]` **Slimen**: وانا قلتلك ترصّ وتعشّى رايض!
+- `[34:05]` **Zina**: وانا قلتلك اشطح!
+- `[34:07]` **Slimen**: وانا قلتلك ترصّ! أيّا هو شنوة ياخي، نشطح وإلّا ما نشطحش؟
+- `[34:09]` **Zina**: تشطح! وزيد هاني باش نزيد نقعد نتفرّج فيك!
+- `[34:14]` **Slimen**: Très très bien! باهي، اشطح على روحك!
+- `[34:22]` **Sboui**: اشطحو!
+- `[34:33]` **Sboui**: عزّة! شبيك؟
+- `[34:36]` **Azza**: والله عيب علينا ياخ! تي خويا سليمان لبرّا وحدو ياكل في روحو، ونحنا قاعدين هوني عاملين جوّ، ما يجيش!
+- `[34:46]` **Sboui**: آه نمشي بحذاه؟ زعمة؟
+- `[34:50]` **Azza**: هيّا عاد! هيّا نمشيو هيّا نعملو جوّ معاه!
+- `[34:58]` **Zina**: سليمان!
+- `[35:00]` **Slimen**: نعم، oui؟
+- `[35:02]` **Zina**: فاش تعمل؟
+- `[35:04]` **Slimen**: فاش؟ هك تشوف واش نعمل... قاعد... قاعد نشطح!
+- `[35:09]` **Zina**: تشطح؟
+- `[35:12]` **Slimen**: Oui.
+- `[35:15]` **Slimen**: ياخي أنا... نجم نجي معاكم؟
+- `[35:23]` شوف شوف شوف، شوفلي حل، شوفلي حل!

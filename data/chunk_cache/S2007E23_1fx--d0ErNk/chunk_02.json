@@ -1,0 +1,650 @@
+{
+  "lines": [
+    {
+      "end_sec": 8,
+      "speaker": "Slimen",
+      "start_sec": 0,
+      "text": "راو، أحفاو، مشاو ضروسك! شبيك؟ هوما اللي يهرسوا، هوما اللي يمضغوا، هوما اللي يرحيو!"
+    },
+    {
+      "end_sec": 15,
+      "speaker": "Fadhila",
+      "start_sec": 8,
+      "text": "سليمان، سليمان ما تضربش خوك بعين! اقعد بابا... خذيتشي حويجة تنحّيلك الوجيعة؟"
+    },
+    {
+      "end_sec": 21,
+      "speaker": "Sboui",
+      "start_sec": 15,
+      "text": "إيه خذيت، خذيت حرابش وشيء، شيء ما عملولي!"
+    },
+    {
+      "end_sec": 27,
+      "speaker": "Slimen",
+      "start_sec": 21,
+      "text": "لا لا اسمع، وجيعة الضروس الحل الوحيد متاعهم هو اللي تعرفو هذاكا..."
+    },
+    {
+      "end_sec": 29,
+      "speaker": "Sboui",
+      "start_sec": 27,
+      "text": "طبيب السنين؟"
+    },
+    {
+      "end_sec": 35,
+      "speaker": "Slimen",
+      "start_sec": 29,
+      "text": "يعطيك الصحّة! وخاصة الـ fraise واللي يقولوا يعيّط..."
+    },
+    {
+      "end_sec": 38,
+      "speaker": "Fadhila",
+      "start_sec": 35,
+      "text": "سليمان يزّي أخطى خوك!"
+    },
+    {
+      "end_sec": 46,
+      "speaker": "Slimen",
+      "start_sec": 38,
+      "text": "أنا ما نخطى عمّي إلا ما يبرى! وإذا من هنا لغدوة ضرستو ما براتش، وقتها عاد الله غالب وخيي، وقتها ميمتي تكلّفو عاد..."
+    },
+    {
+      "end_sec": 50,
+      "speaker": "Sboui",
+      "start_sec": 46,
+      "text": "آآآآآي!"
+    },
+    {
+      "end_sec": 58,
+      "speaker": "Azza",
+      "start_sec": 56,
+      "text": "نانا، كسابّة؟"
+    },
+    {
+      "end_sec": 61,
+      "speaker": "Janet",
+      "start_sec": 58,
+      "text": "قول صباح الخير الساعة."
+    },
+    {
+      "end_sec": 65,
+      "speaker": "Azza",
+      "start_sec": 61,
+      "text": "واه، شبيك؟ صباح الخير!"
+    },
+    {
+      "end_sec": 67,
+      "speaker": "Janet",
+      "start_sec": 65,
+      "text": "وينو السبوعي؟"
+    },
+    {
+      "end_sec": 69,
+      "speaker": "Azza",
+      "start_sec": 67,
+      "text": "خرج، حاجتك بيه؟"
+    },
+    {
+      "end_sec": 71,
+      "speaker": "Janet",
+      "start_sec": 69,
+      "text": "إيه، نحب نبعثو يشريلي باكو سواك."
+    },
+    {
+      "end_sec": 74,
+      "speaker": "Azza",
+      "start_sec": 71,
+      "text": "باهي نانا، فهمتك، أتا نمشي أنا نقضيلك."
+    },
+    {
+      "end_sec": 81,
+      "speaker": "Janet",
+      "start_sec": 74,
+      "text": "يا يعيّش بنتي خوه! خوذو من القمرق أرخص من النصبة، ورد بالك شيء يرجّعلك فلوس!"
+    },
+    {
+      "end_sec": 84,
+      "speaker": "Azza",
+      "start_sec": 81,
+      "text": "تهنّى نانا، حافظة درسي!"
+    },
+    {
+      "end_sec": 86,
+      "speaker": "Janet",
+      "start_sec": 84,
+      "text": "باهي يا."
+    },
+    {
+      "end_sec": 92,
+      "speaker": "Janet",
+      "start_sec": 87,
+      "text": "حقّا، عندي ليك خبيّر هايل... فمّا برطمان باش يفرغ!"
+    },
+    {
+      "end_sec": 99,
+      "speaker": "Azza",
+      "start_sec": 92,
+      "text": "ياه! والله؟ عن جدّ؟ والله؟ والله جوّ! برطمان شكون؟"
+    },
+    {
+      "end_sec": 103,
+      "speaker": "Janet",
+      "start_sec": 99,
+      "text": "أك البانكاجي هذاكا اللي يسكن في الطابق الثالث، ما هو ترقّى!"
+    },
+    {
+      "end_sec": 105,
+      "speaker": "Azza",
+      "start_sec": 103,
+      "text": "ياخي جاتو نقلة؟"
+    },
+    {
+      "end_sec": 108,
+      "speaker": "Janet",
+      "start_sec": 105,
+      "text": "لا، باش يبدّل باش يولّي يسكن في فيلا في المنازه."
+    },
+    {
+      "end_sec": 110,
+      "speaker": "Azza",
+      "start_sec": 108,
+      "text": "أيّا باهي!"
+    },
+    {
+      "end_sec": 113,
+      "speaker": "Janet",
+      "start_sec": 110,
+      "text": "صباح الخير! أي خلّ نمشي لا يجيني client وما تلقانيش."
+    },
+    {
+      "end_sec": 115,
+      "speaker": "Azza",
+      "start_sec": 113,
+      "text": "أني خالطة عليك!"
+    },
+    {
+      "end_sec": 120,
+      "speaker": "Azza",
+      "start_sec": 115,
+      "text": "سبوعي! تعرف نانا شكنت تحكيلي توا؟ قتلي فمّا برطمان باش يفرغ وناخذوه احنا!"
+    },
+    {
+      "end_sec": 125,
+      "speaker": "Sboui",
+      "start_sec": 120,
+      "text": "زعمة؟ أنا بصراحة نانا نطقها ما نصدّقهاش ياسر."
+    },
+    {
+      "end_sec": 135,
+      "speaker": "Azza",
+      "start_sec": 125,
+      "text": "إيه، أما المرة هذي هاوكا علمنا بالمسبق! اسمع، برّا امشي خوذلها باكو دخان من عند القمرق، مش من الحماص، ورد..."
+    },
+    {
+      "end_sec": 138,
+      "speaker": "Sboui",
+      "start_sec": 135,
+      "text": "ورد بالك ع الباقي نعرفها!"
+    },
+    {
+      "end_sec": 141,
+      "speaker": "Azza",
+      "start_sec": 138,
+      "text": "صحّيت! فيسع ما تبطاش هاه!"
+    },
+    {
+      "end_sec": 150,
+      "speaker": "Sboui",
+      "start_sec": 141,
+      "text": "عزوزتي جبدت و... مرّاض! ضرستي إذا ما تبرى اليوم، ماكانش ترسّيلي عند الطبيب!"
+    },
+    {
+      "end_sec": 158,
+      "speaker": "Sboui",
+      "start_sec": 150,
+      "text": "شيء، زوز حرابش ما عملولي شيء... وسّمك الخواربنا، موش خير؟"
+    },
+    {
+      "end_sec": 174,
+      "speaker": "Sboui",
+      "start_sec": 172,
+      "text": "صباح الخير أمّونة!"
+    },
+    {
+      "end_sec": 176,
+      "speaker": "Amani",
+      "start_sec": 174,
+      "text": "صباح الخير tonton سبوعي!"
+    },
+    {
+      "end_sec": 178,
+      "speaker": "Sboui",
+      "start_sec": 176,
+      "text": "فوجيكا! فوجيكا!"
+    },
+    {
+      "end_sec": 179,
+      "speaker": "Unknown",
+      "start_sec": 178,
+      "text": "صباح الخير سبوعي!"
+    },
+    {
+      "end_sec": 180,
+      "speaker": "Sboui",
+      "start_sec": 179,
+      "text": "شنوّة ياخي على برّا تخدم؟"
+    },
+    {
+      "end_sec": 187,
+      "speaker": "Unknown",
+      "start_sec": 180,
+      "text": "ماك تشوف فيّا خويا عامل solde! مو عندي سلعة ما حبّتش تتباع، وسلعة فيها défaut-ات..."
+    },
+    {
+      "end_sec": 192,
+      "speaker": "Unknown",
+      "start_sec": 187,
+      "text": "وسلعة الأجل تحبّ تشوفها، ولّيت قلت نعمل فيها solde ونصفّدها!"
+    },
+    {
+      "end_sec": 196,
+      "speaker": "Sboui",
+      "start_sec": 192,
+      "text": "اسمع يا سيدي... وحدك في الـ commerce!"
+    },
+    {
+      "end_sec": 198,
+      "speaker": "Unknown",
+      "start_sec": 196,
+      "text": "ها، وانت وين ماشي ع الصباح؟"
+    },
+    {
+      "end_sec": 203,
+      "speaker": "Sboui",
+      "start_sec": 198,
+      "text": "آه ماشي... رايح ناخذ باكو nicotine لخالتي جنات."
+    },
+    {
+      "end_sec": 206,
+      "speaker": "Unknown",
+      "start_sec": 203,
+      "text": "وعلاش ما تاخذش من عندي؟ هاني نبيع تحت حسّ مسّ!"
+    },
+    {
+      "end_sec": 212,
+      "speaker": "Sboui",
+      "start_sec": 206,
+      "text": "لا لا، وصّاوني باش ناخذ من القمرق، على خاطر حسّ مسّ هذي ديما أغلى!"
+    },
+    {
+      "end_sec": 216,
+      "speaker": "Unknown",
+      "start_sec": 212,
+      "text": "برّا يا خويا كان تحب توصل قاع الدنيا برّا!"
+    },
+    {
+      "end_sec": 221,
+      "speaker": "Sboui",
+      "start_sec": 216,
+      "text": "حتى فوجيكا... قالّي لا باش ننقّل م الـ studio!"
+    },
+    {
+      "end_sec": 224,
+      "speaker": "Unknown",
+      "start_sec": 221,
+      "text": "باش تنقّل م الـ studio؟ ما تقولّيش دار خوك حضرت!"
+    },
+    {
+      "end_sec": 229,
+      "speaker": "Sboui",
+      "start_sec": 224,
+      "text": "لا لا، خالتي جنات قالتلنا ثمّا برطمان باش يفرغ في البلاصة، وهي اللي باش تسكّنّا فيه!"
+    },
+    {
+      "end_sec": 232,
+      "speaker": "Unknown",
+      "start_sec": 229,
+      "text": "برطمان باش يفرغ في البلاصة؟ جوّ! وأنا شبيني في باليش؟"
+    },
+    {
+      "end_sec": 234,
+      "speaker": "Unknown",
+      "start_sec": 232,
+      "text": "صباح الخير! صباح الخير عبقرينو!"
+    },
+    {
+      "end_sec": 236,
+      "speaker": "Unknown",
+      "start_sec": 234,
+      "text": "شنوّة؟ عامل solde؟ إيه عامل solde، وانت شنوّة مشكلتك خويا؟"
+    },
+    {
+      "end_sec": 240,
+      "speaker": "Unknown",
+      "start_sec": 236,
+      "text": "ياخي ما تعرفش اللي قانونيا الـ solde عندو وقتو؟ يمّا في آخر الصيف ولا في أول الشتاء، موش في شهر ماي!"
+    },
+    {
+      "end_sec": 246,
+      "speaker": "Unknown",
+      "start_sec": 240,
+      "text": "اللي عندو نصبة هكا ما يسالش، عندو الحق يعمل solde العام كلّو!"
+    },
+    {
+      "end_sec": 253,
+      "speaker": "Unknown",
+      "start_sec": 246,
+      "text": "معناها انت لهنا قاعد تضرّنا في الاقتصاد، وزيد ماكش قاعد تطبّق في القانون التجاري!"
+    },
+    {
+      "end_sec": 257,
+      "speaker": "Unknown",
+      "start_sec": 253,
+      "text": "بربي سامحني، ياخي ناوي تولّي contrôleur بعد القراية؟"
+    },
+    {
+      "end_sec": 259,
+      "speaker": "Unknown",
+      "start_sec": 257,
+      "text": "Contrôleur؟ لا لا."
+    },
+    {
+      "end_sec": 264,
+      "speaker": "Unknown",
+      "start_sec": 259,
+      "text": "مالا يا خويا علاش كل ما تجي لهنا تمرجني في الكبدة متاعي؟"
+    },
+    {
+      "end_sec": 269,
+      "speaker": "Sboui",
+      "start_sec": 264,
+      "text": "فوجيكا، فوجيكا، خلّيني نمشي، خالتي جنات راهي حشّفت على سيجارو!"
+    },
+    {
+      "end_sec": 271,
+      "speaker": "Unknown",
+      "start_sec": 269,
+      "text": "أيا حتى أنا يلزمني نمشي."
+    },
+    {
+      "end_sec": 277,
+      "speaker": "Unknown",
+      "start_sec": 271,
+      "text": "آه سامحني عبقرينو، نجم نحمّل عليك في حاجة؟ باهي، تقعد تهزّلي ع النصبة كيف ما نوصل لخالتي جنات فيسع ونجي؟"
+    },
+    {
+      "end_sec": 280,
+      "speaker": "Unknown",
+      "start_sec": 277,
+      "text": "لا، ليه ليه يا فوجيكا ليه!"
+    },
+    {
+      "end_sec": 287,
+      "speaker": "Janet",
+      "start_sec": 281,
+      "text": "أه يا نانا... انت وينو، انت وينو راجلك؟ راني حشّفت على سيجارو!"
+    },
+    {
+      "end_sec": 294,
+      "speaker": "Azza",
+      "start_sec": 287,
+      "text": "واه يا نانا! ياخي ما تعرفوش السبوعي كي يبدا يمشي في الشارع؟ يبدا باهت في الفترينات وفي العباد اللي تبدا تمشي بالزربة!"
+    },
+    {
+      "end_sec": 298,
+      "speaker": "Janet",
+      "start_sec": 294,
+      "text": "اسمع سيدي كي تحبّي على رويجلها! شنوّة؟ العشرة عطات مفعولها؟"
+    },
+    {
+      "end_sec": 300,
+      "speaker": "Azza",
+      "start_sec": 298,
+      "text": "ياخي المرأة شكون عندها، كان راجلها؟"
+    },
+    {
+      "end_sec": 305,
+      "speaker": "Janet",
+      "start_sec": 300,
+      "text": "إيه، أما تزيد تتكمّل معاه فزغول يرتع معاه في الدار!"
+    },
+    {
+      "end_sec": 310,
+      "speaker": "Azza",
+      "start_sec": 305,
+      "text": "إيه، والفزغول كي تحتر في القنيرو متاعنا، إش نعملولو؟ نسيّبوه يرتع في الشوارع؟"
+    },
+    {
+      "end_sec": 315,
+      "speaker": "Janet",
+      "start_sec": 310,
+      "text": "تي ماني قلتلك عاد عندي برطمان قريب يفرغ..."
+    },
+    {
+      "end_sec": 321,
+      "speaker": "Janet",
+      "start_sec": 315,
+      "text": "والحق الحق أنا كبرت، وشاهيّة بنيّة ولا وليّد يعمّروا عليّ الدار!"
+    },
+    {
+      "end_sec": 325,
+      "speaker": "Janet",
+      "start_sec": 321,
+      "text": "وما تقولّيش السبوعي زادة هو اللي مش شارها ع الصغار؟"
+    },
+    {
+      "end_sec": 330,
+      "speaker": "Azza",
+      "start_sec": 325,
+      "text": "هو من ناحية شاره، شاره، أما الحق ماهوش منجّني كيفك إنتِ!"
+    },
+    {
+      "end_sec": 336,
+      "speaker": "Janet",
+      "start_sec": 330,
+      "text": "أوه ما أطول عمرو! هذا ما يكون كان السبوعي!"
+    },
+    {
+      "end_sec": 339,
+      "speaker": "Janet",
+      "start_sec": 337,
+      "text": "الحمد لله على خلاص الوحل!"
+    },
+    {
+      "end_sec": 342,
+      "speaker": "Unknown",
+      "start_sec": 340,
+      "text": "صباح الخير عزة!"
+    },
+    {
+      "end_sec": 345,
+      "speaker": "Azza",
+      "start_sec": 342,
+      "text": "صار هو وإنتي! هي ادخل ادخل!"
+    },
+    {
+      "end_sec": 348,
+      "speaker": "Unknown",
+      "start_sec": 345,
+      "text": "صباح الخير عرفتي!"
+    },
+    {
+      "end_sec": 350,
+      "speaker": "Janet",
+      "start_sec": 348,
+      "text": "صباح الخير. لاباس؟"
+    },
+    {
+      "end_sec": 352,
+      "speaker": "Unknown",
+      "start_sec": 350,
+      "text": "لاباس."
+    },
+    {
+      "end_sec": 358,
+      "speaker": "Unknown",
+      "start_sec": 352,
+      "text": "جبتلك affaire يعمل ستة وستّين كيف! فيه خمسين في المية مربوح!"
+    },
+    {
+      "end_sec": 360,
+      "speaker": "Janet",
+      "start_sec": 358,
+      "text": "أيّا باهي!"
+    }
+  ],
+  "scenes": [
+    {
+      "characters": [
+        "Slimen",
+        "Fadhila",
+        "Sboui"
+      ],
+      "end_sec": 51,
+      "location": "Slimen's house (living room)",
+      "start_sec": 0,
+      "summary_en": "At the family home, Slimen mocks his brother Sboui's worn-out molars and terrible toothache while their mother Fadhila tries to comfort Sboui and asks if he took painkillers. Sboui complains that the pills did nothing, so Slimen gleefully tells him the only cure is going to the dentist and imitates the high-pitched buzzing of the dental drill (fraise). When Fadhila tells Slimen to leave his brother alone, Slimen threatens to take Sboui to the dentist the next day if the pain persists, making Sboui scream in terror.",
+      "summary_fr": "Dans le salon familial, Slimen se moque des molaires usées et du mal de dents de son frère Sboui tandis que leur mère Fadhila tente de le réconforter et lui demande s'il a pris des calmants. Sboui se plaint que les comprimés n'ont servi à rien, ce qui pousse Slimen à lui dire que le seul remède est le dentiste tout en imitant le bruit strident de la fraise dentaire. Malgré les reproches de Fadhila, Slimen menace de l'emmener chez le dentiste dès le lendemain si la douleur persiste, faisant hurler Sboui de peur.",
+      "tags": [
+        "toothache",
+        "dentist",
+        "dental drill",
+        "molars",
+        "painkillers",
+        "Slimen teasing Sboui",
+        "mal de dents",
+        "dentiste",
+        "fraise dentaire",
+        "وجيعة الضروس",
+        "طبيب السنين",
+        "حرابش",
+        "wji3et el dhrous",
+        "tbib el snin",
+        "choufli hal"
+      ],
+      "title_en": "Slimen Teases Sboui About His Toothache and the Dentist Drill",
+      "title_fr": "Slimen taquine Sboui sur son mal de dents et la fraise du dentiste"
+    },
+    {
+      "characters": [
+        "Azza",
+        "Janet"
+      ],
+      "end_sec": 115,
+      "location": "Janet's apartment",
+      "start_sec": 52,
+      "summary_en": "Azza knocks on her mother Janet's door and gets scolded for forgetting to say good morning first. Janet asks for Sboui so she can send him to buy a pack of cigarettes from the cheaper customs kiosk rather than the street stall, warning Azza to make sure she gets all her change back. Before heading out to wait for clients, Janet excitedly shares great news: the banker living on the third floor got promoted and is moving to a villa in El Menzah, meaning his apartment will soon be vacant.",
+      "summary_fr": "Azza frappe à la porte de sa mère Janet qui lui reproche de ne pas avoir dit bonjour en premier. Janet cherche Sboui pour l'envoyer acheter un paquet de cigarettes au bureau de tabac moins cher plutôt qu'à l'étalage, tout en insistant sur la monnaie à récupérer. Avant de partir recevoir ses clients, Janet annonce joyeusement à Azza que le banquier du troisième étage a été promu et déménage dans une villa à El Menzah, libérant ainsi son appartement.",
+      "tags": [
+        "Janet",
+        "Azza",
+        "vacant apartment",
+        "banker moving",
+        "El Menzah villa",
+        "cigarettes errand",
+        "appartement à louer",
+        "banquier",
+        "tabac",
+        "برطمان باش يفرغ",
+        "باكو سواك",
+        "المنازه",
+        "bartmen bech yefragh",
+        "janet w azza"
+      ],
+      "title_en": "Janet Sends Azza for Cheap Cigarettes and Shares News of a Vacant Apartment",
+      "title_fr": "Janet envoie Azza acheter des cigarettes moins chères et lui annonce qu'un appartement va se libérer"
+    },
+    {
+      "characters": [
+        "Azza",
+        "Sboui"
+      ],
+      "end_sec": 141,
+      "location": "Janet's apartment",
+      "start_sec": 115,
+      "summary_en": "Sboui returns and Azza excitedly tells him that Janet informed her an apartment is about to become vacant for them to rent. Sboui is skeptical of Janet's promises, saying he doesn't fully trust her claims, though Azza insists Janet tipped them off in advance this time. Azza then dispatches Sboui to buy a pack of cigarettes for Janet from the customs kiosk instead of the local grocer and reminds him to watch out for the change.",
+      "summary_fr": "Sboui rentre et Azza lui annonce avec enthousiasme que Janet lui a appris qu'un appartement va se libérer pour eux. Sboui reste sceptique face aux promesses de sa belle-mère, mais Azza assure que cette fois-ci elle les a prévenus à l'avance. Elle l'envoie ensuite acheter un paquet de cigarettes pour Janet au kiosque moins cher plutôt que chez l'épicier, en lui rappelant de bien faire attention à la monnaie.",
+      "tags": [
+        "Sboui and Azza",
+        "new apartment",
+        "moving out",
+        "cigarette errand",
+        "grocer",
+        "change",
+        "déménagement",
+        "commissions",
+        "monnaie",
+        "سبوعي وعزة",
+        "برطمان",
+        "باكو دخان",
+        "الحماص",
+        "القمرق",
+        "sboui w azza"
+      ],
+      "title_en": "Azza Tells Sboui About the Apartment and Sends Him for Janet's Cigarettes",
+      "title_fr": "Azza informe Sboui de l'appartement libre et l'envoie acheter les cigarettes de Janet"
+    },
+    {
+      "characters": [
+        "Sboui",
+        "Amani",
+        "Unknown"
+      ],
+      "end_sec": 280,
+      "location": "Neighborhood street outside Foujika's stall",
+      "start_sec": 141,
+      "summary_en": "Walking down into the street, Sboui groans in pain over his toothache and fears ending up at the dentist despite taking two pills, before whistling to distract himself and greeting his niece Amani. He stops at Foujika's street stand where Foujika is holding an impromptu clearance sale (solde) on defective and near-expired goods; Sboui declines to buy Janet's cigarettes there because it is pricier and brags that they will soon move out of their studio into a new apartment. Neighborhood student Abqarino then arrives and lectures Foujika that holding a solde in May violates commercial law, sparking an argument during which Sboui slips away and Abqarino refuses to watch Foujika's stall.",
+      "summary_fr": "En descendant dans la rue, Sboui se plaint de son mal de dents que deux comprimés n'ont pas calmé, puis se met à siffler et salue sa nièce Amani. Il s'arrête devant l'étal de Foujika qui brade en solde des marchandises invendues ou défectueuses ; Sboui refuse d'y acheter les cigarettes de Janet et se vante de bientôt quitter son studio pour un appartement. L'étudiant Abqarino arrive alors et reproche à Foujika d'organiser des soldes illégales au mois de mai, déclenchant une dispute pendant que Sboui s'éclipse.",
+      "tags": [
+        "street scene",
+        "toothache",
+        "Amani",
+        "Foujika",
+        "Abqarino",
+        "clearance sale",
+        "solde",
+        "commercial law",
+        "studio apartment",
+        "nicotine",
+        "soldes illégales",
+        "القانون التجاري",
+        "عبقرينو",
+        "فوجيكا",
+        "fujika"
+      ],
+      "title_en": "Sboui Endures Toothache in the Street, Greets Amani, and Visits Foujika's Street Sale",
+      "title_fr": "Sboui souffre de sa dent dans la rue, salue Amani et discute au stand de soldes de Foujika"
+    },
+    {
+      "characters": [
+        "Janet",
+        "Azza",
+        "Unknown"
+      ],
+      "end_sec": 360,
+      "location": "Janet's apartment",
+      "start_sec": 281,
+      "summary_en": "Back at Janet's apartment, Janet paces impatiently craving a cigarette and asks Azza where Sboui went, prompting Azza to laugh that Sboui always gets distracted staring at shop windows and passersby. Janet teases Azza about her affection for Sboui and urges her to have a baby now that a larger apartment is about to open up, offering to help raise a grandchild (fazghoul). When someone knocks at the door, Janet assumes it is Sboui finally returning, only to be surprised by Foujika arriving with a business deal (affaire) promising a 50 percent profit.",
+      "summary_fr": "De retour chez Janet, celle-ci s'impatiente en ayant envie d'une cigarette et demande à Azza où est passé Sboui, qui se laisse toujours distraire par les vitrines dans la rue. Janet taquine Azza sur son attachement à Sboui et l'encourage à avoir un bébé maintenant qu'un appartement plus grand va se libérer. Lorsqu'on frappe à la porte, Janet croit voir revenir Sboui, mais c'est Foujika qui arrive avec une proposition d'affaire promettant 50 % de bénéfice.",
+      "tags": [
+        "Janet craving cigarette",
+        "Azza and Janet",
+        "having a baby",
+        "grandchild",
+        "shop windows",
+        "Foujika",
+        "business deal",
+        "50 percent profit",
+        "affaire",
+        "سيجارو",
+        "فزغول",
+        "مربوح",
+        "bébé",
+        "fazghoul",
+        "janet w azza"
+      ],
+      "title_en": "Janet Craves a Cigarette, Discusses Having a Baby with Azza, and Welcomes Foujika's Business Deal",
+      "title_fr": "Janet réclame sa cigarette, parle d'avoir un bébé avec Azza et reçoit Foujika pour une affaire"
+    }
+  ]
+}

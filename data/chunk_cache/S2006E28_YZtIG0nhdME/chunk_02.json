@@ -1,0 +1,509 @@
+{
+  "lines": [
+    {
+      "end_sec": 8,
+      "speaker": "Guest",
+      "start_sec": 0,
+      "text": "شيء ها العادي عند psy. صحباتي الكل بداو يغزلو فيا كي بداو يحكيو لي على les consultations."
+    },
+    {
+      "end_sec": 10,
+      "speaker": "Zina",
+      "start_sec": 8,
+      "text": "Ah bon?"
+    },
+    {
+      "end_sec": 14,
+      "speaker": "Guest",
+      "start_sec": 10,
+      "text": "Ah oui! تعرف كوكو المرة الأخرى... تدوسة؟"
+    },
+    {
+      "end_sec": 15,
+      "speaker": "Zina",
+      "start_sec": 14,
+      "text": "تي إي!"
+    },
+    {
+      "end_sec": 19,
+      "speaker": "Guest",
+      "start_sec": 15,
+      "text": "تعرف شقالت لي؟ فاش تستنى باش تعمل psy كيما الناس الكل؟"
+    },
+    {
+      "end_sec": 25,
+      "speaker": "Zina",
+      "start_sec": 19,
+      "text": "أيا مالكي الحكاية ولات la mode، علاش ما تكلمش سليمان؟ أتو يبعثك لـ psy باهي."
+    },
+    {
+      "end_sec": 31,
+      "speaker": "Guest",
+      "start_sec": 25,
+      "text": "علاش؟ نخلي راجل صاحبتي ونمشي نشوف psy واحد آخر؟"
+    },
+    {
+      "end_sec": 35,
+      "speaker": "Zina",
+      "start_sec": 31,
+      "text": "واه؟ تمشي تعدي عند سليمان راجلي؟ Ça va pas ياخي؟"
+    },
+    {
+      "end_sec": 42,
+      "speaker": "Guest",
+      "start_sec": 35,
+      "text": "Allez, pourquoi pas? ياخي صحباتي اللي بعثتهم له الكلهم الكلهم يشكروا فيه."
+    },
+    {
+      "end_sec": 48,
+      "speaker": "Zina",
+      "start_sec": 42,
+      "text": "Ah bon? مالا كي الحكاية ولات هكا ما يسالش، امشي عدي عند سليمان."
+    },
+    {
+      "end_sec": 57,
+      "speaker": "Zina",
+      "start_sec": 48,
+      "text": "أما على شرط: تحكي لي كل شيء بالباء والتاء. خليني لخرى مرة في حياتي نعرف سليمان الآخر."
+    },
+    {
+      "end_sec": 59,
+      "speaker": "Guest",
+      "start_sec": 57,
+      "text": "أما آخر؟"
+    },
+    {
+      "end_sec": 64,
+      "speaker": "Zina",
+      "start_sec": 59,
+      "text": "شخصية سليمان الطبيب اللي متخبية وراء شخصية سليمان راجلي."
+    },
+    {
+      "end_sec": 71,
+      "speaker": "Guest",
+      "start_sec": 64,
+      "text": "يااا! حتى أنت قريت علم النفس؟ ولا بتليلة مع الأستاذ صباحي النظر؟"
+    },
+    {
+      "end_sec": 78,
+      "speaker": "Guest",
+      "start_sec": 71,
+      "text": "أيا شد شد، شد اطلب لي السكرتير خل نشوفها تنجمش تعديني توا."
+    },
+    {
+      "end_sec": 87,
+      "speaker": "Dalenda",
+      "start_sec": 78,
+      "text": "ألو؟ أهلا مدام فايقة! ليك أنت؟ باهي، توا نشوف ونكلمك."
+    },
+    {
+      "end_sec": 96,
+      "speaker": "Dalenda",
+      "start_sec": 88,
+      "text": "ألو؟ أهلا شكيب. اش فم؟ تحب تسمع صوتي؟"
+    },
+    {
+      "end_sec": 109,
+      "speaker": "Dalenda",
+      "start_sec": 97,
+      "text": "باهي هاك سمعت. توا علق. آه؟ ماني قلت لك ما نحبش تكلمني برشا في البيرو."
+    },
+    {
+      "end_sec": 122,
+      "speaker": "Dalenda",
+      "start_sec": 110,
+      "text": "همم؟ نعم؟ لا ما في بالوش. ما زلت ما قلت لوش."
+    },
+    {
+      "end_sec": 128,
+      "speaker": "Dalenda",
+      "start_sec": 123,
+      "text": "باهي باهي، آيا ciao. آيا عندي patient جاي."
+    },
+    {
+      "end_sec": 130,
+      "speaker": "Patient",
+      "start_sec": 128,
+      "text": "صباح الخير."
+    },
+    {
+      "end_sec": 131,
+      "speaker": "Dalenda",
+      "start_sec": 130,
+      "text": "صباح الخير."
+    },
+    {
+      "end_sec": 134,
+      "speaker": "Patient",
+      "start_sec": 131,
+      "text": "أنا سي لزهر اللي خذيت موعد البارح."
+    },
+    {
+      "end_sec": 136,
+      "speaker": "Dalenda",
+      "start_sec": 134,
+      "text": "مرحبا، لحظة نشوف مع الطبيب."
+    },
+    {
+      "end_sec": 139,
+      "speaker": "Dalenda",
+      "start_sec": 136,
+      "text": "Docteur، الـ patient وصل."
+    },
+    {
+      "end_sec": 146,
+      "speaker": "Dalenda",
+      "start_sec": 144,
+      "text": "اتفضل، docteur يستنى فيك."
+    },
+    {
+      "end_sec": 148,
+      "speaker": "Patient",
+      "start_sec": 146,
+      "text": "بارك الله فيك."
+    },
+    {
+      "end_sec": 154,
+      "speaker": "Patient",
+      "start_sec": 152,
+      "text": "صباح الخير، docteur."
+    },
+    {
+      "end_sec": 157,
+      "speaker": "Slimen",
+      "start_sec": 154,
+      "text": "على السلامة سيدي، صباح الخير. اتفضل اقعد، اقعد."
+    },
+    {
+      "end_sec": 159,
+      "speaker": "Patient",
+      "start_sec": 157,
+      "text": "بارك الله فيك."
+    },
+    {
+      "end_sec": 163,
+      "speaker": "Slimen",
+      "start_sec": 159,
+      "text": "شنو هذاكا؟ Dossier médical?"
+    },
+    {
+      "end_sec": 168,
+      "speaker": "Patient",
+      "start_sec": 163,
+      "text": "مشو dossier، dossiers! تو نفسر لك ماللول."
+    },
+    {
+      "end_sec": 174,
+      "speaker": "Patient",
+      "start_sec": 168,
+      "text": "اتفضل... أنا عندي مديدة نحب على قرض. آه؟ توا عامين المرمة واقفة..."
+    },
+    {
+      "end_sec": 184,
+      "speaker": "Patient",
+      "start_sec": 175,
+      "text": "والمرأة مرجتني، مرجتني، مرجتني... أستغفر الله العظيم."
+    },
+    {
+      "end_sec": 188,
+      "speaker": "Patient",
+      "start_sec": 184,
+      "text": "المفيد، قلت حلها قرض."
+    },
+    {
+      "end_sec": 194,
+      "speaker": "Slimen",
+      "start_sec": 188,
+      "text": "إي معقول ياسر. وقت اللي واحد يحل مرمة، ما تبداش فلوسه حاضرة، رز رز رز... ما يكمل كان بقرض."
+    },
+    {
+      "end_sec": 204,
+      "speaker": "Patient",
+      "start_sec": 194,
+      "text": "والمشكل يا docteur اللي أنا ماخذ قرض من الـ CNSS، وقلت معناها نمشي ناخذ قرض مالـ banque. مشيت لهم قالوا ما عادش نسلف."
+    },
+    {
+      "end_sec": 213,
+      "speaker": "Slimen",
+      "start_sec": 204,
+      "text": "شنوة شنوة؟ شنوة ما عادش تسلف؟ ياخي مش مجعولة هي الـ banque؟ ما باش تعطي قروض للعباد؟ هي الأرباح متاعهم مناش متأتية؟ ماهو مالـ intérêt!"
+    },
+    {
+      "end_sec": 220,
+      "speaker": "Patient",
+      "start_sec": 213,
+      "text": "أنا هذاكا اش نعرف، أما قالوا لي شهريتك ضعيفة ومرتك ما تخدمش وهاو déjà عندك قرض تخلص فيه."
+    },
+    {
+      "end_sec": 227,
+      "speaker": "Slimen",
+      "start_sec": 220,
+      "text": "لا حقك قلت لهم لو كان جات شهريتي قوية ومرتي تخدم وما عندي حتى crédit، ما نستحقش القرض متاعكم."
+    },
+    {
+      "end_sec": 234,
+      "speaker": "Patient",
+      "start_sec": 227,
+      "text": "يرحم والديك! إي عاد ما قعد لي كان خدمتي. مشيت للمدير المالي متاع إدارتنا وقلت له نحب قرض."
+    },
+    {
+      "end_sec": 239,
+      "speaker": "Slimen",
+      "start_sec": 234,
+      "text": "ياخي كشبر ودخل بعضه وكح وخذا شهرين congé... كالعادة."
+    },
+    {
+      "end_sec": 244,
+      "speaker": "Patient",
+      "start_sec": 239,
+      "text": "إي لا يا docteur، قال لي جيبها لي من عند عرفك."
+    },
+    {
+      "end_sec": 249,
+      "speaker": "Patient",
+      "start_sec": 244,
+      "text": "مشيت للـ chef section اللي طول بعثني للـ chef service، اللي الـ chef service بعثني طول للـ..."
+    },
+    {
+      "end_sec": 253,
+      "speaker": "Slimen",
+      "start_sec": 249,
+      "text": "آه، تقضي... معناها نقصد طفاك."
+    },
+    {
+      "end_sec": 262,
+      "speaker": "Patient",
+      "start_sec": 253,
+      "text": "آه يا docteur لا، أنا قعدت نتفكر في الشخص اللي بعثني ليه..."
+    },
+    {
+      "end_sec": 270,
+      "speaker": "Patient",
+      "start_sec": 262,
+      "text": "إي، مدير الموارد البشرية. قال لي يلزم تشوف مع الـ PDG."
+    },
+    {
+      "end_sec": 281,
+      "speaker": "Patient",
+      "start_sec": 270,
+      "text": "الحصيلو عاد، هي طويلة ما نطولهاش. قعدت شهرين ونص قابلت الـ PDG. كلم عليّ الـ secrétaire، هزت الـ téléphone..."
+    },
+    {
+      "end_sec": 287,
+      "speaker": "Patient",
+      "start_sec": 281,
+      "text": "كلمت المدير المالي، قال لي باش يسيب لي القرض."
+    },
+    {
+      "end_sec": 290,
+      "speaker": "Slimen",
+      "start_sec": 287,
+      "text": "إي عاد هاهي تحلت، وينو المشكل سيدي؟"
+    },
+    {
+      "end_sec": 294,
+      "speaker": "Patient",
+      "start_sec": 290,
+      "text": "فش تحلت؟ وقتاش تحلت؟ شوف شوف يا خوي!"
+    },
+    {
+      "end_sec": 306,
+      "speaker": "Patient",
+      "start_sec": 294,
+      "text": "الملف هذا بكله مستندات اللي باش ناخذ بهم القرض. بالله عليك يا docteur، زعمة بقداش القرض؟ أي طلع أنت طلع. ونعرف عليه أنا؟ خمسة ست ملاين؟"
+    },
+    {
+      "end_sec": 310,
+      "speaker": "Patient",
+      "start_sec": 306,
+      "text": "مليون! مليون! إي، مليون."
+    },
+    {
+      "end_sec": 318,
+      "speaker": "Patient",
+      "start_sec": 310,
+      "text": "وزادوا طلبوا عليّ شهادة من عند طبيب نفساني يشهد اللي أنايا سليم المدارك العقلية، يشوفو فيا نعدي في الكراهب."
+    },
+    {
+      "end_sec": 328,
+      "speaker": "Slimen",
+      "start_sec": 318,
+      "text": "لا لا لا عيش خويا من غير ما تعدي الكراهب ورجع كل شيء لبلاصته. اقعد، اتفضل. باهي سيدي، أنت لا بأس عليك، وسليم عقليا مية في المية. وتوا نعمل لك شهادة يا سيدي، آيا."
+    },
+    {
+      "end_sec": 329,
+      "speaker": "Patient",
+      "start_sec": 328,
+      "text": "يرحم والديك."
+    },
+    {
+      "end_sec": 333,
+      "speaker": "Slimen",
+      "start_sec": 329,
+      "text": "Bon... Je soussigné... بارا عاد... Docteur سليمان الأبيض..."
+    },
+    {
+      "end_sec": 336,
+      "speaker": "Patient",
+      "start_sec": 333,
+      "text": "Docteur... زعمة يعطيوني القرض؟"
+    },
+    {
+      "end_sec": 342,
+      "speaker": "Slimen",
+      "start_sec": 336,
+      "text": "هكاكا وخيي، ربي يسهل. أنا مانيش دقاز باش نوحي بالمدير المالي متاعكم."
+    },
+    {
+      "end_sec": 348,
+      "speaker": "Sboui",
+      "start_sec": 343,
+      "text": "آه فوجيكة، الباجي مازال ما جاش؟"
+    },
+    {
+      "end_sec": 354,
+      "speaker": "Sboui",
+      "start_sec": 350,
+      "text": "شوف فوجيكة، مازال ما دخلش، عديت اللي بديت، وزيد شديت لا سيبت!"
+    },
+    {
+      "end_sec": 357,
+      "speaker": "Fadhila",
+      "start_sec": 354,
+      "text": "يا خويا أنا شديت لا سيبت؟ أنت اللي وحش ومجوتك قهدني!"
+    },
+    {
+      "end_sec": 358,
+      "speaker": "Sboui",
+      "start_sec": 357,
+      "text": "وأنت اش بيك رميت الدحش هذايا على جرد خانقة؟"
+    },
+    {
+      "end_sec": 359,
+      "speaker": "Fadhila",
+      "start_sec": 358,
+      "text": "جرد خانقة!"
+    },
+    {
+      "end_sec": 360,
+      "speaker": "Beji",
+      "start_sec": 359,
+      "text": "صباحكم بالخير!"
+    }
+  ],
+  "scenes": [
+    {
+      "characters": [
+        "Zina",
+        "Guest"
+      ],
+      "end_sec": 78,
+      "location": "Zina and Slimen's living room",
+      "start_sec": 0,
+      "summary_en": "Zina chats with her friend Madame Fayka about how seeing a psychiatrist has become a fashionable trend among their friends. Fayka decides she wants to book a consultation with Zina's husband Slimen because all her friends praise him, and Zina reluctantly agrees on the condition that Fayka reports every detail back to her so she can discover Slimen's hidden professional side. Fayka teases Zina for sounding like a psychology professor before dialing Slimen's clinic secretary.",
+      "summary_fr": "Zina discute avec son amie Madame Fayka de la nouvelle mode des consultations chez le psy. Fayka souhaite consulter Slimen, le mari de Zina, dont toutes ses amies font l'éloge, et Zina accepte à condition qu'elle lui raconte tout en détail pour découvrir la personnalité cachée du docteur. Fayka taquine Zina avant d'appeler la secrétaire du cabinet.",
+      "tags": [
+        "Zina",
+        "Madame Fayka",
+        "psychiatrist",
+        "consultation",
+        "jealousy",
+        "gossip",
+        "زينة",
+        "سليمان",
+        "طبيب نفساني",
+        "psy",
+        "la mode",
+        "zina slimene",
+        "medecin psy"
+      ],
+      "title_en": "Zina agrees to let her friend consult Slimen on one condition",
+      "title_fr": "Zina accepte que son amie consulte Slimen sous condition"
+    },
+    {
+      "characters": [
+        "Dalenda",
+        "Patient"
+      ],
+      "end_sec": 147,
+      "location": "Slimen's clinic reception",
+      "start_sec": 78,
+      "summary_en": "At Slimen's clinic reception desk, Dalenda answers a phone call from Madame Fayka and promises to check for an appointment slot. Immediately after, her partner Chakib calls just to hear her voice, and Dalenda tells him to hang up because she dislikes personal calls at the office and Slimen still does not know about them. A patient named Si Lazhar arrives for his scheduled appointment, and Dalenda announces him to Slimen and ushers him into the office.",
+      "summary_fr": "À la réception du cabinet, Dalenda répond à un appel de Madame Fayka, puis reçoit un coup de fil amoureux de Chakib à qui elle demande de raccrocher par discrétion vis-à-vis du docteur. Un patient nommé Si Lazhar arrive pour son rendez-vous, et Dalenda l'annonce à Slimen avant de le faire entrer.",
+      "tags": [
+        "Dalenda",
+        "Chakib",
+        "reception",
+        "phone call",
+        "appointment",
+        "دلندة",
+        "السكرتيرة",
+        "تليفون",
+        "موعد",
+        "cabinet",
+        "secrétaire",
+        "rdv",
+        "lazhar"
+      ],
+      "title_en": "Dalenda juggles phone calls and welcomes patient Si Lazhar",
+      "title_fr": "Dalenda gère les appels et accueille le patient Si Lazhar"
+    },
+    {
+      "characters": [
+        "Slimen",
+        "Patient"
+      ],
+      "end_sec": 342,
+      "location": "Slimen's clinic office",
+      "start_sec": 147,
+      "summary_en": "Patient Si Lazhar enters Slimen's office carrying a massive stack of paperwork and explains his two-year ordeal trying to get a loan to finish his stalled house construction while his wife nags him. Rejected by the bank because of an existing CNSS loan and sent on an endless bureaucratic loop through his workplace hierarchy up to the PDG for a mere one-million-millime (1,000-dinar) loan, he reveals they now demand a psychiatric certificate proving his sanity. Slimen jokes about bank interest and office bureaucracy, confirms Lazhar is completely sane, and writes the requested certificate while refusing to predict the financial director's decision.",
+      "summary_fr": "Le patient Si Lazhar arrive dans le bureau de Slimen avec une pile énorme de dossiers et raconte son calvaire bureaucratique pour obtenir un modeste prêt d'un million afin de terminer ses travaux de construction. Rejeté par la banque et baladé de responsable en responsable jusqu'au PDG, il explique qu'on exige désormais un certificat psychiatrique attestant de sa santé mentale. Slimen plaisante sur les banques et la bureaucratie, puis lui rédige son certificat médical.",
+      "tags": [
+        "Slimen",
+        "Si Lazhar",
+        "bank loan",
+        "bureaucracy",
+        "medical certificate",
+        "CNSS",
+        "سليمان",
+        "قرض",
+        "المرمة",
+        "شهادة طبية",
+        "البنك",
+        "9ardh",
+        "mrama",
+        "attestation"
+      ],
+      "title_en": "Si Lazhar's bureaucratic nightmare for a tiny loan and sanity certificate",
+      "title_fr": "Le parcours du combattant de Si Lazhar pour un prêt et un certificat"
+    },
+    {
+      "characters": [
+        "Sboui",
+        "Fadhila",
+        "Beji"
+      ],
+      "end_sec": 360,
+      "location": "Slimen and Fadhila's house",
+      "start_sec": 343,
+      "summary_en": "Back at Slimen's house, Sboui waits impatiently for Beji the handyman to arrive while arguing with his mother Fadhila (whom he calls Foujika). As they bicker and drop or fumble something heavy, Beji finally walks through the door greeting them with a cheerful good morning.",
+      "summary_fr": "À la maison de Slimen, Sboui attend impatiemment l'arrivée de Beji le bricoleur tout en se disputant avec sa mère Fadhila (qu'il surnomme Foujika) à propos d'un objet qu'ils peinent à tenir. Beji finit par arriver en leur souhaitant le bonjour.",
+      "tags": [
+        "Sboui",
+        "Fadhila",
+        "Beji",
+        "Foujika",
+        "handyman",
+        "السبوعي",
+        "فضيلة",
+        "الباجي",
+        "فوجيكة",
+        "sboui",
+        "fadhila",
+        "beji matrix"
+      ],
+      "title_en": "Sboui and Fadhila bicker while waiting for Beji to arrive",
+      "title_fr": "Sboui et Fadhila se disputent en attendant l'arrivée de Beji"
+    }
+  ]
+}

@@ -1,0 +1,100 @@
+{
+  "lines": [
+    {
+      "end_sec": 6,
+      "speaker": "Unknown",
+      "start_sec": 3,
+      "text": "شوف، شوف لي حل"
+    },
+    {
+      "end_sec": 10,
+      "speaker": "Unknown",
+      "start_sec": 6,
+      "text": "شوف، شوف لي حل"
+    },
+    {
+      "end_sec": 14,
+      "speaker": "Unknown",
+      "start_sec": 10,
+      "text": "شوف، شوف لي حل"
+    },
+    {
+      "end_sec": 17,
+      "speaker": "Unknown",
+      "start_sec": 14,
+      "text": "شوف، شوف لي حل"
+    },
+    {
+      "end_sec": 30,
+      "speaker": "Unknown",
+      "start_sec": 24,
+      "text": "شوف شوف شوف، شوف شوف شوف، شوف لي حل شوف شوف، شوف لي حل"
+    },
+    {
+      "end_sec": 37,
+      "speaker": "Unknown",
+      "start_sec": 30,
+      "text": "شوف شوف شوف، شوف شوف شوف، شوف لي حل شوف شوف، شوف لي حل"
+    },
+    {
+      "end_sec": 41,
+      "speaker": "Unknown",
+      "start_sec": 37,
+      "text": "شوف، شوف لي حل"
+    },
+    {
+      "end_sec": 45,
+      "speaker": "Unknown",
+      "start_sec": 41,
+      "text": "شوف، شوف لي حل"
+    },
+    {
+      "end_sec": 50,
+      "speaker": "Unknown",
+      "start_sec": 45,
+      "text": "شوف، شوف لي حل"
+    },
+    {
+      "end_sec": 55,
+      "speaker": "Unknown",
+      "start_sec": 51,
+      "text": "شوف لي حل"
+    },
+    {
+      "end_sec": 63,
+      "speaker": "Unknown",
+      "start_sec": 59,
+      "text": "شوف لي حل"
+    }
+  ],
+  "scenes": [
+    {
+      "characters": [
+        "Unknown"
+      ],
+      "end_sec": 81,
+      "location": "Closing credits sequence",
+      "start_sec": 0,
+      "summary_en": "The episode concludes with the upbeat Choufli Hal closing theme song and credits sequence. A chorus repeatedly sings the Tunisian refrain 'Chouf, choufli hal' over brass, percussion, and string instrumentation before the music finishes with an instrumental outro.",
+      "summary_fr": "L'épisode se termine avec le générique de fin entraînant de Choufli Hal. Un chœur répète le refrain tunisien « Chouf, choufli hal » accompagné de cuivres, de percussions et de cordes, avant que la musique ne s'achève sur une conclusion instrumentale.",
+      "tags": [
+        "closing credits",
+        "theme song",
+        "outro music",
+        "Choufli Hal",
+        "générique de fin",
+        "chanson du générique",
+        "musique tunisienne",
+        "شوفلي حل",
+        "تتر النهاية",
+        "أغنية شوفلي حل",
+        "شارة النهاية",
+        "choufli hal",
+        "chouf choufli hal",
+        "generique fin"
+      ],
+      "title_en": "Closing Credits and Choufli Hal Theme Song",
+      "title_fr": "Générique de fin et chanson thème de Choufli Hal"
+    }
+  ]
+}

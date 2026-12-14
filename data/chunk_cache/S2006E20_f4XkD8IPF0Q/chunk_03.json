@@ -1,0 +1,596 @@
+{
+  "lines": [
+    {
+      "end_sec": 6,
+      "speaker": "Dalenda",
+      "start_sec": 0,
+      "text": "آه بالضبط بالضبط منعرفش، أما قالي تحبش ندبرلك خدمة لهنا حتى تلقى خدمة صحيحة."
+    },
+    {
+      "end_sec": 8,
+      "speaker": "Sboui",
+      "start_sec": 6,
+      "text": "شنوة؟ هوني هوني؟"
+    },
+    {
+      "end_sec": 11,
+      "speaker": "Dalenda",
+      "start_sec": 8,
+      "text": "هوني معناتها لهنا، في البلاص."
+    },
+    {
+      "end_sec": 15,
+      "speaker": "Sboui",
+      "start_sec": 11,
+      "text": "شـ... شوف... في البلاص هذا؟"
+    },
+    {
+      "end_sec": 23,
+      "speaker": "Dalenda",
+      "start_sec": 15,
+      "text": "شوف، راك فددتني وجبتلي النوم بالأسئلة متاعك هاذي الزايدة. Bon ددو، هاني في استوديو."
+    },
+    {
+      "end_sec": 31,
+      "speaker": "Sboui",
+      "start_sec": 28,
+      "text": "ددو، ددو، سمعت بوذنيك؟"
+    },
+    {
+      "end_sec": 33,
+      "speaker": "Dalenda",
+      "start_sec": 31,
+      "text": "سمعت بخشني."
+    },
+    {
+      "end_sec": 40,
+      "speaker": "Sboui",
+      "start_sec": 33,
+      "text": "يا ددو مانيش نفدلك، راهو بجدّي نحكي، الماء يلعب تحت ساقيا وأنا مفيباليش."
+    },
+    {
+      "end_sec": 44,
+      "speaker": "Dalenda",
+      "start_sec": 40,
+      "text": "تلقاك نسيت سبالة الدوش تمشي."
+    },
+    {
+      "end_sec": 50,
+      "speaker": "Sboui",
+      "start_sec": 44,
+      "text": "أوه يا ددو أوه! يظهرلي سيدي خويا باش يطردني ويدخل فوشيكة في بلاصتي."
+    },
+    {
+      "end_sec": 52,
+      "speaker": "Dalenda",
+      "start_sec": 50,
+      "text": "زعما؟ لا لا ما يظهرلي."
+    },
+    {
+      "end_sec": 58,
+      "speaker": "Sboui",
+      "start_sec": 52,
+      "text": "كيف ما سمعتوش توا آش كان يحكي؟ أنا نقولك راهو كلامي صحيح، سيدي خويا ناوي باش يطردني ويدخل فوشيكة في بلاصتي."
+    },
+    {
+      "end_sec": 63,
+      "speaker": "Dalenda",
+      "start_sec": 58,
+      "text": "ما هوش يطردك، على خاطر إنت خوه. En plus شعريتك ما يلقاهاش حتى في الشين."
+    },
+    {
+      "end_sec": 70,
+      "speaker": "Sboui",
+      "start_sec": 68,
+      "text": "الشين؟"
+    },
+    {
+      "end_sec": 76,
+      "speaker": "Sboui",
+      "start_sec": 71,
+      "text": "ددو، يطلّعشي يحب يطردك إنت؟"
+    },
+    {
+      "end_sec": 83,
+      "speaker": "Dalenda",
+      "start_sec": 78,
+      "text": "أنا؟ فاش قال؟"
+    },
+    {
+      "end_sec": 88,
+      "speaker": "Client",
+      "start_sec": 85,
+      "text": "آيا هو جا... صباح الخير سي الباجي."
+    },
+    {
+      "end_sec": 89,
+      "speaker": "Beji",
+      "start_sec": 88,
+      "text": "صباح الخير."
+    },
+    {
+      "end_sec": 93,
+      "speaker": "Client",
+      "start_sec": 89,
+      "text": "لتوا عم الباجي؟ عندنا ساعة نستناو."
+    },
+    {
+      "end_sec": 95,
+      "speaker": "Beji",
+      "start_sec": 93,
+      "text": "آش فما، مو لاباس؟"
+    },
+    {
+      "end_sec": 100,
+      "speaker": "Client",
+      "start_sec": 95,
+      "text": "آش شنوة آش فما؟ يا نسيتني؟ مش قتلي أرجع غدوة الحي الصباح تلقى الـ récepteur متاعك حاضرة؟"
+    },
+    {
+      "end_sec": 105,
+      "speaker": "Beji",
+      "start_sec": 100,
+      "text": "آه الـ récepteur متاعك مزال ما حضرش، الـ panne لتوا لا لقيتها، تعرف كيفاش، أرجعلي غدوة."
+    },
+    {
+      "end_sec": 107,
+      "speaker": "Client",
+      "start_sec": 105,
+      "text": "ديما غدوة؟ البارح قتلي غدوة راك!"
+    },
+    {
+      "end_sec": 108,
+      "speaker": "Beji",
+      "start_sec": 107,
+      "text": "إي مالا قلنا غدوة عاد."
+    },
+    {
+      "end_sec": 110,
+      "speaker": "Client",
+      "start_sec": 108,
+      "text": "الله يهديك، الله يهديك."
+    },
+    {
+      "end_sec": 112,
+      "speaker": "Beji",
+      "start_sec": 110,
+      "text": "وإنت خويا، عندك حاجة عندي؟"
+    },
+    {
+      "end_sec": 114,
+      "speaker": "Client",
+      "start_sec": 112,
+      "text": "جيت نسأل فماش chaînes جدد تحلّوا."
+    },
+    {
+      "end_sec": 116,
+      "speaker": "Beji",
+      "start_sec": 114,
+      "text": "أنا في رمضان ما نبيراتيش."
+    },
+    {
+      "end_sec": 117,
+      "speaker": "Client",
+      "start_sec": 116,
+      "text": "علاش؟ الـ piratage حرام؟"
+    },
+    {
+      "end_sec": 118,
+      "speaker": "Beji",
+      "start_sec": 117,
+      "text": "تدبر فيا؟"
+    },
+    {
+      "end_sec": 119,
+      "speaker": "Client",
+      "start_sec": 118,
+      "text": "وسّع بالك يا عم الباجي، شبيك تصيح؟"
+    },
+    {
+      "end_sec": 120,
+      "speaker": "Beji",
+      "start_sec": 119,
+      "text": "مانيش نصيح!"
+    },
+    {
+      "end_sec": 121,
+      "speaker": "Client",
+      "start_sec": 120,
+      "text": "إذا نمشي لعم الهادي يخدم على روحو."
+    },
+    {
+      "end_sec": 122,
+      "speaker": "Beji",
+      "start_sec": 121,
+      "text": "برا لعمك الهادي ولا..."
+    },
+    {
+      "end_sec": 128,
+      "speaker": "Dalenda",
+      "start_sec": 124,
+      "text": "Oui docteur، حاجتك بحاجة؟"
+    },
+    {
+      "end_sec": 138,
+      "speaker": "Slimen",
+      "start_sec": 133,
+      "text": "آه، إيه، الـ dossier هذا كملت منو، تنجم ترجعو لبقعتو."
+    },
+    {
+      "end_sec": 140,
+      "speaker": "Dalenda",
+      "start_sec": 138,
+      "text": "حاضر."
+    },
+    {
+      "end_sec": 148,
+      "speaker": "Dalenda",
+      "start_sec": 143,
+      "text": "آه، docteur، خدمتي فرحان بيها ولا لا؟"
+    },
+    {
+      "end_sec": 154,
+      "speaker": "Slimen",
+      "start_sec": 148,
+      "text": "Mais bien sûr، آش فرحان بيها؟ ها، مالا لا؟ علاه هالسؤال؟"
+    },
+    {
+      "end_sec": 158,
+      "speaker": "Dalenda",
+      "start_sec": 154,
+      "text": "لا، خاطر كان فما حاجة مش عجبتك نصلّحها."
+    },
+    {
+      "end_sec": 167,
+      "speaker": "Slimen",
+      "start_sec": 158,
+      "text": "بالعكس! أنا... أنا كل شيء عاجبني... وأنا في الحقيقة ما عادش نجم نسلم فيك... للبيرو نقصد!"
+    },
+    {
+      "end_sec": 170,
+      "speaker": "Dalenda",
+      "start_sec": 167,
+      "text": "آه، فهمتك تحكي professionnellement docteur."
+    },
+    {
+      "end_sec": 172,
+      "speaker": "Slimen",
+      "start_sec": 170,
+      "text": "وهو كذلك، وهو كذلك."
+    },
+    {
+      "end_sec": 182,
+      "speaker": "Slimen",
+      "start_sec": 172,
+      "text": "آه، قولي دلندة، كان تحب تروح من توا ما يسالش راهو. كان جانا patient ولا هكا ولا هكا، هاوكا السبوعي يعوّضك."
+    },
+    {
+      "end_sec": 187,
+      "speaker": "Slimen",
+      "start_sec": 182,
+      "text": "ولو... إنت صعيب باش تتعوّض."
+    },
+    {
+      "end_sec": 190,
+      "speaker": "Dalenda",
+      "start_sec": 187,
+      "text": "Merci docteur، هذا من حسن أخلاقك."
+    },
+    {
+      "end_sec": 197,
+      "speaker": "Slimen",
+      "start_sec": 190,
+      "text": "العفو، العفو. دلندة، ترى عيشك طل مالباب، شوف الباجي جا ولا لا."
+    },
+    {
+      "end_sec": 207,
+      "speaker": "Sboui",
+      "start_sec": 202,
+      "text": "هاه ددو، وقت تضحك، مش باش يطردك آه؟ هيا باهي."
+    },
+    {
+      "end_sec": 215,
+      "speaker": "Sboui",
+      "start_sec": 207,
+      "text": "آه، شو معناها؟ معناها الرزات في راسي؟ والله عرفتها! والله عرفتها! التطريدة تدور تدور وترجع لوجهي!"
+    },
+    {
+      "end_sec": 217,
+      "speaker": "Dalenda",
+      "start_sec": 215,
+      "text": "آو جا docteur."
+    },
+    {
+      "end_sec": 220,
+      "speaker": "Slimen",
+      "start_sec": 217,
+      "text": "Ah c'est bien. السبوعي! السبوعي! ترى ناديلي فوشيكة فيسع!"
+    },
+    {
+      "end_sec": 229,
+      "speaker": "Sboui",
+      "start_sec": 221,
+      "text": "لا! لازم باش ياخو بلاصتي وزيد نعيطلو؟ هاوكا في الستوديو قاعد، برا عيطلو وحدك!"
+    },
+    {
+      "end_sec": 235,
+      "speaker": "Slimen",
+      "start_sec": 229,
+      "text": "شنية شنية، شنية هالشكشوكة هاذي؟ باش ياخو بلاصتك و... آش قاعد تألف وحدك يا ولدي؟"
+    },
+    {
+      "end_sec": 238,
+      "speaker": "Dalenda",
+      "start_sec": 235,
+      "text": "لا، يظهرلي فما سوء تفاهم docteur."
+    },
+    {
+      "end_sec": 248,
+      "speaker": "Slimen",
+      "start_sec": 238,
+      "text": "سوء تفاهم؟ إذا عندي سوء تفاهم أنا في حياتي هو السيد هذايا، اللي المخ متاعو مشتق من زربوط! الله يهديك يا أمي، الله يهديك!"
+    },
+    {
+      "end_sec": 252,
+      "speaker": "Slimen",
+      "start_sec": 248,
+      "text": "هيا خلي مش لازم توا، الواحد يحير المواجع."
+    },
+    {
+      "end_sec": 256,
+      "speaker": "Sboui",
+      "start_sec": 252,
+      "text": "آه، سيدي خويا معناتها ماكش باش تخرجني وتدخل فوشيكة في بلاصتي؟"
+    },
+    {
+      "end_sec": 261,
+      "speaker": "Slimen",
+      "start_sec": 256,
+      "text": "لا لا... أما توا كي جبتلي إنت الفكرة، علاش لا؟"
+    },
+    {
+      "end_sec": 263,
+      "speaker": "Sboui",
+      "start_sec": 261,
+      "text": "سيدي خويا..."
+    },
+    {
+      "end_sec": 268,
+      "speaker": "Slimen",
+      "start_sec": 263,
+      "text": "سيدك خوك؟ توا وليت سيدي خويا آه؟ Bon هيا يوفى الكلام تويكا، لا النهار متاعي يتنقب في جرتك! قتلي نعيط لفوشيكة هاه؟"
+    },
+    {
+      "end_sec": 270,
+      "speaker": "Sboui",
+      "start_sec": 268,
+      "text": "استناني هوني، هاو نمشي نناديلو وحدي."
+    },
+    {
+      "end_sec": 280,
+      "speaker": "Guest",
+      "start_sec": 275,
+      "text": "وإنت خويا سليمان، ما مرحباش بيك، ما دخلتش مقبيلة؟ الباب محلول."
+    },
+    {
+      "end_sec": 283,
+      "speaker": "Slimen",
+      "start_sec": 280,
+      "text": "وإنت شبيك بطيت؟ ما تقوليش زادة كنت في الـ..."
+    },
+    {
+      "end_sec": 289,
+      "speaker": "Guest",
+      "start_sec": 283,
+      "text": "وإنت عندك كل شي! لا، هاك تشوف فيا، عندي dossier مهم لازمني غدوة الصباح بكري نوصلو."
+    },
+    {
+      "end_sec": 295,
+      "speaker": "Slimen",
+      "start_sec": 289,
+      "text": "Très bien. Bon اسمع، زيد دريجين وأخلط عليا للحانوت متاع الباجي، d'accord؟"
+    },
+    {
+      "end_sec": 297,
+      "speaker": "Guest",
+      "start_sec": 295,
+      "text": "حاضر خويا سليمان، حاضر."
+    },
+    {
+      "end_sec": 299,
+      "speaker": "Slimen",
+      "start_sec": 297,
+      "text": "قولي، ياخي مو لاباس إنت؟"
+    },
+    {
+      "end_sec": 301,
+      "speaker": "Guest",
+      "start_sec": 299,
+      "text": "ها؟ لا لا لاباس، علاش؟"
+    },
+    {
+      "end_sec": 304,
+      "speaker": "Slimen",
+      "start_sec": 301,
+      "text": "لا، على خاطر عينيك ظهرولي كيف اللي مبجبجين شوية."
+    },
+    {
+      "end_sec": 311,
+      "speaker": "Guest",
+      "start_sec": 305,
+      "text": "إيه إيه إيه، مبجبجين، مالتعب خويا سليمان، مالتعب والسهر وقلة النوم."
+    },
+    {
+      "end_sec": 318,
+      "speaker": "Guest",
+      "start_sec": 311,
+      "text": "شبيك، راني نسهر ونقوم نتسحر ونقوم على الفجاري ندور نفركس على خدمة، حتى في القايلة ما نلقاش حتى درج نقيل فيه."
+    },
+    {
+      "end_sec": 328,
+      "speaker": "Slimen",
+      "start_sec": 318,
+      "text": "C'est vrai يا فوشيكة، c'est vrai. في وقتنا هذا ماهوش بالساهل باش واحد يلقى خدمة."
+    },
+    {
+      "end_sec": 334,
+      "speaker": "Slimen",
+      "start_sec": 328,
+      "text": "C'est vrai، من طلب العلا سهر الليالي."
+    },
+    {
+      "end_sec": 344,
+      "speaker": "Guest",
+      "start_sec": 338,
+      "text": "أرى نكملولها درجين نوم."
+    },
+    {
+      "end_sec": 348,
+      "speaker": "Sboui",
+      "start_sec": 345,
+      "text": "فوشيكة، آش قالك سيدي خويا؟"
+    },
+    {
+      "end_sec": 352,
+      "speaker": "Guest",
+      "start_sec": 348,
+      "text": "قالك كي تهد على العباد، دق الباب ولا أدخل بالسياسة."
+    },
+    {
+      "end_sec": 356,
+      "speaker": "Sboui",
+      "start_sec": 352,
+      "text": "لا لا، نحكي على فازة الخدمة اللي باش يدبرهالك هوني! ما قلك شيء؟"
+    },
+    {
+      "end_sec": 360,
+      "speaker": "Guest",
+      "start_sec": 356,
+      "text": "ما قالي شيء، قالي هاني خارج وأخلط عليا عند الباجي."
+    }
+  ],
+  "scenes": [
+    {
+      "characters": [
+        "Dalenda",
+        "Sboui"
+      ],
+      "end_sec": 84,
+      "location": "Slimen's clinic reception",
+      "start_sec": 0,
+      "summary_en": "Sboui panics at the clinic reception after Dalenda tells him Slimen offered to find Fouchika a temporary job right there at the clinic. Convinced that Slimen is plotting behind his back to fire him and hire Fouchika in his place, Sboui pleads with Dalenda, who teases him about leaving the shower tap running, jokes that his unique look cannot even be found in China, and laughs when Sboui wonders if Slimen plans to fire her instead.",
+      "summary_fr": "À la réception du cabinet, Sboui panique lorsque Dalenda lui dit que Slimen a proposé à Fouchika de lui trouver un travail provisoire sur place. Persuadé que Slimen veut le renvoyer en douce pour le remplacer par Fouchika, Sboui s'affole tandis que Dalenda se moque gentiment de lui, le rassure en disant qu'il est son frère et éclate de rire quand il suggère qu'elle pourrait être renvoyée.",
+      "tags": [
+        "Sboui",
+        "Dalenda",
+        "Fouchika",
+        "firing fear",
+        "clinic reception",
+        "jealousy",
+        "renvoi",
+        "cabinet médical",
+        "السبوعي",
+        "دلندة",
+        "فوشيكة",
+        "طرد",
+        "sboui",
+        "dalenda",
+        "fouchika"
+      ],
+      "title_en": "Sboui Fears Being Replaced by Fouchika",
+      "title_fr": "Sboui craint d'être remplacé par Fouchika"
+    },
+    {
+      "characters": [
+        "Beji",
+        "Client"
+      ],
+      "end_sec": 122,
+      "location": "Beji's electronics repair shop",
+      "start_sec": 85,
+      "summary_en": "At Beji's repair shop, an impatient customer complains he has waited an hour for his satellite receiver that Beji promised would be ready that morning, only for Beji to admit he still has not found the fault and tell him to return tomorrow. When another customer asks if any new TV channels have been unlocked, Beji snaps that he refuses to do satellite piracy during Ramadan and yells at the annoyed customers as they decide to take their business to Uncle Hedi instead.",
+      "summary_fr": "Dans la boutique de réparation de Béji, un client impatient se plaint d'attendre depuis une heure son récepteur satellite, mais Béji avoue ne pas avoir encore trouvé la panne et le renvoie encore à demain. Lorsqu'un autre client demande si de nouvelles chaînes ont été débloquées, Béji s'emporte en disant qu'il ne fait pas de piratage pendant le Ramadan et crie après les clients qui partent chez l'oncle Hédi.",
+      "tags": [
+        "Beji",
+        "repair shop",
+        "satellite receiver",
+        "piracy",
+        "Ramadan",
+        "récepteur",
+        "piratage",
+        "panne",
+        "الباجي",
+        "ريسبتور",
+        "رمضان",
+        "حرام",
+        "beji",
+        "recepteur",
+        "ramadan"
+      ],
+      "title_en": "Beji Argues With Impatient Repair Customers During Ramadan",
+      "title_fr": "Béji se dispute avec des clients impatients pendant le Ramadan"
+    },
+    {
+      "characters": [
+        "Slimen",
+        "Dalenda",
+        "Sboui"
+      ],
+      "end_sec": 274,
+      "location": "Slimen's clinic office and reception",
+      "start_sec": 124,
+      "summary_en": "In his office, Slimen reassures Dalenda that he is thrilled with her work, nearly slips into a romantic confession before adding 'for the office', and tells her she can leave early since she is irreplaceable. When Slimen asks her to check if Beji has arrived and tells Sboui to call Fouchika from the studio, Sboui refuses to summon his supposed replacement; Slimen mocks his paranoia, jokes about firing him after all, and sends a panicked Sboui rushing to fetch Fouchika.",
+      "summary_fr": "Dans son bureau, Slimen rassure Dalenda sur son travail, manque de lui avouer ses sentiments avant de préciser 'pour le bureau', et lui propose de rentrer tôt. Quand Slimen lui demande de voir si Béji est arrivé et ordonne à Sboui d'appeler Fouchika depuis le studio, Sboui refuse d'appeler son prétendu remplaçant ; Slimen se moque de sa paranoïa, plaisante sur son renvoi et l'envoie chercher Fouchika.",
+      "tags": [
+        "Slimen",
+        "Dalenda",
+        "Sboui",
+        "office flirtation",
+        "misunderstanding",
+        "Fouchika",
+        "bureau",
+        "malentendu",
+        "سليمان",
+        "دلندة",
+        "السبوعي",
+        "سوء تفاهم",
+        "slimen",
+        "dalenda",
+        "sboui"
+      ],
+      "title_en": "Slimen Compliments Dalenda and Confronts Sboui's Paranoia",
+      "title_fr": "Slimen complimente Dalenda et confronte la paranoïa de Sboui"
+    },
+    {
+      "characters": [
+        "Slimen",
+        "Guest",
+        "Sboui"
+      ],
+      "end_sec": 360,
+      "location": "Studio room and hallway at Slimen's clinic",
+      "start_sec": 275,
+      "summary_en": "Slimen meets Fouchika in the studio room, where Fouchika explains he was delayed preparing an urgent dossier for the next morning, and asks him to meet shortly at Beji's shop. Noticing Fouchika's puffy, exhausted eyes, Slimen listens as Fouchika describes staying up for Suhoor and searching for a job from dawn without even getting a quick nap, then Sboui intercepts Fouchika to ask about the clinic job offer only to be teased about knocking politely.",
+      "summary_fr": "Slimen retrouve Fouchika dans le studio, qui s'excuse de son retard à cause d'un dossier urgent à déposer le lendemain matin, et lui donne rendez-vous peu après chez Béji. Remarquant les yeux gonflés et fatigués de Fouchika, Slimen compatit à ses nuits blanches de Ramadan à chercher du travail, avant que Sboui n'intercepte Fouchika pour savoir ce que Slimen lui a dit à propos du poste.",
+      "tags": [
+        "Slimen",
+        "Fouchika",
+        "Sboui",
+        "job search",
+        "Ramadan exhaustion",
+        "Suhoor",
+        "Beji's shop",
+        "fatigue",
+        "سليمان",
+        "فوشيكة",
+        "السبوعي",
+        "خدمة",
+        "fouchika",
+        "khedma",
+        "sboui"
+      ],
+      "title_en": "Slimen Meets Exhausted Fouchika and Sets a Meeting at Beji's Shop",
+      "title_fr": "Slimen retrouve Fouchika épuisé et lui donne rendez-vous chez Béji"
+    }
+  ]
+}

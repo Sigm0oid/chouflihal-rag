@@ -1,0 +1,1223 @@
+{
+  "lines": [
+    {
+      "clean_text": "شوف، شوف، شوف، شوفلي حل، شوفلي حل، شوف، شوف",
+      "id": 2,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "شوف، شوفلي حل، شوفلي حل، شوف، شوف، شوف، شوفلي",
+      "id": 3,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "حل، شوفلي حل، شوف، شوف، شوف، شوفلي حل",
+      "id": 4,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "شوف، شوفلي حل، شوفلي حل، شوف، شوفلي حل، شوف",
+      "id": 6,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "لي حل",
+      "id": 7,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "شوف، شوفلي حل، شوفلي حل، شوف، شوفلي",
+      "id": 8,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "حل، شوف، شوف، شوف، شوفلي حل، شوفلي حل، شوف",
+      "id": 10,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "شوف، شوف، شوفلي حل، شوفلي حل، شوف، شوف، شوف",
+      "id": 11,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "شوفلي حل، شوفلي حل، شوف، شوف، شوف، شوفلي",
+      "id": 12,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "حل، شوف، شوف، شوفلي حل، شوفلي حل، شوف، شوفلي",
+      "id": 14,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "حل، شوفلي حل",
+      "id": 15,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "شوف، شوفلي حل، شوفلي حل، شوف، شوفلي حل",
+      "id": 16,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "صباح الخير. — صباح",
+      "id": 17,
+      "speaker": "Guest"
+    },
+    {
+      "clean_text": "الخير! إيش بيك يا ولدي؟ مالك، لاباس؟",
+      "id": 18,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "لاباس docteur، ما عقلتنيش إنت؟ جيت عدّيت عندك في",
+      "id": 19,
+      "speaker": "Guest"
+    },
+    {
+      "clean_text": "العيادة وإسمي محسن عجّاج.",
+      "id": 20,
+      "speaker": "Guest"
+    },
+    {
+      "clean_text": "آه، يعطيك الصحة، يعطيك الصحة سي عجّاج، سي",
+      "id": 21,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "عجّاج، نتذكّرك ونتذكّر d'ailleurs المرض متاعك! ما",
+      "id": 22,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "تقوليش زدت كدّرت وجايلي أنا؟ — لا، جاي لـ madame",
+      "id": 23,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "جنّات؟! تو هكّا؟ تو هكّا",
+      "id": 24,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "تخلّي الطبّ والعلم ها، وجاي لعرّافة؟! زيد يا",
+      "id": 25,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "ولدي، إحنا les psychiatres نقعدوا ديما نبحّوا",
+      "id": 26,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "والسحّارة ياكلوا فيها هناني بناني! — هي مولات",
+      "id": 27,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "البلاص عرّافة؟! — بالصحّ ما في بالكش؟ — ها لا يا...",
+      "id": 28,
+      "speaker": "Guest"
+    },
+    {
+      "clean_text": "الجيلاني قاللي اللي مولات البلاص حاجتها",
+      "id": 29,
+      "speaker": "Guest"
+    },
+    {
+      "clean_text": "بمقاول مرفّق، عندها تصليح وتشييك. — جيلاني؟",
+      "id": 30,
+      "speaker": "Guest"
+    },
+    {
+      "clean_text": "شكون الجيلاني هذا؟ — ما تعرفش الجيلاني",
+      "id": 31,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "البسّارة؟ كلّ واحد مهفّ يعرف الشيطان وين مسكّر",
+      "id": 32,
+      "speaker": "Guest"
+    },
+    {
+      "clean_text": "ولادو. — هاذيكا دار العرّافة، إن شاء الله تتفاهموا،",
+      "id": 34,
+      "speaker": "Guest"
+    },
+    {
+      "clean_text": "فمّاش ما يتصلّح البلاص هذا. بربّي سامحني،",
+      "id": 35,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "نقولّك، باش نوصّيك يعيّش خوك، حاول كيفاش",
+      "id": 36,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "تقنعها باش تدخّلنا chauffage central. — آه، ما",
+      "id": 37,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "عندكمش chauffage central إنتوما؟ يا راجل",
+      "id": 38,
+      "speaker": "Guest"
+    },
+    {
+      "clean_text": "وكيفاش عاملين في هالبرد؟ — نحلّوا الـ frigidaire",
+      "id": 39,
+      "speaker": "Guest"
+    },
+    {
+      "clean_text": "وندفى",
+      "id": 40,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "قدّامها... نسيت، الواحد ما يلزموش يفدلك مع هذا!",
+      "id": 42,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "صباح الخير. — صباح الخير، madame جنّات؟",
+      "id": 43,
+      "speaker": "Guest"
+    },
+    {
+      "clean_text": "نعم، madame جنّات، عندي معاها موعد. — موجودة، اتفضّل.",
+      "id": 44,
+      "speaker": "Guest"
+    },
+    {
+      "clean_text": "ادخل. سامحني خويا، إنت تشوف بالكارطة ولاّ",
+      "id": 45,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "بالفنجان؟ — لا، أنا ما نشوفش... أمّالا شنوّ؟",
+      "id": 46,
+      "speaker": "Guest"
+    },
+    {
+      "clean_text": "لا، أنا المقاول اللي بعثني سي الجيلاني.",
+      "id": 47,
+      "speaker": "Guest"
+    },
+    {
+      "clean_text": "آه سامحني خويا، مش في بالي client! يا نانا، يا",
+      "id": 48,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "نانا، هاو المقاول جا، خلّيه يدخل؟ — إي،",
+      "id": 49,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "اتفضّل. — صباح الخير madame. — مرحبا، مرحبا، هكّا ما",
+      "id": 50,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "قصّرت، ما",
+      "id": 51,
+      "speaker": "Janet"
+    },
+    {
+      "clean_text": "بطّيتش!",
+      "id": 52,
+      "speaker": "Janet"
+    },
+    {
+      "clean_text": "سامحني، ما نعرفش وين نعرفك... حتى إنتِ وجهك",
+      "id": 53,
+      "speaker": "Guest"
+    },
+    {
+      "clean_text": "مش غريب عليّ... آه تفكّرت! ماني شفتك عند الطبيب",
+      "id": 54,
+      "speaker": "Guest"
+    },
+    {
+      "clean_text": "كي مشيت لعنده؟ — آه صحيح، صحيح تفكّرتك!",
+      "id": 55,
+      "speaker": "Guest"
+    },
+    {
+      "clean_text": "مش إنت مريض...",
+      "id": 56,
+      "speaker": "Janet"
+    },
+    {
+      "clean_text": "تضحك... سليمان يقول موش خير...",
+      "id": 57,
+      "speaker": "Guest"
+    },
+    {
+      "clean_text": "تضحك... يزّي، يزّي، يزّي برك، يزّي، يزّي، يزّي!",
+      "id": 59,
+      "speaker": "Janet"
+    },
+    {
+      "clean_text": "ها، تو خلّينا نحكيو على الخدمة، ها اعطيني",
+      "id": 60,
+      "speaker": "Janet"
+    },
+    {
+      "clean_text": "سومك وخلّي نشوفوا كيفاش نتفاهموا. — لا لا، ما",
+      "id": 61,
+      "speaker": "Janet"
+    },
+    {
+      "clean_text": "نجمش نعطيك السوم يا madame إلّا ما نعمل دورة",
+      "id": 62,
+      "speaker": "Guest"
+    },
+    {
+      "clean_text": "في الـ place ونشوف شنوّ هي الخدمة. — باهي، اتفضّل...",
+      "id": 63,
+      "speaker": "Guest"
+    },
+    {
+      "clean_text": "آه، في الحلقة، المفتّش دعبس شكّ في شريك...",
+      "id": 64,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "ضحيّة يا خي؟",
+      "id": 65,
+      "speaker": "Dalenda"
+    },
+    {
+      "clean_text": "ما هو المتّهمة إنتِ... لا، المشبوه فيه، شريك الضحيّة، ومـ",
+      "id": 66,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "بعد ولّى شكّ في مراة شريك الضحيّة، على خاطر سي",
+      "id": 67,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "المرحوم طلع عامللها assurance في",
+      "id": 68,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "بإسمها! — أنهو مرحوم تحكي؟ الضحيّة ولاّ المشبوه",
+      "id": 69,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "فيه؟ — الشريك، الشريك! وبعد مشى للدار يلقاها",
+      "id": 70,
+      "speaker": "Dalenda"
+    },
+    {
+      "clean_text": "ميتة!",
+      "id": 71,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "قاللك انتحرت، أمّا ما هو دعبس مهفّ، كي عمل",
+      "id": 72,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "التحريات متاعه، ثبّت مليح في الأدلّة",
+      "id": 73,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "يلقاها",
+      "id": 74,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "اتقتلت! — آه فيلم قدّاش مشربك! إي باهي، finalement",
+      "id": 75,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "لقاشي القاتل دعبس؟",
+      "id": 76,
+      "speaker": "Dalenda"
+    },
+    {
+      "clean_text": "كي رجع المفتّش للدار، يلقى باب صغير هكّا يعطي",
+      "id": 77,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "على",
+      "id": 78,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "الـ cave... هو حلّ...",
+      "id": 79,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "آلو، إي يا docteur، الـ client متاع الـ rendez-vous",
+      "id": 81,
+      "speaker": "Dalenda"
+    },
+    {
+      "clean_text": "متاعها... هنا ما عاد فيه حدّ. اتفضّل madame، اتفضّل.",
+      "id": 82,
+      "speaker": "Dalenda"
+    },
+    {
+      "clean_text": "إي بربّي شكون اللي...",
+      "id": 83,
+      "speaker": "Dalenda"
+    },
+    {
+      "clean_text": "قلتلك اتفضّل madame.",
+      "id": 84,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "اتفضّل. — شكون اللي قتل؟ شكون هو؟",
+      "id": 85,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "بربّي، نجم نتكيّف docteur؟ — لا madame، ردّ بالك،",
+      "id": 86,
+      "speaker": "Patient"
+    },
+    {
+      "clean_text": "عيّشك ما تتكيّفش في cabinet متاع طبيب! — الله",
+      "id": 87,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "غالب، ما نجمتش، راسي... — راهو هذا قانون! — بربّي راسي،",
+      "id": 88,
+      "speaker": "Patient"
+    },
+    {
+      "clean_text": "راسي راسك في الـ cabinet docteur، شكون باش يشوفنا؟",
+      "id": 89,
+      "speaker": "Patient"
+    },
+    {
+      "clean_text": "لا، ما عاد فمّا حرمة متاع cabinet، مش لازم! C'est pas",
+      "id": 90,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "grave، أش علينا madame. إي، احكي لي شنوّ مقلّقك.",
+      "id": 91,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "والله ما نعرفش منين نبدا، هو كان مكبوب السعد",
+      "id": 92,
+      "speaker": "Patient"
+    },
+    {
+      "clean_text": "دخل في عقلي... — مكبوب السعد معناها تقصد في",
+      "id": 93,
+      "speaker": "Patient"
+    },
+    {
+      "clean_text": "راجلك؟ — لا، هذاك راس الهمّ! مكبوب السعد هو",
+      "id": 94,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "العرّاف متاعي اللي كنت نمشي له.",
+      "id": 95,
+      "speaker": "Patient"
+    },
+    {
+      "clean_text": "وسامحني، شنوّ العلاقة ما بين مكبوب السعد",
+      "id": 96,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "وراس",
+      "id": 97,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "الهمّ؟",
+      "id": 98,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "تو نحكيلك الحديث... عرفت راجلي، قلت وصلت! راجل ضامر",
+      "id": 99,
+      "speaker": "Patient"
+    },
+    {
+      "clean_text": "وسمح",
+      "id": 100,
+      "speaker": "Patient"
+    },
+    {
+      "clean_text": "ومتربّي... وبعد",
+      "id": 101,
+      "speaker": "Patient"
+    },
+    {
+      "clean_text": "العرس",
+      "id": 102,
+      "speaker": "Patient"
+    },
+    {
+      "clean_text": "تبدّل!",
+      "id": 103,
+      "speaker": "Patient"
+    },
+    {
+      "clean_text": "لقّحت الورقة المحنونة، وهو طبّس عليّ، مدّيت",
+      "id": 104,
+      "speaker": "Patient"
+    },
+    {
+      "clean_text": "خدّي باش",
+      "id": 105,
+      "speaker": "Patient"
+    },
+    {
+      "clean_text": "يبوسني، قاللي: هذا décolleté",
+      "id": 106,
+      "speaker": "Patient"
+    },
+    {
+      "clean_text": "تلبسه؟ شوف يا docteur! — إي نشوف، oui قاعد نشوف، قاعد",
+      "id": 107,
+      "speaker": "Patient"
+    },
+    {
+      "clean_text": "نشوف. — وبعد",
+      "id": 108,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "العرس؟ — بعد العرس ولّات حكايات أخرى! العبرة متاعو",
+      "id": 109,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "خلّاها في دار بوه، وولّيت أنا في الدار عتود مسيّب!",
+      "id": 110,
+      "speaker": "Patient"
+    },
+    {
+      "clean_text": "عتود مسيّب؟! — مالا! ومن وقتها لا نلبس روبة بلا",
+      "id": 111,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "عرك، ها! لا نخرج بلا مرج، حتى من شعري يشـ",
+      "id": 112,
+      "speaker": "Patient"
+    },
+    {
+      "clean_text": "بده لي هو في الدار! — قاعد يعنّف فيك؟! — يعنّف،",
+      "id": 113,
+      "speaker": "Patient"
+    },
+    {
+      "clean_text": "وينبّز، ويصيّح، ويعيّط، ويتبلّى زادة! — شنوّ؟ وإنتِ",
+      "id": 114,
+      "speaker": "Patient"
+    },
+    {
+      "clean_text": "مازلتِ ساكتة عليه؟ علاش ما شكيتيش بيه؟",
+      "id": 115,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "شنوّ؟!",
+      "id": 116,
+      "speaker": "Patient"
+    },
+    {
+      "clean_text": "Ça va pas؟! نشكي براجلي هذاكا اللي مازال نحبّه؟",
+      "id": 117,
+      "speaker": "Patient"
+    },
+    {
+      "clean_text": "راني نموت عليه! — آه بـ...",
+      "id": 118,
+      "speaker": "Patient"
+    },
+    {
+      "clean_text": "بـ! هاذي طلعت تموت على راس",
+      "id": 119,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "الهمّ! Bon، أنا... إنتِ maso؟ — اسمعني وافهمني، ركّز",
+      "id": 120,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "معايا، نحكي معاك، ركّز! — اتفضّل. — أنا ما جيتش نحكيلك",
+      "id": 121,
+      "speaker": "Patient"
+    },
+    {
+      "clean_text": "على علاقتي",
+      "id": 122,
+      "speaker": "Patient"
+    },
+    {
+      "clean_text": "براجلي! جيت نحكيلك على العرّاف متاعي. — العرّاف",
+      "id": 123,
+      "speaker": "Patient"
+    },
+    {
+      "clean_text": "متاعك إيش بيه؟ — ما هو كمّل بيّ، وين قاللي ننصحك",
+      "id": 124,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "امشي عدّي عند",
+      "id": 125,
+      "speaker": "Patient"
+    },
+    {
+      "clean_text": "psy! — آه!",
+      "id": 126,
+      "speaker": "Patient"
+    },
+    {
+      "clean_text": "إيش قولك؟ حاجة خفيفة، مش هكّا؟ — منين خفيفة يا",
+      "id": 127,
+      "speaker": "Janet"
+    },
+    {
+      "clean_text": "madame؟ ساعة السقف يلزمه يتعاود، وعندك باب",
+      "id": 128,
+      "speaker": "Guest"
+    },
+    {
+      "clean_text": "السطح والـ pose وحسبتلك يجي ثمانين درجة يلزمهم",
+      "id": 129,
+      "speaker": "Guest"
+    },
+    {
+      "clean_text": "يتصلّحوا ومـ... — شبيك يا راجل، قرّرتلي باش نهدّ",
+      "id": 130,
+      "speaker": "Guest"
+    },
+    {
+      "clean_text": "ونعاود نبني من جديد؟! يا خويا اعطيني",
+      "id": 131,
+      "speaker": "Janet"
+    },
+    {
+      "clean_text": "اللازم في اللازم.",
+      "id": 132,
+      "speaker": "Janet"
+    },
+    {
+      "clean_text": "يا سي",
+      "id": 133,
+      "speaker": "Janet"
+    },
+    {
+      "clean_text": "محسن، نحكيو داخل، بعّد الـ clients ما دمنا...",
+      "id": 134,
+      "speaker": "Janet"
+    },
+    {
+      "clean_text": "ولّه يا ولدي يزّي من التاي، يزّيش من التاي، هذا",
+      "id": 136,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "الكاس الرابع راك! صلّي على النبي، يعيّش خوك لا تحطّ تحته...",
+      "id": 137,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "تو هكّا أمّي؟ هكّا أنا باش تاخذني بالعين؟!",
+      "id": 138,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "هذاك ما تخلطلوش العين، وباش تحوك فيه إلّا",
+      "id": 139,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "ما تتعدّى على الـ couche متاع الشحم الأولى",
+      "id": 140,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "والثانية والثالثة! إسمع، اخزر",
+      "id": 141,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "لخشمك!",
+      "id": 142,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "ماما، بابا!",
+      "id": 143,
+      "speaker": "Amani"
+    },
+    {
+      "clean_text": "آه، هاذي فيها ماما وبابا، ظاهر فيها ضربة",
+      "id": 144,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "كبيرة! — إي، قالت زينب...",
+      "id": 145,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "زعما؟ اسمع، اسمع، ما تقولناش، خلّينا نطلّعوا",
+      "id": 146,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "وحدنا. زعما ما تكونش حكاية فلوس، زينب؟ — سؤال...",
+      "id": 147,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "حكاية فلوس، في الظاهر حكاية فلوس، أمّا هات",
+      "id": 148,
+      "speaker": "Zina"
+    },
+    {
+      "clean_text": "اعطينا نطلّعوا، إيش باش تعمل بيهم؟ Spadri؟ — لا لا،",
+      "id": 149,
+      "speaker": "Zina"
+    },
+    {
+      "clean_text": "أنا نقول jean، مش هكّا؟ — لا، أمّا نذكّركم اللي",
+      "id": 150,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "السبت هذا عيد",
+      "id": 151,
+      "speaker": "Amani"
+    },
+    {
+      "clean_text": "ميلادي! — يا للاّ مبروك، إن شاء الله لطول العمر،",
+      "id": 152,
+      "speaker": "Amani"
+    },
+    {
+      "clean_text": "إن شاء الله بأجمل وأعلى الأماني يا أماني!",
+      "id": 153,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "Merci، تو...",
+      "id": 154,
+      "speaker": "Amani"
+    },
+    {
+      "clean_text": "بربّي نحبّ نعمل عيد ميلادي في الدار. — بالطبيعة في",
+      "id": 155,
+      "speaker": "Amani"
+    },
+    {
+      "clean_text": "الدار، يا خي إنتِ وين باش تعمله؟ في الـ lycée؟ — لا،",
+      "id": 156,
+      "speaker": "Zina"
+    },
+    {
+      "clean_text": "معناها نحبّ نعمل عيد ميلادي مع أصحابي",
+      "id": 157,
+      "speaker": "Amani"
+    },
+    {
+      "clean_text": "وحدنا. — معناها شنوّ؟ — شنوّ؟ عيد ميلادك مع أصحابك",
+      "id": 158,
+      "speaker": "Amani"
+    },
+    {
+      "clean_text": "وحدكم في الدار هنا؟! الله، الله، تسمع فيها",
+      "id": 159,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "للاّ زينب إنتِ؟! — لا بابا، معناها صاحباتي",
+      "id": 160,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "البنات برك. — شبّيني",
+      "id": 161,
+      "speaker": "Amani"
+    },
+    {
+      "clean_text": "هبلت؟! صاحباتك البنات ما يسالش! — آه؟! إيش قال",
+      "id": 162,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "سليمان؟! وأنا عسكري كرتونة هوني؟! السيرة الكلّ",
+      "id": 163,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "نازلة على راسي وما تشاورونيش؟! — يزّي عاد يا أمّي",
+      "id": 164,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "فضيلة! يا خي مش ديما تقول الرجل بالرّاجل؟",
+      "id": 165,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "على هذاك أنا سألت سليمان! — آه يا أمّي، وإنتِ",
+      "id": 166,
+      "speaker": "Amani"
+    },
+    {
+      "clean_text": "رجل الدار المساعد!",
+      "id": 167,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "باهي، مادام المعدّل الآخراني متاعك مش خايب،",
+      "id": 168,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "تنجّم تعمل عيد ميلادك في الدار مع صاحباتك.",
+      "id": 169,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "C'est-à-dire مع صاحباتي وتخلّيونا وحدنا. — شنوّ؟!",
+      "id": 170,
+      "speaker": "Amani"
+    },
+    {
+      "clean_text": "شنوّ؟! علاش سيادتك تستعار بينا إنتِ؟! — لا بابا،",
+      "id": 171,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "أمّا نحبّوا نبداو des jeunes على راحتنا، ماك",
+      "id": 172,
+      "speaker": "Amani"
+    },
+    {
+      "clean_text": "تعرف إنت، هي فاطمة لصقة بالـ scotch! كان ما",
+      "id": 173,
+      "speaker": "Amani"
+    },
+    {
+      "clean_text": "جاتش أختي ومصيبة عليّ بالسيف! — باهي باهي، مش",
+      "id": 174,
+      "speaker": "Amani"
+    },
+    {
+      "clean_text": "مشكلة، نخلّيوكم على راحتكم في الدار! بوك ما هو",
+      "id": 175,
+      "speaker": "Zina"
+    },
+    {
+      "clean_text": "بطبيعته في النادي، وأنا نمشي بحذا ماما، وأمّي",
+      "id": 176,
+      "speaker": "Zina"
+    },
+    {
+      "clean_text": "فضيلة... — أمّي، أمّي فضيلة تمشي مع بوك",
+      "id": 177,
+      "speaker": "Zina"
+    },
+    {
+      "clean_text": "للنادي. — والله فكرة، يرحم فمّك! قدّاش لي وأنا",
+      "id": 178,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "شاهية نمشي لهالنادي ونشوفه، هاو جات فرصة! — نادي",
+      "id": 179,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "أنهو؟ أنهو نادي يا أمّي؟ النادي هذا... — نادي هذا",
+      "id": 180,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "privé متاع طبّ برك! — وأنا ولدي طبيب! واللي",
+      "id": 181,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "يكلّمني نقولّه ولدي! — أمّي، لا ما كانش! — إذا كان",
+      "id": 182,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "إنتَ تستعار بيّ، نستعار بيك أنا؟!",
+      "id": 183,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "أنا نستعار بيك؟! — باهي، آجي معايا،",
+      "id": 184,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "آجي! اسمع، والنبي عليك بلا زغريت في النادي!",
+      "id": 185,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "لا. — وإنتِ يا للاّ، مادام القعدة متاعك jeunes، تو",
+      "id": 186,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "يحضر معاكم السبوعي وعزّة، على خاطرهم هما jeunes",
+      "id": 187,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "في السنّ...",
+      "id": 188,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "شنوّ؟! شنوّ؟! شنوّ؟! tonton وعزّة؟!",
+      "id": 189,
+      "speaker": "Amani"
+    },
+    {
+      "clean_text": "لواش؟ باش يعسّوا علينا؟! — إيه نعم، وكما",
+      "id": 190,
+      "speaker": "Amani"
+    },
+    {
+      "clean_text": "يقولوها: هذا آخر قرار! — ربّي يفضّلك سيدي خويا.",
+      "id": 191,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "أنعم؟ اش بيك عزّوزتي؟",
+      "id": 192,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "عنب...",
+      "id": 193,
+      "speaker": "Azza"
+    },
+    {
+      "clean_text": "طلّع... وين يا ربّي، وين يا ربّي! لحلق الواد؟ لا،",
+      "id": 194,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "مّي حلفت عليّ",
+      "id": 195,
+      "speaker": "Azza"
+    },
+    {
+      "clean_text": "بالفيدة، كيف كيف القرود و...",
+      "id": 196,
+      "speaker": "Azza"
+    },
+    {
+      "clean_text": "ياخي قلنا نقعدوا في دار سيدي خويا أنا وإيّاك وحدنا!",
+      "id": 197,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "نعم؟ وحدنا؟ وحدنا",
+      "id": 198,
+      "speaker": "Azza"
+    },
+    {
+      "clean_text": "ومحبّة؟ وعيد ميلاد أماني؟ إحنا مستدعيين لعيد",
+      "id": 199,
+      "speaker": "Azza"
+    },
+    {
+      "clean_text": "ميلاد! — أزخزخ! بربّي قدّاش قعدت تخمّم فيها هذي؟",
+      "id": 200,
+      "speaker": "Azza"
+    },
+    {
+      "clean_text": "ما هم ماشيين! سيدي خويا قاللي باش تقعدوا هناك، نعسّوا",
+      "id": 201,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "عليهم. — حتى أنا قلت طلعة كيف هاذي ما تكون",
+      "id": 202,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "كان وراها إنّ! — متفاهمين، ما هو قاللي وقتاش",
+      "id": 203,
+      "speaker": "Azza"
+    },
+    {
+      "clean_text": "نتعدّى لك. — لا، خلّي عليك، ناخذ taxi",
+      "id": 204,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "وحدي. — شنوّ؟ بتعيّد لي الأيام؟ مالا نعيّد في",
+      "id": 205,
+      "speaker": "Azza"
+    },
+    {
+      "clean_text": "الباب! إي، آجي باجي نحكيلك! — لا لا، ما نجمش،",
+      "id": 206,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "أمّك عاملة العريضة هاذيكا، محرّمين عليّ باش نحكي",
+      "id": 207,
+      "speaker": "Beji"
+    },
+    {
+      "clean_text": "معاك. — أمان، هكّا تنكر العشرة؟ نسيت القهوة",
+      "id": 208,
+      "speaker": "Beji"
+    },
+    {
+      "clean_text": "والسكّر اللي ما بيناتنا؟ ما تجيش يا باجي!",
+      "id": 209,
+      "speaker": "Sboui"
+    }
+  ],
+  "scenes": [
+    {
+      "characters": [],
+      "end_sec": 130,
+      "location": "Opening Credits",
+      "start_sec": 11,
+      "summary_en": "The opening title sequence and theme song of Choufli Hal (\"Choufli Hal\" chorus) play at the start of Episode 26.",
+      "summary_fr": "Le générique d'ouverture et la chanson thème de Choufli Hal retentissent au début de l'épisode 26.",
+      "tags": [
+        "Choufli Hal",
+        "générique",
+        "opening credits",
+        "theme song",
+        "شوفلي حل",
+        "choufli hal generique",
+        "Tunisian sitcom",
+        "sitcom tunisienne"
+      ],
+      "title_en": "Opening Credits and Theme Song",
+      "title_fr": "Générique d'ouverture"
+    },
+    {
+      "characters": [
+        "Slimen",
+        "Guest"
+      ],
+      "end_sec": 238,
+      "location": "Street outside Janet's house",
+      "start_sec": 154,
+      "summary_en": "Slimen runs into his former psychiatric patient Mohsen Ajaj on the street and is outraged to learn he is going to see the fortune teller Janet, complaining that psychiatrists work tirelessly while sorcerers get easy money. Mohsen explains he is now a contractor sent by Jilani El Bassara for repair and maintenance work, unaware Janet is a fortune teller. Slimen asks him to convince Janet to install central heating (chauffage central), joking that they warm up by opening the frigidaire before realizing he shouldn't joke around with Mohsen.",
+      "summary_fr": "Slimen croise son ancien patient Mohsen Ajaj dans la rue et s'indigne d'apprendre qu'il se rend chez la voyante Janet, déplorant que les psychiatres s'épuisent pendant que les charlatans profitent facilement. Mohsen explique qu'il est désormais entrepreneur envoyé par Jilani El Bassara pour des travaux de réparation, ignorant le métier de Janet. Slimen lui demande de convaincre Janet d'installer le chauffage central, plaisantant qu'ils se réchauffent devant le frigidaire avant de regretter d'avoir blagué avec lui.",
+      "tags": [
+        "Slimen",
+        "Mohsen Ajaj",
+        "Janet",
+        "chauffage central",
+        "frigidaire",
+        "fortune teller",
+        "voyante",
+        "عرافة",
+        "شوفاج سنترال",
+        "فريجيدير",
+        "مقاول",
+        "entrepreneur"
+      ],
+      "title_en": "Slimen Meets Former Patient Mohsen Ajaj Outside Janet's House",
+      "title_fr": "Slimen croise son ancien patient Mohsen Ajaj devant chez Janet"
+    },
+    {
+      "characters": [
+        "Sboui",
+        "Janet",
+        "Guest"
+      ],
+      "end_sec": 335,
+      "location": "Janet's house / Fortune-telling salon",
+      "start_sec": 249,
+      "summary_en": "Mohsen Ajaj arrives at Janet's fortune-telling salon, where Sboui mistakes him for a client and asks if he wants a card or coffee-cup reading before learning he is the contractor sent by Si Jilani. Janet welcomes Mohsen and recognizes him from Slimen's clinic, sparking an awkward fit of laughter when she brings up his medical past. When Janet asks for a price quote, Mohsen insists on touring the place first to assess the repairs.",
+      "summary_fr": "Mohsen Ajaj arrive au salon de voyance de Janet, où Sboui le prend pour un client et lui demande s'il veut lire les cartes ou le marc de café avant de comprendre qu'il est l'entrepreneur envoyé par Si Jilani. Janet accueille Mohsen et le reconnaît de la clinique de Slimen, provoquant un fou rire gênant lorsqu'elle évoque son état de santé. Janet demande un devis, mais Mohsen insiste pour faire le tour de la maison avant de chiffrer les travaux.",
+      "tags": [
+        "Janet",
+        "Sboui",
+        "Mohsen Ajaj",
+        "fortune telling",
+        "tirage de cartes",
+        "café",
+        "devis",
+        "تشييك",
+        "كارطة",
+        "فنجان",
+        "السبوعي",
+        "جنات"
+      ],
+      "title_en": "Mohsen Ajaj Arrives at Janet's Salon for Repairs",
+      "title_fr": "Mohsen Ajaj arrive chez Janet pour les réparations"
+    },
+    {
+      "characters": [
+        "Sboui",
+        "Dalenda"
+      ],
+      "end_sec": 405,
+      "location": "Slimen's clinic (reception)",
+      "start_sec": 337,
+      "summary_en": "At the clinic reception, Sboui enthusiastically narrates a convoluted Inspector Daabes detective story to Dalenda involving a suspected partner, a wife with life insurance, a staged suicide, and a secret small door leading to a cave (cellar). Dalenda gets hooked on the twisted plot and asks if Inspector Daabes caught the killer just as the story is cut short.",
+      "summary_fr": "À l'accueil de la clinique, Sboui raconte avec passion à Dalenda une intrigue policière compliquée de l'inspecteur Daabes mêlant un associé suspect, une épouse bénéficiaire d'une assurance vie, un faux suicide et une petite porte menant à la cave. Captivée par le récit, Dalenda veut savoir si Daabes a trouvé le coupable au moment où la discussion est interrompue.",
+      "tags": [
+        "Sboui",
+        "Dalenda",
+        "Inspector Daabes",
+        "Inspecteur Daabes",
+        "المفتش دعبس",
+        "assurance",
+        "cave",
+        "detective story",
+        "film policier",
+        "عيادة",
+        "السبوعي",
+        "دلندة"
+      ],
+      "title_en": "Sboui and Dalenda Discuss an Inspector Daabes Mystery",
+      "title_fr": "Sboui et Dalenda discutent d'une enquête de l'inspecteur Daabes"
+    },
+    {
+      "characters": [
+        "Dalenda",
+        "Sboui",
+        "Slimen",
+        "Patient"
+      ],
+      "end_sec": 598,
+      "location": "Slimen's clinic (waiting room & office)",
+      "start_sec": 407,
+      "summary_en": "Dalenda and Sboui usher the final female patient into Slimen's office while Dalenda still pesters Sboui to reveal the killer from the detective movie. Inside the cabinet, Slimen stops the patient from smoking and listens in disbelief as she recounts how her husband turned controlling and violent right after their wedding—scolding her over a décolleté, forbidding her from going out, and pulling her hair—yet she refuses to report him because she still loves him. When Slimen asks if she is masochistic, she clarifies she actually came to talk about her fortune teller, who advised her to see a psy.",
+      "summary_fr": "Dalenda et Sboui font entrer la dernière patiente dans le bureau de Slimen tandis que Dalenda supplie encore Sboui de lui révéler l'identité du tueur. Dans le cabinet, Slimen interdit à la patiente de fumer, puis l'écoute abasourdi raconter comment son mari est devenu tyrannique et violent juste après le mariage—lui reprochant un décolleté, lui interdisant de sortir et lui tirant les cheveux—tout en refusant de porter plainte par amour. Quand Slimen lui demande si elle est maso, elle précise qu'elle est venue parler de son voyant, qui lui a conseillé de consulter un psy.",
+      "tags": [
+        "Slimen",
+        "Patient",
+        "Dalenda",
+        "Sboui",
+        "cabinet",
+        "therapy session",
+        "décolleté",
+        "domestic abuse",
+        "maso",
+        "psy",
+        "عراف",
+        "سليمان"
+      ],
+      "title_en": "Therapy Session with a Patient Sent by Her Fortune Teller",
+      "title_fr": "Consultation avec une patiente envoyée par son voyant"
+    },
+    {
+      "characters": [
+        "Janet",
+        "Guest"
+      ],
+      "end_sec": 625,
+      "location": "Janet's house / Fortune-telling salon",
+      "start_sec": 600,
+      "summary_en": "After inspecting Janet's property, Mohsen Ajaj overwhelms her with an extensive repair list including redoing the roof, fixing the rooftop door, installation work, and repairing about 80 stairs. Janet protests that he wants to tear down and rebuild the whole house and asks only for the essentials, taking him inside away from her clients to discuss further.",
+      "summary_fr": "Après avoir inspecté la maison de Janet, Mohsen Ajaj l'effraie avec une liste de travaux colossale incluant la réfection du toit, la porte de la terrasse, la pose et environ 80 marches à réparer. Janet proteste qu'il veut tout démolir et reconstruire à neuf, et l'emmène à l'intérieur loin des clients pour limiter les travaux au strict nécessaire.",
+      "tags": [
+        "Janet",
+        "Mohsen Ajaj",
+        "repairs",
+        "renovation",
+        "roof",
+        "stairs",
+        "travaux",
+        "réparations",
+        "تصليح",
+        "سطح",
+        "جنات",
+        "مقاول"
+      ],
+      "title_en": "Mohsen Ajaj Shocks Janet with a Massive Repair Estimate",
+      "title_fr": "Mohsen Ajaj effraie Janet avec l'ampleur des réparations"
+    },
+    {
+      "characters": [
+        "Fadhila",
+        "Slimen",
+        "Zina",
+        "Amani",
+        "Sboui"
+      ],
+      "end_sec": 850,
+      "location": "Slimen's house (living room)",
+      "start_sec": 641,
+      "summary_en": "Fadhila teases Slimen over drinking his fourth tea and jokes about his layers of fat before Amani calls out for her parents, making Slimen and Zina guess she wants money for a spadri or jeans. Amani reminds them her birthday is Saturday and asks to host an all-girls party at home without her younger sister Fatma clinging to her like scotch tape or the adults around. Zina plans to visit her mother, Fadhila insists on accompanying Slimen to his private doctors' club—promising not to ululate—and Slimen makes it his final decision that Sboui and Azza will supervise Amani's guests.",
+      "summary_fr": "Fadhila taquine Slimen sur son quatrième thé et ses couches de graisse avant qu'Amani n'appelle ses parents, laissant Slimen et Zina deviner qu'elle veut de l'argent pour des spadri ou un jean. Amani leur rappelle son anniversaire samedi et demande d'organiser une fête entre filles à la maison sans sa sœur Fatma qui la colle comme du scotch ni les adultes. Zina compte aller chez sa mère, Fadhila insiste pour accompagner Slimen à son club privé de médecins—promettant de ne pas faire de youyous—et Slimen impose que Sboui et Azza surveillent les jeunes.",
+      "tags": [
+        "Slimen",
+        "Fadhila",
+        "Zina",
+        "Amani",
+        "birthday party",
+        "anniversaire",
+        "عيد ميلاد",
+        "doctors club",
+        "club privé",
+        "نادي",
+        "spadri",
+        "زغريت",
+        "Fatma"
+      ],
+      "title_en": "Amani Asks to Host an All-Girls Birthday Party at Home",
+      "title_fr": "Amani demande d'organiser son anniversaire entre filles à la maison"
+    },
+    {
+      "characters": [
+        "Sboui",
+        "Azza",
+        "Beji"
+      ],
+      "end_sec": 942,
+      "location": "Street / Outside house",
+      "start_sec": 870,
+      "summary_en": "Sboui tells Azza that Slimen arranged for them to stay together at his house to chaperone Amani's birthday party, though Azza suspects an ulterior motive, mentions her mother Janet forbade her from going out, and insists on taking a taxi alone. Sboui then runs into Beji and tries to chat, but Beji refuses to speak with him because of Fadhila's petition banning contact, leaving Sboui pleading with him not to forget the coffee and sugar they once shared.",
+      "summary_fr": "Sboui annonce à Azza que Slimen leur a confié de rester chez lui pour surveiller l'anniversaire d'Amani, mais Azza soupçonne une ruse, rappelle que sa mère Janet lui a interdit de sortir et insiste pour prendre un taxi seule. Sboui croise ensuite Beji et tente de lui parler, mais Beji refuse à cause de la pétition de Fadhila qui lui interdit tout contact, poussant Sboui à lui rappeler le café et le sucre qu'ils ont partagés.",
+      "tags": [
+        "Sboui",
+        "Azza",
+        "Beji",
+        "taxi",
+        "الباجي",
+        "السبوعي",
+        "عزة",
+        "عريضة",
+        "pétition",
+        "birthday party",
+        "chaperone",
+        "قهوة والسكر"
+      ],
+      "title_en": "Sboui Plots with Azza and Pleads with Beji to Talk to Him",
+      "title_fr": "Sboui complote avec Azza et supplie Beji de lui parler"
+    }
+  ]
+}

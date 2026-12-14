@@ -1,0 +1,539 @@
+{
+  "lines": [
+    {
+      "end_sec": 4,
+      "speaker": "Sboui",
+      "start_sec": 0,
+      "text": "أهلا مرحبا سيدي، تفضل تفضل، مرحبا سيدي، مرحبا بيك."
+    },
+    {
+      "end_sec": 8,
+      "speaker": "Unknown",
+      "start_sec": 4,
+      "text": "يعيشك، سامحوني بربي، تعرفوش شكون مولى الفرح؟"
+    },
+    {
+      "end_sec": 11,
+      "speaker": "Sboui",
+      "start_sec": 8,
+      "text": "يا سيدي مرحبا بيكم، أنتوما من تالا العروس ولا من تالا العروسة؟"
+    },
+    {
+      "end_sec": 17,
+      "speaker": "Unknown",
+      "start_sec": 11,
+      "text": "لا، أنا من تالة وهو من جندوبة، وإحنا زوز أعوان بلدية."
+    },
+    {
+      "end_sec": 22,
+      "speaker": "Sboui",
+      "start_sec": 17,
+      "text": "آه، لا لا، مولى الفرح الفوق في السطح، في السطح."
+    },
+    {
+      "end_sec": 25,
+      "speaker": "Unknown",
+      "start_sec": 22,
+      "text": "بارك الله فيك، هاي تبعني. علاه ياخي ما فماش ascenseur؟ لا ما فماش."
+    },
+    {
+      "end_sec": 29,
+      "speaker": "Unknown",
+      "start_sec": 25,
+      "text": "ياخي نحمدو ربي الملايكة عملتلنا دروج، صار ما كانش عندكم دروج؟ لا، لا!"
+    },
+    {
+      "end_sec": 33,
+      "speaker": "Unknown",
+      "start_sec": 29,
+      "text": "أسبوعي، أزرب روحك!"
+    },
+    {
+      "end_sec": 35,
+      "speaker": "Sboui",
+      "start_sec": 33,
+      "text": "آه؟ شنوة؟ أنت اسمك سبوعي؟ أيوا، توا فهمت!"
+    },
+    {
+      "end_sec": 40,
+      "speaker": "Unknown",
+      "start_sec": 36,
+      "text": "إش فهمت؟"
+    },
+    {
+      "end_sec": 43,
+      "speaker": "Sboui",
+      "start_sec": 39,
+      "text": "لا لا ما يقصد شي، عندو قريبو اسمو كي اسمك. إش اسمو؟ سبوعي."
+    },
+    {
+      "end_sec": 46,
+      "speaker": "Unknown",
+      "start_sec": 43,
+      "text": "سبوعي، أزرب روحك، سبوعي..."
+    },
+    {
+      "end_sec": 50,
+      "speaker": "Slimen",
+      "start_sec": 46,
+      "text": "توا هكا يا باجي؟ هكا حالتنا؟"
+    },
+    {
+      "end_sec": 61,
+      "speaker": "Fadhila",
+      "start_sec": 54,
+      "text": "إيه، الحمد لله، جاب ربي ولدي مشالهم باش خافو وقصو الحس."
+    },
+    {
+      "end_sec": 67,
+      "speaker": "Zina",
+      "start_sec": 61,
+      "text": "أنا هو من أولادك يا مي فضيلة؟ اللي مشالهم عندو ساعة ما عمل شي ولا سليمان راجلي؟"
+    },
+    {
+      "end_sec": 71,
+      "speaker": "Fadhila",
+      "start_sec": 67,
+      "text": "أميمة، الزوز أولادي، والنتيجة كيف كيف."
+    },
+    {
+      "end_sec": 75,
+      "speaker": "Amani",
+      "start_sec": 71,
+      "text": "هيا هيا عاد ما، تي بربي حطلنا التلفزة."
+    },
+    {
+      "end_sec": 77,
+      "speaker": "Fatma",
+      "start_sec": 75,
+      "text": "إيه يعيشك يا ماما."
+    },
+    {
+      "end_sec": 81,
+      "speaker": "Fadhila",
+      "start_sec": 77,
+      "text": "لا، وذنيا ما زالت تزّنزن، خليها مسكرة."
+    },
+    {
+      "end_sec": 85,
+      "speaker": "Zina",
+      "start_sec": 81,
+      "text": "عندك الحق، وزيد زيادة التلفزة ما فيها حد شي باهي الليلة."
+    },
+    {
+      "end_sec": 88,
+      "speaker": "Amani",
+      "start_sec": 85,
+      "text": "علاه ما فيها حد شي باهي؟"
+    },
+    {
+      "end_sec": 95,
+      "speaker": "Fatma",
+      "start_sec": 88,
+      "text": "باهي، مش لازم نتفرجو على Ardisson، شفت ما هو... يخلونا نسهر معاهم..."
+    },
+    {
+      "end_sec": 102,
+      "speaker": "Fatma",
+      "start_sec": 95,
+      "text": "يخلونا نسهر مع صحاباتنا samedi soir، c'est pas possible ها! قوم قوم أماني، ملا قينيا!"
+    },
+    {
+      "end_sec": 105,
+      "speaker": "Zina",
+      "start_sec": 102,
+      "text": "أمي فضيلة، زعما الفيلم المصري نتاع ليلة السبت بدا؟"
+    },
+    {
+      "end_sec": 108,
+      "speaker": "Fadhila",
+      "start_sec": 105,
+      "text": "يظهرلي، أما نقص الصوت لا يسمعونا."
+    },
+    {
+      "end_sec": 114,
+      "speaker": "Beji",
+      "start_sec": 111,
+      "text": "يظهرلي يا سليمان كان نفصع خير."
+    },
+    {
+      "end_sec": 115,
+      "speaker": "Slimen",
+      "start_sec": 114,
+      "text": "تفصع؟"
+    },
+    {
+      "end_sec": 120,
+      "speaker": "Beji",
+      "start_sec": 115,
+      "text": "إيه، خاطر صوتو سكت، زعما الجماعة الفوق قاعدين يعملو في محضر؟"
+    },
+    {
+      "end_sec": 124,
+      "speaker": "Slimen",
+      "start_sec": 120,
+      "text": "محضر؟ قولي، قولي الساعة سي الباجي، ها؟ أنتوما عاملين الفرح ياخي من غير رخصة؟"
+    },
+    {
+      "end_sec": 135,
+      "speaker": "Beji",
+      "start_sec": 124,
+      "text": "وأنا وين نعرف؟ السيد اللي كريتلوا السطح قال عندو شكون، والسيد اللي يعرفو قالو تنجم تعمل الفرح متاعك فوق السطح وما تخافش، وبقدرة ربي المطر ما تصبش، ولا..."
+    },
+    {
+      "end_sec": 144,
+      "speaker": "Slimen",
+      "start_sec": 135,
+      "text": "شنيا ها الشكشوكة هاذي كلها؟ تعرف يا باجي يا ولد ماتريكس، أنت تستنى فيك موبقة كبيرة، وكان يهبطو توا الأعوان وما يلقاوكش، بصيط!"
+    },
+    {
+      "end_sec": 146,
+      "speaker": "Beji",
+      "start_sec": 144,
+      "text": "علاه، شعملت أنا؟"
+    },
+    {
+      "end_sec": 149,
+      "speaker": "Slimen",
+      "start_sec": 146,
+      "text": "وص، وص، هاهم جاو، هاهم جاو."
+    },
+    {
+      "end_sec": 154,
+      "speaker": "Beji",
+      "start_sec": 149,
+      "text": "أهلا ومرحبا بيكم، مرحبا، هاكم ما طولتوش آه."
+    },
+    {
+      "end_sec": 165,
+      "speaker": "Unknown",
+      "start_sec": 154,
+      "text": "تفضل سيدي، العرس بلاش رخصة، الفرقة بلاش رخصة، قعد باش نشوفو مع مولى البلاص، عندو رخصة ولا لا. أنت اسمك سي الباجي؟"
+    },
+    {
+      "end_sec": 171,
+      "speaker": "Beji",
+      "start_sec": 165,
+      "text": "نعم؟ أنا؟ أنا عندي وجه نتاع الباجي؟ وشبيه الباجي؟ شبيه الباجي؟"
+    },
+    {
+      "end_sec": 177,
+      "speaker": "Unknown",
+      "start_sec": 171,
+      "text": "اسمع، الباجي راهو مش هو مولى العمارة راهو، أما هو الواسطة نتاع الكرية."
+    },
+    {
+      "end_sec": 179,
+      "speaker": "Beji",
+      "start_sec": 177,
+      "text": "إيه أنا هو الباجي."
+    },
+    {
+      "end_sec": 185,
+      "speaker": "Unknown",
+      "start_sec": 179,
+      "text": "سي الباجي، نهار الاثنين الصباح تجينا للبلدية، عندك محضر نتاع خطية."
+    },
+    {
+      "end_sec": 191,
+      "speaker": "Unknown",
+      "start_sec": 185,
+      "text": "اتفقنا سي الباجي؟ وأنت صرفت صرفت، ورينا وين يسكن مولى البلاص."
+    },
+    {
+      "end_sec": 203,
+      "speaker": "Beji",
+      "start_sec": 191,
+      "text": "سامحني خويا، أولا الساعة ما عندناش مولى بلاص، عندنا مولات بلاص، وهاو دارها وين يا سيدي: ريت الباب الثاني هذايا على يدك اليمين؟ لا، الباب الثالث، واسمها جنات وتخدم عرافة."
+    },
+    {
+      "end_sec": 207,
+      "speaker": "Unknown",
+      "start_sec": 203,
+      "text": "زادة؟ مرأة؟ بارك الله فيك."
+    },
+    {
+      "end_sec": 211,
+      "speaker": "Unknown",
+      "start_sec": 207,
+      "text": "سبوعي، تبعني. سبوعي، تبعني."
+    },
+    {
+      "end_sec": 218,
+      "speaker": "Slimen",
+      "start_sec": 211,
+      "text": "أيا باجي، برا امشي توا خويا العزيز، روح مد سويقاتك، وارتاح ها الـ week-end هذايا مليح مليح، ونهار الاثنين حضر روحك للخطية. هيا تصبح على خير سيدي."
+    },
+    {
+      "end_sec": 225,
+      "speaker": "Unknown",
+      "start_sec": 221,
+      "text": "ها؟ ما هو هاذي الدار؟ إيه، bien sûr، هاذيكا الدار. وهو كذلك، استنى استنى."
+    },
+    {
+      "end_sec": 234,
+      "speaker": "Azza",
+      "start_sec": 228,
+      "text": "خسارة عزوزتي، بعد ما حلى الجو وسخنا شوية، قصّو... آه؟ شكونهم اللي واقفين قدام باب دارنا؟"
+    },
+    {
+      "end_sec": 237,
+      "speaker": "Unknown",
+      "start_sec": 234,
+      "text": "السلام عليكم. إن شاء الله خير."
+    },
+    {
+      "end_sec": 241,
+      "speaker": "Unknown",
+      "start_sec": 237,
+      "text": "Bien، très bien، هاي جات البنية متاعها، توا تشوف هالكم."
+    },
+    {
+      "end_sec": 245,
+      "speaker": "Azza",
+      "start_sec": 241,
+      "text": "ماو لاباس عم سليمان؟ كان على نانا راقدة."
+    },
+    {
+      "end_sec": 252,
+      "speaker": "Slimen",
+      "start_sec": 245,
+      "text": "لا لا يا عزة، هاذوما جماعة نتاع البلدية، جاو يشوفو يالندرا ناناتك عندها رخصة نتاع صالة أفراح ولا لا."
+    },
+    {
+      "end_sec": 256,
+      "speaker": "Azza",
+      "start_sec": 252,
+      "text": "آه، رخصة؟ ما عندهاش."
+    },
+    {
+      "end_sec": 264,
+      "speaker": "Unknown",
+      "start_sec": 256,
+      "text": "ما عندهاش. باهي، قلتيلي هي راقدة، مش لازم تقومها، أما قولها نهار الاثنين الصباح تجينا للبلدية باش نعملولها محضر وتصحح على خطية."
+    },
+    {
+      "end_sec": 269,
+      "speaker": "Azza",
+      "start_sec": 264,
+      "text": "محضر وخطية؟ كيفاش باش نقولهولها أنا الكلام هذايا؟ لما تعمل فيا!"
+    },
+    {
+      "end_sec": 274,
+      "speaker": "Unknown",
+      "start_sec": 269,
+      "text": "أيا جماعة، تصبحو على خير. سبوعي، هيا نمشيو، تبعني."
+    },
+    {
+      "end_sec": 280,
+      "speaker": "Sboui",
+      "start_sec": 274,
+      "text": "وين باش نمشي معاك أنا سيدي خويا، غطيني راهو... وعسلامة لالة عزة!"
+    },
+    {
+      "end_sec": 284,
+      "speaker": "Slimen",
+      "start_sec": 280,
+      "text": "موش سبوعي أنت، حتى زميلو زادة اسمو سبوعي!"
+    },
+    {
+      "end_sec": 291,
+      "speaker": "Slimen",
+      "start_sec": 284,
+      "text": "قولي سي الشباب، ها؟ توا أنا بعثتك باش تشوف الحس منين جاي، تضرب أربع سوايع؟ نحلف عليك كان ما قصش العرس راك تشطح حتى لتوا."
+    },
+    {
+      "end_sec": 295,
+      "speaker": "Sboui",
+      "start_sec": 291,
+      "text": "والله لا شطحت أمانايا، عزوزتي هي اللي شطحت."
+    },
+    {
+      "end_sec": 297,
+      "speaker": "Azza",
+      "start_sec": 295,
+      "text": "أمان السبوعي!"
+    },
+    {
+      "end_sec": 300,
+      "speaker": "Sboui",
+      "start_sec": 298,
+      "text": "خويا سليمان تصبح على خير."
+    },
+    {
+      "end_sec": 303,
+      "speaker": "Slimen",
+      "start_sec": 300,
+      "text": "إيجا لهنا، وين ماشي؟ ماللي شقاعد تعمل؟"
+    },
+    {
+      "end_sec": 310,
+      "speaker": "Sboui",
+      "start_sec": 303,
+      "text": "والله سيدي خويا، كنت ندور من طاولة لطاولة، نلم في شوية بقلاوة... تاخو كعبة؟"
+    },
+    {
+      "end_sec": 319,
+      "speaker": "Azza",
+      "start_sec": 310,
+      "text": "نانا! نانا، جاوك جماعة البلدية، قالولك راهو ممنوع عليك تعمل بلاص صالة أفراح، وزيد عملولك محضر وخطية. سمعتني شقتلك نانا؟"
+    },
+    {
+      "end_sec": 332,
+      "speaker": "Janet",
+      "start_sec": 321,
+      "text": "عزة... تعرف قداه باش نربح في الصيفية هاذيا؟ ثمانية ملاين وسبعمية وخمسة وخمسين دينار! يا عزة..."
+    },
+    {
+      "end_sec": 359,
+      "speaker": "Unknown",
+      "start_sec": 344,
+      "text": "شوف شوف شوف، شوفلي حل، شوفلي حل، شوف شوف شوف، شوفلي حل، شوفلي حل، شوف..."
+    }
+  ],
+  "scenes": [
+    {
+      "characters": [
+        "Sboui",
+        "Slimen",
+        "Beji",
+        "Unknown"
+      ],
+      "end_sec": 52,
+      "location": "Building entrance / stairwell",
+      "start_sec": 0,
+      "summary_en": "Sboui greets two men at the building entrance and asks if they are from the bride's or groom's family, only for them to joke about their hometowns (Thala and Jendouba) and reveal they are municipal inspectors. Sboui directs them up to the rooftop wedding and gets confused when one inspector calls his colleague \"Sboui\", realizing they share the same first name. Slimen then runs into Beji and confronts him over the mess.",
+      "summary_fr": "Sboui accueille deux hommes à l'entrée de l'immeuble et leur demande s'ils sont du côté de la mariée ou du marié, avant qu'ils ne plaisantent sur leurs villes d'origine (Thala et Jendouba) et révèlent être agents municipaux. Sboui les envoie vers le mariage sur le toit et s'étonne d'entendre l'un appeler son collègue « Sboui », découvrant qu'ils portent le même prénom. Slimen interpelle ensuite Beji face à cette situation.",
+      "tags": [
+        "Choufli Hal",
+        "Sboui",
+        "Slimen",
+        "Beji",
+        "municipal inspectors",
+        "Thala Jendouba joke",
+        "rooftop wedding",
+        "أعوان البلدية",
+        "تالا وجندوبة",
+        "سبوعي",
+        "aouen baladiya",
+        "fara7 satha"
+      ],
+      "title_en": "Municipal Inspectors Arrive Looking for the Wedding Host",
+      "title_fr": "Arrivée des agents municipaux à la recherche de l'organisateur du mariage"
+    },
+    {
+      "characters": [
+        "Fadhila",
+        "Zina",
+        "Amani",
+        "Fatma"
+      ],
+      "end_sec": 109,
+      "location": "Slimen's apartment / living room",
+      "start_sec": 54,
+      "summary_en": "Relieved that the loud rooftop wedding music has stopped, Fadhila credits her son for scaring the partygoers, while Zina sarcastically asks whether she means Sboui or Slimen. Amani and Fatma beg to turn on the TV to watch Ardisson and complain about not being allowed out with friends on Saturday night. Zina then asks Fadhila if the Saturday-night Egyptian movie has started, and Fadhila tells her to keep the volume down so no one hears them.",
+      "summary_fr": "Soulagée que la musique du mariage sur le toit se soit arrêtée, Fadhila attribue ce calme à son fils, tandis que Zina demande avec ironie si elle parle de Sboui ou de Slimen. Amani et Fatma réclament la télévision pour regarder Ardisson et se plaignent de ne pas pouvoir sortir le samedi soir avec leurs amies. Zina demande à Fadhila si le film égyptien du samedi soir a commencé, et Fadhila lui dit de baisser le volume.",
+      "tags": [
+        "Fadhila",
+        "Zina",
+        "Amani",
+        "Fatma",
+        "living room",
+        "Ardisson",
+        "samedi soir",
+        "Egyptian movie",
+        "تلفزة",
+        "الفيلم المصري",
+        "مي فضيلة",
+        "talvza"
+      ],
+      "title_en": "Peace Returns to Slimen's Living Room and TV Arguments",
+      "title_fr": "Le calme revient dans le salon de Slimen et disputes autour de la télé"
+    },
+    {
+      "characters": [
+        "Slimen",
+        "Beji",
+        "Unknown"
+      ],
+      "end_sec": 219,
+      "location": "Building stairwell / landing",
+      "start_sec": 111,
+      "summary_en": "Beji suggests slipping away after the wedding music stops, prompting Slimen to grill him on whether the rooftop event even had a municipal permit. The two municipal inspectors come downstairs, inform Beji that the wedding and band had no license, and summon him to the municipality on Monday morning for a fine report. Beji then points out Janet's apartment door as the fortune teller who actually owns the space, and Slimen sarcastically tells Beji to enjoy his weekend before paying Monday's fine.",
+      "summary_fr": "Beji propose à Slimen de filer en douce après l'arrêt de la musique, poussant Slimen à l'interroger sur l'absence d'autorisation pour le mariage sur le toit. En redescendant, les deux agents municipaux informent Beji que le mariage et l'orchestre n'ont pas de permis et le convoquent lundi matin pour un procès-verbal d'amende. Beji désigne alors la porte de Janet la voyante comme propriétaire des lieux, et Slimen lui souhaite ironiquement un bon week-end avant son amende.",
+      "tags": [
+        "Beji Matrix",
+        "Slimen",
+        "municipal fine",
+        "permit",
+        "wedding license",
+        "Janet fortune teller",
+        "رخصة الفرح",
+        "محضر خطية",
+        "الباجي ماتريكس",
+        "عرافة",
+        "khtiya",
+        "ma7dhar"
+      ],
+      "title_en": "Beji Caught as Middleman and Fined by Municipal Inspectors",
+      "title_fr": "Beji pris comme intermédiaire et verbalisé par les agents municipaux"
+    },
+    {
+      "characters": [
+        "Unknown",
+        "Azza",
+        "Slimen",
+        "Sboui"
+      ],
+      "end_sec": 310,
+      "location": "Outside Janet's apartment door / hallway",
+      "start_sec": 221,
+      "summary_en": "The municipal inspectors knock on Janet's door, where Azza answers and learns they are issuing a report and fine for hosting an unlicensed wedding venue, summoning Janet on Monday morning. As the inspectors leave and call out to \"Sboui\", Slimen's brother Sboui panics thinking they are calling him and begs Slimen to cover for him. Slimen scolds Sboui for spending four hours dancing at the party instead of investigating the noise, and catches Sboui sneaking out with wedding baklava he collected from the tables.",
+      "summary_fr": "Les agents municipaux frappent chez Janet ; Azza ouvre et apprend qu'un procès-verbal et une amende sont dressés pour salle des fêtes sans autorisation, avec convocation lundi matin. Au départ des agents, l'inspecteur appelle son collègue « Sboui », faisant paniquer le frère de Slimen qui demande à être couvert. Slimen réprimande Sboui d'avoir dansé quatre heures au lieu de vérifier le bruit et le surprend en train de rapporter de la baklawa du mariage.",
+      "tags": [
+        "Azza",
+        "Sboui",
+        "Slimen",
+        "baklava",
+        "dancing at wedding",
+        "unlicensed venue",
+        "بقلاوة",
+        "صالة أفراح",
+        "شطيح",
+        "غطيني سيدي خويا",
+        "baklawa",
+        "khtiya"
+      ],
+      "title_en": "Inspectors Fine Janet Through Azza and Sboui Returns with Baklava",
+      "title_fr": "Les agents verbalisent Janet auprès d'Azza et Sboui revient avec de la baklawa"
+    },
+    {
+      "characters": [
+        "Azza",
+        "Janet",
+        "Unknown"
+      ],
+      "end_sec": 360,
+      "location": "Janet's apartment / bedroom and closing credits",
+      "start_sec": 310,
+      "summary_en": "Azza wakes Janet to break the bad news that municipal inspectors banned her from renting out her space as a wedding hall and issued a report and fine. Instead of being upset, Janet gleefully reveals she will earn 8,755 dinars this summer and bursts into laughter. The episode concludes with the \"Choufli Hal\" closing theme song.",
+      "summary_fr": "Azza réveille Janet pour lui annoncer que les agents municipaux lui ont interdit de louer son espace comme salle des fêtes et lui ont dressé une amende. Au lieu de s'inquiéter, Janet révèle avec joie qu'elle va gagner 8 755 dinars cet été et éclate de rire. L'épisode se termine sur le générique de fin de « Choufli Hal ».",
+      "tags": [
+        "Janet",
+        "Azza",
+        "8755 dinars",
+        "summer profit",
+        "laughing off fine",
+        "Choufli Hal outro",
+        "جنات",
+        "عزة",
+        "ثمانية ملاين دينار",
+        "شوفلي حل",
+        "flous",
+        "generique fin"
+      ],
+      "title_en": "Janet Laughs Off the Fine After Earning 8,755 Dinars and Episode Outro",
+      "title_fr": "Janet rit de l'amende après avoir gagné 8 755 dinars et générique de fin"
+    }
+  ]
+}

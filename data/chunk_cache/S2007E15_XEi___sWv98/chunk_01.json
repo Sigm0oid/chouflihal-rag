@@ -1,0 +1,642 @@
+{
+  "lines": [
+    {
+      "end_sec": 1,
+      "speaker": "Janet",
+      "start_sec": 0,
+      "text": "... سمعة!"
+    },
+    {
+      "end_sec": 7,
+      "speaker": "Slimen",
+      "start_sec": 1,
+      "text": "تشرم عينك والا تشرم خشمك! ها نقولك، كان باش تعاود تعمل الإشهار هذايا تنحّيلي اسمي!"
+    },
+    {
+      "end_sec": 11,
+      "speaker": "Janet",
+      "start_sec": 7,
+      "text": "واه! مالا كيفاش صنيعت أنا الكليونات ع الصالة؟"
+    },
+    {
+      "end_sec": 18,
+      "speaker": "Slimen",
+      "start_sec": 11,
+      "text": "كليونات؟ أما كليونات؟ بجاه ربي وينهم ها الكليونات متاعك؟ توحشناهم إحنا! عنا لينا برشا ما ريناهمش!"
+    },
+    {
+      "end_sec": 28,
+      "speaker": "Janet",
+      "start_sec": 18,
+      "text": "أه تو بالإشهار هذا، عهدك بيهم يرجعوا! قلت بارك الله سي سليمان إنت قلت بارك الله، وإنت إن شاء الله تلقى بلاصة لكليوناتك ها!"
+    },
+    {
+      "end_sec": 32,
+      "speaker": "Slimen",
+      "start_sec": 28,
+      "text": "Très bien! هاني نبّهت عليك إنتي، ونتي اللي كمّلك!"
+    },
+    {
+      "end_sec": 36,
+      "speaker": "Dalenda",
+      "start_sec": 32,
+      "text": "خويا سليمان، إنتي وسّع بالك، ما صار شي راهو."
+    },
+    {
+      "end_sec": 45,
+      "speaker": "Slimen",
+      "start_sec": 36,
+      "text": "منين ما صار شي؟ منين؟ تاني نحلف عليهم الطلبة متاعي الكل راهم قراوه الإشهار هذايا! بانا وجه باش نقابلهم، بانا وجه؟"
+    },
+    {
+      "end_sec": 50,
+      "speaker": "Dalenda",
+      "start_sec": 46,
+      "text": "باش نجيب قهوة خلّيني نفيق."
+    },
+    {
+      "end_sec": 53,
+      "speaker": "Dalenda",
+      "start_sec": 50,
+      "text": "Monsieur، تحب نجيبلك قهوة؟"
+    },
+    {
+      "end_sec": 59,
+      "speaker": "Patient",
+      "start_sec": 53,
+      "text": "عيّشك، c'est très gentil. إن شاء الله في فرحك عيش أختي. أما أنا ما نشرب كان jus de fraise."
+    },
+    {
+      "end_sec": 66,
+      "speaker": "Patient",
+      "start_sec": 60,
+      "text": "سامحني، إنتي تخدم هوني؟"
+    },
+    {
+      "end_sec": 71,
+      "speaker": "Sboui",
+      "start_sec": 66,
+      "text": "م م مالا وين تحبني نخدم؟ ماكش ترا فيا ورا البيرو؟"
+    },
+    {
+      "end_sec": 75,
+      "speaker": "Patient",
+      "start_sec": 71,
+      "text": "أما ظاهرلي فيك très sympa!"
+    },
+    {
+      "end_sec": 79,
+      "speaker": "Sboui",
+      "start_sec": 75,
+      "text": "وإنت ظاهرلي فيك ماكش normal!"
+    },
+    {
+      "end_sec": 85,
+      "speaker": "Patient",
+      "start_sec": 79,
+      "text": "C'est normal مانيش normal، لو كانش راني مانيش هوني!"
+    },
+    {
+      "end_sec": 92,
+      "speaker": "Sboui",
+      "start_sec": 85,
+      "text": "صحّيت، عطيتها لو هذي! نتكلّ عليك mademoiselle..."
+    },
+    {
+      "end_sec": 99,
+      "speaker": "Sboui",
+      "start_sec": 92,
+      "text": "سامحني سيدي، vraiment سامحني، حاجة خارجة عن نطاقي ونطاق العمل! هايا تفضل أدخل تفضل."
+    },
+    {
+      "end_sec": 102,
+      "speaker": "Patient",
+      "start_sec": 99,
+      "text": "لداخل؟"
+    },
+    {
+      "end_sec": 107,
+      "speaker": "Sboui",
+      "start_sec": 102,
+      "text": "إي، لداخل. تفضل!"
+    },
+    {
+      "end_sec": 117,
+      "speaker": "Sboui",
+      "start_sec": 107,
+      "text": "تفضل، تفضل."
+    },
+    {
+      "end_sec": 129,
+      "speaker": "Dalenda",
+      "start_sec": 124,
+      "text": "Allô؟ صباح الخير Madame زينب."
+    },
+    {
+      "end_sec": 135,
+      "speaker": "Zina",
+      "start_sec": 129,
+      "text": "صباح الخير. سليمان متفضّي؟ آه، زعما مازال يبطى؟"
+    },
+    {
+      "end_sec": 139,
+      "speaker": "Zina",
+      "start_sec": 135,
+      "text": "لا لا لا، خلّيه خلّيه. تو نراه من بعد أيا، merci."
+    },
+    {
+      "end_sec": 146,
+      "speaker": "Zina",
+      "start_sec": 140,
+      "text": "أمي فضيلة! أمي فضيلة! يا، إنت في بيتك؟"
+    },
+    {
+      "end_sec": 150,
+      "speaker": "Fadhila",
+      "start_sec": 146,
+      "text": "ستانست بيّا رهينة في الكوجينة، ليل ونهار بين الطناجر؟"
+    },
+    {
+      "end_sec": 152,
+      "speaker": "Zina",
+      "start_sec": 150,
+      "text": "إي حسبني ما قلت شي. أمي فضيلة هاني خارجة."
+    },
+    {
+      "end_sec": 154,
+      "speaker": "Fadhila",
+      "start_sec": 152,
+      "text": "ماستانسة تشاورني كي تخرج؟"
+    },
+    {
+      "end_sec": 159,
+      "speaker": "Zina",
+      "start_sec": 154,
+      "text": "أوه خلّيني نكمّل جملتي! شو، كان بطيت وسليمان خلط قبلي، أعطيه الورقة هذي."
+    },
+    {
+      "end_sec": 161,
+      "speaker": "Fadhila",
+      "start_sec": 159,
+      "text": "كتبتلو فيها وين ماشية؟"
+    },
+    {
+      "end_sec": 163,
+      "speaker": "Zina",
+      "start_sec": 161,
+      "text": "لا، أمور بيناتنا."
+    },
+    {
+      "end_sec": 165,
+      "speaker": "Fadhila",
+      "start_sec": 163,
+      "text": "أه مالا كي بيناتكم شمدخّلني أنا؟"
+    },
+    {
+      "end_sec": 170,
+      "speaker": "Zina",
+      "start_sec": 165,
+      "text": "يا أمي فضيلة، ياخي أنا قتلك شمدخلك؟ إنتي حكاية فارغة. أما أعطيهالو، خلّيني نمشي ماعاش بكري عليّا."
+    },
+    {
+      "end_sec": 180,
+      "speaker": "Slimen",
+      "start_sec": 174,
+      "text": "Bon، نحاوصلو المشكلة. قلتلي بوك كان صعيب معاك برشا، هاه؟"
+    },
+    {
+      "end_sec": 185,
+      "speaker": "Patient",
+      "start_sec": 180,
+      "text": "إي، بالرغم أنا الولد الوحيد عندو بعد أربع بنات. الصغيرة فيهم أكبر منّي بخمس سنين."
+    },
+    {
+      "end_sec": 193,
+      "speaker": "Slimen",
+      "start_sec": 185,
+      "text": "هكا هو، عايش وسط خواتك البنات، وتحب القعدات متاع أمك وصحباتها، ك العشويّات وكذا، هاه؟"
+    },
+    {
+      "end_sec": 199,
+      "speaker": "Patient",
+      "start_sec": 193,
+      "text": "C'est vrai، أنا أمّا كانت تلبسني حوايج خواتي البنات، وكانت تمكيجلي وتقربطلي شعري."
+    },
+    {
+      "end_sec": 199,
+      "speaker": "Slimen",
+      "start_sec": 198,
+      "text": "Oui."
+    },
+    {
+      "end_sec": 203,
+      "speaker": "Patient",
+      "start_sec": 199,
+      "text": "تي أنا حمّام النسا قعدت نمشيلو حتى وصل عمري عشر سنين."
+    },
+    {
+      "end_sec": 211,
+      "speaker": "Slimen",
+      "start_sec": 203,
+      "text": "إي هكا هو عاد، من كثر ما شفت النسا وخلطتهم، كيف اللي خرجوا من خشمك هكايا."
+    },
+    {
+      "end_sec": 216,
+      "speaker": "Patient",
+      "start_sec": 211,
+      "text": "ما نحكيلكش! أما شتحبني نعمل؟ وأمّي طلعتلي بطلعة..."
+    },
+    {
+      "end_sec": 217,
+      "speaker": "Slimen",
+      "start_sec": 216,
+      "text": "شنيا؟"
+    },
+    {
+      "end_sec": 218,
+      "speaker": "Patient",
+      "start_sec": 217,
+      "text": "تخطبلي!"
+    },
+    {
+      "end_sec": 220,
+      "speaker": "Slimen",
+      "start_sec": 218,
+      "text": "تخطبلك؟! شتخطبلك؟"
+    },
+    {
+      "end_sec": 226,
+      "speaker": "Patient",
+      "start_sec": 220,
+      "text": "شتحبها تخطبلي؟ معزة؟ Bien sûr طفلة! وطاحت تتقدّملي فيهم الكل كي البطاطا، دارت على صحبات خواتي البنات الكل،"
+    },
+    {
+      "end_sec": 232,
+      "speaker": "Patient",
+      "start_sec": 226,
+      "text": "وبنات الحومة والأقارب والأحباب، أما أنا impossible! أيست وبعد بعثتني ليك إنت docteur."
+    },
+    {
+      "end_sec": 236,
+      "speaker": "Slimen",
+      "start_sec": 232,
+      "text": "عجب! ومن جملة البنات هذوما الكل، ما حلات في عينك حتى وحدة؟"
+    },
+    {
+      "end_sec": 240,
+      "speaker": "Patient",
+      "start_sec": 236,
+      "text": "شوف يا وخيي، شتحبني نقولك..."
+    },
+    {
+      "end_sec": 243,
+      "speaker": "Slimen",
+      "start_sec": 240,
+      "text": "اه اسمع اسمع من فضلك عيّشك، ما تناديليش أوخيي، je préfère تناديلي docteur."
+    },
+    {
+      "end_sec": 249,
+      "speaker": "Patient",
+      "start_sec": 243,
+      "text": "أوه سامحني، يا docteur يا وخيي! ياخي إنت مش قاعد تشوف في بنات تو كيفاش ولاو؟"
+    },
+    {
+      "end_sec": 253,
+      "speaker": "Slimen",
+      "start_sec": 249,
+      "text": "شبيهم بنات تو؟ شبيهم؟ بالعكس! ماشيين ويزيانوا!"
+    },
+    {
+      "end_sec": 256,
+      "speaker": "Patient",
+      "start_sec": 253,
+      "text": "مش كان البنات، حتى نحنا الرجال قاعدين نمشيو ونزيانوا!"
+    },
+    {
+      "end_sec": 258,
+      "speaker": "Slimen",
+      "start_sec": 256,
+      "text": "Ça c'est vrai."
+    },
+    {
+      "end_sec": 267,
+      "speaker": "Patient",
+      "start_sec": 258,
+      "text": "مش هذي المشكلة docteur. أنا نحكي ع الريشة ع الـ finesse. Voilà docteur، sincèrement، أنا مشكلتي عندي الريشة."
+    },
+    {
+      "end_sec": 274,
+      "speaker": "Slimen",
+      "start_sec": 267,
+      "text": "الساعة البنات يحبوا الراجل كي يبدا classe... كي تساعدهم، قول يحبوا الراجل كي عندو classe E، compresseur!"
+    },
+    {
+      "end_sec": 283,
+      "speaker": "Patient",
+      "start_sec": 274,
+      "text": "يعطيك الصحة! هذي جبت فيها! أنا المرأة اللي نحب ناخذها docteur، لازمها تكون مزيانة برشا، ومثقفة برشا، ولاهية بروحها برشا، وتحب الدنيا..."
+    },
+    {
+      "end_sec": 294,
+      "speaker": "Slimen",
+      "start_sec": 283,
+      "text": "فهمت، فهمت، فهمت، فهمت، d'accord d'accord. شو، نعتبروا الـ séance هذيا prise de contact، وإن شاء الله الـ séance الجاية نحاولوا نحصروا le profil متاع فتاة أحلامك، d'accord؟"
+    },
+    {
+      "end_sec": 300,
+      "speaker": "Patient",
+      "start_sec": 294,
+      "text": "صحيح، docteur؟ ما تصورش قداش ارتحت كي حكيت معاك docteur! تعرف، الناس اللي كيفك إنتي ما عادش منهم برشا."
+    },
+    {
+      "end_sec": 303,
+      "speaker": "Slimen",
+      "start_sec": 300,
+      "text": "باهي، d'accord، merci. آيا تفضل."
+    },
+    {
+      "end_sec": 305,
+      "speaker": "Patient",
+      "start_sec": 303,
+      "text": "وقتاش نتقابلوا docteur؟"
+    },
+    {
+      "end_sec": 307,
+      "speaker": "Slimen",
+      "start_sec": 305,
+      "text": "شو مع الـ secrétaire."
+    },
+    {
+      "end_sec": 308,
+      "speaker": "Patient",
+      "start_sec": 307,
+      "text": "هذيكا؟"
+    },
+    {
+      "end_sec": 309,
+      "speaker": "Slimen",
+      "start_sec": 308,
+      "text": "إي إي."
+    },
+    {
+      "end_sec": 310,
+      "speaker": "Patient",
+      "start_sec": 309,
+      "text": "Merci."
+    },
+    {
+      "end_sec": 321,
+      "speaker": "Slimen",
+      "start_sec": 310,
+      "text": "اسمع إنت، غدويكة تاخو نفس الجريدة اللي عاملة فيها نسيبتك الـ publicité، وتثبّت مازال اسمي موجود وإلا لا!"
+    },
+    {
+      "end_sec": 322,
+      "speaker": "Sboui",
+      "start_sec": 321,
+      "text": "حاضر سيدي خويا."
+    },
+    {
+      "end_sec": 327,
+      "speaker": "Slimen",
+      "start_sec": 322,
+      "text": "ولا اسمع اسمع، مش لازم تشريها، ع المصروف الزايد! ثبّت قبل اسمي موجود وإلا لا."
+    },
+    {
+      "end_sec": 331,
+      "speaker": "Sboui",
+      "start_sec": 327,
+      "text": "وإذا ما لقيتش اسمك سيدي خويا، ش نعمل بيها الجريدة؟"
+    },
+    {
+      "end_sec": 332,
+      "speaker": "Slimen",
+      "start_sec": 331,
+      "text": "نفّخها واشرب ماها!"
+    },
+    {
+      "end_sec": 334,
+      "speaker": "Patient",
+      "start_sec": 332,
+      "text": "آيا، à très bientôt docteur."
+    },
+    {
+      "end_sec": 336,
+      "speaker": "Slimen",
+      "start_sec": 334,
+      "text": "في الأمان، في الأمان سيدي إن شاء الله."
+    },
+    {
+      "end_sec": 337,
+      "speaker": "Patient",
+      "start_sec": 336,
+      "text": "عيّشك merci."
+    },
+    {
+      "end_sec": 338,
+      "speaker": "Slimen",
+      "start_sec": 337,
+      "text": "بالسلامة."
+    },
+    {
+      "end_sec": 341,
+      "speaker": "Slimen",
+      "start_sec": 338,
+      "text": "قولي دلندة، ش مازال عندي rendez-vousـات؟"
+    },
+    {
+      "end_sec": 343,
+      "speaker": "Dalenda",
+      "start_sec": 341,
+      "text": "لا تو كاهو docteur."
+    },
+    {
+      "end_sec": 344,
+      "speaker": "Slimen",
+      "start_sec": 343,
+      "text": "Très très bien."
+    },
+    {
+      "end_sec": 346,
+      "speaker": "Dalenda",
+      "start_sec": 344,
+      "text": "أما العشية عندك خمسة مرضى."
+    },
+    {
+      "end_sec": 349,
+      "speaker": "Slimen",
+      "start_sec": 346,
+      "text": "ها؟ إيه؟ كسّب؟ خمسة مرضى ضربة وحدة؟"
+    },
+    {
+      "end_sec": 352,
+      "speaker": "Dalenda",
+      "start_sec": 349,
+      "text": "وغدوة زادة complet، وبعد غدوة قريب يتعبّى."
+    },
+    {
+      "end_sec": 356,
+      "speaker": "Slimen",
+      "start_sec": 352,
+      "text": "C'est bien، c'est bien! تو فاقوا اللي الـ professeur سليمان الأبيض ماهوش تشيشة ولا طريّف في الـ psychothérapie!"
+    },
+    {
+      "end_sec": 360,
+      "speaker": "Dalenda",
+      "start_sec": 356,
+      "text": "Docteur، اللي خذاو les rendez-vous الكل، قالولي طاحوا عليك في إشهار متاع وحدة عرّافة."
+    }
+  ],
+  "scenes": [
+    {
+      "characters": [
+        "Slimen",
+        "Janet",
+        "Dalenda"
+      ],
+      "end_sec": 46,
+      "location": "Slimen's Clinic",
+      "start_sec": 0,
+      "summary_en": "Slimen angrily confronts his aunt Janet about the newspaper advertisement she published using his name for her fortune-telling business, demanding she remove his name immediately if she runs it again. Janet argues the ad brings clients into the waiting room, while Slimen mocks the lack of clients and panics that his university students have read the ad, brushing off Dalenda's attempt to calm him down.",
+      "summary_fr": "Slimen s'emporte contre sa tante Janet au sujet de la publicité dans le journal qu'elle a publiée en utilisant son nom pour son activité de voyance, exigeant qu'elle retire son nom. Janet soutient que l'annonce attire les clients dans la salle d'attente, tandis que Slimen se moque de l'absence de clientèle et craint que ses étudiants aient lu l'annonce, malgré les tentatives de Dalenda pour le calmer.",
+      "tags": [
+        "Slimen",
+        "Janet",
+        "Dalenda",
+        "newspaper ad",
+        "fortune teller",
+        "publicité",
+        "cabinet",
+        "إشهار",
+        "سليمان",
+        "جنات",
+        "عرافة",
+        "كليونات",
+        "ichhar",
+        "3arrafa"
+      ],
+      "title_en": "Slimen Confronts Janet Over the Newspaper Ad",
+      "title_fr": "Slimen reproche à Janet sa publicité dans le journal"
+    },
+    {
+      "characters": [
+        "Dalenda",
+        "Sboui",
+        "Patient"
+      ],
+      "end_sec": 118,
+      "location": "Slimen's Clinic Waiting Room",
+      "start_sec": 46,
+      "summary_en": "Dalenda goes to make coffee and asks a refined, effeminate male patient waiting in the lobby if he wants a cup, to which he politely replies that he only drinks strawberry juice (jus de fraise). The patient then asks Sboui if he works there, triggering Sboui's uncontrollable giggling and sarcastic banter until Sboui accidentally slips and calls him 'mademoiselle' before apologizing profusely and ushering him into Slimen's office.",
+      "summary_fr": "Dalenda part faire du café et propose une tasse à un patient maniéré qui patiente dans la salle d'attente, lequel répond poliment ne boire que du jus de fraise. Le patient demande ensuite à Sboui s'il travaille ici, provoquant chez Sboui un fou rire et des remarques ironiques jusqu'à ce qu'il l'appelle accidentellement « mademoiselle » avant de s'excuser et de l'inviter à entrer dans le bureau de Slimen.",
+      "tags": [
+        "Dalenda",
+        "Sboui",
+        "Patient",
+        "waiting room",
+        "jus de fraise",
+        "mademoiselle",
+        "coffee",
+        "salle d'attente",
+        "السبوعي",
+        "دلندة",
+        "قهوة",
+        "بيرو",
+        "sboui",
+        "dahk"
+      ],
+      "title_en": "Sboui's Awkward Banter With the New Patient",
+      "title_fr": "Taquineries et gaffe de Sboui avec le nouveau patient"
+    },
+    {
+      "characters": [
+        "Dalenda",
+        "Zina",
+        "Fadhila"
+      ],
+      "end_sec": 170,
+      "location": "Slimen's Clinic / Slimen's House",
+      "start_sec": 123,
+      "summary_en": "Zina calls Slimen's clinic and speaks with Dalenda to ask if Slimen is free, deciding not to wait and hanging up. At home, Zina calls for Fadhila—who complains about being stuck in the kitchen all day—tells her she is heading out, and leaves a sealed note for Slimen while refusing to tell Fadhila where she is going.",
+      "summary_fr": "Zina appelle le cabinet de Slimen et demande à Dalenda s'il est disponible, puis décide de ne pas attendre et raccroche. À la maison, Zina appelle Fadhila, qui se plaint d'être coincée dans la cuisine, la prévient qu'elle sort et lui confie un mot pour Slimen tout en refusant de lui dire où elle va.",
+      "tags": [
+        "Zina",
+        "Fadhila",
+        "Dalenda",
+        "phone call",
+        "kitchen",
+        "secret note",
+        "maison",
+        "téléphone",
+        "زينة",
+        "فضيلة",
+        "الكوجينة",
+        "الورقة",
+        "zina",
+        "fadhila"
+      ],
+      "title_en": "Zina Calls the Clinic and Leaves a Note With Fadhila",
+      "title_fr": "Zina appelle le cabinet et laisse un mot à Fadhila"
+    },
+    {
+      "characters": [
+        "Slimen",
+        "Patient"
+      ],
+      "end_sec": 310,
+      "location": "Slimen's Clinic Office",
+      "start_sec": 174,
+      "summary_en": "In his therapy office, Slimen listens as the effeminate male patient explains he grew up as the only boy after four sisters, dressed in girls' clothes and taken to the women's hammam by his mother until age ten, and now refuses all the brides his mother proposes. When the patient complains about lacking 'finesse' and calls Slimen 'brother' (وخيي), Slimen insists on being called 'docteur', jokes about women wanting a 'Classe E Kompressor', and concludes the intake session (prise de contact) by sending him to the secretary to schedule a follow-up.",
+      "summary_fr": "Dans son bureau, Slimen écoute le patient efféminé raconter qu'il a grandi comme unique garçon après quatre sœurs, habillé en fille et emmené au hammam des femmes par sa mère jusqu'à dix ans, et qu'il rejette toutes les prétendantes proposées par sa mère. Se plaignant d'avoir trop de « finesse », le patient appelle Slimen « mon frère » avant de se faire reprendre, tandis que Slimen plaisante sur la « Classe E Kompressor » et clôt cette prise de contact en l'orientant vers la secrétaire.",
+      "tags": [
+        "Slimen",
+        "Patient",
+        "psychotherapy",
+        "hammam",
+        "finesse",
+        "Classe E Kompressor",
+        "marriage proposal",
+        "prise de contact",
+        "ثرابي",
+        "حمام النسا",
+        "تخطبلي",
+        "سليمان",
+        "docteur",
+        "khotba"
+      ],
+      "title_en": "Therapy Session With the Refined Male Patient",
+      "title_fr": "Séance de thérapie avec le patient maniéré"
+    },
+    {
+      "characters": [
+        "Slimen",
+        "Sboui",
+        "Dalenda",
+        "Patient"
+      ],
+      "end_sec": 360,
+      "location": "Slimen's Clinic",
+      "start_sec": 310,
+      "summary_en": "Slimen orders Sboui to check the next day's newspaper—without spending money to buy it—to see if his name is still in Janet's ad, telling Sboui to soak the paper and drink its water if his name isn't there. After the patient bids farewell, Dalenda surprises Slimen by reporting five afternoon patients and a nearly full schedule for the next two days; Slimen boasts about his psychotherapy fame until Dalenda reveals every caller found him through a fortune teller's advertisement.",
+      "summary_fr": "Slimen ordonne à Sboui de vérifier le journal du lendemain sans l'acheter pour voir si son nom figure encore dans l'annonce de Janet, lui lançant de le faire tremper et d'en boire l'eau si son nom n'y est plus. Après le départ du patient, Dalenda annonce à Slimen cinq rendez-vous pour l'après-midi et un agenda presque complet pour les deux jours suivants ; Slimen se vante de sa renommée jusqu'à ce que Dalenda révèle que tous les appelants l'ont trouvé via la publicité d'une voyante.",
+      "tags": [
+        "Slimen",
+        "Sboui",
+        "Dalenda",
+        "newspaper",
+        "appointments",
+        "rendez-vous",
+        "psychothérapie",
+        "publicité",
+        "جريدة",
+        "مواعيد",
+        "عرّافة",
+        "مرضى",
+        "jarida",
+        "rdv"
+      ],
+      "title_en": "Newspaper Check and Sudden Surge in Bookings",
+      "title_fr": "Vérification du journal et afflux soudain de rendez-vous"
+    }
+  ]
+}

@@ -1,0 +1,445 @@
+# S2007E11 — مسلسل شوفلي حل - الموسم 2007 - الحلقة الحادية عشر
+
+- **YouTube**: https://www.youtube.com/watch?v=PkPITx3t-0Y
+- **Season**: 2007 | **Episode**: 11 | **Duration**: 38:16
+- **Transcript Source**: `audio_transcribed`
+- **Characters**: Sboui, Azza, Fouchika, Guest, Beji, Slimen, Janet, Zina, Fadhila, Dalenda, Amani, Fatma
+
+**Summary (EN)**: Choufli Hal Opening Credits and Theme Song Sboui and Azza Taking Out the Trash at Night Sboui Startled by a Cat and Meeting Fouchika Sboui Sneaking Back Home and Noisily Brushing His Teeth Quiet Whispering Before the Café Opens Fouchika Wants Spicy Hargma for Breakfast at Jaghali's Café Sboui Sleep-Talks About Treasure and a 4x4 Beji Matrix Reunites with Jaghali and Promises to Fix Slimen's Fax
+
+**Résumé (FR)**: Générique d'ouverture de Choufli Hal Sboui et Azza sortent les poubelles la nuit Sboui effrayé par un chat et rencontre avec Fouchika Sboui rentre tard et se brosse bruyamment les dents Chuchotement suspect avant l'ouverture du café Fouchika veut de la hargma pour le petit-déjeuner au café de Jaghali Sboui rêve tout haut de trésor et de 4x4 Beji Matrix retrouve Jaghali et promet de réparer le fax de Slimen
+
+## Scenes Index
+
+- **[00:00–01:18](https://youtu.be/PkPITx3t-0Y?t=0)** — **Choufli Hal Opening Credits and Theme Song** (Title Sequence; )
+  - The opening credits and iconic theme song of the Tunisian sitcom Choufli Hal play at the start of Season 2007 Episode 11. No spoken dialogue occurs during the musical intro sequence.
+- **[01:18–01:57](https://youtu.be/PkPITx3t-0Y?t=78)** — **Sboui and Azza Taking Out the Trash at Night** (Outside Sboui and Azza's House (Night); Sboui, Azza)
+  - Sboui groans and struggles while carrying an old piece of junk or bag ('ganarou') with the trash outside at night under Azza's supervision. He begs to leave it until morning since he wants to sleep, but Azza sarcastically refuses to sleep next to smelly garbage and mocks him with 'Palace of Wonder' when he asks her to stop calling it 'ganarou'.
+- **[01:57–03:55](https://youtu.be/PkPITx3t-0Y?t=117)** — **Sboui Startled by a Cat and Meeting Fouchika** (Dark Street / Alleyway (Night); Sboui, Fouchika)
+  - While walking in the dark street with the trash, Sboui is terrified by a screeching stray cat and screams in fright before bumping into Fouchika, Beji Matrix's apprentice. Fouchika inspects the discarded bag or old item, decides to give it to his boss Beji to store repair tools ('dépannage') or play chkobba on, and teases Sboui for being afraid of his wife when Sboui rushes home.
+- **[03:55–06:00](https://youtu.be/PkPITx3t-0Y?t=235)** — **Sboui Sneaking Back Home and Noisily Brushing His Teeth** (Sboui and Azza's Bedroom and Bathroom (Night); Sboui, Azza)
+  - Sboui sneaks back into the bedroom late at night, waking Azza, and excuses himself by saying he bumped into Fouchika and stopped to chat. Moments later, loud scrubbing sounds echo from the bathroom; when Azza asks what he is doing, a breathless Sboui claims he was brushing his teeth, leading Azza to tease that he needs to see a dentist in the morning.
+- **[06:00–06:30](https://youtu.be/PkPITx3t-0Y?t=360)** — **Quiet Whispering Before the Café Opens** (Dark interior / Jaghali's Café before opening; Unknown)
+  - Suspenseful sneaking music plays as someone moves quietly in the dark early morning before the café opens. An unidentified person whispers cautiously, saying "no, not now" ("لا لا... مش توا"), right before footsteps approach and the door opens.
+- **[06:30–07:17](https://youtu.be/PkPITx3t-0Y?t=390)** — **Fouchika Wants Spicy Hargma for Breakfast at Jaghali's Café** (Jaghali's Café; Guest)
+  - Café owner Jaghali arrives in the morning and is surprised to find his worker Fouchika already there early. Fouchika jokes that he has never been even five minutes late ("درج retard") and asks for money to go to Ammek Lazher to buy spicy hargma (cow trotter stew) with capers, olive oil, and two eggs for breakfast, begging Jaghali for a tasting spoonful ("مغرفة ذواقة") before hurrying out.
+- **[07:17–07:40](https://youtu.be/PkPITx3t-0Y?t=437)** — **Sboui Sleep-Talks About Treasure and a 4x4** (Sboui and Azza's Bedroom; Sboui, Azza)
+  - An alarm clock rings in the bedroom, and Sboui talks in his sleep about owning a treasure ("الكنز متاعي") and getting his 4x4 SUV. Azza listens in disbelief and sighs about the eccentric husband she married, wondering who on earth dreams about a 4x4 coming to them.
+- **[07:40–09:52](https://youtu.be/PkPITx3t-0Y?t=460)** — **Beji Matrix Reunites with Jaghali and Promises to Fix Slimen's Fax** (Jaghali's Café; Beji, Guest, Slimen)
+  - Handyman Beji Matrix reunites with his old friend Jaghali, bragging that he moved on from fixing bicycles in El Tranja ("Beji Cycliste") to modern technology ("Beji Matrix"). Jaghali spots a nice bag ("صاك") possibly belonging to Fouchika, and Slimen stops by before teaching to ask Beji about his broken fax machine; Beji promises Slimen the fax repair will be ready by the time he returns, after amusingly introducing Jaghali with a bizarre story about tying cats up in the old neighborhood.
+- **[09:52–10:59](https://youtu.be/PkPITx3t-0Y?t=592)** — **Fouchika Brings Back Hargma and Locks the Door Against Sboui** (Jaghali's Café; Guest, Slimen)
+  - Fouchika returns to Jaghali's café carrying a bowl of "hargma toutes options" with capers, tuna, and pickled peppers (torchi), nearly bumping into Slimen on his way out. Slimen mistakes it for lablabi and jokes that anyone eating hargma for breakfast must eat a stuffed camel for lunch, while Fouchika locks the café door before setting the table so Sboui cannot barge in and finish their meal like last time.
+- **[10:59–12:00](https://youtu.be/PkPITx3t-0Y?t=659)** — **Azza Wakes Sboui and Questions His Sleep-Talking About Diamonds and Gold** (Sboui and Azza's Bedroom; Azza, Sboui)
+  - Azza wakes Sboui up and reminds him of what his brother Slimen asked him to do the night before. As Sboui groans and reluctantly gets up, Azza confronts him about talking in his sleep all night long, raving about diamonds ("diamant"), gold ("ذهب"), and a 4x4 SUV.
+- **[12:00–14:19](https://youtu.be/PkPITx3t-0Y?t=720)** — **Sboui's Morning Daydreams of Wealth and Buying the Building** (Sboui and Azza's bedroom / studio; Sboui, Azza)
+  - Sboui wakes up excitedly from a dream about walking with Azza in the El Berka gold souk to buy her jewelry, prompting Azza to tease him about robbing a jeweler. Sboui then launches into extravagant daydreams about buying the entire apartment building (the palace) from Aunt Janet, collecting monthly rent from Slimen for his clinic and apartment, taking over Slimen's garage for a brand-new BMW X5, and opening a fancy ground-floor restaurant named 'Le Café Rouge - Chez Sboui'. Azza laughs off his delusions and tells him he needs a brand-new brain instead.
+- **[14:20–15:45](https://youtu.be/PkPITx3t-0Y?t=860)** — **Janet and Neighbor Lella Saadia Argue Over Trash and a Concierge** (Building hallway / entrance; Janet, Guest)
+  - Janet greets her neighbor Lella Saadia in the hallway, who immediately complains about torn trash bags, bad smells, and flies at the building entrance, blaming Janet for refusing to hire a concierge. Janet angrily fires back that the tenants dump garbage in front of each other's doors and accuses them of letting their children tear up the trash bags, reiterating that if they want a concierge they must hire and pay for one themselves. Lella Saadia insults Janet as greedy enough to rummage through garbage and threatens to report the building to the municipality before slamming her door.
+- **[15:47–16:52](https://youtu.be/PkPITx3t-0Y?t=947)** — **Sboui Panics Over a Dripping Toilet Tank Hiding the Stolen Jewelry** (Sboui and Azza's apartment / bathroom; Azza, Sboui)
+  - As Azza prepares to visit Janet and tells Sboui to finish his coffee and head to work, she hears the toilet tank dripping and moves to shut off the water valve. Sboui panics to stop her from opening the tank where he hid the stolen jewelry, claiming a worn-out gasket needs his attention. After Azza leaves, Sboui rushes to the toilet tank and pulls out the soaking wet bag of jewelry.
+- **[16:52–17:28](https://youtu.be/PkPITx3t-0Y?t=1012)** — **Sboui's Good and Bad Conscience Argue Over the Jewelry** (Sboui and Azza's apartment; Unknown)
+  - While Sboui holds the wet stolen jewelry, two inner conscience voices argue in his head. A gentle conscience reminds him of his mother's upbringing and urges him to return the jewelry to its owners so he can live with a clear conscience through honest hard work, while a devilish voice insists he found it in the trash and should sell it to enjoy himself.
+- **[17:30–18:00](https://youtu.be/PkPITx3t-0Y?t=1050)** — **Slimen Scolds Sboui for Being Late in Pajamas** (Sboui and Azza's apartment entrance; Slimen, Sboui, Azza)
+  - Slimen bursts in and scolds Sboui for still being in his pajamas at home when he was supposed to cover for Dalenda at the clinic at 7:30 while she takes her mother to the doctor. Flustered, Sboui blames a nightmare full of devils and promises to rush straight to the office, while Slimen exchanges a brief morning greeting with Azza.
+- **[18:00–18:48](https://youtu.be/PkPITx3t-0Y?t=1080)** — **Zina Scolds Slimen Over His Pyjamas and Fights Over the Laundry** (Slimen and Zina's house; Zina, Slimen)
+  - Zina scolds Slimen for still being in his pyjamas when he should be getting dressed and heading to his clinic office. As she tries to take dirty laundry to Fadhila's house to wash, Slimen nervously insists on carrying the clothes himself, leading to a chaotic physical tug-of-war over the bundle until Zina tells him to let go.
+- **[18:49–20:17](https://youtu.be/PkPITx3t-0Y?t=1129)** — **Laundry Day Interrupted by News of a Neighborhood Jewelry Heist** (Fadhila's house / Zina's laundry area; Zina, Azza, Sboui, Fadhila)
+  - Azza visits looking for Fadhila so she can wash her clothes in the washing machine, and Zina welcomes her to use her own machine instead while Azza asks her to turn the dial for her. Sboui rushes in out of breath carrying more clothes to wash, followed by Fadhila who shares neighborhood gossip from neighbor Noura that a local jewelry shop was burglarized for gold and diamonds—prompting Sboui to panic and bolt straight to the clinic office.
+- **[20:17–22:03](https://youtu.be/PkPITx3t-0Y?t=1217)** — **Sboui Has Dalenda Appraise the Ring at Five Million** (Slimen's clinic reception; Sboui, Dalenda)
+  - Sboui paces anxiously in the clinic reception before Dalenda arrives late, complaining that the building's trash container outside was overturned with torn bags everywhere. Trying to gauge what he has on his hands, Sboui secretly asks Dalenda to appraise a ring he claims is a cheap fake gift for his fiancée Azza, and nearly faints with nervous laughter when she estimates a real one would cost at least five million dinars (millimes).
+- **[22:04–24:00](https://youtu.be/PkPITx3t-0Y?t=1324)** — **Jaghali Confronts Beji Over the Bag of Stolen Gold and Diamonds** (Outside the Palace building / neighborhood street; Beji, Guest)
+  - A shady acquaintance named Jaghali confronts Beji outside the Palace building, asking about a bag belonging to Fouchika that Beji claims was empty. Jaghali reveals that the bag actually contained stolen gold and diamonds from the jewelry shop burglary, demands a fifty-fifty split, warns Beji not to call the police, and gives him until evening to think it over—leaving Beji stunned and cursing Fouchika.
+- **[24:00–25:30](https://youtu.be/PkPITx3t-0Y?t=1440)** — **Sboui Asks Fadhila About Finding Lost Jewelry and Cash** (Slimen and Fadhila's house; Sboui, Fadhila)
+  - Sboui comes home stressed and indirectly asks his mother Fadhila what someone should do if they find a discarded wallet or bag containing cash or jewelry with no ID papers. Fadhila explains taking it to the police or, in the old days, announcing it through a town crier, and recounts how Sboui's late father once found a diamond piece and announced it at his shop—only to get his shop robbed. Sboui jokes that he would have lied and said it was at home so the shop would be spared, prompting Fadhila to tease him for being even stingier than his father.
+- **[25:30–27:08](https://youtu.be/PkPITx3t-0Y?t=1530)** — **Beji Confronts Fouchika and Sboui Over the Empty Jewelry Bag** (Beji's repair shop; Beji, Sboui, Unknown)
+  - At his repair shop, Beji furiously confronts his young apprentice Fouchika about a discarded bag Fouchika brought in for repair tools, revealing it belonged to a ruthless thief named Jaghali who claims it held stolen gold and diamonds. Sboui walks in on their shouting match and nervously confirms as a witness that the bag was completely empty when it was found outside. Beji panics because Jaghali threatened to kill him if the stolen jewelry is not returned by evening.
+- **[27:09–29:21](https://youtu.be/PkPITx3t-0Y?t=1629)** — **Beji Seeks Slimen's Help Over the Thief's Threats** (Slimen's clinic (hallway and office); Slimen, Beji, Sboui, Unknown)
+  - A terrified Beji arrives at Slimen's clinic declaring he has to flee with his family to Zanzibar, and Slimen brings him into his office while telling Fouchika to stay outside. Beji explains that a dangerous criminal accused him of stealing stolen jewelry from the discarded bag, while a panicked Sboui repeatedly tries to interrupt and begs them not to call the police. Exasperated when Slimen tries to kick Sboui out and Beji agrees with Sboui against going to the police, Slimen storms out of his own office and leaves Beji to fend for himself.
+- **[29:22–30:00](https://youtu.be/PkPITx3t-0Y?t=1762)** — **Amani and Fatma Report Police Searching the Neighborhood for a Jewelry Thief** (Slimen's clinic reception; Dalenda, Sboui, Amani, Fatma)
+  - In the clinic reception, Dalenda asks Sboui what is wrong with Beji, and Sboui claims Beji refused his help. Slimen's daughters Amani and Fatma arrive and announce that the street is swarming with police officers after a neighborhood jewelry shop was robbed the night before. When Amani and Fatma add that the police are searching every single place in the neighborhood to catch the culprit, Sboui stammers in sheer terror.
+- **[30:00–30:20](https://youtu.be/PkPITx3t-0Y?t=1800)** — **Amani and Fatma playing noisily at home** (Slimen's house / living room; Amani, Fatma, Unknown)
+  - Amani and Fatma play noisily in the house, arguing playfully over their spots until something suddenly falls or startles them and Amani asks what happened.
+- **[30:20–31:21](https://youtu.be/PkPITx3t-0Y?t=1820)** — **Slimen advises scared Beji to report to the police** (Slimen's clinic / consultation room; Slimen, Beji)
+  - Slimen advises a terrified Beji to report the stolen jewelry incident to the neighborhood police station since Beji did nothing wrong, offering to go speak on his behalf. Beji admits he fears his employee/thief might escape and come after him at his shop, so Slimen tells him to go rest in Fouchika's studio, wash his face, and think clearly while Slimen goes home for lunch.
+- **[31:21–33:58](https://youtu.be/PkPITx3t-0Y?t=1881)** — **Fadhila reveals Sboui has the stolen jewelry** (Slimen's house / living room; Fadhila, Sboui, Slimen, Amani, Fatma, Zina, Azza)
+  - Slimen arrives home for lunch to find Fadhila beating Sboui, who has been crying and confessing that the stolen jewelry is in his possession after he supposedly found it hidden in the trash. Furious, Slimen forces Sboui to hand over the sparkling ring and jewelry, which Amani and Fatma briefly admire before Zina snatches it back and Azza breaks down in tears over the humiliation. Refusing to stay for lunch, Slimen drags a protesting Sboui back downstairs because Beji and Fouchika are in danger.
+- **[33:58–34:28](https://youtu.be/PkPITx3t-0Y?t=2038)** — **Catching the thief and calling the police chief** (Outside Beji's shop / alley near clinic; Unknown, Beji, Slimen, Sboui)
+  - Outside, Beji's apprentice shouts that the thief has returned, triggering a frantic scuffle as Beji urges everyone to grab him. Sboui begs Slimen not to tell the police that the jewelry was with him, but Slimen refuses, wishing Sboui locked away for a year or two, and phones the police station chief.
+- **[34:28–35:35](https://youtu.be/PkPITx3t-0Y?t=2068)** — **A local criminal intimidates Beji in his workshop** (Beji's workshop / shop; Beji, Unknown)
+  - An intimidating neighborhood criminal confronts Beji in his workshop for letting police trouble drag him back and forth, demanding to know where Beji's apprentice is after hiding the loot. Beji stammers that he knew nothing about it and already fired the apprentice, while the man sarcastically asks who will help him carry the handle of the bag (sac) instead and warns Beji never to repeat this mistake.
+- **[35:35–36:00](https://youtu.be/PkPITx3t-0Y?t=2135)** — **Slimen reassures Beji while Beji confronts Sboui** (Beji's workshop / shop; Slimen, Beji, Sboui)
+  - Slimen arrives at Beji's workshop, startling a jumpy Beji who worries whether the police will get there in time; Slimen reassures him that the station is right at the end of the street so the suspect cannot escape. Beji then turns angrily on Sboui, demanding to know why he tried to frame him, and Sboui apologizes, claiming he never expected things to blow up on Beji.
+- **[36:00–36:51](https://youtu.be/PkPITx3t-0Y?t=2160)** — **Thief Caught with Stolen Gold and Heated Clinic Banter** (Slimen's clinic (cabinet); Dalenda, Slimen, Sboui, Beji)
+  - Dalenda rushes into Slimen's clinic announcing that the thief has been collared outside while trying to leave with the bag. Sboui laughs and cries in relief over recovering the stolen gold, while Beji thanks Slimen and tries to kiss him, prompting Slimen to push him away. Tension flares again when Beji tells Dalenda she still faces a suspension (mise à pied), Slimen defends her, and Beji threatens to kick Slimen (coup de pied) to vent his frustration.
+- **[36:51–38:16](https://youtu.be/PkPITx3t-0Y?t=2211)** — **Choufli Hal Closing Credits and Outro Theme Song** (Closing credits; Unknown)
+  - The episode concludes with the upbeat Choufli Hal closing theme song and end credits rolling after the chaotic scene at Slimen's clinic. The chorus repeatedly sings 'Choufli Hal' over brass, percussion, and string instrumentation until the audio fades out at the end of the episode.
+
+## Full Verified Transcript (Tunisian Dialect + French)
+
+- `[01:18]` **Sboui**: آآآه... أي أي أي... أوووه... أوبا... إيه...
+- `[01:24]` **Azza**: سبوعي!
+- `[01:25]` **Sboui**: Oui!
+- `[01:26]` **Azza**: شد هبطها.
+- `[01:28]` **Sboui**: أوووه عزوزتي، بربي ما تفكر هكا كان متسقية ياك وناوي عالنوم، لازم توا؟ ما تعرف علاش خليوها غدوة الصباح، أي أي!
+- `[01:35]` **Azza**: صحتك بابا! تحب تبيتنا الـ poubelle عند ريوسنا للصباح فيها الـ قنارو؟ توا ما يزيش الداء، تكمل علينا الروايح؟ أيا هبط، هاي هنا.
+- `[01:44]` **Sboui**: آه، عزوزتي، بربي ما عادش تعيطلو قنارو آه، خاطر نحس روحي نتخنق.
+- `[01:50]` **Azza**: ما لا شتحبني نعيطلو؟ قصر الدهشة؟
+- `[01:54]` **Sboui**: الله يهديك يا عزوزتي، الله يهديك.
+- `[02:36]` **Sboui**: هاا! هووب! ويي! أوووه! آه يا عزوزتي!
+- `[03:01]` **Fouchika**: سبوعي!
+- `[03:03]` **Sboui**: ها؟ فوشيكة... فوشيكة...
+- `[03:07]` **Fouchika**: شبيك تفجعت؟ أه؟ واش تعمل هوني؟
+- `[03:10]` **Sboui**: هوني؟ حتى شيء، كنت نهبط بالزبل... وأنت، وين كنت؟
+- `[03:17]` **Fouchika**: كنت نعمل في دورة في الـ avenue.
+- `[03:20]` **Fouchika**: شنوة الصاك هذا؟ واش يعمل هوني؟ زعمة نسوه ولا طيشوه؟
+- `[03:28]` **Sboui**: إيه، والله والله ما نعرف... يظهرلي لوّحوه، آه، affaire قديمة...
+- `[03:36]` **Fouchika**: إيه، تصلح! توا نعطيه لعرفي الباجي يحط فيه المعون متاع الـ dépannage. سبوعي، نجيب حذايا نلعبوا فيها طريح شكبة؟
+- `[03:42]` **Sboui**: لا لا لا، فو... فوشيكة، ما نجمش معاك، ما عاش بكري... عزوزتي تتحير... تصبح على خير!
+- `[03:49]` **Fouchika**: يا خواف من مرتك!
+- `[04:15]` **Azza**: سبوعي!
+- `[04:16]` **Sboui**: هوب... ها؟ وي؟
+- `[04:18]` **Azza**: ما تقوليش بك لتوا؟!
+- `[04:20]` **Sboui**: لا، لا... آآه... عرفت فوشيكة مروح، ياخي قعدنا نرّشوا شوية!
+- `[05:03]` **Azza**: سبوعي!
+- `[05:04]` **Sboui**: وي!
+- `[05:05]` **Azza**: ياخي شقاعد تعمل؟
+- `[05:08]` **Sboui**: ها؟ عاد هاني جيت... هاني كملت!
+- `[05:15]` **Sboui**: هاني كملت... كنت نحك في سنيّة.
+- `[05:23]` **Azza**: همم... كان سنيك يعملوا في هالحس هذا الكلو، يلزمك غدوة عالصباح تمشي للـ dentiste.
+- `[05:32]` **Sboui**: تصبح على خير، عزوزتي.
+- `[05:35]` **Azza**: تصبح على خير.
+- `[05:46]` **Azza**: ما تقوليش اش بيك البارح بايت ليلة كاملة وأنت تهتري: diamant، ذهب، 4x4!
+- `[06:12]` ... كلها؟ لا لا... مش توا.
+- `[06:30]` **Guest**: صباح الخير. / صباح الخير عرفي.
+- `[06:33]` **Guest**: شنوة؟ يا إنتي جيت بكري على العادة! / يا لا مخي! وأنا عرفي إنت تعرفني ملي شديت معاك الخدمة عمري ما جيت درج retard.
+- `[06:42]` **Guest**: ممم إيه، مدام تبوانتي وحدك باش تقيد روحك إنت موخر؟
+- `[06:47]` **Guest**: أيا عرفي خل نخطف روحي لعمك لزهر، نجيب لها وحيد هرڨمة محرحرة بالكبار والزيت زيتون. قلي، تدخلش شريك؟ خل نقول له يزيد كعيبتين عظم عرفي؟
+- `[06:57]` **Guest**: هرڨمة على الصباح؟ / تي ملا وقتاش تتاكل الهرڨمة عرفي؟ ماو في الليل عقب السهرية ولا في الصباح قبل الخدمة!
+- `[07:03]` **Guest**: زعمة؟ / شنية زعمة عرفي! أيا ما تعمليش كيما العادة هات مغرفة ذواقة حتى لتقرقش الزينة متاع الصحفة!
+- `[07:10]` **Guest**: باهي أيا برا امشي وما تبطاش أه؟ / باهي هكاك أو هاو هات! / تي برا عاد توا نعطيك من بعد! / يا خويا يا خويا!
+- `[07:21]` **Sboui**: يا خويا الكنز متاعي وأنا حر فيه! ما قلتلك زلزو زلزو إيه!
+- `[07:28]` **Sboui**: أهو كمل ساقو عاد، باش يشد الـ 4x4 متاعي، و 4x4!
+- `[07:32]` **Azza**: يا ربي سيدي، ملا راجل مبدع عرست بيه! توا ثمة واحد في الدنيا يحلم بالـ 4x4 باش يجيه؟
+- `[07:41]` **Guest**: صباح الخير خويا. / الجغالي! / الباجي!
+- `[07:45]` **Beji**: يا ودي وينك؟ وينك؟ عندي قرن ما ريتكشي!
+- `[07:48]` **Guest**: وأنت اش تعمل في هالبلايص هاذي؟ إنت موش خليتك في الطرونجة تصلح في البسكليتات؟
+- `[07:53]` **Beji**: يا حسرة! خوك الباجي توا ولا يتبع في الـ technologie! كان الباجي cycliste، توا ولا الباجي Matrix!
+- `[08:00]` **Guest**: صحة والله يا باجي! باجي وزادوه Matrix، تمشيش تخش الزادة!
+- `[08:05]` **Beji**: وأنت، ما زلت تتفتف كيف العادة؟ والله تعدي يديك في مكاتب الناس أكثر من اللي في مكاتبك أه!
+- `[08:13]` **Beji**: هوه! ما توش toucher! يقطع حملك!
+- `[08:19]` **Beji**: آ الجغالي، تعمل قهوة؟
+- `[08:22]` **Guest**: إيه نعمل، علاش لا؟
+- `[08:24]` **Guest**: باجي، تحفون برشا الصاك هذاكا.
+- `[08:27]` **Beji**: صاك؟ أما صاك؟
+- `[08:29]` **Guest**: هذاكا. يمكن متاع فوشيكة، الطفل اللي يخدم عندي.
+- `[08:34]` **Slimen**: صباح الخير. / أيا بصحتك باجي، توا نرجع نعملو capucin!
+- `[08:41]` **Beji**: يقعد! يقعد! يا أخي خل نقدمكم لبعضكم! خويا وجاري سليمان الأبيض، طبيب متاع نفس.
+- `[08:49]` **Guest**: نتشرفو.
+- `[08:51]` **Beji**: الجغالي، ولد حومة قديم، تبارك الله عليه، جن في الدولاب!
+- `[08:57]` **Guest**: يزي بلا تفدليك يا باجي!
+- `[08:59]` **Beji**: الجغالي، بربي احكيلو الفازة متاع القطاطس هذيكا احكيهالو.
+- `[09:03]` **Slimen**: أما قطاطس؟
+- `[09:05]` **Beji**: إيه احكيلو عاد! يا سيدي كان يربط القطوس من كرومتو ويرميه في البراك وين معلقة الزرابي وأوب!
+- `[09:12]` **Slimen**: أيا بصحتك يا باجي، توا نرجعلك.
+- `[09:17]` **Guest**: أنست بمعارفك سي الباجي! هاوكا ما تنساش المرة الجاية باش تقدملي السفاح متاع حومتك القديمة!
+- `[09:24]` **Beji**: ربي يتوب عليه!
+- `[09:27]` **Beji**: وأنت، قلي، موش عوايدك تخرج في الوقيت هذا؟
+- `[09:31]` **Slimen**: ماو نقري اليوم، قلت نقعد شوية في الـ bureau ونحضر الدرس متاعي.
+- `[09:37]` **Slimen**: وأنت، شعملت في الـ fax متاعي؟ شنوة؟ ما تقوليش رميتو مع السي العزيزي!
+- `[09:46]` **Beji**: سامحني يا خويا سليمان، نكمل نصلح اللي في يدي وبقدرة ربي كي ترجع تلقاه حاضر!
+- `[09:50]` **Slimen**: Très bien.
+- `[09:52]` **Guest**: رد بالك، حوايجك! صباح الخير خويا سليمان! / صباح الخير!
+- `[09:57]` **Guest**: آيا عرفي شنوة رايك؟ / يعطيك الصحة يا فوشيكة!
+- `[10:02]` **Slimen**: شنوة هذا؟ لبلابي؟
+- `[10:04]` **Guest**: لا خويا سليمان، هذيكا هرڨمة toutes options، كبار وطن وترشي!
+- `[10:10]` **Slimen**: هرڨمة؟ بجه ربي قولولي كي تاكلو هرڨمة الصباح، الأول اش تفطرو؟ جمل محشي؟
+- `[10:20]` **Guest**: أيا بسم الله خويا سليمان أيا أيا! / لا لا لا بارك الله فيك!
+- `[10:28]` **Guest**: وأنت، بره جيب هك الطاولة بره!
+- `[10:31]` **Guest**: أما طاولة عرفي؟ ذي تطلع بالألفين بايتك عاد!
+- `[10:34]` **Guest**: ما عنديش صرف توا عاد، بره جيب الطاولة بره!
+- `[10:37]` **Guest**: قبل الطاولة عرفي، يلزمني نعمل حاجة.
+- `[10:41]` **Guest**: اش تعمل يا فوشيكة؟ وعلاش تسكر في الباب؟
+- `[10:46]` **Guest**: أما خير يا عرفي، ولا يهد علينا السبوعي كيما المرة الأخرى، يدخل للذواقة يتنفس في قاع الصحفة! / عندك الحق أخويا!
+- `[11:01]` **Azza**: سبوعي! يا سبوعي، فيق عاد!
+- `[11:10]` **Sboui**: خليني عيش أختي نزيد نرقد!
+- `[11:14]` **Azza**: تزيد ترقد؟ يا أخي نسيت خوك شو وصاك البارح اه؟
+- `[11:19]` **Sboui**: أوه يا ربي أوه... أي ياي ياي ياي...
+- `[11:42]` **Azza**: حقا! قلي سي الشباب!
+- `[12:00]` **Sboui**: شنوة؟ مالا تلمّو... لا بونة... آه! تفكرت عزوزتي!
+- `[12:07]` **Sboui**: راني حلمت بروحي البارح نحوس في البركة أنا وياك، وقاعدين ندوروا وأنا نلوج باش نهديلك صياغة.
+- `[12:16]` **Azza**: ممم! وباش باش تهديهملي هالصياغات الكل؟ باش تخلع صايغي؟
+- `[12:23]` **Sboui**: فاش قال نخلع صايغي؟ ربي ينوّب عزوزتي!
+- `[12:29]` **Azza**: آمين!
+- `[12:31]` **Sboui**: عزوزتي عزوزتي، إيجا بحذايا شوية إيجا!
+- `[12:36]` **Azza**: يا ولدي قوم معاش بكري، موش وقت قعاد توة!
+- `[12:41]` **Sboui**: آما عشيري شوية بركة!
+- `[12:44]` **Azza**: يا ربي يا ربي! هاني قعدت، شبيك؟
+- `[12:48]` **Sboui**: عزوزتي، شقولك لكان نعملوا دويرة وحدنا؟
+- `[12:55]` **Azza**: دويرة؟
+- `[12:57]` **Sboui**: لا لا، دار دار! ولا شقولك عزوزتي لكان نشريوا البلاص من عند خالتي جنات، وهي نكتبولها برطمان باسمها.
+- `[13:08]` **Sboui**: أما سيدي خويا لا، يقعد كاري عندي ياخي، باش كل راس شهر نصبّحلو في دارو هكا وبتشوفيخ، نقبض الكرايات، متاع الـ bureau ومتاع دارو، وحتى متاع الـ studio!
+- `[13:18]` **Azza**: يا تبارك الله يا تبارك الله! معناها تحلم باش تشري البلاص، وباقي بتسكّنا في studio؟
+- `[13:27]` **Sboui**: شكون؟ أنا؟ لااا! إحنا باش ناخذوا طاق كامل ونحلوه على بعضو عزوزتي ونتوسعوا، ونفكّوا الـ garage لسيدي خويا، مالا نحطوا فيه كرهبتنا!
+- `[13:38]` **Sboui**: شقولك عزوزتي ناخذوا BM X5 من الباكو؟
+- `[13:44]` **Azza**: إنتي يظهرلي يلزمك مخ من الباكو! على خاطر الزّيق والزرزيق بداو ياثرولك في مخك، أيا قوم افطر معاش بكري!
+- `[13:54]` **Sboui**: وعلاش عزوزتي؟ ربي ينوّب راو!
+- `[13:58]` **Sboui**: شقولك عزوزتي زادة ناخذوا الـ rez-de-chaussée متاع البلاص، ونعمل فيه restaurant مفخّم، ونحط فوشيكة كوجيني، ونسميه Le Café Rouge!
+- `[14:06]` **Sboui**: ونكتب عليه هكا بالكبير: Chez Sboui!
+- `[14:20]` **Janet**: صباح الخير للا سعدية، مو لاباس؟
+- `[14:24]` **Guest**: منين لاباس يلا؟ أهبط شوف مدخل البلاص، وساشيات الـ poubelle مفرّتين حاشا من يسمع، ولا هاك الروايح وهك الذبان حاشا من يسمع! لوكان جيت عاملة concierge راو هذا الكل ما يصيرش!
+- `[14:36]` **Janet**: شتحبني نعملكم يلا؟ كي نتوما تلوّحوا في الزبل حاشا من يسمع في القاعة قدام ديار بعضكم! ها؟ مسؤولة عليكم أنا ولا على خشاشنكم اللي يفرّتوا في الـ poubelles؟ شتحبوا يعمل الـ concierge لـلّا؟
+- `[14:48]` **Guest**: إحنا خشاشنّا تفرّت في الـ poubelles؟
+- `[14:51]` **Janet**: إييي!
+- `[14:52]` **Guest**: تي بالكشي إنتي اللي تبّت تفرّت، فمّاشي ما تلقى حوايجة تزيدها على حالك! كان تلقى تاكل الدنيا وتتسحر بالآخرة!
+- `[15:01]` **Janet**: اسمع نقلك! كانك عالدنيا مازلت ما كليتهاش، وكانك عالآخرة خليتهالكم! برا عايش أختي برا، برا شوف شورك، تي برا وهي ملهية هكا بالزبل حاشا من يسمع!
+- `[15:16]` **Guest**: معناتها باقي موش ناوية تعمل concierge؟
+- `[15:19]` **Janet**: إييي! ماني قلتلكم من هاك العام: كي تحبوا تجيبوا concierge جيبوه نتوما وخلصوه نتوما!
+- `[15:28]` **Guest**: باهي، الحكاية هاذي ما تفضها كان البلدية! ماني نعرفكم، ما زعام كان في التصحيح والشكايات، وفي اللخر ما تنالوا حتى شي! برا عايش أختي برا، وكان تربّيو ولادكم أحسن!
+- `[15:42]` **Janet**: تي هه!
+- `[15:47]` **Azza**: فيسع كمّل قهوتك، وبرا شد خدمتك! هاني ماشية لنانا أه.
+- `[15:52]` **Azza**: قلي بربي، ماكش تسمع في حس الشاسة؟ ما نعرفش شبيها صبحت تقطّر!
+- `[16:01]` **Sboui**: بو بو وي ماشي! أه أه...
+- `[16:04]` **Azza**: شبيك تفجعت؟
+- `[16:06]` **Azza**: ماشية نشوف السبّالة باش نسكرها حتى لين نشوفها شبيها.
+- `[16:11]` **Sboui**: لا لا، اقعد عزوزتي علاش تقلق في روحك؟ هاني أنا هوني! نطل بيها أنا، هذاكا لازم joint تهلك كي نطل عليه!
+- `[16:22]` **Azza**: باهي ما تنساش أه!
+- `[16:24]` **Sboui**: حقاً...
+- `[16:27]` **Azza**: تحب نجبدلها لنانا من توة على شريان البلاص، ولا خلي تزيد شوية؟
+- `[16:33]` **Sboui**: خلي تزيد شوية هي... هي هي!
+- `[16:40]` **Sboui**: أوووه... ويي، تبلّت... أوووه...
+- `[16:52]` سبوعي! هكا يا سبوعي؟ هذا اللي رباتك عليه أمك؟ تخبّي عندك صياغة الناس؟ ياخي ترجعها لماليها ياخي!
+- `[17:04]` لا لا ما تسمعش كلامها! الصياغة راك لقيتها ملوّحة في الزبل! معناتها ولّت متاعك! بيعها بيعها يا سبوعي وتمتّع!
+- `[17:16]` يزّي يا سبوعي! تعيش بالضيق وضميرك مرتاح خير، والباقي يجي بطبيعتو بعرق جبينك يا سبوعي!
+- `[17:30]` **Slimen**: شنوة شنوة؟ بالله بالله! هكا سي سبوعي، لتوة كارك؟ موش وصيتك البارح قتلك دلندة باش تهز أمها للطبيب يلزمك تعوّضها حتى تجي، للسبعة ونص؟
+- `[17:41]` **Sboui**: توة توة جيت خارج أنا!
+- `[17:43]` **Slimen**: شنوة؟ توة جيت خارج بـ pyjama؟
+- `[17:46]` **Sboui**: عصّب عليّ زيد خويا موش منّي، هاك الشيطان لكحل...
+- `[17:50]` **Slimen**: شنوة؟ شيطان لكحل؟
+- `[17:51]` **Sboui**: آه، تيري... لا لا لا سيدي خويا، حلمت حلمة خايبة قال إيه كلها شواطن! ياخي قمت نقزت، آه، درّج سيدي خويا، درّج ونشد الحانوت... الـ bureau!
+- `[17:57]` **Slimen**: يا ربي العمل عليك!
+- `[17:58]` **Azza**: أهلين خويا سليمان!
+- `[17:59]` **Slimen**: صباح الخير!
+- `[18:00]` **Zina**: يا! شنوة؟ إش جرى زادة؟
+- `[18:03]` **Zina**: لتوا مازلت بالـ pyjama متاعك؟ يا راجل راك بش تهبلني، راك بش تخرجني من عقلي! فيسع البس حوايجك وبرا شد bureau-ك!
+- `[18:11]` **Slimen**: باهي، باهي... أه؟
+- `[18:15]` **Zina**: يا! هاتي! إش بيك؟ إش بيك؟ بجاه ربي فهمني إش بيك؟ شنوة اللي صابك اليوم؟
+- `[18:22]` **Zina**: خليه غادي! بش نهز الحوايج نغسلهم عند أمي فضيلة.
+- `[18:27]` **Slimen**: إيه، عليك أنت عزيزتي بش ما تتعبش، هاني تو نوصلهم لك أنا للدار سيدي خويا!
+- `[18:36]` **Zina**: بجاه ربي سيب! ما بقيت تعاونني كان في هزان السوالح!
+- `[18:41]` **Slimen**: أوه... سيب... يا زينة سيب!
+- `[18:49]` **Zina**: آه، عزة!
+- `[18:53]` **Azza**: صباح الخير أختي زينب.
+- `[18:56]` **Zina**: صباح الخير. أمي فضيلة مشات تشري في خيط لماكينة الخياطة، حاجتك بيها؟
+- `[19:01]` **Azza**: حبيت نغسل هاذم في ماكينة الحوايج متاعها.
+- `[19:05]` **Zina**: أوه! ياخي إلا ما تشاور؟ بنت الدار راك! هايكة ماكينة الحوايج متاعي على ذمتك.
+- `[19:12]` **Azza**: يعيشك أختي زينب، أما ماني ما نعرفش نخدم الماكينة! الله غالب، كان تعمل علي مزية تدور لي أنت الفلسة وهي وحدها تاقف.
+- `[19:22]` **Zina**: يا ولدي إش بيك؟ إش صار؟ علاه خالط عليا لهوني؟
+- `[19:27]` **Sboui**: خلطت لك هذوما بش تغسلهم!
+- `[19:31]` **Zina**: شو، كان تحبو تكملو العشية الملاحف والـ rideaux تغسلوهم، ما يسالش راهو.
+- `[19:37]` **Sboui**: سلم... حبيت نقول لك خلى عليك، تو نحطهم لك أنا في الماكينة.
+- `[19:43]` **Sboui**: تعرف تخدمها؟ إيه، لا لا، أمي ورتني كيفاش.
+- `[19:50]` **Fadhila**: على السلامة عزة. جبت حوايجك؟
+- `[19:55]` **Azza**: جبتهم إيه، هاو كا السبوعي لاهي بيهم.
+- `[19:58]` **Fadhila**: ما سمعتوش بالسرقة اللي صارت في حومتنا؟ وه؟ فما سرقة زادة؟
+- `[20:04]` **Fadhila**: إيه، سمعت من عند نورة جارتنا اللي تسكن اللوطة. قالك خلعو حانوت صايغي، وهزو ما هزو: ذهوبات و diamant وصياغات!
+- `[20:10]` **Sboui**: آني في الـ bureau آه! إيه، كملي، شدوه السارق؟
+- `[20:14]` **Fadhila**: لا، لتوا قالك يفركسو عليه.
+- `[20:31]` **Dalenda**: صباح الخير سبوعي.
+- `[20:33]` **Sboui**: صباح الخير! والله عيب عليك ددو، ساعة كاملة وأنا نستنى! الله يهديك.
+- `[20:40]` **Dalenda**: سامحني سبوعي، هذاكا حدي، وصلت أمي وجيت نجري. إنتي ما زربة شوية لا زلقت في الزبلة اللوطة.
+- `[20:46]` **Dalenda**: آما زبلة؟ السقيفة متاع البلاص كلها sachets منقوبة، الـ conteneur مقلوب والشي مفرط، والريحة ما نحكيلكش!
+- `[20:55]` **Sboui**: conteneur مقلوب؟ شكون قلبه ذا؟ تنشد فيا أنا؟ تلقاهم خشاش اللي يرعبو!
+- `[21:07]` **Sboui**: ددو، أنت تفهم في الصياغة؟ علاش تسأل؟
+- `[21:12]` **Sboui**: لا لا، شي، خاطر شريت خاتم فالصو، قلت نهديه لعزوزتي، حبيت ناخذ رايك. أما اسمع، تقعد بيناتنا هاه!
+- `[21:23]` **Dalenda**: إيه، والله حلو. إن شاء الله يجيك نهار وتاخذ لها واحد كيما هاكا، أما بالحق.
+- `[21:28]` **Sboui**: إيه، إيه، إن شاء الله. ددو، بربي بش نسألك، كان جا هذا بالحق، زعمة قداش يعمل سومه؟
+- `[21:36]` **Dalenda**: هذا؟ ما أقلش من خمسة ملايين!
+- `[21:40]` **Sboui**: خمسة ملايين؟! إش بيك سبوعي؟
+- `[21:46]` **Sboui**: هاه؟ لا لا، فرحان بالـ cadeau اللي بش نعمله لعزوزتي! أما الحمد لله جا فالصو، تصور ما جاش فالصو راك قعيد خمسة ملايين!
+- `[22:04]` **Guest**: باجي! ماكش ناوي بش تشربني capucin؟
+- `[22:07]` **Beji**: جغالي؟ رجعت؟ إش نية حكايتك؟ ما تقوليش...
+- `[22:12]` **Guest**: شي. بلاصكم عجبني، وماك تعرفني نموت على البني القديم.
+- `[22:17]` **Beji**: آها جغالي! ما تطلعش تقمر في بعض الـ porte-monnaies وناوي على خلعة؟
+- `[22:23]` **Guest**: خلعة؟ أنا وين متاع خلعات؟ برجولية يا باجي، رجعت ع الصاك هذاكا.
+- `[22:29]` **Beji**: يا ولدي ماني قلت لك الصاك هذا متاع فوشيكا، وبالإمارة فارغ كيف مكتوبك!
+- `[22:35]` **Beji**: وينو سي فوشيكا هذا؟ إبعثته بقضية ما نعرفش فين.
+- `[22:40]` **Guest**: سيب عليك من فوشيكا والبني بني! هاذيا لغة مضروبة احكيها لواحد آخر، ما تحكيهاش للجغالي.
+- `[22:45]` **Beji**: ما فهمتكش يا جغالي! إش بك تحكي معايا بالصعيب؟
+- `[22:50]` **Guest**: ش نوسع بالي ونمشي معاك لبعيد يا باجي. الجو اللي كان في الصاك وينو؟
+- `[22:57]` **Guest**: الجو اللي كان في الصاك؟ إيه! حنا أولاد حومة، ماكلين الماء والملح مع بعضنا، وما تخلينيش نعمل معاك العيب.
+- `[23:05]` **Beji**: تعمل معايا العيب؟ فاش قام خويا؟
+- `[23:08]` **Guest**: بالفلاقي، الصاك هذا كان فيه الذهب والـ diamant. هاه؟!
+- `[23:15]` **Guest**: كي طاح بين يديك بصحتك! نمشي معاك قسامة fifty-fifty، وطاح الكف على ظله.
+- `[23:21]` **Beji**: يا خويا أنت فاش تحكي؟ ما فهمتكش جملة! يا جغالي خوك راهو...
+- `[23:26]` **Guest**: يا باجي، راني الجغالي ومندراك! ونعرفك مهف، وخرجت من الحانوت بش تكفنهم! أنا بش نكفنهم؟!
+- `[23:34]` **Guest**: إيه، وبالإمارة كي رجعت لقيت الحانوت مسكر.
+- `[23:37]` **Guest**: تعرفشي كيفاش؟ خليك مع مخك من هنا للعشية، ونرجع لك.
+- `[23:45]` **Guest**: باجي! ما تمشيش تعيط للحاكم.
+- `[23:53]` **Beji**: الذهب والـ diamant؟ لا تبارك لك يا فوشيكا! لا تبارك لك...
+- `[24:00]` **Sboui**: متاع عازق دخلت... أمي، أمي وينك؟
+- `[24:09]` **Fadhila**: آ نعم، هاني هوني.
+- `[24:12]` **Sboui**: أمي، أمي، باش نسألك يا أمي... بربي، مثلا، مثلا واحد لقى حاجة ملّوحة...
+- `[24:19]` **Fadhila**: شنية الحاجة؟
+- `[24:21]` **Sboui**: سطوش، ولا sac... شيلزمو يعمل؟
+- `[24:25]` **Fadhila**: شيلزمو يعمل؟ مو يهزها للمركز، ويمكن بالأوراق اللي في وسطو يعرفو مولاه.
+- `[24:30]` **Sboui**: اه، وكي تبدا ما فيش أوراق؟ نقولو واحد مثلا فيه فلوس، ولا خل نصعبلك السؤال...
+- `[24:38]` **Sboui**: مثلا فيه صياغة هكايا شيعمل؟
+- `[24:44]` **Fadhila**: ما نعرفش، بكري كانو اللي يلقى مثلا صرّة فلوس ولا قطعة صياغة، يهزها للدلاّل، يدور بيها في البلاد، متاع شكون، متاع شكون هذيّا؟
+- `[24:52]` **Fadhila**: إذا فات عليها العام ونهار ومولاها ما ظهرش، مبروك عاللي لقاها.
+- `[24:56]` **Sboui**: ولازم الدلاّل؟
+- `[24:59]` **Fadhila**: آه، ثيست؟ نتفكر بوك مرة لقى فردة مرصعة بالديامون طايحة في السوق، مشى للدلاّل.
+- `[25:05]` **Fadhila**: قالو الفردة هاي عندي في الحانوت، واللي يجيب الأمارة حلال عليه.
+- `[25:10]` **Sboui**: وجابو الأمارة؟
+- `[25:12]` **Fadhila**: لا، خلعو الحانوت، لا يزّي سرقو الفردة، لا يزّي قرقعوها مالسلعة.
+- `[25:17]` **Fadhila**: على خاطر بوك الله يرحمو كان مخيخو كيفك إنت ساعة ساعة يتبوخل.
+- `[25:20]` **Sboui**: مالّا بابا... تعرف أنا أمي كي جيت في بلاصتو نقول للدلاّل الفردة في الدار، هكاكا يسرقو الدار وتمنع الحانوت.
+- `[25:26]` **Fadhila**: ظاهرلي وليدي مخيخك أقوى من بوك في البخل.
+- `[25:30]` هاو جبتلك القطايع، ما لقيتهم إلا ما سقيا تقّطحو، تفضّل.
+- `[25:38]` **Beji**: شنيّا متاع عازق اللي دخلتني فيهم؟ أنا متاع جغالي ومسروق وذوبات؟
+- `[25:42]` تعرفش بيك إنت سيّب... ياخي شنوّة الـ argument طلعتلك لراسك؟ أنا مسروق وأنا ذوبات؟!
+- `[25:47]` **Beji**: الـ sac هذا، منين جبتو؟
+- `[25:50]` الـ sac هذي لقيتو طايح، هاه، ولّيت قلت نجيبو للعرف يحط فيه المعون متاع الـ dépannage.
+- `[25:55]` **Beji**: يا فوشيكة يخيلك، منين جبتو واش كان فيه؟
+- `[25:59]` تعرفش بيك، ياخي نعرف عليه اش كان فيه أنا؟ مستانس نكذب عليك؟
+- `[26:04]` **Beji**: إيه مستانس، ويزّي مالدرويش عليّا! إنت نعرفك جنّ نرقط، وبلاء أزرق ما يفوتك شي!
+- `[26:09]` **Beji**: الـ sac هذا... كان فيه ذهب وديامون! وين مشاو؟
+- `[26:13]` **Beji**: استنى ساعة، فسرلي هذيّة فاتتني نحسبها العرض. شنوّ الحكاية بالضبط؟ فوشيكة... وانا الباجي!
+- `[26:20]` يا عرفي ياخي مستانس نكذب عليك؟ والله ما في بالي بشي!
+- `[26:23]` **Sboui**: يا ودي إش بيكم؟ حسكم واصل للشارع!
+- `[26:26]` أيوة، هاو جا السبوعي. يا خويا جابك ربي. السبوعي، الـ sac هذايا مش لقيتو طايح بحذا بيتي؟
+- `[26:33]` **Sboui**: آه... إيه، معليش.
+- `[26:37]` باهي، استنى ساعة، واش كان فيه؟ هاه؟
+- `[26:40]` **Sboui**: شـ شـ شي، فـ فارغة، فارغة!
+- `[26:44]` سمعتو هاوكا شاهد؟ قالك فارغة!
+- `[26:47]` **Beji**: الله لا تباركلك! شعملتلك وعلاه تجيب فيا لحانوتي؟ توا جغالي باش يصدقني؟ باش يصفرلي بروحي!
+- `[26:55]` **Sboui**: شـ شـ شكونو هذايا جغالي؟
+- `[26:58]` **Beji**: أكبر باندي عرفتو في حياتي! واحد قتّال أرواح، عندو الروح ذبّانة. عرف الـ sac، وقالك الصياغة اللي غادي متاعو هو، باش يرجع العشية، وكان ما يلقاهاش إلا ما...
+- `[27:09]` **Slimen**: آه سي السبوعي، إش بيك محلّق هوني؟ إنت شبيك يا باجي مو لاباس؟
+- `[27:14]` **Beji**: إش من لاباس يا خويا سليمان؟ مشيت، تبليت وصار فيّا، غدوة باش نهز المرأة والولاد وباش نهج لزنزيبار!
+- `[27:23]` **Slimen**: زنزيبار؟ شوف، مو لاباس، إيجا خش معايا للـ bureau، اهدا وإيجا معايا للـ bureau وإحكيلي على مشكلتك بالباي وبالتاي، وتو بقدرة ربي نلقاولها حل، إيجا...
+- `[27:33]` **Beji**: قول شوف حبل خلّي نفك بيه عمري!
+- `[27:36]` يا عرفي ما تجيش تخليني وحدي في الحانوت لا يجي البغالي ولا شسمو!
+- `[27:40]` **Beji**: خليه يجي يقرجلك عالمصيبة اللي جبتها لي! اسمع، ما تتحركش من هوني، وغدوة عندك mise à pied!
+- `[27:48]` **Beji**: آيا تفضل... يا ناري على شبابي، باش ترصيلي في حال غربة!
+- `[27:56]` **Slimen**: بربي بربي يا باجي، يعيش خويا يزّي مالتغريد، برّد دمك برّد دمك واحكيلي.
+- `[28:01]` **Sboui**: سيدي خويا... حبيت نحكيلك عالسّير...
+- `[28:05]` **Slimen**: إنت شتحب إنت زادة؟ إش مدخلك إنت؟ خلي هو يحكي.
+- `[28:11]` **Slimen**: يا ولدي خلي الراجل يحكي! احكي يا باجي احكي.
+- `[28:15]` **Beji**: فوشيكة لقى sac مطيّش، طلّعو معاه للحانوت.
+- `[28:19]` **Sboui**: إيه مرّة أولى... أووو عليّا، هاي نندب خدّايا تو، نندب خدّايا آه!
+- `[28:24]` **Slimen**: يا ولدي ما تقصش علينا الحديث! واصل يا باجي.
+- `[28:28]` **Beji**: الـ sac طلعت متاع واحد سارق ومجرم. قال شنوّة كانت معبية بالصياغة، تلقاه سرقها، واتهمني أنا باللي سرقت المسروقة اللي سرقها!
+- `[28:36]` **Sboui**: أما الباجي خاطيه يا سيدي خويا!
+- `[28:39]` **Slimen**: يا ربي يا ربي، شنوّة هالنهار هذا؟ يا ولدي خل نفهم الحكاية من أولها لآخرها! إيه وبعد إش صار باجي؟
+- `[28:45]` **Beji**: هاكا هو عاد، شد الصحيح وقالي تو نرجعلك العشية، وكان ما نلقاش صياغتي إلا ما نرحّلك بوحشيشك!
+- `[28:53]` **Sboui**: بسم الله عليك باجي الله يعافيك...
+- `[28:56]` **Slimen**: عاد سامحني يا باجي، كي إنت ما عامل شي، علاش خايف؟ اعلم عليه الشرطة!
+- `[29:00]` **Beji**: مو نبّه عليّا! قالي رد بالك تقول للحاكم ما كانش...
+- `[29:03]` **Slimen**: آه همم... هذا باش يصفرلك بروحك وباش يصفرلك بروحك! اعلم عليه الشرطة وكهو!
+- `[29:06]` **Sboui**: بـ بربي لا! بربي الشرطة لا! أنا يظهرلي...
+- `[29:09]` **Slimen**: إنت ما يظهرلكش إنت! يا سي Einstein متاع الحلول! آيا حلك الباب واخرج!
+- `[29:13]` **Sboui**: أمان سيدي خويا... باش يا أمان باش... خلّيه يسمعني وبعد نخرج...
+- `[29:17]` **Slimen**: لا ألمان ولا فرنسيس، قتلك اخرج! سيبلي يا سبوعي حتى إنت، تشد ما تسيب! بالله إنت زادة طلعت تخمم كيفو؟ باهي يا باجي مالّا، هاني خارج ودبّر راسك!
+- `[29:22]` **Dalenda**: سبوعي، إش فمّا إش بيه الباجي؟
+- `[29:25]` **Sboui**: الباجي يدبّر راسو! حاولت باش نمنعو ما طاوّعنيش!
+- `[29:31]` **Amani**: الله يعينكم، ça va؟
+- `[29:34]` **Dalenda**: أهلا ميني، أهلا فاطمة، ça va؟
+- `[29:36]` **Amani**: Ça va.
+- `[29:38]` **Amani**: أووه يا دلندة، ما تعدينا من النهج كان بالسيف، الحومة تقول فيها les policiers.
+- `[29:43]` **Dalenda**: علاش إش فمّا؟
+- `[29:44]` **Amani**: ياخي ما في بالكمش؟ قالك حانوت الصياغي اللي في نهجنا سرقوه البارح في الليل.
+- `[29:49]` **Sboui**: لا، يزّي عاد!
+- `[29:50]` **Amani**: إي، والسارق شوية برك لا شدّوه، قالك متخبي في بلاصة من بلاصات حومتنا، ميلا ما عندو وين يهرب تو يلقاوه.
+- `[29:55]` **Fatma**: C'est sûr، قاعدين يلوّجو ويدورو ويسألو، بالبلاصة بالبلاصة.
+- `[29:58]` **Sboui**: بـ بـ بالبلاصة...
+- `[30:00]` **Amani**: بالراس؟ إيه، بالدار بالدار! وبالدار بالدار!
+- `[30:03]` **Fatma**: عطيك بيهم حطّوا لبلاصتنا، جو، مش هكّا طونطون!
+- `[30:08]` الجو! وأنت في الجو!
+- `[30:11]` **Fatma**: وي! شو! وي!
+- `[30:15]` **Amani**: واه، ياخي شبيك؟
+- `[30:28]` **Slimen**: اسمع يا باجي، راو زايد تقلّق في روحك، أنا رايي تعلم الشرطة.
+- `[30:32]` **Slimen**: إي، كيما قلتلك، مادام إنت ما عامل شي، مناش خايف، آي؟
+- `[30:37]` **Beji**: مش هذي المشكلة، أنا خايف لا شغالي يفلت منهم ويرجعلي، وقتها عاد ساقي ما عادش نحطها في الحانوت.
+- `[30:47]` **Slimen**: يا خويا دبر راسك، كان تحب تعلم الشرطة، آتو نمشي معاك للمركز متاع حومتنا ونتكلّملك.
+- `[30:54]` **Beji**: خايف يا سليمان، خايف.
+- `[30:57]` **Slimen**: على كل حال توا وقت فطور، برّا إمشي رتّح فخّار ربي في الـ studio متاع فوشيكة، اغسل وجهك وخمّم مليح مليح، d'accord دو؟
+- `[31:03]` **Beji**: d'accord.
+- `[31:09]` **Slimen**: خلّيني أنا نمشي ناكل فمّ، من صباح ربي ما بسمت شي.
+- `[31:14]` **Beji**: صحّة لخويا صحّة. شنوة فطوركم خويا سليمان؟
+- `[31:17]` **Slimen**: والله ما نعرف، آتو بعد ما نفطر، ونقولك.
+- `[31:22]` **Fadhila**: هكّا السبوعي؟ هذي عملة تعملها؟
+- `[31:26]` **Sboui**: آخ! آي! آي! آي!
+- `[31:32]` **Slimen**: شْ فمّا أمي، مو لباس؟
+- `[31:35]` **Fadhila**: شي يا سليمان، ماني مّيمتك يعيش ولدي، وخيك صغير، الله غالب هذاكا حدّ مخّه ساعة ساعة.
+- `[31:43]` **Slimen**: شبيه زادة، شْ عمل؟
+- `[31:47]` **Fadhila**: قلتلك يعيش ولدي ما تنرفزش روحك إنت، الله غالب غلطة وصارت، من بكري وهو يبكي مسيكن وينوّح، وحلفلي اللي ما عادش يعاود صنعته راهو.
+- `[31:57]` **Slimen**: يا أمي يهديك ربي، يهديك ربي، احكيلي اش عمل!
+- `[32:03]` **Fadhila**: باهي، هاني باش نحكيلك، أما اوعدني باش ما تعيطش عليه وما تعاركوشي.
+- `[32:09]` **Slimen**: يا أمي يا أمي احكيلي يعيشك راك حيّرتني، يظهر فيا عمل عملة ما تجيش على بال الشيطان.
+- `[32:15]` **Sboui**: ما تحكيلوش يا أمي، مازال ما وعدكش!
+- `[32:18]` **Fadhila**: اسكت إنت، ياخي ما نبّهتش عليك من قبيلة؟
+- `[32:24]` **Fadhila**: سليمان، الصياغة اللي تسرقت راهي عند السبوعي.
+- `[32:29]` **Slimen**: شنوة؟ هو اللي سرق الصياغة؟!
+- `[32:33]` **Fadhila**: لطف على ولدي ما سرق حتى شي، لقاها في الزبلة، تلقاه اللي سرقها خبّاها غاديكا وبش يرجعلها.
+- `[32:43]` **Slimen**: آي، وأنا نقول كي السبّة! كي السبّة فمّا مصيبة تدور في الحومة والسبوعي موش داخل فيها!
+- `[32:49]` **Fadhila**: يا ولدي راهو على نيتو، كي سمع بيها مسروقة جاني وحكالي.
+- `[32:53]` **Slimen**: إي، يجيك ويحكيلك! مالا آش يعملك؟ مو بعد ما يعمل عملته يجي يتخبى في شونك!
+- `[32:58]` **Sboui**: وإنت زادة ماني جيتك للبيرو باش نحكيلك وإنت طردتني.
+- `[33:01]` **Slimen**: مازال عندك فم وتتكلم؟ مازال عندك فم وتتكلم؟ هاه! باللازم توا نولّي...
+- `[33:05]` **Fadhila**: يا ربي! يا ولدي صلي على النبي! اللوم بعد القضا بدعة راهو!
+- `[33:09]` **Slimen**: آه، من ناحية بدعة، بدعة! أما الله غالب، البدعة هذي جات خويا! هيا سيدي هيا، هيا مدّها الصياغة برّا!
+- `[33:15]` **Sboui**: الصياغة المسروقة؟
+- `[33:17]` **Slimen**: لا لا، صياغة مرتك!
+- `[33:20]` **Slimen**: شوف! هيّ؟ صار هيّ فوق منك؟ معناتها سارق وفي يدو شمعة!
+- `[33:24]` **Sboui**: مو مانيش سارق أنا...
+- `[33:26]` **Amani**: شو محلاها الفردة تقتل!
+- `[33:28]` **Fatma**: واو! يشوي الخاتم شو قداش يلمع!
+- `[33:31]` **Zina**: سيّب، سيّب هنا من إيديكم، هيا ما زلتوش تكملوا على بوكم!
+- `[33:34]` **Azza**: هكّا؟ هكّا يا سبوعي خليتني فضيحة قدام خويا سليمان!
+- `[33:37]` **Fadhila**: ووين ماشي بلا فطور؟
+- `[33:39]` **Slimen**: أش من فطور يا أمي؟ الباجي اللوطة خايف يرعش يتشلحط ويتبلحط، وفوشيكة مسكين ينجم يمشي فيها زيزي، والسارق الله أعلم عليه اش ينجم يعمل! هيا قوم آي، أنت قوم!
+- `[33:44]` **Sboui**: وين ماشين؟ مازلت ما فطرتش!
+- `[33:46]` **Slimen**: شنوة؟ يا أمي قولّو يسكت، قولّو يسكت راني باش نطيح نتسكّك!
+- `[33:50]` **Azza**: قوم امشي مع خوك! خويا سليمان، بجاه ربي سامحنا!
+- `[33:53]` **Slimen**: السماح يا بنيتي السماح، الله يصبرك، هذاكا اش نجم نقولك.
+- `[34:03]` يا عارفي! هاو جا! هاو جا!
+- `[34:06]` **Beji**: يدّ قو! صاييه، هاو جا! تشدّوه تشدّوه! يا ربي تلطف!
+- `[34:11]` **Slimen**: خلّك، خلّك!
+- `[34:12]` **Sboui**: سيدي خويا يعيشك، ما تقولهمش الصياغة كانت عندي!
+- `[34:16]` **Slimen**: والله العظيم حقّي نقولّلهم، خلّيني نرتاح من وجهك عام ولا ثنين!
+- `[34:21]` **Slimen**: ألو، من فضلك تعدّيلي رئيس المركز؟
+- `[34:30]` ها باجي، اش عملت؟
+- `[34:39]` إنت علاه هكّا يا باجي؟ تي نحنا ولاد ربض واحد، تخلي في خوك ماشي جاي يتزلبط بين البوليسية؟
+- `[34:45]` **Beji**: صدّقني، صدّقني الصانع هزّ خبّاهم وأنا ما في باليش.
+- `[34:51]` إي، طلع سينغر الصانع متاعك وموهوب بتدوير الدولاب، الخمسة اللي لحقوا بالجرّة، وينو؟ خل نتعرفوا عليه.
+- `[34:59]` **Beji**: طردته، طردته على العملة اللي عملها.
+- `[35:03]` ما كانكش طردته يا باجي، تساع أنا نفركس على شكون يهز معايا ودن الـ...
+- `[35:09]` **Beji**: القفة.
+- `[35:11]` الـ sac.
+- `[35:14]` **Beji**: آه الـ sac.
+- `[35:16]` أيا بخاطرك.
+- `[35:19]` باجي... رد بالك تعاودها.
+- `[35:37]` **Slimen**: ها باجي، اش عملت؟
+- `[35:39]` **Beji**: ياخي طيّحتلي قلبي، سيي، هبب، هبب! فيتي هبطت، زعما الجماعة يخلطوا في وقتهم؟
+- `[35:47]` **Slimen**: بالطبيعة! المركز هاو في راس النهج، ما عندو وين يفلت.
+- `[35:52]` **Beji**: هكّا يا السبوعي؟
+- `[35:54]` **Sboui**: وي! وي!
+- `[35:55]` **Beji**: هكّا؟ شْ عملتلك علاش تحب تباصيني؟
+- `[35:58]` **Sboui**: سامحني يا باجي، والله ما في بالي الحكاية باش تجي في راسك.
+- `[36:00]` **Slimen**: آه؟ ها؟
+- `[36:01]` **Dalenda**: يا عرفي! صايي، هالجغّالي كرفتوه وهو خارج بالصاك من البلاص!
+- `[36:06]` **Sboui**: وينو؟ ههه... وينو؟ كيما قال لي سيدي خويا، سي السارق ويدّو شمعلي!
+- `[36:13]` **Beji**: الحمد لله، يعطيك الصحة يا سليمان يا خويا، vraiment هذي تستحق عليها بوسة!
+- `[36:18]` **Slimen**: لا لا لا بربي يا باجي، اخطاني م البوس!
+- `[36:20]` **Dalenda**: قتلك يا عرفي ما تخافش هاو تو تسلك! ها يا سيدي كل شيء بالبركة!
+- `[36:25]` **Beji**: اسمع إنت، تقفّف ولا ما تقفّفش، الـ mise à pied في الحص!
+- `[36:30]` **Slimen**: علاش يا باجي؟ اش عملك بوجيڨا واش مدخّلو هو؟ قالّو mise à pied!
+- `[36:36]` **Beji**: إنت اسكت هاه! ما كانش والله تو ندخل على مرمّتك بالـ coup de pied، فماش ما نبرّد عليك شوية!
+- `[36:43]` **Sboui**: و إنت، احمد ربي اللي أنا رجعت الذهب، ما كانش كان باش ترصيلك كل شهر تطلّع لي الغرام!
+- `[36:54]` شوفلي حل!
+- `[37:11]` شوف، شوفلي حل، شوف، شوفلي حل.
+- `[37:22]` شوف، شوفلي حل، شوف، شوفلي حل.
+- `[37:32]` شوف شوف شوف، شوف شوف شوف، شوفلي حل، شوف، شوفلي حل.
+- `[37:42]` شوف شوف شوف، شوف شوف شوف، شوفلي حل، شوف شوف، شوفلي حل.
+- `[37:52]` شوف، شوفلي حل، شوف، شوفلي حل، شوف، شوفلي حل.
+- `[38:04]` شوفلي حل! شوفلي حل!

@@ -1,0 +1,381 @@
+# S2005E27 — مسلسل شوفلي حل - الحلقة السابعة والعشرون
+
+- **YouTube**: https://www.youtube.com/watch?v=YmPf5tdv4gc
+- **Season**: 2005 | **Episode**: 27 | **Duration**: 34:09
+- **Transcript Source**: `audio_transcribed`
+- **Characters**: Dalenda, Sboui, Guest, Slimen, Azza, Janet, Beji, Fadhila, Zina, Fatma, Amani
+
+**Summary (EN)**: Choufli Hal Opening Credits and Theme Song Dalenda Wakes Sleeping Sboui and Mocks His Detective Ambitions Visiting Professor Flirts with Dalenda and Teases Sboui Over His New Book Slimen Warmly Welcomes His Former Professor to the Clinic Slimen and His Professor Discuss a Marriage Psychology Book and University Career Si Chouha Flirts for Water While Janet Delays Home Repairs to Raise Rent Sboui Sneaks Out of Work to Rent a Crime Movie From Beji Sboui Borrows a DVD Player and Magnifying Glass from Beji
+
+**Résumé (FR)**: Générique d'ouverture de Choufli Hal Dalenda réveille Sboui au cabinet et se moque de ses ambitions de détective Le professeur visiteur flirte avec Dalenda et taquine Sboui à propos de son nouveau livre Slimen accueille chaleureusement son ancien professeur au cabinet Slimen et son professeur parlent d'un livre sur le mariage et d'une carrière universitaire Si Chouha demande de l'eau tandis que Janet fait traîner les travaux pour augmenter le loyer Sboui s'échappe du travail pour louer un film policier chez Beji Sboui emprunte un lecteur DVD et une loupe à Béji
+
+## Scenes Index
+
+- **[00:00–00:57](https://youtu.be/YmPf5tdv4gc?t=0)** — **Choufli Hal Opening Credits and Theme Song** (Opening Credits; )
+  - The episode opens with the signature Choufli Hal upbeat theme song and opening credits sequence introducing the cast and setting the comedic tone.
+- **[00:57–03:26](https://youtu.be/YmPf5tdv4gc?t=57)** — **Dalenda Wakes Sleeping Sboui and Mocks His Detective Ambitions** (Slimen's Clinic Reception; Dalenda, Sboui)
+  - At 10 AM in Slimen's clinic reception, Dalenda startles Sboui awake by yelling that Slimen has arrived, then scolds him for messing with the clinic computer to watch a film he secretly rented from Beji. Sboui complains he has nothing to do at the reception desk, as if kept in a fridge, then brags about watching detective movies like L'inspecteur Harry est fâché and claims he has a special seventh sense for solving crimes like Columbo, while Dalenda teases that real detective work is far harder than in movies.
+- **[03:26–05:23](https://youtu.be/YmPf5tdv4gc?t=206)** — **Visiting Professor Flirts with Dalenda and Teases Sboui Over His New Book** (Slimen's Clinic Reception; Guest, Dalenda, Sboui)
+  - A visiting psychology professor arrives at the clinic reception, mispronounces Sboui's name as Sbei while calling it bizarre, and waits as Dalenda notifies Slimen by phone. Before going into the office, the professor presents Dalenda with a personally dedicated copy of his new book on psychological dynamics between men and women and flirtatiously offers his help, then sarcastically tells Sboui he didn't know he could read when Sboui asks for a copy too.
+- **[05:23–05:40](https://youtu.be/YmPf5tdv4gc?t=323)** — **Slimen Warmly Welcomes His Former Professor to the Clinic** (Slimen's Clinic; Slimen, Guest)
+  - Slimen greets the visiting professor with great respect as his former teacher, while the professor affectionately calls Slimen his dear student. Slimen expresses his delight at the visit, asks after his health, invites him to sit down, and starts saying something right as the audio chunk ends.
+- **[06:00–09:38](https://youtu.be/YmPf5tdv4gc?t=360)** — **Slimen and His Professor Discuss a Marriage Psychology Book and University Career** (Slimen's clinic (Cabinet de psychothérapie); Slimen, Guest)
+  - Slimen's former professor visits Slimen at his clinic to gift him his newly published psychology book on relationships between men and women. They debate marriage—Slimen compares marriage to sitting in an armchair while a wife complains—before the professor encourages Slimen to write an essai psychologique based on his own marriage as an assistanat thesis so he can become a university professor (Professeur Labiedh). Slimen enthusiastically proposes the title 'The Psychological Benefits of a Unique Marriage'.
+- **[09:45–11:13](https://youtu.be/YmPf5tdv4gc?t=585)** — **Si Chouha Flirts for Water While Janet Delays Home Repairs to Raise Rent** (Janet's house / courtyard; Azza, Janet, Unknown)
+  - A contractor's apprentice named Naceur, nicknamed Si Chouha, knocks on Janet's door repeatedly asking Azza for buckets of water while complaining the upstairs neighbors shut the door on him. Inside, Azza complains to Janet that Si Chouha keeps flirting and stalling the masonry repairs, but Janet reveals she is deliberately letting the construction drag on so the tenants see a big renovation and she can raise the rent. When Chouha calls out again, Janet tells Azza to fill his bucket and promises to ask contractor Mouhsen to warn him off.
+- **[11:13–12:00](https://youtu.be/YmPf5tdv4gc?t=673)** — **Sboui Sneaks Out of Work to Rent a Crime Movie From Beji** (Beji's workshop / shop; Sboui, Beji)
+  - Sboui sneaks out from work at Slimen's clinic and rushes into Beji's shop looking for a good crime and gangster movie, specifically asking for Columbo. Beji teases him for acting nervous about skipping work and cracks jokes about foul medammes before handing Sboui a supposedly brand-new movie. Sboui protests that Beji is trying to hand him L'inspecteur Harry again—a tape he just returned—while Beji insists it is a different installment.
+- **[12:00–13:17](https://youtu.be/YmPf5tdv4gc?t=720)** — **Sboui Borrows a DVD Player and Magnifying Glass from Beji** (Beji's repair shop; Beji, Sboui)
+  - At Beji's repair shop, Sboui asks to borrow a DVD player so he can watch a film without using the office computer, and Beji jokes about adding a TV and home cinema before lending him a client's device. Beji warns him to be careful because the nearby caterer (traiteur) was robbed of his money order (mandat) in broad daylight without any forced entry. Intrigued, Sboui also asks to borrow Beji's magnifying glass, promising to come back for it later.
+- **[13:19–15:25](https://youtu.be/YmPf5tdv4gc?t=799)** — **Janet and Fadhila Argue with Contractor Si Mohsen Over Stairwell Repairs** (Building stairwell; Janet, Guest, Fadhila)
+  - Janet scolds contractor Si Mohsen for constantly demanding extra money and advances due to rising cement prices, insisting she will not tolerate any games. Si Mohsen explains that chipping the ceiling and stairs revealed hidden rot—plaster falling like biscuits and wafers, and worn marble steps with no handrail turning into a slide where Khalti Farida nearly fell. Fadhila arrives as Janet complains about apprentice Nasser repeatedly asking for buckets of water while neighbors refuse to share, and Janet warns Si Mohsen that this is the final price increase.
+- **[15:28–18:00](https://youtu.be/YmPf5tdv4gc?t=928)** — **Evening Tea, Family Tension, and Slimen's Secret Scientific Book** (Slimen's living room; Fadhila, Slimen, Zina)
+  - Late at night in Slimen's living room, Fadhila offers Slimen tea while ignoring Zina, sparking tension as Fadhila criticizes Zina for reading magazines instead of helping out while Slimen works late. Slimen hushes Zina's complaints about Fadhila's jabs, then gets annoyed when Zina asks about his urgent notes and warns her never to touch his confidential patient files. When Slimen says he is writing a scientific book that she cannot read yet, he loses patience, packs up to finish at the office tomorrow, and goes to bed while Fadhila watches TV.
+- **[18:00–18:25](https://youtu.be/YmPf5tdv4gc?t=1080)** — **Zina and Fadhila Exchange Chilly Goodnights** (Slimen's house (hallway / living room); Zina, Fadhila)
+  - Before going to bed, Zina announces she is going to sleep, prompting Fadhila to scold her for irritating Slimen. Zina sarcastically retorts that maybe it was Fadhila's cup of tea that upset him, and the two exchange chilly goodnights.
+- **[18:33–21:36](https://youtu.be/YmPf5tdv4gc?t=1113)** — **Detective Sboui Interrogates Azza in the Hallway** (Building landing / hallway outside the apartments; Sboui, Azza)
+  - Dressed like a detective in the dark hallway, Sboui startles Azza, who initially mistakes him for Chouha, the worker hired by Mohsen the contractor who keeps flirting with her. Sboui turns the encounter into a mock police interrogation—asking if Chouha started smoking fancy cigarettes, wearing new clothes, or acting suspiciously, and demanding Azza's alibi—before ordering her to stay home for 24 hours; Azza snaps that the movies he rents from Beji Matrix are messing with his head.
+- **[21:36–23:51](https://youtu.be/YmPf5tdv4gc?t=1296)** — **Zina Confronts Slimen Over His Online Chat Messages** (Slimen and Zina's bedroom; Slimen, Zina, Fadhila)
+  - While background television plays in the house, Slimen tiptoes into the dark bedroom only to be stopped by Zina, who confronts him over messages she read in his online chat claiming fidelity is a chore (corvée), love turns into mere cohabitation, and only the children break the routine. When Slimen yells at her for spying on his chat, Fadhila knocks to check on him, forcing Slimen to lie that he just had a nightmare, before he tells Zina he isn't sick of her—he is sick of marriage itself—and storms out slamming the door.
+- **[23:54–24:00](https://youtu.be/YmPf5tdv4gc?t=1434)** — **Sboui Greets Mohsen the Contractor in the Morning** (Building hallway / entrance; Sboui, Unknown)
+  - The next morning, Sboui spots a man in the building hallway, greets him, and asks if he is Si Mohsen the contractor, kicking off his next investigation lead.
+- **[24:00–25:48](https://youtu.be/YmPf5tdv4gc?t=1440)** — **Inspector Sboui Interrogates Beji About Chouha** (Slimen's clinic; Sboui, Beji)
+  - Acting like an undercover private detective, Sboui interrogates Beji about his only remaining apprentice, nicknamed Chouha, suspecting him of being a thief in disguise. Beji mocks Sboui's inspector persona by calling him "Inspecteur Ampoule" and explains that Chouha got his nickname because whenever someone criticizes his sloppy work, he causes such a scene that they end up apologizing to him. Before leaving to run his errands, Beji refuses to explain why he has fewer construction jobs lately, while Sboui warns him not to go far.
+- **[25:49–28:26](https://youtu.be/YmPf5tdv4gc?t=1549)** — **Slimen Sleeps on the Sofa After Fighting With Zina** (Slimen's house living room; Fatma, Amani, Fadhila, Slimen, Zina)
+  - In the morning, Amani and Fatma find Slimen asleep on the living room sofa and joke with Fadhila that he and Zina had a huge fight last night and might be heading for divorce. Slimen wakes up with a torn pajama elastic, blaming his old worn-out pajamas and claiming he slept in front of the TV so he would not disturb Zina, before rushing the girls off to school. When Zina enters, the girls try to pry into their parents' "problem," prompting Zina to scold them for snooping while Fadhila exits and trades sharp barbs with Zina about Slimen having a nightmare.
+- **[28:30–29:48](https://youtu.be/YmPf5tdv4gc?t=1710)** — **Sboui Shares His Suspicions With Dalenda as Slimen Arrives** (Slimen's clinic reception; Dalenda, Sboui, Slimen)
+  - At the clinic reception, Sboui tells Dalenda that his investigation points directly to Janet's contractor's worker Chouha as the culprit. Slimen arrives, asks Sboui why he is bundled up like a stuffed sausage, and tells him to put on one of his old lab coats without buttoning it so he does not rip it open too, before calling Dalenda into his office for dictation. Dalenda teases Sboui that his boss just stripped him of his badge and took him off the case, leaving Sboui grumbling like a movie detective before stalking the hallway.
+- **[29:48–30:00](https://youtu.be/YmPf5tdv4gc?t=1788)** — **Sboui Tackles an Innocent Man Calling for Beji** (Slimen's clinic hallway; Sboui, Beji, Unknown)
+  - While lurking in the clinic hallway, Sboui suddenly grabs a passerby and shouts for Beji, claiming he caught the thief red-handed. Beji rushes over and scolds Sboui for losing his mind and manhandling the innocent man, who protests that he only came to fill up a container.
+- **[30:00–31:45](https://youtu.be/YmPf5tdv4gc?t=1800)** — **Inspector Sboui Falsely Accuses Beji of Stealing the Neighbor's Pension** (Building courtyard and neighborhood entrance; Sboui, Beji, Slimen, Unknown)
+  - Playing detective as "Inspector Sboui," Sboui grabs Beji and drags him before an elderly neighbor (the Haj), claiming he caught the thief who stole the Haj's pension money order (mandat). When the Haj reveals he actually hid the money order under his mattress and forgot about it, an enraged Beji turns on Sboui and threatens to take him to the police station to file a complaint. Slimen steps in to defuse the fight, gives Beji 10 dinars (10,000 millimes) to forgive Sboui, and Beji agrees only on the condition that he can fill water from their place every day until the end of the month, leaving Sboui sobbing while Beji mocks him as "Mr. Inspector."
+- **[32:57–33:06](https://youtu.be/YmPf5tdv4gc?t=1977)** — **Zina and Slimen Share a Tender Romantic Moment** (Slimen and Zina's home; Zina, Slimen)
+  - Following a muted romantic musical interlude in the source recording, the audio returns on the final lyric "Omri" as Zina tenderly asks Slimen what he thinks ("What did Slouma say?"). Slimen smiles warmly and replies that words fail him in front of such sweet affection.
+- **[33:07–34:08](https://youtu.be/YmPf5tdv4gc?t=1987)** — **Closing Credits and Choufli Hal Theme Song** (Closing credits; Unknown)
+  - The closing credits roll accompanied by the upbeat Choufli Hal theme song ("Chouf chouf chouf, chouflihal") bringing episode 27 to a close.
+
+## Full Verified Transcript (Tunisian Dialect + French)
+
+- `[00:57]` **Dalenda**: سبوعي...
+- `[00:59]` **Dalenda**: سبوعي... سبوعي!
+- `[01:01]` **Dalenda**: سبوعي، خوك جا!
+- `[01:03]` **Sboui**: شنوة هذا يا دادو؟ ياخي واحد ما يعملش غمضة ع الصباح؟
+- `[01:09]` **Dalenda**: أولا تو محسوب العشرة متاع الصباح، وخوك اللي خايف منو م الصباح في بيروه.
+- `[01:18]` **Dalenda**: ثانيا، مش منبهة عليك معاش تبربش l'ordinateur؟
+- `[01:22]` **Sboui**: شنوة؟ منين بربشتو؟ هذاك البارح سهرت نتفرج في film.
+- `[01:28]` **Dalenda**: معناها بربشتو!
+- `[01:30]` **Dalenda**: وزيد كريت film من عند الباجي بالسرقة وسهرت، إيه! هذاك علاش النوم يكبي فيك.
+- `[01:36]` **Sboui**: شنوة يا دادو ياخي باش توريني؟ كي سيدي خويا، هو بعد هذا ودونو، أنا قلقت راو! إش بيك راني محطوط في الـ frigo ما عندي ما نعمل!
+- `[01:47]` **Dalenda**: تحب نقولك حاجة؟ أنا قد ما نزيد نعرفك قد ما نزيد نعذرو سيدك خوك.
+- `[01:54]` **Sboui**: بارك الله فيك، إيه.
+- `[02:00]` **Dalenda**: باهي، آيا سيدي، على شنوة يحكي الـ film؟
+- `[02:06]` **Sboui**: Film... مش متاع film خلقة، اسمو l'inspecteur Harry est fâché!
+- `[02:14]` **Dalenda**: ووه! ياخي ما تقوليش شنوة هالغرام اللي هبط عليك بالأفلام البوليسية؟
+- `[02:20]` **Sboui**: يا بنتي مش حكاية غرام، تي أنا لو كان ما جيتش نخدم، فهمتني، راني نخدم مفتش! كي Columbo زادة، إيه!
+- `[02:30]` **Sboui**: إش بيك راهو عندي الحاسة، spéciale هذيك متاع الجرائم هذيك، وزيد فوق هذا الكل عندي الحاسة السابعة!
+- `[02:38]` **Dalenda**: السابعة؟ تي إنت حتى توصل للحاسة الثالثة ساعة!
+- `[02:44]` **Sboui**: إيه ريت؟ شتقصد؟
+- `[02:49]` **Dalenda**: معناها، خدمة المفتش ساهلة كي تتفرج عليها في الأفلام، أما في الدنيا ما فماش ما أصعب منها.
+- `[03:00]` **Sboui**: إيه بالحق راو صعيبة إيه، ما نقولش العكس راو، أما أنا، وأعوذ بالله من كلمة أنا، نحس في روحي هكا عندي موهبة في الفازات هذيا.
+- `[03:13]` **Sboui**: Oui, oui! إن شاء الله تجيني الفرصة ونجرب روحي ونوريكم أنا شنوة السبوعي في الجرائم وفي الواحد، ونشوفو إيه!
+- `[03:29]` **Guest**: صباح الخير يا عروسة.
+- `[03:31]` **Dalenda**: صباح الخير.
+- `[03:32]` **Guest**: صباح الخير... السبيعي، c'est bien ça, hein?
+- `[03:35]` **Sboui**: Euh non, c'est pas ça! السبوعي!
+- `[03:39]` **Guest**: سامحني، عندك اسم tellement bizarre اللي صعيب باش يتشد.
+- `[03:47]` **Dalenda**: آلو؟ هاو الـ professeur وصل. باهي.
+- `[03:55]` **Dalenda**: تفضل دكتور يستنى فيك.
+- `[03:57]` **Guest**: تفضلي إنت قبل. هذا آخر كتاب كتبتو، هاوك عملت dédicace بالذمة ليك إنت.
+- `[04:07]` **Dalenda**: إلى الجميلة دلندة، مع أخلص عبارات الحب والمودة.
+- `[04:12]` **Dalenda**: Merci professeur.
+- `[04:15]` **Guest**: Y a pas de quoi.
+- `[04:17]` **Dalenda**: شاسمو؟
+- `[04:18]` **Guest**: التشعبات البسيكولوجية في العلاقات بين الرجل والمرأة.
+- `[04:24]` **Dalenda**: Ça a l'air intéressant الكتاب.
+- `[04:27]` **Guest**: شنوة intéressant؟ هذاك حطيت فيه خبرتي الكل. اقرأ، اقرأ، اقرأ، اقرأ وشوف!
+- `[04:34]` **Guest**: اسمعني، إذا كان ما فهمتش حاجة، ولا حبيت تتعمق في حاجة، ما تحشمش مني آه؟ كلمني، فأنا على ذمتك.
+- `[04:45]` **Sboui**: الأستاذ؟
+- `[04:47]` **Guest**: Oui?
+- `[04:48]` **Sboui**: وأنا حرام فيا كتاب؟
+- `[04:50]` **Guest**: سامحني، ما في باليش بيك تعرف تقرا وإلا راني قريتلك حسابك!
+- `[04:58]` **Guest**: نفدلك معاك! راهو شوف، كي تجي تشوف راهو مش مني أنا، المطبعي عطاني تفتوفة كتب.
+- `[05:10]` **Guest**: هذاك علاش تلازيت معناها نهدي للي لازم، للي لازم.
+- `[05:23]` **Slimen**: يا مرحبا، يا مرحبا بأستاذي!
+- `[05:27]` **Guest**: أهلا بتلميذي العزيز!
+- `[05:29]` **Slimen**: زارتني البركة! شحوالك يعيشك؟ آيا تفضل اقعد، اقعد.
+- `[05:35]` **Slimen**: تعرف أستاذي...
+- `[05:38]` **Guest**: أيوه؟
+- `[05:39]` **Slimen**: لو كان جيت...
+- `[05:48]` **Sboui**: تعجبني يا باجي! شهّيتني في صحين فول مدمّس! شدّ، هذا فيلم جديد مازال كي خرج.
+- `[05:54]` **Beji**: تي L'inspecteur Harry! قداش فيك مصدّق يا باجي! تي مزلت كي رجّعتهولك هذايا! يا ولدي هذايا اسمو L'inspecteur Harry F.A.G، وهذايا...
+- `[06:00]` **Slimen**: تعرف إلّي الزيارات متاعك ليّ أنا باش تتكرّر بالصفة هذي، راني عملت secrétaire توا عندي سنين. إيجا أقولك إيجا.
+- `[06:09]` **Slimen**: دلندة الـ secrétaire متاعي، تي أكبر من مرتك!
+- `[06:15]` **Guest**: هكا سليمان؟ تعرفني نخدم مخي للدرجة هذي في الحكايات هذي؟ تي أنا تعديتلك بالذمة باش نهديلك آخر كتاب كتبتو في طب النفس.
+- `[06:26]` **Slimen**: أيوه! لا لا إنت ماكش قاعد تخدم في مخك حتى تعرف مع النساء! والدليل أنك كتبت كتاب مرة واحدة في المسألة! هيا مبروك!
+- `[06:37]` **Guest**: يا سيدي نعلمك إلّي هالكتاب إلّي بين يديك، هذاكا باش يولي قاموس العلاقات بين الراجل والمرأة! كيما تقول إنت، guide في إلّي سيادتك سميتها مسألة.
+- `[06:49]` **Slimen**: توا شوف اش باش نقولك أستاذي: العلاقات هذيا راهي ما تفضّتش توا آلاف السنين. وزيد إحنا في بلادنا يلزمك كل عبد تعملّو guide وحدو.
+- `[07:01]` **Guest**: وإنت اش تفهم منهم هالحكايات هذوما؟ شنو؟ إنت عرّست مرة وباقي معرّس. المرأة إلّي حلّيت فيها عينيك مازلت ماخذها.
+- `[07:12]` **Guest**: اسمع يا عيش ولدي، إنت حالتك شاذة، وما عندكش الخبرة الكافية باش تنقد في الكتاب متاعي.
+- `[07:21]` **Slimen**: سامحني سامحني، لا لا لا أستاذي عيشك. أولاً الساعة، أنا عمري ما نشدّ كتاب كيف هكايا وننقده من الغلاف والعنوان متاعو برك.
+- `[07:32]` **Slimen**: هو ثمّة شكون إلّي ينقد من تزغريطة في وذنو. وثانياً لا ثانياً، على حسب تجربتي مع les patients متاعي، وقت إلّي يجيو يحكيولي على المشاكل متاعهم، وليت تقولش عليّ معرس بيهم وحدة وحدة.
+- `[07:42]` **Slimen**: هو شنوة العرس أستاذي؟ أنا بالنسبة ليّ أنا العرس، عبارة على راجل قاعد على fauteuil في الـ salon، وتجي مرتو تبدا تهرّ وتحكيلو على مشاكلها.
+- `[07:53]` **Guest**: ما في باليش بيك عندك هالنظرة الضيّقة للدرجة هذي على العرس! إنت يلزمك تقرا الكتاب متاعي، ومرتين إذا كان لزم.
+- `[08:05]` **Guest**: ولا تعرفش كيفاش؟ تاخو الحالة متاعك، وتحلّلها في كتاب.
+- `[08:12]` **Slimen**: آه؟ الحالة متاعي؟ أيه نعم. Ah bon؟ توا هكا أستاذي باقي حاقرني؟
+- `[08:21]` **Guest**: بالعكس يا لبيض! لو كان جيت حاقرك، ما نسمّيكش أمين مال متاع الجمعية متاعنا. أنا قلت، علاش ما تحاولش تعمل essai psychologique انطلاقاً من التجربة متاعك؟
+- `[08:33]` **Guest**: هالكتاب هذاكا ينجم يكون مرجع. وشكون يعرف؟ كيما دخلتك أنا للنادي متاعي، نجم نستوسطلك باش ندخلك للجامعة.
+- `[08:45]` **Slimen**: جامعة؟ إي؟ معناها نولي نقرّي؟
+- `[08:53]` **Guest**: علاش لا؟ Professeur Labiedh، شنوة إلّي ناقصك سيدي؟
+- `[08:59]` **Slimen**: C'est vrai؟ علاش لا؟ الأستاذ... سليمان لبيض!
+- `[09:06]` **Guest**: أما لا سيدي كيما تفاهمنا، ابدا في كتيبة هالكتاب هذايا وأنا نأطّرك. ووقت إلّي يحضر الكتاب، نقدموه كأطروحة متاع assistanat.
+- `[09:18]` **Slimen**: مشات معاك أستاذ! وشقولك في العنوان الآتي: المزايا النفسية للزواج الفريد!
+- `[09:28]` **Guest**: حلو ياسر! الفريد من نوعه خاصة!
+- `[09:45]` **Azza**: أي نعم سي شوهة؟
+- `[09:50]` سطيل ماء آخر يزين سعدك.
+- `[09:55]` **Azza**: راك كثرت من المشي والجي! علاش ما تطلبش الماء من الجيران الفوقانيين؟
+- `[10:01]` ما يحبّوش لالا عزة ما يحبّوش! كل ما نقولهم راني تابع خالتي جنات، طرطاف يسكروا في وجهي الباب! هيا عبّيلي سطيل يرويلي عطشي.
+- `[10:11]` **Azza**: يا ربي! ما ناقصني كان إنت! اقعد هوني ما تتحركش، هاني راجعة.
+- `[10:18]` **Janet**: عزة، شكون في الباب؟
+- `[10:24]` **Azza**: سي شوهة! يحب على سطل ماء.
+- `[10:29]` **Janet**: شوهة؟ شكون شوهة؟
+- `[10:36]` **Azza**: الناصر، الصانع متاع محسن المقاول. على ما هو النهار الكل يعمل في الشوهة، سمّاوه شوهة.
+- `[10:43]` **Azza**: يا ما لي! منين نلويلو عنكوشو! ياسر يتلصق. من الصباح وهو: هاو اعطيني سطل ماء، هاو اعطيني شربة ماء. الحق الحق، هو يكركر والمرمّة ياسر طوّلت.
+- `[10:51]` **Janet**: بالعاني يطوّل فيها، باش هكاك الكرّاي تظهرلهم خدمة كبيرة والتصليح يتكلّف برشا. وأنا عاطية الشانطي وقفة، فهمت ولاّ؟ هكاك وبرّا.
+- `[10:59]` **Janet**: معناها قد ما يزيد يبطى في الشانطي، قد ما أنا نزيد في الكراء.
+- `[11:05]` **Janet**: برّا عبّي للراجل سطل الماء. وتوا كيف يجي محسن، أتو نقولّو ينبّه على شوهة متاعو باش ينقّص من المشي والجي عليك، باهي؟
+- `[11:13]` **Sboui**: يا باجي يا باجي، شدّهم في الموطو وفيسع شوفلي فيلم باهي، أما اسمع راهو باهي، نحب جرايم وعصابة!
+- `[11:21]` **Sboui**: آه، قولي يا باجي عندكش Columbo؟
+- `[11:27]` **Beji**: ما عنديش. وشبيك تترعش؟ ولا خايف يراوك بحذايا؟ محسوب توا يقصّولك راسك!
+- `[11:34]` **Sboui**: في بالك خسران واعر! افهم يا باجي راني فاصع من الخدمة!
+- `[11:42]` **Beji**: إيه، أول مرة تفصع من الخدمة؟ ما عليناش، أما السوق تتباع بالرزانة، واللي باعك بالفول بيعو بالقشور!
+- `[12:00]` **Beji**: دكتور علي؟ إيه، très fâché يا مسطك، ما تعرفش تقرا؟
+- `[12:04]` **Sboui**: سامحني، عندك الحق... باجي!
+- `[12:08]` **Sboui**: إيه، باجي سامحني خويا، ما تنجمش تسلفني الـ lecteur DVD؟ نقرا عليه الـ film، ما عادش نحب نستعمل الـ ordinateur متاع الـ bureau.
+- `[12:15]` **Beji**: تحب زادة نزيدك تلفزة و home cinéma؟
+- `[12:19]` **Sboui**: لا لا لا، الـ DVD بركة.
+- `[12:21]` **Beji**: باهي سيدي، ارجعلي قبل ما نسكر، تو نعطيك متاع client. أما اسمع، رد بالك لا يتسرقلك!
+- `[12:29]` **Sboui**: شنو هي يتسرقلي؟ ما تستحقش تغزلي يا باجي؟
+- `[12:33]` **Beji**: آه، ياخي ما في بالكش؟ الـ traiteur المقابلني، البارح سرقولو الـ mandat متاعو م الدار، في النهار والقائلة! سرقوه!
+- `[12:41]` **Sboui**: هو؟ وشنو هو؟ فرصتك سبوعي!
+- `[12:45]` **Beji**: أما فرصة؟
+- `[12:47]` **Sboui**: شنو هو؟ لا لا شي شي، قولي باجي، قتلي سرقوه في النهار والقائلة آه؟
+- `[12:51]` **Beji**: إيه، ولا قلعو باب ولا كسرو، دخلو لدارو وهزولو الـ mandat الكل! وليذا انتي رد بالك، سمعت؟
+- `[12:58]` **Sboui**: باجي، خويا مع الـ DVD، ما تنجمش تزيد تسلفني المكبرة؟
+- `[13:04]` **Beji**: ما شفتنيش نخدم بيها؟ واش تعمل بيها انتي الساعة؟
+- `[13:09]` **Sboui**: حاجتي بيها، ما يسالش تو نرجع بعد ناخوها.
+- `[13:19]` **Guest**: وهكا موش...
+- `[13:22]` **Janet**: لا عاد سي محسن، ما تفهمناش هكا! آه، اللعب لا! مش كل يوم ترجعلي تقولي زيدني فلوس على خاطر السيمون غلا،
+- `[13:31]` **Janet**: ومرة تطلبني في تسبقة أخرى على خاطرني مغصوب! لا لا لا لا لا! آه، اللعب لا!
+- `[13:39]` **Guest**: يا لالة جنات، أنا مالول عطيت الـ devis متاعي حسب اللي شفتو، أما كي بدينا نصلحو، سامحني عاد، ظهر الخور!
+- `[13:48]` **Janet**: أنا خور؟ إن شاء الله خير، أنا خور؟
+- `[13:53]` **Guest**: السقف يا لالة! اش بيه السقف؟
+- `[13:56]` **Guest**: هيا احنا بدينا نقرقشو، والشي بدا هابط علينا كالبشكوتو! تقول كالڨوفرات!
+- `[14:05]` **Guest**: والدروج زادة، على ما فمة درجات مكسرة وعلى ما رخام حافي، وليت تقولش عليا في الزرزيحة!
+- `[14:16]` **Guest**: حتى الواحد كي يزلق، ما يلقاش باش يشد، ما هو الدربوز غايب!
+- `[14:24]` **Janet**: بي من جد نانا! المرة الأخرى خالتي فريدة متاع الثالث هبطت تقين على... قعدة!
+- `[14:36]` **Fadhila**: قعدة؟ وانتي شقاعدة تعمل هوني لالة؟
+- `[14:41]` **Janet**: إي ماني حبيت نكلم سي محسن عالصانع متاعو، تشوه هذاكا!
+- `[14:48]` **Fadhila**: اش بيه الناصر؟
+- `[14:51]` **Janet**: يقلق فيا، ضربة ضربتين وهو جايبلي سطل باش نعبيهولو! بعد حتى جار ما حب يعطينا الماء زادة، اش نعملو نحنا بربي؟
+- `[14:59]` **Guest**: ما نقعدوشي زادة فوق السطح نستناو لعل الشتاء تصب!
+- `[15:07]` **Janet**: باهي هايا باهي اسمعني يا سي محسن، اسمعني! يزينا مالضحك، نتكلم بجدي راهو! ها تو نعمل حساباتي، ونتفاهمو في الفلوس.
+- `[15:16]` **Janet**: أما آخر زيادة راهو! سمعتني ولا لا؟
+- `[15:22]` **Guest**: حاضر يا لالة. حاضر.
+- `[15:28]` **Fadhila**: سليمان؟ ما تحبش كويس تاي تعمر راسك؟
+- `[15:31]` **Slimen**: أه أمي؟ إيه يعيشك جيبلي ما يسالش.
+- `[15:36]` **Zina**: وأنا يا أمي فضيلة؟ ما تسألنيش نحب كأس تاي ولا لا؟
+- `[15:41]` **Fadhila**: ريتك تقرا ما حبيتش نقص عليك.
+- `[15:45]` **Zina**: ها، وسليمان هاوكة يكتب، شبيك قصيت عليه؟
+- `[15:50]` **Fadhila**: انتي غاطسة في مجلة، وسليمان يخدم، يجري عالخبزة! حتى لو كان الحوينة متاعك عاونتو على هم الزمان،
+- `[15:58]` **Fadhila**: الآخرة يرتاح في دارو، مش ينقب في عينيه عقابات الليالي والنوم يكبي فيه!
+- `[16:07]` **Zina**: وشكون قالك هاذيكا خدمة؟
+- `[16:11]` **Slimen**: يا زينب! يا زينب ما سبتش الخيط خلي الكبة تسرح، وانتي باقية متبشة!
+- `[16:19]` **Zina**: تي حتى هو شي ينطق!
+- `[16:36]` **Fadhila**: هاو التاي. صحة. نجم نحل التلفزة؟ قبيلة ريتك تقرا ما حبيتش نقلقك.
+- `[16:41]` **Slimen**: يعيشك أمي. إيه أمي تنجم تحل. يا بنتي يزي، انتي شنو هو هالكلام؟ وسع بالك شوية.
+- `[16:47]` **Zina**: بالي واسع! أما لحمي ياسر sensible، أنا ما نحملش الزرارق!
+- `[16:53]` **Zina**: بربي قولي، شنو هو هالخدمة l'urgente اللي مروح بيها للدار؟
+- `[17:00]` **Slimen**: زينب عاد! نبهت عليك مية ألف مرة، قتلك ما عادش تمس الفيشات متاعي وما عادش تقراهم، على خاطر فيهم أسرار مهنتي!
+- `[17:08]` **Slimen**: وهذي ماهيش خدمة هذي، أنا قاعد توة نكتب في كتاب علمي.
+- `[17:13]` **Zina**: كتاب باش تنشرو؟
+- `[17:16]` **Slimen**: لا لا لا، باش نزين بيه المكتبة!
+- `[17:19]` **Zina**: تي لا، نقصد باش تنشرو ويقراوه الناس؟
+- `[17:24]` **Slimen**: بجاه ربي قولي، عمركش سمعت بواحد نشر كتاب باش العباد ما تقراهش؟
+- `[17:29]` **Zina**: إيمالا كي انتي باش تنشرو بطبيعتك، علاش ما نقراهوش أنا من توة؟
+- `[17:34]` **Slimen**: ماو قتلك لا، معناتها لا! على خاطر اللي نكتب فيه هذايا حاجة، واللي باش ننشره حاجة أخرى.
+- `[17:41]` **Slimen**: Bon سيدي، ها تعرفش كيفاش؟ ما عاد كاتب حتى كلمة أنا، ها، فك عليك! خليني نمشي نتكب نرقد، voilà! تو غدوة كان في البيرويا نكمل خدمتي، على راحتي! ها، voilà، ها!
+- `[17:50]` **Slimen**: تصبح على خير.
+- `[17:54]` **Fadhila**: تصبح على خير وعافية بابا.
+- `[17:56]` **Zina**: أمي فضيلة، مازلت ساهرة؟ علاش تنشد؟ لا لا، هكاكه.
+- `[18:00]` **Zina**: أنا ماشية باش نرقد.
+- `[18:02]` **Fadhila**: مقواك! نرفزت راجلك وعندك قلب باش ترقد آه؟
+- `[18:06]` **Zina**: إيه، وشكون قالك اللي أنا نرفزتو؟ بلاكش من كويس التاي اللي عملتهولو إنت؟
+- `[18:14]` **Zina**: تصبح على خير.
+- `[18:17]` **Fadhila**: تصبح على خير.
+- `[18:34]` **Sboui**: إيجا هوني!
+- `[18:36]` **Azza**: آه! يا ميمتي!
+- `[18:38]` **Azza**: السبوعي! فجعتني هالسخطة هاذيا!
+- `[18:44]` **Sboui**: سامحني يا عزوزتي، غالط فيك.
+- `[18:48]` **Azza**: يا ميمتي يا ميمتي، قلبي سقط من بلاصتو! مشى في بالي شو اسمو هاذاكا، الشوهة.
+- `[18:56]` **Azza**: أوه! ياخي إنت آش تعمل هوني؟ وشبيك لابس هكا؟
+- `[19:02]` **Sboui**: لا لا، حتى شيء. قتلي مشى في بالك الشوهة؟ شكونو هذا الشوهة؟
+- `[19:10]` **Azza**: تي الشوهة الصانع متاع محسن المقاول. النهار كلو هو في جرتي، وين نمشي نلقاه في الزدافة.
+- `[19:18]` **Sboui**: أيوة، مالا ليه برشا يخدم هوني؟
+- `[19:23]` **Azza**: تي عندو أيامات ملي جابو محسن المقاول.
+- `[19:27]` **Azza**: وإنت علاش تسأل؟ تمشيش تفشخو على خاطر قاعد يقلق فيا؟
+- `[19:32]` **Sboui**: لا لا لا، نحب نلم عليه أكثر ما يمكن من المعلومات.
+- `[19:38]` **Sboui**: قلي، آخر مرة ريتو يدور هوني في الـ étage متاعنا وقتاش؟
+- `[19:44]` **Azza**: اليوم الصباح، علاه؟
+- `[19:47]` **Sboui**: إي ياسر... أيوة، وما لاحظتش عليه حاجة مش عادية؟
+- `[19:54]` **Azza**: لا، قاعد يسيب عليا في العسول متاعو كالعادة.
+- `[20:01]` **Sboui**: إي مش مهم هذاكا.
+- `[20:03]` **Azza**: شنوة؟
+- `[20:04]` **Sboui**: قصدي أنا نحب نعرف ما ريتش عليه هكا حاجة تبدلت من البارح لليوم؟ مثلا ولاشي يتكيف في الدخان الفاوح؟ ولاشي لابس حوايج باهيين جدد؟
+- `[20:16]` **Sboui**: يلزمك تعرف اللي كل الأدلة هاذيا تعاوني وتساعدني باش نلقى الخيط اللي يوصلني باش نحل بيه لغز الجريمة!
+- `[20:25]` **Azza**: يا ولدي الله يلطف بيك! شنوة اللي قاعد تحكي فيه؟ آنا جريمة؟
+- `[20:31]` **Sboui**: شوف ياخي ما في علمكش؟
+- `[20:34]` **Azza**: علمي باش؟ سمعنا الخير!
+- `[20:37]` **Sboui**: لا ما نجم نقلك شيء توا، مادام الأبحاث قاعدة جارية.
+- `[20:44]` **Sboui**: قلي ساعة، إنت وينك البارح نهار كامل؟
+- `[20:50]` **Azza**: وين عندي نمشي؟ مالدار ما خرجتش.
+- `[20:55]` **Sboui**: وعندك ما يثبت؟
+- `[20:58]` **Azza**: واه! هايكا نانا قدامك إسألها!
+- `[21:03]` **Azza**: قلي الساعة، إنت شبيك الليلة هاذي ماكش normal راك!
+- `[21:07]` **Sboui**: لا لا حتى شيء. أسمع، نحبك تقعد في داركم، ما تخرجش لمدة الـ 24 ساعة اللي جايين، حتى نحل اللغز!
+- `[21:16]` **Azza**: آنا لغز؟! إسمع إسمع، إنت ظاهرلي الأفلام اللي قاعد تكري فيها من عند الباجي ماتريكس قاعدين يقلبولك في مخك! وتوا أقلب عليا وجهك!
+- `[21:27]` **Azza**: ياخي ولينا في هالحالة هاذي؟ كل مرة طالعلي بطلعة!
+- `[22:25]` **Zina**: سليمان! سليمان! سليمان!
+- `[22:32]` **Slimen**: Oui!
+- `[22:33]` **Zina**: قوم، قوم، قوم حاجتي بيك.
+- `[22:36]` **Slimen**: إن شاء الله، إن شاء الله خير.
+- `[22:39]` **Zina**: قلي.
+- `[22:40]` **Slimen**: نعم.
+- `[22:41]` **Zina**: من وقتاش الإخلاص في العرس ولا corvée لا بد منو؟
+- `[22:47]` **Slimen**: Corvée؟ أما corvée؟
+- `[22:50]` **Zina**: وعلاش المحبة بعد العرس تولي عشرة؟
+- `[22:54]` **Slimen**: يا بنتي آنا عشرة تحكي عليها؟
+- `[22:56]` **Zina**: وكيفاش الصغيرات هما بركة اللي يكسرو الـ routine؟
+- `[23:01]` **Slimen**: Routine؟ تي أما routine يا بنتي واش يكسرو؟
+- `[23:05]` **Zina**: ما في باليش بيك قلق مني لهالدرجة!
+- `[23:09]` **Slimen**: أنا قلق منك؟ شكون قالك؟
+- `[23:12]` **Zina**: توا كنت نقرا في الـ chat متاعك!
+- `[23:15]` **Slimen**: في الـ chat؟! أبا! تتجسس عليا؟!
+- `[23:18]` **Fadhila**: سليمان! سليمان، سمعتك تعيط، لباس؟
+- `[23:23]` **Zina**: شكون توا اللي قاعد يتجسس آه؟
+- `[23:26]` **Slimen**: لا لا، حتى شيء ما فما يا أمي، حتى شيء. أرجع أرقد على روحك، أنا حلمت حلمة خايبة وكهو.
+- `[23:33]` **Slimen**: كابوس!
+- `[23:35]` **Zina**: كابوس؟ الكابوس الحقاني مزال ما بداش.
+- `[23:39]` **Slimen**: Bon، أسمع إنت. يلزمني نوضحلك حاجة بصفة نهائية. أنا راني ما قلقتش منك إنت، أنا قلقت مالعرس!
+- `[23:49]` **Zina**: آه!
+- `[23:54]` **Sboui**: يا خو! صباح الخير.
+- `[23:57]` صباح الخير.
+- `[23:58]` **Sboui**: سي محسن، bon، إيه، مش إنت المقاول؟
+- `[24:00]` **Sboui**: تصلح في البلايص؟
+- `[24:02]` **Beji**: ومش انت الفرملي متاع الطبيب ومتاع العرافة؟
+- `[24:07]` **Sboui**: إيه إيه إيه، إما هي تقعد وقور... تبع الخاص!
+- `[24:11]` **Beji**: أيوا! صار ها الخدمة هذي موجودة عندنا؟
+- `[24:15]` **Sboui**: لا لا، إما أنا نقوم بيها كهواية خاصة.
+- `[24:18]` **Beji**: هواية؟ هوايتك مفتش؟ تنجم تقول!
+- `[24:27]` **Sboui**: وهاذاكا علاش حبيت نعرف ونسألك على آك الولد، شوها، عندو مدة يخدم معاك؟
+- `[24:34]` **Beji**: قول هو الوحيد اللي قاعد يخدم معايا لتوا.
+- `[24:38]` **Sboui**: أيوا، معناتها طردت الخدامة الكل خاطر فقت بيهم يسرقو؟
+- `[24:46]` **Beji**: ليه ليه، إما على خاطر ما عادش عندي برشا شوانط.
+- `[24:50]` **Sboui**: أيوا، وعلاش ما عادش عندك برشا شوانط؟
+- `[24:53]` **Beji**: حاجة ما تهمكش!
+- `[24:55]` **Sboui**: آه إيه إيه... باهي ملا علاش اسمو شوها؟
+- `[24:59]` **Beji**: اسمو شوها على خاطر كي يعمل حاجة غالطة ولا بعوجة، انت تقول لو علاش هاكا علاش، وهو يشعل فيك فتيلة ويعملك شوها للي تولي انت بيدك تطلب منو في السماح!
+- `[25:11]` **Sboui**: زعما مش اسمو شوها بش يخبي الهوية متاعو؟
+- `[25:20]` **Beji**: قلي، سي المفتش أمبولة...
+- `[25:24]` **Sboui**: سبوعي!
+- `[25:25]` **Beji**: أمبولة! علاش تسأل ع الصانع متاعي؟ مو لاباس؟
+- `[25:30]` **Sboui**: لا لا، حتى شيء، نسأل وبرا.
+- `[25:34]` **Beji**: إياك سألت، توا نجم نمشي نقضي شوري؟
+- `[25:38]` **Sboui**: إيه إيه، تنجم تمشي.
+- `[25:41]` **Sboui**: أما اسمع، ما تبعدش لبعيد أه!
+- `[25:50]` **Fatma**: صباح الخير.
+- `[25:51]` **Amani**: صباح الخير ميامي.
+- `[25:53]` **Amani**: ميامي، نشهدلك كيفاش تنجم تقوم كل يوم الصباح بكري.
+- `[25:58]` **Fadhila**: ششش!
+- `[26:00]` **Fatma**: آه، ظاهر فيها لحمت البارح.
+- `[26:03]` **Amani**: Bien sûr لحمت! إمالا علاش بابا راقد في الصالون؟ زعما divorce، آ نو؟
+- `[26:09]` **Slimen**: شـ... آ؟ انتوما مزلتو هوني؟ قداه الوقت توا؟
+- `[26:14]` **Amani**: بابا، مش قلتلنا مش باهي النوم في الصالة، et surtout قدام التلفزة؟
+- `[26:20]` **Slimen**: يا الله غالب، البارح طاش عليا النوم في الليل، وليت جيت رقدت في الصالة هكاكا بش ما نحيرش أمكم.
+- `[26:29]` **Fadhila**: تبقى لأمكم، راهي لحمت bien!
+- `[26:33]` **Fatma**: يعيشو بابا قداش galant! هاو الكوبلويات ولا لوح! هاذايا هو الضرب الصحيح، كل واحد يخمم في الآخر ويضحي في سبيلو.
+- `[26:43]` **Slimen**: اسمع انت يا سي سبيلو، ما قعدتش تفطر؟ ما عادش بكري ع المكتب.
+- `[26:49]` **Fadhila**: شومك، انت زادة وليت تقطع لاستيك البيجاما؟
+- `[26:54]` **Slimen**: يا الله غالب يا أمي، البارح في الليل درت بقوة على جنبي اليمين ياخي لاستيك تقطع.
+- `[27:01]` **Slimen**: هاو البيجاما مهري وقديم، هذاكا من الغزول.
+- `[27:14]` **Amani**: صباح الخير ماما.
+- `[27:16]` **Zina**: صباح الخير.
+- `[27:17]` **Fatma**: صباح الخير ماما.
+- `[27:18]` **Zina**: صباح الخير.
+- `[27:19]` **Zina**: بوكم خرج؟
+- `[27:21]` **Fatma**: بونا مشا لبيت الحمام، juste قبل ما تجي أمنا تفطر.
+- `[27:25]` **Amani**: ماما، ما فيها باس كان يبدأ عندك بلام صغير هاكا نحكيو فيه مع بعضنا، enfin رانا عايلة وحدة.
+- `[27:33]` **Fadhila**: شنوا البلام؟
+- `[27:35]` **Fatma**: بلام أمي ميامي معناها problème، مشكلة، صايرة.
+- `[27:40]` **Zina**: بربي قولولي، فين تشوفو فيه البلام أه؟ خاطر أنا البلام الوحيد اللي عندي هو تنسنيس بناتي.
+- `[27:49]` **Fadhila**: بوه بوه هاني ماشية! وأنا شنو دخلني في حكاياتكم يا وخيتي؟
+- `[27:56]` **Fatma**: الداخل ما بين الظفر واللحم.
+- `[27:59]` **Fadhila**: يا خارج وبش نرتاحو منو!
+- `[28:04]` **Zina**: مو لاباس أمي فضيلة؟
+- `[28:06]` **Fadhila**: لا لاباس، متحيرة على سليمان، البارح عمل كابوس، يا لا درى وقت اللي قام يرعش فقت بيه ولا كي العادة غالبك النوم؟
+- `[28:15]` **Zina**: وأنا نجم نغلب النوم كيفك؟ تبارك الله عليك، فايقة في النهار وتسري في الليل.
+- `[28:30]` **Dalenda**: آه inspecteur، شعملت في البحث متاعك؟
+- `[28:33]` **Sboui**: تعرف ددو، حسب التحريات متاعي، السارق ما ينجم يكون كان هو.
+- `[28:41]` **Dalenda**: شكون هو؟
+- `[28:42]` **Sboui**: إيه هو، شوها، آك اللي يخدم عند المقاول متاع خالتك جنات!
+- `[28:48]` **Slimen**: صباح الخير.
+- `[28:49]` **Dalenda**: صباح الخير docteur.
+- `[28:51]` **Slimen**: أهلا بيك. شبيك انت صبحت ملفوف كانك عصبانة؟
+- `[28:56]` **Sboui**: الطبلية متاعي تمسخت ولات عطيتها بش تغسل.
+- `[29:01]` **Slimen**: باهي باهي، برا شوف طبلية من طبلياتي القدم البسها، ورد بالك تسكرلها الفلس متاعها لا تفتقها من بعضها زادة.
+- `[29:09]` **Slimen**: دلندة.
+- `[29:10]` **Dalenda**: Oui.
+- `[29:11]` **Slimen**: إيجاني من فضلك حاجتي بيك عندي ما نملي عليك.
+- `[29:13]` **Dalenda**: حاضر.
+- `[29:14]` **Dalenda**: يا لطيف يا inspecteur، عرفك فكلك الـ badge ونحالك القضية بعد ما وصلت للمجرى!
+- `[29:22]` **Sboui**: لا لا، ديما هاكا جرى، حتى في الأفلام، وين المفتش يقرب بش يحل القضية يسلطولو الـ dossier بين يديه ويعطيوه لجماعة كح ملا!
+- `[29:48]` **Sboui**: يا باجي! يا باجي شديتو!
+- `[29:51]` ياخي سيبني، الباجي متاعك، سيبني!
+- `[29:54]` **Beji**: يا ولدي! لا لا لا لا، شنوا هاذا؟ تي سيب الراجل يا سبوعي، ياخي هبلت ولا شنوا توا؟
+- `[29:57]` **Sboui**: هاهو السارق! شديتو بالكمشة!
+- `[29:59]` يا ودي إما كمشة وإما سارق؟ جيت نعبي في السـ...
+- `[30:00]` **Beji**: تي استنّى!
+- `[30:01]` **Sboui**: هاها جاي معايا أنا، ورجعت إلى مكان الجريمة!
+- `[30:05]` **Beji**: يا ودّي أما جريمة صلّي عالنبي!
+- `[30:07]` **Sboui**: ومازلت تناكر؟ هات تشوف!
+- `[30:09]` **Slimen**: يا السبوعي فهّمني الساعة شنية الحكاية؟
+- `[30:12]` **Sboui**: ما يعجبكشي توا؟ يجيك البلا يا غافل! هاني قمت عملتلو جولة توا.
+- `[30:16]` **Sboui**: وفّيت تباليس، ماكش بش تقر؟ إيجا معايا!
+- `[30:20]` **Slimen**: يا السبوعي وين هاز الراجل توا؟ وين هازّو؟
+- `[30:23]` **Sboui**: يا حاج! يا حاج! أطلّ وري!
+- `[30:27]` باهي سيدي، هاو جيت.
+- `[30:30]` **Sboui**: يمسّيك حاج!
+- `[30:32]` **Sboui**: معاك المفتش السبوعي! هيا مشّي بشارة!
+- `[30:34]` **Sboui**: السيد اللي سرقلك الماندا متاعك شدّيناه!
+- `[30:37]` آه تحكي على الماندا؟ لا لا وليدي ما تسرقتش!
+- `[30:42]` ماني طلعت خبيتها تحت الجرّاية متاعي ونسيت، مشى في بالي تسرقت. سامحوني، أيا في الأمان.
+- `[30:48]` **Beji**: تسيّب عاد! تسيّب! شفت؟ شفت طلعت السرقة ما منها حتى شيء!
+- `[30:53]` **Beji**: علاش تحب توحّل في راسي السرقة؟ شعملتلك أنا علاش؟ علاش؟
+- `[30:56]` **Slimen**: يا باجي علاش ما قلتليش؟
+- `[30:58]` **Beji**: هو محرّمني عليك تجيب عباية؟ وقتاش تحبني نقولك وقتاش؟ أبعّد، جابك ربي!
+- `[31:04]` **Beji**: أنا توا بش نورّيك الشوهة كيفاش بش يعملك شوهة!
+- `[31:08]` **Beji**: أنا توا بش نهزّك للمركز ونشكي بيك!
+- `[31:12]` **Sboui**: لا لا لا لا!
+- `[31:14]` **Slimen**: يا باجي صلّي عالنبي! في سوء تفاهم وبرا على خاطري، السبوعي ما يقصدش راهو!
+- `[31:18]` **Slimen**: شدّ يا سيدي هاو عشرة آلاف، هيا وطاح الكف على ضرّو وهيا برا عاد، إيه!
+- `[31:23]` **Beji**: باهي، بش نسامحو على خاطرك، أما بشرط: يزيد يكملّي حاجة أخرى!
+- `[31:28]` **Beji**: كل يوم نجي نعبّي من عندو الماء حتى لين يوفى الشهر!
+- `[31:32]` **Sboui**: بدّيت، بدّيت... تفتّش...
+- `[31:35]` **Beji**: تحيّاتي يا سيدي المفتش!
+- `[31:37]` **Sboui**: مو كله من أفلامك يا باجي!
+- `[32:57]` عمري...
+- `[32:58]` **Zina**: آش قال سلومة؟
+- `[33:00]` **Slimen**: الواحد آش بش يقول قدام هالكلام الحلو هذا؟
+- `[33:15]` شوف شوف شوف، شوفلي حل، شوفلي حل!
+- `[33:23]` شوف شوف شوف، شوفلي حل، شوفلي حل!
+- `[33:31]` شوف شوف شوف، شوفلي حل، شوفلي حل!
+- `[33:59]` شوف شوف شوف، شوفلي حل، شوفلي حل!

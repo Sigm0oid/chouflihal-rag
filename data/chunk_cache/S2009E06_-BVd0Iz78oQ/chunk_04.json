@@ -1,0 +1,580 @@
+{
+  "lines": [
+    {
+      "end_sec": 9,
+      "speaker": "Sboui",
+      "start_sec": 0,
+      "text": "إنت يخرج معاك على خاطر... بعد يوصلك إنت هوني، ويستناها هي حتى لين تهبطله، ويوصلها هي يا ندرى وين."
+    },
+    {
+      "end_sec": 12,
+      "speaker": "Patient",
+      "start_sec": 9,
+      "text": "واه! على شكون تحكي؟"
+    },
+    {
+      "end_sec": 17,
+      "speaker": "Sboui",
+      "start_sec": 12,
+      "text": "على شكون، على شكون، على شكون... على صونيا!"
+    },
+    {
+      "end_sec": 19,
+      "speaker": "Patient",
+      "start_sec": 17,
+      "text": "شكون صونيا؟"
+    },
+    {
+      "end_sec": 24,
+      "speaker": "Sboui",
+      "start_sec": 19,
+      "text": "سارة، إنت ما في بالكش بحكاية صونيا؟"
+    },
+    {
+      "end_sec": 27,
+      "speaker": "Patient",
+      "start_sec": 24,
+      "text": "ليه، ما في بالي بحد شي."
+    },
+    {
+      "end_sec": 33,
+      "speaker": "Slimen",
+      "start_sec": 27,
+      "text": "والله يهلكك يا باجي... ويدبّتك برايك!"
+    },
+    {
+      "end_sec": 38,
+      "speaker": "Patient",
+      "start_sec": 33,
+      "text": "شفما docteur؟ فما حكاية أخرى غير إنه يحب يهزني معاه للحمامات نعديو week-end؟"
+    },
+    {
+      "end_sec": 44,
+      "speaker": "Slimen",
+      "start_sec": 38,
+      "text": "سارة... والله يهلكك يا سبوعي، لا تربحك ولا تشهد!"
+    },
+    {
+      "end_sec": 49,
+      "speaker": "Patient",
+      "start_sec": 44,
+      "text": "تي شنوة docteur، شنيا حكاية صونيا هاذي أمان docteur احكيلي!"
+    },
+    {
+      "end_sec": 54,
+      "speaker": "Slimen",
+      "start_sec": 49,
+      "text": "آه ملالا... آه ملالا..."
+    },
+    {
+      "end_sec": 66,
+      "speaker": "Zina",
+      "start_sec": 55,
+      "text": "تهنّى يا madame، نصيّف ساعة وتكون الـ commande عندك، وبربي سامحنا على الـ retard آه. في الأمان يعيشك، يعيشك."
+    },
+    {
+      "end_sec": 73,
+      "speaker": "Zina",
+      "start_sec": 67,
+      "text": "أمي فضيلة، شنعمللها أنا توا madame جمعة؟ شكون باش يوصّلها الـ commande متاعها؟"
+    },
+    {
+      "end_sec": 76,
+      "speaker": "Zina",
+      "start_sec": 74,
+      "text": "كلثوم!"
+    },
+    {
+      "end_sec": 80,
+      "speaker": "Kalthoum",
+      "start_sec": 76,
+      "text": "آه madame زينب آه! كلّه إلّا الدوران ع الديار، راهو نقولّك!"
+    },
+    {
+      "end_sec": 83,
+      "speaker": "Zina",
+      "start_sec": 81,
+      "text": "أمي فضيلة!"
+    },
+    {
+      "end_sec": 85,
+      "speaker": "Fadhila",
+      "start_sec": 83,
+      "text": "لا عاد بنيتي، هذاكا اللي ما زال!"
+    },
+    {
+      "end_sec": 91,
+      "speaker": "Zina",
+      "start_sec": 85,
+      "text": "تي لا، كنت باش نقولّك عينك على الـ téléphone والكمندات، أتّا ونهز نوصّلهم أنا بروحي."
+    },
+    {
+      "end_sec": 99,
+      "speaker": "Zina",
+      "start_sec": 96,
+      "text": "إنت أماني؟"
+    },
+    {
+      "end_sec": 101,
+      "speaker": "Kalthoum",
+      "start_sec": 99,
+      "text": "أمّادوجة جات!"
+    },
+    {
+      "end_sec": 103,
+      "speaker": "Fadhila",
+      "start_sec": 101,
+      "text": "أيا باهي."
+    },
+    {
+      "end_sec": 106,
+      "speaker": "Zina",
+      "start_sec": 103,
+      "text": "مرحبا مرحبا بأمّادوجة!"
+    },
+    {
+      "end_sec": 110,
+      "speaker": "Guest",
+      "start_sec": 106,
+      "text": "Oh là là! أوف أوف أوف أوف!"
+    },
+    {
+      "end_sec": 113,
+      "speaker": "Zina",
+      "start_sec": 110,
+      "text": "لاباس عليك؟"
+    },
+    {
+      "end_sec": 123,
+      "speaker": "Guest",
+      "start_sec": 113,
+      "text": "جابك ربي ماما، جابك ربي ماما! Écoute-moi bien زينوبة، c'est fini، أنا ما عادش باش نوصّل حتى كمندة، ساقيّ تقطّعت!"
+    },
+    {
+      "end_sec": 125,
+      "speaker": "Zina",
+      "start_sec": 123,
+      "text": "أمان ماما!"
+    },
+    {
+      "end_sec": 135,
+      "speaker": "Guest",
+      "start_sec": 125,
+      "text": "بربي قوللي، لازم هكا توصلولهم الكمندات لديارهم؟ تي ماو خلّيهم يجيو لهوني ويهزّوا حلوهم كي الناس الكل!"
+    },
+    {
+      "end_sec": 147,
+      "speaker": "Zina",
+      "start_sec": 136,
+      "text": "يا ماما، ماني قلتلك فكرة الـ livraison à domicile هي اللي كثّرتلي الكليونات متاعي! نحب نستغل الفرصة قبل ما ينقّلوا عليّ وتولي الحكاية عادية."
+    },
+    {
+      "end_sec": 156,
+      "speaker": "Guest",
+      "start_sec": 147,
+      "text": "Donc شوفوا coursier، اعملوله شهرية، يكون هكا beau gosse, sympathique، آه؟"
+    },
+    {
+      "end_sec": 165,
+      "speaker": "Guest",
+      "start_sec": 156,
+      "text": "أمني الكمندات ما يوليوا double، وتتنظموا خير، وترتّحونا احنا!"
+    },
+    {
+      "end_sec": 173,
+      "speaker": "Kalthoum",
+      "start_sec": 165,
+      "text": "والله قلتي الحق أمّادوجة! أنا يظهرلي فاطمة وأماني هجّوا م الدار باش ما عادوش يوصّلوا!"
+    },
+    {
+      "end_sec": 175,
+      "speaker": "Zina",
+      "start_sec": 173,
+      "text": "كلثوم! تلهى بحوايجك!"
+    },
+    {
+      "end_sec": 178,
+      "speaker": "Kalthoum",
+      "start_sec": 175,
+      "text": "حوايجي نغارين ما يحبوش شكون يتلهى بيهم!"
+    },
+    {
+      "end_sec": 183,
+      "speaker": "Zina",
+      "start_sec": 178,
+      "text": "ها يزّي م التزمير! كانك ع الـ commande تو نهزها وحدي."
+    },
+    {
+      "end_sec": 189,
+      "speaker": "Guest",
+      "start_sec": 184,
+      "text": "زينوبتي ما تغشّش، كان تحب نجي معاك نجي آه!"
+    },
+    {
+      "end_sec": 196,
+      "speaker": "Patient",
+      "start_sec": 192,
+      "text": "صباح الخير، هذا cabinet docteur سليمان الأبيض؟"
+    },
+    {
+      "end_sec": 203,
+      "speaker": "Sboui",
+      "start_sec": 196,
+      "text": "آه... إيه، هاذي هي صالة الـ attente متاع الـ docteur... دقيقة واحدة."
+    },
+    {
+      "end_sec": 207,
+      "speaker": "Sboui",
+      "start_sec": 204,
+      "text": "مدام نرجس؟"
+    },
+    {
+      "end_sec": 209,
+      "speaker": "Patient",
+      "start_sec": 207,
+      "text": "لا، مدام لمياء."
+    },
+    {
+      "end_sec": 213,
+      "speaker": "Sboui",
+      "start_sec": 209,
+      "text": "تفضل ارتاح ما بين خرجت الـ secrétaire من عند الـ docteur."
+    },
+    {
+      "end_sec": 216,
+      "speaker": "Patient",
+      "start_sec": 213,
+      "text": "عندها برشا بحذاه؟"
+    },
+    {
+      "end_sec": 219,
+      "speaker": "Sboui",
+      "start_sec": 216,
+      "text": "إيه، يجي ربع ساعة."
+    },
+    {
+      "end_sec": 221,
+      "speaker": "Patient",
+      "start_sec": 219,
+      "text": "وشتعمل بحذاه؟"
+    },
+    {
+      "end_sec": 225,
+      "speaker": "Sboui",
+      "start_sec": 221,
+      "text": "ما نعرفش، الـ docteur قالّي اخرج وسكّر وراك الباب، خرجت."
+    },
+    {
+      "end_sec": 227,
+      "speaker": "Patient",
+      "start_sec": 225,
+      "text": "ما تقوليش سكّرته بالمفتاح!"
+    },
+    {
+      "end_sec": 231,
+      "speaker": "Sboui",
+      "start_sec": 227,
+      "text": "وما نعرفش هكاكا، تو تخرج هي اسألها!"
+    },
+    {
+      "end_sec": 234,
+      "speaker": "Patient",
+      "start_sec": 231,
+      "text": "بالله قوللي شمدخّلني أنا توا؟"
+    },
+    {
+      "end_sec": 238,
+      "speaker": "Patient",
+      "start_sec": 235,
+      "text": "يااه! شو كيفاش..."
+    },
+    {
+      "end_sec": 241,
+      "speaker": "Sboui",
+      "start_sec": 238,
+      "text": "مدام لمياء؟"
+    },
+    {
+      "end_sec": 242,
+      "speaker": "Patient",
+      "start_sec": 241,
+      "text": "إيه."
+    },
+    {
+      "end_sec": 246,
+      "speaker": "Sboui",
+      "start_sec": 242,
+      "text": "Docteur، مدام لمياء وصلت. باهي، الله يبارك."
+    },
+    {
+      "end_sec": 249,
+      "speaker": "Sboui",
+      "start_sec": 246,
+      "text": "تفضل مدام، هاو يستنى فيك."
+    },
+    {
+      "end_sec": 251,
+      "speaker": "Patient",
+      "start_sec": 249,
+      "text": "Merci."
+    },
+    {
+      "end_sec": 257,
+      "speaker": "Sboui",
+      "start_sec": 251,
+      "text": "مدام كاريّة... تي مدام لمياء، تسلّفلي الجريدة نقراها وبعد نرجّعهالك؟"
+    },
+    {
+      "end_sec": 263,
+      "speaker": "Patient",
+      "start_sec": 257,
+      "text": "لا، ما نجمش نسلفك الجريدة على خاطر فيها الـ poster متاع الدندوك، وأنا وعدت ولدي باش نهزله الـ poster."
+    },
+    {
+      "end_sec": 266,
+      "speaker": "Sboui",
+      "start_sec": 263,
+      "text": "وولدك مغروم بالدندوك؟"
+    },
+    {
+      "end_sec": 268,
+      "speaker": "Patient",
+      "start_sec": 266,
+      "text": "إيه، وأنا زادة!"
+    },
+    {
+      "end_sec": 270,
+      "speaker": "Sboui",
+      "start_sec": 268,
+      "text": "تعرف شكون الدندوك الأصلاني؟"
+    },
+    {
+      "end_sec": 271,
+      "speaker": "Patient",
+      "start_sec": 270,
+      "text": "شكون؟"
+    },
+    {
+      "end_sec": 273,
+      "speaker": "Sboui",
+      "start_sec": 271,
+      "text": "هذا!"
+    },
+    {
+      "end_sec": 277,
+      "speaker": "Patient",
+      "start_sec": 273,
+      "text": "ما ظهرليش... ما تشبهلوش حتى طرف!"
+    },
+    {
+      "end_sec": 284,
+      "speaker": "Sboui",
+      "start_sec": 277,
+      "text": "دندوك! سمعتش قالت؟ ما تشبهلوش! عطّروليا بالشكون الصحيح!"
+    },
+    {
+      "end_sec": 289,
+      "speaker": "Sboui",
+      "start_sec": 284,
+      "text": "دندو... دندو... شبيك لاباس؟ ياخي شعقدك سيدي خويا؟"
+    },
+    {
+      "end_sec": 292,
+      "speaker": "Dalenda",
+      "start_sec": 289,
+      "text": "ما عاد فيها لا حكاية لا تحكي!"
+    },
+    {
+      "end_sec": 301,
+      "speaker": "Sboui",
+      "start_sec": 292,
+      "text": "تحكيلي ددو أمّان، ونوعدك والله ما عادش نحكي لحتى حدّ... قصدي ما عادش نخلّي حتى حدّ يصلّبني على راسي."
+    },
+    {
+      "end_sec": 309,
+      "speaker": "Slimen",
+      "start_sec": 302,
+      "text": "مرحبا بيك يا madame، كي سبّة جيت؟ فما حاجة مقلقتك؟"
+    },
+    {
+      "end_sec": 312,
+      "speaker": "Patient",
+      "start_sec": 309,
+      "text": "ياخي مش باش تسكر الباب بالمفتاح؟"
+    },
+    {
+      "end_sec": 316,
+      "speaker": "Slimen",
+      "start_sec": 312,
+      "text": "آه؟ نسكر الباب بالمفتاح؟ ولواه madame؟"
+    },
+    {
+      "end_sec": 319,
+      "speaker": "Patient",
+      "start_sec": 316,
+      "text": "لا، على خاطر الشاوش متاعك قاللي..."
+    },
+    {
+      "end_sec": 323,
+      "speaker": "Slimen",
+      "start_sec": 319,
+      "text": "نو نو نو نو نو، يعيشك، السيد هذاكا من المستحسن ما تاخوش عليه!"
+    },
+    {
+      "end_sec": 329,
+      "speaker": "Patient",
+      "start_sec": 323,
+      "text": "حتى أنا هذاكا شقلت! تعرف شقاللي زادة؟ قاللي اللي هو في الأصل الدندوك!"
+    },
+    {
+      "end_sec": 335,
+      "speaker": "Slimen",
+      "start_sec": 329,
+      "text": "يا madame، يا madame، bon يعيشك، من فضلك ماذا بينا نحكيو ع الشي اللي يهمنا."
+    },
+    {
+      "end_sec": 347,
+      "speaker": "Patient",
+      "start_sec": 335,
+      "text": "Bon عندك الحق docteur، أنا جيتك اليوم باش تعملي consultation، أما سامحني قبل باش نسألك سؤال: ياخي الشاوش اللي لبرا مش هو خوك اللي ريته معاك المرة اللي فاتت في الـ hôtel؟"
+    },
+    {
+      "end_sec": 354,
+      "speaker": "Slimen",
+      "start_sec": 347,
+      "text": "يا madame، يفضلك، احنا رانا في وسط consultation توا، باش نحكيو ع الشي اللي مقلقك."
+    },
+    {
+      "end_sec": 356,
+      "speaker": "Patient",
+      "start_sec": 354,
+      "text": "باهي باهي docteur سامحني، هاني نسمع فيك."
+    },
+    {
+      "end_sec": 359,
+      "speaker": "Slimen",
+      "start_sec": 356,
+      "text": "Bon، ناخذو الفيشة... مدام لمياء، n'est-ce pas؟"
+    },
+    {
+      "end_sec": 360,
+      "speaker": "Patient",
+      "start_sec": 359,
+      "text": "إيه."
+    }
+  ],
+  "scenes": [
+    {
+      "characters": [
+        "Slimen",
+        "Sboui",
+        "Patient"
+      ],
+      "end_sec": 54,
+      "location": "Slimen's clinic office",
+      "start_sec": 0,
+      "summary_en": "Sboui gossips in Slimen's clinic with a patient named Sara, revealing that her partner drops her off and waits to pick up another woman named Sonia. Shocked, Sara demands to know who Sonia is and whether there is more going on beyond their planned weekend trip to Hammamet, while a panicked Slimen curses Beji and Sboui under his breath and buries his face in his hands.",
+      "summary_fr": "Sboui commère dans le cabinet de Slimen avec une patiente prénommée Sara, lui révélant que son compagnon la dépose puis attend une certaine Sonia pour l'emmener ailleurs. Choquée, Sara exige de savoir qui est Sonia et s'il y a autre chose derrière leur projet de week-end à Hammamet, tandis que Slimen, paniqué, maudit Béji et Sboui à voix basse et se prend la tête entre les mains.",
+      "tags": [
+        "Sboui gossip",
+        "Sonia affair",
+        "Hammamet weekend",
+        "Sara patient",
+        "Slimen panic",
+        "Beji blame",
+        "commérage cabinet",
+        "سليمان والسبوعي",
+        "حكاية صونيا",
+        "ويكاند الحمامات",
+        "sboui gaffe",
+        "sonia hammamet"
+      ],
+      "title_en": "Sboui spills the secret about Sonia to Sara",
+      "title_fr": "Sboui révèle l'histoire de Sonia à Sara"
+    },
+    {
+      "characters": [
+        "Zina",
+        "Fadhila",
+        "Kalthoum",
+        "Guest"
+      ],
+      "end_sec": 189,
+      "location": "Slimen's house",
+      "start_sec": 55,
+      "summary_en": "At Slimen's house, Zina reassures a customer (Madame Jomaa) by phone about a delayed pastry order, then struggles to find someone to deliver it after Kalthoum and Fadhila refuse. Zina's mother Ma Douja arrives exhausted from delivering orders, refuses to carry any more (\"my legs are broken\"), and urges Zina to hire a handsome, friendly courier on a monthly salary, while Kalthoum jokes that Amani and Fatma fled to avoid deliveries before Zina decides to deliver the order herself.",
+      "summary_fr": "Chez Slimen, Zina rassure une cliente (Madame Jomaa) au téléphone au sujet d'une commande de gâteaux en retard, puis cherche en vain quelqu'un pour la livrer après le refus de Kalthoum et Fadhila. Ma Douja, la mère de Zina, arrive épuisée par les livraisons, déclare qu'elle arrête tout et conseille d'embaucher un coursier beau gosse et sympathique, tandis que Kalthoum plaisante qu'Amani et Fatma ont fui pour éviter les livraisons et que Zina décide d'y aller elle-même.",
+      "tags": [
+        "Zina pastry business",
+        "home delivery crisis",
+        "Ma Douja exhausted",
+        "hire handsome courier",
+        "Kalthoum sassy joke",
+        "livraison à domicile",
+        "coursier beau gosse",
+        "زينة والكمندات",
+        "حلو زينب",
+        "أمادوجة ساقي تقطعت",
+        "zina livraison",
+        "ma douja coursier"
+      ],
+      "title_en": "Zina's pastry delivery crisis and Ma Douja quitting",
+      "title_fr": "Crise des livraisons de gâteaux de Zina et démission de Ma Douja"
+    },
+    {
+      "characters": [
+        "Sboui",
+        "Patient",
+        "Dalenda"
+      ],
+      "end_sec": 301,
+      "location": "Slimen's clinic waiting room",
+      "start_sec": 192,
+      "summary_en": "A new patient, Madame Lamia, arrives at Dr. Slimen Labiadh's clinic and hears from Sboui that secretary Dalenda has been inside Slimen's office behind a closed door for fifteen minutes. While waiting, Sboui tries to borrow Lamia's newspaper containing a \"Dandouk\" poster for her son and jokingly points to Dalenda as the real Dandouk—prompting Lamia to say she looks nothing like him—just before Dalenda emerges sobbing uncontrollably and refuses to confide in Sboui.",
+      "summary_fr": "Une nouvelle patiente, Madame Lamia, arrive au cabinet du Dr Slimen Labiadh et apprend par Sboui que la secrétaire Dalenda est enfermée avec le docteur depuis un quart d'heure. Sboui tente d'emprunter le journal de Lamia contenant le poster de Dandouk pour son fils et prétend en plaisantant que Dalenda est le vrai Dandouk, avant que celle-ci ne sorte en sanglots et refuse de se confier à lui.",
+      "tags": [
+        "waiting room",
+        "Madame Lamia",
+        "Dalenda crying",
+        "Dandouk poster",
+        "newspaper joke",
+        "locked door rumor",
+        "salle d'attente",
+        "secrétaire en pleurs",
+        "بوستار الدندوك",
+        "دلندة تبكي",
+        "sboui dandouk",
+        "madame lamia cabinet"
+      ],
+      "title_en": "Madame Lamia waits while Sboui teases Dalenda about Dandouk",
+      "title_fr": "Madame Lamia attend pendant que Sboui taquine Dalenda sur Dandouk"
+    },
+    {
+      "characters": [
+        "Slimen",
+        "Patient"
+      ],
+      "end_sec": 360,
+      "location": "Slimen's clinic office",
+      "start_sec": 302,
+      "summary_en": "Entering Slimen's office for her consultation, Madame Lamia asks whether he intends to lock the door with a key and repeats Sboui's claims about locking the secretary inside and being the original Dandouk. Exasperated, Slimen tells her to ignore Sboui and focus on her consultation, only for Lamia to ask if the receptionist outside is the same brother she saw with Slimen at a hotel previously, prompting Slimen to steer back to opening her patient file.",
+      "summary_fr": "En entrant dans le bureau de Slimen pour sa consultation, Madame Lamia lui demande s'il compte fermer la porte à clé et rapporte les propos de Sboui sur la secrétaire et sur Dandouk. Exaspéré, Slimen lui demande de ne pas prêter attention à Sboui, mais Lamia lui demande alors si le réceptionniste n'est pas le frère qu'elle a vu avec lui à l'hôtel, obligeant Slimen à recentrer l'entretien sur son dossier médical.",
+      "tags": [
+        "psychotherapy consultation",
+        "locked door misunderstanding",
+        "hotel encounter question",
+        "Sboui embarrassment",
+        "patient file intake",
+        "consultation psychiatre",
+        "porte fermée à clé",
+        "استشارة نفسية",
+        "فندق سليمان وسبوعي",
+        "سليمان والفيشة",
+        "slimen consultation lamia",
+        "sboui hotel"
+      ],
+      "title_en": "Madame Lamia questions Slimen about locked doors and the hotel",
+      "title_fr": "Madame Lamia interroge Slimen sur la porte à clé et l'hôtel"
+    }
+  ]
+}

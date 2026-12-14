@@ -1,0 +1,136 @@
+{
+  "lines": [
+    {
+      "end_sec": 2,
+      "speaker": "Slimen",
+      "start_sec": 0,
+      "text": "حتى عظمة ما نعرفش نفقسها."
+    },
+    {
+      "end_sec": 9,
+      "speaker": "Fadhila",
+      "start_sec": 2,
+      "text": "بسم الله على ولدي من قضية الدار! بهيشي للا، احنا عندنا كل حاجة في بلاصتها، الراجل راجل والمرا مرا."
+    },
+    {
+      "end_sec": 15,
+      "speaker": "Zina",
+      "start_sec": 9,
+      "text": "إيه يا مي فضيلة، هذاكا زمان يا حسرة عليه، قبل ما تولي تلفزة بالـ couleur."
+    },
+    {
+      "end_sec": 18,
+      "speaker": "Slimen",
+      "start_sec": 15,
+      "text": "اسمع، أنا لم ولن نحط يدي في القضية."
+    },
+    {
+      "end_sec": 26,
+      "speaker": "Fadhila",
+      "start_sec": 18,
+      "text": "عمري ما كنت نتصور إلّي سلملم macho لها الدرجة. تي خمسة وخميس على ولدي!"
+    },
+    {
+      "end_sec": 33,
+      "speaker": "Unknown",
+      "start_sec": 30,
+      "text": "شوفلي حل!"
+    },
+    {
+      "end_sec": 58,
+      "speaker": "Unknown",
+      "start_sec": 51,
+      "text": "شوف، شوفلي حل، شوف، شوفلي حل."
+    },
+    {
+      "end_sec": 66,
+      "speaker": "Unknown",
+      "start_sec": 58,
+      "text": "شوف، شوفلي حل، شوف، شوفلي حل."
+    },
+    {
+      "end_sec": 74,
+      "speaker": "Unknown",
+      "start_sec": 66,
+      "text": "شوف شوف شوف، شوف شوف شوف، شوفلي حل، شوف شوف، شوفلي حل."
+    },
+    {
+      "end_sec": 81,
+      "speaker": "Unknown",
+      "start_sec": 74,
+      "text": "شوف شوف شوف، شوف شوف شوف، شوفلي حل، شوف شوف، شوفلي حل."
+    },
+    {
+      "end_sec": 89,
+      "speaker": "Unknown",
+      "start_sec": 81,
+      "text": "شوف، شوفلي حل، شوف، شوفلي حل."
+    },
+    {
+      "end_sec": 97,
+      "speaker": "Unknown",
+      "start_sec": 89,
+      "text": "شوف، شوفلي حل، شوف، شوفلي حل."
+    },
+    {
+      "end_sec": 118,
+      "speaker": "Unknown",
+      "start_sec": 109,
+      "text": "شوفلي حل! شوفلي حل!"
+    }
+  ],
+  "scenes": [
+    {
+      "characters": [
+        "Slimen",
+        "Fadhila",
+        "Zina"
+      ],
+      "end_sec": 28,
+      "location": "Slimen's house",
+      "start_sec": 0,
+      "summary_en": "Slimen insists he does not even know how to crack an egg and firmly refuses to ever help with household chores. Fadhila defends him, declaring that men and women each have their proper place, while Zina sarcastically replies that those old-fashioned days ended before television came in color, prompting Fadhila to admire how macho Slimen is and ward off the evil eye.",
+      "summary_fr": "Slimen affirme qu'il ne sait même pas casser un œuf et jure qu'il ne fera jamais les tâches ménagères. Fadhila le défend en soutenant que chacun a sa place entre hommes et femmes, tandis que Zina réplique avec ironie que cette époque est révolue depuis l'arrivée de la télévision en couleur, amenant Fadhila à s'émerveiller du côté macho de son fils.",
+      "tags": [
+        "household chores",
+        "gender roles",
+        "macho husband",
+        "cracking an egg",
+        "color television",
+        "tâches ménagères",
+        "rôles homme femme",
+        "télévision couleur",
+        "قضية الدار",
+        "الراجل راجل والمرا مرا",
+        "خمسة وخميس على ولدي",
+        "9adhyet eddar",
+        "errajel rajel wel mra mra",
+        "choufli hal S2007E18"
+      ],
+      "title_en": "Slimen Refuses Housework as Fadhila Praises His Machismo",
+      "title_fr": "Slimen refuse les tâches ménagères et Fadhila vante son côté macho"
+    },
+    {
+      "characters": [],
+      "end_sec": 120,
+      "location": "Closing credits",
+      "start_sec": 28,
+      "summary_en": "A brief comedic musical sting transitions from Slimen's living room into the episode's closing credits. The upbeat Choufli Hal theme song plays with brass, percussion, and the chorus chanting \"Choufli hal\" until the end of the episode.",
+      "summary_fr": "Une courte virgule musicale humoristique assure la transition vers le générique de fin de l'épisode. La chanson thème entraînante de Choufli Hal résonne avec les cuivres, les percussions et le refrain « Choufli hal » jusqu'à la fin.",
+      "tags": [
+        "closing credits",
+        "theme song",
+        "outro music",
+        "générique de fin",
+        "chanson thème",
+        "شوفلي حل",
+        "جنيريك النهاية",
+        "أغنية شوفلي حل",
+        "generique choufli hal",
+        "choufli hal outro"
+      ],
+      "title_en": "Closing Credits and Choufli Hal Theme Song",
+      "title_fr": "Générique de fin et chanson thème de Choufli Hal"
+    }
+  ]
+}

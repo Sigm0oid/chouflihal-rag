@@ -1,0 +1,483 @@
+{
+  "lines": [
+    {
+      "end_sec": 4,
+      "speaker": "Zina",
+      "start_sec": 0,
+      "text": "سليمان، عاد على الأقل... أهلا ماما! إيه! سلملم، شوف شـ جابت ماما!"
+    },
+    {
+      "end_sec": 11,
+      "speaker": "Slimen",
+      "start_sec": 4,
+      "text": "أه؟ لا ما حقوش!"
+    },
+    {
+      "end_sec": 15,
+      "speaker": "Zina",
+      "start_sec": 11,
+      "text": "C'est pour toi. Merci ماما! Alors سلملم..."
+    },
+    {
+      "end_sec": 21,
+      "speaker": "Slimen",
+      "start_sec": 15,
+      "text": "أمان، أمان، أمان نسيبتي! هاوكا تمشي للـ voyage وما تعلمناش؟"
+    },
+    {
+      "end_sec": 29,
+      "speaker": "Janet",
+      "start_sec": 21,
+      "text": "Mais non! هاذم كانو كادوات جبتهم أنا لزينوبة من الـ voyage متاعي الآخراني ونسيتهم في الدار."
+    },
+    {
+      "end_sec": 34,
+      "speaker": "Slimen",
+      "start_sec": 29,
+      "text": "أه، إن شاء الله اللي يبل بنتك يرش نسيبك!"
+    },
+    {
+      "end_sec": 41,
+      "speaker": "Zina",
+      "start_sec": 34,
+      "text": "شنوة سليمان؟ ياخي مستخسر فيا حتى كادوات من عند ماما؟ وأنا م الصباح نعاني وحدي في الكوجينة!"
+    },
+    {
+      "end_sec": 48,
+      "speaker": "Janet",
+      "start_sec": 41,
+      "text": "حقا يا زينوبة، إتهنى! هاوكا لقيت شكون باش يعاونكم في الدار، كيما تفاقنا قبيلة في التليفون."
+    },
+    {
+      "end_sec": 52,
+      "speaker": "Slimen",
+      "start_sec": 48,
+      "text": "Merci ماما. شنوة؟ هاي ما تقولوليش عندي casting جديد زادة العشية!"
+    },
+    {
+      "end_sec": 61,
+      "speaker": "Zina",
+      "start_sec": 52,
+      "text": "شنو تحبني نعمل تراه؟ قول لي شنو اللي يلزمني نعمل، هاه؟ ماما، هاي تجي تعاوني في الكوجينة؟"
+    },
+    {
+      "end_sec": 65,
+      "speaker": "Janet",
+      "start_sec": 61,
+      "text": "Bien sûr ma chérie, bien sûr!"
+    },
+    {
+      "end_sec": 74,
+      "speaker": "Zina",
+      "start_sec": 65,
+      "text": "ماما، شنو اللي جبتهولي هذايا؟ ياخي ما وصيتكش على الكوتلات والروز وسلاطة مشوية؟"
+    },
+    {
+      "end_sec": 83,
+      "speaker": "Janet",
+      "start_sec": 74,
+      "text": "اسكتي الله يهديك! الـ traiteur تبارك الله محبي، لقيت الكوتلات وفات، والـ brochette وفات، حتى الروز وفى!"
+    },
+    {
+      "end_sec": 88,
+      "speaker": "Zina",
+      "start_sec": 83,
+      "text": "يا ربي، باش نعمل؟ معناتها جبت لي كان الدجاج والـ frites؟"
+    },
+    {
+      "end_sec": 91,
+      "speaker": "Janet",
+      "start_sec": 88,
+      "text": "Non، وسلاطة فقوس!"
+    },
+    {
+      "end_sec": 99,
+      "speaker": "Slimen",
+      "start_sec": 91,
+      "text": "Oui دالندا؟ لا لا لا ما يسالش، مازلت ما بديتش نفطر. Oui، شكون هذا؟"
+    },
+    {
+      "end_sec": 108,
+      "speaker": "Slimen",
+      "start_sec": 99,
+      "text": "أي، إيه شبيه؟ اسمع اسمع، قول له يجي غدوة، أه؟ اسمع دالندا، روح أنت، يزيك. أي، شهية طيبة، بالسلامة."
+    },
+    {
+      "end_sec": 115,
+      "speaker": "Slimen",
+      "start_sec": 108,
+      "text": "أيا ما حضرش هالفطور؟"
+    },
+    {
+      "end_sec": 120,
+      "speaker": "Zina",
+      "start_sec": 115,
+      "text": "ياخي ما عادش عندك صبر؟"
+    },
+    {
+      "end_sec": 127,
+      "speaker": "Slimen",
+      "start_sec": 120,
+      "text": "زينب، سامحني، ياخي مش قلت لي عملت كوتلات علوش؟"
+    },
+    {
+      "end_sec": 135,
+      "speaker": "Zina",
+      "start_sec": 127,
+      "text": "أنا قلت لك كوتلات؟ ياخي شبيك يا راجل ما عادش تسمع مليح؟ قلت لك دجاج مصلي!"
+    },
+    {
+      "end_sec": 140,
+      "speaker": "Slimen",
+      "start_sec": 135,
+      "text": "إيه باهي... والروز وينو؟"
+    },
+    {
+      "end_sec": 145,
+      "speaker": "Zina",
+      "start_sec": 140,
+      "text": "تي الروز شد شوية، ما حبيتش نحطهولك محروق."
+    },
+    {
+      "end_sec": 150,
+      "speaker": "Slimen",
+      "start_sec": 145,
+      "text": "والسلاطة مشوية؟"
+    },
+    {
+      "end_sec": 156,
+      "speaker": "Janet",
+      "start_sec": 150,
+      "text": "إيه سلملم، السلاطة مشوية طلعت تحرق تشوي! قلت لها ما تسربيهاش!"
+    },
+    {
+      "end_sec": 163,
+      "speaker": "Slimen",
+      "start_sec": 156,
+      "text": "حارة تشوي؟ قول لي يا نسيبتي، ياخي الـ traiteur متاعك ولا في المطار؟ أنا traiteur سلملم؟ الـ traiteur اللي بالأمارة يحط في فاح، يردني أنا مدعدس، ويردك أنت تتخبص عليا!"
+    },
+    {
+      "end_sec": 171,
+      "speaker": "Fadhila",
+      "start_sec": 163,
+      "text": "السلام عليكم! أهلا خالتي دوجة، على سلامتك!"
+    },
+    {
+      "end_sec": 176,
+      "speaker": "Slimen",
+      "start_sec": 171,
+      "text": "ع السلامة يا أمي، يا أمي ع السلامة يا أمي! شو يا أمي، علاه هكا؟ علاه؟ علاه أنا راجل تاعب ونخدم..."
+    },
+    {
+      "end_sec": 182,
+      "speaker": "Fadhila",
+      "start_sec": 176,
+      "text": "يا حدة، ماني نقرا أنا زادة!"
+    },
+    {
+      "end_sec": 188,
+      "speaker": "Slimen",
+      "start_sec": 182,
+      "text": "اقرا أمي اقرا! حقا أمي، النهار الأولاني تعدى باهي؟"
+    },
+    {
+      "end_sec": 194,
+      "speaker": "Fadhila",
+      "start_sec": 188,
+      "text": "الحمد لله، حطوني في قسم باهي."
+    },
+    {
+      "end_sec": 201,
+      "speaker": "Zina",
+      "start_sec": 194,
+      "text": "لا عاد السبوعي، تو تفسد فطورك! عزوزتك راهي م الصباح وهي تطيب وتميل في راسها!"
+    },
+    {
+      "end_sec": 208,
+      "speaker": "Fadhila",
+      "start_sec": 201,
+      "text": "بالمجد! أنا بيدي استدعتني باش نفطر معاهم في دار جنات، محضرين كسكسي بالعلوش!"
+    },
+    {
+      "end_sec": 215,
+      "speaker": "Sboui",
+      "start_sec": 208,
+      "text": "صار أمي، هكا علاش قرجع عزوزتي ما تاكلشي الباطاطا! هيا نمشيو بابا هيا!"
+    },
+    {
+      "end_sec": 221,
+      "speaker": "Slimen",
+      "start_sec": 215,
+      "text": "أمي، أمي... مستدعيين وحدكم؟ نجيب لك صحين بابا؟ إيه أمي إيه، عيشك."
+    },
+    {
+      "end_sec": 230,
+      "speaker": "Slimen",
+      "start_sec": 221,
+      "text": "لا لا ما يسالش يا أمي ما يسالش! كلوا وحدكم بالشفاء! أنا هاو عندي دجاجة، وإلا plutôt سردوك مفرعن! صحة لولدي! والله توا نزيد... إيه، ما أحلاها فيك!"
+    },
+    {
+      "end_sec": 236,
+      "speaker": "Unknown",
+      "start_sec": 230,
+      "text": "سي محرز! آ نعم؟"
+    },
+    {
+      "end_sec": 245,
+      "speaker": "Unknown",
+      "start_sec": 236,
+      "text": "سي محرز، هاوكا نظفت لك الكرهبة، لقيتها فيها برشا غبرة، قلت مش معقول يرجع بها للخدمة وهي هكاكا، رجعتها لك..."
+    },
+    {
+      "end_sec": 251,
+      "speaker": "Unknown",
+      "start_sec": 245,
+      "text": "علاش تغسل فيها؟ ما هيش موسخة. كيفاش سي محرز مش موسخة؟ لقيت عليها كوش متاع غبرة هي بيدها!"
+    },
+    {
+      "end_sec": 258,
+      "speaker": "Unknown",
+      "start_sec": 251,
+      "text": "ولو، هي كرهبة الخدمة، وكنت نجم نغسلها في الخدمة بلاش. أيوا، عرقي؟"
+    },
+    {
+      "end_sec": 266,
+      "speaker": "Unknown",
+      "start_sec": 258,
+      "text": "شد، أما من فضلك، المرة الجاية كي تجي تغسلها تشاورني، تفاهمنا؟ تفاهمنا! برا ربي يخلي لك الوالدة، وإن شاء الله فرحة صبيك!"
+    },
+    {
+      "end_sec": 273,
+      "speaker": "Amani",
+      "start_sec": 266,
+      "text": "أهلا، أهلا فوشي! أهلا بكم أهلا! شعامل؟ هاني!"
+    },
+    {
+      "end_sec": 281,
+      "speaker": "Fatma",
+      "start_sec": 273,
+      "text": "شنية البلاكة هذي اللي معلقها؟ ماني وليت الـ concierge متاع العمارة! أنت وليت الـ concierge متاعنا؟ إي نعم لالة فطوم!"
+    },
+    {
+      "end_sec": 288,
+      "speaker": "Amani",
+      "start_sec": 281,
+      "text": "أيا مبروك عليك الخدمة الجديدة! يبارك فيك! وتحبوا زادة نعطيكم التفاصيل الصبحية اللي تهمكم؟ هاه؟ شد عندك!"
+    },
+    {
+      "end_sec": 307,
+      "speaker": "Unknown",
+      "start_sec": 288,
+      "text": "جات يا سيدي مرا تسأل على داركم، قال شنوة بعثتها مدام فوفة، تحب تخدم عندكم يظهر لي. وجات زادة لالة دوجة م الأمارة جايبة في يدها زوز صاشيات حمر. ومن بعد جاء السبوعي ومعاه خالتي فضيلة."
+    },
+    {
+      "end_sec": 315,
+      "speaker": "Amani",
+      "start_sec": 307,
+      "text": "فوشيكا! ثبت روحك وليت concierge مش agent متاع CIA!"
+    },
+    {
+      "end_sec": 326,
+      "speaker": "Janet",
+      "start_sec": 315,
+      "text": "حاصيلو، يعطيك الصحة لالة فضيلة، تبارك الله عليك، تبارك الله! هيا عاد أمي فضيلة، نحبك تحكي لي اليوم شـ تعلمت..."
+    },
+    {
+      "end_sec": 336,
+      "speaker": "Fadhila",
+      "start_sec": 326,
+      "text": "إيه أحكي نحكي! يا لالة، اليوم علمونا اللي اسم السردوك الحقاني: ديكٌ!"
+    },
+    {
+      "end_sec": 344,
+      "speaker": "Janet",
+      "start_sec": 336,
+      "text": "همم، و جرمال؟ بطل! اسمع سيدي! أي!"
+    },
+    {
+      "end_sec": 352,
+      "speaker": "Fadhila",
+      "start_sec": 344,
+      "text": "والبهيم، حاشا من يسمعنا... أمي، حقرتني!"
+    },
+    {
+      "end_sec": 360,
+      "speaker": "Fadhila",
+      "start_sec": 352,
+      "text": "مانيش معاك! البهيم: حمارٌ! ما تقعد بقرة..."
+    }
+  ],
+  "scenes": [
+    {
+      "characters": [
+        "Slimen",
+        "Zina",
+        "Janet"
+      ],
+      "end_sec": 91,
+      "location": "Slimen and Zina's house (living room and kitchen)",
+      "start_sec": 0,
+      "summary_en": "Janet arrives at Slimen and Zina's house carrying old travel gifts she forgot to give Zina and a bag of takeout food, prompting Slimen to tease her about her travels and complain about getting another casting. In the kitchen, Zina whispers to Janet asking where the lamb cutlets, rice, and grilled salad are, and Janet admits the traiteur ran out of everything except roasted chicken, fries, and cucumber salad.",
+      "summary_fr": "Janet arrive chez Slimen et Zina avec d'anciens cadeaux de voyage et un repas de traiteur, tandis que Slimen la taquine. Dans la cuisine, Zina chuchote à sa mère pour savoir où sont les côtelettes, le riz et la salade grillée, mais Janet avoue que le traiteur n'avait plus que du poulet, des frites et de la salade de concombre.",
+      "tags": [
+        "Slimen",
+        "Zina",
+        "Janet",
+        "traiteur",
+        "lunch",
+        "kitchen",
+        "سليمان",
+        "زينة",
+        "جنات",
+        "كوجينة",
+        "كوتلات",
+        "سلاطة فقوس",
+        "Choufli Hal",
+        "koujina"
+      ],
+      "title_en": "Janet arrives with gifts and secret takeout food",
+      "title_fr": "Janet arrive avec des cadeaux et un repas de traiteur"
+    },
+    {
+      "characters": [
+        "Slimen",
+        "Zina",
+        "Janet"
+      ],
+      "end_sec": 163,
+      "location": "Slimen and Zina's house (dining area)",
+      "start_sec": 91,
+      "summary_en": "Slimen takes a phone call from his secretary Dalenda telling her to reschedule a patient for tomorrow and go home for lunch. Sitting down to eat, Slimen confronts Zina about serving roasted chicken instead of lamb cutlets, burned rice, and missing grilled salad, while Janet covers for Zina by claiming the salad was too spicy and Slimen mocks Janet's traiteur.",
+      "summary_fr": "Slimen répond au téléphone à Dalenda puis s'assoit pour déjeuner. Il s'étonne de trouver du poulet rôti au lieu des côtelettes d'agneau promises, sans riz ni salade grillée, et se moque du traiteur de Janet qui tente de couvrir Zina.",
+      "tags": [
+        "Slimen",
+        "Zina",
+        "Janet",
+        "Dalenda",
+        "phone call",
+        "lunch",
+        "دجاج مصلي",
+        "دالندا",
+        "سليمان",
+        "فطور",
+        "سلاطة مشوية",
+        "traiteur",
+        "ftour"
+      ],
+      "title_en": "Dalenda's phone call and the missing lamb cutlets lunch",
+      "title_fr": "Appel de Dalenda et déjeuner sans côtelettes d'agneau"
+    },
+    {
+      "characters": [
+        "Slimen",
+        "Zina",
+        "Janet",
+        "Fadhila",
+        "Sboui"
+      ],
+      "end_sec": 230,
+      "location": "Slimen and Zina's house",
+      "start_sec": 163,
+      "summary_en": "Fadhila and Sboui drop by after Fadhila's first day at her literacy class, where she proudly reports being placed in a good class. Zina and Fadhila mention they are invited to Janet's house for lamb couscous, and Sboui eagerly hurries them along, leaving Slimen behind to joke about eating his chicken alone.",
+      "summary_fr": "Fadhila et Sboui passent après le premier jour d'école de Fadhila, qui est ravie de sa classe. Ils annoncent partir manger du couscous à l'agneau chez Janet, laissant Slimen seul avec son poulet.",
+      "tags": [
+        "Fadhila",
+        "Sboui",
+        "Slimen",
+        "Zina",
+        "Janet",
+        "couscous",
+        "literacy class",
+        "كسكسي بالعلوش",
+        "فضيلة",
+        "السبوعي",
+        "قراية",
+        "kosksi"
+      ],
+      "title_en": "Fadhila and Sboui leave for lamb couscous at Janet's house",
+      "title_fr": "Fadhila et Sboui partent manger du couscous chez Janet"
+    },
+    {
+      "characters": [
+        "Unknown"
+      ],
+      "end_sec": 266,
+      "location": "Outside the apartment building (parking area)",
+      "start_sec": 230,
+      "summary_en": "Outside the building, Fouchi stops Si Mehrez to tell him he washed his dusty car so it would look clean for work. Si Mehrez replies it is a work car he could have washed for free at the office, pays Fouchi for his effort, and warns him to ask permission before washing it next time.",
+      "summary_fr": "Devant l'immeuble, Fouchi interpelle Si Mehrez pour lui dire qu'il a lavé sa voiture pleine de poussière. Si Mehrez le paie tout en lui demandant de le prévenir la prochaine fois avant de laver la voiture de service.",
+      "tags": [
+        "car wash",
+        "Fouchi",
+        "Si Mehrez",
+        "tip",
+        "building",
+        "فوشي",
+        "سي محرز",
+        "كرهبة",
+        "غبرة",
+        "عرق",
+        "karhba"
+      ],
+      "title_en": "Fouchi washes Si Mehrez's car without asking",
+      "title_fr": "Fouchi lave la voiture de Si Mehrez sans autorisation"
+    },
+    {
+      "characters": [
+        "Amani",
+        "Fatma",
+        "Unknown"
+      ],
+      "end_sec": 315,
+      "location": "Apartment building entrance",
+      "start_sec": 266,
+      "summary_en": "Amani and Fatma greet Fouchi at the building entrance and notice the badge on his chest, learning he is now the building concierge. Fouchi eagerly recites his morning surveillance report—including a woman sent by Madame Foufa looking for work, Fadhila carrying two red bags, and Sboui arriving—making Amani joke that he acts like a CIA agent rather than a concierge.",
+      "summary_fr": "Amani et Fatma croisent Fouchi à l'entrée de l'immeuble et découvrent son badge de nouveau concierge. Fouchi leur détaille tous les allers-retours du matin comme un espion, ce qui fait dire à Amani qu'il se prend pour un agent de la CIA.",
+      "tags": [
+        "Amani",
+        "Fatma",
+        "Fouchi",
+        "concierge",
+        "CIA",
+        "gossip",
+        "أماني",
+        "فاطمة",
+        "فوشي",
+        "فوشيكا",
+        "عمارة",
+        "بلاكة"
+      ],
+      "title_en": "Amani and Fatma tease Fouchi the new CIA-style concierge",
+      "title_fr": "Amani et Fatma taquinent Fouchi devenu concierge-espion"
+    },
+    {
+      "characters": [
+        "Fadhila",
+        "Janet",
+        "Sboui"
+      ],
+      "end_sec": 360,
+      "location": "Janet's house",
+      "start_sec": 315,
+      "summary_en": "At Janet's house, Janet praises Fadhila and asks what she learned at school today. Fadhila proudly shares the Classical Arabic names for animals, explaining that a rooster is 'deek' and a donkey ('bhim') is 'himar', which makes Sboui playfully protest that she is insulting him before she clarifies she wasn't talking about him.",
+      "summary_fr": "Chez Janet, cette dernière demande à Fadhila ce qu'elle a appris en classe aujourd'hui. Fadhila récite les noms d'animaux en arabe littéraire, dont le coq et l'âne, ce qui pousse Sboui à croire en plaisantant qu'elle le vise.",
+      "tags": [
+        "Fadhila",
+        "Janet",
+        "Sboui",
+        "Arabic lesson",
+        "school",
+        "donkey joke",
+        "فضيلة",
+        "جنات",
+        "السبوعي",
+        "سردوك",
+        "ديك",
+        "بهيم",
+        "حمار"
+      ],
+      "title_en": "Fadhila recites her Arabic animal vocabulary lesson to Janet and Sboui",
+      "title_fr": "Fadhila récite sa leçon d'arabe à Janet et Sboui"
+    }
+  ]
+}

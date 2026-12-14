@@ -1,0 +1,661 @@
+{
+  "lines": [
+    {
+      "end_sec": 3,
+      "speaker": "Beji",
+      "start_sec": 0,
+      "text": "دق وشق هو؟ تي خلينا ساعة نسيبوا الخبر."
+    },
+    {
+      "end_sec": 7,
+      "speaker": "Janet",
+      "start_sec": 4,
+      "text": "مالا مازال ما جا حد؟"
+    },
+    {
+      "end_sec": 8,
+      "speaker": "Beji",
+      "start_sec": 7,
+      "text": "مازال!"
+    },
+    {
+      "end_sec": 16,
+      "speaker": "Janet",
+      "start_sec": 8,
+      "text": "والراجل اللي كان عندك اش كان يعمل؟ ما تقوليش client، خاطر ريتو دخل ويديه فارغة وخرج ويديه فارغة."
+    },
+    {
+      "end_sec": 23,
+      "speaker": "Beji",
+      "start_sec": 16,
+      "text": "إيه به به به! اشنو يا لالة جنات؟ وليت تعس عليا؟ اسمع يا لالة جنات، الشركة يلزمها الثقة!"
+    },
+    {
+      "end_sec": 27,
+      "speaker": "Janet",
+      "start_sec": 23,
+      "text": "أها قلتها بفمك! أي وينهم الفلوس؟"
+    },
+    {
+      "end_sec": 34,
+      "speaker": "Beji",
+      "start_sec": 27,
+      "text": "فلوس إيه؟ السيد اللي كان بحذايا client جا يسأل على التلفزة متاعو، حضرت والا لا."
+    },
+    {
+      "end_sec": 36,
+      "speaker": "Janet",
+      "start_sec": 34,
+      "text": "زعما؟"
+    },
+    {
+      "end_sec": 41,
+      "speaker": "Beji",
+      "start_sec": 36,
+      "text": "شني زعما مالا نكذب عليك يالالة؟ راهو عيب يا لالة جنات، عيب راهو."
+    },
+    {
+      "end_sec": 51,
+      "speaker": "Janet",
+      "start_sec": 41,
+      "text": "إي ماجينيش عجب. باهي هاني صدقتك، أما لو كان تحاول تلعب بيا هكا والا هكا، أهو نبه عليك، لا حالة لا ربطة بيناتنا!"
+    },
+    {
+      "end_sec": 58,
+      "speaker": "Sboui",
+      "start_sec": 56,
+      "text": "باجي!"
+    },
+    {
+      "end_sec": 59,
+      "speaker": "Beji",
+      "start_sec": 58,
+      "text": "ها، نعم؟ اش تحب انت؟"
+    },
+    {
+      "end_sec": 61,
+      "speaker": "Sboui",
+      "start_sec": 59,
+      "text": "اش بيك تصيح عليا يا باجي، اش عملتلك؟"
+    },
+    {
+      "end_sec": 67,
+      "speaker": "Beji",
+      "start_sec": 61,
+      "text": "باهي، سامحني سامحني. السيدة اللي كانت بحذايا طلعتلي الدم للراس!"
+    },
+    {
+      "end_sec": 70,
+      "speaker": "Sboui",
+      "start_sec": 67,
+      "text": "باهي ياما ما تصيحش عليا."
+    },
+    {
+      "end_sec": 71,
+      "speaker": "Beji",
+      "start_sec": 70,
+      "text": "ماني قتلك سامحني!"
+    },
+    {
+      "end_sec": 75,
+      "speaker": "Sboui",
+      "start_sec": 71,
+      "text": "سماح يا خويا، أنا زادة راهو ما نحبش شكون يصيح عليا."
+    },
+    {
+      "end_sec": 78,
+      "speaker": "Beji",
+      "start_sec": 75,
+      "text": "Ça va، ça va يزي بلا تكعرير، اش تحب؟"
+    },
+    {
+      "end_sec": 83,
+      "speaker": "Sboui",
+      "start_sec": 79,
+      "text": "حبيت نحكيلك شنوة اللي صارلي اليوم الصباح."
+    },
+    {
+      "end_sec": 87,
+      "speaker": "Beji",
+      "start_sec": 83,
+      "text": "موش توا يا سبوعي، ارجعلي شوية آخر نسمعك، توا أنا مازلت ما نيش قد بعضي."
+    },
+    {
+      "end_sec": 92,
+      "speaker": "Sboui",
+      "start_sec": 87,
+      "text": "أمان يا باجي، أخي أنا لشكون عندي نحكي توا بخلافك؟"
+    },
+    {
+      "end_sec": 97,
+      "speaker": "Beji",
+      "start_sec": 92,
+      "text": "ماشي، ما نيش باش نطول عليك... واش تحب، احكي."
+    },
+    {
+      "end_sec": 106,
+      "speaker": "Sboui",
+      "start_sec": 97,
+      "text": "اليوم الصباح سيدي خويا بعثني نقضي، صحا ليه، خذيتلو نص رطل petit four ليه هو، ونص رطل petit four ليا أنا من فلوسو."
+    },
+    {
+      "end_sec": 107,
+      "speaker": "Beji",
+      "start_sec": 106,
+      "text": "أمهم..."
+    },
+    {
+      "end_sec": 112,
+      "speaker": "Sboui",
+      "start_sec": 107,
+      "text": "وأنا جاي عرضتني عزة، ياخي فكتلك النص رطل متاعك متاع الـ petit four."
+    },
+    {
+      "end_sec": 114,
+      "speaker": "Sboui",
+      "start_sec": 112,
+      "text": "أوووه! ياخي ريتها؟"
+    },
+    {
+      "end_sec": 123,
+      "speaker": "Beji",
+      "start_sec": 114,
+      "text": "تي الحكاية ظاهرة يا سبوعي، ظاهرة! انت تخاف من عزة وكي تراها تولي هكا ترقل، وهي فايقة بيك ومعريتلك راسك."
+    },
+    {
+      "end_sec": 125,
+      "speaker": "Sboui",
+      "start_sec": 123,
+      "text": "أوووه، للدرجة ظاهرة الحكاية؟"
+    },
+    {
+      "end_sec": 133,
+      "speaker": "Beji",
+      "start_sec": 125,
+      "text": "إي نعم، وكان جايني نفركسلك على حل، نقولك بكل صراحة ما عادش فيك حتى حل! خذات عليك الهف وفات."
+    },
+    {
+      "end_sec": 144,
+      "speaker": "Sboui",
+      "start_sec": 133,
+      "text": "لا لا باجي ما جيتكش على هذا، حبيت نسألك يا باجي خاشي عندك 2500 راس شهر، بصراحة مازلت شهوتي في الـ petit four."
+    },
+    {
+      "end_sec": 154,
+      "speaker": "Beji",
+      "start_sec": 144,
+      "text": "نعم نعم؟! جاي توجعلي في راسي وتضيعلي في وقتي وقاعد تحكي معايا ساعة على خاطر سيادتك شاهي الـ petit four؟! اخرج عليا من هوني، ابعدني، ما عنديش فلوس، تجبد!"
+    },
+    {
+      "end_sec": 157,
+      "speaker": "Sboui",
+      "start_sec": 154,
+      "text": "موش لازم! تضرب راسي!"
+    },
+    {
+      "end_sec": 165,
+      "speaker": "Guest",
+      "start_sec": 158,
+      "text": "Bon، سليمان، أنا توا يلزمني نمشي. على كل حال merci على القهوة والـ petit four اللي ما كليتش منو."
+    },
+    {
+      "end_sec": 166,
+      "speaker": "Slimen",
+      "start_sec": 165,
+      "text": "وعلى الخطاب اللي كتبتهولك؟"
+    },
+    {
+      "end_sec": 170,
+      "speaker": "Guest",
+      "start_sec": 166,
+      "text": "يا سيدي وعلى الخطاب اللي كتبتو زادة!"
+    },
+    {
+      "end_sec": 176,
+      "speaker": "Guest",
+      "start_sec": 170,
+      "text": "أيا أستاذ... حقا أستاذ قولي، بربي، المرأة اللي باش تعينوها جديدة في الـ comité معانا..."
+    },
+    {
+      "end_sec": 178,
+      "speaker": "Slimen",
+      "start_sec": 177,
+      "text": "أمهم..."
+    },
+    {
+      "end_sec": 182,
+      "speaker": "Guest",
+      "start_sec": 178,
+      "text": "كان حليلتها، علاش ما تسميوهاش أمينة مال مساعدة؟"
+    },
+    {
+      "end_sec": 184,
+      "speaker": "Slimen",
+      "start_sec": 182,
+      "text": "معنتها تخدم معاك؟"
+    },
+    {
+      "end_sec": 186,
+      "speaker": "Guest",
+      "start_sec": 184,
+      "text": "Oui، هكا!"
+    },
+    {
+      "end_sec": 193,
+      "speaker": "Slimen",
+      "start_sec": 186,
+      "text": "تحب مرتك تخرجك مالجمعية؟ تي هي تغير من ظلها!"
+    },
+    {
+      "end_sec": 197,
+      "speaker": "Guest",
+      "start_sec": 194,
+      "text": "هه، شيء ما قلت أستاذ!"
+    },
+    {
+      "end_sec": 199,
+      "speaker": "Guest",
+      "start_sec": 197,
+      "text": "أيا أستاذي، في الأمان، آه؟"
+    },
+    {
+      "end_sec": 209,
+      "speaker": "Slimen",
+      "start_sec": 199,
+      "text": "لا لا، تعرف اللي عينا مرا معانا في الـ comité متاع الجمعية، وعن قريب باش ننظموا kermesse مفتوحة للعموم، عاد إن شاء الله تشرفنا بحضورك."
+    },
+    {
+      "end_sec": 213,
+      "speaker": "Guest",
+      "start_sec": 209,
+      "text": "إن شاء الله إن شاء الله. ياسر sympathique البقعة هذي!"
+    },
+    {
+      "end_sec": 215,
+      "speaker": "Slimen",
+      "start_sec": 213,
+      "text": "إي sympathique، يعيشك."
+    },
+    {
+      "end_sec": 217,
+      "speaker": "Guest",
+      "start_sec": 215,
+      "text": "Bon، سليمان..."
+    },
+    {
+      "end_sec": 217,
+      "speaker": "Slimen",
+      "start_sec": 216,
+      "text": "إلى اللقاء أستاذي، يعيشك."
+    },
+    {
+      "end_sec": 220,
+      "speaker": "Slimen",
+      "start_sec": 217,
+      "text": "دلندة، جيبي الـ agenda واخلطي عليا للبيرو."
+    },
+    {
+      "end_sec": 221,
+      "speaker": "Dalenda",
+      "start_sec": 220,
+      "text": "حاضر docteur."
+    },
+    {
+      "end_sec": 225,
+      "speaker": "Slimen",
+      "start_sec": 222,
+      "text": "بربي قولي، بجاه ربي اش تعمل؟ اش تعمل؟"
+    },
+    {
+      "end_sec": 230,
+      "speaker": "Sboui",
+      "start_sec": 225,
+      "text": "اااا لمّ... شنوة العفسة اللي عملتها انت والأستاذ متاعك يا سيدي بن عامر؟"
+    },
+    {
+      "end_sec": 236,
+      "speaker": "Sboui",
+      "start_sec": 230,
+      "text": "نعم أم! زيد صحن متاع الـ petit four، يجيش client... انت قصدي patient، يلقى صحن قدامو، ما يجيش منو، عاد!"
+    },
+    {
+      "end_sec": 244,
+      "speaker": "Slimen",
+      "start_sec": 236,
+      "text": "راك باش تهبلني راهو! هكا ما قلقك كان الصحن متاع الـ petit four، والفناجن متاع القهوة الفارغين اش بيك ما هزيتهمش؟!"
+    },
+    {
+      "end_sec": 248,
+      "speaker": "Sboui",
+      "start_sec": 244,
+      "text": "الفناجن؟ تبع دلندة! تبع دلندة! تبع دلندة!"
+    },
+    {
+      "end_sec": 251,
+      "speaker": "Dalenda",
+      "start_sec": 248,
+      "text": "موش مشكل docteur، موش مشكل، توا نلمهم أنا."
+    },
+    {
+      "end_sec": 254,
+      "speaker": "Slimen",
+      "start_sec": 251,
+      "text": "باهي. أيا، أيا دلندة اخلطي عليا للبيرو."
+    },
+    {
+      "end_sec": 255,
+      "speaker": "Dalenda",
+      "start_sec": 254,
+      "text": "حاضر docteur."
+    },
+    {
+      "end_sec": 260,
+      "speaker": "Dalenda",
+      "start_sec": 257,
+      "text": "أختي، أي تفضل."
+    },
+    {
+      "end_sec": 263,
+      "speaker": "Client",
+      "start_sec": 260,
+      "text": "سبوعي، شنوة اللي خبيتو هذاكا؟"
+    },
+    {
+      "end_sec": 266,
+      "speaker": "Sboui",
+      "start_sec": 263,
+      "text": "ها؟ لا، حتى شيء، dossier!"
+    },
+    {
+      "end_sec": 269,
+      "speaker": "Client",
+      "start_sec": 266,
+      "text": "أنا يظهرلي شفت صحن petit four."
+    },
+    {
+      "end_sec": 275,
+      "speaker": "Client",
+      "start_sec": 269,
+      "text": "يزي! ما تقوليش الـ petit four اللي جبتو قبيلة! بنين بنين بنين مش normal!"
+    },
+    {
+      "end_sec": 280,
+      "speaker": "Client",
+      "start_sec": 275,
+      "text": "تعرف سبوعي، كليت اللي في الـ sachet الكل وما شبعتش منو!"
+    },
+    {
+      "end_sec": 284,
+      "speaker": "Sboui",
+      "start_sec": 280,
+      "text": "طول ساعة... عالروس... ياخي الـ clients اللي يجيو لخالتي جنات الكل صبّابك يا هذي؟!"
+    },
+    {
+      "end_sec": 286,
+      "speaker": "Client",
+      "start_sec": 284,
+      "text": "نعم بابا؟ شتقصد؟"
+    },
+    {
+      "end_sec": 291,
+      "speaker": "Dalenda",
+      "start_sec": 286,
+      "text": "ما يقصد حتى شيء يا أختي، يفدلك معاك! تاخو كعبة؟"
+    },
+    {
+      "end_sec": 292,
+      "speaker": "Client",
+      "start_sec": 291,
+      "text": "Merci."
+    },
+    {
+      "end_sec": 293,
+      "speaker": "Sboui",
+      "start_sec": 292,
+      "text": "وأنا؟"
+    },
+    {
+      "end_sec": 295,
+      "speaker": "Dalenda",
+      "start_sec": 293,
+      "text": "إي تاخو سبوعي تفضل!"
+    },
+    {
+      "end_sec": 299,
+      "speaker": "Client",
+      "start_sec": 295,
+      "text": "آه، تعرفش كيفاش؟ يفك عليك، تا يفسدلك فطورك."
+    },
+    {
+      "end_sec": 302,
+      "speaker": "Sboui",
+      "start_sec": 299,
+      "text": "علاه وانت ياخي ما يفسدلكش فطورك؟"
+    },
+    {
+      "end_sec": 305,
+      "speaker": "Client",
+      "start_sec": 302,
+      "text": "أنا فطوري شكشوكة، ما فيه ما يتفسد! Bye-bye!"
+    },
+    {
+      "end_sec": 307,
+      "speaker": "Dalenda",
+      "start_sec": 305,
+      "text": "أيا تفضل أختي."
+    },
+    {
+      "end_sec": 314,
+      "speaker": "Fadhila",
+      "start_sec": 308,
+      "text": "ساعة، ساعة باش تسخن زوج كيسان تاي؟"
+    },
+    {
+      "end_sec": 321,
+      "speaker": "Amani",
+      "start_sec": 314,
+      "text": "نانا، التاي راهو عندو نهيرين، ياخي صفيتو باش نجمت نسخنو."
+    },
+    {
+      "end_sec": 329,
+      "speaker": "Fadhila",
+      "start_sec": 321,
+      "text": "يا لطيف! سهرية سبت ونحنا ما عنّاش حتى مية غرام كاكاوية نعديو بيها التاي!"
+    },
+    {
+      "end_sec": 332,
+      "speaker": "Amani",
+      "start_sec": 329,
+      "text": "رانا عملنا جو، هبال!"
+    },
+    {
+      "end_sec": 336,
+      "speaker": "Fadhila",
+      "start_sec": 332,
+      "text": "أمم... وعن بالك لشكون نخليوه؟"
+    },
+    {
+      "end_sec": 337,
+      "speaker": "Amani",
+      "start_sec": 334,
+      "text": "هاذوكم فلوس الكرية متاع البلاصة؟"
+    },
+    {
+      "end_sec": 344,
+      "speaker": "Fadhila",
+      "start_sec": 337,
+      "text": "أول مرة نربحو في جرة الباجي ماتريكس! بالجد، affaire بارد!"
+    },
+    {
+      "end_sec": 354,
+      "speaker": "Amani",
+      "start_sec": 345,
+      "text": "ها قولي، بدات الحركة في البلاصة؟ ريتهم يدخلو في الحلو وفي الكازوز لحانوت عم الباجي، يظهرلي تقعدلهم كان العوادة!"
+    },
+    {
+      "end_sec": 360,
+      "speaker": "Fadhila",
+      "start_sec": 354,
+      "text": "با با با با قواك! وليليك هالمعلومات الكل؟ والله ما تقولش عليك واحدة من دار معروس!"
+    }
+  ],
+  "scenes": [
+    {
+      "characters": [
+        "Beji",
+        "Janet"
+      ],
+      "end_sec": 52,
+      "location": "Beji's shop",
+      "start_sec": 0,
+      "summary_en": "Janet confronts Beji at his shop because she saw a man enter and leave empty-handed, suspecting Beji is hiding money from their partnership. Beji gets offended, insists that a business requires trust, and claims the man was just a client checking if his TV was ready. Janet reluctantly accepts his explanation for now, but warns him that if he tries to trick her, their partnership will be completely over.",
+      "summary_fr": "Janet confronte Beji dans son atelier après avoir vu un homme entrer et sortir les mains vides, le soupçonnant de lui cacher des recettes. Beji s'offusque, affirme que l'affaire repose sur la confiance et explique que l'homme était un simple client venu s'enquérir de la réparation de sa télévision. Janet fait semblant de le croire, mais le met en garde : s'il tente de la duper, leur partenariat sera rompu.",
+      "tags": [
+        "Beji",
+        "Janet",
+        "partnership",
+        "trust",
+        "money",
+        "TV repair",
+        "client",
+        "argument",
+        "شراكة",
+        "تلفزة",
+        "فلوس",
+        "ثقة",
+        "الباجي",
+        "جنات",
+        "flous",
+        "charika"
+      ],
+      "title_en": "Janet Suspects Beji of Hiding Client Money",
+      "title_fr": "Janet soupçonne Beji de cacher l'argent des clients"
+    },
+    {
+      "characters": [
+        "Sboui",
+        "Beji"
+      ],
+      "end_sec": 157,
+      "location": "Beji's shop",
+      "start_sec": 55,
+      "summary_en": "Sboui enters Beji's shop right after Janet leaves, and Beji initially snaps at him before apologizing for being stressed over Janet. Sboui complains that while running errands for Slimen, Azza intercepted him and snatched his half-pound of petit fours, prompting Beji to tell him bluntly that he is terrified of Azza and completely wrapped around her finger. When Sboui finally reveals he only came to ask Beji for 2,500 millimes to buy more petit fours, Beji loses his temper and kicks him out.",
+      "summary_fr": "Sboui arrive chez Beji juste après le départ de Janet, et Beji s'emporte d'abord contre lui avant de s'excuser. Sboui lui raconte qu'en faisant les courses de Slimen, Azza l'a intercepté et lui a pris son demi-livre de petits fours ; Beji lui répond franchement qu'il a peur d'Azza et qu'il n'y a plus rien à faire pour lui. Lorsque Sboui finit par demander 2 500 millimes pour racheter des petits fours, Beji explose et le met à la porte.",
+      "tags": [
+        "Sboui",
+        "Beji",
+        "Azza",
+        "petit four",
+        "2500 millimes",
+        "money",
+        "errands",
+        "fear of wife",
+        "بتي فور",
+        "السبوعي",
+        "الباجي",
+        "عزة",
+        "فلوس",
+        "petit fours",
+        "sboui",
+        "beji"
+      ],
+      "title_en": "Sboui Complains About Azza and Asks Beji for Petit Four Money",
+      "title_fr": "Sboui se plaint d'Azza et demande de l'argent à Beji pour des petits fours"
+    },
+    {
+      "characters": [
+        "Guest",
+        "Slimen",
+        "Dalenda",
+        "Sboui"
+      ],
+      "end_sec": 255,
+      "location": "Slimen's clinic",
+      "start_sec": 158,
+      "summary_en": "Slimen sees off an association colleague who thanks him for the coffee, the untouched petit fours, and a written speech, while slyly trying to get a new woman appointed as his assistant treasurer before Slimen warns him about his jealous wife. Slimen mentions the association's upcoming public kermesse and asks Dalenda to bring his agenda to his office. Left with Sboui, Slimen catches him trying to snag the leftover petit four plate and scolds him for ignoring the dirty coffee cups, which Sboui promptly blames on Dalenda.",
+      "summary_fr": "Slimen raccompagne un collègue de son association qui le remercie pour le café, les petits fours et un discours rédigé, tout en essayant de placer une nouvelle recrue comme trésorière adjointe, ce à quoi Slimen rétorque que sa femme jalouse ne le laisserait pas faire. Slimen évoque une kermesse publique à venir et demande à Dalenda d'apporter son agenda au bureau. Il surprend ensuite Sboui en train de s'occuper du plat de petits fours et lui reproche de négliger les tasses de café vides, que Sboui rejette sur Dalenda.",
+      "tags": [
+        "Slimen",
+        "Sboui",
+        "Dalenda",
+        "clinic",
+        "association",
+        "kermesse",
+        "coffee cups",
+        "petit four",
+        "agenda",
+        "عيادة سليمان",
+        "بتي فور",
+        "دلندة",
+        "فناجن قهوة",
+        "السبوعي",
+        "cabinet",
+        "association committee"
+      ],
+      "title_en": "Slimen Sees Off a Colleague and Scolds Sboui Over Leftover Petit Fours",
+      "title_fr": "Slimen raccompagne un collègue et réprimande Sboui à propos des petits fours"
+    },
+    {
+      "characters": [
+        "Dalenda",
+        "Client",
+        "Sboui"
+      ],
+      "end_sec": 307,
+      "location": "Slimen's clinic reception",
+      "start_sec": 256,
+      "summary_en": "After Slimen goes into his office, a female client spots Sboui trying to hide the plate of petit fours behind his back like a folder. She gushes over how delicious the petit fours were earlier, admitting she ate the entire sachet and still wants more, which prompts Sboui to mutter an insult about Janet's clients. Dalenda quickly smooths things over by offering the client a piece, and the client mischievously takes Sboui's piece too, telling him it would ruin his lunch while her own lunch of chakchouka cannot be spoiled.",
+      "summary_fr": "Une cliente surprend Sboui en train de dissimuler le plat de petits fours comme un dossier. Elle s'extasie sur les petits fours qu'elle a déjà mangés plus tôt, ce qui pousse Sboui à grommeler contre les clientes de Janet. Dalenda calme le jeu en lui offrant un gâteau, et la cliente finit par empêcher Sboui de manger le sien sous prétexte que cela gâcherait son déjeuner, contrairement à sa propre chakchouka.",
+      "tags": [
+        "Sboui",
+        "Dalenda",
+        "Client",
+        "petit four",
+        "chakchouka",
+        "dossier",
+        "sachet",
+        "clinic reception",
+        "شكشوكة",
+        "بتي فور",
+        "دلندة",
+        "السبوعي",
+        "كليونة",
+        "lunch",
+        "snack"
+      ],
+      "title_en": "Client Catches Sboui Hiding the Petit Fours and Teases Him Over Lunch",
+      "title_fr": "Une cliente surprend Sboui avec les petits fours et le taquine sur son déjeuner"
+    },
+    {
+      "characters": [
+        "Fadhila",
+        "Amani"
+      ],
+      "end_sec": 360,
+      "location": "Slimen's house",
+      "start_sec": 308,
+      "summary_en": "At Slimen's house, Fadhila complains about how long Amani took to heat two cups of two-day-old strained tea and laments having no peanuts for Saturday night. They talk about the rent money collected from Beji Matrix's shop, celebrating that they finally turned a good profit thanks to him. Amani eagerly reports neighborhood gossip she observed, noting that deliveries of sweets and soda have already started arriving at Uncle Beji's shop, impressing Fadhila with her sharp eye.",
+      "summary_fr": "À la maison de Slimen, Fadhila reproche à Amani d'avoir mis du temps à réchauffer deux verres de thé vieux de deux jours et regrette de ne même pas avoir de cacahuètes pour la soirée du samedi. Elles évoquent l'argent du loyer de l'échoppe de Beji Matrix, se réjouissant d'avoir enfin fait une bonne affaire grâce à lui. Amani raconte ensuite les potins du quartier en décrivant les livraisons de gâteaux et de sodas chez oncle Beji, ce qui impressionne Fadhila.",
+      "tags": [
+        "Fadhila",
+        "Amani",
+        "Slimen's house",
+        "tea",
+        "peanuts",
+        "Saturday night",
+        "Beji Matrix",
+        "rent money",
+        "gossip",
+        "soda",
+        "تاي",
+        "كاكاوية",
+        "الباجي ماتريكس",
+        "فضيلة",
+        "أماني",
+        "دار سليمان"
+      ],
+      "title_en": "Fadhila and Amani Drink Old Tea and Discuss Beji Matrix's Shop Rent",
+      "title_fr": "Fadhila et Amani boivent du thé réchauffé et parlent du loyer de l'échoppe de Beji Matrix"
+    }
+  ]
+}

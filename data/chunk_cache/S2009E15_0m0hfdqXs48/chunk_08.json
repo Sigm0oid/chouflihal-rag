@@ -1,0 +1,203 @@
+{
+  "lines": [
+    {
+      "end_sec": 6,
+      "speaker": "Sboui",
+      "start_sec": 0,
+      "text": "يا ولدي، يا ولدي، فاتورة الطاقة الشمسية... صايي هذيك خلصتها بـ huit دينار!"
+    },
+    {
+      "end_sec": 11,
+      "speaker": "Sboui",
+      "start_sec": 6,
+      "text": "في الحقيقة سيدي خويا، في بالك اللي قالو كيلو شمس بش يغلى؟"
+    },
+    {
+      "end_sec": 17,
+      "speaker": "Slimen",
+      "start_sec": 11,
+      "text": "ياسر، ياسر، ياسر، ياسر، ياسر! ها الطاقة الشمسية هذيا شعلت فيها النار."
+    },
+    {
+      "end_sec": 21,
+      "speaker": "Slimen",
+      "start_sec": 17,
+      "text": "كارنا نلوجو على طاقة أخرى أرخص."
+    },
+    {
+      "end_sec": 25,
+      "speaker": "Sboui",
+      "start_sec": 21,
+      "text": "آ، ولا تقول انت نرجعو... للـ STEG!"
+    },
+    {
+      "end_sec": 27,
+      "speaker": "Slimen",
+      "start_sec": 25,
+      "text": "يراه في راسك إن شاء الله!"
+    },
+    {
+      "end_sec": 31,
+      "speaker": "Sboui",
+      "start_sec": 27,
+      "text": "آي! الـ STEG! موش لازم."
+    },
+    {
+      "end_sec": 39,
+      "speaker": "Slimen",
+      "start_sec": 31,
+      "text": "تعرف، أنا نخمم بش ندخل الطاقة النو... النووية."
+    },
+    {
+      "end_sec": 42,
+      "speaker": "Sboui",
+      "start_sec": 39,
+      "text": "نووية؟ حتى يرضاولك الجيران!"
+    },
+    {
+      "end_sec": 47,
+      "speaker": "Slimen",
+      "start_sec": 42,
+      "text": "شنوة؟ يسالو في أمي شنعمل الجيران؟"
+    },
+    {
+      "end_sec": 51,
+      "speaker": "Sboui",
+      "start_sec": 47,
+      "text": "إيه عندهم الحق خايفين، قالك فيهم الإشعاعات خايبة."
+    },
+    {
+      "end_sec": 54,
+      "speaker": "Slimen",
+      "start_sec": 51,
+      "text": "هذاكا بغض وحسد!"
+    },
+    {
+      "end_sec": 57,
+      "speaker": "Sboui",
+      "start_sec": 54,
+      "text": "ملا حتى أنا زادة خايف من الإشعاعات!"
+    },
+    {
+      "end_sec": 63,
+      "speaker": "Slimen",
+      "start_sec": 57,
+      "text": "اسمع bien، إذا سيادتك خايف من الإشعاعات، تنجم تنقل جمل بعاد!"
+    },
+    {
+      "end_sec": 64,
+      "speaker": "Sboui",
+      "start_sec": 63,
+      "text": "ننقل؟"
+    },
+    {
+      "end_sec": 65,
+      "speaker": "Slimen",
+      "start_sec": 64,
+      "text": "إيه!"
+    },
+    {
+      "end_sec": 70,
+      "speaker": "Sboui",
+      "start_sec": 65,
+      "text": "سعدك سي سليمان، علاش ما تنقلش انت، ولا خاطر أمي موش هوني؟"
+    },
+    {
+      "end_sec": 72,
+      "speaker": "Slimen",
+      "start_sec": 70,
+      "text": "شنوة شنوة؟ وش مدخل أمي في الحكاية؟"
+    },
+    {
+      "end_sec": 79,
+      "speaker": "Sboui",
+      "start_sec": 72,
+      "text": "هاك تحب تسوسلي ولا شنوة بالإشعاع متاعك! شوصاتك أمي عليا؟"
+    },
+    {
+      "end_sec": 81,
+      "speaker": "Slimen",
+      "start_sec": 79,
+      "text": "إيه، شوصاتني أمي عليك؟"
+    },
+    {
+      "end_sec": 85,
+      "speaker": "Sboui",
+      "start_sec": 81,
+      "text": "كيف جات أمي الحنينة هوني... لَمّا..."
+    },
+    {
+      "end_sec": 91,
+      "speaker": "Slimen",
+      "start_sec": 85,
+      "text": "اللمّة شنوة؟ اللمّة شنوة؟ حل فمك قول اللمّة شنوة! توة توة تقولي اللمّة شنوة!"
+    },
+    {
+      "end_sec": 97,
+      "speaker": "Slimen",
+      "start_sec": 91,
+      "text": "قولي توة اللمّة شنوة، ها! قول اللمّة شنوة، توة تقولي اللمّة شنوة!"
+    },
+    {
+      "end_sec": 101,
+      "speaker": "Zina",
+      "start_sec": 97,
+      "text": "سليمان! أخطا خوك!"
+    }
+  ],
+  "scenes": [
+    {
+      "characters": [
+        "Slimen",
+        "Sboui",
+        "Zina"
+      ],
+      "end_sec": 107,
+      "location": "Slimen's House",
+      "start_sec": 0,
+      "summary_en": "Sboui cries dramatically over the cost of the solar energy bill and jokes that a kilo of sun is getting more expensive, prompting Slimen to complain about solar costs and propose switching to nuclear energy. When Sboui warns that the neighbors fear radiation and invokes their mother Fadhila, Slimen tells him to pack up and leave, then grills him mid-sentence until Zina steps in to tell Slimen to leave his brother alone.",
+      "summary_fr": "Sboui pleure théâtralement à cause de la facture d'énergie solaire et plaisante en disant que le kilo de soleil va augmenter, poussant Slimen à se plaindre des coûts du solaire et à proposer d'installer l'énergie nucléaire. Lorsque Sboui évoque la peur des voisins face aux radiations et mentionne leur mère Fadhila, Slimen lui dit de partir ailleurs puis le presse de finir sa phrase jusqu'à ce que Zina intervienne pour défendre Sboui.",
+      "tags": [
+        "solar energy",
+        "nuclear energy",
+        "STEG",
+        "electricity bill",
+        "radiation",
+        "neighbors",
+        "énergie solaire",
+        "énergie nucléaire",
+        "facture d'électricité",
+        "الطاقة الشمسية",
+        "الطاقة النووية",
+        "الستيغ",
+        "الإشعاعات",
+        "taqa chamsiya",
+        "akhta khouk"
+      ],
+      "title_en": "Slimen and Sboui Argue Over Solar Bills, STEG, and Nuclear Energy",
+      "title_fr": "Slimen et Sboui se disputent au sujet des factures solaires, de la STEG et de l'énergie nucléaire"
+    },
+    {
+      "characters": [],
+      "end_sec": 178,
+      "location": "Closing Credits",
+      "start_sec": 107,
+      "summary_en": "The episode concludes with the upbeat Choufli Hal closing theme song playing over the end credits.",
+      "summary_fr": "L'épisode se termine avec la chanson entraînante du générique de fin de Choufli Hal.",
+      "tags": [
+        "closing credits",
+        "theme song",
+        "outro",
+        "Choufli Hal",
+        "générique de fin",
+        "musique",
+        "شوفلي حل",
+        "جينيريك النهاية",
+        "choufli hal",
+        "generique"
+      ],
+      "title_en": "Choufli Hal Closing Credits Theme Song",
+      "title_fr": "Générique de fin de Choufli Hal"
+    }
+  ]
+}

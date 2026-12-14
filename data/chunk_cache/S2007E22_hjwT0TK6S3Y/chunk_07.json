@@ -1,0 +1,154 @@
+{
+  "lines": [
+    {
+      "end_sec": 1,
+      "speaker": "Slimen",
+      "start_sec": 0,
+      "text": "الباقي..."
+    },
+    {
+      "end_sec": 2,
+      "speaker": "Sboui",
+      "start_sec": 1,
+      "text": "آه، الباقي..."
+    },
+    {
+      "end_sec": 4,
+      "speaker": "Slimen",
+      "start_sec": 2,
+      "text": "أووه..."
+    },
+    {
+      "end_sec": 14,
+      "speaker": "Slimen",
+      "start_sec": 11,
+      "text": "شنوّة؟ هوي! ياخي بقدّاش طلعت الحكاية؟"
+    },
+    {
+      "end_sec": 21,
+      "speaker": "Sboui",
+      "start_sec": 14,
+      "text": "آه، عندك الـ croissant مالبريمة كعبة فوق الـ 500، الـ jus فوق الـ 2000..."
+    },
+    {
+      "end_sec": 26,
+      "speaker": "Sboui",
+      "start_sec": 21,
+      "text": "ودبّوزة الماء كان في الـ frigidaire بدينار، آه ليه، فوق الدينار خاطر خذيتها باردة."
+    },
+    {
+      "end_sec": 34,
+      "speaker": "Slimen",
+      "start_sec": 26,
+      "text": "باللهي كلّهم من فوق فوق! هذاك علاه الباقي طلع تحت بياسر من الـ 5000!"
+    },
+    {
+      "end_sec": 39,
+      "speaker": "Sboui",
+      "start_sec": 34,
+      "text": "أووه يا سيدي خويا، يا حسرة كي كان الباقي باقي، أما توا..."
+    },
+    {
+      "end_sec": 42,
+      "speaker": "Slimen",
+      "start_sec": 39,
+      "text": "ولّى يتعدّى عالسبوعي!"
+    },
+    {
+      "end_sec": 44,
+      "speaker": "Zina",
+      "start_sec": 42,
+      "text": "هاه، فطور شكون هذا؟"
+    },
+    {
+      "end_sec": 46,
+      "speaker": "Sboui",
+      "start_sec": 44,
+      "text": "آه، فطور سيدي خويا."
+    },
+    {
+      "end_sec": 48,
+      "speaker": "Zina",
+      "start_sec": 46,
+      "text": "مالا خلّيلو فطورو."
+    },
+    {
+      "end_sec": 51,
+      "speaker": "Sboui",
+      "start_sec": 48,
+      "text": "لا لا، ماكل شبعان، الحمد لله!"
+    },
+    {
+      "end_sec": 58,
+      "speaker": "Zina",
+      "start_sec": 52,
+      "text": "هاه! وكي تفطّرو مرايتو، عزيزتو، حبيبتو..."
+    },
+    {
+      "end_sec": 63,
+      "speaker": "Sboui",
+      "start_sec": 59,
+      "text": "آه أختي زينب، أنا ما نعينوش... عيني!"
+    },
+    {
+      "end_sec": 68,
+      "speaker": "Slimen",
+      "start_sec": 63,
+      "text": "هيا توا تجبّد من البيرو، عندي ما نحكي أنا والمدام راس راس."
+    }
+  ],
+  "scenes": [
+    {
+      "characters": [
+        "Slimen",
+        "Sboui",
+        "Zina"
+      ],
+      "end_sec": 78,
+      "location": "Slimen's clinic office (Cabinet de Slimen)",
+      "start_sec": 0,
+      "summary_en": "In Slimen's clinic office, Sboui eats Slimen's breakfast and tries to explain away the tiny amount of change left from a 5,000-millime bill by claiming the croissant cost over 500, the juice over 2,000, and the chilled bottle of water over 1 dinar because it came from the refrigerator. Slimen sarcastically mocks his inflated prices and jokes that the change used to stay intact (baqi), whereas now it gets skimmed by Sboui. Zina enters, questions whose breakfast Sboui is eating, teases Slimen about being fed by his loving wife, and Slimen finally sends Sboui out of the office so he and Zina can talk privately.",
+      "summary_fr": "Dans le cabinet de Slimen, Sboui mange le petit-déjeuner de Slimen et tente de justifier la maigre monnaie restante d'un billet de 5 000 millimes en affirmant que le croissant coûtait plus de 500, le jus plus de 2 000 et la bouteille d'eau fraîche plus d'un dinar car elle venait du réfrigérateur. Slimen se moque de ses prix gonflés avec un jeu de mots sur la monnaie qui finit dans les poches de Sboui. Zina arrive, demande à qui appartient ce petit-déjeuner et taquine Slimen, qui finit par renvoyer Sboui du bureau pour discuter seul à seul avec sa femme.",
+      "tags": [
+        "breakfast",
+        "change money",
+        "croissant and juice",
+        "clinic office",
+        "petit-déjeuner",
+        "monnaie",
+        "cabinet Slimen",
+        "فطور الصباح",
+        "الباقي",
+        "السبوعي وسليمان",
+        "زينة وسليمان",
+        "ftour sbah",
+        "el beki",
+        "sboui slimen zina"
+      ],
+      "title_en": "Sboui's Inflated Breakfast Bill and Zina's Arrival at the Clinic",
+      "title_fr": "La note de petit-déjeuner gonflée par Sboui et l'arrivée de Zina au cabinet"
+    },
+    {
+      "characters": [],
+      "end_sec": 169,
+      "location": "Closing Credits",
+      "start_sec": 78,
+      "summary_en": "The episode concludes with the upbeat Choufli Hal closing theme song and chorus singing \"Choufli Hal\" over the end credits. No spoken dialogue occurs during this segment.",
+      "summary_fr": "L'épisode se termine avec le générique de fin et la chanson thème entraînante « Choufli Hal » interprétée par les chœurs. Aucun dialogue n'a lieu durant cette séquence.",
+      "tags": [
+        "closing credits",
+        "theme song",
+        "outro music",
+        "Choufli Hal song",
+        "générique de fin",
+        "musique de fin",
+        "جينيريك النهاية",
+        "أغنية شوفلي حل",
+        "شوفلي حل",
+        "generique choufli hal"
+      ],
+      "title_en": "Choufli Hal Closing Credits and Outro Theme Song",
+      "title_fr": "Générique de fin et chanson thème de Choufli Hal"
+    }
+  ]
+}

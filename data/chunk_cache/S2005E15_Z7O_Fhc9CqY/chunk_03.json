@@ -1,0 +1,505 @@
+{
+  "lines": [
+    {
+      "end_sec": 4,
+      "speaker": "Azza",
+      "start_sec": 0,
+      "text": "أنا محسوب كي بنتك، ونحب نسمع رايك."
+    },
+    {
+      "end_sec": 12,
+      "speaker": "Janet",
+      "start_sec": 4,
+      "text": "بنتي، بنتي ونص... ماذا بيا تعيش بحذايا."
+    },
+    {
+      "end_sec": 19,
+      "speaker": "Janet",
+      "start_sec": 12,
+      "text": "أما شباش نعمل؟ مستقبلك يا بنتي، شباش نعمل؟"
+    },
+    {
+      "end_sec": 29,
+      "speaker": "Janet",
+      "start_sec": 20,
+      "text": "أما خير تعيش مع فلاح وتعرس بيه وتعيش في الطبيعة، ولا تعيش بحذايا تصفر في الشيب؟"
+    },
+    {
+      "end_sec": 36,
+      "speaker": "Amani",
+      "start_sec": 30,
+      "text": "تي هيا عاد tonton، حبك قوي، وعندك عزيمة، الدنيا راهي ما وفاتش."
+    },
+    {
+      "end_sec": 41,
+      "speaker": "Fatma",
+      "start_sec": 36,
+      "text": "إي والله بالحق tonton، لازم تعفس على قلبك وتحاول تنساها."
+    },
+    {
+      "end_sec": 45,
+      "speaker": "Sboui",
+      "start_sec": 41,
+      "text": "وكي نعفس على قلبي يزيد يوجعني!"
+    },
+    {
+      "end_sec": 53,
+      "speaker": "Amani",
+      "start_sec": 45,
+      "text": "هذيكا هي الدنيا tonton، والحب موش بالساهل، تو تكبر وتنسى."
+    },
+    {
+      "end_sec": 62,
+      "speaker": "Fatma",
+      "start_sec": 54,
+      "text": "إيه، اسألني أنا نحكيلك، وخيتك تلاعت برشا مرات، شباش نعمل، هاني صابرة."
+    },
+    {
+      "end_sec": 65,
+      "speaker": "Sboui",
+      "start_sec": 62,
+      "text": "يزي وعاد ما زدت قلبي يا ربي!"
+    },
+    {
+      "end_sec": 76,
+      "speaker": "Amani",
+      "start_sec": 65,
+      "text": "علاش tonton؟ لاك أول ولا آخر واحد ياخو بونو في حياتو العاطفية! ياخي ما سمعتش شصار في Roméo et Juliette، قيس وليلى، تي ولا هذاكا الوليد الأسمر شسمو هو..."
+    },
+    {
+      "end_sec": 79,
+      "speaker": "Sboui",
+      "start_sec": 76,
+      "text": "توتو قواجي!"
+    },
+    {
+      "end_sec": 84,
+      "speaker": "Amani",
+      "start_sec": 79,
+      "text": "لا tonton، عنتر الشاعر ياخي ما تعرفوش كان يحب عبلة، موش عبلة كامل!"
+    },
+    {
+      "end_sec": 88,
+      "speaker": "Amani",
+      "start_sec": 84,
+      "text": "تي هيا عاد tonton، نحبك تصبر!"
+    },
+    {
+      "end_sec": 97,
+      "speaker": "Sboui",
+      "start_sec": 88,
+      "text": "tonton اللي فيا يكفي وهو الصبر الكل... كيف نذكرها وهي صبرت صبر..."
+    },
+    {
+      "end_sec": 115,
+      "speaker": "Fatma",
+      "start_sec": 103,
+      "text": "ابكي ابكي tonton، ما تحشمش منا، فرهد فرهد قلبك."
+    },
+    {
+      "end_sec": 120,
+      "speaker": "Fadhila",
+      "start_sec": 117,
+      "text": "مرتك ما زالت عند البنكاجي متاعها؟"
+    },
+    {
+      "end_sec": 124,
+      "speaker": "Slimen",
+      "start_sec": 120,
+      "text": "كلمتني قبيلة، قالتلي ما زالو عندها شوية قضيات، باش توخر."
+    },
+    {
+      "end_sec": 128,
+      "speaker": "Fadhila",
+      "start_sec": 124,
+      "text": "ربي يقضي الحوايج."
+    },
+    {
+      "end_sec": 131,
+      "speaker": "Slimen",
+      "start_sec": 128,
+      "text": "وولدك السبوعي وينو؟"
+    },
+    {
+      "end_sec": 138,
+      "speaker": "Fadhila",
+      "start_sec": 131,
+      "text": "ما تفكرنيش في السبوعي، هاوكا في بيتو يبكي ويغرد يهبط فيهم حيا، حالتو ما تعجبش بالكل راي."
+    },
+    {
+      "end_sec": 149,
+      "speaker": "Slimen",
+      "start_sec": 138,
+      "text": "أشبيه؟ مريض بالعطعط؟ هو الطفل هذاكا ملي نوى على الطفلة عزة وهو بالسخانة يتقلى، مالا بعد العرس شباش يعمل؟ الخيوط متاع مخو باش يمسو في بعضهما!"
+    },
+    {
+      "end_sec": 154,
+      "speaker": "Fadhila",
+      "start_sec": 150,
+      "text": "ياخي ما في بالكش اللي الطفلة عزة خالها جا من البلاد وهزها باش يعرسلها؟"
+    },
+    {
+      "end_sec": 156,
+      "speaker": "Slimen",
+      "start_sec": 154,
+      "text": "Ah bon؟"
+    },
+    {
+      "end_sec": 163,
+      "speaker": "Fadhila",
+      "start_sec": 156,
+      "text": "أ مالا! الطفل طار ونقز، وحلف بيمين على النساء، وقالك عزة ولا بعدها."
+    },
+    {
+      "end_sec": 166,
+      "speaker": "Slimen",
+      "start_sec": 163,
+      "text": "Apparemment، ولا قبلها زادة."
+    },
+    {
+      "end_sec": 173,
+      "speaker": "Slimen",
+      "start_sec": 169,
+      "text": "أه لالا زينب! وينك لتوا هاه؟ كنت تشخلع انت وميمتك؟"
+    },
+    {
+      "end_sec": 176,
+      "speaker": "Zina",
+      "start_sec": 173,
+      "text": "بربي انت ما تزيدش عليا، راني مانيش ناقصتك."
+    },
+    {
+      "end_sec": 182,
+      "speaker": "Slimen",
+      "start_sec": 176,
+      "text": "باللهي! وتزيد تشعل فيا زادة؟ هذا ش نصحك البنكاجي متاعك؟ قالك بدل اللغة مع راجلك؟"
+    },
+    {
+      "end_sec": 185,
+      "speaker": "Zina",
+      "start_sec": 182,
+      "text": "Justement، ما عادش نحبك تجبدلي عليه سي البنكاجي."
+    },
+    {
+      "end_sec": 188,
+      "speaker": "Slimen",
+      "start_sec": 185,
+      "text": "شبيه زادة؟ شبيه شقالك هاه؟ لا قلي ما يسالش، خل نمشيلو للبنكة متاعو اليوم نطلعلو برحوحو!"
+    },
+    {
+      "end_sec": 203,
+      "speaker": "Zina",
+      "start_sec": 193,
+      "text": "اسمع يا سيدي... ما في باليش بيك ما زلت تغير عليا! ماشي في بالي ça y est خرجنا من مرحلة الحب ودخلنا في مرحلة العشرة."
+    },
+    {
+      "end_sec": 211,
+      "speaker": "Fadhila",
+      "start_sec": 203,
+      "text": "هو هو هو هو هو هو! لا عاد حشمة ولا جعرة، جاب ربي البنيات ما همش هوني."
+    },
+    {
+      "end_sec": 214,
+      "speaker": "Zina",
+      "start_sec": 211,
+      "text": "أمي فضيلة، شنو عشانا؟"
+    },
+    {
+      "end_sec": 219,
+      "speaker": "Fadhila",
+      "start_sec": 216,
+      "text": "توا كي تتحط الطاولة تعرفو العشاء."
+    },
+    {
+      "end_sec": 222,
+      "speaker": "Slimen",
+      "start_sec": 219,
+      "text": "أي ما قلتليش شقالك البنكاجي؟"
+    },
+    {
+      "end_sec": 227,
+      "speaker": "Zina",
+      "start_sec": 222,
+      "text": "من الأول حلّي في الجنة ذراع، ومن بعد كي طلع الحانوت موش ملكي، قالي شباش ترهن madame؟ قلتلو ما عندي ما نرهن."
+    },
+    {
+      "end_sec": 237,
+      "speaker": "Slimen",
+      "start_sec": 227,
+      "text": "تي زينب انت ما تعرفهاش الحكاية هذي؟ انت كي باش تمشي تسلف 5000 من بنكتك، يلزمك ترهن على الأقل، على الأقل، كارطة بوثلاثين!"
+    },
+    {
+      "end_sec": 245,
+      "speaker": "Janet",
+      "start_sec": 243,
+      "text": "صباح الخير السبوعي."
+    },
+    {
+      "end_sec": 247,
+      "speaker": "Sboui",
+      "start_sec": 245,
+      "text": "صباح الخير خالتي جنات."
+    },
+    {
+      "end_sec": 250,
+      "speaker": "Janet",
+      "start_sec": 247,
+      "text": "خوك هوني؟ باهي ياسر."
+    },
+    {
+      "end_sec": 256,
+      "speaker": "Janet",
+      "start_sec": 253,
+      "text": "اسمعني، وحل وذنيك مليح."
+    },
+    {
+      "end_sec": 263,
+      "speaker": "Janet",
+      "start_sec": 256,
+      "text": "توا محسوب أربع أيام ملي عزة مشات لبلادهم باش تعرس، مو في بالك."
+    },
+    {
+      "end_sec": 265,
+      "speaker": "Sboui",
+      "start_sec": 263,
+      "text": "إيه."
+    },
+    {
+      "end_sec": 271,
+      "speaker": "Janet",
+      "start_sec": 265,
+      "text": "عاد أنا قلت في عوض نجيب بنية أخرى، هاوكا انت تتلهالي بكليوناتي وكليونات خوك."
+    },
+    {
+      "end_sec": 276,
+      "speaker": "Sboui",
+      "start_sec": 271,
+      "text": "راك تعرف خالتي جنات أنا راني جاي نتلهى بكليونات خويا."
+    },
+    {
+      "end_sec": 280,
+      "speaker": "Janet",
+      "start_sec": 276,
+      "text": "ربي يزين يعيشك، اللي يسمع يقول كليوناتكم بالصف."
+    },
+    {
+      "end_sec": 284,
+      "speaker": "Janet",
+      "start_sec": 280,
+      "text": "اسمع، كان تتلهالي بكليوناتي، إلا ما نعطيك دينار عالراس."
+    },
+    {
+      "end_sec": 292,
+      "speaker": "Sboui",
+      "start_sec": 284,
+      "text": "لالا خالتي جنات، شقتلي؟ دينار عالراس؟ متفاهمين! هات نوريك الخفة كيفاش، إلا ما نسيك في الغالية عزة! قلي وقتاش نبدا عرفتي؟"
+    },
+    {
+      "end_sec": 299,
+      "speaker": "Janet",
+      "start_sec": 292,
+      "text": "من توا. ورد بالك، راني نحب الخفة، والشطارة، واللسان الحلو مع الكليونات، ما كانش تحل طلبتو."
+    },
+    {
+      "end_sec": 302,
+      "speaker": "Janet",
+      "start_sec": 299,
+      "text": "حاجة أخرى، قهوة الكليونات نحبك تطيبها انت."
+    },
+    {
+      "end_sec": 305,
+      "speaker": "Sboui",
+      "start_sec": 302,
+      "text": "متفاهمين!"
+    },
+    {
+      "end_sec": 307,
+      "speaker": "Janet",
+      "start_sec": 305,
+      "text": "متفاهمين، دق عليها."
+    },
+    {
+      "end_sec": 318,
+      "speaker": "Sboui",
+      "start_sec": 310,
+      "text": "هاو جاو الفلوس في العشرية تع الصباح... أيوا، دينار عالراس!"
+    },
+    {
+      "end_sec": 328,
+      "speaker": "Sboui",
+      "start_sec": 318,
+      "text": "هيا قول يجيوا عشرين رقبة... دينار في العشرين... قداش يجي قداش... عشرة لاف... يا ربي، عشرة لاف!"
+    },
+    {
+      "end_sec": 330,
+      "speaker": "Patient",
+      "start_sec": 328,
+      "text": "صباح الخير."
+    },
+    {
+      "end_sec": 334,
+      "speaker": "Sboui",
+      "start_sec": 330,
+      "text": "صباح الخير، مرحبا بيك أختي، انت على شكون جاي؟"
+    },
+    {
+      "end_sec": 337,
+      "speaker": "Patient",
+      "start_sec": 334,
+      "text": "عندي rendez-vous مع الدكتور لبيض neuf heures et demie."
+    },
+    {
+      "end_sec": 345,
+      "speaker": "Sboui",
+      "start_sec": 338,
+      "text": "neuf heures et demie، قل لي شوية... أي، neuf heures et demie، mademoiselle أنيسة، هاكا ولا؟"
+    },
+    {
+      "end_sec": 348,
+      "speaker": "Patient",
+      "start_sec": 345,
+      "text": "neuf heures et demie."
+    },
+    {
+      "end_sec": 352,
+      "speaker": "Sboui",
+      "start_sec": 348,
+      "text": "إيه، مرحبا بيك. قلي أختي، ما شفتش قبل ما جيت هاك العرافة؟"
+    },
+    {
+      "end_sec": 355,
+      "speaker": "Patient",
+      "start_sec": 352,
+      "text": "عرافة؟ أنا وجهي متاع عرافة؟"
+    },
+    {
+      "end_sec": 360,
+      "speaker": "Sboui",
+      "start_sec": 355,
+      "text": "لا لا لا، نسأل بركا راو، خاطر نعرف عرافة هوني..."
+    }
+  ],
+  "scenes": [
+    {
+      "characters": [
+        "Azza",
+        "Janet"
+      ],
+      "end_sec": 29,
+      "location": "Janet's home",
+      "start_sec": 0,
+      "summary_en": "Azza asks Janet for her honest opinion about her future, saying she considers herself like a daughter to her. Tearful, Janet admits she wishes Azza could stay near her, but weighs whether it is better for Azza to marry a farmer and live in nature or stay behind and grow old unmarried.",
+      "summary_fr": "Azza demande l'avis sincère de Janet sur son avenir en lui disant qu'elle se considère comme sa fille. Émue aux larmes, Janet avoue qu'elle aimerait qu'Azza reste près d'elle, mais se demande s'il vaut mieux qu'elle épouse un agriculteur et vive à la campagne plutôt que de vieillir célibataire à ses côtés.",
+      "tags": [
+        "Azza",
+        "Janet",
+        "marriage",
+        "farmer",
+        "countryside",
+        "عزة",
+        "خالتي جنات",
+        "عرس",
+        "فلاح",
+        "mariage",
+        "3ers",
+        "jannet",
+        "azza"
+      ],
+      "title_en": "Janet Weighs Azza's Marriage to a Farmer",
+      "title_fr": "Janet pèse le pour et le contre du mariage d'Azza avec un agriculteur"
+    },
+    {
+      "characters": [
+        "Amani",
+        "Fatma",
+        "Sboui"
+      ],
+      "end_sec": 116,
+      "location": "Slimen's house - Sboui's bedroom",
+      "start_sec": 30,
+      "summary_en": "Amani and Fatma try to console a sobbing Sboui who is heartbroken over Azza leaving to get married. Fatma claims she has suffered heartbreak many times herself, while Amani compares Sboui's situation to famous tragic lovers like Romeo and Juliet, Qays and Layla, and Antar and Abla—prompting Sboui to hilariously misname Antar while crying.",
+      "summary_fr": "Amani et Fatma tentent de consoler Sboui, inconsolable après le départ d'Azza pour se marier. Fatma prétend avoir connu de nombreux chagrins d'amour, tandis qu'Amani évoque des couples célèbres comme Roméo et Juliette, Qays et Layla, et Antar et Abla, déclenchant une remarque comique de Sboui en pleurs.",
+      "tags": [
+        "Sboui",
+        "Amani",
+        "Fatma",
+        "heartbreak",
+        "tonton",
+        "Romeo and Juliet",
+        "Antar and Abla",
+        "السبوعي",
+        "أماني",
+        "فاطمة",
+        "حب",
+        "بكاء",
+        "sboui",
+        "tonton sboui",
+        "chagrin d'amour"
+      ],
+      "title_en": "Amani and Fatma Comfort a Heartbroken Sboui",
+      "title_fr": "Amani et Fatma consolent un Sboui au cœur brisé"
+    },
+    {
+      "characters": [
+        "Fadhila",
+        "Slimen",
+        "Zina"
+      ],
+      "end_sec": 237,
+      "location": "Slimen's house - living room",
+      "start_sec": 117,
+      "summary_en": "Slimen and Fadhila discuss Zina being late at the bank and Sboui's miserable state locked in his room; Fadhila reveals that Azza's uncle took her back to the countryside to get married, causing Sboui to swear off women. When Zina returns frustrated, Slimen gets jealous of the banker and accuses her of picking up a new attitude, until Zina explains the bank rejected her 5,000-dinar loan because the shop is not in her name and she had no collateral.",
+      "summary_fr": "Slimen et Fadhila parlent du retard de Zina à la banque et du désespoir de Sboui enfermé dans sa chambre après le départ d'Azza pour se marier à la campagne. Lorsque Zina rentre irritée, Slimen devient jaloux du banquier avant que Zina n'explique que la banque a refusé son prêt de 5 000 dinars faute de garantie et parce que la boutique n'est pas à son nom.",
+      "tags": [
+        "Slimen",
+        "Fadhila",
+        "Zina",
+        "bank loan",
+        "collateral",
+        "jealousy",
+        "سليمان",
+        "فضيلة",
+        "زينة",
+        "بنكاجي",
+        "سلف",
+        "slimen",
+        "zina",
+        "banque",
+        "prêt"
+      ],
+      "title_en": "Slimen's Jealousy and Zina's Rejected Bank Loan",
+      "title_fr": "La jalousie de Slimen et le prêt bancaire refusé de Zina"
+    },
+    {
+      "characters": [
+        "Janet",
+        "Sboui",
+        "Patient"
+      ],
+      "end_sec": 360,
+      "location": "Slimen's clinic reception",
+      "start_sec": 243,
+      "summary_en": "Janet visits Slimen's clinic while Slimen is away and hires Sboui to manage her fortune-telling clients alongside his brother's patients for one dinar per client, plus making coffee for them. Excited by the extra money, Sboui calculates his potential earnings until an Anissa arrives for her 9:30 AM appointment with Dr. Labiadh, and Sboui awkwardly asks if she saw the fortune teller outside.",
+      "summary_fr": "Janet passe au cabinet de Slimen en son absence et propose à Sboui de s'occuper de ses clientes de voyance en plus des patients de son frère contre un dinar par personne, café inclus. Enthousiaste, Sboui calcule ses futurs gains jusqu'à l'arrivée d'une patiente, Mademoiselle Anissa, venue pour son rendez-vous de 9h30 avec le docteur Labiadh, à qui il demande maladroitement si elle a croisé la voyante.",
+      "tags": [
+        "Janet",
+        "Sboui",
+        "Patient",
+        "clinic reception",
+        "fortune teller",
+        "one dinar per client",
+        "السبوعي",
+        "خالتي جنات",
+        "عرافة",
+        "كليونات",
+        "عيادة",
+        "sboui",
+        "voyante",
+        "rendez-vous",
+        "cabinet"
+      ],
+      "title_en": "Janet Hires Sboui as Her Fortune-Telling Receptionist",
+      "title_fr": "Janet embauche Sboui pour gérer ses clientes de voyance"
+    }
+  ]
+}

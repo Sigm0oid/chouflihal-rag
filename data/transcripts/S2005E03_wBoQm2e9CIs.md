@@ -1,0 +1,545 @@
+# S2005E03 — مسلسل شوفلي حل - الحلقة الثالثة
+
+- **YouTube**: https://www.youtube.com/watch?v=wBoQm2e9CIs
+- **Season**: 2005 | **Episode**: 3 | **Duration**: 33:18
+- **Transcript Source**: `youtube_captions_verified`
+- **Characters**: Slimen, Patient, Sboui, Azza, Client, Janet, Amani, Beji, Fadhila, Zina, Dalenda, Faouzi
+
+**Summary (EN)**: Opening Credits and Theme Song Slimen's Session with the Compulsively Honest Patient Sboui Teases Azza About a Heart-Shaped Letter Client with an Invisible Fiancée Arrives for Janet Slimen's Consultation Is Interrupted Over Whispering Janet Panics Over the Client's Spirit Fiancée and Demands Incense Slimen Scolds Sboui and Wraps Up the Honest Patient's Session Azza Summons Sboui to Help Janet Break Off the Strange Engagement
+
+**Résumé (FR)**: Générique d'ouverture et chanson thème Séance de Slimen avec le patient incapable de mentir Sboui taquine Azza au sujet d'une lettre en forme de cœur Arrivée d'un client accompagné d'une fiancée invisible pour Janet La consultation de Slimen est interrompue par des chuchotements Janet panique face à la fiancée esprit du client et réclame de l'encens Slimen réprimande Sboui et conclut la séance du patient franc Azza appelle Sboui pour aider Janet à rompre les étranges fiançailles
+
+## Scenes Index
+
+- **[00:06–00:53](https://youtu.be/wBoQm2e9CIs?t=6)** — **Opening Credits and Theme Song** (Opening Credits; Unknown)
+  - The opening title sequence of the Tunisian sitcom Choufli Hal plays with the recurring theme song "Choufli Hal".
+- **[01:06–04:13](https://youtu.be/wBoQm2e9CIs?t=66)** — **Slimen's Session with the Compulsively Honest Patient** (Slimen's Clinic (Consultation Office); Slimen, Patient)
+  - Slimen conducts a psychotherapy session with a male patient who compulsively tells everyone the blunt truth to their face and cannot lie. The patient describes confronting his father at age 17, ruining his first romance by insulting the girl's looks while praising her morals (which angered her brother), and having only one friend—an elderly barber named Am El Ajmi who only tolerates him because he is hard of hearing. Slimen suggests the barber acts as a subconscious father replacement and challenges whether the patient's harsh remarks are actually the truth.
+- **[04:15–05:28](https://youtu.be/wBoQm2e9CIs?t=255)** — **Sboui Teases Azza About a Heart-Shaped Letter** (Clinic Waiting Room; Sboui, Azza)
+  - Sboui cheerfully greets Azza and catches her hiding an envelope behind her back. Realizing she plans to send a heart-shaped letter to someone, Sboui teases her about still acting like she is in kindergarten (روضَة), while Azza insists she finds heart-shaped love letters deeply romantic.
+- **[05:32–06:47](https://youtu.be/wBoQm2e9CIs?t=332)** — **Client with an Invisible Fiancée Arrives for Janet** (Clinic Waiting Room; Client, Sboui)
+  - A nervous male client arrives at the clinic looking for Janet the fortune teller (جنات العرافة) and Sboui offers to check if she is available. Left in the waiting room, the client loudly scolds and orders around an invisible fiancée standing beside him, startling Sboui who asks if he is feeling alright.
+- **[06:50–07:39](https://youtu.be/wBoQm2e9CIs?t=410)** — **Slimen's Consultation Is Interrupted Over Whispering** (Slimen's Consultation Office; Client, Slimen, Patient, Sboui)
+  - During Slimen's ongoing session, an interruption occurs as someone tries to whisper in an ear ("وذنك"), prompting the brutally honest patient to urge saying it straight to his face. Slimen snaps at Sboui for barging into his consultation for the two-hundredth time and threatens to examine his sanity, which ironically delights the patient who praises Slimen for speaking bluntly to Sboui's face.
+- **[07:44–11:35](https://youtu.be/wBoQm2e9CIs?t=464)** — **Janet Panics Over the Client's Spirit Fiancée and Demands Incense** (Janet's Fortune-Telling Room; Janet, Client, Azza)
+  - Janet welcomes the client, who refuses card or coffee-cup readings and asks how to get rid of his clingy fiancée whom he claims is waiting in the corner. Realizing no one is visible and that his mother sent him thinking Janet scares away jinn ("ولاد بسم الله"), Janet panics, calls Azza to light the kanoun and incense (كانون وبخور), and plots to call Sboui for protection instead of Slimen—just as the client politely asks where the restroom (الدويرية) is for his invisible fiancée.
+- **[11:47–12:34](https://youtu.be/wBoQm2e9CIs?t=707)** — **Slimen Scolds Sboui and Wraps Up the Honest Patient's Session** (Slimen's Consultation Office; Slimen, Sboui, Patient)
+  - Slimen scolds Sboui for clowning around ("كراكوز") in front of patients, and the blunt patient tells Slimen he lacks a strong personality to make his receptionist respect his work. When the patient asks for his next rendez-vous and threatens to give Slimen his harsh truth to his face again, Slimen cheerfully encourages him and ends the session.
+- **[12:41–13:38](https://youtu.be/wBoQm2e9CIs?t=761)** — **Azza Summons Sboui to Help Janet Break Off the Strange Engagement** (Slimen's Consultation Office & Janet's Room; Azza, Slimen, Sboui, Janet)
+  - Azza enters Slimen's office to summon Sboui for Janet, annoying Slimen who complains that Janet already shares his waiting room and is now taking his secretary too. Dragged into Janet's room, Sboui is flattered by Janet as someone experienced with women who can help them find a solution to break off the bizarre client's engagement.
+- **[13:42–14:14](https://youtu.be/wBoQm2e9CIs?t=822)** — **The Client's Imaginary Fiancée at Janet's House** (Janet's house / fortune-telling room (دار جنات); Janet, Client, Azza)
+  - A distressed male client who has broken off three engagements argues with Janet about his invisible fiancée, claiming she went into the bathroom ("douiriya"). Janet and Azza are bewildered because there is no bathroom there, and Azza insists the man is not normal.
+- **[14:17–15:31](https://youtu.be/wBoQm2e9CIs?t=857)** — **Sboui Alerts Slimen About the Haunted Client** (Slimen's clinic (عيادة الدكتور سليمان); Slimen, Amani, Sboui)
+  - At Slimen's clinic, Amani asks Slimen to explain a sciences naturelles lesson while he assumes she wants money. Sboui bursts in frantically to report the client at Janet's talking to an invisible fiancée who supposedly sat on a chair and went to the bathroom, prompting Slimen to go investigate.
+- **[15:43–16:10](https://youtu.be/wBoQm2e9CIs?t=943)** — **Slimen Recruits a Reluctant Beji to Visit Janet** (Beji's shop (حانوت الباجي); Slimen, Beji)
+  - Slimen stops by Beji's shop, where Beji offers him coffee thinking he slipped away from work, and asks Beji to come with him to Janet's house regarding a troublesome visitor. Beji initially refuses, saying Janet deserves the trouble for all the grief she has caused them, before agreeing for Slimen's sake.
+- **[16:12–20:28](https://youtu.be/wBoQm2e9CIs?t=972)** — **Slimen Diagnoses the Client While a Toilet Flush Scares Beji** (Janet's house (دار جنات); Slimen, Janet, Client, Beji, Azza)
+  - Janet introduces Slimen to the client as her colleague, and Slimen plays along by asking everyone else to step out so only "the three of them" stay. Outside, a sudden toilet flush ("chasse") frightens Janet, Azza, and Beji, sending Beji hurrying back to his shop; meanwhile, Slimen diagnoses the client's fiancée as a projection of past heartbreak and charges him 30 dinars for the consultation.
+- **[20:41–23:26](https://youtu.be/wBoQm2e9CIs?t=1241)** — **Sboui Flirts with Azza and Janet Vows Revenge on Slimen** (Janet's house (دار جنات); Sboui, Azza, Janet)
+  - Sboui sneaks in serenading Azza with orange blossom water ("zhar") from his mother, and Azza thanks him for a CD and a rose while teasing him for running away earlier and dodging his closed-eyes kiss attempt. Azza tries to calm Janet down, but Janet is furious that Slimen took her client and collected a fee, vowing to stay awake with the lights on and pay Slimen back with a "visite".
+- **[23:33–25:24](https://youtu.be/wBoQm2e9CIs?t=1413)** — **Late Dinner, Sboui's Night Classes, and Zina's Frustration** (Slimen's house / dining room (دار سليمان); Slimen, Amani, Sboui, Fadhila, Zina)
+  - At dinner, Slimen scolds Amani for going down to neighbor Salwa's apartment, before Sboui arrives late and hungry, boasting about his adult "cours du soir" to Fadhila's amusement ("after growing gray they sent him to kouttab"). Sboui mentions an angry visitor scheduled for tomorrow morning who wants to tell Slimen "the truth to his face"; Slimen reschedules him to next week, making Zina walk out saying "au revoir" and ruining Slimen's appetite.
+- **[25:38–26:27](https://youtu.be/wBoQm2e9CIs?t=1538)** — **Janet Intercepts a Patient During Slimen's Seminar** (Slimen's clinic (عيادة الدكتور سليمان); Janet, Sboui, Patient)
+  - The next morning, Janet arrives at Slimen's clinic and is delighted when Sboui tells her Slimen is away at a seminar ("séminaire"). She lingers in the waiting area hoping to poach a client, and when a patient arrives asking for the doctor, Janet intercepts him claiming to be Slimen's colleague covering during his absence.
+- **[26:31–26:40](https://youtu.be/wBoQm2e9CIs?t=1591)** — **Slimen Invites a Patient Into His Cabinet** (Slimen's clinic; Slimen, Patient)
+  - A patient at the clinic asks about his appointment before Slimen greets him and invites him inside. Slimen leads the patient into his private cabinet so they can talk comfortably.
+- **[26:48–28:37](https://youtu.be/wBoQm2e9CIs?t=1608)** — **Zina's New Encensoir Sparks a Morning Argument With Slimen and Fadhila** (Slimen's house; Slimen, Fadhila, Zina)
+  - In the morning at home, Slimen spots an unfamiliar decorative piece that startled Fadhila, and Fadhila complains that Zina brought it in a cardboard box and is wasting money on her crafts. When Zina arrives and demonstrates how the encensoir burns incense with a candle inside, Slimen dismisses it as a useless truc and mocks her boutique wares, causing Zina to storm off upset.
+- **[28:41–29:01](https://youtu.be/wBoQm2e9CIs?t=1721)** — **Sboui Tells Slimen That Janet Took His Patient Faouzi** (Slimen's clinic reception; Slimen, Sboui)
+  - At the clinic reception, Sboui informs Slimen that his patient Faouzi cancelled his appointment completely. When Slimen discovers that Aunt Janet took Faouzi into her fortune-telling room earlier that morning, he is furious that she is stealing his patients and heads straight over to confront her.
+- **[29:06–29:21](https://youtu.be/wBoQm2e9CIs?t=1746)** — **Sboui Mistakes Dalenda's Coffee for Azza's** (Slimen's clinic reception; Sboui, Dalenda)
+  - At the clinic reception, Dalenda calls Sboui over to drink the morning coffee she brought for him as usual. Oblivious to Dalenda's effort, Sboui assumes Azza made the coffee and gushes over how sweet and caring Azza is.
+- **[29:27–29:59](https://youtu.be/wBoQm2e9CIs?t=1767)** — **Slimen Confronts Janet Over Faouzi and Argues With Them** (Janet's fortune-telling salon; Slimen, Janet, Faouzi)
+  - Slimen bursts into Janet's room while she is seeing Faouzi, accusing her of luring away his medical patient with tarot cards, magic, and superstition. Janet threatens him right back as Slimen mocks her spells and talismans, until an annoyed Faouzi protests being pushed and insulted amid their chaotic shouting match.
+- **[30:04–30:13](https://youtu.be/wBoQm2e9CIs?t=1804)** — **Dalenda Teases Sboui About Daydreaming Over Azza** (Slimen's clinic reception; Sboui, Dalenda)
+  - Following the blowup with the client, Dalenda asks Sboui about his constant bickering with Azza. Sboui insists that couples fight just as much as they love each other, prompting Dalenda to tease him for daydreaming so much.
+- **[30:17–30:56](https://youtu.be/wBoQm2e9CIs?t=1817)** — **Sboui Questions Fadhila About Tidying His Room and Morning Coffee** (Slimen's house; Sboui, Fadhila)
+  - At the house, Sboui tells Fadhila he caught her fiddling with the lights and playfully questions why his room was tidied and sweet coffee was placed by his bed that morning. Fadhila swears she never set foot in his room, leaving Sboui puzzled about a 5000-millime request before things finally click for him.
+- **[31:07–33:17](https://youtu.be/wBoQm2e9CIs?t=1867)** — **Closing Credits and Choufli Hal Theme Song** (Outro / Credits; Unknown)
+  - After a brief closing snippet, the episode concludes with the classic Choufli Hal ending credits and theme song repeating the signature "Choufli Hal" refrain.
+
+## Full Verified Transcript (Tunisian Dialect + French)
+
+- `[00:06]` شوف، شوفلي حل، شوفلي حل، شوف، شوفلي حل
+- `[00:13]` شوفلي حل، شوف، شوفلي حل، شوفلي حل، شوف
+- `[00:19]` شوفلي حل
+- `[00:39]` شوف، شوفلي حل، شوفلي حل، شوف
+- `[00:45]` شوفلي حل، شوفلي حل، شوف
+- `[00:49]` شوفلي حل، شوفلي حل، شوف
+- `[00:53]` شوفلي حل
+- `[01:06]` **Slimen**: ملا قلت لي سيدي أول مرة تكلمت مع أبوك
+- `[01:09]` **Slimen**: بكل صراحة كان عمرك 17 سنة، مش هكا؟ إيه، أيوا.
+- `[01:13]` **Patient**: Voilà، معناتها في قمة المراهقة. إيه، مشيت
+- `[01:17]` **Patient**: لو طول وقلت له حقيقته في وجهه، ياخي
+- `[01:19]` **Patient**: وجهه تقلب، كحّر لي وقال لي: هذاك كفايا معاك،
+- `[01:23]` **Patient**: قد ما قريت، قد ما وكلت، قد ما لبست، قد ما...
+- `[01:26]` **Patient**: قد ما... اسمع سي الشباب، كان ما عجبكش هاك
+- `[01:30]` **Patient**: الباب! شي، قد ما حاولت باش نتراجع في
+- `[01:34]` **Patient**: الكلام اللي قلته ما نجمتش. Bon، كان تحكي لي
+- `[01:38]` **Slimen**: سيدي على أول علاقة عاطفية عملتها. آه...
+- `[01:43]` **Patient**: أول علاقة؟
+- `[01:45]` **Patient**: ماني عرفت وحدة عجبتني هكا وحبيت ندخل
+- `[01:48]` **Patient**: معاها في الـ sérieux
+- `[01:50]` **Patient**: ونبني عش الزوجية وندخل القفص الذهبي.
+- `[01:54]` **Slimen**: مغروم بالعصافير تغرّد زادة؟ docteur، شنو دخل
+- `[01:58]` **Patient**: هذا في هذا؟ لا، مدخل هذا في هذاك، على كل إحنا
+- `[02:00]` **Slimen**: توا قاعدين نحاولوا نشخصوا في الحكاية. آه،
+- `[02:04]` **Patient**: فهمتك فهمتك. لا، مش بالضرورة، الحكاية جات
+- `[02:08]` **Patient**: بطبيعتها. ياخي نهار قلتها لها في وجهها،
+- `[02:12]` **Patient**: قلت لها: اسمع يا بنت الناس، صحيح إنت راك
+- `[02:15]` **Patient**: خليقة وراس، أما راك عجبتني على أخلاقك وزيد
+- `[02:19]` **Patient**: مخك نظيف. أيوا، قلت لها الكلام هذايا في
+- `[02:23]` **Patient**: وجهها؟ إيه، ما هو هذاك اللي نفكر فيه وقتها،
+- `[02:26]` **Patient**: ياخي وليت قلته لها في وجهها. إيه، بربي
+- `[02:29]` **Slimen**: قل لي اش كان رد الفعل متاعها بعد ما قلت لها
+- `[02:32]` **Slimen**: الكلام الحلو هذايا في وجهها؟ لا، هي وقتها
+- `[02:35]` **Patient**: normal، أما خوها كان عنده رد فعل، آه، أحرش
+- `[02:39]` **Slimen**: شوية. إيه، فهمتك فهمتك، أما لا علينا.
+- `[02:43]` **Slimen**: وصحابك؟
+- `[02:46]` **Slimen**: اش العلاقة بينك وبينهم؟ ما كانش عندي صحاب،
+- `[02:49]` **Patient**: docteur، مالا علاش جيتك أنا؟ اللي نقول له على
+- `[02:52]` **Patient**: حقيقته في وجهه ما عادش يقعد صاحبي. فما كان
+- `[02:56]` **Patient**: الوحيد عمي العجمي الحجام اللي محسوب تنجم
+- `[02:59]` **Patient**: تقول أصحاب، هذاك نمشي نبنّك بحذاه في
+- `[03:01]` **Patient**: الحانوت ونقعد نهدرز هكايا. أيوا، ما تراه عمك
+- `[03:05]` **Slimen**: العجمي الحجام هذا راجل كبير، هذا وفي
+- `[03:07]` **Slimen**: الـ subconscient متاعك، إنت في اللاوعي، يعوض لك بوك، بوك
+- `[03:11]` **Slimen**: اللي صارت القطيعة بينك وبينه.
+- `[03:13]` **Patient**: عمي العجمي الوحيد اللي يسمعني وعمره ما
+- `[03:16]` **Patient**: يتغشش مني. أيوا،
+- `[03:18]` **Slimen**: حسب رايك علاش؟
+- `[03:21]` **Patient**: هو في الحقيقة ما يسمعش مليح. آه، قل لي
+- `[03:24]` **Slimen**: أطرش! قل لي بصراحة.
+- `[03:27]` **Slimen**: تعرف إنت سيدي مشكلتك شنو هيا؟
+- `[03:30]` **Slimen**: مشكلتك ما تعرفش تكذب.
+- `[03:33]` **Slimen**: وأكثر الناس، تعرف مليح، الناس ما يحبوش يسمعوا
+- `[03:37]` **Slimen**: الحقيقة، خاصة الحقيقة اللي تخصهم هما.
+- `[03:42]` **Patient**: docteur، ما نجمش
+- `[03:43]` **Patient**: نكذب، حاجة أقوى مني. شكون قال لك
+- `[03:48]` **Slimen**: اللي الحقيقة متاعك هذيا هي الحقيقة الصحيحة؟
+- `[03:54]` **Patient**: شمعنتها؟ معنتها أنا قاعد نكذب على روحي
+- `[03:58]` **Patient**: وعلى خلق ربي؟ أيوا، هاو توا بدينا نشدوا الخيط
+- `[04:02]` **Slimen**: اللي باش يوصلنا. docteur، أنا ولات عندي
+- `[04:06]` **Patient**: مشكلة أخرى: اللي يعارضني نقول له على حقيقته
+- `[04:09]` **Patient**: في وجهه، وزيد مانيش sûr اللي هذيكا الحقيقة...
+- `[04:13]` **Patient**: لا...
+- `[04:15]` **Sboui**: حبيبتي...
+- `[04:18]` **Sboui**: يا بابا يا بابا يا حبيبتي عزة!
+- `[04:25]` **Sboui**: صباح الخير عزة. صباح الخير السبوعي.
+- `[04:29]` **Sboui**: شنو مخبية وراك؟ آه لا...
+- `[04:33]` **Azza**: ورقة، جواب باش نبعثوه. آه، باش تبعث جواب
+- `[04:39]` **Sboui**: للـ chéri متاعك؟
+- `[04:43]` **Sboui**: نجم نشوفه؟
+- `[04:45]` **Azza**: ما لهيت عليا!
+- `[04:56]` **Sboui**: ياك مازلت تشد دروس الروضة؟
+- `[05:00]` **Azza**: يعطيك الصحة، قديه تتذكر!
+- `[05:04]` **Sboui**: قل لي الـ chéri متاعك تحبوا الجو الذري؟
+- `[05:11]` **Azza**: خاطرني أنا كان واحد يبعث لي جواب في قلب
+- `[05:16]` **Azza**: كيفما هكا نموت
+- `[05:19]` **Azza**: عليه!
+- `[05:22]` **Sboui**: بالزحق؟
+- `[05:25]` **Sboui**: ما تقولش بعتّ...
+- `[05:28]` **Sboui**: عملت عليه جو، ها؟
+- `[05:32]` **Client**: السلام، السلام. تفضل. سامحوني، بربي نلوج على
+- `[05:35]` **Client**: دار جنات العرافة. إيه، تفضل اقعد، أنا نخدم
+- `[05:39]` **Sboui**: معاها. نمشي نشوف المرا ما راها خرجتش. تفضل.
+- `[05:50]` **Client**: امشي عاد تحرك، ادخل!
+- `[06:04]` **Client**: اش بيك قاعدة غادي؟ أيا إيجا بحذايا،
+- `[06:06]` **Client**: إيجا!
+- `[06:12]` **Sboui**: خويا ما لاباس إنت؟ لا، لاباس!
+- `[06:16]` **Client**: مش قلت لك اقعد ساكتة؟ هاك الراجل تخلّع، بس!
+- `[06:22]` **Sboui**: بالسلامة بالسلامة خويا. هيا تفضل.
+- `[06:32]` **Client**: يتمشّى ويتحدّى ياك هكا؟
+- `[06:34]` **Client**: ماشي ويتحدّى ياك هكا؟
+- `[06:43]` **Client**: ما زلت قاعدة؟ امشي، المرا تستنى فينا،
+- `[06:47]` **Client**: تحرك!
+- `[06:50]` **Client**: سامحني خويا، خويا!
+- `[06:54]` **Slimen**: شنو هو؟
+- `[06:57]` **Client**: خويا وذنك! وذني؟ وذن... اش بيها يا وذني؟
+- `[07:03]` **Client**: نكلمك في وذنك! ما تعرفش تتكلم كان في وذنه؟
+- `[07:06]` **Patient**: ما تقولها له طول في وجهه هكا! توا مش نبهت
+- `[07:09]` **Slimen**: عليك 200 ألف مرة ما تهجمش علي في وسط الـ
+- `[07:11]` **Slimen**: consultation؟!
+- `[07:14]` **Sboui**: شنو؟
+- `[07:22]` **Slimen**: هذي حكاية تحكي لي؟ حكاية تحكي لي؟ اسمع إنت،
+- `[07:25]` **Slimen**: يلزمني نعدي عليك، يظهر لي فيك ماكش معدل، يا...
+- `[07:33]` **Client**: بربي سامحني في الإزعاج.
+- `[07:35]` **Slimen**: وين كنا إحنا، سيدي؟ أوه، bravo docteur! صار إنت
+- `[07:39]` **Patient**: هكا قلت له طول في وجهه! Oui، et comment! تفضل.
+- `[07:44]` **Janet**: خويا، مرحبا بك.
+- `[07:56]` **Janet**: تفضل تفضل، اقعد ارتاح، تفضل، عندك كل خير.
+- `[08:01]` **Janet**: تحب نشوف لك بالكارطة ولا بالفنجان؟
+- `[08:04]` **Client**: أنا في الأصل ما نحبش نشوف،
+- `[08:08]` **Client**: أما عندي مشكل ونحبك تلقى لي حل. إحنا
+- `[08:11]` **Janet**: علاش باش نشوفوا بالكارطة ولا بالفنجان؟
+- `[08:13]` **Janet**: ما هو باش نلقاو لك حل مشكلتك. ما فهمتنيش،
+- `[08:17]` **Client**: أنا عندي مشكل في حياتي الخاصة:
+- `[08:20]` **Client**: عندي خطيبة وعدتها بالعرس.
+- `[08:24]` **Client**: ظاهرة ياسر لاصقة فيا، فين نمشي تتبعني. نحب
+- `[08:27]` **Client**: نتخلص منها.
+- `[08:29]` **Janet**: تتخلص منها؟ اش معناها؟ معناها من غير ما
+- `[08:32]` **Client**: تقوليها، يرحم بوك فهمتني؟
+- `[08:36]` **Client**: وشوش لي كيفاش في وذني. نوشوش لك في وذنك
+- `[08:39]` **Janet**: كيفاش؟ آه، باش ما تسمعناش!
+- `[08:42]` **Janet**: ما تسمعنيش؟ شبيها هي جات معاك؟
+- `[08:48]` **Client**: في الصالة البرانية.
+- `[08:51]` **Janet**: مالا ويني؟
+- `[08:56]` **Client**: ما تراهاش واقفة آه...
+- `[09:00]` **Janet**: عزة! عزة! نعم نانا، اش فما؟ جيب الكانون وهات
+- `[09:05]` **Janet**: البخور وخلي الباب محلول! اش صار؟ اعملي اللي
+- `[09:09]` **Janet**: قلت لك!
+- `[09:14]` **Janet**: خويا، خويا، إنت شكون اللي دبر عليك
+- `[09:17]` **Janet**: باش تجيني؟ خاطر يظهر لي حكايتك ما هيش من
+- `[09:21]` **Janet**: اختصاصي أنا، بالكشي جاي للطبيب النفساني
+- `[09:25]` **Janet**: اللي بحذانا؟ لا، ما نيش غالط.
+- `[09:30]` **Client**: أنا في الحقيقة أمي هي اللي دبرت
+- `[09:32]` **Client**: عليا.
+- `[09:34]` **Client**: حتى هي ما هيش عاجبتها، قالت لي عليك بجنات
+- `[09:37]` **Client**: العرافة، يديها تجمد الماء وحتى من ولاد
+- `[09:40]` **Client**: بسم الله يخافوا يرعشوا منها. ولاد بسم
+- `[09:42]` **Janet**: الله يخافوا مني؟ يا غلبتي يا غلبتي! عزة بنتي،
+- `[09:47]` **Janet**: عزة بنتي حط الكانون بيناتنا واقعد بحذايا يرحم
+- `[09:50]` **Janet**: أميمتك. بسم الله، بسم الله المانع
+- `[09:55]` **Janet**: الستار، بسم الله المانع الستار، بسم
+- `[09:57]` **Janet**: الله المانع الستار! يا نانا لا، البخور
+- `[10:01]` **Azza**: بشّيت فيه وبعد تقول لي أنا نبذر فيه! ها اسمع،
+- `[10:05]` **Janet**: السيد قال لك اللي خطيبته بحذانا وقاعدة
+- `[10:09]` **Janet**: غادي فيك التركينة هذيكا!
+- `[10:18]` **Azza**: ما تقوليش السيد معرّس؟
+- `[10:21]` **Janet**: Fiancé، fiancé بركة! إي وجايبها يحب يبعدها، يحب
+- `[10:26]` **Janet**: يفسخ.
+- `[10:28]` **Janet**: تعرف اش قال لك؟ قال لك ولاد بسم الله يخافوا
+- `[10:30]` **Janet**: مني!
+- `[10:31]` **Janet**: هي أنا وإياك منغطّين بصبع عندهم يا ناري!
+- `[10:36]` **Azza**: يا نانا، وكان تسمع هي باش تسكت لنا؟ ما هي
+- `[10:40]` **Azza**: باش تنتقم منا! اسمع نانا، خطيني!
+- `[10:45]` **Janet**: إيجا هوني اقعد تريس، لازم نلقاو حل، راهي بدات تشك!
+- `[10:50]` **Azza**: تشك؟ قال لك بدات تشك! يا بسم الله المانع الستار، دقايق
+- `[10:55]` **Janet**: وهانا جايين!
+- `[10:59]` **Janet**: فيسع!
+- `[11:02]` **Janet**: اسمع، فيسع فيسع، الوليد... آنا وليد؟ إنت...
+- `[11:07]` **Janet**: السبوعي! شكون يعرف، يبدا معانا راجل خير، راجل!
+- `[11:11]` **Azza**: إنت هذاكا خوفه أكثر مني ومنك! أنا ما نيش
+- `[11:13]` **Janet**: خايفة، أما شكون يعرف يطلع الراجل عنده
+- `[11:16]` **Janet**: مشكلة في مخه، لا عاد هكاكا، لا، ونعيطوا لـ
+- `[11:20]` **Janet**: سليمان خير، هو طبيب نفساني وفي الأمور هذي
+- `[11:23]` **Janet**: يفهم خير منك، خير مني، يظهر لي.
+- `[11:26]` **Janet**: خلاه! الـ clients متاعو متاع جمعة نعملهم أنا في
+- `[11:28]` **Janet**: صبحية! مالك!
+- `[11:32]` **Client**: بربي سامحوني، ها الخطيبة تسأل على الدويرية،
+- `[11:35]` **Client**: محصورة، بربي ما تنجموش توريوها لها؟
+- `[11:47]` **Slimen**: شنو هو؟
+- `[11:49]` **Slimen**: شنو هو الكراكوز اللي تعمل فيه هذا؟
+- `[11:52]` **Slimen**: شنو هو يا خويا؟ ما يطلعش عليك الشي هذا،
+- `[11:54]` **Slimen**: وإنت كاتب متاع طبيب! توا هكا توا، حتى المرضى
+- `[11:58]` **Slimen**: يلاحظونا! سامحني docteur، الكل منك، على خاطرك
+- `[12:02]` **Patient**: إنت ما عندكش شخصية قوية باش الكاتب متاعك
+- `[12:04]` **Patient**: يحترم خدمته. اسمع إنت يا سيد، راهو مش هكا
+- `[12:06]` **Sboui**: الواحد يحكي مع الطبيب متاعو! يعجبك سيدي خويا؟
+- `[12:09]` **Sboui**: ريت اش يقول فيك؟ ما عندكش شخصية، راهو! ما يسالش،
+- `[12:12]` **Slimen**: ما يسالش، عنده الحق، أنا ما عنديش شخصية. شنو
+- `[12:15]` **Slimen**: هو؟ سامحني يا docteur، حبيت نعرف وقتاش
+- `[12:18]` **Patient**: الـ rendez-vous الجاي متاعي؟ آه، توا ما نجمش
+- `[12:20]` **Slimen**: نقول لك حتى نشوف الـ agenda متاعي وتوا نكلموك.
+- `[12:24]` **Patient**: تكلموني؟ ما هذي... تحب نقول لك الحقيقة في وجهك؟
+- `[12:30]` **Slimen**: هات! Bravo، هاهو الكلام اللي نحب نسمعه!
+- `[12:34]` **Slimen**: اتفقنا، في الأمان سيدي.
+- `[12:41]` **Azza**: سليمان، سامحني.
+- `[12:43]` **Azza**: السبوعي...
+- `[12:44]` **Azza**: نانا حاجتها بيك! فاش قال؟ حاجتها بيك! ما يزيش
+- `[12:48]` **Slimen**: تقاسمني معايا على الصالة وتحب تاخذ لي
+- `[12:50]` **Slimen**: الـ secrétaire متاعي! لا، سي سليمان، عندنا client
+- `[12:54]` **Azza**: غريب شوية، نحبوا السبوعي يجي يونسنا. أبه، باهي،
+- `[12:59]` **Slimen**: ما يسالش، أما ما تبطاش!
+- `[13:05]` **Azza**: قوم، قوم تحرك!
+- `[13:10]` **Azza**: هيا!
+- `[13:14]` **Azza**: هيا تحرك
+- `[13:18]` **Azza**: يا السبوعي!
+- `[13:20]` **Janet**: ادخل، ادخل!
+- `[13:24]` **Janet**: إيجا لخالتك جناتك، إيه إنت ماكش براني، شوف إنت
+- `[13:29]` **Janet**: ماك مستانس بالبنات؟ لا...
+- `[13:33]` **Janet**: وديما تفسد للناس! أنا؟!
+- `[13:38]` **Janet**: عاد أنا ناديت لك باش تلقى لنا حل!
+- `[13:42]` **Janet**: هذا يفسّد؟
+- `[13:44]` **Client**: فسّد إيش ما فسّدش؟ أنا إيش بيك راني فسّدت ثلاث
+- `[13:48]` **Client**: مرّات وما لقيتش اللي تساعدني وتهنّيني!
+- `[13:54]` **Client**: جنات، وين توا خطيبته؟ خلّي نحكي معاك!
+- `[14:01]` **Azza**: وينكم؟
+- `[14:04]` **Janet**: ولّيتوا تتخيّلوا!
+- `[14:06]` **Client**: لا، ماهيش هوني، نزلت في الدويرية. — دويرية إيش؟
+- `[14:11]` **Janet**: لهنا ما فمّاش دويرية!
+- `[14:14]` **Azza**: توا ما فهمتش، الراجل قلت لك ماهوش normal!
+- `[14:17]` **Slimen**: علاش عيّطتلي؟ — لا، قلت تقعد بحذايا deux minutes.
+- `[14:25]` **Slimen**: ياخي تحب على الفلوس؟ ما عنديش! — بابا، مادامك
+- `[14:29]` **Amani**: متفاضي، حبيتك تفسّرلي درس متاع sciences naturelles.
+- `[14:33]` **Slimen**: Sciences naturelles؟ أوه هو هو!
+- `[14:37]` **Sboui**: سيدي خويا! سيدي خويا! واحد معاهم قال لي
+- `[14:40]` **Sboui**: واحدة معاهم وهي موش معاهم! — شنو هو؟ شنو هو؟
+- `[14:44]` **Sboui**: سيدي خويا، نقول لك بالحق ما زدت عليك حتى شي! — شكون؟
+- `[14:48]` **Slimen**: وهالواحد هذايا واحد؟ — إيه، أنا قلت لك زوز؟
+- `[14:52]` **Slimen**: نعرف اللي واحد، شكونو؟ — خطيبة... خطيبته!
+- `[14:57]` **Slimen**: وهي شكوني؟ — هي خطيبته! — باهي يا سيدي، وين
+- `[15:02]` **Slimen**: المشكلة؟
+- `[15:03]` **Sboui**: الدويرية! — دويرية؟!
+- `[15:06]` **Sboui**: أما ماهيش في الدويرية! هو يشوف فيها وما
+- `[15:09]` **Sboui**: شافوهاش! كي قبيلة جا في الصالة قال لها:
+- `[15:12]` **Sboui**: «تفضّل اقعد»، وأنا ما شفتش، أما بعد سيدي خويا
+- `[15:16]` **Sboui**: تقطّع الكرسي، حسّيت بيها! — شبيك يا إنسان؟ شن هي
+- `[15:18]` **Slimen**: الحكاية؟ تحكي بجدّك إنت؟
+- `[15:21]` **Sboui**: نلعب أنا؟! — ما تقولّيش جابها معاه هوني وإنت ما
+- `[15:25]` **Slimen**: قلتليش! — قلت لك قبيلة ما صدّقتنيش! — باهي يا سيدي،
+- `[15:28]` **Slimen**: كي قدّر ربّي، توا نشوف الحكاية بيدي! ما تتحرّكش
+- `[15:31]` **Slimen**: من هنا! كان جا شي patient وهاني راجع!
+- `[15:43]` **Slimen**: يا باجي، الله يعينك! — أهلا بالـ docteur، شنو هو؟
+- `[15:46]` **Beji**: فصّعت من الخدمة وجاي تعمل بحذايا قهوة؟ إيه...
+- `[15:49]` **Beji**: نعملّكش... — لا لا عيشك عيشك، لا juste حبيتك تجي
+- `[15:53]` **Slimen**: معايا لـ madame جنات، قال لك فمّة واحد عامل لها
+- `[15:55]` **Slimen**: مشكلة ولا شنو! — تستاهل! حتى هي عاملة فينا
+- `[15:58]` **Beji**: الشرّ! خلّي تذوق شوية من اللي شقينا فيه الكلّ!
+- `[16:02]` **Slimen**: الشرّ يا راجل؟ ألعن الشيطان! إلا
+- `[16:04]` **Slimen**: جارتنا! قول أنا نستحمل فيها في عظمي واسكت!
+- `[16:10]` **Beji**: على خاطرك!
+- `[16:12]` **Janet**: سليمان! تفضّل، تفضّل!
+- `[16:21]` **Janet**: شنو؟ لا باس؟ شنو جايبك؟ فاش قمت تعّبت روحك؟
+- `[16:28]` **Slimen**: صار ما ثمّاش مشكلة؟
+- `[16:31]` **Slimen**: نرجع للـ cabinet متاعي!
+- `[16:34]` **Janet**: سي سليمان، سامحني دقيقة!
+- `[16:38]` **Janet**: نقدّم لك زميلي... شنو؟ شوف، هو spécialiste في
+- `[16:42]` **Janet**: المشاكل كيف المشكلة متاعك!
+- `[16:44]` **Client**: شبيك من بكري تجيبيلي فيهم الواحد بعد
+- `[16:46]` **Client**: الواحد؟ عندك مشكلة معايا؟ — لا لا يا سيدي، أنا
+- `[16:49]` **Janet**: وإياه هذي ما بيناتناش مشاكل، شركاء في كل شي،
+- `[16:52]` **Janet**: ابدا من الصالة!
+- `[16:56]` **Client**: سي سليمان، دقيقة!
+- `[16:59]` **Slimen**: Oui.
+- `[17:03]` **Slimen**: آه، très bien, très bien! باهي يا سيدي مالا
+- `[17:06]` **Slimen**: تعرفش كيفاش؟ الناس الكل برّا، سامحونا، نقعدوا
+- `[17:09]` **Slimen**: إحنا الثلاثة برك، يا madame، إحنا الثلاثة برك!
+- `[17:12]` **Slimen**: قلت نقصد أنا والسيد وخطيبته!
+- `[17:16]` **Slimen**: تفضّل، سامحني، سكّر الباب وراك يا madame! — باهي،
+- `[17:20]` **Janet**: هاني خرجت!
+- `[17:25]` **Client**: إيا إيا! هاهو الرجال وإلا لوّح! هذاك المنطق
+- `[17:29]` **Client**: اللي ينفع معاهم! — سامحني، ما فهمتكش؟
+- `[17:33]` **Client**: نقصد يلزم الواحد يعرف كيفاش يحكي مع
+- `[17:35]` **Client**: النساء، sinon ياخذوا عليه الهفّة! — أيوا!
+- `[17:39]` **Slimen**: وإنت خذاو عليك الهفّة؟ — كي نحسّهم خذاو عليّ
+- `[17:42]` **Client**: الهفّة، نبطّل ونعطي على ساقيّ!
+- `[17:46]` **Slimen**: مالا علاش ما أعطيتش على ساقيك مع خطيبتك هذي؟
+- `[17:51]` **Client**: ما نعرفش، المرّة هذي كبّشت، حبّلتني وعذّبتني
+- `[17:55]` **Client**: وكرهتني في روحي، حرت ما عرفتش شنو نعمل!
+- `[18:01]` **Janet**: سي الباجي، تنجّم تمشي، خلّيت حانوتك وحده بالله!
+- `[18:06]` **Beji**: هذاك هو، مفجوع عليك وجاي حامي عليك، تستاهل
+- `[18:10]` **Beji**: يا باجي تستاهل! وإلا ريتني نخاف أنا؟ أنا
+- `[18:14]` **Beji**: الـ clientes اللي تعدّاو عليّ قدّ شعر الراس!
+- `[18:17]` **Beji**: أيوا، موش قال شنو، قال درى شكون في الدويرية
+- `[18:20]` **Beji**: باش يحرّك لي شعرة!
+- `[18:23]` **Janet**: يا عزّة، تخسير الماء؟ ماني قلت لك موش كل مرّة
+- `[18:26]` **Janet**: نقعدوا نجبدوا الـ chasse!
+- `[18:29]` **Azza**: بربّي خلّينا، chasse تحكي يا نانا؟ أنا كنت في
+- `[18:32]` **Azza**: الكوجينة راو! — آه؟! إيا...
+- `[18:37]` **Janet**: مالا... في الأمان سي الباجي، ما تتغشّش عاد! — ليه ليه، إيه موش
+- `[18:42]` **Beji**: متغشّش، أما الحانوت وحده!
+- `[18:49]` **Janet**: تي شبيك؟ تحب...
+- `[18:54]` **Janet**: ياخي شعملت معاها؟ مازالت في الدويرية؟ — شكون؟
+- `[18:58]` **Janet**: الجنّية! — لا، جبدت الـ chasse وخرجت!
+- `[19:06]` **Client**: الإذاعة الوطنية؟ سامحني، أوه إيش فيه مالا...
+- `[19:11]` **Slimen**: يا خويا، الخطيبة اللي تحكي عليها هذيا
+- `[19:14]` **Slimen**: ما هي موجودة إلا في المخيلة متاعك!
+- `[19:18]` **Slimen**: إنت تخيّلتها وحدك وحدك بعد ما صارت لك
+- `[19:21]` **Slimen**: خيبة أمل مع خطيبتك الأولى. إيه إنت هكّا
+- `[19:25]` **Slimen**: تخيّلت خطيبة مثالية وبعد بشوية بشوية
+- `[19:29]` **Slimen**: بديت تكتشف اللي هي زادة ماهياش كيما
+- `[19:32]` **Slimen**: تتمنّاها.
+- `[19:34]` **Slimen**: ولهذا رجّع ثقتك في النساء، لربّما يجي نهار
+- `[19:38]` **Slimen**: تتحوّس في الشارع وتعرضك المرا اللي تعجبك،
+- `[19:41]` **Slimen**: تنجّم تسعدك وتهنّيك.
+- `[19:44]` **Client**: تعرف خويا؟ كان دلّوني على عرّافة، قالوا لي
+- `[19:46]` **Client**: راهي ضربة ضربة، في الأصل يحكيو عليك إنت!
+- `[19:50]` **Slimen**: شنو؟ يحكيو عليّ أنا؟ — إيه، هي ممكن معروفة، إنت
+- `[19:53]` **Client**: العرّاف الصحيح! — أنا عرّاف؟! أجلّك...
+- `[19:57]` **Slimen**: أنا ظهرت spécialiste في الدهميك وتدخيل
+- `[20:00]` **Slimen**: خشمي في أمور ما تهمّنيش! — الحصيلة، يعطيك
+- `[20:02]` **Client**: الصحّة! توا نحسّ كأنّه حاجة رزينة تنحّات من فوق
+- `[20:05]` **Client**: كتافي! بالله... — مالا قلّي، الخطيبة متاعك هذيا
+- `[20:10]` **Slimen**: مشات على روحها؟ — إيه، مشات من بكري، تبعت
+- `[20:13]` **Client**: السيد السمين اللي كان قاعد في الصالة، ظهر لي
+- `[20:16]` **Client**: عجبها! مسيكين ربّي معاه! خويا، قدّاش يلزمك؟ — لا لا،
+- `[20:21]` **Slimen**: حتى شي يا راجل، يزّي م اللعب متاعك! — لا، يلزمني
+- `[20:23]` **Client**: نخلّصك!
+- `[20:25]` **Slimen**: Après tout، نعمل consultation...
+- `[20:28]` **Slimen**: 30 دينار!
+- `[20:41]` **Sboui**: حتّى جيت...
+- `[20:43]` **Sboui**: عزوزتي!
+- `[20:45]` **Sboui**: يا عزوزتي يا بنينة!
+- `[20:49]` **Sboui**: وحدك وحدك يا عزوزتي!
+- `[21:04]` **Azza**: هسّ! هسّ!
+- `[21:08]` **Sboui**: كنت بحذا أمي، إيه جبت من عندها شوية زهر.
+- `[21:12]` **Azza**: نانا باقي متقلّقة من الفجعة متاع الراجل. إنت...
+- `[21:15]` **Azza**: حتى إنت تجوز عليك حكاية كيما هذي؟
+- `[21:18]` **Azza**: كيف اللي إنت ما جازتش عليك الحكاية! إيش خلاّك أعطيت على ساقيك وخليتنا وحدنا؟ — عفوك
+- `[21:21]` **Sboui**: علينا من حكاية أمي السيسي!
+- `[21:24]` **Sboui**: علينا من حكاية أمي السيسي!
+- `[21:28]` **Azza**: أنا حبّيت نقول لك merci على الـ CD،
+- `[21:32]` **Azza**: والوردة راني لقيتها!
+- `[21:35]` **Sboui**: بزايد معاك عزوزتي، ربّي يفضّلك وربّي يطيح بيك
+- `[21:38]` **Sboui**: من يهنّيك!
+- `[21:40]` **Azza**: الحمد لله!
+- `[21:44]` **Sboui**: على الفضل!
+- `[21:52]` **Sboui**: هسّ...
+- `[21:55]` **Sboui**: نستنّى في الـ merci متاعك!
+- `[21:58]` **Sboui**: أنا مسكّر عينيا!
+- `[22:07]` **Azza**: نانا، هاو جبت لك الزهر، اشرب شوية تتفرهد! — ما
+- `[22:11]` **Janet**: عينيش! — إنت علاش ما تقوليش؟ الحكاية مازالت
+- `[22:15]` **Azza**: مقلّقتك؟ — قلّقتني وسكت؟!
+- `[22:19]` **Janet**: شنو معناها؟ شنو معناها سليمان ياخذ لي
+- `[22:21]` **Janet**: الـ clients متاعي ويزيد يخلّص من الفوق؟! — لا عاد نانا،
+- `[22:26]` **Azza**: الراجل ما فكّنا حد، إحنا اللي عيّطنا له،
+- `[22:29]` **Azza**: وبعد هذا ودونه، ما قصّرش، داوى الراجل ورجّع له
+- `[22:33]` **Azza**: شاهد العقل! — نعم؟ لا لا، داواه هذاك؟ وكان موش
+- `[22:38]` **Janet**: أنا، راهو الراجل توا يدور ويدادي بهاك
+- `[22:41]` **Janet**: الخطيبة متاعو!
+- `[22:44]` **Azza**: أما خطيبة يا نانا؟ موش عم سليمان قال اللي
+- `[22:47]` **Azza**: الحكاية ما فمّاش منها واللي الراجل كان
+- `[22:50]` **Azza**: يستخايل!
+- `[22:52]` **Janet**: يستخايل؟!
+- `[22:54]` **Janet**: يظهرلك؟ والـ chasse شكون جبدها؟ سي سليمان ما تصدّقوش!
+- `[23:02]` **Azza**: ما تقوليش الحكاية فمّة منها، الخطيبة مازالت
+- `[23:06]` **Azza**: معانا يا نانا؟! — اسكتي واركحي إنت، يزّي!
+- `[23:13]` **Janet**: الليلة ما فمّاش نوم، باش نبيّت عينيا
+- `[23:16]` **Janet**: محلولين هكّا!
+- `[23:18]` **Janet**: والضو يلزم يقعد يشعل للصباح! وأنا ما نرقد
+- `[23:22]` **Janet**: وما نطمان إلا ما نردّ الـ visite لـ سليمان!
+- `[23:26]` **Janet**: ما زال بقى له يلقى حل للـ clients متاعي!
+- `[23:33]` **Slimen**: إنت وينك إنت بربّي قلّي وين مشيت؟ موش قلت لك
+- `[23:37]` **Slimen**: ما تخرجش عالعشاء؟
+- `[23:40]` **Amani**: آه بابا، هبطت دقيقة عند سلوى بنت جيراننا
+- `[23:43]` **Amani**: متاع الـ rez-de-chaussée!
+- `[23:47]` **Sboui**: Salut!
+- `[23:49]` **Fadhila**: مرحبا!
+- `[23:51]` **Sboui**: شنو عشانا؟ راني باش نموت بالشرّ!
+- `[23:55]` **Sboui**: هكّا؟ ما استنّيتونيش؟
+- `[23:58]` **Zina**: والله كان شفت إحنا قدّاش باش نموتوا بالشرّ!
+- `[24:01]` **Fadhila**: وإنت كان روّحت بكري موش خير؟ — إنت منين نروّح
+- `[24:04]` **Sboui**: بكري؟ مازلنا كي كمّلنا الدرس!
+- `[24:07]` **Fadhila**: شنو؟ قل لي، مكاتب يقعدوا محلولين لعقابات
+- `[24:11]` **Fadhila**: الليالي؟!
+- `[24:14]` **Sboui**: واسمهم des cours du soir!
+- `[24:16]` **Fadhila**: شنو اسمهم؟ — Cours du soir، أمي، معناها دروس مسائية
+- `[24:21]` **Sboui**: للكبار! — آه هذي نسمعوا بها حتى ريناها: بعد ما شاب
+- `[24:25]` **Fadhila**: داوه للكتّاب!
+- `[24:27]` **Sboui**: حقّ سيدي خويا، أما كلّمني واحد على rendez-vous،
+- `[24:31]` **Sboui**: لقيت خويا ما عندنا حتى حد، ولّيت أعطيته الصباح.
+- `[24:34]` **Slimen**: شكونو السيد؟
+- `[24:37]` **Sboui**: اللي جا اليوم الصباح، وقبيلة قال لي باش نجي
+- `[24:41]` **Sboui**: ونقول للـ docteur حاجة! — يا ربّي، قال حاجة؟
+- `[24:46]` **Sboui**: يقول لك حقيقتك في وجهك!
+- `[24:48]` **Slimen**: هذا إيش قال لك؟
+- `[24:51]` **Sboui**: باش يجي غدوة الصباح! — صرّفو من غادي لغادي! ما
+- `[24:54]` **Slimen**: نحبّش نشوفو توا! أعطيه rendez-vous الجمعة
+- `[24:56]` **Slimen**: الجاية!
+- `[24:58]` **Zina**: أنا والله مانيش فاهمتك، من شيرة تتشكّى من
+- `[25:01]` **Zina**: قلّة الـ clients ومن شيرة أخرى ما تحبّش
+- `[25:03]` **Zina**: تقبلهم! Au revoir!
+- `[25:07]` **Fadhila**: إيش قالت؟
+- `[25:11]` **Sboui**: لا حتى شي، ما قالت rien!
+- `[25:15]` **Fadhila**: على خير!
+- `[25:17]` **Slimen**: باهي...
+- `[25:19]` **Slimen**: باهي، قطّعتوا شهيّة الماكلة على بوكم!
+- `[25:23]` **Amani**: قلت بوكم؟!
+- `[25:24]` **Fadhila**: تقصد ماما؟ قل راجلكم!
+- `[25:38]` **Janet**: خوك...؟
+- `[25:41]` **Sboui**: خالتي جنات! لا، مازال ما جاش، واليوم موش جاي،
+- `[25:44]` **Sboui**: عنده séminaire. — أحسن!
+- `[25:55]` **Janet**: حاجة...
+- `[25:56]` **Janet**: أنا مستنّية يجيش client! — يا متقلّق إنت! — لا،
+- `[26:03]` **Janet**: أنا وراه، وربّي معاه...
+- `[26:06]` **Sboui**: خالتي جنات، على شكون تحكي إنت؟
+- `[26:14]` **Patient**: الـ docteur جا؟
+- `[26:17]` **Sboui**: الـ docteur؟ لا، مازال ما جاش، أما راهو اليوم
+- `[26:19]` **Sboui**: عنده séminaire، ما ظهرلي كان يجي.
+- `[26:23]` **Patient**: خويا...
+- `[26:25]` **Janet**: الـ docteur... الـ docteur وصّاني باش نقول لك حويجة!
+- `[26:27]` **Patient**: شكونك إنت؟ — أنا... أنا محسوب زميلته، كي يغيب هو...
+- `[26:31]` **Patient**: نعوّضه؟ آه؟ شقالّك باش تقول لي تفضّل معايا؟
+- `[26:36]` **Slimen**: توا نحكيو، تفضّل تفضّل! وين خير؟ تبعني للـ cabinet
+- `[26:40]` **Slimen**: متاعي.
+- `[26:48]` **Slimen**: صباح الخير يا أمي، صباح الخير يا بابا.
+- `[26:50]` **Fadhila**: صباح الخير، اش أحوالك؟ الحمد لله، رقدت
+- `[26:53]` **Fadhila**: مليح وخمّرت بالنوم. صحّة عليك!
+- `[26:58]` **Slimen**: شنوّا هذا، اللطف؟
+- `[27:00]` **Slimen**: شنيّة اللغزة هذي؟
+- `[27:03]` **Fadhila**: ريت يا وليدي؟ أنا بيدي زوغبتني الصباح! هذيكا يا
+- `[27:07]` **Fadhila**: سيدي جابتها مرتك البارح في كرتونة وقالت
+- `[27:10]` **Fadhila**: لك دروسها في الدار.
+- `[27:12]` **Fadhila**: تقول هي عملتها، هي عملتها وسكتت! إذا كان هذوما
+- `[27:17]` **Fadhila**: هم الدروس، الفلوس تحسبهم تلوّحهم مالشبّاك!
+- `[27:27]` **Zina**: صباح الخير، صباح الخير! صباح الخير madame
+- `[27:30]` **Slimen**: Labiadh.
+- `[27:33]` **Zina**: اش بيكم؟ اش بينا؟ لا حتى شيء، احنا لا... أنا
+- `[27:39]` **Fadhila**: وسليمان كنّا نتكلّموا على التحفة اللي
+- `[27:42]` **Zina**: جبتيها البارح. آه، على الـ encensoir؟ اش قولكم؟ شوفوا!
+- `[27:46]` **Zina**: اسمها هي encensoir، مبخرة معناها، شوف!
+- `[27:51]` **Zina**: شفت؟ من هنا، منّا نحطّوا البخور، والدخلة هذي
+- `[27:54]` **Zina**: صغيرة نحطّوا فيها شمعة، وقت اللي نشعلوها
+- `[27:57]` **Zina**: تخرج الريحة الفاوحة مالنقب هذوما.
+- `[28:02]` **Slimen**: بربي قول لي يا زينب، توا إنتِ الشمع من غير
+- `[28:05]` **Slimen**: مبخرة ما بعتوش، باش تبيعي وسط هالـ truc هذايا؟
+- `[28:09]` **Zina**: هذايا تسمّيه truc إنت؟ ماني نعرفك، حتى شيء
+- `[28:13]` **Zina**: ما يعجبك، خاصة كي تبدا حاجة أنا عملتها!
+- `[28:16]` **Slimen**: علاه؟ عمريش تكلّمت أنا؟ عمريش تدخّلت في
+- `[28:20]` **Slimen**: أمور الحانوت متاعك؟ حتى كي حبيت تعمل décor
+- `[28:23]` **Zina**: encensoir ما قلت حتى شيء! صحيح، أما من بعد لازم
+- `[28:27]` **Zina**: تطيّح لي الماء في الركاب وتكرّهني في
+- `[28:29]` **Slimen**: الحاجة! يا زينب، يا زينب!
+- `[28:33]` **Slimen**: حلوة شي هذي؟ اش عندي قلت لها أنا زادة؟ اش بيها
+- `[28:37]` **Slimen**: منقورة هي المرا هذي؟
+- `[28:41]` **Sboui**: سيدي خويا، فوزي اليوم بطّل! شنوّا بطّل؟ بطّل ضربة
+- `[28:46]` **Sboui**: وحدة! لا ما نعرفش، استنى يخرج من عند خالتك
+- `[28:48]` **Sboui**: جنّات، نقول لك.
+- `[28:50]` **Slimen**: واش ماشي يعمل عند خالتك جنّات؟ لا لا، هي جات
+- `[28:53]` **Sboui**: هزّاته بحذاها مالصباح.
+- `[28:56]` **Slimen**: آه، c'est grave! صار ولّينا نفكّوا المرضى؟!
+- `[29:01]` **Slimen**: توا نمشي نورّيها!
+- `[29:06]` **Dalenda**: إيجا لهنا، إيجا اشرب قهوتك، إيجا! ما تقهويتش؟ خذيت
+- `[29:10]` **Dalenda**: القهوة اللي جبتهالك كالعادة الصباح؟ أنا
+- `[29:13]` **Dalenda**: جبت لك قهوة.
+- `[29:16]` **Sboui**: آه، هذي عزّة لازم طيّبتها! قوّي يسعدها، ما أحنّها
+- `[29:21]` **Sboui**: هالبنيّة!
+- `[29:27]` **Slimen**: أنا داخلة مع client! Client؟! الـ patient متاعي
+- `[29:31]` **Slimen**: هذاك! اسمع، ونزيد نقولها لك في وجهك: السحر
+- `[29:35]` **Slimen**: والكارطة ونشوف لك ونفكّ عليك التابعة الكل...
+- `[29:38]` **Janet**: حكاية أفرغ مالفارغة! هكّا؟ ما تعرفنيش
+- `[29:43]` **Slimen**: اش نعمل أنا؟ ما تعرفنيش إنت؟ ورّيني! لا لا، باش
+- `[29:46]` **Slimen**: تسحرني وتردّني نتكلّم بالمقلوب، ولا باش
+- `[29:49]` **Janet**: تعمل لي طلاسم؟ منو البهلول؟ ابعد عليّا إنت!
+- `[29:52]` **Faouzi**: واش بيه الراجل؟ اسمع يا سيّد، ما
+- `[29:55]` **Faouzi**: نسمحلكش تدزّني!
+- `[29:57]` **Faouzi**: ملاّ عباد!
+- `[29:59]` **Faouzi**: احشم يا خشيان!
+- `[30:04]` **Dalenda**: تعاركوا والـ client...
+- `[30:07]` **Sboui**: أنا وعزّة، على قد ما احنا نحبّوا بعضنا، على قد
+- `[30:10]` **Sboui**: ما نتعاركوا! الناس ديما يتعاركوا، سبحان ربي! وإنتِ...
+- `[30:13]` **Dalenda**: سبحان ربي يا السبوعي، قدّاش تحلم برشا في خيالك!
+- `[30:17]` **Sboui**: عزوزتي، أنا نحلف
+- `[30:20]` **Sboui**: راني فايق بيك تقرّبط في الضو!
+- `[30:24]` **Sboui**: مش فايق بيّ زادة؟ إن شاء الله خير! بيتي
+- `[30:27]` **Sboui**: اللي نظّمت لي البارح، قهوة
+- `[30:30]` **Sboui**: عند راسي الصباح، يا عزوزتي، مرّة زايدة سكّر...
+- `[30:39]` **Fadhila**: يا ولدي، أما قهوة وأما بيت؟!
+- `[30:43]` **Fadhila**: عليّ على الصباح! أنا ما حطّيتش ساقي في بيتك!
+- `[30:48]` **Sboui**: وانا نقول أعطيني خمسة آلاف، زعما علاش؟
+- `[30:56]` **Sboui**: توا فهمتك!
+- `[31:07]` ماشي يكون...
+- `[31:10]` تطلع...
+- `[31:27]` بسم الله...
+- `[31:46]` [موسيقى]
+- `[31:49]` يا عزيزي
+- `[31:51]` يا سيدي يا سيدي
+- `[31:59]` شوف شوف لي حل، شوف لي حل، شوف شوف لي حل
+- `[32:06]` شوف لي حل، شوف شوف لي حل، شوف لي حل، شوف
+- `[32:12]` شوف لي حل
+- `[32:34]` شوف شوف لي حل، شوف لي حل، شوف
+- `[32:38]` لي حل، شوف لي حل، شوف
+- `[32:42]` لي حل، شوف لي حل، شوف
+- `[32:46]` لي حل
+- `[33:17]` [موسيقى]

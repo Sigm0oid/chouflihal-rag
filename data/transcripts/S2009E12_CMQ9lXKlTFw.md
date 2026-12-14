@@ -1,0 +1,496 @@
+# S2009E12 — مسلسل شوفلي حل - الموسم 2009 - الحلقة الثانية عشر
+
+- **YouTube**: https://www.youtube.com/watch?v=CMQ9lXKlTFw
+- **Season**: 2009 | **Episode**: 12 | **Duration**: 42:09
+- **Transcript Source**: `audio_transcribed`
+- **Characters**: Dalenda, Beji, Sboui, Amani, Kalthoum, Fadhila, Zina, Fatma, Slimen, Guest, Client, Beya, Azza, Janet
+
+**Summary (EN)**: Opening Credits and Choufli Hal Theme Song Dalenda Questions Beji About a Mystery Flower Bouquet Dalenda Tells Sboui About Majnoun Dadou's Date Invitation Sboui's Confidence Book, Acting Demo, and Yahoo Address Joke Amani's Exam Nerves, Labib's Secret Visit, and Slimen Dismissing Sidi Abdelkader Sboui's Acting Book Rehearsal and Dramatic Love Confession to Dalenda Slimen Scolds Sboui and Invents 'Le Syndrome de Sboui' The Dandouk Shisha Newspaper Scandal and TV Interview Buzz
+
+**Résumé (FR)**: Générique d'ouverture de Choufli Hal Dalenda interroge Beji au sujet d'un mystérieux bouquet de fleurs Dalenda confie à Sboui l'invitation de Majnoun Dadou Le livre de confiance de Sboui et la blague de l'adresse Yahoo Le stress d'Amani, la visite secrète de Labib et les critiques de Slimen Les exercices de théâtre de Sboui et sa déclaration d'amour à Dalenda Slimen gronde Sboui et invente « le syndrome de Sboui » Le scandale du Dandouk à la chicha et l'invitation à la télé
+
+## Scenes Index
+
+- **[00:00–02:32](https://youtu.be/CMQ9lXKlTFw?t=0)** — **Opening Credits and Choufli Hal Theme Song** (Opening Credits / Title Sequence; )
+  - The episode opens with the signature Choufli Hal theme song and chorus ("Chouf, chouf, chouf, chouflii hal"). Upbeat instrumental music plays across the opening credits sequence before fading into the quiet morning atmosphere.
+- **[02:32–03:16](https://youtu.be/CMQ9lXKlTFw?t=152)** — **Dalenda Questions Beji About a Mystery Flower Bouquet** (Outside the Clinic / Beji's Workshop; Dalenda, Beji)
+  - In the morning outside the building while radio music plays nearby, Dalenda greets Beji Matrix by his workshop and spots a bouquet of flowers hanging on the clinic door. She asks Beji if he saw who left it there, and he jokes that he just arrived and opened his shop without noticing anything because he is getting too old to snoop around like he used to.
+- **[03:19–05:06](https://youtu.be/CMQ9lXKlTFw?t=199)** — **Dalenda Tells Sboui About Majnoun Dadou's Date Invitation** (Slimen's Clinic Reception; Dalenda, Sboui)
+  - Inside Slimen's clinic reception, Dalenda shows Sboui the bouquet and attached letter left at the door by her persistent online admirer, Majnoun Dadou, who finally wants to meet her in person. When Dalenda fears her idealized image of him might "fall into the water" upon meeting face-to-face, Sboui takes the idiom literally, warns her to stay away from wells and seas, and encourages her to set up the rendez-vous.
+- **[05:06–06:00](https://youtu.be/CMQ9lXKlTFw?t=306)** — **Sboui's Confidence Book, Acting Demo, and Yahoo Address Joke** (Slimen's Clinic Reception; Dalenda, Sboui)
+  - Surprised by Sboui's newfound wisdom, Dalenda learns that a friend lent him a self-confidence book useful for acting and playing complex characters, which Sboui demonstrates with exaggerated faces and noises. Asking how to accept the rendez-vous without a postal address, Dalenda follows Sboui's suggestion to use his email address and jokes about sending a flower addressed to "Majnoun Dadou, Rue Yahoo, Cité Wi-Fi."
+- **[06:00–08:27](https://youtu.be/CMQ9lXKlTFw?t=360)** — **Amani's Exam Nerves, Labib's Secret Visit, and Slimen Dismissing Sidi Abdelkader** (Slimen's house (dining room); Amani, Kalthoum, Fadhila, Zina, Fatma, Slimen)
+  - At breakfast in Slimen's house, Amani refuses to eat because she is nervous about her exam results and her upcoming marriage to Labib (whom Kalthoum mistakenly calls Si El Farraji, prompting Fatma to joke about his long ears). Zina, Fadhila, and Kalthoum discuss how to break the news of Labib's visit to Slimen using Amani's exam results as an excuse, while Kalthoum claims she pleaded with Sidi Abdelkader for Amani's success. When Slimen arrives, he scolds their superstition about saints, laughs off Fatma's hint about surprises waiting for him today, and asks where they will get sweets if Amani passes.
+- **[08:27–12:00](https://youtu.be/CMQ9lXKlTFw?t=507)** — **Sboui's Acting Book Rehearsal and Dramatic Love Confession to Dalenda** (Slimen's clinic reception; Sboui, Dalenda, Unknown)
+  - At Slimen's clinic reception, Sboui shows Dalenda an acting and directing book he read twice, performing exaggerated impressions of a terrified man and a guilty troublemaker that Dalenda mocks as effortless for him. When Dalenda challenges him to act out a man confessing his love, Sboui yells film directions, arranges office items and plants into an imaginary garden with flowers, trees, birds, and butterflies, and delivers a dramatic romantic monologue declaring he has loved Dalenda since before marrying Azza—ignoring Slimen, Fadhila, his kids, and Janet. His passionate confession is abruptly interrupted by a shocked gasp and scream, leaving Sboui terrified, coughing, and regretting his acting stunt.
+- **[12:00–13:50](https://youtu.be/CMQ9lXKlTFw?t=720)** — **Slimen Scolds Sboui and Invents 'Le Syndrome de Sboui'** (Slimen's clinic office (عيادة سليمان); Slimen, Sboui)
+  - Slimen furiously scolds Sboui in his office after catching him acting out romantic flower-and-sweet-talk flirtation with Dalenda, reminding him that he is married with a family. Sboui tries to laugh it off as harmless acting and claims he fooled Slimen, prompting Slimen to tell him he has a blown fuse in his head and announce that next year he will bring Sboui to his university class as a medical case study called 'Le syndrome de Sboui'.
+- **[13:50–16:53](https://youtu.be/CMQ9lXKlTFw?t=830)** — **The Dandouk Shisha Newspaper Scandal and TV Interview Buzz** (Slimen's clinic reception area (استقبال عيادة سليمان); Guest, Dalenda, Slimen, Sboui)
+  - A guest named Sahbi arrives at the clinic reception, chats with Dalenda about a flower bouquet and keeping plants on his apartment balcony, and waits for Sboui as his new career manager. When Slimen kicks Sboui out of his office, Sahbi shows a newspaper scandal article picturing Sboui in his Dandouk costume smoking shisha in a café; Slimen warns his contract could be canceled, but Sahbi and Dalenda explain the 'buzz' and reveal Sboui is invited for an interview on Beya Zardi's show 'El Badi Athlam', sending Sboui into hysterical celebration.
+- **[16:53–18:00](https://youtu.be/CMQ9lXKlTFw?t=1013)** — **Beji Shows the Dandouk Newspaper Photo and Talks About Sboui's Fame** (Neighborhood street / café area (الشارع / أمام المقهى); Beji, Unknown)
+  - Outside near a motorcycle, a worried companion rushes up to Beji thinking something happened to his moped, but Beji reassures him it is fine and hands him the newspaper to show the photo of Sboui dressed as Dandouk smoking shisha. Beji jokes that the photo made him crave a shisha and asks him to light the charcoal brazier, while his friend points out Sboui's picture is in all the papers and suggests they stick close to Sboui so some of his fame and fortune rubs off on them.
+- **[18:00–19:20](https://youtu.be/CMQ9lXKlTFw?t=1080)** — **Sboui's Fame and the Dandouk Costume at the Neighborhood Shop** (Neighborhood Shop / Café; Beji, Sboui, Guest, Client)
+  - Beji and a neighborhood shopkeeper discuss finding a sponsor and preparing the Dandouk costume before going to the TV studio. Sboui arrives and is teased about whether fame has changed him, while a passing customer asks for the nearest publinet. The shopkeeper jokes about smoking shisha inside despite Beji protesting that smoke will suffocate them, then insists Sboui put on his Dandouk costume so he can take a photo with him to hang in his shop; Sboui leaves to inform Dalenda and get dressed.
+- **[19:21–20:38](https://youtu.be/CMQ9lXKlTFw?t=1161)** — **Sboui Asks Dalenda to Cover for Him at the Clinic** (Slimen's Clinic Reception & Street; Sboui, Dalenda)
+  - Sboui rushes into Slimen's clinic reception to tell Dalenda he is stepping out briefly, but she is distracted reading a text message from her admirer who wants to meet her after work. Sboui teases her about her admirer, then hurriedly tells her to cover for him if Slimen asks—telling Slimen he went on a quick errand while secretly meeting the guys at the café. After leaving, Sboui walks happily down the street singing and praising his friends' company.
+- **[20:38–21:36](https://youtu.be/CMQ9lXKlTFw?t=1238)** — **Slimen Hears Unexpected Ululations on the Clinic Phone** (Slimen's Clinic Office; Slimen, Fadhila)
+  - At his desk in the clinic, Slimen checks his workload and whistles calmly until loud ululations interrupt over the phone line. Startled, Slimen picks up the intercom to ask Dalenda what all the ululating is about.
+- **[21:36–22:25](https://youtu.be/CMQ9lXKlTFw?t=1296)** — **Fadhila Brings the Good News of Amani's Exam Success** (Slimen's House; Slimen, Fadhila, Amani)
+  - Fadhila arrives at Slimen's house and asks if he heard her ululating on the phone, congratulating him on his daughter Amani passing her exams. Overjoyed, Slimen hugs Amani, who quickly heads out to check how her friends did in their exams, while Fadhila heads off to invite Azza and Janet over for dinner to celebrate.
+- **[22:25–23:35](https://youtu.be/CMQ9lXKlTFw?t=1345)** — **Slimen Reacts to News of Amani's Suitor Visiting Tonight** (Slimen's House; Slimen, Zina)
+  - Slimen enthusiastically congratulates Zina on Amani's success, confessing he lost sleep for a whole week worrying about the results. Zina then hints that someone wants to visit that evening to congratulate him and ask for Amani's hand, triggering an indignant outburst from Slimen who refuses to give his daughter away to a stranger. Zina laughs and reminds him that her late father said the exact same words before Slimen came to propose to her.
+- **[23:35–24:00](https://youtu.be/CMQ9lXKlTFw?t=1415)** — **Amani and Her Friends Gossip About Exam Results and Nightclubs** (Friends' Hangout / Street; Amani, Guest)
+  - Amani meets up with her friends to discuss exam outcomes and teases one friend who has to retake half of her subjects. When the friend blames this year's difficult curriculum, Amani and another friend mock the excuse—pointing out that 65% of their classmates passed and exposing her nights out in Hammamet nightclubs with Si Chakib—before Amani remarks on how jealous her sister Fatma is of her fiancé Labib.
+- **[24:00–25:53](https://youtu.be/CMQ9lXKlTFw?t=1440)** — **Amani Brags About Her Fiancé Labib and His Wealthy Family** (Slimen's house (living room); Amani, Fatma, Fadhila, Kalthoum, Zina)
+  - In Slimen's living room, Amani mocks Chakib for running off with Samia Ghami after ruining a study session, before recounting to Kalthoum, Fadhila, Zina, and Fatma how she met her fiancé Labib at a call-center seminar. She boasts that Labib opened his own call center after returning from America with a billion dinars from his father, who also bought villas for him and his sisters, prompting Kalthoum to admire his fortune and Fatma to joke about whether his father still dresses him.
+- **[25:53–26:58](https://youtu.be/CMQ9lXKlTFw?t=1553)** — **Dalenda's Former Suitor Surprises Her at the Clinic** (Slimen's clinic (reception); Dalenda, Guest)
+  - At Slimen's clinic reception, a male visitor surprises Dalenda, explaining that his earlier letter to Sboui announcing his marriage was part of a grand plan using spies to win back her heart. Speaking in formal Arabic inspired by NileSat dramas, he asks to walk her home on foot despite owning a 4x4 so he can stretch out the walk and talk to her.
+- **[26:58–29:44](https://youtu.be/CMQ9lXKlTFw?t=1618)** — **Engagement Preparations at Home and Watching Sboui on TV** (Slimen's house (living room); Amani, Fatma, Zina, Kalthoum, Fadhila, Slimen, Sboui)
+  - Amani scolds Fatma for not being dressed yet as Labib arrives outside and calls her on the phone, while Zina complains that Fadhila is rationing flour and eggs for the engagement pastries. Slimen teases them about Azza's terrible makroudh and Kalthoum boasts that girls used to drop like flies for her husband Sidi Daoud, before Slimen tells Fatma to switch to Channel 7 to watch Uncle Sboui on television.
+- **[30:00–30:28](https://youtu.be/CMQ9lXKlTFw?t=1800)** — **Fadhila Boasts About Sboui's TV Fame While Slimen Pampers Fatma** (Slimen's house living room; Fadhila, Slimen, Fatma)
+  - Fadhila boasts that one of her sons (Sboui) is famous on television, prompting Slimen to tease that Oum Chebrouch's son is also famous—at police stations and prisons. When Fadhila rushes Fatma to go change her clothes, Slimen affectionately defends his daughter, calling her "Diamonta el-chanfoura."
+- **[30:28–33:15](https://youtu.be/CMQ9lXKlTFw?t=1828)** — **Backstage TV Studio Prep: Beya Coaches Sboui and Plans the Dandouk Mascot Reveal** (TV studio set (Al Badi Adhlam); Beya, Sboui, Unknown)
+  - Before taping the "Buzz of the Week" segment, TV host Beya coaches Sboui to stay natural and points out the three studio cameras, causing Sboui to prematurely shout excited greetings to his mother, his mother-in-law, and his friends. Sboui asks a crew member to protect the bag containing his Dandouk mascot costume from getting crumpled, and Beya pitches a "scoop" and "teasing" entrance where he wears the mascot suit before revealing the real Dandouk. Sboui jokes that wearing the Dandouk suit keeps away his stage fright ("trac", which he mispronounces as "krak"), while a crew member questions whether the segment amounts to free advertising.
+- **[33:15–34:46](https://youtu.be/CMQ9lXKlTFw?t=1995)** — **TIC vs. Psychological Tics Wordplay and Slimen Startling the Family Before the Broadcast** (Slimen's house living room; Slimen, Guest, Amani, Kalthoum, Zina, Fadhila)
+  - At Slimen's house while waiting for Sboui's TV broadcast, Amani's guest Labib explains he chose a call center because "les TIC" (information and communication technologies) are booming, which psychotherapist Slimen comically misinterprets as psychological "tics" (nervous twitches). Amani corrects her father, and Kalthoum chimes in asking about a "taktik" pain in her ribs after Sidi Daoud and the neighborhood nurse told her she was possessed. To demonstrate involuntary tics, Slimen suddenly shouts "Ya Sattar Ostor!", startling Zina and the family until Fadhila tells him to stop scaring them so they can watch Sboui on TV.
+- **[34:46–36:00](https://youtu.be/CMQ9lXKlTFw?t=2086)** — **Live Broadcast of "Al Badi Adhlam": Beya Interviews Sboui in the Dandouk Mascot Suit** (TV broadcast (Al Badi Adhlam); Beya, Sboui)
+  - Host Beya opens the live broadcast of "Al Badi Adhlam" by teasing reports on cosmetic surgery in Lebanon and digital recording studios that make anyone sing, then introduces the scoop guest of the hour: Dandouk (Sboui in full mascot costume). Speaking in character as Dandouk, Sboui tearfully thanks his fans and claims "the dogs" told him he is loved, before answering Beya's question about the hookah ("chicha") controversy with a mangled proverb that Beya playfully calls "sympathique." Beya then asks why newspapers keep criticizing Dandouk as the broadcast continues.
+- **[36:00–36:33](https://youtu.be/CMQ9lXKlTFw?t=2160)** — **TV Interview: Dandouk Dodges Newspaper Criticism Questions** (TV Studio (El Bedi Adhlam); Beya, Sboui)
+  - Beya interviews Sboui, who is disguised in a turkey costume as "Dandouk," about his feud with a newspaper and whether he uses evasive "wooden language" (اللغة الخشبية). Sboui swears in his disguised voice that he only speaks Tunisian dialect with a touch of Syrian, prompting Beya to laugh and announce a commercial break before revealing the scoop of the show.
+- **[36:33–36:50](https://youtu.be/CMQ9lXKlTFw?t=2193)** — **Dandouk "L'homme-dinde" Poultry Commercial** (TV Commercial; Unknown, Sboui)
+  - A humorous television advertisement promotes a modern poultry farm staffed with genetics researchers and unveils its newest product: "Dandouk, l'homme-dinde et le bouserdouk" (the family rooster). Sboui provides exaggerated rooster crowing and turkey gobbling sound effects ("Cocorico ! Glou glou glou !") for the commercial.
+- **[36:50–37:45](https://youtu.be/CMQ9lXKlTFw?t=2210)** — **Family Watches Sboui on TV and Debates Fish vs. Salami** (Fadhila and Slimen's Living Room; Azza, Slimen, Fadhila, Janet, Kalthoum)
+  - At home watching the broadcast, Azza proudly asks what everyone thinks of her husband Sboui dodging every question, while Slimen jokes that he simply stayed outside the studio. Fadhila defends Sboui's intelligence by claiming she forced him to eat fish as a child, only for Slimen to tease that Sboui ate beef salami instead; meanwhile, Kalthoum repeatedly shushes everyone with "hoss hoss" as the TV show is about to resume, sparking playful teasing from Janet and Fadhila.
+- **[37:45–38:02](https://youtu.be/CMQ9lXKlTFw?t=2265)** — **Backstage Prep: Sboui Asks What "Polémique" Means Before Going Live** (TV Studio (Backstage); Sboui, Beya, Unknown)
+  - During the commercial break, Sboui anxiously asks whether his on-air remarks were good and wonders what the word "polémique" means after Beya praises him for using it. Beya promises to explain "polémique" afterward and tells him to bring more energy just as the studio stage manager cues them back live on air ("l'antenne, top!").
+- **[38:02–40:42](https://youtu.be/CMQ9lXKlTFw?t=2282)** — **Live Unmasking: Dandouk Revealed as Sboui and "Psychotrompette" Confession** (TV Studio (El Bedi Adhlam); Beya, Sboui)
+  - Back live on "El Bedi Adhlam," Beya stops Sboui from stripping off his entire turkey suit and tells him to remove only the mask, dramatically revealing Sboui as Dandouk. Sboui exaggerates his acting background (a Tunisian film that ran three days in theaters and playing a maître d'hôtel in a play) before confessing that his older brother's mistreatment of him as an employee pushed him into acting. Mispronouncing "psychothérapeute" as "psychotrompette," Sboui lets Beya deduce that Slimen is a psychiatrist, leading Beya to appeal live on air to the "doctor" to stop being harsh to his sensitive brother, who trembles like a chick—or, as Sboui corrects her, like a turkey.
+- **[40:42–42:00](https://youtu.be/CMQ9lXKlTFw?t=2442)** — **Next-Episode Teaser ("The TV Clinic") and Closing Theme Song** (TV Broadcast / Closing Credits; Unknown)
+  - Following the talk show finale, the episode narrator teases the next chapter awaiting Sboui when he returns home, titled "Al-Iyada Al-Tilfazia" (The TV Clinic). The chunk concludes with the full "Choufli Hal" closing theme song over the end credits.
+- **[42:00–42:09](https://youtu.be/CMQ9lXKlTFw?t=2520)** — **Closing Credits and Outro Theme Music** (End Credits / Closing Sequence; )
+  - The episode concludes with the signature upbeat instrumental closing theme music of Choufli Hal playing over the end credits. No spoken dialogue occurs in this final 9-second outro segment as the fanfare builds to its closing cadence.
+
+## Full Verified Transcript (Tunisian Dialect + French)
+
+- `[02:40]` **Dalenda**: صباح الخير عم الباجي.
+- `[02:42]` **Beji**: صباح الخير يا دادو.
+- `[02:51]` **Dalenda**: عم الباجي، ما ريتش شكون حط الـ bouquet هذا على الباب؟
+- `[02:56]` **Beji**: Bouquet نوار؟ أنا ما زلت كي جيت، حتى كي حليت الحانوت الحق ما شفتوش.
+- `[03:03]` **Beji**: الله غالب، عمك الباجي كبر ما عادش ينصّص كي العادة.
+- `[03:21]` **Sboui**: صباح الخير دادو.
+- `[03:23]` **Dalenda**: أهلا.
+- `[03:25]` **Sboui**: اسمع يا سيدي... شوا دادو؟ جاك جواب؟
+- `[03:31]` **Dalenda**: Bouquet.
+- `[03:33]` **Sboui**: Bouquet مصوّر على الورقة؟
+- `[03:36]` **Dalenda**: الورقة هذه جواب.
+- `[03:41]` **Sboui**: شنوة دادو؟ نقولك جاك جواب تقوللي جاني bouquet، أنا نقولك bouquet وانت تقوللي جاني جواب؟
+- `[03:47]` **Dalenda**: تي لا، وأنا جاية الصباح لقيت الـ bouquet هذا معلق على الباب، ومعاه الجواب.
+- `[03:54]` **Sboui**: تي دادو، من عند شكون؟
+- `[03:56]` **Dalenda**: نفس السيد اللي يبعثلي في les e-mails.
+- `[03:59]` **Sboui**: اللي صرعها ديما؟ مجنون دادو؟
+- `[04:02]` **Dalenda**: هو بيدو.
+- `[04:05]` **Dalenda**: تعرف شنوة قاللي في الجواب؟
+- `[04:09]` **Sboui**: لا لا لا نعرف نعرف، إيه... كتبلك برشا كلام.
+- `[04:18]` **Dalenda**: نحكي بجدّي. يحبّ يقابلني.
+- `[04:26]` **Sboui**: هي يا باهي! وأخيرا باش تعرفو!
+- `[04:31]` **Dalenda**: إيه، ça va، أما خايفة كي نراه منّي ليه نتصدم.
+- `[04:37]` **Sboui**: انت ما تعرفش كيفاش؟ تمشي تقابلو قبلك، هكاكا نقولك تتصدم واللا!
+- `[04:42]` **Dalenda**: ما فهمتنيش. ما نقصدش يطلع شباب وإلا لا، خايفة الفكرة اللي ماخذتها عليه تطيح في الماء.
+- `[04:48]` **Sboui**: واش قرّبك للبير انتي؟ يا بنتي ابعد على الماء وعلى البحورات وخذ معاه rendez-vous!
+- `[04:54]` **Sboui**: وكان ع الصدمة باش تتصدمها توّا وإلا من بعد كيف كيف!
+- `[04:58]` **Dalenda**: والله عندك الحق.
+- `[05:01]` **Dalenda**: أما قللي ساعة، هاك وليت تعرف تنصح من وقتاش يا وحيّد؟
+- `[05:06]` **Sboui**: فقتي بيّا دادو؟ أمم صاحبي سلّفني كتاب، يعلّمك كيفاش تاخذ الثقة في روحك وتولّي تعبّر على رايك!
+- `[05:14]` **Dalenda**: اسمع يا سيدي، ظاهر فيه كتاب هايل!
+- `[05:16]` **Sboui**: أووه شنوة هايل؟ و باهي خاصة للتمثيل! يعلّمك كيفاش تخدم كالشخصيات المركّبة! شوف، شوف كيفاش...
+- `[05:26]` **Sboui**: شقولك دادو؟
+- `[05:28]` **Dalenda**: باهي، باهي، ورّيني مبعد.
+- `[05:31]` **Dalenda**: أما قللي ساعة، زعمة نقولّو إيه على الـ rendez-vous؟
+- `[05:38]` **Dalenda**: أما مانيش عارفة كيفاش باش نقولهالو.
+- `[05:41]` **Sboui**: إيه اعمل كيف ما عمل هو! اكتب جواب وحطّو في وردة وابعثهولو!
+- `[05:45]` **Dalenda**: هكا؟ وعلى أناهي adresse نبعثلو النوارة؟
+- `[05:47]` **Sboui**: ما يعجبكشي، عندك الـ adresse تاعو تاع الـ e-mail!
+- `[05:51]` **Dalenda**: اممم، عندك الحق. حتى نبعثلو نوارة ونكتب لو على الـ message: مجنون دادو، نهج الياهو، حي الويفي!
+- `[05:57]` **Sboui**: خدّم مخّك! برّ...
+- `[06:00]` **Amani**: لا لا يعيشك كلثوم، ما عيني في شيء حتى تطلع نتيجتي.
+- `[06:04]` **Kalthoum**: واش؟ مسقمة من النتيجة ولا على حاجة أخرى؟
+- `[06:09]` **Fadhila**: شنو هو الخنان؟ يلزمك تفطر وبالقدا زادة! شبيك؟ راك زادمة على عرس.
+- `[06:16]` **Fadhila**: آه، إنتِ يلزمني نتلهى بيك، على الأقل تزيدلك عشرة كيلو.
+- `[06:21]` **Zina**: أوه يا أمي فضيلة! خليها تزيدهم بعد العرس، كيما البنات الكل.
+- `[06:26]` **Amani**: ساعة أنا بعد العرس ناوية باش نتلهى بروحي.
+- `[06:31]` **Zina**: إمم، حتى تعرّس إنتِ، وبابا مازال ما قالك شيء؟
+- `[06:36]` **Kalthoum**: حقا، قلتولو سي الفراجي جاي اليوم؟
+- `[06:39]` **Amani**: آهاه كلثوم! منبّهة عليك، ما إسموش سي الفراجي، إسمو لبيب!
+- `[06:45]` **Fatma**: علاه لبيب؟ خاطر وذنيه طوال؟
+- `[06:49]` **Zina**: قلي إنتِ، منين ليك هالحكاية؟ باقي رامية écouteur في كل بيت؟
+- `[06:56]` **Kalthoum**: يا سيدي دودو الغالي، ما رميت شيء في حتى بلاصة! أنا سمعتكم على نيتي.
+- `[07:03]` **Zina**: Bon، أتو تجبدلو أمي فضيلة.
+- `[07:07]` **Fadhila**: أحلى وخيتي! ديما أنا في الواجهة؟
+- `[07:11]` **Amani**: تحبوش نقولّو أنا؟ لا!
+- `[07:13]` **Zina**: شوف، أنا من رايي وقت اللي تخرج النتيجة، إن شاء الله أماني تنجح، نقولولو قال شنو هو، جا يهنّي.
+- `[07:19]` **Kalthoum**: وكان ما نجحتش تراه؟ هالفال! بقدرة ربي منقزتها. إن شاء الله.
+- `[07:23]` **Kalthoum**: والله إني مبيّت نحيل في سيدي عبد القادر إن شاء الله تنجح.
+- `[07:28]` **Zina**: كان تشوفو أنا، كل صلاة ندعي لبنتي.
+- `[07:31]` **Fadhila**: واش؟ سيدي عبد القادر ما عادش ياكل؟
+- `[07:34]` **Slimen**: آه؟ شبيه سيدي عبد القادر؟
+- `[07:36]` **Zina**: كلمتو كلثوم باش ينجح أماني.
+- `[07:39]` **Slimen**: Ah bon! سموه في إدارة الامتحانات؟
+- `[07:43]` **Kalthoum**: آخ عليك سي سليمان! ما تبصرش مع سيدي عبد القادر، راهو يعكشك!
+- `[07:49]` **Slimen**: يا ولادي، يا ولادي إيزيو من الجهل متاعكم! إذا تحب تطلب حاجة، أطلبها من عند ربي مباشرة، من غير واسطة.
+- `[07:58]` **Fatma**: آه بابوني، قمت في forme اليوم؟
+- `[08:00]` **Slimen**: وهو كذلك، علاش؟
+- `[08:02]` **Fatma**: هكاكا، حبيت برك نسألك محضر روحك للمفاجآت اللي يستناو فيك اليوم ولا لا؟
+- `[08:05]` **Slimen**: أنا مفاجآت زادة؟
+- `[08:07]` **Amani**: بابا، فطومة تحكي على النتيجة متاعي.
+- `[08:09]` **Slimen**: Ah bon! ياخي موش هنيتني قلتلي ça va، فما حاجة أخرى؟
+- `[08:12]` **Amani**: لا لا بابا، لا.
+- `[08:14]` **Zina**: تي لا واه، إن شاء الله ما فما كان الخير.
+- `[08:17]` **Slimen**: إن شاء الله، إن شاء الله.
+- `[08:20]` **Slimen**: وحقا! تو كان نجحت أماني، خممتوشي منين باش تجيبو الحلو؟
+- `[08:27]` **Sboui**: تعرف ددو، الكتاب قريتو مرتين! على ما فيه فازة حلوين، يعلمك تمثّل ويعلمك تعمل إخراج، كل شيء فيه.
+- `[08:34]` **Sboui**: استنى، هاو باش نوريك فازة من فازاتو، باش نعملك الشخصية المركبة متاع واحد خايف. un, deux, trois...
+- `[08:42]` **Sboui**: أيّييي! أيّييي! ويلييي!
+- `[08:46]` **Dalenda**: عاد هذي ساهلة، إنتِ ديما خايف من خوك.
+- `[08:49]` **Sboui**: إيه، تو تشوف وحدة أخرى، استنى، كل شيء فيه هو. آه، تو نعملك واحد عامل عملة. un, deux, trois...
+- `[08:58]` **Sboui**: وديّا وديّا وديّا وديّا! أوي وي وي وي!
+- `[09:02]` **Dalenda**: كيف كيف، حتى هذي ساهلة، إنتِ عاد بو العمايل.
+- `[09:05]` **Dalenda**: اسمعني، أعملي دور متاع واحد يحب وحدة، ويحب يعلنلها حبو، ترا؟
+- `[09:14]` **Sboui**: تي ساهلة هذي! un, deux, trois... دلندة، راني نحبك.
+- `[09:21]` **Dalenda**: هكا؟
+- `[09:23]` **Sboui**: ما شايا! Coupez, coupez! معناتها تحب واحد مضروب في وحدة متمّرش فيها وباش يقولها راني نحبك، هاذي ساهلة أما راهي في الكتاب صعيبة، موش هكاكة مسيبة، يلزمها إخراج، يلزمها شوية décor... إي، مالا! استنى ددو استنى!
+- `[09:44]` **Sboui**: هي جت... هي جت تيجي... آه، أقعد، أقعد!
+- `[09:55]` **Sboui**: تو باش تحسب روحك في جنينة إنتِ، والنوار داير بيك هكايا، والشجر، وعصافير وفرططوات، وعندنا rendez-vous أنا وإياك.
+- `[10:07]` **Sboui**: هايا سيدي هايا، هايا، هايا... Moteur! Coupez! Action!
+- `[10:15]` **Sboui**: دلندة، اسمعني كان بطيت عليك، مشيت نشري في الورد لأحلى ددو في الحومة، لأحلى ددو في تونس، لأحلى ددو في العالم، وأشب ددو في العالم.
+- `[10:28]` **Sboui**: ددو، حبيت نقولك كلام... ما عادش نجم نصبر، يلزمني نقولهولك ددو.
+- `[10:40]` **Sboui**: دلندة، أنا راني كاتم على الكلمة هذي سنين وسنين وسنين، ما نجمتش نخرجها أما ما عادش نجم.
+- `[10:58]` **Sboui**: دلندة راني نحبك! إي، نحبك حتى قبل ما ناخو عزة! ملي ريتك حبيتك! وما يهمني في حتى حد، لا سيدي خويا، لا أمي، لا صغاري، لا عزوزتي، لا خالتي جنات! نحبك! إي نحبك! نحبك دلندة!
+- `[11:16]` شنو هو؟ آآآي!
+- `[11:18]` **Sboui**: أويلي! أوي!
+- `[11:22]` **Sboui**: علاه زادة شْعَندي عملت اليوم أنا؟
+- `[11:31]` **Sboui**: ننّو ندخل... دـ دـ ددو... يا ربي استر! آه، اطلب أمي على نيتي!
+- `[12:00]` **Slimen**: دلندة! شدّ، اطلب الاستعجالي على ما ياتي.
+- `[12:08]` **Slimen**: تقلّي اسبوعي، ياخي مخّك لاباس؟
+- `[12:12]` **Sboui**: لاباس علاش؟ اش عملت؟
+- `[12:14]` **Slimen**: علاه؟ وتسال علاه؟
+- `[12:16]` **Slimen**: لا عاد يهمّك لا في أمّك، لا في مرتك، لا في ولادك، ولا في خوك!
+- `[12:22]` **Sboui**: ما فهمتش، سيدي خويا.
+- `[12:24]` **Slimen**: ما فهمتش إيه؟ عزلوك كيفك، معرّس، متهنّي، وباقي تغرّ في زمانك؟
+- `[12:28]` **Sboui**: زيد وضّح لي.
+- `[12:30]` **Slimen**: نزيد نوضّح لك؟ اش عملت لك الطفلة مسكينة، اش عملت لك؟
+- `[12:33]` **Sboui**: طفلة؟ أنهي طفلة؟
+- `[12:34]` **Slimen**: أومون أومون، والنوّار، والكلام المعسول، وتبوح لها بالـ...
+- `[12:39]` **Sboui**: حبّي!
+- `[12:40]` **Slimen**: حبّك، حبّك، حبّك! يعطيك كلب إن شاء الله! تفهم الحبّ أنت؟
+- `[12:43]` **Sboui**: شنوّة سيدي خويا، ما تقلّيش راني جدّت عليك! أوهو ما قوّاني، مالا أنا!
+- `[12:47]` **Slimen**: وفرحان زادة!
+- `[12:50]` **Slimen**: اسمع اسبوعي، توّة تأكّدت اللّي أنت عندك fusible محروق في مخّك!
+- `[12:56]` **Sboui**: لا سيدي خويا، مخّي لاباس، حتّى مالـ fusible ما زلت كي بدّلته.
+- `[13:01]` **Sboui**: لا بالعمّي، اللّي سمعته الكلّ سيدي خويا، واللّي قبيلة تجسّ عليّ، ما ثمّ منو حتّى شيء.
+- `[13:09]` **Sboui**: كما يقولوها مفلم مفلم، قاعد نمثّل على ددّو!
+- `[13:13]` **Slimen**: وزيد تكذب عليها من فوق؟
+- `[13:16]` **Slimen**: Très bien. Bon، اسبوعي، شوف، خويا العزيز، أنا قرّرت باش نهزّك معايا للجامعة.
+- `[13:23]` **Sboui**: شنوّة، نمشي نقرّيهم التمثيل والإخراج غادي؟
+- `[13:27]` **Slimen**: باش عام الجاي إن شاء الله ربّي يحيينا بخير، باش ندخّلك في البرنامج، باش نسمّيه le syndrome de اسبوعي!
+- `[13:35]` **Sboui**: يعيّشك، ربّي يفضّلك ليّ سيدي خويا، السانغروم، سنغروم اسبوعي! شنوّة السانغروم؟
+- `[13:42]` **Slimen**: شنوّة السانغروم؟ باش نقرّي عليك الطلبة، ونفهّمهم بالباء والتاء، اللّي أنت حالتك عليلة، وما فيكش دواء!
+- `[13:52]` **Guest**: صباح الخير أختي دلندة.
+- `[13:54]` **Dalenda**: أهلا سي صاحبي، لاباس؟
+- `[13:56]` **Guest**: الحمد لله ça va. اسبوعي ما هوش هوني؟
+- `[13:59]` **Dalenda**: لا هوني، ما دخل بحذا خوه يحكي في أمور الخدمة. تفضّل أقعد استنّاه.
+- `[14:05]` **Guest**: Merci.
+- `[14:07]` **Guest**: Oh، ياسر حلو الـ bouquet! مـ الجنينة متاعك؟
+- `[14:11]` **Dalenda**: لا لا، الله غالب أنا نسكن في appartement ما عنديش جنينة.
+- `[14:16]` **Guest**: حتّى أنا نسكن في برطمان، أمّا الـ balcon متاعي ردّيته جنينة على حاله. الحقّ، ما نجّمش نعيش من غير ما تبدا نوّارة ولا نبتة حلوة بحذايا.
+- `[14:26]` **Slimen**: هيّا سيدي ورّيني عرض كتافك!
+- `[14:29]` **Sboui**: أوه خويا صاحبي! Ça va, papa?
+- `[14:32]` **Guest**: أهلا اسبوعي! لاباس، عالسلامة docteur.
+- `[14:35]` **Slimen**: أهلا، أهلا بالـ gourou الجديد متاع سي اسبوعي!
+- `[14:40]` **Sboui**: حكيت له، حكيت له، قلت له خويا صاحبي بش يلهيني بالـ carrière متاعي.
+- `[14:45]` **Guest**: ربّي يستر.
+- `[14:47]` **Guest**: حقّا، شنوّة اسبوعي؟ هبطوا عليك article.
+- `[14:51]` **Slimen**: اسمع أسيدي، ولّى عنده ملحق صحفي زادة!
+- `[14:56]` **Sboui**: شوف شوف سيدي خويا، مصوّريني لابس لبسة الدندوك وقاعد نشيّش في القهوة! شوف شوف!
+- `[15:05]` **Slimen**: شنية هذي؟ فضيحة القرن: دندوك يشيّش!
+- `[15:10]` **Slimen**: كاتبين: دندوك يشيّش علنا! وتعرف اش كاتبين آخر؟
+- `[15:15]` **Sboui**: اقرا، اقرا سيدي خويا، اقرا!
+- `[15:18]` **Slimen**: كيف يتجرّأ نجم الإعلانات والوجه التلفزي المعروف بالتدخين في الأماكن العمومية؟ وماذا عن الحملة ضدّ التدخين؟
+- `[15:27]` **Sboui**: ريت، ريت، ريت دندوك باش يشكرو فيّا!
+- `[15:33]` **Slimen**: لا، هذوكم كبّوا لك سعدك!
+- `[15:36]` **Slimen**: وبرّة عاد توّة كان مولى المول متاع دندوك يتغشّش، لما يفسّخ لك الكونتراتو، وتعرف، ينجّم يطلب منّك زادة تعويض!
+- `[15:45]` **Sboui**: أو يويوي!
+- `[15:47]` **Guest**: تّهنّى docteur، الـ article عمل buzz كبير.
+- `[15:50]` **Slimen**: شنية؟ شنية ها الـ buzz هذي؟
+- `[15:53]` **Guest**: Buzz معناها عمل ضجّة في البلاد.
+- `[15:56]` **Dalenda**: و buzz كلمة جاية مـ l'internet، كيما حسّ النحلة كي يعمل بzzzz.
+- `[16:03]` **Slimen**: بربّي قولولي، كيفاش فضيحة كي من هكا تعمل buzz؟
+- `[16:09]` **Sboui**: يا ودّي ما يفهمش هذاكا! بوز، بوز يا سيدي خويا، بوز!
+- `[16:16]` **Dalenda**: مش مهمّ يحكيو بالباهي ولا بالخايب، الفايدة يا docteur كي يحكيو على دندوك. كيف ما يقولوا، اللّي سمّاك غناك.
+- `[16:24]` **Sboui**: شوشو دندوشو! نقتل أنا كي نعمل بوز!
+- `[16:30]` **Guest**: حقّا اسبوعي، الليلة مستدعي في حصّة البادي أظلم.
+- `[16:35]` **Dalenda**: الحصّة متاع بايا زردي؟
+- `[16:38]` **Guest**: إي، بش يعملوا له interview.
+- `[16:41]` **Sboui**: أوه دندوك! زغرّط، زغرّط! أنا بش نعمل interview، سيدي خويا! بش نعمل interview! زغرت، زغرت! بش نعمل interview!
+- `[16:54]` يا باجي! يا باجي! لاباس؟ الموتور صارت له حاجة؟
+- `[16:59]` **Beji**: يا ودّي اش بك ترعش على موتورك؟ لاباس عليه! شدّ يا بابا، اقرا اقرا.
+- `[17:05]` ها؟ شنوّة هذا؟ شنيّة هذي؟
+- `[17:10]` **Beji**: اش قولك في تصويرة اسبوعي بلبسة الدندوك يشيّش؟
+- `[17:15]` **Beji**: تعرف هالتصويرة متاع الدندوك يشيّش، شهّاتني في شيشة! هيّا برّا شعل لنا الكانون!
+- `[17:22]` أخطانا يا باجي مالشيشة والكانون، ما لاحظتش إلّي تصويرة اسبوعي ولّات في الجرايد الكلّ؟
+- `[17:29]` **Beji**: إي، عاد هذي مش تصويرة اسبوعي، هذي تصويرة الدندوك!
+- `[17:37]` ولو يا باجي، اسمع يا صاحبي، يلزمنا نتلهاو بيه باش مالشهرة يرشّنا معاه.
+- `[17:45]` **Beji**: كيفاش؟ ما فهمتكش.
+- `[17:49]` مثلا، كان يولّي اسبوعي في الدندوك، يوقف في حانوت...
+- `[18:00]` **Guest**: مش يتسمى عليه ويتعرف وتتعرف إنت في جرتو؟
+- `[18:05]` **Beji**: آه فهمتك، هذايا يتسمى un sponsor.
+- `[18:10]` **Guest**: باجي أنا ما نعرفش آش يتسمى، أما المهم يلزم العباد يوليو يشوفونا معاه.
+- `[18:19]` **Guest**: مالا تو نرجعلك من بعد، حضر روحك ونمشيو للحصة مع بعضنا.
+- `[18:23]` **Beji**: خويا صاحبي، لبسة الدندوك نهزها معايا ولا نمشي نلبسها؟
+- `[18:26]` **Guest**: نهزوها معانا والبسها في الـ studio.
+- `[18:29]` **Sboui**: سبعون! صباح الخير يا جماعة! أهلا الأولاد، وينكم؟
+- `[18:33]` **Guest**: وينك يا سبوع؟ هكا تنسى صاحبك وعشيرك ولا الشهرة بدلتك؟
+- `[18:36]` **Sboui**: أنا؟ أبداً!
+- `[18:38]` **Client**: باهي أنا هاني مشيت، أنستكم يا جماعة. سامحوني، ثمّة publinet قريبة من هوني؟
+- `[18:42]` **Client**: إيه ثمّة واحد في أول النهج. شكراً.
+- `[18:44]` **Guest**: مالا كيف مازال صاحبنا، عيني نعملو شيشة في الحانوت!
+- `[18:46]` **Beji**: تورط عليا، باش تحب تغمنا في وسط الحانوت؟
+- `[18:49]` **Guest**: عجب، وإنت موش قلت لي؟ إيه اليوم السبت القهوة راهي معبية، خلي على الأقل ولاد الحومة يشوفونا معاه! آه، آش قال سبعون؟
+- `[18:56]` **Sboui**: مشيت معاكم، أيا نقصدو!
+- `[18:59]` **Guest**: سبوعي! استنى، باش تمشي معانا هكا ماكش باش تبدل حوايجك؟
+- `[19:03]` **Sboui**: علاش بابا؟ شبيهم؟ ممسخين مقطعين؟
+- `[19:05]` **Guest**: لا لا، أنا واحد من الناس شاهي نشوفك بكسوة الدندوك، ونحب نتصور معاك، نحب نعلق تصويرة صاحبي في الحانوت!
+- `[19:14]` **Sboui**: باهي الأولاد، نمشي نقول لددو، ونلبس ونخلط عليكم!
+- `[19:21]` **Sboui**: د د ددو! هاني واصل مع الأولاد وراجع فيسع!
+- `[19:27]` **Sboui**: ياخي ما سمعتنيش؟
+- `[19:30]` **Dalenda**: هاه؟ آش قلتلي؟ سامحني ما سمعتكش، جاني message.
+- `[19:34]` **Sboui**: شنوّة؟ من عندك المهبول متاعك؟
+- `[19:38]` **Dalenda**: ماهوش مهبول، شوية مجنون بيا كهو!
+- `[19:41]` **Sboui**: باهي، آش قالك آش قالك؟
+- `[19:44]` **Dalenda**: باش يتعرضلي بعد الخدمة.
+- `[19:48]` **Sboui**: أوووه يا حمدون! لا باش تعرفو شكون!
+- `[19:53]` **Dalenda**: وأخيراً! ما قلتليش، آش حاجتك؟
+- `[19:57]` **Sboui**: آه... الأولاد يستناو فيا في القهوة! اسمع راني واصل في قضية فيسع ونرجع!
+- `[20:08]` **Dalenda**: قضية؟ مش قلت توا الأولاد يستناو فيك في القهوة؟
+- `[20:12]` **Sboui**: تي لا، الأولاد يستناو فيا في القهوة هذيكا بيني وبينك، أما كان سألك سيدي خويا عليا قولو واصل في قضية فيسع ويرجع! هيا باي!
+- `[20:24]` **Sboui**: آي تيتاخو، تيتاخو، آي آي توك توك توك... يا خويا محلاهم ومابنهم قداش مونسيني! محلاها العشرة!
+- `[20:39]` **Slimen**: Alors, qu'est-ce que j'ai comme travail? Bon...
+- `[21:18]` **Slimen**: ألو دلندة؟ ياخي شنوّة ها الزغريت هذا؟ هاه؟
+- `[21:37]` **Fadhila**: سمعتني كي زغرتلك في التليفون؟
+- `[21:41]` **Slimen**: شنوّة سمعتك يا أمي! محلى صويّتك يا أمي بالزغريت ولا بلاش!
+- `[21:48]` **Fadhila**: أيا مبروك نجاح بنتك!
+- `[21:51]` **Slimen**: فهمت والله فهمت كل شي! إيجا لبابا إيجا! يعيشلي بنتي، يعيشلي بنتي!
+- `[22:00]` **Amani**: يعيشك بابا، ما قلتلكش؟ إي ناجحة عرفت روحي! bon، خليني نمشي نشوف البنات شعملو في الامتحانات، نخليكم على راحتكم آه!
+- `[22:07]` **Fadhila**: وأنا كيما وعدتك، جبتلك البشارة!
+- `[22:10]` **Slimen**: يعيشك يا أمي يعيشك!
+- `[22:12]` **Fadhila**: خلّ نمشي نعمل طلّة على عزّة وأختي جنّات ونقولهم يجيو يعشّيو بحذانا، باهي؟
+- `[22:18]` **Slimen**: ما فيها باس، ما فيها باس يا أمي.
+- `[22:25]` **Slimen**: مبروك يا زينب، مبروك مبروك مبروك!
+- `[22:28]` **Zina**: مبروك!
+- `[22:30]` **Slimen**: كان نقلك ما تصدقنيش، جمعة كاملة نرويجلك والنوم ما جانيش، خايف عالنتيجة متاعها!
+- `[22:38]` **Zina**: أي الحمد لله كي تهنينا عليها.
+- `[22:41]` **Slimen**: الحمد لله يا ربي الحمد لله.
+- `[22:44]` **Zina**: يا عزيزي، يا بو ولادي، يا مولى داري...
+- `[22:50]` **Zina**: أيا آش قولك كان نزيد نهنيك عليها أكثر؟
+- `[22:55]` **Slimen**: كيفاش ترا؟
+- `[22:57]` **Zina**: ثمّة شكون يحب يجي يهنيك اليوم العشية ويتعرف عليك، وبالمناسبة إنت زادة تتعرف عليه.
+- `[23:04]` **Slimen**: نعم لالة زينب؟ وفاش قام تحبني نتعرف عليه؟
+- `[23:09]` **Zina**: واه! ياخي ثمّة شكون يعطي بنتو لواحد ما يعرفوش؟
+- `[23:14]` **Slimen**: نعم نعم؟ وشكون قالك أنا نحب نعطي بنتي جملة؟! هو سيادتو لي كبّرها وقرّاها ووكلها وشرّبها ودلّلها؟
+- `[23:22]` **Slimen**: أنا مانيش كيفك يا لالة زينب، نعطي بنتي هكاكا هناني بناني لأول واحد برّاني يتقدملي!
+- `[23:29]` **Zina**: تعرف، الكلام هذا قالو بابا الله يرحمو، قبل ما تجي تخطبني!
+- `[23:35]` **Amani**: أمّالا باش ترسيلك تعاود في شطر الماتيارات!
+- `[23:38]` **Guest**: ريت ما هو خايب هاك الكلّو مالـ programme متاع سنا، الحق صعيب.
+- `[23:42]` **Guest**: خطاك قالو programme، بلا 65% من صحابك لي نجحو الكل عملولهم programme آخر آه؟
+- `[23:47]` **Amani**: أمّالا شبيك؟ ساعة نعرفك قرّاية عاد!
+- `[23:50]` **Guest**: إي، هما الـ programme! أو بالأحرى، بروغراماتها لي تراجع فيهم مع سي شكيب في بواتات الحمامات!
+- `[23:56]` **Guest**: أقعد أقعد، ما تاخوش عليها هذيكا مسكينة غايرة مني!
+- `[23:59]` **Amani**: أمّالا كي تشوفو فاطمة أختي قداش غايرة من لبيب خطيبي...
+- `[24:00]` **Amani**: أي أنا... يحسرة عليكم! أنا غايرة؟ أنا نوعي فيها؟
+- `[24:06]` **Amani**: هاوكا سي شكيب بعد ما ضيعلها révision فصع مع سامية غامي.
+- `[24:11]` **Fatma**: Ah bon؟ فصع معاكا؟
+- `[24:12]` **Fadhila**: لا يا بنتي، قالتلك مع ميا غامي، آآ موش دارت شي صفايا؟
+- `[24:17]` **Amani**: لا لا يتهنى، أنا الـ genre متاع شكيب نشمهم من أعلى جبل الرابطة!
+- `[24:26]` **Kalthoum**: ايا عاد ما حكيتلناش، كيفاش طحت باللبيب متاعك؟
+- `[24:30]` **Amani**: آآ تقابلنا مرة في séminaire عاملينو les centres d'appel. غزرلي، عجبتو، ضحكلي، ياخي تلفتو.
+- `[24:39]` **Amani**: وبعداش رجعلي شاهد العقل وضحكتلو. ياخي... نسيت، ما نتفكرش، المفيد هو sérieux.
+- `[24:48]` **Zina**: آآ مالا تخدموا مع بعضكم في الـ centre؟
+- `[24:50]` **Amani**: آآ لا، كي كمل قرايتو وروح من أمريكا، حل centre d'appel وحدو.
+- `[24:54]` **Kalthoum**: تبارك الله عليه! مالا راجل! مالا كون روحو بروحو؟
+- `[24:59]` **Amani**: آآ إي، bon juste بوه عطاه مليار باش يعاونو ويحل الـ centre، أما الباقي الكل بذراعو.
+- `[25:08]` **Kalthoum**: هايل، هايل برشا! الفايدة كيف يبدا راجل خدام ويعمل على روحو!
+- `[25:20]` **Fadhila**: يا بنتي، الفايدة كي يبدا لاباس بيه! أي شنيا كرهبتو عاد؟
+- `[25:26]` **Amani**: جديدة، ما نعرفهاش. أمو قالت باش تهديهالو surprise في الـ fiançailles.
+- `[25:31]` **Kalthoum**: آآ وبدارو؟
+- `[25:33]` **Amani**: إيه، قاللي بوه شرالو ليه ولخواتو فيلات ملي هوما صغار.
+- `[25:36]` **Kalthoum**: ياااا، صرى عندو خواتو؟ مالا trésor ها!
+- `[25:40]` **Amani**: إيه، أما الكلهم بنات.
+- `[25:43]` **Kalthoum**: يا لطيف، خسارة!
+- `[25:45]` **Fatma**: بالله قلي، وحوايجو، يلبسهم وحدو ولا بوه يلبسهم لو؟
+- `[25:55]` **Dalenda**: آه، سامحني جاي تعدي عند الطبيب؟
+- `[25:59]` **Guest**: جاي نعدي عند الكاتبة متاع الطبيب.
+- `[26:02]` **Dalenda**: صرى هو إنتي؟
+- `[26:04]` **Guest**: مفاجأة، non؟
+- `[26:07]` **Dalenda**: ياخي مش بعثت جواب للسبوعي قتلو فيه لي إنتي باش تعرس؟
+- `[26:12]` **Guest**: الجواب هذاكا تبع خطة عالمية لاسترجاع بلاصتي في قلبك.
+- `[26:18]` **Dalenda**: بلاستك؟ وشكون قالك لي قلبي مازال فيه بلاصة؟
+- `[26:24]` **Guest**: ماني عامل جواسيس باش يعطيو حظوظ أوفر لإنجاح الخطة.
+- `[26:34]` **Dalenda**: شبيك تتكلم بالعربية؟
+- `[26:36]` **Guest**: نايل سات عزيزتي!
+- `[26:39]` **Dalenda**: باهي، ومن بعد؟
+- `[26:41]` **Guest**: أش قولك نوصلك لداركم على ساقينا؟
+- `[26:44]` **Dalenda**: على ساقينا؟ مش خذيت كرهبة quatre fois quatre؟
+- `[26:47]` **Guest**: عاملة جواسيس كيفي يا وحيدة؟
+- `[26:51]` **Guest**: يا للا هاي الكرهبة موجودة، أنا عندي برشا حكايات باش نحكيهم لك، وحبيت نطول الثنية. همم؟
+- `[26:58]` **Amani**: فطومة! فطومة! ياااه! ياخي لتوا ما لبستش؟ في عقلك؟ ياخي عاملة عليا بالعاني ولا شنوا؟
+- `[27:06]` **Fatma**: ارتاح يا بنتي شبيك عاملة منها قضية؟
+- `[27:09]` **Amani**: باهي... ماما! يا ماما! هاو وصل!
+- `[27:15]` **Amani**: وي، آلو لبيب، ça va؟ إييه... استنى شوية.
+- `[27:22]` **Amani**: تي في نفس البلاصة متاع العادة، OK، à toute.
+- `[27:29]` **Kalthoum**: للا لا يقطع لنا عادة.
+- `[27:31]` **Amani**: ماماتي وينك؟
+- `[27:33]` **Zina**: استني استني، تو نمشي ندق عليها الباب. هذيكا حتى نيدن إليا هكاكا، ما تطلع لا ما تشيح عليا ريقي!
+- `[27:39]` **Kalthoum**: آه، اش فما اش صار؟
+- `[27:41]` **Zina**: الماء يغلي، برا امشي كمل قضيتك.
+- `[27:44]` **Amani**: شبيك وينك ماما؟ حضرشي بابا؟
+- `[27:47]` **Zina**: هاو جاي! قلي، طلبك؟
+- `[27:49]` **Amani**: إيه، ويستنى في الـ signal من عندي!
+- `[27:55]` **Slimen**: احكاراتك، ماهيش كي احكارات عزة. مرة عملتلنا مقروض، لتوا ما حب يتقلع من المقلة تصور!
+- `[28:03]` **Kalthoum**: لا عاد سامحني، أنا نعرف عندها صويبعات خارقين للعادة.
+- `[28:09]` **Zina**: أنا الشيكة لي نانا، نقصتلي من الحكارات، قالت شنوا باش نتقشفو في الفرينة والعظام.
+- `[28:15]` **Amani**: ياخي شنوا يا جماعة، ولات قعدة وحكايات؟
+- `[28:18]` **Kalthoum**: واه؟ شبيها لخرى؟
+- `[28:20]` **Zina**: نانا، نحي صحن الحلو نحي، إمسح يديك.
+- `[28:25]` **Fadhila**: يا للا على أماني، ولات تسير في الأمور! طالعة لأمها، قول طالعة شنطة!
+- `[28:34]` **Amani**: وإنتي لتوا ما لبستش؟ ريت ما هو ماما، تقول عاملة عليا بالعاني!
+- `[28:39]` **Fadhila**: هذيكي، الغيرة تذهب بالشيرة، ناغرة من أختها. يا بنتي واصبري، واصبري تو ربي يجيبلك مكتوبك.
+- `[28:47]` **Zina**: آيا تصدقوني؟ نحاولو!
+- `[28:50]` **Kalthoum**: كي جا يخطب فيا سيدي داود، الشنتية أختي الصغيرة، نغرت مني.
+- `[28:57]` **Kalthoum**: ما قوى سعدو سيدك داود، البنات عليه بالصف! أختي تعرفيه، وجاه سيدي عبد القادر!
+- `[29:05]` **Kalthoum**: يا كان سيدي داود كي يصوب الحوش، البانوات تظل طايحة كي الذبان!
+- `[29:14]` **Slimen**: هذاكا على خاطر ديما شبابيككم محلولة، وبيبانكم مهذعة!
+- `[29:20]` **Zina**: تي لا يا عزيزي، كلثوم تحكي على les fiancées متاع سيدها داود.
+- `[29:24]` **Slimen**: هكا توا؟ ما عندكم حكايات كان على les fiançailles؟ ما قلقتوش؟
+- `[29:29]` **Slimen**: تاتو، بنت بوها، شبيك وحدك؟ ترا ترا حطلنا قناة سبعة، خلنشوفو tonton السبوعي آش عمل في التلفزة!
+- `[29:40]` **Sboui**: يا ربي ليك الحمد اللي رزقتني...
+- `[30:00]` **Fadhila**: ...واحد من أولادي مشهور.
+- `[30:03]` **Slimen**: إي يا أمّي، حتّى أمّ شبروش ولدها مشهور، أمّا في المراكز والحبوسات.
+- `[30:09]` **Fadhila**: بسم الله على ولدي محصّن! أنا نقصد على الشهرة في التلفزة.
+- `[30:15]` **Fadhila**: فاطمة، قوم بدّل حوايجك.
+- `[30:19]` **Slimen**: أش بيكم تزربوني في بنتي؟ آه؟ بنت بوها الديامونتا الشنفورة!
+- `[30:26]` **Fatma**: عيّشك بابوني!
+- `[30:31]` **Beya**: اسمعني مليح يا سبوعي، توّا دوب ما تبدى فقرة ضجّة الأسبوع، نحكيو عليك وعلى تجربتك، أه؟
+- `[30:39]` **Beya**: سبوعي، courage، نحبّك تجاوب بكلّ أريحية.
+- `[30:42]` **Sboui**: بـ... باش؟
+- `[30:43]` **Beya**: أيجا نقولّك، معناتها sois naturel، على طبيعتك يا سبوعي.
+- `[30:48]` **Beya**: شوف، ركّز معايا: إنت باش تقعد غاديكا، وأنا باش نقعد لهنا مقابلتك و...
+- `[30:54]` **Beya**: سبوعي، ما زلت ما كمّلتش يا سبوعي! ما زال، مش توّا باش نصوّرو، أيجا بحذايا.
+- `[30:58]` **Beya**: شوف، هاذيكا الكاميرا اللولة وهاذيكا الثانية وهاذيكا الثالثة، هاذوكا تغزرلهم وقت اللي تتكلّم، باهي؟
+- `[31:03]` **Sboui**: آه، donc كي نبدى نتكلّم أمّي تراني، آه؟
+- `[31:07]` **Beya**: الناس الكلّ باش يشوفوك!
+- `[31:10]` **Sboui**: أمّي! باش تشوف ولدك في التلفزة! عزوزتي، شوفيني! بابايا الزردي، بايا الزردي وباتراكم بايا الزردي!
+- `[31:20]` **Sboui**: بباجي! فوفوجيك! تفرّجو فيّا!
+- `[31:24]` **Beya**: سبوعي، ما زال، مش توّا، ما زلنا ما بديناش نصوّرو، باهي؟
+- `[31:28]` **Sboui**: آه، باهي.
+- `[31:30]` **Sboui**: أوه خويا صاحبي، ردّ بالك على الساشي هاذيك فيها كسوة الدندوك، ما تمشيش تتكرفص زادة!
+- `[31:38]` **Beya**: تهنّى، تهنّى سبوعي. إنت جبت لبسة الـ mascotte معاك، آه؟
+- `[31:42]` **Sboui**: لا، جبت الدندوك.
+- `[31:44]` **Beya**: تي دندوك، mascotte... فيسع فيسع وريهالي، وريهالي.
+- `[31:49]` **Sboui**: هاهي أختي بية.
+- `[31:52]` **Beya**: آه، جاتني فكرة! أيجا سبوعي أيجا. شوف، اسمعني مليح:
+- `[31:56]` **Beya**: إنت في اللول باش تلبس الكسوة متاعك، آه؟ ومن بعد نعملو scoop ونوريو الدندوك الحقّاني!
+- `[32:00]` **Beya**: فكرة هايلة هاكا؟ نعملولهم teasing باهي، ونعملولهم التشويق يا سبوعي، فهمت؟
+- `[32:04]` **Sboui**: أحسن، أحسن! أنا بصراحة، راو كي نبدى لابس كسوة الدندوك ما يجينيش الكراك!
+- `[32:14]` **Beya**: شنوّة الـ crac؟
+- `[32:16]` **Sboui**: تراك! تراك!
+- `[32:17]` **Beya**: Trac.
+- `[32:18]` Madame بية، ما تمشيش الحكاية تولّي فيها إشهار مجاني؟
+- `[32:23]` **Beya**: قولّي يعيّشك، تصاور دندوك على حيوط بلاصات تونس الكلّ، و les affiches في كلّ نهج وفي كلّ حومة، وما زال فيها إشهار مجاني؟
+- `[32:34]` معقول.
+- `[32:36]` **Beya**: اسمع سبوعي، فيسع فيسع برّا بدّل حوايجك مادام أنا تفاهمت مع المخرج، ياللا!
+- `[32:42]` **Sboui**: خويا صاحبي تجي معايا؟ أيجا معايا يا صاحبي.
+- `[33:16]` **Slimen**: أحـم... إيه، لا، تفضّل، تفضّل.
+- `[33:22]` **Guest**: لا، تفضّل إنت tonton.
+- `[33:24]` **Slimen**: قولّي سي لبيب، علاش إنت اخترت الـ centre d'appel بالذات؟
+- `[33:28]` **Guest**: آه، توّا tonton، الـ TIC طالعين مليح.
+- `[33:31]` **Slimen**: À bon؟ شبيني ما في علميش؟ على خاطر ما قريت حتّى دراسة جديدة تقول اللي les tics زادو! Et pourtant أنا à jour في خدمتي.
+- `[33:39]` **Amani**: Papa، لبيب ما يقصدش les tics متاع علم النفس. TIC معناها تكنولوجيات الاتصال الحديثة.
+- `[33:45]` **Slimen**: شنوّة؟ إنت من توّا ولّيت تتكلّم باسمو؟
+- `[33:47]` **Kalthoum**: بالله سامحني خالي سليمان، نحبّ نسألك سؤال، عاد تيك النفس هاذي. توّا أنا عندي مدّة نحسّ هكّا كيف التكتيك في جنابي.
+- `[33:54]` **Kalthoum**: سألت سيدي داود، هاو ما زال شوي بركة ونكمّل، قالّي برّا اسأل الفرملي متاع الحومة. سألت الفرملي قالّي راكي ممسوسة، ياخي بالله وش معناها خالي سليمان؟
+- `[34:03]` **Slimen**: شوف يا كلثوم، les tics في علم النفس هوماك الحركات اللي يجيو للإنسان من غير ما يتحكّم فيهم.
+- `[34:19]` **Slimen**: مثلاً، واحد يكون قاعد يقول... يا ستار استر!
+- `[34:28]` **Zina**: أوه سلومة، فجعتنا!
+- `[34:31]` **Slimen**: لا لا لا، كنت نفسّر لكلثوم أش معناتها les tics! آه، وفمّا زادة les tocs!
+- `[34:40]` **Fadhila**: شو عيّش ولدي، يزّينا من الفجايع وخلّينا نتفرّجو في السبوعي!
+- `[34:50]` **Beya**: أوفياء برنامج البادي أظلم، أهلاً بكم. اليوم عندنا reportage على جراحة التجميل في لبنان، ثمّ باش نمشيو إلى استوديوهات التسجيل الرقمي،
+- `[34:56]` **Beya**: وغادي باش نتعرّفو على التقنيات الجديدة، التقنيات السحرية اللي خلّات كلّ الناس تعرف تغنّي، وزادة تقول مواويل.
+- `[35:03]` **Beya**: أمّا في البداية فباش نبداو بـ scoop الحصّة واللي يتمثّل في ضيفنا اللي هو حديث الساعة هالأيّامات.
+- `[35:13]` **Beya**: واسمحولي توّا باش نستقبل ضيفنا: دندوك!
+- `[35:17]` **Sboui**: على سلامة أختي بية! ونشكر على الاستضافة هاذيا، ونشكر جمهوري العزيز!
+- `[35:27]` **Beya**: شنوّة دندوك، فيسع ولّى عندك جمهور؟
+- `[35:30]` **Sboui**: تبارك الله، وصديقي... الكلاب قالولي راهو عندك جمهور ويحبّك، وأنا راهو نحبّكم زادة!
+- `[35:39]` **Beya**: باهي، توّا قبل الـ scoop بساع، احكينا بربّي على حكاية الشيشة والضجّة الكبيرة اللي عملتها.
+- `[35:46]` **Sboui**: والله لا عندي حتّى سوء نيّة، كيما يقول المثل: عيطة وبوليبيك على طبيعة الدندوك sympathique!
+- `[35:52]` **Beya**: حتّى جوابك sympathique، إنت الكلّك sympathique يا دندوك. إي أمّا ما قلتليش علاش دندوك ديما ينقضوه ولا ينتقدوه الجرايد؟
+- `[35:57]` **Sboui**: مش الجرايد الكلّ راهو، البعض! باهي يا سيدي.
+- `[36:00]` **Beya**: نقولو جريدة وحدة، ميل ولا نقد. عندك مشكلة معاهم؟
+- `[36:05]` **Sboui**: يا بنتي والله العظيم مشكلة معاهم! هوما مشكلتهم النقد!
+- `[36:11]` **Beya**: توا شنوة دندوك، باش تحكي في اللغة الخشبية؟
+- `[36:15]` **Sboui**: صلي عالنبي يا بنتي، والله نتكلم كان بالدارجة وشوية هكا بالسوري وكهو والله!
+- `[36:24]` **Beya**: ملا إنت يا دندوك، ملا إنت! عودة مشاهدينا بعد الفاصل مع scoop الحصة.
+- `[36:34]` كيف ما تعرفو، المدجنة متاعنا عصرية، وفيها خيرة الباحثين في العلوم الجينية، وآخر منتوجنا: دندوك، l'homme-dinde والبوسردوك!
+- `[36:43]` **Sboui**: Cocorico ! Glou glou glou glou !
+- `[36:46]` دندوك، فروج العايلة!
+- `[36:48]` **Sboui**: Cocorico ! Glou glou glou !
+- `[36:50]` **Azza**: أه لبيب، آش قولك في راجلي؟ عرف كيفاش يخرج من الأسئلة الكل!
+- `[36:54]` **Slimen**: كي هو خرج من الأسئلة، علاش ماشي يسألو فيه جملة؟ قعد خارج الستوديو وكهو!
+- `[36:57]` **Fadhila**: لا، هي تقصد عالسبوعي، خمسة وخميس على ولدي، ما حصلش حتى سؤال!
+- `[37:01]` **Janet**: لا، من ناحية ذكي، ذكي...
+- `[37:07]` **Fadhila**: آ مالا شنوة اللي تضحك؟ صغرو كامل وأنا نغصب عليه في الحوت!
+- `[37:12]` **Slimen**: لا يا مي! هذاكا كان نازل عالسلامي البقري أكثر مالحوت!
+- `[37:18]` **Fadhila**: لا، الحوت أكثر!
+- `[37:21]` **Kalthoum**: هص هص! والبرنامج باش يرجع تو! هص!
+- `[37:24]` **Janet**: أوه كلثوم، شنية هاذي هص هص؟ منين جبتها؟
+- `[37:29]` **Kalthoum**: ما هي شت، ما عادش توكل! يهص ويجعل هيش!
+- `[37:34]` **Azza**: سكتشي تو كلثوم!
+- `[37:37]` **Fadhila**: أي مالا تعرف كيفاه يا كلثوم، هص خلينا نتفرجو!
+- `[37:46]` **Sboui**: آه، خويا صحبي، باهي الكلام اللي قلتو؟
+- `[37:49]` **Beya**: باهي برشا، يعطيك الصحة!
+- `[37:51]` **Sboui**: وهذيكا... polémique؟
+- `[37:53]` **Beya**: حلوة، حلوة برشا، polémique!
+- `[37:55]` **Sboui**: شنوة معناتها؟
+- `[37:56]` **Beya**: polémique تو نفسرهالك من بعد، تو نحبك أكثر نشاط، OK؟
+- `[37:59]` **Sboui**: وربي معانا! السبوعي، دندوك، glou glou glou!
+- `[38:00]` أيا خويا تفضل باش تاخذو l'antenne. باهي، top!
+- `[38:02]` **Beya**: عودة إذاً مشاهدينا لبرنامج البادي أظلم، ومن غير ما نطولو عليكم، نقدملكم الـ scoop، ولأول مرة، تشوفو الوجه الحقيقي لدندوك!
+- `[38:14]` **Beya**: لو كان تورينا شكون اللي متخبي تحت قناع دندوك؟
+- `[38:19]` **Sboui**: آه أختي بية، نحي فرد ضربة؟
+- `[38:23]` **Beya**: فرد ضربة! لا لا استنى، شنوة اللي فرد ضربة؟ لراسك أهو عيشك!
+- `[38:29]` **Sboui**: آه، باهي. بسم الله.
+- `[38:38]` **Beya**: آه! دندوك هو في الأصل السبوعي!
+- `[38:42]` **Beya**: والمفاجأة! مرحبا بيك يا سبوعي، مرحبا بيك!
+- `[38:46]` **Beya**: أيا فيسع تو احكيلنا كيفاش... احكيلنا على تجربتك في الميدان.
+- `[38:52]` **Sboui**: مثلت في فيلم تونسي، مازال كي خرج راهو، تبارك الله قعد ثلاث أيام في الصالات!
+- `[38:57]` **Sboui**: وخذيت دور هام، هذي دور متاع واحد maître d'hôtel نادل في مسرحية كبيرة، إيه وش هو تعبني شوية النص!
+- `[39:03]` **Beya**: تبارك الله، عندك خبرة هامة في الميدان! السبوعي، شكون اللي شجعك باش تقتحم الميدان هذا؟
+- `[39:11]` **Sboui**: بذات... شي، من عند ربي رباني! تعرف الحق الحق، سيدي خويا شجعني من غير قصد.
+- `[39:21]` **Beya**: كيفاش من غير قصد؟
+- `[39:24]` **Sboui**: ما أني أنا نخدم عندو، سيدي خويا، وهو عامل فيا راهو في خدمة.
+- `[39:31]` **Sboui**: قلت أنا أول خدمة تجيني هكايا نكبش فيها باش نخرج من الحالة الحليلة اللي فيها.
+- `[39:37]` **Beya**: آه فهمت! على ما كان خوك معذبك، حطيت في قلبك وعملت عزيمة باش تنجح في ميدانك الجديد.
+- `[39:46]` **Sboui**: بالضبط أختي بية، كأنك معايا!
+- `[39:50]` **Beya**: أي وش يخدم بربي خوك؟
+- `[39:52]` **Sboui**: بربي أختي بية كان نقولك تو يتغشش عليا ويعمل فيا!
+- `[39:56]` **Beya**: مسكين السبوعي، عاقدك لها الدرجة؟
+- `[39:58]` **Sboui**: واللي يفتك أغرب! يخدم... psychotrompette!
+- `[40:03]` **Beya**: تيغومبات؟ ما فهمتش شنوة thérompette؟
+- `[40:06]` **Sboui**: بسيكوترومبيك... بسيكوترومبات!
+- `[40:09]` **Beya**: شيء، مازلت ما فهمتش راني.
+- `[40:12]` **Sboui**: طبيب... طبيب متاع الـ...
+- `[40:14]` **Beya**: آه، طبيب نفساني! يعطيك الصحة!
+- `[40:16]` **Beya**: أمم، ودكتور زادة! يا دكتور، يا دكتور يا خو السبوعي، لو كانك تتفرج فينا، رجائي رجائي رجائي،
+- `[40:22]` **Beya**: ما عادش تعاملو خيك بالقسوة هذيا، علاه مسكين؟ يرعش كي الفلوس!
+- `[40:27]` **Sboui**: إيه يعطيك الصحة أختي بية في كلامك ياسر حسّاس هكايا! أما راهو مش فلوس، كي الدندوك!
+- `[40:35]` **Beya**: باهي يا سيدي، كي الدندوك!
+- `[40:42]` تعرفو الحصة الجاية اللي باش يشارك فيها السبوعي بعد ما يروح شنوة؟ العيادة التلفزية!
+- `[40:54]` شوفلي حل، شوف شوف شوف، شوفلي حل...

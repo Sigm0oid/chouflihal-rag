@@ -1,0 +1,548 @@
+{
+  "lines": [
+    {
+      "clean_text": "خذا بابا",
+      "id": 610,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "هي، فطومة ويني؟",
+      "id": 611,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "فطومة غاطسة تقرا على السببل",
+      "id": 612,
+      "speaker": "Zina"
+    },
+    {
+      "clean_text": "سببله؟",
+      "id": 613,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "Oui.",
+      "id": 614,
+      "speaker": "Zina"
+    },
+    {
+      "clean_text": "أنت تاكل الحارة وأنا ناكل باللّيّة راهي!",
+      "id": 615,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "ما تقوليش عملت لي حاجة باللّيّة!",
+      "id": 616,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "نموت عليها وعندي عليها مدة تعرف.",
+      "id": 617,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "سامحولي، نهز عشا الأولاد.",
+      "id": 618,
+      "speaker": "Zina"
+    },
+    {
+      "clean_text": "السلام عليكم سي السبوعي، آك القضية هذيك",
+      "id": 619,
+      "speaker": "Guest"
+    },
+    {
+      "clean_text": "اللي جبتها لي طلعت حموم! آنا هي منهم؟",
+      "id": 620,
+      "speaker": "Guest"
+    },
+    {
+      "clean_text": "المثلثة ولا المدورة ولا الجارية؟",
+      "id": 621,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "الأولى! لا، الأولى اضرب بها الكافر يسلم!",
+      "id": 622,
+      "speaker": "Guest"
+    },
+    {
+      "clean_text": "بربي على شنو قاعدين تحكيو؟ شنو هالجارية هذي؟",
+      "id": 623,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "أنا وشا ورحمة الله يزغّبولي لحمي",
+      "id": 624,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "البوزة!",
+      "id": 625,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "بوزة؟! بوزة هذيك نسمّيوها بوزة؟!",
+      "id": 626,
+      "speaker": "Guest"
+    },
+    {
+      "clean_text": "ياخذوا ماء ويحطّوا فيها مغيرفة هكّايا بوزة",
+      "id": 627,
+      "speaker": "Guest"
+    },
+    {
+      "clean_text": "يدردروها ويبيعوها للعباد!",
+      "id": 628,
+      "speaker": "Guest"
+    },
+    {
+      "clean_text": "لا عاد، أنتوما كيف تحبّوا البوزة ما تقولولي!",
+      "id": 629,
+      "speaker": "Guest"
+    },
+    {
+      "clean_text": "يجيكم! شو، كان تحبّوا نهزّكم أنا الليلة، إي",
+      "id": 630,
+      "speaker": "Guest"
+    },
+    {
+      "clean_text": "صاحبتي madame صفية بالحلو، هي في بالكم هاو",
+      "id": 631,
+      "speaker": "Guest"
+    },
+    {
+      "clean_text": "عندها بوزة تعشّق، أما كان تشوف رزاطة الفستق",
+      "id": 632,
+      "speaker": "Guest"
+    },
+    {
+      "clean_text": "اللي عندها تدي العقل! تعمل لكم سوم راهو، تو",
+      "id": 633,
+      "speaker": "Guest"
+    },
+    {
+      "clean_text": "تحسب لكم البوزة على 14 والفستق على",
+      "id": 634,
+      "speaker": "Guest"
+    },
+    {
+      "clean_text": "ثمانية! بالله، أو أنت هو فار، هذا وقت تكمل",
+      "id": 635,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "تخلص علينا التاكسي؟ مش مزروبين، نهزّكم غدوة",
+      "id": 636,
+      "speaker": "Guest"
+    },
+    {
+      "clean_text": "بكرهبتي الجديدة!",
+      "id": 637,
+      "speaker": "Guest"
+    },
+    {
+      "clean_text": "آه يا مبروك، مبروك!",
+      "id": 638,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "أنتوما ما عندكمش كرهبة؟ لا، إحنا ما عندناش",
+      "id": 639,
+      "speaker": "Guest"
+    },
+    {
+      "clean_text": "كرهبة، عندنا كريهبة قاعدين نستحفظوا...",
+      "id": 640,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "سيدي خويا استحفظ ملي كانت تدير l'essence بـ",
+      "id": 641,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "200 فرنك!",
+      "id": 642,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "تعرف، هي كي تجي تشوف مش لازمتنا الكرهبة",
+      "id": 644,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "وزيد ملي تضربت أنت، حتى من سليمان طار لو",
+      "id": 645,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "منها النفحة.",
+      "id": 646,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "آه.",
+      "id": 647,
+      "speaker": "Guest"
+    },
+    {
+      "clean_text": "شو زينة، أنا عندي فكرة راهو!",
+      "id": 648,
+      "speaker": "Guest"
+    },
+    {
+      "clean_text": "قلت أنتوما مش عندكم garage؟",
+      "id": 649,
+      "speaker": "Guest"
+    },
+    {
+      "clean_text": "إيه، اللي بيه كاريه في الخلال مخلّي غاديك.",
+      "id": 650,
+      "speaker": "Zina"
+    },
+    {
+      "clean_text": "علاش ما تحلّش فيه الـ boutique متاعك؟ يبدا في وسط",
+      "id": 651,
+      "speaker": "Guest"
+    },
+    {
+      "clean_text": "البلاد، وتشوف قديش تربح، تربح شوف الدّخْل",
+      "id": 652,
+      "speaker": "Guest"
+    },
+    {
+      "clean_text": "الخير والبركة!",
+      "id": 653,
+      "speaker": "Guest"
+    },
+    {
+      "clean_text": "والله عندها الحق سيدي خويا! Oui, oui, oui، بربي!",
+      "id": 654,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "شو سيدي خويا، ماو garage كبير، حتى أنا ناخذ",
+      "id": 655,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "تركينة",
+      "id": 656,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "نعمل مشروع أنا وفوشيكا كي يجي!",
+      "id": 657,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "فوشيكا! ما نيش ناقصك أنت يا سي الطنجة، وأنتِ",
+      "id": 658,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "يا madame الأبيض، لا وبدون إلحاح!",
+      "id": 659,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "السبوعي!",
+      "id": 660,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "ها، حشاكم، تو وقت السحور نجي نقيّمكم",
+      "id": 661,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "باش وحدي سبه",
+      "id": 662,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "سليمان، عملت مسفوف بالفاكية للسحور، يكفيك؟",
+      "id": 663,
+      "speaker": "Zina"
+    },
+    {
+      "clean_text": "لا يعيشك، ماكش تقيّمني للسحور، نصبح دايخ",
+      "id": 664,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "ونعدّي نهار كامل وراسي يسطّر عليّ.",
+      "id": 665,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "بسم الله العظيم الرحمن الرحيم! شنو هذا؟!",
+      "id": 666,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "يمّا، الزلزال!",
+      "id": 667,
+      "speaker": "Fatma"
+    },
+    {
+      "clean_text": "عزّة، ماما، بابا، خشّ!",
+      "id": 668,
+      "speaker": "Amani"
+    },
+    {
+      "clean_text": "ما تخافوش يا بنات، ما تخافوش، لاباس لاباس!",
+      "id": 669,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "يا صايمين، قوموا تسحّروا!",
+      "id": 671,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "يا عزوزتي، قومي تسحّري!",
+      "id": 673,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "يا ولدي، إيش قاعد تعمل غادي؟!",
+      "id": 674,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "السبوعي!",
+      "id": 675,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "السبوعي ولدي!",
+      "id": 676,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "شقولك فيّ، سيدي خويا؟",
+      "id": 677,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "إيش قولك؟",
+      "id": 678,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "إيش قولك إيش تعمل سيدي",
+      "id": 679,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "خويا؟",
+      "id": 680,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "سليمان، وخّيك، وخّيك، يهديك يا سليمان ما",
+      "id": 681,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "تضربوش! عيّش ولدي!",
+      "id": 682,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "شوف، شوف لي حل",
+      "id": 683,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "شوف لي حل",
+      "id": 684,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "شوف، شوف لي حل، شوف لي حل",
+      "id": 685,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "شوف، شوف لي حل، شوف لي حل، شوف، شوف لي حل، شوف",
+      "id": 686,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "شوف لي حل",
+      "id": 688,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "شوف لي حل",
+      "id": 689,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "شوف",
+      "id": 690,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "شوف لي حل",
+      "id": 691,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "شوف لي حل",
+      "id": 692,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "شوف",
+      "id": 693,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "شوف لي حل",
+      "id": 694,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "شوف لي حل",
+      "id": 695,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "شوف",
+      "id": 696,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "شوف لي حل",
+      "id": 697,
+      "speaker": "Unknown"
+    }
+  ],
+  "scenes": [
+    {
+      "characters": [
+        "Slimen",
+        "Zina",
+        "Fadhila"
+      ],
+      "end_sec": 2043,
+      "location": "Slimen's house (dining area)",
+      "start_sec": 2019,
+      "summary_en": "During the family meal, Slimen asks where Fatma is and Zina explains she is engrossed in her studies. Fadhila jokes about eating food cooked with lamb tail fat (liyya) while Slimen worries she put liyya in his dish, before Zina excuses herself to take dinner to the children.",
+      "summary_fr": "Pendant le repas familial, Slimen demande où est Fatma et Zina explique qu'elle est plongée dans ses révisions. Fadhila plaisante en mangeant un plat préparé avec de la graisse de queue de mouton (liyya) tandis que Slimen s'inquiète qu'on en ait mis dans son assiette, puis Zina s'excuse pour apporter le dîner aux enfants.",
+      "tags": [
+        "Choufli Hal",
+        "Slimen",
+        "Zina",
+        "Fadhila",
+        "Fatma",
+        "family dinner",
+        "liyya",
+        "lamb fat",
+        "repas en famille",
+        "شوفلي حل",
+        "سليمان",
+        "زينة",
+        "فضيلة",
+        "لية",
+        "3cha"
+      ],
+      "title_en": "Family Dinner: Fatma Studying & the Liyya Joke",
+      "title_fr": "Dîner en famille : les révisions de Fatma et la blague de la liyya"
+    },
+    {
+      "characters": [
+        "Sboui",
+        "Guest",
+        "Slimen",
+        "Zina",
+        "Fadhila"
+      ],
+      "end_sec": 2170,
+      "location": "Slimen's house (living room)",
+      "start_sec": 2047,
+      "summary_en": "A guest confronts Sboui over the poor-quality supplies and watery street bouza he brought, then offers to drive the family in her new car to Madame Safia Belhelou's shop for authentic bouza and pistachio rozata at discounted prices. After Sboui jokes that Slimen has been babying their old car since petrol cost 200 francs, the guest suggests Zina open her boutique in their unused downtown garage, prompting Sboui to beg for a corner for a business project with Fouchika until Slimen firmly rejects both Sboui ('Si El Tanja') and Zina ('Madame Labiadh').",
+      "summary_fr": "Une invitée reproche à Sboui la mauvaise qualité des provisions et la bouza coupée à l'eau qu'il lui a apportées, puis propose d'emmener la famille dans sa nouvelle voiture chez son amie Madame Safia Belhelou pour goûter une vraie bouza et de la rozata aux pistaches à bon prix. Après une blague de Sboui sur Slimen qui ménage sa vieille voiture depuis que l'essence coûtait 200 francs, l'invitée suggère à Zina d'ouvrir sa boutique dans leur garage inutilisé du centre-ville ; Sboui saute sur l'occasion pour réclamer un coin pour un projet avec Fouchika, mais Slimen refuse catégoriquement aux deux.",
+      "tags": [
+        "Sboui",
+        "Slimen",
+        "Zina",
+        "Fadhila",
+        "bouza",
+        "rozata",
+        "pistachio",
+        "new car",
+        "garage",
+        "boutique",
+        "Fouchika",
+        "بوزة",
+        "رزاطة الفستق",
+        "فوشيكا",
+        "karehba"
+      ],
+      "title_en": "Guest Complains About Bouza & Suggests Opening Zina's Boutique in the Garage",
+      "title_fr": "Critique de la bouza, nouvelle voiture et projet de boutique dans le garage"
+    },
+    {
+      "characters": [
+        "Sboui",
+        "Slimen",
+        "Fadhila",
+        "Zina",
+        "Amani",
+        "Fatma"
+      ],
+      "end_sec": 2248,
+      "location": "Slimen's house",
+      "start_sec": 2174,
+      "summary_en": "Before going to sleep, Zina offers Slimen mesfouf with nuts for Suhoor, which Slimen refuses because waking up for Suhoor leaves him dizzy with a splitting headache all day. Later in the night, Sboui barges in loudly chanting 'Ya saymin qoumou tsahrou' like a Ramadan boutbila drummer, terrifying Amani and Fatma who mistake the commotion for an earthquake until Slimen calms them down, then Slimen angrily chases Sboui while Fadhila pleads with him not to hit his brother.",
+      "summary_fr": "Avant de dormir, Zina propose à Slimen du mesfouf aux fruits secs pour le sahour, ce qu'il refuse car se réveiller la nuit lui donne des vertiges et des maux de tête toute la journée. Plus tard dans la nuit, Sboui réveille toute la maison en criant comme un boutbila du Ramadan, effrayant Amani et Fatma qui croient à un tremblement de terre avant que Slimen ne les rassure, puis ne poursuive Sboui sous les supplications de Fadhila qui lui demande de ne pas frapper son frère.",
+      "tags": [
+        "Ramadan",
+        "Suhoor",
+        "mesfouf",
+        "boutbila",
+        "Sboui",
+        "Slimen",
+        "Fadhila",
+        "earthquake",
+        "sahour",
+        "رمضان",
+        "سحور",
+        "مسفوف",
+        "بوطبيلة",
+        "shour",
+        "masfouf"
+      ],
+      "title_en": "Ramadan Suhoor Chaos: Sboui Wakes the House Like a Boutbila",
+      "title_fr": "Chaos du sahour : Sboui réveille la maison tel un boutbila du Ramadan"
+    },
+    {
+      "characters": [
+        "Unknown"
+      ],
+      "end_sec": 2313,
+      "location": "Credits",
+      "start_sec": 2258,
+      "summary_en": "The episode closes with the iconic Choufli Hal theme song playing over the end credits.",
+      "summary_fr": "L'épisode se termine avec la chanson emblématique du générique de fin de Choufli Hal.",
+      "tags": [
+        "Choufli Hal",
+        "closing credits",
+        "theme song",
+        "générique de fin",
+        "chanson",
+        "شوفلي حل",
+        "شارة النهاية",
+        "أغنية",
+        "choufli hal",
+        "generique"
+      ],
+      "title_en": "Closing Credits Theme Song",
+      "title_fr": "Générique de fin : chanson Choufli Hal"
+    }
+  ]
+}

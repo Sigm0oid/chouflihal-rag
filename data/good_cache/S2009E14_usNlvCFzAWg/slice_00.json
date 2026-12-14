@@ -1,0 +1,1168 @@
+{
+  "lines": [
+    {
+      "clean_text": "شوف شوفلي حل، شوفلي حل، شوف شوفلي حل، شوف",
+      "id": 2,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "لي حل، شوف شوفلي حل",
+      "id": 3,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "شوفلي حل",
+      "id": 4,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "شوف شوفلي حل",
+      "id": 5,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "شوف",
+      "id": 7,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "لي حل، شوفلي حل، شوف",
+      "id": 8,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "لي حل، شوفلي حل، شوف",
+      "id": 9,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "لي حل",
+      "id": 10,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "شوفلي حل",
+      "id": 11,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "شوف",
+      "id": 12,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "شوفلي حل",
+      "id": 13,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "شوف شوفلي حل، شوفلي حل، شوف شوفلي حل",
+      "id": 15,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "شوفلي حل",
+      "id": 16,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "شوف شوفلي حل",
+      "id": 17,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "شوفلي حل",
+      "id": 18,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "شوف شوفلي حل",
+      "id": 19,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "شوف شوفلي حل",
+      "id": 21,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "شوف شوفلي حل",
+      "id": 22,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "شوف شوفلي حل",
+      "id": 23,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "شوف شوفلي، شوفلي حل",
+      "id": 24,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "شوف شوفلي، شوف شوفلي، شوف شوفلي، شوفلي",
+      "id": 26,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "حل",
+      "id": 27,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "شوف شوفلي، شوف شوفلي، شوف شوفلي، شوف",
+      "id": 28,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "شوف شوف شوفلي، شوف شوفلي، شوف شوفلي",
+      "id": 29,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "شوفلي حل",
+      "id": 30,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "شوف شوف شوفلي، شوف شوفلي، شوف شوفلي، شوف",
+      "id": 31,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "لي حل",
+      "id": 32,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "صباح الخير يا فوشيكا،",
+      "id": 34,
+      "speaker": "Beji"
+    },
+    {
+      "clean_text": "يظهر لي اليوم جيتك بكري عاد.",
+      "id": 35,
+      "speaker": "Beji"
+    },
+    {
+      "clean_text": "آه يعطيك الصحة يا باجي، كيف صبحت؟",
+      "id": 36,
+      "speaker": "Fouchika"
+    },
+    {
+      "clean_text": "حقا تعدّى للـ cycliste، يظهر لي الـ bougie بدات تبلّع.",
+      "id": 37,
+      "speaker": "Beji"
+    },
+    {
+      "clean_text": "Bougie؟",
+      "id": 38,
+      "speaker": "Fouchika"
+    },
+    {
+      "clean_text": "والله يا باجي مازالت كي بدّلتها جديدة مالا؟",
+      "id": 39,
+      "speaker": "Fouchika"
+    },
+    {
+      "clean_text": "تلقاها راهي تمسّخت، المهم تعدّى له ينظّفها خاطر",
+      "id": 40,
+      "speaker": "Beji"
+    },
+    {
+      "clean_text": "ولّات تاكل l'essence وبصراحة في الصعدة ولّات...",
+      "id": 41,
+      "speaker": "Fouchika"
+    },
+    {
+      "clean_text": "آه هذاكا سي الباجي خاطر كي تبات تسكسك بيها",
+      "id": 42,
+      "speaker": "Fouchika"
+    },
+    {
+      "clean_text": "في الليل، حطّلها l'essence.",
+      "id": 43,
+      "speaker": "Fouchika"
+    },
+    {
+      "clean_text": "آه على ذكر l'essence، الـ réservoir قريب يفرغ،",
+      "id": 44,
+      "speaker": "Beji"
+    },
+    {
+      "clean_text": "شوفها توصّلك لحي النصر إلّا لا.",
+      "id": 45,
+      "speaker": "Beji"
+    },
+    {
+      "clean_text": "يزّي ما تخلّي فيها تخدم!",
+      "id": 46,
+      "speaker": "Beji"
+    },
+    {
+      "clean_text": "برّا سكّتها!",
+      "id": 47,
+      "speaker": "Beji"
+    },
+    {
+      "clean_text": "هاي سكتت وحدها، يظهر لي l'essence وفى.",
+      "id": 48,
+      "speaker": "Fouchika"
+    },
+    {
+      "clean_text": "خويا سليمان!",
+      "id": 49,
+      "speaker": "Fouchika"
+    },
+    {
+      "clean_text": "آه، مبروك علينا العروسة الجديدة!",
+      "id": 51,
+      "speaker": "Fouchika"
+    },
+    {
+      "clean_text": "شنوة؟ شنوة؟",
+      "id": 52,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "إيه هذا؟ \"مبروك علينا\"؟ مبروك عليّ أنا برك،",
+      "id": 53,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "على خاطر الـ carte grise باسمي.",
+      "id": 54,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "شنوة؟ كرهبة جديدة؟",
+      "id": 55,
+      "speaker": "Beji"
+    },
+    {
+      "clean_text": "Oui، أمّا من فضلك ما تمرّجنيش بحكاية",
+      "id": 56,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "المبروك على الصباح.",
+      "id": 57,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "آه حقا بجبوج، نسيت ما قلتلكش أنا من الصباح",
+      "id": 58,
+      "speaker": "Fouchika"
+    },
+    {
+      "clean_text": "اللي الكرية متاع الـ moteur توفى اليوم،",
+      "id": 59,
+      "speaker": "Fouchika"
+    },
+    {
+      "clean_text": "واللي أنا من اليوم باش نولّي نـ livrer في",
+      "id": 60,
+      "speaker": "Fouchika"
+    },
+    {
+      "clean_text": "الكرهبة متاع خويا سليمان.",
+      "id": 61,
+      "speaker": "Fouchika"
+    },
+    {
+      "clean_text": "نعم بابا؟ وعلاش ما تكلّمتش من قبيلة قبل ما",
+      "id": 62,
+      "speaker": "Beji"
+    },
+    {
+      "clean_text": "يوفى l'essence؟",
+      "id": 63,
+      "speaker": "Beji"
+    },
+    {
+      "clean_text": "خويا سليمان، هاكا المفاتح، bien sûr، bien sûr، comme...",
+      "id": 64,
+      "speaker": "Fouchika"
+    },
+    {
+      "clean_text": "تفضّل سي فوشيكا.",
+      "id": 65,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "اسمع، تعرف بالفرنساوية يقولوا:",
+      "id": 66,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "Les écrits restent.",
+      "id": 67,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "تفضّل سيدي، هذايا التزام.",
+      "id": 68,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "تمشي تصحّحه لي في البلدية، وهاوك قدّامك نهار",
+      "id": 69,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "كامل.",
+      "id": 70,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "التزام؟",
+      "id": 71,
+      "speaker": "Fouchika"
+    },
+    {
+      "clean_text": "Oui.",
+      "id": 72,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "من جملة ما فيه: أي حاجة تجرى للكرهبة،",
+      "id": 73,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "يفلاشي عليك radar وتفصّع،",
+      "id": 74,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "تطلّع حدّ معاك في الـ auto-stop وتصير مشكلة،",
+      "id": 75,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "أنت الوحيد اللي تتحمّل المسؤولية المادية",
+      "id": 76,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "والمعنوية أمام المحاكم. نحب كرهبتي ديما",
+      "id": 77,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "تشعل شعلان. هاكا اقرى مليح قبل ما تصحّح.",
+      "id": 78,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "أحسن ما عملت خويا سليمان، آش نحكيلك كيفاش",
+      "id": 79,
+      "speaker": "Beji"
+    },
+    {
+      "clean_text": "رجّعلي الـ mobylette خردة، توّا باش يسلّمها لي",
+      "id": 80,
+      "speaker": "Beji"
+    },
+    {
+      "clean_text": "قطرة essence ما فيهاش.",
+      "id": 81,
+      "speaker": "Beji"
+    },
+    {
+      "clean_text": "لا، أنا الحقيقة الـ entretien والـ essence على",
+      "id": 82,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "زينب.",
+      "id": 83,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "آه باهي، الـ madame صحّتلك في التزام؟",
+      "id": 84,
+      "speaker": "Beji"
+    },
+    {
+      "clean_text": "لا، أنا والـ madame بالكلمة.",
+      "id": 85,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "الله يرحم والديهم، بعض العباد ما عادش يحترموا",
+      "id": 87,
+      "speaker": "Am Sadeq"
+    },
+    {
+      "clean_text": "البلايك، حتى هما احتلّوا المداخل.",
+      "id": 88,
+      "speaker": "Am Sadeq"
+    },
+    {
+      "clean_text": "عم الصادق، على شكون تحكي؟",
+      "id": 89,
+      "speaker": "Beji"
+    },
+    {
+      "clean_text": "على جماعة الـ fourrière، قاعدين يشنّقوا، شوف كرهبة",
+      "id": 90,
+      "speaker": "Am Sadeq"
+    },
+    {
+      "clean_text": "من قدّام الـ place.",
+      "id": 91,
+      "speaker": "Am Sadeq"
+    },
+    {
+      "clean_text": "Fourrière؟",
+      "id": 92,
+      "speaker": "Guest"
+    },
+    {
+      "clean_text": "يا خويا، يا خويا، استنّى تعيّش خويا!",
+      "id": 93,
+      "speaker": "Guest"
+    },
+    {
+      "clean_text": "الله عليك يا باجي، شنوة هالكرم الحاتمي",
+      "id": 94,
+      "speaker": "Fouchika"
+    },
+    {
+      "clean_text": "هذا؟",
+      "id": 95,
+      "speaker": "Fouchika"
+    },
+    {
+      "clean_text": "باجي، إن شاء الله ما ننساش غدوة ونجيبلك",
+      "id": 96,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "باكو حلو عربي، المبروك متاع الكرهبة.",
+      "id": 97,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "يعيّشك خويا سليمان، أمّا تعرف المبروك",
+      "id": 98,
+      "speaker": "Beji"
+    },
+    {
+      "clean_text": "الحقاني شنوة هو؟",
+      "id": 99,
+      "speaker": "Beji"
+    },
+    {
+      "clean_text": "شنوة؟",
+      "id": 100,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "نمشي أنا وياك نهار الأحد بالكرهبة نصطادوا",
+      "id": 101,
+      "speaker": "Beji"
+    },
+    {
+      "clean_text": "في هرقلة.",
+      "id": 102,
+      "speaker": "Beji"
+    },
+    {
+      "clean_text": "هرقلة؟",
+      "id": 103,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "وعلاه هرقلة بالذات؟",
+      "id": 104,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "آه قاللك تغلي بالحوت، يا وراطة يا قاروص يا",
+      "id": 105,
+      "speaker": "Beji"
+    },
+    {
+      "clean_text": "بوري يا تريليا، قاللك شي فايش زادة!",
+      "id": 106,
+      "speaker": "Beji"
+    },
+    {
+      "clean_text": "وشكون حكالك الحكاية يا سيدي؟",
+      "id": 107,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "حتى حد، ماني ناس نسناس، كل ما ندخل سوق",
+      "id": 108,
+      "speaker": "Beji"
+    },
+    {
+      "clean_text": "الحوت نلقى الترارات متاع الحوت مرصّفة كي",
+      "id": 109,
+      "speaker": "Beji"
+    },
+    {
+      "clean_text": "البقلاوة، كبير وفرد خشن، يقولولي من هرقلة!",
+      "id": 110,
+      "speaker": "Beji"
+    },
+    {
+      "clean_text": "آه، très très bien، توّا فهمت، تحكي على الـ pisciculture",
+      "id": 111,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "à grande échelle؟",
+      "id": 112,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "معناتها الحوت المربّي؟",
+      "id": 113,
+      "speaker": "Beji"
+    },
+    {
+      "clean_text": "صار معناها ما نجموش نصطادوه؟",
+      "id": 114,
+      "speaker": "Beji"
+    },
+    {
+      "clean_text": "لا باجي، كيفاش تنجّم تصطاده، برّا...",
+      "id": 115,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "من عند الحوّات!",
+      "id": 116,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "نقوللكم صباح الخير.",
+      "id": 117,
+      "speaker": "Am Sadeq"
+    },
+    {
+      "clean_text": "صباح الخير عم الصادق.",
+      "id": 118,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "صباح الخير يا عم الصادق، إي تبارك الله",
+      "id": 119,
+      "speaker": "Beji"
+    },
+    {
+      "clean_text": "عليك، هو مازلت تقوم من الفجاري؟",
+      "id": 120,
+      "speaker": "Beji"
+    },
+    {
+      "clean_text": "الله لا تقطع عادة، ما خير نخرج بكري ونروّح",
+      "id": 121,
+      "speaker": "Am Sadeq"
+    },
+    {
+      "clean_text": "بكري وهكاكا نرتاح، إنت ما تعرفني أنا",
+      "id": 122,
+      "speaker": "Am Sadeq"
+    },
+    {
+      "clean_text": "والزحمة ما نحبّهاش. والله يا باجي عنده الحق،",
+      "id": 123,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "تعرف عندك من الفجر تدخل المكتب والإدارات،",
+      "id": 124,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "يا خويا ترا ناس آخرين.",
+      "id": 125,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "تقول إنت كيما ناس بكري.",
+      "id": 126,
+      "speaker": "Beji"
+    },
+    {
+      "clean_text": "تنجّم تقول مازالت هكا الناس اللي يقولوا صباح",
+      "id": 127,
+      "speaker": "Am Sadeq"
+    },
+    {
+      "clean_text": "الخير لأوّل واحد يعرضهم، يحطّوا القرآن كي يحلّوا",
+      "id": 128,
+      "speaker": "Am Sadeq"
+    },
+    {
+      "clean_text": "حوانتهم،",
+      "id": 129,
+      "speaker": "Am Sadeq"
+    },
+    {
+      "clean_text": "يفرحوا بالحرفاء متاعهم كي يجيوهم.",
+      "id": 130,
+      "speaker": "Am Sadeq"
+    },
+    {
+      "clean_text": "إيه وينهم أمّا توّا؟",
+      "id": 131,
+      "speaker": "Beji"
+    },
+    {
+      "clean_text": "الناس الكل روحي روحي.",
+      "id": 132,
+      "speaker": "Beji"
+    },
+    {
+      "clean_text": "ريحة القهوة فايحة في الحانوت.",
+      "id": 133,
+      "speaker": "Am Sadeq"
+    },
+    {
+      "clean_text": "منين تشم؟",
+      "id": 134,
+      "speaker": "Beji"
+    },
+    {
+      "clean_text": "تحكي على القهوة متاع سليمان جابها معاه",
+      "id": 135,
+      "speaker": "Beji"
+    },
+    {
+      "clean_text": "للـ bureau متاعو.",
+      "id": 136,
+      "speaker": "Beji"
+    },
+    {
+      "clean_text": "مش لازم، تو نطلع للعزوزة تعملي قهوة ززوة.",
+      "id": 137,
+      "speaker": "Am Sadeq"
+    },
+    {
+      "clean_text": "يا تبارك الله، يا تبارك الله، يا ما شاء",
+      "id": 138,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "الله، شنوة عم الصادق الوالدة متاعك مازالت حيّة؟",
+      "id": 139,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "يا سليمان، يحكي على مرته!",
+      "id": 140,
+      "speaker": "Beji"
+    },
+    {
+      "clean_text": "حقا، أنا ما حكيتلكمش على الإشاعة اللي قاعدة",
+      "id": 141,
+      "speaker": "Am Sadeq"
+    },
+    {
+      "clean_text": "تدور في الحومة؟",
+      "id": 142,
+      "speaker": "Am Sadeq"
+    },
+    {
+      "clean_text": "لا.",
+      "id": 143,
+      "speaker": "Beji"
+    },
+    {
+      "clean_text": "آه بابا، شنوة هي آخر طلعة زادة؟ يخطفوا في",
+      "id": 144,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "القطاطس ويعملوا فيهم sushi؟",
+      "id": 145,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "آش خص لو كان فمّا عصابة تخطف القطاطس وحشاكم",
+      "id": 146,
+      "speaker": "Beji"
+    },
+    {
+      "clean_text": "الكلاب السايبة!",
+      "id": 147,
+      "speaker": "Beji"
+    },
+    {
+      "clean_text": "لا لا، الإشاعة هذه تخص الـ places متاع الحومة،",
+      "id": 148,
+      "speaker": "Am Sadeq"
+    },
+    {
+      "clean_text": "دوب ما نكمل قهوتي في الدار تو نهبط ونحكي",
+      "id": 149,
+      "speaker": "Am Sadeq"
+    },
+    {
+      "clean_text": "لكم.",
+      "id": 150,
+      "speaker": "Am Sadeq"
+    },
+    {
+      "clean_text": "يا عم الصادق، يا عم الصادق، علاش ما تعملش",
+      "id": 151,
+      "speaker": "Beji"
+    },
+    {
+      "clean_text": "قهوة من الـ thermos متاعي وتحكيلنا على الإشاعة",
+      "id": 152,
+      "speaker": "Beji"
+    },
+    {
+      "clean_text": "وإنت ترشف؟",
+      "id": 153,
+      "speaker": "Beji"
+    },
+    {
+      "clean_text": "ما قلتلكمش شميت ريحة القهوة؟",
+      "id": 154,
+      "speaker": "Am Sadeq"
+    },
+    {
+      "clean_text": "خمسة وخميس عليك يا عم الصادق، في العمر هذا",
+      "id": 155,
+      "speaker": "Beji"
+    },
+    {
+      "clean_text": "وتشم مليح!",
+      "id": 156,
+      "speaker": "Beji"
+    },
+    {
+      "clean_text": "خاصة يظهر لي حاجة طايرة",
+      "id": 157,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "كيما العسل باش تحكيها لنا.",
+      "id": 158,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "آش بيك، لاباس؟",
+      "id": 159,
+      "speaker": "Beji"
+    },
+    {
+      "clean_text": "راني خلّيته بكري يجري كي المهبول ورا الـ fourrière!",
+      "id": 160,
+      "speaker": "Fouchika"
+    },
+    {
+      "clean_text": "Fourrière؟",
+      "id": 161,
+      "speaker": "Beji"
+    },
+    {
+      "clean_text": "شنقلولك كرهبتك!",
+      "id": 162,
+      "speaker": "Fouchika"
+    },
+    {
+      "clean_text": "حتى جماعة الـ fourrière يحبوا المبروك متاع الكرهبة!",
+      "id": 163,
+      "speaker": "Beji"
+    },
+    {
+      "clean_text": "إي برّا برّا نخرجوها، قدر على ربي،",
+      "id": 164,
+      "speaker": "Fouchika"
+    },
+    {
+      "clean_text": "فوقك فلوس cash خاطر بعدا الـ fourrière ما يقبلش",
+      "id": 165,
+      "speaker": "Fouchika"
+    },
+    {
+      "clean_text": "الـ chèques.",
+      "id": 166,
+      "speaker": "Fouchika"
+    },
+    {
+      "clean_text": "نعم نعم؟ وشكون قاللك بابا اللي أنا باش",
+      "id": 167,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "نخلّصها ها؟ ياخي ما قريتش الالتزام",
+      "id": 168,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "بالقدا؟ فمّا فقرة طويلة وعريضة تحكي على",
+      "id": 169,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "الـ fourrière! اخرج اخرج اخرج فيسع!",
+      "id": 170,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "يا سليمان، يا سليمان، الكرهبة!",
+      "id": 171,
+      "speaker": "Fouchika"
+    },
+    {
+      "clean_text": "سامحني يا باجي.",
+      "id": 172,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "وإنت ماكش ماشي مع صاحبك تشوف شنوة هي الحكاية؟",
+      "id": 173,
+      "speaker": "Am Sadeq"
+    },
+    {
+      "clean_text": "آش همني فيه؟ قلت له اشري كرهبة؟ المفيد أجي",
+      "id": 174,
+      "speaker": "Beji"
+    },
+    {
+      "clean_text": "اعمل رشفة واحكيلي على الإشاعة.",
+      "id": 175,
+      "speaker": "Beji"
+    },
+    {
+      "clean_text": "Chérie،",
+      "id": 177,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "زيدني tartine أخرى.",
+      "id": 178,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "حاضر chéri.",
+      "id": 179,
+      "speaker": "Azza"
+    },
+    {
+      "clean_text": "قلّي chéri،",
+      "id": 180,
+      "speaker": "Azza"
+    },
+    {
+      "clean_text": "قولي chérie.",
+      "id": 181,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "يا chéri، نحبّك تخرج تفرهدني شوية.",
+      "id": 182,
+      "speaker": "Azza"
+    },
+    {
+      "clean_text": "Chérie...",
+      "id": 183,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "راني مغشّش ومدقدق.",
+      "id": 184,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "تعرفش كيفاش؟",
+      "id": 185,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "عظامي الكل مدقدقين.",
+      "id": 186,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "وحدك.",
+      "id": 187,
+      "speaker": "Azza"
+    },
+    {
+      "clean_text": "يعيّشك chéri،",
+      "id": 188,
+      "speaker": "Azza"
+    },
+    {
+      "clean_text": "يا عمري.",
+      "id": 189,
+      "speaker": "Azza"
+    },
+    {
+      "clean_text": "تعيّش عزة،",
+      "id": 190,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "حتى نقلق.",
+      "id": 191,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "شدّ عزوزتي،",
+      "id": 192,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "في صغارنا.",
+      "id": 193,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "هو هذا.",
+      "id": 194,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "كاكاوية كاكاوية، أحسن دواية، واشرب بس!",
+      "id": 195,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "إيه،",
+      "id": 196,
+      "speaker": "Client"
+    },
+    {
+      "clean_text": "كل شوية.",
+      "id": 197,
+      "speaker": "Client"
+    },
+    {
+      "clean_text": "حضّرتوا الـ commande متاع المقاول،",
+      "id": 198,
+      "speaker": "Client"
+    },
+    {
+      "clean_text": "المقاولة اللي في النصر؟",
+      "id": 199,
+      "speaker": "Client"
+    },
+    {
+      "clean_text": "إيه، الـ adresse متاعو؟",
+      "id": 200,
+      "speaker": "Zina"
+    },
+    {
+      "clean_text": "لا، قيّدلي الـ numéro متاع الـ téléphone في ورقة يعيّشك بنتي.",
+      "id": 201,
+      "speaker": "Client"
+    },
+    {
+      "clean_text": "آه، باهي.",
+      "id": 202,
+      "speaker": "Zina"
+    },
+    {
+      "clean_text": "ياخي من النهار الأوّلاني fourrière؟ لازم",
+      "id": 203,
+      "speaker": "Fouchika"
+    },
+    {
+      "clean_text": "يفرحوا بينا، الله غالب أختي زينب، احسبو مبروك",
+      "id": 204,
+      "speaker": "Fouchika"
+    },
+    {
+      "clean_text": "الكرهبة.",
+      "id": 205,
+      "speaker": "Fouchika"
+    },
+    {
+      "clean_text": "وعلاش الـ plein؟",
+      "id": 206,
+      "speaker": "Zina"
+    },
+    {
+      "clean_text": "خويا سليمان قاللي صبّلها الـ plein، سمعت كلامو",
+      "id": 207,
+      "speaker": "Fouchika"
+    },
+    {
+      "clean_text": "وصبّيت l'essence، وخلّصت الـ fourrière من عندي!",
+      "id": 208,
+      "speaker": "Fouchika"
+    },
+    {
+      "clean_text": "هيهات...",
+      "id": 209,
+      "speaker": "Zina"
+    }
+  ],
+  "scenes": [
+    {
+      "characters": [
+        "Unknown"
+      ],
+      "end_sec": 149,
+      "location": "Opening credits",
+      "start_sec": 1,
+      "summary_en": "The opening title sequence of Choufli Hal Season 2009 Episode 14 plays the iconic theme song \"Choufli Hal\" over the series credits before the first scene begins.",
+      "summary_fr": "Le générique d'ouverture de Choufli Hal saison 2009 épisode 14 diffuse la chanson thème emblématique « Choufli Hal » avant le début de l'épisode.",
+      "tags": [
+        "Choufli Hal",
+        "S2009E14",
+        "opening credits",
+        "theme song",
+        "générique",
+        "شوفلي حل",
+        "موسيقى البداية",
+        "choufli hal generique"
+      ],
+      "title_en": "Opening Theme Song (\"Choufli Hal\")",
+      "title_fr": "Générique d'ouverture (« Choufli Hal »)"
+    },
+    {
+      "characters": [
+        "Beji",
+        "Fouchika",
+        "Slimen"
+      ],
+      "end_sec": 334,
+      "location": "Street outside Beji's shop",
+      "start_sec": 178,
+      "summary_en": "Beji warns Fouchika that the rented mobylette's spark plug (bougie) is fouling and the gas tank (réservoir) is nearly empty, just as the scooter stalls on the street. Slimen arrives in his new car (carte grise in his name), and Fouchika announces his scooter rental ends today because he will now make deliveries in Slimen's car—prompting Slimen to hand Fouchika a written commitment (التزام) to legalize at the municipality, citing \"Les écrits restent\" and holding Fouchika liable for speed cameras (radar) and hitchhikers (auto-stop) while Zina covers gas and maintenance by word of mouth.",
+      "summary_fr": "Beji prévient Fouchika que la bougie de sa mobylette de location s'encrasse et que le réservoir est presque vide, juste avant qu'elle ne tombe en panne d'essence. Slimen arrive avec sa nouvelle voiture (carte grise à son nom) et Fouchika annonce qu'il rend la mobylette pour livrer avec la voiture de Slimen ; Slimen lui remet alors un engagement écrit (التزام) à légaliser à la municipalité, citant « Les écrits restent », tandis que l'entretien et l'essence sont pris en charge par Zina sur parole.",
+      "tags": [
+        "Beji",
+        "Fouchika",
+        "Slimen",
+        "new car",
+        "mobylette",
+        "carte grise",
+        "engagement contract",
+        "التزام",
+        "موتور الباجي",
+        "كرهبة سليمان الجديدة",
+        "karhba jdida",
+        "fouchika motor"
+      ],
+      "title_en": "Fouchika's Scooter Breakdown and Slimen's New Car Contract",
+      "title_fr": "Panne de la mobylette de Fouchika et contrat pour la nouvelle voiture de Slimen"
+    },
+    {
+      "characters": [
+        "Am Sadeq",
+        "Beji",
+        "Slimen",
+        "Fouchika",
+        "Guest"
+      ],
+      "end_sec": 427,
+      "location": "Street outside Beji's shop",
+      "start_sec": 346,
+      "summary_en": "Am Sadeq complains about drivers ignoring road signs as a tow truck (fourrière) hooks up a car in front of the square, sending a passerby running after it while Fouchika teases Beji about his generosity. Slimen promises to bring Beji a box of Tunisian pastries tomorrow to celebrate the new car, and Beji suggests using the car on Sunday for a fishing trip to Hergla after seeing crates of dorade, sea bass, mullet, and red mullet at the fish market—only for Slimen to reveal it is farmed fish (pisciculture) that can only be \"caught\" at the fishmonger's.",
+      "summary_fr": "Am Sadeq critique les conducteurs qui ne respectent pas les panneaux alors qu'une fourrière enlève une voiture devant la place, faisant courir un passant. Slimen promet d'apporter des pâtisseries tunisiennes à Beji demain pour fêter la nouvelle voiture, et Beji propose d'aller pêcher à Hergla dimanche après avoir vu des caisses de dorade, loup, mulet et rouget au marché, mais Slimen lui explique qu'il s'agit de pisciculture qu'on ne peut « pêcher » que chez le poissonnier.",
+      "tags": [
+        "Am Sadeq",
+        "Beji",
+        "Slimen",
+        "fourrière",
+        "Hergla fishing",
+        "pisciculture",
+        "pêche Hergla",
+        "هرقلة",
+        "الحوت المربي",
+        "فوريير",
+        "sied el hout hergla",
+        "mabrouk el karhba"
+      ],
+      "title_en": "Tow Truck Alert and Beji's Hergla Fishing Plan",
+      "title_fr": "Alerte à la fourrière et projet de pêche à Hergla de Beji"
+    },
+    {
+      "characters": [
+        "Am Sadeq",
+        "Slimen",
+        "Beji",
+        "Fouchika"
+      ],
+      "end_sec": 595,
+      "location": "Outside Beji's shop",
+      "start_sec": 432,
+      "summary_en": "Am Sadeq greets Slimen and Beji early in the morning, reminiscing about old-school shopkeepers and mentioning his wife (\"العزوزة\", whom Slimen amusingly mistakes for his mother) before teasing a neighborhood rumor about parking spots while Slimen and Beji joke about cat-nappers making sushi. Suddenly, Fouchika rushes back breathless to announce that Slimen's new car has been towed to the fourrière and asks Slimen for cash, but Slimen furiously cites the fourrière clause in the written commitment (التزام) and chases Fouchika out to handle it himself while Beji invites Am Sadeq for a sip of thermos coffee and the rumor.",
+      "summary_fr": "Am Sadeq salue Slimen et Beji tôt le matin, évoque les commerçants d'autrefois et sa femme (« l'aïeule », que Slimen prend pour sa mère), puis annonce une rumeur de quartier sur les places de stationnement pendant que Slimen et Beji plaisantent sur des voleurs de chats faisant des sushis. Fouchika revient hors d'haleine annoncer que la nouvelle voiture de Slimen a été emmenée à la fourrière et lui demande du liquide, mais Slimen lui rappelle la clause de l'engagement écrit (التزام) et le chasse pour qu'il la récupère seul.",
+      "tags": [
+        "Am Sadeq",
+        "Slimen",
+        "Beji",
+        "Fouchika",
+        "fourrière",
+        "neighborhood rumor",
+        "thermos coffee",
+        "إشاعة الحومة",
+        "فوريير الكرهبة",
+        "قهوة التيرموس",
+        "slimen fourriere",
+        "karhba fourriere"
+      ],
+      "title_en": "Am Sadeq's Morning Chat and Slimen's Car Towed to the Fourrière",
+      "title_fr": "Discussion matinale avec Am Sadeq et mise en fourrière de la voiture de Slimen"
+    },
+    {
+      "characters": [
+        "Sboui",
+        "Azza"
+      ],
+      "end_sec": 679,
+      "location": "Slimen and Fadhila's house",
+      "start_sec": 605,
+      "summary_en": "During breakfast at the house, Sboui asks Azza for another tartine as they trade affectionate \"chéri\" and \"chérie\" banter, and Azza asks Sboui to take her out to cheer her up. Sboui complains that he is upset and aching all over before lightening the mood with a playful rhyme about peanuts (كاكاوية).",
+      "summary_fr": "Pendant le petit-déjeuner à la maison, Sboui demande une autre tartine à Azza entre deux mots doux (« chéri », « chérie »), et Azza lui demande de la sortir pour lui changer les idées. Sboui se plaint d'être fatigué et courbaturé de partout avant de plaisanter avec une petite comptine sur les cacahuètes (كاكاوية).",
+      "tags": [
+        "Sboui",
+        "Azza",
+        "breakfast tartine",
+        "couple banter",
+        "cacahuètes",
+        "السبوعي وعزة",
+        "تارتين",
+        "كاكاوية",
+        "sboui azza cheri",
+        "ftour sboui"
+      ],
+      "title_en": "Sboui and Azza's Morning Breakfast and Banter",
+      "title_fr": "Petit-déjeuner et taquineries entre Sboui et Azza"
+    },
+    {
+      "characters": [
+        "Zina",
+        "Client",
+        "Fouchika"
+      ],
+      "end_sec": 729,
+      "location": "Zina's shop",
+      "start_sec": 695,
+      "summary_en": "At Zina's shop, an older client checks on a contractor's order in Ennasr (النصر) and asks Zina to write down the phone number on a piece of paper. Fouchika then arrives to tell Zina (\"أختي زينب\") that Slimen's new car was towed to the fourrière on its very first day, explaining that he filled up the full tank (le plein) on Slimen's instructions and ended up paying the fourrière fine out of his own pocket.",
+      "summary_fr": "Dans la boutique de Zina, une cliente vérifie la commande d'un entrepreneur à Ennasr et demande à Zina de noter son numéro de téléphone sur un papier. Fouchika arrive ensuite pour apprendre à Zina que la nouvelle voiture de Slimen a été mise en fourrière dès le premier jour, expliquant qu'il a fait le plein d'essence sur ordre de Slimen et qu'il a dû payer la fourrière de sa poche.",
+      "tags": [
+        "Zina",
+        "Fouchika",
+        "Client",
+        "Ennasr order",
+        "full tank le plein",
+        "fourrière fine",
+        "محل زينب",
+        "النصر",
+        "البلان ليسونس",
+        "زينب وفوشيكا",
+        "zina fouchika plein",
+        "fourriere khalassha"
+      ],
+      "title_en": "Zina's Shop Order and Fouchika Reporting the Fourrière Fine",
+      "title_fr": "Commande à la boutique de Zina et amende de fourrière payée par Fouchika"
+    }
+  ]
+}

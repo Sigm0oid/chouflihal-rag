@@ -1,0 +1,175 @@
+{
+  "lines": [
+    {
+      "end_sec": 4,
+      "speaker": "Sboui",
+      "start_sec": 1,
+      "text": "سيدي خويا، نجم نحكي معاك توا؟"
+    },
+    {
+      "end_sec": 9,
+      "speaker": "Slimen",
+      "start_sec": 4,
+      "text": "شنوة تحب؟ شنوة تحب؟ ناقصك أنا؟ آش تحب سيدي، تكلم!"
+    },
+    {
+      "end_sec": 19,
+      "speaker": "Slimen",
+      "start_sec": 16,
+      "text": "تفضل سيدي، هاني نسمع فيك."
+    },
+    {
+      "end_sec": 22,
+      "speaker": "Sboui",
+      "start_sec": 19,
+      "text": "سيدي خويا، باش نطلب منك حاجة."
+    },
+    {
+      "end_sec": 23,
+      "speaker": "Slimen",
+      "start_sec": 22,
+      "text": "إن شاء الله خير."
+    },
+    {
+      "end_sec": 26,
+      "speaker": "Sboui",
+      "start_sec": 23,
+      "text": "أنت تعرفني عندي ولا ما عنديش."
+    },
+    {
+      "end_sec": 30,
+      "speaker": "Slimen",
+      "start_sec": 26,
+      "text": "نعرف surtout شنوة لي ما عندكش!"
+    },
+    {
+      "end_sec": 36,
+      "speaker": "Sboui",
+      "start_sec": 30,
+      "text": "باهي برك باهي... عندكش 500 دينار تسلفهالي؟"
+    },
+    {
+      "end_sec": 39,
+      "speaker": "Slimen",
+      "start_sec": 36,
+      "text": "شنية؟ 500 دينار؟ متاع شنوة سيدي؟"
+    },
+    {
+      "end_sec": 42,
+      "speaker": "Sboui",
+      "start_sec": 39,
+      "text": "حاجتي بيهم للخطبة."
+    },
+    {
+      "end_sec": 47,
+      "speaker": "Slimen",
+      "start_sec": 42,
+      "text": "أيواه! قولي هاذي عزة طلعتلك بطلعة جديدة!"
+    },
+    {
+      "end_sec": 52,
+      "speaker": "Sboui",
+      "start_sec": 47,
+      "text": "تي لا سيدي خويا، عزة ما عندهاش دخل، الحكاية هاذيا حكاية رجال."
+    },
+    {
+      "end_sec": 59,
+      "speaker": "Slimen",
+      "start_sec": 52,
+      "text": "آه، très très bien! أمالا الراجل يقولك ما عنديش 500 دينار."
+    },
+    {
+      "end_sec": 63,
+      "speaker": "Sboui",
+      "start_sec": 59,
+      "text": "Très très bien! أمالا باش تراسي عندك!"
+    },
+    {
+      "end_sec": 65,
+      "speaker": "Slimen",
+      "start_sec": 63,
+      "text": "شنية لي تراسي عندي؟"
+    },
+    {
+      "end_sec": 69,
+      "speaker": "Sboui",
+      "start_sec": 65,
+      "text": "يا تعطيني 500، يا نعينك وزير!"
+    },
+    {
+      "end_sec": 74,
+      "speaker": "Slimen",
+      "start_sec": 69,
+      "text": "شنوا؟ وزير؟ آش بيك يا ولدي، وليت تاخو وتعطي ولا شنوا؟"
+    },
+    {
+      "end_sec": 81,
+      "speaker": "Sboui",
+      "start_sec": 74,
+      "text": "علاش يا خونا، هبلت أنا قدامك؟ من اليوم عينتك وزير الخطبة متاعي!"
+    },
+    {
+      "end_sec": 84,
+      "speaker": "Slimen",
+      "start_sec": 81,
+      "text": "شنوا شنوا؟ وزير الخطبة؟"
+    },
+    {
+      "end_sec": 87,
+      "speaker": "Sboui",
+      "start_sec": 84,
+      "text": "مبروك الوزارة يا سيدي البيه!"
+    }
+  ],
+  "scenes": [
+    {
+      "characters": [
+        "Sboui",
+        "Slimen"
+      ],
+      "end_sec": 88,
+      "location": "Slimen's clinic or house (interior)",
+      "start_sec": 0,
+      "summary_en": "Sboui interrupts an exasperated Slimen to ask for a 500-dinar loan for his engagement (khotba), prompting Slimen to tease him that he knows very well what Sboui lacks and assume Azza came up with a new demand. When Sboui insists it is a men's matter and Slimen flatly refuses to lend the 500 dinars, Sboui threatens to appoint Slimen as his \"Minister of the Engagement\" and mockingly congratulates him (\"Mabrouk el-wizara ya sidi el-bey!\").",
+      "summary_fr": "Sboui interrompt Slimen, déjà excédé, pour lui demander un prêt de 500 dinars destiné à ses fiançailles (khotba), ce qui pousse Slimen à le taquiner et à soupçonner une nouvelle lubie d'Azza. Après que Sboui affirme que c'est une affaire d'hommes et que Slimen refuse de lui prêter l'argent, Sboui le menace de le nommer « ministre de ses fiançailles » et le félicite ironiquement avant les rires du public.",
+      "tags": [
+        "Sboui",
+        "Slimen",
+        "Azza",
+        "500 dinars loan",
+        "engagement expenses",
+        "prêt 500 dinars",
+        "ministre des fiançailles",
+        "سلف 500 دينار",
+        "وزير الخطبة",
+        "مبروك الوزارة يا سيدي البيه",
+        "عزة والخطبة",
+        "500 dinar khotba",
+        "wazir el khotba",
+        "choufli hal comedy"
+      ],
+      "title_en": "Sboui Asks Slimen for 500 Dinars and Appoints Him \"Minister of the Engagement\"",
+      "title_fr": "Sboui demande 500 dinars à Slimen et le nomme « ministre des fiançailles »"
+    },
+    {
+      "characters": [],
+      "end_sec": 135,
+      "location": "Closing credits",
+      "start_sec": 88,
+      "summary_en": "Audience laughter and applause follow Sboui's punchline, transitioning directly into the upbeat Choufli Hal closing theme song (\"Chouf li hal\") over the end credits of episode 28.",
+      "summary_fr": "Les rires et applaudissements du public après la réplique de Sboui laissent place au générique de fin et à la chanson thème « Choufli Hal » clôturant l'épisode 28.",
+      "tags": [
+        "Choufli Hal theme song",
+        "closing credits",
+        "générique de fin",
+        "chanson Choufli Hal",
+        "شوفلي حل جينيريك النهاية",
+        "أغنية شوفلي حل",
+        "تصفيق الجمهور",
+        "choufli hal outro"
+      ],
+      "title_en": "Episode Closing Theme Song and Credits",
+      "title_fr": "Générique de fin et chanson thème de l'épisode"
+    }
+  ]
+}

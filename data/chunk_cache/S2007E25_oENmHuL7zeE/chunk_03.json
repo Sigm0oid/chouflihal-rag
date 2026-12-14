@@ -1,0 +1,616 @@
+{
+  "lines": [
+    {
+      "end_sec": 4,
+      "speaker": "Dalenda",
+      "start_sec": 0,
+      "text": "Docteur! عملت دورة على les pâtisseries متاع الحومة الكل، ما نلقى حتى كعبة croissant باهية."
+    },
+    {
+      "end_sec": 10,
+      "speaker": "Sboui",
+      "start_sec": 4,
+      "text": "إي إي، الباردة باردة والمعصّو معصّو والملطّخ."
+    },
+    {
+      "end_sec": 18,
+      "speaker": "Slimen",
+      "start_sec": 10,
+      "text": "يزي يزي أوه! باسطا يزي! عيّفتني في الـ croissant! برّه سيدي حضّرلي قهوة يزي، برّه. ولا اقعد اقعد اقعد، حضّرهالي إنت دالندة!"
+    },
+    {
+      "end_sec": 25,
+      "speaker": "Slimen",
+      "start_sec": 18,
+      "text": "السيد هذايا، من صباح ربي وهو كل حاجة يحط عليها إيده تطيرلي من سنيّ."
+    },
+    {
+      "end_sec": 34,
+      "speaker": "Sboui",
+      "start_sec": 25,
+      "text": "أوووه، هالشرّ يولّي تعاوج وعنّي!"
+    },
+    {
+      "end_sec": 40,
+      "speaker": "Sboui",
+      "start_sec": 34,
+      "text": "باجي! يا باجي! باجي!"
+    },
+    {
+      "end_sec": 43,
+      "speaker": "Beji",
+      "start_sec": 40,
+      "text": "آش بيك؟ آش تحب؟"
+    },
+    {
+      "end_sec": 50,
+      "speaker": "Sboui",
+      "start_sec": 43,
+      "text": "أمان باجي خويا، تاخو على روحك لنصبة فوشيك تجيبلي باكو بسكويت، والله ما نجمش نهبط."
+    },
+    {
+      "end_sec": 56,
+      "speaker": "Beji",
+      "start_sec": 50,
+      "text": "أنا نجيبلك حاجة من نصبة فوشيك؟ مستحيل! حتى لو كان يقولولي تبيع في الـ diamant بدينار الكعبة!"
+    },
+    {
+      "end_sec": 59,
+      "speaker": "Sboui",
+      "start_sec": 56,
+      "text": "أمان بجبوج، ياك تصالحت إنت ويّاه؟"
+    },
+    {
+      "end_sec": 67,
+      "speaker": "Beji",
+      "start_sec": 59,
+      "text": "إيه، أما كل حاجة في بلاصتها. أنا ما نشجّعش التجارة الفوضوية، والسلعة بلاش فاتورات، وبيعان الأفلام الـ piratés!"
+    },
+    {
+      "end_sec": 74,
+      "speaker": "Sboui",
+      "start_sec": 67,
+      "text": "صحّيتك يا للّا! هاوكا خلّيتيني في مشكلة مع سيدي خويا، أما يعزّ دلندة منّعتني!"
+    },
+    {
+      "end_sec": 81,
+      "speaker": "Azza",
+      "start_sec": 74,
+      "text": "مالا كي دلندة منّعتك، فاش قمت برجلي في الكبيدة متاعي ومتاع الـ bambino؟"
+    },
+    {
+      "end_sec": 83,
+      "speaker": "Sboui",
+      "start_sec": 81,
+      "text": "وين ماشية؟"
+    },
+    {
+      "end_sec": 89,
+      "speaker": "Azza",
+      "start_sec": 83,
+      "text": "آه، ماشية نعمل تحريشة. كعبة الـ croissant متاعك زادت جوّعتني."
+    },
+    {
+      "end_sec": 95,
+      "speaker": "Sboui",
+      "start_sec": 89,
+      "text": "إي باهي باهي، جيبلي معاك كسكروط، عاد أنا باش نموت بالجوع!"
+    },
+    {
+      "end_sec": 100,
+      "speaker": "Azza",
+      "start_sec": 95,
+      "text": "آيا نمرجك! كيما تمرجني إنت وقت اللي نوصّيك على حاجة!"
+    },
+    {
+      "end_sec": 107,
+      "speaker": "Sboui",
+      "start_sec": 100,
+      "text": "أمان عزّوزتي! أما جرت كعبة الـ croissant اللي خديتها، رصّتلي محصور هوني ما نتحرّكش."
+    },
+    {
+      "end_sec": 114,
+      "speaker": "Azza",
+      "start_sec": 107,
+      "text": "اللي ظاهر عليك، هو من تحويسِك في الـ couloir! هاا، باهي بركة سخّفتني يا ساسمي. آش تحب نجيبلك؟ كسكروط؟"
+    },
+    {
+      "end_sec": 119,
+      "speaker": "Sboui",
+      "start_sec": 114,
+      "text": "إييي، مشخشخ بالطّن ومحرحر! إيه، عزّوزتي، وإنت آش باش تاخو؟"
+    },
+    {
+      "end_sec": 124,
+      "speaker": "Azza",
+      "start_sec": 119,
+      "text": "أنا؟ أنا شاهية صحين تونسي بالطّن، والكبّار، والفلفل برّ العبيد، والزيتون..."
+    },
+    {
+      "end_sec": 129,
+      "speaker": "Sboui",
+      "start_sec": 124,
+      "text": "وووه يا عزّوزتي! دبّر برّا فيسع، أما ما تنسانيش كسكروط آه!"
+    },
+    {
+      "end_sec": 132,
+      "speaker": "Zina",
+      "start_sec": 129,
+      "text": "والله لا عزيزتي ما نقولّك..."
+    },
+    {
+      "end_sec": 135,
+      "speaker": "Guest",
+      "start_sec": 132,
+      "text": "أهلا عزّة! صباح الخير!"
+    },
+    {
+      "end_sec": 140,
+      "speaker": "Zina",
+      "start_sec": 135,
+      "text": "صباح الخير عزّة! أوووه، قداش وتاتك الحبيلة!"
+    },
+    {
+      "end_sec": 144,
+      "speaker": "Azza",
+      "start_sec": 140,
+      "text": "موش هكا فوفة؟ يعيشك، إن شاء الله كيما نراو عندك!"
+    },
+    {
+      "end_sec": 147,
+      "speaker": "Guest",
+      "start_sec": 144,
+      "text": "إن شاء الله يا ربي إن شاء الله!"
+    },
+    {
+      "end_sec": 150,
+      "speaker": "Zina",
+      "start_sec": 147,
+      "text": "قلّي عزّة، كيفاش تحس في روحك إنتي توا؟"
+    },
+    {
+      "end_sec": 158,
+      "speaker": "Azza",
+      "start_sec": 150,
+      "text": "لا باس، الحمد لله. أما كيف اللي كثرت عليا الشهوة شوية، وعلى السبوعي زادة!"
+    },
+    {
+      "end_sec": 171,
+      "speaker": "Zina",
+      "start_sec": 158,
+      "text": "شوف عزّة، ننصحك واسمع كلامي: راني مجربة قبلك مرتين. رد بالك تسمن، خاطر بعد الولادة تتحلّ، وترسيلك تعاني باش تعاود تلقى ستيلك كيفي أنا."
+    },
+    {
+      "end_sec": 180,
+      "speaker": "Azza",
+      "start_sec": 171,
+      "text": "مالا آش نقول أنا؟ يلزمني نحبل ستة مرات أنا باش نسمن شوية!"
+    },
+    {
+      "end_sec": 186,
+      "speaker": "Azza",
+      "start_sec": 180,
+      "text": "آيا عزيزاتي، باي باي!"
+    },
+    {
+      "end_sec": 189,
+      "speaker": "Zina",
+      "start_sec": 186,
+      "text": "أهلا سبوعي! أهلا أهلا!"
+    },
+    {
+      "end_sec": 194,
+      "speaker": "Zina",
+      "start_sec": 189,
+      "text": "آش بيك وحدك؟ وين ونيسك، ختي، غايبة عنكم؟"
+    },
+    {
+      "end_sec": 197,
+      "speaker": "Sboui",
+      "start_sec": 194,
+      "text": "بربي وين تحبها تكون؟ راهي مضغورة بحذاه!"
+    },
+    {
+      "end_sec": 200,
+      "speaker": "Guest",
+      "start_sec": 197,
+      "text": "إي صحيح، مضغورة بحذاه وهاي خارجة!"
+    },
+    {
+      "end_sec": 203,
+      "speaker": "Dalenda",
+      "start_sec": 200,
+      "text": "صباح الخير مدام زينب! صباح الخير مدام فائقة!"
+    },
+    {
+      "end_sec": 210,
+      "speaker": "Slimen",
+      "start_sec": 203,
+      "text": "يا مرحبا، يا مرحبا، يا مرحبا! ما لا surprise آه؟!"
+    },
+    {
+      "end_sec": 216,
+      "speaker": "Zina",
+      "start_sec": 210,
+      "text": "أي شفت؟ ما لا زهر! كل ما نجي، نلقى الكاتبة متاعك مضغورة بحذاك!"
+    },
+    {
+      "end_sec": 221,
+      "speaker": "Slimen",
+      "start_sec": 216,
+      "text": "شفت؟ ما لا صدف! وإنتي جاية باش تحكيلي الحكاية الفارغة هاذي؟"
+    },
+    {
+      "end_sec": 234,
+      "speaker": "Zina",
+      "start_sec": 221,
+      "text": "علاه سليمان؟ عاملين promotion في رخام من إسبانيا، قلنا نقولولك على خاطر فرصة لا تعوّض راهي! Promotion، شوف، pratiquement شطر الحق! تعرف؟ رخام يقتل!"
+    },
+    {
+      "end_sec": 241,
+      "speaker": "Slimen",
+      "start_sec": 234,
+      "text": "C'est normal يقتل! تصوّر واحد طيح عليه بلوك متاع رخام، يتوفّى!"
+    },
+    {
+      "end_sec": 247,
+      "speaker": "Zina",
+      "start_sec": 241,
+      "text": "آش قلتو؟ نكلّملكم الراجل توا ولا حتى...؟"
+    },
+    {
+      "end_sec": 249,
+      "speaker": "Guest",
+      "start_sec": 247,
+      "text": "إي كلّمو، كلّمو!"
+    },
+    {
+      "end_sec": 257,
+      "speaker": "Slimen",
+      "start_sec": 249,
+      "text": "OK، OK! تي أنا OK، أنا OK! كيفاش تحبّوني نشري الرخام وأنا حتى رخصة البني ما عنديش؟ نسبّق في الحصيرة قبل الجامع؟"
+    },
+    {
+      "end_sec": 262,
+      "speaker": "Guest",
+      "start_sec": 257,
+      "text": "تي غير سليمان، إنتي اشريه توا ما دامو رخيص، وخلّيه!"
+    },
+    {
+      "end_sec": 269,
+      "speaker": "Slimen",
+      "start_sec": 262,
+      "text": "باهي، آشكون قالكم أنا يا سيدي نحب نبني بالرخام جملة؟ أنا يالّا نحب نعفّس على الزليز، كان نسكن!"
+    },
+    {
+      "end_sec": 277,
+      "speaker": "Zina",
+      "start_sec": 269,
+      "text": "بربي؟! والله! اسمع نقولّك: أنا راني ما نفهم شيء، نحب الصالة والـ hall بالرخام، والبيوت الآخرين اعمل فيهم اللي تحب!"
+    },
+    {
+      "end_sec": 282,
+      "speaker": "Slimen",
+      "start_sec": 277,
+      "text": "Très bien! هاتو نعمل الصالة والـ hall بالرخام، وبقية البيوت هاو نخلّيهم سيمان!"
+    },
+    {
+      "end_sec": 285,
+      "speaker": "Zina",
+      "start_sec": 282,
+      "text": "نعم؟! سيمان يا سليمان؟!"
+    },
+    {
+      "end_sec": 292,
+      "speaker": "Slimen",
+      "start_sec": 285,
+      "text": "إي لا! إذا باش نحط أنا فلوس الزليز في الرخام متاع الصالة، منين باش نعمل الزليز متاع بقية البيوت؟!"
+    },
+    {
+      "end_sec": 296,
+      "speaker": "Fadhila",
+      "start_sec": 292,
+      "text": "ها، تفرهدت توا؟ خير شوية نانا؟"
+    },
+    {
+      "end_sec": 300,
+      "speaker": "Azza",
+      "start_sec": 296,
+      "text": "خير شوية نانا، أما باقي متقلّقة."
+    },
+    {
+      "end_sec": 309,
+      "speaker": "Fadhila",
+      "start_sec": 300,
+      "text": "حتى إنتي بنيتي، مصلّي على النبي عليك، فطور الصباح في حقّو، والـ croissant، والصحن التونسي..."
+    },
+    {
+      "end_sec": 316,
+      "speaker": "Azza",
+      "start_sec": 309,
+      "text": "يا نانا! إنتي علاش تجبدلي على الماكلة؟ هاذيكا ما يكون كان السبوعي قوّس عليا!"
+    },
+    {
+      "end_sec": 322,
+      "speaker": "Fadhila",
+      "start_sec": 316,
+      "text": "السبوعي باش ياخذك بالعين؟ لا لا، راسك ملايكة، خطّيه خطّيه."
+    },
+    {
+      "end_sec": 333,
+      "speaker": "Azza",
+      "start_sec": 322,
+      "text": "أمالا زينب وصحبتها فوفة! شدّوني قبيلة مرجوني، في رد بالك تسمن، في رد بالك على بدنك، في شوف أنا كيفاش جايبة زوز بنات وشوف ستيلِي!"
+    },
+    {
+      "end_sec": 342,
+      "speaker": "Fadhila",
+      "start_sec": 333,
+      "text": "آه، هكا نقولّك موكّل! هاذوكم غيرين يبربصو منك. المفيد استحفظ على روحك وعلى كعيبة الحمص اللي في كرشك."
+    },
+    {
+      "end_sec": 345,
+      "speaker": "Sboui",
+      "start_sec": 342,
+      "text": "أمي! أمي!"
+    },
+    {
+      "end_sec": 347,
+      "speaker": "Fadhila",
+      "start_sec": 345,
+      "text": "آه نعم!"
+    },
+    {
+      "end_sec": 351,
+      "speaker": "Sboui",
+      "start_sec": 347,
+      "text": "آه، قاعدة تقرا؟ إيه، عندي برشا دروس، علاش حاجتك بحاجة؟"
+    },
+    {
+      "end_sec": 356,
+      "speaker": "Sboui",
+      "start_sec": 351,
+      "text": "لا لا لا، أنا ما حاجتي بشيء! أما عزّوزتي شاهية تاكل حويجاتك من يديك الملاح وحاشمة منك."
+    },
+    {
+      "end_sec": 360,
+      "speaker": "Fadhila",
+      "start_sec": 356,
+      "text": "توا هذا كلام؟ عزّة تحشم مني؟ يا سيدي قلها شنوة اللي شاهية وأنا نصنفلها على كيف كيفها! أنا في بالي شاهية..."
+    }
+  ],
+  "scenes": [
+    {
+      "characters": [
+        "Dalenda",
+        "Slimen",
+        "Sboui"
+      ],
+      "end_sec": 34,
+      "location": "Slimen's Clinic - Reception",
+      "start_sec": 0,
+      "summary_en": "Dalenda returns from touring all the neighborhood bakeries and tells Slimen she couldn't find a single good croissant, while Sboui complains that the ones they have are cold and squished. Disgusted by Sboui's comments and messiness, Slimen tells Dalenda to make him coffee instead of Sboui, leaving Sboui groaning from hunger.",
+      "summary_fr": "Dalenda revient de sa tournée des pâtisseries du quartier sans avoir trouvé un seul bon croissant, tandis que Sboui se plaint que ceux qu'ils ont sont froids et écrasés. Dégoûté, Slimen demande à Dalenda de lui préparer un café à la place de Sboui, laissant ce dernier gémir de faim.",
+      "tags": [
+        "croissant",
+        "bakery",
+        "coffee",
+        "hunger",
+        "clinic reception",
+        "pâtisserie",
+        "café",
+        "faim",
+        "كرواسون",
+        "قهوة",
+        "العيادة",
+        "الجوع",
+        "sboui",
+        "slimen",
+        "dalenda"
+      ],
+      "title_en": "Bad Croissants and Hunger at the Clinic",
+      "title_fr": "Mauvais croissants et faim à la clinique"
+    },
+    {
+      "characters": [
+        "Sboui",
+        "Beji"
+      ],
+      "end_sec": 67,
+      "location": "Slimen's Clinic - Reception",
+      "start_sec": 34,
+      "summary_en": "Starving and unable to leave the reception desk, Sboui begs handyman Beji to step over to Fouchik's stall to buy him a pack of biscuits. Beji flatly refuses, declaring that even though they made up, he refuses to support informal commerce, untaxed goods without invoices, and pirated movie stalls.",
+      "summary_fr": "Affamé et coincé à la réception, Sboui supplie le bricoleur Béji d'aller à l'étal de Fouchik lui acheter un paquet de biscuits. Béji refuse catégoriquement, affirmant qu'il n'encourage pas le commerce informel, la marchandise sans facture et la vente de films piratés.",
+      "tags": [
+        "Beji",
+        "biscuits",
+        "Fouchik",
+        "informal trade",
+        "pirated movies",
+        "commerce informel",
+        "films piratés",
+        "بسكويت",
+        "فوشيك",
+        "الباجي",
+        "التجارة الفوضوية",
+        "sboui",
+        "beji matrix"
+      ],
+      "title_en": "Beji Refuses to Buy Biscuits from Fouchik's Stall",
+      "title_fr": "Béji refuse d'acheter des biscuits chez Fouchik"
+    },
+    {
+      "characters": [
+        "Sboui",
+        "Azza"
+      ],
+      "end_sec": 129,
+      "location": "Slimen's Clinic - Reception",
+      "start_sec": 67,
+      "summary_en": "Sboui complains to his pregnant wife Azza about leaving him in trouble with Slimen and praises Dalenda for saving him, while Azza jokes about getting up for her darling and the baby. Heading out for a snack because the croissant talk made her hungry, Azza teases Sboui before agreeing to bring him a spicy tuna sandwich while she craves a traditional Tunisian plate with tuna, capers, chili peppers, and olives.",
+      "summary_fr": "Sboui reproche à sa femme enceinte Azza de l'avoir laissé dans l'embarras avec Slimen et remercie Dalenda, tandis qu'Azza plaisante sur ses déplacements pour son mari et le bébé. Sortant chercher un en-cas, elle taquine Sboui avant d'accepter de lui rapporter un sandwich bien garni au thon et piment, alors qu'elle a envie d'un plat tunisien.",
+      "tags": [
+        "Azza",
+        "pregnancy cravings",
+        "Tunisian sandwich",
+        "tuna",
+        "capers",
+        "casse-croûte",
+        "plat tunisien",
+        "grossesse",
+        "كسكروط",
+        "صحين تونسي",
+        "الوحم",
+        "عزة",
+        "sboui",
+        "azza"
+      ],
+      "title_en": "Azza's Pregnancy Cravings and Sboui's Sandwich Request",
+      "title_fr": "Les envies de grossesse d'Azza et le sandwich de Sboui"
+    },
+    {
+      "characters": [
+        "Zina",
+        "Guest",
+        "Azza"
+      ],
+      "end_sec": 186,
+      "location": "Street / Clinic Entrance",
+      "start_sec": 129,
+      "summary_en": "Zina and her friend Fayqa (Foufa) run into Azza on the street and compliment how well pregnancy suits her. When Azza mentions her increased appetite, Zina lectures her about watching her weight after giving birth like she did after two kids, prompting Azza to joke she would need to get pregnant six times just to gain a little weight.",
+      "summary_fr": "Zina et son amie Fayqa (Foufa) croisent Azza dans la rue et la complimentent sur sa grossesse. Lorsqu'Azza évoque son appétit grandissant, Zina lui conseille de ne pas grossir après l'accouchement pour garder sa silhouette, ce à quoi Azza répond en plaisantant qu'il lui faudrait six grossesses pour prendre un peu de poids.",
+      "tags": [
+        "Zina",
+        "Azza",
+        "pregnancy advice",
+        "weight gain",
+        "silhouette",
+        "grossesse",
+        "poids",
+        "الحبيلة",
+        "الوزن",
+        "زينة",
+        "عزة",
+        "zina",
+        "foufa"
+      ],
+      "title_en": "Zina and Fayqa Give Azza Unsolicited Weight Advice",
+      "title_fr": "Zina et Fayqa donnent des conseils de poids à Azza"
+    },
+    {
+      "characters": [
+        "Zina",
+        "Guest",
+        "Sboui",
+        "Dalenda"
+      ],
+      "end_sec": 203,
+      "location": "Slimen's Clinic - Reception",
+      "start_sec": 186,
+      "summary_en": "Zina and Fayqa arrive at Slimen's clinic reception and ask Sboui why he is alone without Dalenda, to which Sboui replies she is cooped up inside with Slimen. Just then, Dalenda exits Slimen's office and greets both women politely, receiving stiff, awkward hums in return.",
+      "summary_fr": "Zina et Fayqa arrivent à la réception de la clinique et demandent à Sboui pourquoi il est seul sans Dalenda, ce à quoi il répond qu'elle est enfermée avec Slimen. À cet instant, Dalenda sort du bureau et salue les deux femmes, qui lui répondent sèchement.",
+      "tags": [
+        "jealousy",
+        "clinic reception",
+        "Dalenda",
+        "Zina",
+        "reception",
+        "jalousie",
+        "السكرتيرة",
+        "الغيرة",
+        "دلندة",
+        "زينة",
+        "sboui"
+      ],
+      "title_en": "Zina and Fayqa Catch Dalenda Exiting Slimen's Office",
+      "title_fr": "Zina et Fayqa croisent Dalenda sortant du bureau de Slimen"
+    },
+    {
+      "characters": [
+        "Slimen",
+        "Zina",
+        "Guest"
+      ],
+      "end_sec": 292,
+      "location": "Slimen's Clinic - Slimen's Office",
+      "start_sec": 203,
+      "summary_en": "Inside Slimen's office, Zina sarcastically remarks about finding Dalenda inside with him before pitching a half-price promotion on Spanish marble for their future house. Slimen jokes about marble blocks killing people, refuses to buy marble without a building permit, and compromises on marble for the living room and hall only if the bedrooms are left as bare cement.",
+      "summary_fr": "Dans le bureau de Slimen, Zina lance une pique sur la présence de Dalenda avant de lui proposer une promotion sur du marbre espagnol pour leur future maison. Slimen plaisante, refuse d'acheter du marbre sans permis de construire, et propose de mettre du marbre au salon et au hall en laissant les chambres en ciment brut.",
+      "tags": [
+        "Spanish marble",
+        "house construction",
+        "building permit",
+        "promotion",
+        "cement",
+        "marbre espagnol",
+        "permis de construire",
+        "ciment",
+        "الرخام",
+        "رخصة البني",
+        "سيمان",
+        "سليمان",
+        "slimen",
+        "zina"
+      ],
+      "title_en": "Zina Pitches Spanish Marble Promotion to Slimen",
+      "title_fr": "Zina propose une promotion de marbre espagnol à Slimen"
+    },
+    {
+      "characters": [
+        "Fadhila",
+        "Azza"
+      ],
+      "end_sec": 342,
+      "location": "Fadhila's House - Living Room",
+      "start_sec": 292,
+      "summary_en": "At home, Fadhila checks on Azza, who feels slightly better after eating breakfast, a croissant, and a Tunisian plate, yet blames Sboui's teasing for jinxing her appetite. Azza vents about Zina and Fayqa annoying her with remarks about pregnancy weight, and Fadhila reassures her that they are just jealous and tells her to take care of herself and the baby.",
+      "summary_fr": "À la maison, Fadhila rassure Azza qui se sent un peu mieux après avoir mangé mais reproche à Sboui de lui avoir porté le mauvais œil. Azza raconte que Zina et Fayqa l'ont agacée avec leurs remarques sur le poids, et Fadhila lui dit qu'elles sont simplement jalouses et lui conseille de prendre soin d'elle et du bébé.",
+      "tags": [
+        "Fadhila",
+        "Azza",
+        "evil eye",
+        "jealousy",
+        "baby",
+        "mauvais œil",
+        "jalousie",
+        "grossesse",
+        "العين",
+        "الغيرة",
+        "فضيلة",
+        "عزة",
+        "fadhila",
+        "azza"
+      ],
+      "title_en": "Fadhila Comforts Azza After Zina's Remarks",
+      "title_fr": "Fadhila réconforte Azza après les remarques de Zina"
+    },
+    {
+      "characters": [
+        "Sboui",
+        "Fadhila"
+      ],
+      "end_sec": 360,
+      "location": "Fadhila's House - Living Room",
+      "start_sec": 342,
+      "summary_en": "Sboui arrives home to find Fadhila studying her lessons and claims he needs nothing for himself, but tells her that Azza is craving her delicious home cooking and is too shy to ask. Fadhila warmly tells Sboui that Azza shouldn't be shy and asks what she is craving so she can prepare it just the way she likes, just as Sboui starts listing dishes.",
+      "summary_fr": "Sboui rentre à la maison et trouve Fadhila en train d'étudier ses leçons ; il prétend ne rien vouloir pour lui-même mais lui dit qu'Azza a envie de sa bonne cuisine tout en étant gênée de demander. Fadhila lui dit chaleureusement qu'Azza n'a pas à être timide et demande ce qu'elle veut manger alors que Sboui commence à répondre.",
+      "tags": [
+        "Sboui",
+        "Fadhila",
+        "home cooking",
+        "studying",
+        "cravings",
+        "cuisine maison",
+        "leçons",
+        "الماكلة",
+        "الدروس",
+        "السبوعي",
+        "فضيلة",
+        "sboui",
+        "fadhila"
+      ],
+      "title_en": "Sboui Uses Azza's Cravings to Get Fadhila to Cook",
+      "title_fr": "Sboui prétexte les envies d'Azza pour faire cuisiner Fadhila"
+    }
+  ]
+}

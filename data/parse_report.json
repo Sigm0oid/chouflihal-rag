@@ -1,0 +1,1558 @@
+{
+  "parsed_episodes": 102,
+  "missing_episodes": [],
+  "total_lines": 26850,
+  "total_words": 109156,
+  "low_coverage": [
+    {
+      "episode_code": "S2005E04",
+      "video_id": "Ez7rE9p5bKg",
+      "duration_sec": 2030,
+      "line_count": 116,
+      "speech_line_count": 86,
+      "word_count": 232,
+      "coverage_pct": 99.9
+    },
+    {
+      "episode_code": "S2005E01",
+      "video_id": "-98T_avi7-M",
+      "duration_sec": 1951,
+      "line_count": 61,
+      "speech_line_count": 26,
+      "word_count": 71,
+      "coverage_pct": 99.9
+    },
+    {
+      "episode_code": "S2005E15",
+      "video_id": "Z7O_Fhc9CqY",
+      "duration_sec": 2140,
+      "line_count": 115,
+      "speech_line_count": 64,
+      "word_count": 145,
+      "coverage_pct": 99.9
+    },
+    {
+      "episode_code": "S2005E27",
+      "video_id": "YmPf5tdv4gc",
+      "duration_sec": 2049,
+      "line_count": 121,
+      "speech_line_count": 82,
+      "word_count": 225,
+      "coverage_pct": 100.0
+    },
+    {
+      "episode_code": "S2005E30",
+      "video_id": "CjduWj2GIhY",
+      "duration_sec": 1849,
+      "line_count": 77,
+      "speech_line_count": 30,
+      "word_count": 51,
+      "coverage_pct": 99.9
+    },
+    {
+      "episode_code": "S2006E02",
+      "video_id": "b8aSVcuCWMM",
+      "duration_sec": 2000,
+      "line_count": 125,
+      "speech_line_count": 79,
+      "word_count": 246,
+      "coverage_pct": 100.0
+    },
+    {
+      "episode_code": "S2006E03",
+      "video_id": "b1aMRo4XhIU",
+      "duration_sec": 2018,
+      "line_count": 73,
+      "speech_line_count": 33,
+      "word_count": 61,
+      "coverage_pct": 100.0
+    },
+    {
+      "episode_code": "S2006E04",
+      "video_id": "UXzPxNbrstg",
+      "duration_sec": 2075,
+      "line_count": 124,
+      "speech_line_count": 82,
+      "word_count": 293,
+      "coverage_pct": 99.6
+    },
+    {
+      "episode_code": "S2006E05",
+      "video_id": "It-d7yHqKOg",
+      "duration_sec": 2087,
+      "line_count": 123,
+      "speech_line_count": 77,
+      "word_count": 202,
+      "coverage_pct": 100.0
+    },
+    {
+      "episode_code": "S2006E06",
+      "video_id": "130I66tqqtU",
+      "duration_sec": 2136,
+      "line_count": 113,
+      "speech_line_count": 67,
+      "word_count": 182,
+      "coverage_pct": 100.0
+    },
+    {
+      "episode_code": "S2006E07",
+      "video_id": "0CP3ZwwZ-r0",
+      "duration_sec": 2208,
+      "line_count": 95,
+      "speech_line_count": 38,
+      "word_count": 90,
+      "coverage_pct": 100.0
+    },
+    {
+      "episode_code": "S2006E08",
+      "video_id": "uV778fWkqgI",
+      "duration_sec": 2097,
+      "line_count": 110,
+      "speech_line_count": 47,
+      "word_count": 132,
+      "coverage_pct": 100.0
+    },
+    {
+      "episode_code": "S2006E09",
+      "video_id": "F5rrSVILTXc",
+      "duration_sec": 2996,
+      "line_count": 135,
+      "speech_line_count": 85,
+      "word_count": 167,
+      "coverage_pct": 99.7
+    },
+    {
+      "episode_code": "S2006E10",
+      "video_id": "l426iYViAO4",
+      "duration_sec": 2201,
+      "line_count": 117,
+      "speech_line_count": 56,
+      "word_count": 124,
+      "coverage_pct": 100.0
+    },
+    {
+      "episode_code": "S2006E11",
+      "video_id": "D5r9j8NHZiI",
+      "duration_sec": 2155,
+      "line_count": 129,
+      "speech_line_count": 78,
+      "word_count": 203,
+      "coverage_pct": 100.0
+    },
+    {
+      "episode_code": "S2006E12",
+      "video_id": "sPUXYdvyqog",
+      "duration_sec": 1968,
+      "line_count": 96,
+      "speech_line_count": 65,
+      "word_count": 168,
+      "coverage_pct": 100.0
+    },
+    {
+      "episode_code": "S2006E13",
+      "video_id": "kUaDeVB6Kc0",
+      "duration_sec": 1924,
+      "line_count": 136,
+      "speech_line_count": 99,
+      "word_count": 283,
+      "coverage_pct": 100.0
+    },
+    {
+      "episode_code": "S2006E14",
+      "video_id": "fsiM9ND9XS8",
+      "duration_sec": 2106,
+      "line_count": 120,
+      "speech_line_count": 69,
+      "word_count": 194,
+      "coverage_pct": 99.6
+    },
+    {
+      "episode_code": "S2006E15",
+      "video_id": "56kwYk6MmOE",
+      "duration_sec": 2107,
+      "line_count": 101,
+      "speech_line_count": 64,
+      "word_count": 151,
+      "coverage_pct": 100.0
+    },
+    {
+      "episode_code": "S2006E16",
+      "video_id": "sC97WobcNXc",
+      "duration_sec": 2401,
+      "line_count": 100,
+      "speech_line_count": 51,
+      "word_count": 120,
+      "coverage_pct": 100.0
+    },
+    {
+      "episode_code": "S2006E17",
+      "video_id": "NsOPdr2QO_k",
+      "duration_sec": 2295,
+      "line_count": 138,
+      "speech_line_count": 92,
+      "word_count": 223,
+      "coverage_pct": 100.0
+    },
+    {
+      "episode_code": "S2006E19",
+      "video_id": "XHhYnWA2Pi0",
+      "duration_sec": 2421,
+      "line_count": 118,
+      "speech_line_count": 67,
+      "word_count": 153,
+      "coverage_pct": 100.0
+    },
+    {
+      "episode_code": "S2006E20",
+      "video_id": "f4XkD8IPF0Q",
+      "duration_sec": 2203,
+      "line_count": 101,
+      "speech_line_count": 58,
+      "word_count": 106,
+      "coverage_pct": 100.0
+    },
+    {
+      "episode_code": "S2006E21",
+      "video_id": "mzm0-V-tVs0",
+      "duration_sec": 2487,
+      "line_count": 142,
+      "speech_line_count": 94,
+      "word_count": 315,
+      "coverage_pct": 100.0
+    },
+    {
+      "episode_code": "S2006E22",
+      "video_id": "Ffac-sY22o8",
+      "duration_sec": 2699,
+      "line_count": 201,
+      "speech_line_count": 137,
+      "word_count": 377,
+      "coverage_pct": 100.0
+    },
+    {
+      "episode_code": "S2006E23",
+      "video_id": "7FMTUJA73jo",
+      "duration_sec": 2032,
+      "line_count": 148,
+      "speech_line_count": 110,
+      "word_count": 332,
+      "coverage_pct": 99.6
+    },
+    {
+      "episode_code": "S2006E25",
+      "video_id": "kCSwUFCBR7Q",
+      "duration_sec": 2311,
+      "line_count": 142,
+      "speech_line_count": 68,
+      "word_count": 188,
+      "coverage_pct": 99.6
+    },
+    {
+      "episode_code": "S2006E26",
+      "video_id": "W8xEZxnSsdc",
+      "duration_sec": 2367,
+      "line_count": 104,
+      "speech_line_count": 52,
+      "word_count": 106,
+      "coverage_pct": 99.6
+    },
+    {
+      "episode_code": "S2006E27",
+      "video_id": "KuOUiBS4qBk",
+      "duration_sec": 2109,
+      "line_count": 117,
+      "speech_line_count": 71,
+      "word_count": 184,
+      "coverage_pct": 99.6
+    },
+    {
+      "episode_code": "S2006E28",
+      "video_id": "YZtIG0nhdME",
+      "duration_sec": 2295,
+      "line_count": 102,
+      "speech_line_count": 57,
+      "word_count": 138,
+      "coverage_pct": 99.6
+    },
+    {
+      "episode_code": "S2006E29",
+      "video_id": "a433zd2Gzq8",
+      "duration_sec": 2181,
+      "line_count": 159,
+      "speech_line_count": 103,
+      "word_count": 333,
+      "coverage_pct": 100.0
+    },
+    {
+      "episode_code": "S2006E30",
+      "video_id": "nKwylv6sZxo",
+      "duration_sec": 2538,
+      "line_count": 136,
+      "speech_line_count": 61,
+      "word_count": 145,
+      "coverage_pct": 100.0
+    },
+    {
+      "episode_code": "S2007E02",
+      "video_id": "GknlNIJsdDk",
+      "duration_sec": 2403,
+      "line_count": 120,
+      "speech_line_count": 59,
+      "word_count": 95,
+      "coverage_pct": 100.0
+    },
+    {
+      "episode_code": "S2007E03",
+      "video_id": "X7pPQ5G1_6Y",
+      "duration_sec": 2350,
+      "line_count": 98,
+      "speech_line_count": 45,
+      "word_count": 90,
+      "coverage_pct": 100.0
+    },
+    {
+      "episode_code": "S2007E04",
+      "video_id": "Fy1QRXplvDE",
+      "duration_sec": 2439,
+      "line_count": 134,
+      "speech_line_count": 82,
+      "word_count": 188,
+      "coverage_pct": 100.0
+    },
+    {
+      "episode_code": "S2007E05",
+      "video_id": "RQKLE0asDl8",
+      "duration_sec": 2280,
+      "line_count": 182,
+      "speech_line_count": 123,
+      "word_count": 330,
+      "coverage_pct": 100.0
+    },
+    {
+      "episode_code": "S2007E06",
+      "video_id": "es9PNTb8WkQ",
+      "duration_sec": 2241,
+      "line_count": 124,
+      "speech_line_count": 84,
+      "word_count": 253,
+      "coverage_pct": 100.0
+    },
+    {
+      "episode_code": "S2007E07",
+      "video_id": "SGLbW4ElhBk",
+      "duration_sec": 2210,
+      "line_count": 121,
+      "speech_line_count": 74,
+      "word_count": 181,
+      "coverage_pct": 100.0
+    },
+    {
+      "episode_code": "S2007E08",
+      "video_id": "PEsbppLdGvc",
+      "duration_sec": 2394,
+      "line_count": 123,
+      "speech_line_count": 64,
+      "word_count": 144,
+      "coverage_pct": 100.0
+    },
+    {
+      "episode_code": "S2007E09",
+      "video_id": "et-otMTXXk4",
+      "duration_sec": 1907,
+      "line_count": 130,
+      "speech_line_count": 95,
+      "word_count": 225,
+      "coverage_pct": 100.0
+    },
+    {
+      "episode_code": "S2007E10",
+      "video_id": "T5Grs4f9wJQ",
+      "duration_sec": 1979,
+      "line_count": 132,
+      "speech_line_count": 72,
+      "word_count": 175,
+      "coverage_pct": 100.0
+    },
+    {
+      "episode_code": "S2007E11",
+      "video_id": "PkPITx3t-0Y",
+      "duration_sec": 2296,
+      "line_count": 117,
+      "speech_line_count": 74,
+      "word_count": 198,
+      "coverage_pct": 100.0
+    },
+    {
+      "episode_code": "S2007E12",
+      "video_id": "qwaOhcoinvg",
+      "duration_sec": 2328,
+      "line_count": 169,
+      "speech_line_count": 133,
+      "word_count": 377,
+      "coverage_pct": 100.0
+    },
+    {
+      "episode_code": "S2007E13",
+      "video_id": "vfBrUvPgWTE",
+      "duration_sec": 2608,
+      "line_count": 127,
+      "speech_line_count": 63,
+      "word_count": 111,
+      "coverage_pct": 100.0
+    },
+    {
+      "episode_code": "S2007E14",
+      "video_id": "uMBZTRZbz3Q",
+      "duration_sec": 2438,
+      "line_count": 124,
+      "speech_line_count": 85,
+      "word_count": 187,
+      "coverage_pct": 100.0
+    },
+    {
+      "episode_code": "S2007E15",
+      "video_id": "XEi___sWv98",
+      "duration_sec": 2223,
+      "line_count": 163,
+      "speech_line_count": 116,
+      "word_count": 312,
+      "coverage_pct": 100.0
+    },
+    {
+      "episode_code": "S2007E16",
+      "video_id": "spAB3SXl5m4",
+      "duration_sec": 2213,
+      "line_count": 160,
+      "speech_line_count": 99,
+      "word_count": 212,
+      "coverage_pct": 100.0
+    },
+    {
+      "episode_code": "S2007E17",
+      "video_id": "bDJmHiyPM38",
+      "duration_sec": 2677,
+      "line_count": 126,
+      "speech_line_count": 71,
+      "word_count": 143,
+      "coverage_pct": 100.0
+    },
+    {
+      "episode_code": "S2007E18",
+      "video_id": "YezCSXsvTQU",
+      "duration_sec": 2641,
+      "line_count": 144,
+      "speech_line_count": 91,
+      "word_count": 233,
+      "coverage_pct": 100.0
+    },
+    {
+      "episode_code": "S2007E19",
+      "video_id": "ZPVxm2bW1MI",
+      "duration_sec": 2578,
+      "line_count": 151,
+      "speech_line_count": 108,
+      "word_count": 288,
+      "coverage_pct": 100.0
+    },
+    {
+      "episode_code": "S2007E20",
+      "video_id": "xt3-ACTYfRI",
+      "duration_sec": 2729,
+      "line_count": 142,
+      "speech_line_count": 82,
+      "word_count": 226,
+      "coverage_pct": 100.0
+    },
+    {
+      "episode_code": "S2007E21",
+      "video_id": "XRPqs8Ko7e8",
+      "duration_sec": 2807,
+      "line_count": 142,
+      "speech_line_count": 98,
+      "word_count": 241,
+      "coverage_pct": 100.0
+    },
+    {
+      "episode_code": "S2007E22",
+      "video_id": "hjwT0TK6S3Y",
+      "duration_sec": 2689,
+      "line_count": 147,
+      "speech_line_count": 86,
+      "word_count": 188,
+      "coverage_pct": 100.0
+    },
+    {
+      "episode_code": "S2007E23",
+      "video_id": "1fx--d0ErNk",
+      "duration_sec": 2916,
+      "line_count": 192,
+      "speech_line_count": 109,
+      "word_count": 266,
+      "coverage_pct": 100.0
+    },
+    {
+      "episode_code": "S2007E25",
+      "video_id": "oENmHuL7zeE",
+      "duration_sec": 2350,
+      "line_count": 94,
+      "speech_line_count": 45,
+      "word_count": 87,
+      "coverage_pct": 100.0
+    },
+    {
+      "episode_code": "S2007E26",
+      "video_id": "th-bBkQx1VY",
+      "duration_sec": 2398,
+      "line_count": 124,
+      "speech_line_count": 96,
+      "word_count": 202,
+      "coverage_pct": 100.0
+    },
+    {
+      "episode_code": "S2007E27",
+      "video_id": "Q8TlGkhlDrk",
+      "duration_sec": 2754,
+      "line_count": 135,
+      "speech_line_count": 78,
+      "word_count": 205,
+      "coverage_pct": 100.0
+    },
+    {
+      "episode_code": "S2007E28",
+      "video_id": "ix_cqj5HTb8",
+      "duration_sec": 2114,
+      "line_count": 87,
+      "speech_line_count": 54,
+      "word_count": 103,
+      "coverage_pct": 100.0
+    },
+    {
+      "episode_code": "S2007E29",
+      "video_id": "GTVsMjh6t7I",
+      "duration_sec": 2263,
+      "line_count": 166,
+      "speech_line_count": 128,
+      "word_count": 359,
+      "coverage_pct": 100.0
+    },
+    {
+      "episode_code": "S2007E30",
+      "video_id": "fv0IhW0Fd9o",
+      "duration_sec": 3212,
+      "line_count": 178,
+      "speech_line_count": 110,
+      "word_count": 248,
+      "coverage_pct": 100.0
+    },
+    {
+      "episode_code": "S2009E01",
+      "video_id": "evuT_1M_fFc",
+      "duration_sec": 2727,
+      "line_count": 167,
+      "speech_line_count": 68,
+      "word_count": 118,
+      "coverage_pct": 100.0
+    },
+    {
+      "episode_code": "S2009E04",
+      "video_id": "I3CssOagtgc",
+      "duration_sec": 2399,
+      "line_count": 148,
+      "speech_line_count": 71,
+      "word_count": 131,
+      "coverage_pct": 100.0
+    },
+    {
+      "episode_code": "S2009E06",
+      "video_id": "-BVd0Iz78oQ",
+      "duration_sec": 2284,
+      "line_count": 129,
+      "speech_line_count": 62,
+      "word_count": 96,
+      "coverage_pct": 100.0
+    },
+    {
+      "episode_code": "S2009E07",
+      "video_id": "zLRduagh1n4",
+      "duration_sec": 2204,
+      "line_count": 161,
+      "speech_line_count": 78,
+      "word_count": 145,
+      "coverage_pct": 100.0
+    },
+    {
+      "episode_code": "S2009E08",
+      "video_id": "dghxUFjIMWs",
+      "duration_sec": 2318,
+      "line_count": 143,
+      "speech_line_count": 59,
+      "word_count": 87,
+      "coverage_pct": 100.0
+    },
+    {
+      "episode_code": "S2009E09",
+      "video_id": "JyAFobCnGog",
+      "duration_sec": 2749,
+      "line_count": 143,
+      "speech_line_count": 77,
+      "word_count": 132,
+      "coverage_pct": 100.0
+    },
+    {
+      "episode_code": "S2009E10",
+      "video_id": "d4LvAnmR9RI",
+      "duration_sec": 2742,
+      "line_count": 154,
+      "speech_line_count": 63,
+      "word_count": 99,
+      "coverage_pct": 100.0
+    },
+    {
+      "episode_code": "S2009E12",
+      "video_id": "CMQ9lXKlTFw",
+      "duration_sec": 2529,
+      "line_count": 177,
+      "speech_line_count": 99,
+      "word_count": 228,
+      "coverage_pct": 99.9
+    },
+    {
+      "episode_code": "S2009E13",
+      "video_id": "RiXeO7uTLmQ",
+      "duration_sec": 2746,
+      "line_count": 210,
+      "speech_line_count": 113,
+      "word_count": 277,
+      "coverage_pct": 100.0
+    },
+    {
+      "episode_code": "S2009E15",
+      "video_id": "0m0hfdqXs48",
+      "duration_sec": 3058,
+      "line_count": 204,
+      "speech_line_count": 104,
+      "word_count": 249,
+      "coverage_pct": 100.0
+    }
+  ],
+  "episodes": [
+    {
+      "episode_code": "S2005E02",
+      "video_id": "v9MGD-KjCjU",
+      "duration_sec": 1961,
+      "line_count": 460,
+      "speech_line_count": 439,
+      "word_count": 2522,
+      "coverage_pct": 100.0
+    },
+    {
+      "episode_code": "S2005E03",
+      "video_id": "wBoQm2e9CIs",
+      "duration_sec": 1998,
+      "line_count": 483,
+      "speech_line_count": 483,
+      "word_count": 2832,
+      "coverage_pct": 100.0
+    },
+    {
+      "episode_code": "S2005E04",
+      "video_id": "Ez7rE9p5bKg",
+      "duration_sec": 2030,
+      "line_count": 116,
+      "speech_line_count": 86,
+      "word_count": 232,
+      "coverage_pct": 99.9
+    },
+    {
+      "episode_code": "S2005E01",
+      "video_id": "-98T_avi7-M",
+      "duration_sec": 1951,
+      "line_count": 61,
+      "speech_line_count": 26,
+      "word_count": 71,
+      "coverage_pct": 99.9
+    },
+    {
+      "episode_code": "S2005E05",
+      "video_id": "ioJClb6MHD0",
+      "duration_sec": 1939,
+      "line_count": 566,
+      "speech_line_count": 546,
+      "word_count": 2756,
+      "coverage_pct": 99.4
+    },
+    {
+      "episode_code": "S2005E06",
+      "video_id": "9lgY5Q8As6I",
+      "duration_sec": 2029,
+      "line_count": 468,
+      "speech_line_count": 458,
+      "word_count": 2862,
+      "coverage_pct": 100.0
+    },
+    {
+      "episode_code": "S2005E07",
+      "video_id": "ILr9CeB4amw",
+      "duration_sec": 2036,
+      "line_count": 595,
+      "speech_line_count": 595,
+      "word_count": 3003,
+      "coverage_pct": 100.0
+    },
+    {
+      "episode_code": "S2005E08",
+      "video_id": "c3oXrqsMHQY",
+      "duration_sec": 2162,
+      "line_count": 511,
+      "speech_line_count": 497,
+      "word_count": 2908,
+      "coverage_pct": 100.0
+    },
+    {
+      "episode_code": "S2005E09",
+      "video_id": "_S0GoTvUH6c",
+      "duration_sec": 2031,
+      "line_count": 460,
+      "speech_line_count": 450,
+      "word_count": 2833,
+      "coverage_pct": 100.0
+    },
+    {
+      "episode_code": "S2005E11",
+      "video_id": "1xM18EgbpTY",
+      "duration_sec": 2072,
+      "line_count": 514,
+      "speech_line_count": 499,
+      "word_count": 2985,
+      "coverage_pct": 100.0
+    },
+    {
+      "episode_code": "S2005E12",
+      "video_id": "wdMfkvLu2pg",
+      "duration_sec": 2096,
+      "line_count": 548,
+      "speech_line_count": 536,
+      "word_count": 3400,
+      "coverage_pct": 100.0
+    },
+    {
+      "episode_code": "S2005E13",
+      "video_id": "xr0PMY5K_lg",
+      "duration_sec": 1995,
+      "line_count": 573,
+      "speech_line_count": 573,
+      "word_count": 3062,
+      "coverage_pct": 100.0
+    },
+    {
+      "episode_code": "S2005E14",
+      "video_id": "5OSWh-TPj28",
+      "duration_sec": 1965,
+      "line_count": 571,
+      "speech_line_count": 562,
+      "word_count": 2814,
+      "coverage_pct": 99.9
+    },
+    {
+      "episode_code": "S2005E15",
+      "video_id": "Z7O_Fhc9CqY",
+      "duration_sec": 2140,
+      "line_count": 115,
+      "speech_line_count": 64,
+      "word_count": 145,
+      "coverage_pct": 99.9
+    },
+    {
+      "episode_code": "S2005E16",
+      "video_id": "bj-yesBrJ30",
+      "duration_sec": 2243,
+      "line_count": 497,
+      "speech_line_count": 486,
+      "word_count": 2782,
+      "coverage_pct": 100.0
+    },
+    {
+      "episode_code": "S2005E17",
+      "video_id": "oRC01gV5diQ",
+      "duration_sec": 2065,
+      "line_count": 512,
+      "speech_line_count": 496,
+      "word_count": 3036,
+      "coverage_pct": 100.0
+    },
+    {
+      "episode_code": "S2005E18",
+      "video_id": "k6BU44rPRz0",
+      "duration_sec": 2318,
+      "line_count": 515,
+      "speech_line_count": 488,
+      "word_count": 2883,
+      "coverage_pct": 100.0
+    },
+    {
+      "episode_code": "S2005E19",
+      "video_id": "_NviWk5vymk",
+      "duration_sec": 2134,
+      "line_count": 496,
+      "speech_line_count": 484,
+      "word_count": 3165,
+      "coverage_pct": 100.0
+    },
+    {
+      "episode_code": "S2005E20",
+      "video_id": "DjlGCY8NRvI",
+      "duration_sec": 1855,
+      "line_count": 401,
+      "speech_line_count": 391,
+      "word_count": 2486,
+      "coverage_pct": 100.0
+    },
+    {
+      "episode_code": "S2005E21",
+      "video_id": "KLedwnt5DaA",
+      "duration_sec": 2731,
+      "line_count": 822,
+      "speech_line_count": 796,
+      "word_count": 3774,
+      "coverage_pct": 100.0
+    },
+    {
+      "episode_code": "S2005E22",
+      "video_id": "PKAE9gn6u9Y",
+      "duration_sec": 2151,
+      "line_count": 654,
+      "speech_line_count": 634,
+      "word_count": 3226,
+      "coverage_pct": 100.0
+    },
+    {
+      "episode_code": "S2005E23",
+      "video_id": "dHBZRb-tXhc",
+      "duration_sec": 2147,
+      "line_count": 504,
+      "speech_line_count": 483,
+      "word_count": 2964,
+      "coverage_pct": 100.0
+    },
+    {
+      "episode_code": "S2005E24",
+      "video_id": "ClOADE-ucUg",
+      "duration_sec": 2464,
+      "line_count": 589,
+      "speech_line_count": 575,
+      "word_count": 3529,
+      "coverage_pct": 100.0
+    },
+    {
+      "episode_code": "S2005E26",
+      "video_id": "fBCZcJSIh1w",
+      "duration_sec": 2133,
+      "line_count": 454,
+      "speech_line_count": 441,
+      "word_count": 2726,
+      "coverage_pct": 100.0
+    },
+    {
+      "episode_code": "S2005E27",
+      "video_id": "YmPf5tdv4gc",
+      "duration_sec": 2049,
+      "line_count": 121,
+      "speech_line_count": 82,
+      "word_count": 225,
+      "coverage_pct": 100.0
+    },
+    {
+      "episode_code": "S2005E28",
+      "video_id": "reYa_p6Po1k",
+      "duration_sec": 1925,
+      "line_count": 440,
+      "speech_line_count": 425,
+      "word_count": 2512,
+      "coverage_pct": 100.0
+    },
+    {
+      "episode_code": "S2005E29",
+      "video_id": "3ItSBKtxcRs",
+      "duration_sec": 2246,
+      "line_count": 520,
+      "speech_line_count": 508,
+      "word_count": 3322,
+      "coverage_pct": 100.0
+    },
+    {
+      "episode_code": "S2005E30",
+      "video_id": "CjduWj2GIhY",
+      "duration_sec": 1849,
+      "line_count": 77,
+      "speech_line_count": 30,
+      "word_count": 51,
+      "coverage_pct": 99.9
+    },
+    {
+      "episode_code": "S2005E31",
+      "video_id": "GbpoplC4oKE",
+      "duration_sec": 2068,
+      "line_count": 474,
+      "speech_line_count": 468,
+      "word_count": 2823,
+      "coverage_pct": 100.0
+    },
+    {
+      "episode_code": "S2006E01",
+      "video_id": "hNcWyrsU5FE",
+      "duration_sec": 2241,
+      "line_count": 524,
+      "speech_line_count": 517,
+      "word_count": 3370,
+      "coverage_pct": 100.0
+    },
+    {
+      "episode_code": "S2006E02",
+      "video_id": "b8aSVcuCWMM",
+      "duration_sec": 2000,
+      "line_count": 125,
+      "speech_line_count": 79,
+      "word_count": 246,
+      "coverage_pct": 100.0
+    },
+    {
+      "episode_code": "S2006E03",
+      "video_id": "b1aMRo4XhIU",
+      "duration_sec": 2018,
+      "line_count": 73,
+      "speech_line_count": 33,
+      "word_count": 61,
+      "coverage_pct": 100.0
+    },
+    {
+      "episode_code": "S2006E04",
+      "video_id": "UXzPxNbrstg",
+      "duration_sec": 2075,
+      "line_count": 124,
+      "speech_line_count": 82,
+      "word_count": 293,
+      "coverage_pct": 99.6
+    },
+    {
+      "episode_code": "S2006E05",
+      "video_id": "It-d7yHqKOg",
+      "duration_sec": 2087,
+      "line_count": 123,
+      "speech_line_count": 77,
+      "word_count": 202,
+      "coverage_pct": 100.0
+    },
+    {
+      "episode_code": "S2006E06",
+      "video_id": "130I66tqqtU",
+      "duration_sec": 2136,
+      "line_count": 113,
+      "speech_line_count": 67,
+      "word_count": 182,
+      "coverage_pct": 100.0
+    },
+    {
+      "episode_code": "S2006E07",
+      "video_id": "0CP3ZwwZ-r0",
+      "duration_sec": 2208,
+      "line_count": 95,
+      "speech_line_count": 38,
+      "word_count": 90,
+      "coverage_pct": 100.0
+    },
+    {
+      "episode_code": "S2006E08",
+      "video_id": "uV778fWkqgI",
+      "duration_sec": 2097,
+      "line_count": 110,
+      "speech_line_count": 47,
+      "word_count": 132,
+      "coverage_pct": 100.0
+    },
+    {
+      "episode_code": "S2006E09",
+      "video_id": "F5rrSVILTXc",
+      "duration_sec": 2996,
+      "line_count": 135,
+      "speech_line_count": 85,
+      "word_count": 167,
+      "coverage_pct": 99.7
+    },
+    {
+      "episode_code": "S2006E10",
+      "video_id": "l426iYViAO4",
+      "duration_sec": 2201,
+      "line_count": 117,
+      "speech_line_count": 56,
+      "word_count": 124,
+      "coverage_pct": 100.0
+    },
+    {
+      "episode_code": "S2006E11",
+      "video_id": "D5r9j8NHZiI",
+      "duration_sec": 2155,
+      "line_count": 129,
+      "speech_line_count": 78,
+      "word_count": 203,
+      "coverage_pct": 100.0
+    },
+    {
+      "episode_code": "S2006E12",
+      "video_id": "sPUXYdvyqog",
+      "duration_sec": 1968,
+      "line_count": 96,
+      "speech_line_count": 65,
+      "word_count": 168,
+      "coverage_pct": 100.0
+    },
+    {
+      "episode_code": "S2006E13",
+      "video_id": "kUaDeVB6Kc0",
+      "duration_sec": 1924,
+      "line_count": 136,
+      "speech_line_count": 99,
+      "word_count": 283,
+      "coverage_pct": 100.0
+    },
+    {
+      "episode_code": "S2006E14",
+      "video_id": "fsiM9ND9XS8",
+      "duration_sec": 2106,
+      "line_count": 120,
+      "speech_line_count": 69,
+      "word_count": 194,
+      "coverage_pct": 99.6
+    },
+    {
+      "episode_code": "S2006E15",
+      "video_id": "56kwYk6MmOE",
+      "duration_sec": 2107,
+      "line_count": 101,
+      "speech_line_count": 64,
+      "word_count": 151,
+      "coverage_pct": 100.0
+    },
+    {
+      "episode_code": "S2006E16",
+      "video_id": "sC97WobcNXc",
+      "duration_sec": 2401,
+      "line_count": 100,
+      "speech_line_count": 51,
+      "word_count": 120,
+      "coverage_pct": 100.0
+    },
+    {
+      "episode_code": "S2006E17",
+      "video_id": "NsOPdr2QO_k",
+      "duration_sec": 2295,
+      "line_count": 138,
+      "speech_line_count": 92,
+      "word_count": 223,
+      "coverage_pct": 100.0
+    },
+    {
+      "episode_code": "S2006E19",
+      "video_id": "XHhYnWA2Pi0",
+      "duration_sec": 2421,
+      "line_count": 118,
+      "speech_line_count": 67,
+      "word_count": 153,
+      "coverage_pct": 100.0
+    },
+    {
+      "episode_code": "S2006E20",
+      "video_id": "f4XkD8IPF0Q",
+      "duration_sec": 2203,
+      "line_count": 101,
+      "speech_line_count": 58,
+      "word_count": 106,
+      "coverage_pct": 100.0
+    },
+    {
+      "episode_code": "S2006E21",
+      "video_id": "mzm0-V-tVs0",
+      "duration_sec": 2487,
+      "line_count": 142,
+      "speech_line_count": 94,
+      "word_count": 315,
+      "coverage_pct": 100.0
+    },
+    {
+      "episode_code": "S2006E22",
+      "video_id": "Ffac-sY22o8",
+      "duration_sec": 2699,
+      "line_count": 201,
+      "speech_line_count": 137,
+      "word_count": 377,
+      "coverage_pct": 100.0
+    },
+    {
+      "episode_code": "S2006E23",
+      "video_id": "7FMTUJA73jo",
+      "duration_sec": 2032,
+      "line_count": 148,
+      "speech_line_count": 110,
+      "word_count": 332,
+      "coverage_pct": 99.6
+    },
+    {
+      "episode_code": "S2006E24",
+      "video_id": "g3CCTV-F-UI",
+      "duration_sec": 2315,
+      "line_count": 697,
+      "speech_line_count": 684,
+      "word_count": 3542,
+      "coverage_pct": 100.0
+    },
+    {
+      "episode_code": "S2006E25",
+      "video_id": "kCSwUFCBR7Q",
+      "duration_sec": 2311,
+      "line_count": 142,
+      "speech_line_count": 68,
+      "word_count": 188,
+      "coverage_pct": 99.6
+    },
+    {
+      "episode_code": "S2006E26",
+      "video_id": "W8xEZxnSsdc",
+      "duration_sec": 2367,
+      "line_count": 104,
+      "speech_line_count": 52,
+      "word_count": 106,
+      "coverage_pct": 99.6
+    },
+    {
+      "episode_code": "S2006E27",
+      "video_id": "KuOUiBS4qBk",
+      "duration_sec": 2109,
+      "line_count": 117,
+      "speech_line_count": 71,
+      "word_count": 184,
+      "coverage_pct": 99.6
+    },
+    {
+      "episode_code": "S2006E28",
+      "video_id": "YZtIG0nhdME",
+      "duration_sec": 2295,
+      "line_count": 102,
+      "speech_line_count": 57,
+      "word_count": 138,
+      "coverage_pct": 99.6
+    },
+    {
+      "episode_code": "S2006E29",
+      "video_id": "a433zd2Gzq8",
+      "duration_sec": 2181,
+      "line_count": 159,
+      "speech_line_count": 103,
+      "word_count": 333,
+      "coverage_pct": 100.0
+    },
+    {
+      "episode_code": "S2006E30",
+      "video_id": "nKwylv6sZxo",
+      "duration_sec": 2538,
+      "line_count": 136,
+      "speech_line_count": 61,
+      "word_count": 145,
+      "coverage_pct": 100.0
+    },
+    {
+      "episode_code": "S2007E02",
+      "video_id": "GknlNIJsdDk",
+      "duration_sec": 2403,
+      "line_count": 120,
+      "speech_line_count": 59,
+      "word_count": 95,
+      "coverage_pct": 100.0
+    },
+    {
+      "episode_code": "S2007E03",
+      "video_id": "X7pPQ5G1_6Y",
+      "duration_sec": 2350,
+      "line_count": 98,
+      "speech_line_count": 45,
+      "word_count": 90,
+      "coverage_pct": 100.0
+    },
+    {
+      "episode_code": "S2007E04",
+      "video_id": "Fy1QRXplvDE",
+      "duration_sec": 2439,
+      "line_count": 134,
+      "speech_line_count": 82,
+      "word_count": 188,
+      "coverage_pct": 100.0
+    },
+    {
+      "episode_code": "S2007E05",
+      "video_id": "RQKLE0asDl8",
+      "duration_sec": 2280,
+      "line_count": 182,
+      "speech_line_count": 123,
+      "word_count": 330,
+      "coverage_pct": 100.0
+    },
+    {
+      "episode_code": "S2007E06",
+      "video_id": "es9PNTb8WkQ",
+      "duration_sec": 2241,
+      "line_count": 124,
+      "speech_line_count": 84,
+      "word_count": 253,
+      "coverage_pct": 100.0
+    },
+    {
+      "episode_code": "S2007E07",
+      "video_id": "SGLbW4ElhBk",
+      "duration_sec": 2210,
+      "line_count": 121,
+      "speech_line_count": 74,
+      "word_count": 181,
+      "coverage_pct": 100.0
+    },
+    {
+      "episode_code": "S2007E08",
+      "video_id": "PEsbppLdGvc",
+      "duration_sec": 2394,
+      "line_count": 123,
+      "speech_line_count": 64,
+      "word_count": 144,
+      "coverage_pct": 100.0
+    },
+    {
+      "episode_code": "S2007E09",
+      "video_id": "et-otMTXXk4",
+      "duration_sec": 1907,
+      "line_count": 130,
+      "speech_line_count": 95,
+      "word_count": 225,
+      "coverage_pct": 100.0
+    },
+    {
+      "episode_code": "S2007E10",
+      "video_id": "T5Grs4f9wJQ",
+      "duration_sec": 1979,
+      "line_count": 132,
+      "speech_line_count": 72,
+      "word_count": 175,
+      "coverage_pct": 100.0
+    },
+    {
+      "episode_code": "S2007E11",
+      "video_id": "PkPITx3t-0Y",
+      "duration_sec": 2296,
+      "line_count": 117,
+      "speech_line_count": 74,
+      "word_count": 198,
+      "coverage_pct": 100.0
+    },
+    {
+      "episode_code": "S2007E12",
+      "video_id": "qwaOhcoinvg",
+      "duration_sec": 2328,
+      "line_count": 169,
+      "speech_line_count": 133,
+      "word_count": 377,
+      "coverage_pct": 100.0
+    },
+    {
+      "episode_code": "S2007E13",
+      "video_id": "vfBrUvPgWTE",
+      "duration_sec": 2608,
+      "line_count": 127,
+      "speech_line_count": 63,
+      "word_count": 111,
+      "coverage_pct": 100.0
+    },
+    {
+      "episode_code": "S2007E14",
+      "video_id": "uMBZTRZbz3Q",
+      "duration_sec": 2438,
+      "line_count": 124,
+      "speech_line_count": 85,
+      "word_count": 187,
+      "coverage_pct": 100.0
+    },
+    {
+      "episode_code": "S2007E15",
+      "video_id": "XEi___sWv98",
+      "duration_sec": 2223,
+      "line_count": 163,
+      "speech_line_count": 116,
+      "word_count": 312,
+      "coverage_pct": 100.0
+    },
+    {
+      "episode_code": "S2007E16",
+      "video_id": "spAB3SXl5m4",
+      "duration_sec": 2213,
+      "line_count": 160,
+      "speech_line_count": 99,
+      "word_count": 212,
+      "coverage_pct": 100.0
+    },
+    {
+      "episode_code": "S2007E17",
+      "video_id": "bDJmHiyPM38",
+      "duration_sec": 2677,
+      "line_count": 126,
+      "speech_line_count": 71,
+      "word_count": 143,
+      "coverage_pct": 100.0
+    },
+    {
+      "episode_code": "S2007E18",
+      "video_id": "YezCSXsvTQU",
+      "duration_sec": 2641,
+      "line_count": 144,
+      "speech_line_count": 91,
+      "word_count": 233,
+      "coverage_pct": 100.0
+    },
+    {
+      "episode_code": "S2007E19",
+      "video_id": "ZPVxm2bW1MI",
+      "duration_sec": 2578,
+      "line_count": 151,
+      "speech_line_count": 108,
+      "word_count": 288,
+      "coverage_pct": 100.0
+    },
+    {
+      "episode_code": "S2007E20",
+      "video_id": "xt3-ACTYfRI",
+      "duration_sec": 2729,
+      "line_count": 142,
+      "speech_line_count": 82,
+      "word_count": 226,
+      "coverage_pct": 100.0
+    },
+    {
+      "episode_code": "S2007E21",
+      "video_id": "XRPqs8Ko7e8",
+      "duration_sec": 2807,
+      "line_count": 142,
+      "speech_line_count": 98,
+      "word_count": 241,
+      "coverage_pct": 100.0
+    },
+    {
+      "episode_code": "S2007E22",
+      "video_id": "hjwT0TK6S3Y",
+      "duration_sec": 2689,
+      "line_count": 147,
+      "speech_line_count": 86,
+      "word_count": 188,
+      "coverage_pct": 100.0
+    },
+    {
+      "episode_code": "S2007E23",
+      "video_id": "1fx--d0ErNk",
+      "duration_sec": 2916,
+      "line_count": 192,
+      "speech_line_count": 109,
+      "word_count": 266,
+      "coverage_pct": 100.0
+    },
+    {
+      "episode_code": "S2007E24",
+      "video_id": "4crGXemOQLg",
+      "duration_sec": 2078,
+      "line_count": 476,
+      "speech_line_count": 458,
+      "word_count": 2914,
+      "coverage_pct": 100.0
+    },
+    {
+      "episode_code": "S2007E25",
+      "video_id": "oENmHuL7zeE",
+      "duration_sec": 2350,
+      "line_count": 94,
+      "speech_line_count": 45,
+      "word_count": 87,
+      "coverage_pct": 100.0
+    },
+    {
+      "episode_code": "S2007E26",
+      "video_id": "th-bBkQx1VY",
+      "duration_sec": 2398,
+      "line_count": 124,
+      "speech_line_count": 96,
+      "word_count": 202,
+      "coverage_pct": 100.0
+    },
+    {
+      "episode_code": "S2007E27",
+      "video_id": "Q8TlGkhlDrk",
+      "duration_sec": 2754,
+      "line_count": 135,
+      "speech_line_count": 78,
+      "word_count": 205,
+      "coverage_pct": 100.0
+    },
+    {
+      "episode_code": "S2007E28",
+      "video_id": "ix_cqj5HTb8",
+      "duration_sec": 2114,
+      "line_count": 87,
+      "speech_line_count": 54,
+      "word_count": 103,
+      "coverage_pct": 100.0
+    },
+    {
+      "episode_code": "S2007E29",
+      "video_id": "GTVsMjh6t7I",
+      "duration_sec": 2263,
+      "line_count": 166,
+      "speech_line_count": 128,
+      "word_count": 359,
+      "coverage_pct": 100.0
+    },
+    {
+      "episode_code": "S2007E30",
+      "video_id": "fv0IhW0Fd9o",
+      "duration_sec": 3212,
+      "line_count": 178,
+      "speech_line_count": 110,
+      "word_count": 248,
+      "coverage_pct": 100.0
+    },
+    {
+      "episode_code": "S2009E01",
+      "video_id": "evuT_1M_fFc",
+      "duration_sec": 2727,
+      "line_count": 167,
+      "speech_line_count": 68,
+      "word_count": 118,
+      "coverage_pct": 100.0
+    },
+    {
+      "episode_code": "S2009E02",
+      "video_id": "W9nGYhrp9hw",
+      "duration_sec": 2620,
+      "line_count": 603,
+      "speech_line_count": 571,
+      "word_count": 3601,
+      "coverage_pct": 100.0
+    },
+    {
+      "episode_code": "S2009E03",
+      "video_id": "Y6Rc53Sa9w4",
+      "duration_sec": 2792,
+      "line_count": 948,
+      "speech_line_count": 923,
+      "word_count": 4060,
+      "coverage_pct": 99.8
+    },
+    {
+      "episode_code": "S2009E04",
+      "video_id": "I3CssOagtgc",
+      "duration_sec": 2399,
+      "line_count": 148,
+      "speech_line_count": 71,
+      "word_count": 131,
+      "coverage_pct": 100.0
+    },
+    {
+      "episode_code": "S2009E05",
+      "video_id": "gsJiNFW14a4",
+      "duration_sec": 2264,
+      "line_count": 674,
+      "speech_line_count": 647,
+      "word_count": 3114,
+      "coverage_pct": 100.0
+    },
+    {
+      "episode_code": "S2009E06",
+      "video_id": "-BVd0Iz78oQ",
+      "duration_sec": 2284,
+      "line_count": 129,
+      "speech_line_count": 62,
+      "word_count": 96,
+      "coverage_pct": 100.0
+    },
+    {
+      "episode_code": "S2009E07",
+      "video_id": "zLRduagh1n4",
+      "duration_sec": 2204,
+      "line_count": 161,
+      "speech_line_count": 78,
+      "word_count": 145,
+      "coverage_pct": 100.0
+    },
+    {
+      "episode_code": "S2009E08",
+      "video_id": "dghxUFjIMWs",
+      "duration_sec": 2318,
+      "line_count": 143,
+      "speech_line_count": 59,
+      "word_count": 87,
+      "coverage_pct": 100.0
+    },
+    {
+      "episode_code": "S2009E09",
+      "video_id": "JyAFobCnGog",
+      "duration_sec": 2749,
+      "line_count": 143,
+      "speech_line_count": 77,
+      "word_count": 132,
+      "coverage_pct": 100.0
+    },
+    {
+      "episode_code": "S2009E10",
+      "video_id": "d4LvAnmR9RI",
+      "duration_sec": 2742,
+      "line_count": 154,
+      "speech_line_count": 63,
+      "word_count": 99,
+      "coverage_pct": 100.0
+    },
+    {
+      "episode_code": "S2009E11",
+      "video_id": "f12ysggyRZw",
+      "duration_sec": 2729,
+      "line_count": 242,
+      "speech_line_count": 155,
+      "word_count": 418,
+      "coverage_pct": 100.0
+    },
+    {
+      "episode_code": "S2009E12",
+      "video_id": "CMQ9lXKlTFw",
+      "duration_sec": 2529,
+      "line_count": 177,
+      "speech_line_count": 99,
+      "word_count": 228,
+      "coverage_pct": 99.9
+    },
+    {
+      "episode_code": "S2009E13",
+      "video_id": "RiXeO7uTLmQ",
+      "duration_sec": 2746,
+      "line_count": 210,
+      "speech_line_count": 113,
+      "word_count": 277,
+      "coverage_pct": 100.0
+    },
+    {
+      "episode_code": "S2009E14",
+      "video_id": "usNlvCFzAWg",
+      "duration_sec": 2603,
+      "line_count": 776,
+      "speech_line_count": 735,
+      "word_count": 3563,
+      "coverage_pct": 100.0
+    },
+    {
+      "episode_code": "S2009E15",
+      "video_id": "0m0hfdqXs48",
+      "duration_sec": 3058,
+      "line_count": 204,
+      "speech_line_count": 104,
+      "word_count": 249,
+      "coverage_pct": 100.0
+    }
+  ]
+}

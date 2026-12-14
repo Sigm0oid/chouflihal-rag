@@ -1,0 +1,1258 @@
+{
+  "lines": [
+    {
+      "clean_text": "شوف، شوف، شوف، شوفلي حل، شوفلي حل، شوف، شوف",
+      "id": 2,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "شوف، شوفلي حل، شوفلي حل، شوف، شوف، شوف، شوفلي",
+      "id": 3,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "حل، شوفلي حل، شوف، شوف، شوف، شوفلي حل",
+      "id": 4,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "شوف، شوفلي حل، شوفلي حل، شوف، شوفلي حل، شوف",
+      "id": 6,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "لي حل",
+      "id": 7,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "شوف، شوفلي حل، شوفلي حل، شوف، شوف",
+      "id": 8,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "حل، شوف، شوف، شوف، شوفلي حل، شوفلي حل، شوف",
+      "id": 10,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "شوف، شوف، شوفلي حل، شوفلي حل، شوف، شوف، شوف",
+      "id": 11,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "شوفلي حل، شوفلي حل، شوف، شوف، شوف، شوفلي",
+      "id": 12,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "حل",
+      "id": 13,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "شوف، شوفلي حل، شوفلي حل",
+      "id": 15,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "شوف، شوفلي حل، شوفلي حل",
+      "id": 16,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "شوف، شوفلي حل، شوفلي حل، شوف",
+      "id": 17,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "شوف",
+      "id": 18,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "السبوعي، السبوعي، قوم!",
+      "id": 19,
+      "speaker": "Azza"
+    },
+    {
+      "clean_text": "قوم!",
+      "id": 20,
+      "speaker": "Azza"
+    },
+    {
+      "clean_text": "ستّور يا ربي! إيش بيك عزّوز؟ لاباس؟ قولّي ياخي...",
+      "id": 21,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "ما شمّتش ريحتك قداش...",
+      "id": 22,
+      "speaker": "Azza"
+    },
+    {
+      "clean_text": "هذا صباح الخير متاعك؟ كان شمّيت ريحتك راك عرفت!",
+      "id": 24,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "صباح الخير متاعي بريحتي؟ أنا عندي أقلّ",
+      "id": 25,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "من أربع أيام",
+      "id": 26,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "دوّشت! شي ما عندي، normal ريحتي، حتى أنا معادش...",
+      "id": 27,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "ياخي هو العطّار يشمّ من حانوتو؟ إنتي",
+      "id": 28,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "قاعدة تهلوسي على الريحة! الريحة، واللي يشمّ",
+      "id": 29,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "ريحتك باش يهلوس!",
+      "id": 30,
+      "speaker": "Azza"
+    },
+    {
+      "clean_text": "بربّي بالحقّ يا خالتي فضيلة تقرأ كل شي؟ كل شي؟ شنوّة كل شي؟",
+      "id": 31,
+      "speaker": "Kalthoum"
+    },
+    {
+      "clean_text": "القراية والكتيبة وحتى من الحساب راو، والله!",
+      "id": 32,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "يا نشهد لك، كيما يقول سي الفاضل، الفايدة",
+      "id": 33,
+      "speaker": "Kalthoum"
+    },
+    {
+      "clean_text": "في العزيمة! آش خاصّني يا خالتي فضيلة",
+      "id": 34,
+      "speaker": "Kalthoum"
+    },
+    {
+      "clean_text": "كان نتعلّم كيفاش نقرأ ونكتب وخاصّة كيفاش نحسب،",
+      "id": 35,
+      "speaker": "Kalthoum"
+    },
+    {
+      "clean_text": "وخيتي وخيتي كذا وغلب عليّ، نحبّ نتعلّم",
+      "id": 36,
+      "speaker": "Kalthoum"
+    },
+    {
+      "clean_text": "كيفاش نحسب فلوسي، اللي عند ربي مش بعيد!",
+      "id": 37,
+      "speaker": "Kalthoum"
+    },
+    {
+      "clean_text": "ومادامك نافحة على القراية وشارهة، والله إلاّ",
+      "id": 38,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "ما نشدّ لك في الإدارة متاعنا وقتاش يقيّدوا.",
+      "id": 39,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "زعمة وخدمتي وخيتي؟ — صباح الخير، صباح الخير!",
+      "id": 40,
+      "speaker": "Kalthoum"
+    },
+    {
+      "clean_text": "زينّوب! صباح الخير madame زينب! صباح الخير، إيه...",
+      "id": 41,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "إيش بيك كلثوم، خير؟ — والله هاو كنت نحكي توا وخالتي",
+      "id": 42,
+      "speaker": "Kalthoum"
+    },
+    {
+      "clean_text": "فضيلة، يرحم الله والديها، باش تشوف لي وقتاش",
+      "id": 43,
+      "speaker": "Kalthoum"
+    },
+    {
+      "clean_text": "ننجّم نتقيّد. — تقيّد في آش؟ — باش تقيّد في محو الأميّة،",
+      "id": 44,
+      "speaker": "Kalthoum"
+    },
+    {
+      "clean_text": "تعليم الكبار! شنوّة، هذيك هي؟ هذيك هي؟",
+      "id": 45,
+      "speaker": "Zina"
+    },
+    {
+      "clean_text": "شنوّة في المكتب متاعنا! إيش بيك؟ شنوّة أمان!",
+      "id": 46,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "يا أمّي فضيلة، باش تقيّديها وأنا ما خمّمتش فيها؟",
+      "id": 47,
+      "speaker": "Zina"
+    },
+    {
+      "clean_text": "نغار، نغار! ما تهزّيش همّ، حتى إنتي قيّدي معانا، والله",
+      "id": 48,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "الثلاثة ما نعملوا جوّ!",
+      "id": 49,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "إيش بيك عزّوزي، لاباس؟ قولّي إيش جا فيك، لاباس؟ متقلّقة؟",
+      "id": 50,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "شوية.",
+      "id": 51,
+      "speaker": "Azza"
+    },
+    {
+      "clean_text": "وبرّا ياخي على الصباح...",
+      "id": 52,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "ماناش متفطرين الفطور؟",
+      "id": 54,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "لا عزّو لا نزّو! إنت افطر في داركم وإلاّ أخرج",
+      "id": 55,
+      "speaker": "Azza"
+    },
+    {
+      "clean_text": "اشري حاجة من الشارع!",
+      "id": 56,
+      "speaker": "Azza"
+    },
+    {
+      "clean_text": "وإلاّ عزّوز...",
+      "id": 57,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "ما تحبّيش، ومذاك ما",
+      "id": 58,
+      "speaker": "Azza"
+    },
+    {
+      "clean_text": "تقربيش، ريحتك",
+      "id": 59,
+      "speaker": "Azza"
+    },
+    {
+      "clean_text": "تطلع كي صابون وجه",
+      "id": 60,
+      "speaker": "Azza"
+    },
+    {
+      "clean_text": "و...",
+      "id": 61,
+      "speaker": "Azza"
+    },
+    {
+      "clean_text": "حكيت خارج وخلاص!",
+      "id": 62,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "وآش باش...",
+      "id": 63,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "أهوكا!",
+      "id": 64,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "بربّي شمنّي، قولّي عندي ريحة وإلاّ ما ثمّاش عاد!",
+      "id": 65,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "ما عندكش خشم؟ الناس الكل عندها، أمّا أنا",
+      "id": 66,
+      "speaker": "Beji"
+    },
+    {
+      "clean_text": "خوك كل يوم يجي على mobylette ثنية كاملة،",
+      "id": 67,
+      "speaker": "Beji"
+    },
+    {
+      "clean_text": "وخشمي محشي في الدخان متاع الكميونات والكراهب!",
+      "id": 68,
+      "speaker": "Beji"
+    },
+    {
+      "clean_text": "شمنّي إنت، إيش بيك ياخي ما تسمعش؟ يحبّ لي",
+      "id": 69,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "حتى الـ 11 باش تتحلّ لي ريحة الدخان، تعرف كيفاش؟",
+      "id": 70,
+      "speaker": "Beji"
+    },
+    {
+      "clean_text": "إرجع لي شوية آخر نشمّك، ما نكذبش عليك! قالّي",
+      "id": 71,
+      "speaker": "Beji"
+    },
+    {
+      "clean_text": "الباجي ما يشمّ",
+      "id": 72,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "شي! ياخي جدّ عليك إنتي؟ راجلها طمع في",
+      "id": 73,
+      "speaker": "Zina"
+    },
+    {
+      "clean_text": "فلوسها، باش يخلّيها تبطّل الخدمة وتمشي",
+      "id": 74,
+      "speaker": "Zina"
+    },
+    {
+      "clean_text": "تقرأ! — صباح الخير أمّي! — صباح الخير بابا!",
+      "id": 75,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "لاباس الحمد لله. صباح الخير أختي زينب!",
+      "id": 76,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "صباح الخير السبوعي!",
+      "id": 77,
+      "speaker": "Zina"
+    },
+    {
+      "clean_text": "فطرت حتى إنت؟ ما حقّهاش يا عزّة تخلّي راجلها",
+      "id": 78,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "يخرج بلاش",
+      "id": 79,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "فطور! عاد كل وحدة وهمّتها: وحدة حاذقة في الطيّيب",
+      "id": 80,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "ومخمخة، ووحدة حاذقة في القدّ والعين! صباح",
+      "id": 81,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "الخير خويا!",
+      "id": 82,
+      "speaker": "Kalthoum"
+    },
+    {
+      "clean_text": "السبوعي، نحطّ لك",
+      "id": 83,
+      "speaker": "Kalthoum"
+    },
+    {
+      "clean_text": "تفطر؟",
+      "id": 84,
+      "speaker": "Kalthoum"
+    },
+    {
+      "clean_text": "تشمّي في الريحة وإلاّ...",
+      "id": 85,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "لا نكذب، نشمّ في ريحة نعرفها بالقدا بالقدا، وما",
+      "id": 86,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "نشمّها كان عند السبوعي ولدي! ياخي رشّيت بالقرعة",
+      "id": 87,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "اللي شريتها لك من",
+      "id": 88,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "سوق البلاط؟ ريحتها مفوّحة،",
+      "id": 89,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "مفوّحة تحلّ عروق القلب، تقولش عليه مدوّش بيها!",
+      "id": 90,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "آش مدوّش بيها ياخي، برّا على روحي، تحبّ ك...",
+      "id": 91,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "قهوة، tartine بالزبدة",
+      "id": 92,
+      "speaker": "Kalthoum"
+    },
+    {
+      "clean_text": "والشامية، ونروّب لك عظيمة! — كلثوم، الراجل قالّك",
+      "id": 93,
+      "speaker": "Kalthoum"
+    },
+    {
+      "clean_text": "فطرت، ما عنيش تغصبي عليه",
+      "id": 94,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "بالسيف! — صباح الخير يا أمّي! — صباح الخير، صباح",
+      "id": 95,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "الخير خويا!",
+      "id": 96,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "سليمان، آش تعمل هنا؟",
+      "id": 97,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "يا بوي، حطّيت يدّي... أبعد عليّ، أبعد عليّ، خنقتني!",
+      "id": 98,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "يازّي من اللّعب باليدين! أنتما ما أبهاكم وما",
+      "id": 99,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "أحلاكم، يحجب عليكم ربي! بالله يفكروني",
+      "id": 100,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "بجيتكم، يظلّوا يلاطفوا",
+      "id": 101,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "خوهم! أي حدّ عمل لي... وين أمّي؟ يا السبوعي يازّي،",
+      "id": 102,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "يازّي! توّ نشعل فيك وقيدة، خلّي الـ eau de Cologne",
+      "id": 103,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "متاعك تلهب، وهكّاكا نرتاح",
+      "id": 104,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "منّك ومن الريحة هاذي اللي عاملها يا",
+      "id": 105,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "عمّي! آه يا نانا ما أقواها ريحة قهوتك! علاش",
+      "id": 106,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "بها قاوية؟ — أنا بركة؟ القهاوي الكل ريحتهم قاوية!",
+      "id": 107,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "بربّي قولّي ياخي، ما تنجّمش تطيّبها وحدك؟ لازم",
+      "id": 108,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "كل يوم الصباح تجينا نطيّب لك قهوتك؟",
+      "id": 109,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "واه، إيش بيك صبحت على أعصابك؟ ياخي تعاركت إنت",
+      "id": 110,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "والسبوعي؟ — لا، ما نغزرش",
+      "id": 111,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "عليه! إنتي ها العظمة مروّبة! إنتي ماك تعرفني كي",
+      "id": 112,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "تبدأ ماء والأصفر يتلقلق في وسطها ما",
+      "id": 113,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "نحبّهاش! — ساعة خلّيتها مديدة في الماء، تبدأش",
+      "id": 114,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "زادة ريحتها طلعت قاوية في خشمك؟ ياخي",
+      "id": 115,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "طفيت عليها الـ gaz، كانت",
+      "id": 116,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "حاضرة! — شدّ، شدّ، شدّ، خذها إنت! شدّ، أنا ما شهتنيش",
+      "id": 117,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "بك من نظرتها!",
+      "id": 118,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "شدّ... واه، إيش بها هاذي؟ صحّة، ما",
+      "id": 119,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "تطلعش تتصوّروا يا جماعة اللي العظمة هاذي",
+      "id": 120,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "هي اللي تغذّي الفلّوس من اللي يتكوّن للي",
+      "id": 121,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "يهبط ويمشي على ساقيه؟",
+      "id": 122,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "تبارك الله عليك سيدي خويا! زدت",
+      "id": 123,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "جوّعتني، تقول زدت شبّعتني بالمعلومات! — وإنت فاش",
+      "id": 124,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "قام عليك ها الدروس على الخوى؟ خمسة وخميس على",
+      "id": 125,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "وليدي، حتى من العظمة قرأ عليها! — ماهو",
+      "id": 126,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "يلزمني ديما نلقى أمثلة باش نفهم بهم",
+      "id": 127,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "الطلبة متاعي، وبعظيمة تلقى برشا صور! — يعطيك",
+      "id": 128,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "الصحّة! قولّي سيدي خويا، بعد ما تكمّل تقرّي",
+      "id": 129,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "بالعظمة، آش تعمل لها؟ — يا سيدي بن سيدي، هذيكا",
+      "id": 130,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "ناكلها! يلا،",
+      "id": 131,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "للعمل! — ما تزيدش تاكل حويجة كي تجوع وإنت في",
+      "id": 132,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "الخدمة! — قولّي أمّي، لا، مانيش عليك إنتي، ماك",
+      "id": 133,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "فطرت، على خوك ما كلا كان عظيمة! — لا، الحمد",
+      "id": 134,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "لله يا أمّي، توّ كان جعت نبعث السبوعي ياخو لي",
+      "id": 135,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "pâté! — زعماك في ماكلة الشارع يا عيني؟ بسم الله",
+      "id": 136,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "يهنّيك أمّي، قيّس لي تشوف...",
+      "id": 137,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "راني مش...",
+      "id": 138,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "بالمجدّ السبوعي؟",
+      "id": 139,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "قدّامي، قوم اشرب شوية زهر بالسكّر! كليت",
+      "id": 140,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "البارح غلّة مش مغسولة؟ — لا يا نانا، العشاء",
+      "id": 141,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "ما شهيتوش في الماكلة! — تعرف ننصحك، كلّ",
+      "id": 142,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "أسبوع يهزّك للطبيب!",
+      "id": 143,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "فكّ عليّ من الطبّة، خلّيني هكّا",
+      "id": 144,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "نرتاح! — تحبّ نجيب لك حويجة تاكلها تشدّ بها",
+      "id": 145,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "قلبك؟ — ياخي ما تفهمش؟ ماني قلت لك مانيش! باهي",
+      "id": 146,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "بركة! — تعرف كيفاش؟ برّا للبيت خذ غميضة وكي",
+      "id": 147,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "ترتاح",
+      "id": 148,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "ارجع! قوم، قوم!",
+      "id": 149,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "قوم! يظهر لي عندك ريحة... — سيّبني، سيّبني، مش لازم،",
+      "id": 150,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "نمشي وحدي! أنا عندي ريحة؟ لاحق إن شاء",
+      "id": 151,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "الله! مدوّش قبل ما نرقد والسواك ما تنحّاش من",
+      "id": 152,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "فمّي، باقي إيش بها",
+      "id": 153,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "الريحة! — اسمع يا بنتي، حكاية روايح وأخلاق",
+      "id": 154,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "فاسدة وخواطر دايرة، هاذي ما تكون كان بها بركة!",
+      "id": 155,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "حتى أنا خمّمت كيفك في الأوّل، أمّا ما",
+      "id": 156,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "ظهر لي! اسمع، اسمع، برّا برّا ارتاح في بيتكم،",
+      "id": 157,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "وبعد كي تقوم يعمل الله دليل! وما تنساش",
+      "id": 158,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "تتعدّى للصالة توصّي دلندة على الـ clients!",
+      "id": 159,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "تفضّل docteur!",
+      "id": 160,
+      "speaker": "Dalenda"
+    },
+    {
+      "clean_text": "تشنّكش سيدي خويا، باش نشوف رخصة... — لا محضرة ولا سبّة،",
+      "id": 161,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "أوّل مرّة راك فرحان كي نبعثك",
+      "id": 162,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "بقضيّة! — شي، عزّوز صبحت مش قدّ بعضها، توّ نمشي",
+      "id": 163,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "نعمل لها فطور الصباح: قهوة، معجون، croissant",
+      "id": 164,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "بالحسّ، على كيف",
+      "id": 165,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "كيفك! — شنوّة عزّوز، باقي ريحتي مقلّقتها؟ لا، أمّا هي",
+      "id": 166,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "دلندة طيّحت عليك! قولّي ياخي عاملة عطرة؟",
+      "id": 167,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "أنا؟ يا حسرة عليّ! أنا الـ parfum متاعي",
+      "id": 168,
+      "speaker": "Dalenda"
+    },
+    {
+      "clean_text": "مسكين، هذيك صبحت نفّاحة...",
+      "id": 169,
+      "speaker": "Dalenda"
+    },
+    {
+      "clean_text": "تلعب على الضمير متاعك إنتي! اسمع دلندة...",
+      "id": 170,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "مانيش قدّ بعضي حتى طرف، هزّني للفرش يا أمان!",
+      "id": 171,
+      "speaker": "Azza"
+    },
+    {
+      "clean_text": "هزّني!",
+      "id": 172,
+      "speaker": "Azza"
+    },
+    {
+      "clean_text": "أنا معاك، ما تخافش! ما تخمّمش، توّ تتعدّى... يا مّيمتي!",
+      "id": 173,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "بشوية بشوية يا السبوعي، هزّني يا مّيمتي!",
+      "id": 174,
+      "speaker": "Azza"
+    },
+    {
+      "clean_text": "عزّوز، تحبّ نعيّط لطبيب؟ — لا، مش لازم، مش لازم",
+      "id": 175,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "الطبيب! — السبوعي... — لاباس، قولّي تحسّ روحك دايخة؟ دايخة",
+      "id": 176,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "وإلاّ عندك دوخة؟",
+      "id": 177,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "آه واه، دايخة",
+      "id": 178,
+      "speaker": "Azza"
+    },
+    {
+      "clean_text": "وشايخة! — ما تحبّيش حاجة؟ — نحبّ... نحبّ حاجة واحدة: نرتاح!",
+      "id": 179,
+      "speaker": "Azza"
+    },
+    {
+      "clean_text": "خاصّة من صوتك زادة!",
+      "id": 180,
+      "speaker": "Azza"
+    },
+    {
+      "clean_text": "باهي، راني ماشي... — ياه، وين ماشي السبوعي؟ باش تخلّيني",
+      "id": 181,
+      "speaker": "Azza"
+    },
+    {
+      "clean_text": "وحدي في ها الحالة؟ — سيدي خويا بعثني بقضيّة،",
+      "id": 182,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "والقضيّة ما تنجّمش",
+      "id": 183,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "تصبر! — القضيّة تنجّم! أمان ما تحرق لي قلبي!",
+      "id": 184,
+      "speaker": "Azza"
+    },
+    {
+      "clean_text": "شنوّة، شفت عزّوزي، أنا من صباح ربي",
+      "id": 185,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "حتى قرقوش خبز شايح ما دخلش كرشي! — أمّا السبوعي،",
+      "id": 186,
+      "speaker": "Azza"
+    },
+    {
+      "clean_text": "ماك تشوف فيّ وفي حالتي، وإنت ما تخمّم كان في",
+      "id": 187,
+      "speaker": "Azza"
+    },
+    {
+      "clean_text": "كرشك! — مش لازم كرشي، برّا، نحسب روحي في شهر",
+      "id": 188,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "سيدي رمضان! إيش تحبّي",
+      "id": 189,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "نعمل لك؟ — ما نعرفش، أمّا أقعد بحذايا، بالكشي نستحقّك",
+      "id": 190,
+      "speaker": "Azza"
+    },
+    {
+      "clean_text": "في حاجة نلقاك تحت يدّي! هو قالّك سيدي خويا، مش",
+      "id": 191,
+      "speaker": "Azza"
+    },
+    {
+      "clean_text": "قلت تنجّم تصبرها وإلاّ تفرفت على الخروج باش",
+      "id": 192,
+      "speaker": "Azza"
+    },
+    {
+      "clean_text": "تمشي تعبّيها عند عمّك الأزهر؟ — غالطة! عمّك",
+      "id": 193,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "الأزهر ما كانش، أنا كنت باش نمشي لعمّك نجيب فطير",
+      "id": 194,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "بالعسل، حليب، وكسرة وزبدة",
+      "id": 195,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "ومعجون لعزّوزتي!",
+      "id": 196,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "نجيب لك طبيب؟ — ليه، ليه، السبوعي، مش لازم، مش لازم!",
+      "id": 197,
+      "speaker": "Azza"
+    },
+    {
+      "clean_text": "لازم!",
+      "id": 198,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "لازم! زعمة المريض اللي بحذاك يا سيدي خويا",
+      "id": 199,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "مازال مطوّل شوية؟",
+      "id": 200,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "وبعد؟ قولّي الساعة، شنوّة أحوالها عزّة؟ — هذيك",
+      "id": 201,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "المشكلة! عزّة",
+      "id": 202,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "دايخة، دايرة، مش قدّ بعضها! يلزم سيدي خويا",
+      "id": 203,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "تكلّم لها طبيب بالصحّة يجي يشوفها! — ما تخافش السبوعي،",
+      "id": 204,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "يظهر لي عزّة مش مريضة...",
+      "id": 205,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "مالا إيش بها؟ — يظهر لي عزّة حبلى! — عزّة؟!",
+      "id": 206,
+      "speaker": "Slimen"
+    }
+  ],
+  "scenes": [
+    {
+      "characters": [],
+      "end_sec": 145,
+      "location": "Opening Credits",
+      "start_sec": 4,
+      "summary_en": "The iconic opening theme song of Choufli Hal plays over the episode's title sequence, repeating the chorus 'Choufli Hal'.",
+      "summary_fr": "Le générique d'ouverture emblématique de Choufli Hal retentit avec la chanson répétant « Choufli Hal ».",
+      "tags": [
+        "Choufli Hal",
+        "intro",
+        "theme song",
+        "générique",
+        "شوفلي حل",
+        "choufli hal s2007e24",
+        "Tunisian sitcom",
+        "opening credits"
+      ],
+      "title_en": "Opening Theme Song (Choufli Hal)",
+      "title_fr": "Générique d'ouverture (Choufli Hal)"
+    },
+    {
+      "characters": [
+        "Azza",
+        "Sboui"
+      ],
+      "end_sec": 185,
+      "location": "Sboui and Azza's Apartment",
+      "start_sec": 147,
+      "summary_en": "Azza wakes Sboui up in the morning and immediately complains about his unbearable smell. Sboui protests that he showered less than four days ago, insists his scent is normal, and accuses Azza of hallucinating about odors.",
+      "summary_fr": "Azza réveille Sboui le matin en se plaignant vivement de son odeur. Sboui se défend en affirmant qu'il s'est douché il y a moins de quatre jours, trouve son odeur normale et l'accuse d'avoir des hallucinations olfactives.",
+      "tags": [
+        "Sboui",
+        "Azza",
+        "bad smell",
+        "shower",
+        "hallucinating",
+        "morning wakeup",
+        "السبوعي",
+        "عزة",
+        "ريحة",
+        "دوش",
+        "sboui",
+        "azza",
+        "riha"
+      ],
+      "title_en": "Azza Complains About Sboui's Smell",
+      "title_fr": "Azza se plaint de l'odeur de Sboui"
+    },
+    {
+      "characters": [
+        "Kalthoum",
+        "Fadhila",
+        "Zina"
+      ],
+      "end_sec": 258,
+      "location": "Fadhila's House",
+      "start_sec": 194,
+      "summary_en": "Kalthoum excitedly asks Fadhila about her adult literacy classes, hoping to learn how to read, write, and count her money. When Zina arrives and learns they plan to enroll Kalthoum in literacy classes at the center, she playfully acts jealous and asks to join them so all three can have fun together.",
+      "summary_fr": "Kalthoum interroge Fadhila avec enthousiasme sur ses cours d'alphabétisation pour apprendre à lire, écrire et compter son argent. Zina arrive, apprend le projet d'inscription aux cours pour adultes et fait mine d'être jalouse pour qu'elles s'amusent toutes les trois.",
+      "tags": [
+        "Fadhila",
+        "Kalthoum",
+        "Zina",
+        "adult literacy",
+        "reading and writing",
+        "alphabétisation",
+        "فضيلة",
+        "كلثوم",
+        "زينة",
+        "محو الأمية",
+        "تعليم الكبار",
+        "fadhila",
+        "kalthoum",
+        "zina"
+      ],
+      "title_en": "Kalthoum Wants to Join Adult Literacy Classes",
+      "title_fr": "Kalthoum veut s'inscrire aux cours d'alphabétisation"
+    },
+    {
+      "characters": [
+        "Sboui",
+        "Azza"
+      ],
+      "end_sec": 325,
+      "location": "Sboui and Azza's Apartment",
+      "start_sec": 270,
+      "summary_en": "Seeing Azza still upset, Sboui asks if she is feeling well and wonders about breakfast. Azza refuses to let him come close because of his soap-like smell and tells him to eat at his mother's house or buy something from the street.",
+      "summary_fr": "Voyant Azza toujours indisposée, Sboui lui demande si elle va bien et réclame le petit-déjeuner. Azza refuse qu'il s'approche à cause de son odeur et l'envoie manger chez sa mère ou acheter quelque chose dehors.",
+      "tags": [
+        "Sboui",
+        "Azza",
+        "breakfast",
+        "smell sensitivity",
+        "petit-déjeuner",
+        "السبوعي",
+        "عزة",
+        "فطور الصباح",
+        "ريحة",
+        "sboui",
+        "azza",
+        "ftour"
+      ],
+      "title_en": "Azza Sends Sboui Away for Breakfast",
+      "title_fr": "Azza renvoie Sboui prendre son petit-déjeuner ailleurs"
+    },
+    {
+      "characters": [
+        "Sboui",
+        "Beji"
+      ],
+      "end_sec": 368,
+      "location": "Neighborhood Street",
+      "start_sec": 342,
+      "summary_en": "Outside in the street, Sboui runs into Beji and begs him to smell him to verify whether he actually stinks. Beji explains that riding his mobylette every morning through truck and car exhaust completely clogs his nose until 11 AM, telling Sboui to come back later.",
+      "summary_fr": "Dans la rue, Sboui croise Beji et lui demande de le sentir pour vérifier s'il sent vraiment mauvais. Beji lui explique que conduire sa mobylette dans les gaz d'échappement des camions et voitures lui bouche le nez jusqu'à 11 heures et lui dit de revenir plus tard.",
+      "tags": [
+        "Sboui",
+        "Beji",
+        "mobylette",
+        "exhaust fumes",
+        "smell test",
+        "السبوعي",
+        "الباجي",
+        "ريحة",
+        "دخان",
+        "sboui",
+        "beji",
+        "mobylette"
+      ],
+      "title_en": "Sboui Asks Beji to Check His Smell",
+      "title_fr": "Sboui demande à Beji de vérifier son odeur"
+    },
+    {
+      "characters": [
+        "Zina",
+        "Fadhila",
+        "Sboui",
+        "Kalthoum",
+        "Slimen"
+      ],
+      "end_sec": 716,
+      "location": "Fadhila's House",
+      "start_sec": 371,
+      "summary_en": "After Zina doubts Kalthoum's husband would let her quit working to study, Sboui arrives at Fadhila's house and gets praised by his mother for his strong Souk El Blat perfume. Slimen arrives, complains that Sboui's cologne is suffocating him, threatens to set it on fire, rejects a runny soft-boiled egg while lecturing about chicks, and advises an unwell Sboui to rest and pass by the clinic to alert Dalenda about the clients.",
+      "summary_fr": "Zina doute que le mari de Kalthoum la laisse arrêter de travailler pour étudier, puis Sboui arrive chez Fadhila où sa mère loue son parfum de Souk El Blat. Slimen débarque, se plaint que l'eau de Cologne de Sboui l'étouffe, refuse un œuf à la coque trop liquide en donnant un cours sur les poussins, et conseille à Sboui de se reposer et de prévenir Dalenda pour les clients.",
+      "tags": [
+        "Slimen",
+        "Sboui",
+        "Fadhila",
+        "Zina",
+        "Kalthoum",
+        "Souk El Blat perfume",
+        "eau de Cologne",
+        "soft-boiled egg",
+        "سليمان",
+        "السبوعي",
+        "فضيلة",
+        "عظمة مروبة",
+        "سوق البلاط",
+        "slimen",
+        "sboui"
+      ],
+      "title_en": "Morning Chaos, Cheap Cologne, and Runny Eggs at Fadhila's",
+      "title_fr": "Eau de Cologne, œuf à la coque et remue-ménage chez Fadhila"
+    },
+    {
+      "characters": [
+        "Dalenda",
+        "Sboui",
+        "Slimen"
+      ],
+      "end_sec": 762,
+      "location": "Slimen's Clinic",
+      "start_sec": 722,
+      "summary_en": "At the clinic, Dalenda greets Slimen while Sboui asks for time off, prompting Slimen to tease him for being eager to run an errand for once. Sboui explains that Azza woke up feeling unwell and wants to prepare her a nice breakfast of coffee, jam, and croissants, then jokes with Dalenda about her perfume.",
+      "summary_fr": "Au cabinet, Dalenda accueille Slimen tandis que Sboui demande une permission, ce qui pousse Slimen à le taquiner sur son empressement inhabituel à faire une course. Sboui explique qu'Azza ne se sent pas bien et veut lui préparer un bon petit-déjeuner (café, confiture, croissant), avant de taquiner Dalenda sur son parfum.",
+      "tags": [
+        "Slimen",
+        "Sboui",
+        "Dalenda",
+        "clinic",
+        "croissant",
+        "parfum",
+        "permission",
+        "دلندة",
+        "سليمان",
+        "السبوعي",
+        "كابينيه",
+        "dalenda",
+        "slimen",
+        "sboui"
+      ],
+      "title_en": "Sboui Asks for Leave at Slimen's Clinic",
+      "title_fr": "Sboui demande une permission au cabinet de Slimen"
+    },
+    {
+      "characters": [
+        "Azza",
+        "Sboui"
+      ],
+      "end_sec": 883,
+      "location": "Sboui and Azza's Apartment",
+      "start_sec": 770,
+      "summary_en": "Back home, Azza feels extremely dizzy and weak, asking Sboui to help her to bed while refusing to see a doctor. Though Sboui complains he has not eaten a crumb all day, he gives up on his own hunger and promises to bring Azza breakfast—ftir with honey, milk, kesra, butter, and jam—and insists on getting a doctor anyway.",
+      "summary_fr": "De retour chez eux, Azza se sent très étourdie et faible, demandant à Sboui de l'aider à s'allonger tout en refusant un médecin. Bien qu'il n'ait rien mangé depuis le matin, Sboui renonce à son propre repas, promet d'apporter à Azza du ftir au miel, du lait, de la kesra, du beurre et de la confiture, et insiste pour appeler un médecin.",
+      "tags": [
+        "Azza",
+        "Sboui",
+        "dizziness",
+        "nausea",
+        "ftir with honey",
+        "breakfast",
+        "vertiges",
+        "عزة",
+        "السبوعي",
+        "دايخة",
+        "فطير بالعسل",
+        "azza",
+        "sboui",
+        "daykha"
+      ],
+      "title_en": "Azza Falls Dizzy and Sboui Promises Breakfast and a Doctor",
+      "title_fr": "Azza a des vertiges et Sboui veut appeler un médecin"
+    },
+    {
+      "characters": [
+        "Sboui",
+        "Slimen"
+      ],
+      "end_sec": 907,
+      "location": "Slimen's Clinic",
+      "start_sec": 888,
+      "summary_en": "Sboui hurries back to Slimen's clinic and asks how long the current patient will take, worriedly describing Azza's dizziness and nausea and urging Slimen to call a doctor friend. Slimen reassures him that Azza is not sick at all, revealing his suspicion that Azza is pregnant, leaving Sboui stunned.",
+      "summary_fr": "Sboui retourne au cabinet de Slimen et lui demande si son patient va encore durer, lui décrivant avec inquiétude les vertiges d'Azza et le pressant d'appeler un médecin. Slimen le rassure en lui disant qu'Azza n'est pas malade et qu'elle semble plutôt enceinte, laissant Sboui stupéfait.",
+      "tags": [
+        "Sboui",
+        "Slimen",
+        "Azza pregnancy",
+        "clinic",
+        "good news",
+        "enceinte",
+        "grossesse",
+        "السبوعي",
+        "سليمان",
+        "عزة حبلى",
+        "sboui",
+        "slimen",
+        "azza hebla"
+      ],
+      "title_en": "Slimen Suspects Azza Is Pregnant",
+      "title_fr": "Slimen soupçonne qu'Azza est enceinte"
+    }
+  ]
+}

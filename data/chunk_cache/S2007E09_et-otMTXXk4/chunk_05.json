@@ -1,0 +1,95 @@
+{
+  "lines": [
+    {
+      "end_sec": 1,
+      "speaker": "Beji",
+      "start_sec": 0,
+      "text": "مثبت تحب تدخل؟"
+    },
+    {
+      "end_sec": 2,
+      "speaker": "Sboui",
+      "start_sec": 1,
+      "text": "إي مثبت."
+    },
+    {
+      "end_sec": 3,
+      "speaker": "Beji",
+      "start_sec": 2,
+      "text": "مثبت مثبت؟"
+    },
+    {
+      "end_sec": 4,
+      "speaker": "Sboui",
+      "start_sec": 3,
+      "text": "يا خويا مثبت!"
+    },
+    {
+      "end_sec": 7,
+      "speaker": "Beji",
+      "start_sec": 4,
+      "text": "باهي يا خويا دبر راسك، تفضل."
+    },
+    {
+      "end_sec": 12,
+      "speaker": "Sboui",
+      "start_sec": 7,
+      "text": "آه! ويلي! ويلي! الباجي يعيشك!"
+    }
+  ],
+  "scenes": [
+    {
+      "characters": [
+        "Beji",
+        "Sboui"
+      ],
+      "end_sec": 12,
+      "location": "Doorway / Unseen room",
+      "start_sec": 0,
+      "summary_en": "Beji repeatedly asks Sboui if he is sure he wants to go inside, warning him before stepping aside and telling him it is his own responsibility. As soon as Sboui enters, something goes wrong and Sboui cries out in panic, shouting 'Wili' and begging Beji for help right before the episode ends.",
+      "summary_fr": "Beji demande à plusieurs reprises à Sboui s'il est vraiment sûr de vouloir entrer, puis le laisse passer en lui disant que c'est à ses risques et périls. Dès qu'il entre, Sboui pousse des cris de panique et supplie Beji de l'aider juste avant la fin de l'épisode.",
+      "tags": [
+        "Sboui",
+        "Beji",
+        "warning",
+        "accident",
+        "screaming",
+        "help",
+        "cliffhanger",
+        "comedy",
+        "السبوعي",
+        "الباجي",
+        "مثبت",
+        "تفضل",
+        "ويلي",
+        "يعيشك",
+        "mthabet"
+      ],
+      "title_en": "Sboui insists on entering and calls Beji for help",
+      "title_fr": "Sboui insiste pour entrer et appelle Beji à l'aide"
+    },
+    {
+      "characters": [],
+      "end_sec": 107,
+      "location": "Closing credits",
+      "start_sec": 12,
+      "summary_en": "The upbeat Choufli Hal closing theme song plays with the chorus repeatedly singing 'Choufli Hal' over the end credits until the end of the episode.",
+      "summary_fr": "La musique entraînante du générique de fin de Choufli Hal retentit avec le refrain chanté jusqu'à la fin de l'épisode.",
+      "tags": [
+        "Choufli Hal",
+        "theme song",
+        "outro",
+        "closing credits",
+        "music",
+        "générique de fin",
+        "chanson",
+        "شوفلي حل",
+        "جينيريك",
+        "موسيقى",
+        "S2007E09"
+      ],
+      "title_en": "Choufli Hal closing credits and theme song",
+      "title_fr": "Générique de fin et chanson thème de Choufli Hal"
+    }
+  ]
+}

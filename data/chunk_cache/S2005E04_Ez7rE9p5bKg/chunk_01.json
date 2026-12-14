@@ -1,0 +1,622 @@
+{
+  "lines": [
+    {
+      "end_sec": 7,
+      "speaker": "Client",
+      "start_sec": 0,
+      "text": "آه، حتى تفور شيبه، راهو الراجل تساسلو بالولاد، راهي مرجتني مرجتني، الكبدة متاعي معستها لي."
+    },
+    {
+      "end_sec": 13,
+      "speaker": "Janet",
+      "start_sec": 7,
+      "text": "عاد قلت لي م اللول، اللي إنت تحب تلقى حل لحماتك يا بنيتي."
+    },
+    {
+      "end_sec": 18,
+      "speaker": "Client",
+      "start_sec": 13,
+      "text": "لا، أه، حبيتك تشوفلي شبيني توا ما حبلتش؟"
+    },
+    {
+      "end_sec": 25,
+      "speaker": "Janet",
+      "start_sec": 18,
+      "text": "آه... هذيا ما تتشاف كان بفنجان قهوة! يا عزة!"
+    },
+    {
+      "end_sec": 34,
+      "speaker": "Sboui",
+      "start_sec": 25,
+      "text": "محبوبتي يا بنت جيراني، وينك راني وحداني!"
+    },
+    {
+      "end_sec": 40,
+      "speaker": "Sboui",
+      "start_sec": 34,
+      "text": "كي ريتك حبيتك، وكي عاودت ريتك زدت حبيتك أكثر!"
+    },
+    {
+      "end_sec": 46,
+      "speaker": "Sboui",
+      "start_sec": 40,
+      "text": "استنى نزيدها عاد نزيدها، ما دام الشي محلول محلول."
+    },
+    {
+      "end_sec": 54,
+      "speaker": "Sboui",
+      "start_sec": 46,
+      "text": "إيه، قلبي حديد، ووه على حديد! قلبي حديد، قلبي حديد شنو الآخر..."
+    },
+    {
+      "end_sec": 62,
+      "speaker": "Sboui",
+      "start_sec": 54,
+      "text": "أوه لقيتها! قلبي حديد كلاه الصديد!"
+    },
+    {
+      "end_sec": 69,
+      "speaker": "Sboui",
+      "start_sec": 62,
+      "text": "قلبي حديد كلاه الصديد، استنى شويا عاد، إيه، علاش..."
+    },
+    {
+      "end_sec": 75,
+      "speaker": "Sboui",
+      "start_sec": 69,
+      "text": "علاش ما نبداوش حب جديد! ووه! قلبي حديد كلاه الصديد، علاش ما نبداوش حب جديد!"
+    },
+    {
+      "end_sec": 78,
+      "speaker": "Patient",
+      "start_sec": 75,
+      "text": "ع السلامة."
+    },
+    {
+      "end_sec": 81,
+      "speaker": "Sboui",
+      "start_sec": 78,
+      "text": "آه... تفضل سيدي تفضل."
+    },
+    {
+      "end_sec": 85,
+      "speaker": "Patient",
+      "start_sec": 81,
+      "text": "سامحني، عندي موعد مع docteur سليمان."
+    },
+    {
+      "end_sec": 89,
+      "speaker": "Sboui",
+      "start_sec": 85,
+      "text": "مرحبا... جيتنا قبل؟"
+    },
+    {
+      "end_sec": 91,
+      "speaker": "Patient",
+      "start_sec": 89,
+      "text": "إي نعم."
+    },
+    {
+      "end_sec": 95,
+      "speaker": "Sboui",
+      "start_sec": 91,
+      "text": "سي...؟"
+    },
+    {
+      "end_sec": 97,
+      "speaker": "Patient",
+      "start_sec": 95,
+      "text": "بوعزة."
+    },
+    {
+      "end_sec": 102,
+      "speaker": "Sboui",
+      "start_sec": 97,
+      "text": "آش خص والله راني خطبتك في بنتك توا!"
+    },
+    {
+      "end_sec": 106,
+      "speaker": "Patient",
+      "start_sec": 102,
+      "text": "سامحني ما سمعتكش، قلت... أنا قلت؟"
+    },
+    {
+      "end_sec": 112,
+      "speaker": "Sboui",
+      "start_sec": 106,
+      "text": "لا لا لا ما... لا وحدي، موش عليك! تفضل تفضل ارتاح."
+    },
+    {
+      "end_sec": 114,
+      "speaker": "Patient",
+      "start_sec": 112,
+      "text": "شكرا."
+    },
+    {
+      "end_sec": 122,
+      "speaker": "Sboui",
+      "start_sec": 114,
+      "text": "بوعزة... سي بوعزة... آه عييت... سي بوعزة..."
+    },
+    {
+      "end_sec": 125,
+      "speaker": "Patient",
+      "start_sec": 122,
+      "text": "تفضل... السلام عليكم."
+    },
+    {
+      "end_sec": 128,
+      "speaker": "Sboui",
+      "start_sec": 125,
+      "text": "سلام، مرحبا تفضل."
+    },
+    {
+      "end_sec": 132,
+      "speaker": "Patient",
+      "start_sec": 128,
+      "text": "موش هذا bureau السي... سي النفساني بن سليمان؟"
+    },
+    {
+      "end_sec": 140,
+      "speaker": "Sboui",
+      "start_sec": 132,
+      "text": "لا لا لا لا، سي سليمان، أما هو docteur نفساني إيه، صحيح، أما سليمان! عندك موعد؟"
+    },
+    {
+      "end_sec": 143,
+      "speaker": "Patient",
+      "start_sec": 140,
+      "text": "لا والله ما عندي موعد لا."
+    },
+    {
+      "end_sec": 145,
+      "speaker": "Sboui",
+      "start_sec": 143,
+      "text": "جيتنا قبل؟"
+    },
+    {
+      "end_sec": 151,
+      "speaker": "Patient",
+      "start_sec": 145,
+      "text": "لا لا لا، أقسم بالله العظيم أول مرة، وراس وليداتي أول مرة نجي، مانيش مريض راهو، الخدمة هوما بعثوني!"
+    },
+    {
+      "end_sec": 160,
+      "speaker": "Sboui",
+      "start_sec": 151,
+      "text": "باهي باهي، مرحبا بيك! هيا تفضل تفضل اقعد غاديكا، هاوكا السيد راهو قبلك آه، تفضل! تفضل..."
+    },
+    {
+      "end_sec": 175,
+      "speaker": "Patient",
+      "start_sec": 165,
+      "text": "اسمعني، أنا... أقسم بالله مانيش مريض راهو، مخي مخي مخي لاباس عليه! فهمت ولا لا؟"
+    },
+    {
+      "end_sec": 182,
+      "speaker": "Patient",
+      "start_sec": 175,
+      "text": "أنا الخدمة بعثتني هوني، قالوا لي ما تمشيش للطبيب نطردوك م الخدمة! اسمعني..."
+    },
+    {
+      "end_sec": 185,
+      "speaker": "Patient",
+      "start_sec": 182,
+      "text": "إنت ماو كيفي، لاباس؟"
+    },
+    {
+      "end_sec": 188,
+      "speaker": "Patient",
+      "start_sec": 185,
+      "text": "لا لا لاباس، الحمد لله الحمد لله، ça va."
+    },
+    {
+      "end_sec": 191,
+      "speaker": "Patient",
+      "start_sec": 188,
+      "text": "Tant pis."
+    },
+    {
+      "end_sec": 194,
+      "speaker": "Sboui",
+      "start_sec": 191,
+      "text": "هيا سي بوعزة تفضل، مرحبا!"
+    },
+    {
+      "end_sec": 202,
+      "speaker": "Sboui",
+      "start_sec": 197,
+      "text": "أيا سيدي تفضل بحذايا، تفضل تفضل."
+    },
+    {
+      "end_sec": 211,
+      "speaker": "Sboui",
+      "start_sec": 204,
+      "text": "هيواش... أيا سيدي توا يلزمني نعمرلك fiche قبل ما يجي وقت الـ consultation متاعك آه."
+    },
+    {
+      "end_sec": 215,
+      "speaker": "Patient",
+      "start_sec": 211,
+      "text": "شعمل؟ fiche نتاع شنو؟"
+    },
+    {
+      "end_sec": 221,
+      "speaker": "Sboui",
+      "start_sec": 215,
+      "text": "شنو fiche نتاع شنو؟ fiche نتاع الـ docteur، موش باش يعيطلك في الـ rendez-vous-ات متاعك!"
+    },
+    {
+      "end_sec": 228,
+      "speaker": "Sboui",
+      "start_sec": 221,
+      "text": "أيا سيدي، اسمك الثلاثي، الـ adresse متاعك، نومرو الـ téléphone، هيواش..."
+    },
+    {
+      "end_sec": 234,
+      "speaker": "Sboui",
+      "start_sec": 228,
+      "text": "نومرو بطاقة التعريف كانك حافظو، ماكش حافظو، المرة الجاية جيبلي نسخة م بطاقة التعريف آه."
+    },
+    {
+      "end_sec": 236,
+      "speaker": "Patient",
+      "start_sec": 234,
+      "text": "اسمك ربي إنت؟"
+    },
+    {
+      "end_sec": 238,
+      "speaker": "Sboui",
+      "start_sec": 236,
+      "text": "سبوعي."
+    },
+    {
+      "end_sec": 245,
+      "speaker": "Patient",
+      "start_sec": 238,
+      "text": "شوف يا سي سبوعي، مثبت إنت اللي الـ fiche هذيا باش تمشي للطبيب موش ماشية لبلاصة أخرى؟"
+    },
+    {
+      "end_sec": 252,
+      "speaker": "Sboui",
+      "start_sec": 245,
+      "text": "شوف إنت ماو خويا، ولا نفذلكوا؟ يا ولدي الطبة الكل يعملوا فيشات للمرضى متاعهم!"
+    },
+    {
+      "end_sec": 261,
+      "speaker": "Sboui",
+      "start_sec": 252,
+      "text": "يا ولدي وين تمشي راهو يعملولك fiche! إيه! تمشي للـ supermarché يعملولك fiche، الـ hôtel يعملولك fiche، salle de sport يعملولك fiche!"
+    },
+    {
+      "end_sec": 267,
+      "speaker": "Patient",
+      "start_sec": 261,
+      "text": "عجب! تي أكثر شي عاد في الـ pharmacie يعملولك fiche! إيه، شي بالله!"
+    },
+    {
+      "end_sec": 273,
+      "speaker": "Patient",
+      "start_sec": 267,
+      "text": "ما ني مشيت للـ pharmacie، عملولي fiche، قال شنو باش يعملولي carte de fidélité! carte de fidélité في الـ pharmacie!"
+    },
+    {
+      "end_sec": 281,
+      "speaker": "Patient",
+      "start_sec": 273,
+      "text": "ما ني أنا ديما نمشي نوزن روحي غاديكا! عندهم ميزان يتكلم، شي بالله! كي نوزن روحي وهو يتكلم تلعثم، مسكين يبدا مخنوق كي مخلوق كيف هكا: ميزانكم يبلغ 100 كيلو!"
+    },
+    {
+      "end_sec": 284,
+      "speaker": "Sboui",
+      "start_sec": 281,
+      "text": "وإنت اسمك شنو؟"
+    },
+    {
+      "end_sec": 291,
+      "speaker": "Janet",
+      "start_sec": 284,
+      "text": "الذرية را فيها، يعيشك إن شاء الله بختك بالتنين، نهار الاثنين آه."
+    },
+    {
+      "end_sec": 296,
+      "speaker": "Janet",
+      "start_sec": 291,
+      "text": "يا شهرين، يا عامين، يا تسعة أشهر في التنين."
+    },
+    {
+      "end_sec": 304,
+      "speaker": "Janet",
+      "start_sec": 296,
+      "text": "ارقد على جنبك اليمين، شعل شمعتين... باهي... إن شاء الله ديما فرحانين."
+    },
+    {
+      "end_sec": 310,
+      "speaker": "Client",
+      "start_sec": 304,
+      "text": "سامحني، طفلة ولا طفل؟ لا، خاطر أنا ما قلتلكش اللي حماتي تحب زادة على ذكر."
+    },
+    {
+      "end_sec": 316,
+      "speaker": "Janet",
+      "start_sec": 310,
+      "text": "لا، هذيا المرة الجاية، بعد ما تمشي للطبيب ويعطيك البشارة، ارجعلي."
+    },
+    {
+      "end_sec": 319,
+      "speaker": "Client",
+      "start_sec": 316,
+      "text": "إن شاء الله، إن شاء الله."
+    },
+    {
+      "end_sec": 324,
+      "speaker": "Client",
+      "start_sec": 319,
+      "text": "حيّت، صباطي ضربني عمل فيا، ساعة كي قستو كان مفرهد!"
+    },
+    {
+      "end_sec": 327,
+      "speaker": "Client",
+      "start_sec": 324,
+      "text": "سامحني، ما قلتلكش قداش يلزمك؟"
+    },
+    {
+      "end_sec": 330,
+      "speaker": "Janet",
+      "start_sec": 327,
+      "text": "برا مادام الصباط ضاربك، هات اللي ترى."
+    },
+    {
+      "end_sec": 332,
+      "speaker": "Client",
+      "start_sec": 330,
+      "text": "5000 باهيش؟"
+    },
+    {
+      "end_sec": 338,
+      "speaker": "Slimen",
+      "start_sec": 332,
+      "text": "إنت الـ panne متاعك اللي تحكيلي عليها هذيا، مسألة تجيك de temps en temps، المرة هذيا طولت شوية، non؟"
+    },
+    {
+      "end_sec": 346,
+      "speaker": "Patient",
+      "start_sec": 338,
+      "text": "إيه، هي طولت وسكت يا docteur، طولت برشا! مرتي قالت لي م الـ stress، أما أنا يظهرلي فما حاجة أخرى."
+    },
+    {
+      "end_sec": 349,
+      "speaker": "Slimen",
+      "start_sec": 346,
+      "text": "تكلم، تكلم، dégage، dégage، إنت هنا باش تتكلم راهو."
+    },
+    {
+      "end_sec": 351,
+      "speaker": "Patient",
+      "start_sec": 349,
+      "text": "يظهرلي... كبرت docteur."
+    },
+    {
+      "end_sec": 355,
+      "speaker": "Slimen",
+      "start_sec": 351,
+      "text": "آه، اسمع، حكاية الكبر قلنا نحيوها م الـ séance الأخرى!"
+    },
+    {
+      "end_sec": 358,
+      "speaker": "Patient",
+      "start_sec": 355,
+      "text": "لا لا، كبرت، كبرت docteur."
+    },
+    {
+      "end_sec": 360,
+      "speaker": "Slimen",
+      "start_sec": 358,
+      "text": "يعيشك... إنت ما زلت في أوج العطاء متاعك، يعيشك..."
+    }
+  ],
+  "scenes": [
+    {
+      "characters": [
+        "Janet",
+        "Client"
+      ],
+      "end_sec": 25,
+      "location": "Janet's apartment / fortune-telling room",
+      "start_sec": 0,
+      "summary_en": "A young married woman visits Janet complaining that her mother-in-law is driving her crazy pestering her for grandchildren. Janet initially thinks she wants a spell against her mother-in-law, but the client clarifies she wants to know why she hasn't conceived yet, prompting Janet to call Azza for a coffee cup reading.",
+      "summary_fr": "Une jeune femme mariée consulte Janet en se plaignant de sa belle-mère qui la harcèle pour avoir des petits-enfants. Janet pense d'abord qu'elle cherche une solution contre sa belle-mère, mais la cliente explique qu'elle veut savoir pourquoi elle n'est pas encore enceinte, poussant Janet à appeler Azza pour préparer un café.",
+      "tags": [
+        "Janet",
+        "fortune telling",
+        "mother-in-law",
+        "pregnancy",
+        "coffee cup reading",
+        "جنات",
+        "فنجان قهوة",
+        "حماة",
+        "ولاد",
+        "voyance",
+        "belle-mère",
+        "grossesse",
+        "choufli hal",
+        "jannet"
+      ],
+      "title_en": "Client asks Janet about infertility and her nagging mother-in-law",
+      "title_fr": "Une cliente consulte Janet à propos de sa fertilité et de sa belle-mère"
+    },
+    {
+      "characters": [
+        "Sboui"
+      ],
+      "end_sec": 75,
+      "location": "Slimen's clinic reception",
+      "start_sec": 25,
+      "summary_en": "Alone at the clinic reception desk, Sboui dramatically composes a lovesick Tunisian poem for Azza. Struggling to find a rhyme for his \"iron heart,\" he proudly settles on \"my heart is iron eaten by rust, why don't we start a new love.\"",
+      "summary_fr": "Seul à l'accueil du cabinet, Sboui compose avec émotion un poème d'amour pour Azza. Cherchant une rime pour son « cœur de fer », il trouve fièrement : « mon cœur de fer est rongé par la rouille, pourquoi ne pas commencer un nouvel amour ».",
+      "tags": [
+        "Sboui",
+        "Azza",
+        "love poem",
+        "comedy",
+        "clinic reception",
+        "السبوعي",
+        "عزة",
+        "شعر حب",
+        "قلبي حديد كلاه الصديد",
+        "poème",
+        "amour",
+        "cabinet",
+        "sboui",
+        "9albi 7did"
+      ],
+      "title_en": "Sboui composes a lovesick poem for Azza at the clinic desk",
+      "title_fr": "Sboui compose un poème d'amour pour Azza à l'accueil"
+    },
+    {
+      "characters": [
+        "Sboui",
+        "Patient"
+      ],
+      "end_sec": 122,
+      "location": "Slimen's clinic reception",
+      "start_sec": 75,
+      "summary_en": "A patient named Si Bouazza arrives for an appointment with Doctor Slimen. Hearing the name \"Bouazza\" (literally father of Azza), Sboui involuntarily blurts out that he wishes he had already asked for his daughter's hand in marriage, leaving the patient confused before sitting down.",
+      "summary_fr": "Un patient nommé Si Bouazza arrive pour son rendez-vous avec le docteur Slimen. En entendant le nom « Bouazza », Sboui laisse échapper qu'il aurait souhaité demander la main de sa fille, laissant le patient perplexe avant de s'asseoir.",
+      "tags": [
+        "Sboui",
+        "Patient",
+        "Bouazza",
+        "Azza",
+        "clinic reception",
+        "السبوعي",
+        "بوعزة",
+        "موعد",
+        "cabinet",
+        "rendez-vous",
+        "accueil",
+        "quiproquo",
+        "choufli hal",
+        "bouazza"
+      ],
+      "title_en": "Si Bouazza arrives and triggers Sboui's longing for Azza",
+      "title_fr": "L'arrivée de Si Bouazza trouble Sboui à cause du prénom d'Azza"
+    },
+    {
+      "characters": [
+        "Sboui",
+        "Patient"
+      ],
+      "end_sec": 194,
+      "location": "Slimen's clinic waiting room",
+      "start_sec": 122,
+      "summary_en": "A nervous second patient bursts into the clinic without an appointment, repeatedly swearing on his children that he is not crazy and only came because his employer threatened to fire him otherwise. Sitting in the waiting room, he tries to reassure himself by asking Si Bouazza if he is also sane.",
+      "summary_fr": "Un deuxième patient nerveux arrive sans rendez-vous, jurant sur ses enfants qu'il n'est pas fou et que son travail l'a obligé à venir sous menace de licenciement. Assis en salle d'attente, il tente de se rassurer en demandant à Si Bouazza s'il va bien lui aussi.",
+      "tags": [
+        "Sboui",
+        "Patient",
+        "waiting room",
+        "psychiatrist",
+        "workplace pressure",
+        "السبوعي",
+        "نفساني",
+        "مريض",
+        "مانيش مريض",
+        "salle d'attente",
+        "psychiatre",
+        "travail",
+        "stress",
+        "choufli hal"
+      ],
+      "title_en": "Nervous walk-in patient insists his workplace forced him to visit",
+      "title_fr": "Un patient nerveux affirme que son travail l'a forcé à consulter"
+    },
+    {
+      "characters": [
+        "Sboui",
+        "Patient"
+      ],
+      "end_sec": 284,
+      "location": "Slimen's clinic reception",
+      "start_sec": 194,
+      "summary_en": "Sboui calls Si Bouazza to his desk to fill out a patient intake form (fiche), asking for his full name, address, phone number, and ID card, which makes Bouazza suspicious about where his data is going. As Sboui argues that supermarkets, hotels, and gyms all require forms, the second patient chimes in laughing about pharmacies offering loyalty cards and their talking scale choking at 100 kilograms.",
+      "summary_fr": "Sboui appelle Si Bouazza pour remplir sa fiche médicale (nom, adresse, téléphone, carte d'identité), ce qui rend Bouazza méfiant. Alors que Sboui explique que les supermarchés, hôtels et salles de sport font des fiches, le deuxième patient éclate de rire en racontant l'histoire d'une pharmacie avec carte de fidélité et d'une balance parlante essoufflée à 100 kilos.",
+      "tags": [
+        "Sboui",
+        "Patient",
+        "fiche",
+        "pharmacy joke",
+        "talking scale",
+        "loyalty card",
+        "السبوعي",
+        "فيشة",
+        "ميزان يتكلم",
+        "carte de fidélité",
+        "pharmacie",
+        "100 kilos",
+        "humour",
+        "fiche patient"
+      ],
+      "title_en": "Sboui insists on a patient form and a patient jokes about a talking pharmacy scale",
+      "title_fr": "La fiche du patient et la blague de la balance parlante en pharmacie"
+    },
+    {
+      "characters": [
+        "Janet",
+        "Client"
+      ],
+      "end_sec": 332,
+      "location": "Janet's apartment / fortune-telling room",
+      "start_sec": 284,
+      "summary_en": "Janet reads the client's coffee cup and predicts she will conceive and have children, advising her to sleep on her right side and light two candles on Monday. When the client asks whether it will be a boy or a girl because her mother-in-law wants a boy, Janet tells her to return after a doctor confirms the pregnancy, then accepts 5 dinars after the client complains about her tight new shoes.",
+      "summary_fr": "Janet lit dans le marc de café et prédit une grossesse à la cliente, lui conseillant de dormir sur le côté droit et d'allumer deux bougies le lundi. Lorsque la cliente demande le sexe du bébé pour sa belle-mère, Janet lui dit de revenir après confirmation du médecin, puis accepte 5 dinars après que la cliente s'est plainte de ses chaussures neuves qui lui font mal.",
+      "tags": [
+        "Janet",
+        "Client",
+        "coffee reading",
+        "pregnancy prediction",
+        "tight shoes",
+        "جنات",
+        "ذرية",
+        "شمعتين",
+        "صباطي ضربني",
+        "5000",
+        "voyance",
+        "marc de café",
+        "chaussures",
+        "jannet"
+      ],
+      "title_en": "Janet predicts pregnancy in the coffee cup and gets paid 5 dinars",
+      "title_fr": "Janet prédit une grossesse dans le café et reçoit 5 dinars"
+    },
+    {
+      "characters": [
+        "Slimen",
+        "Patient"
+      ],
+      "end_sec": 360,
+      "location": "Slimen's therapy office",
+      "start_sec": 332,
+      "summary_en": "Inside his office, Slimen counsels a male patient experiencing a prolonged recurring slump (\"panne\") that his wife attributes to stress. When the patient timidly admits he thinks he is just getting old, Slimen cuts him off and encourages him, insisting they ruled out age in the previous session and that he is still in his prime.",
+      "summary_fr": "Dans son cabinet, Slimen reçoit un patient souffrant d'une « panne » récurrente qui dure plus longtemps que d'habitude, ce que sa femme attribue au stress. Lorsque le patient avoue penser qu'il vieillit, Slimen l'interrompt et le rassure en affirmant qu'il est encore dans la fleur de l'âge.",
+      "tags": [
+        "Slimen",
+        "Patient",
+        "therapy session",
+        "aging",
+        "panne",
+        "stress",
+        "سليمان",
+        "كبرت",
+        "أوج العطاء",
+        "consultation",
+        "psychothérapeute",
+        "vieillissement",
+        "slimen",
+        "docteur"
+      ],
+      "title_en": "Slimen reassures an older patient worried about his recurring slump",
+      "title_fr": "Slimen rassure un patient inquiet de vieillir et de sa « panne »"
+    }
+  ]
+}

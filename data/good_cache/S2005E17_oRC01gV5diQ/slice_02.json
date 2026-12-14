@@ -1,0 +1,627 @@
+{
+  "lines": [
+    {
+      "clean_text": "لا، c'est tout، c'est tout، إنت تقري وأنا نقضي، ça va.",
+      "id": 415,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "Bon.",
+      "id": 416,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "Non، ciao ciao.",
+      "id": 417,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "ريت الفيلم اللي عملته هذاك بالعاني باش",
+      "id": 418,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "ما تدخلش لـ l'entretien؟",
+      "id": 419,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "قال لك هاو ما يمشيش",
+      "id": 420,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "جملة، زعما l'alimentation تحرقت!",
+      "id": 421,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "الـ logique!",
+      "id": 422,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "وتضحك يا سي شباب، متشمت",
+      "id": 423,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "فيّ؟ علاش أنا ما نعرفش؟",
+      "id": 424,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "مهندس هذا؟",
+      "id": 425,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "منين",
+      "id": 426,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "جبت شعل يا السبوعي؟ كنت تحبني ما نشعلش فيك!",
+      "id": 427,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "تجبد من حدايا وخليني نخدم على",
+      "id": 428,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "روحي. وعندي زادة خبرة سنين مع الـ docteur، باش",
+      "id": 429,
+      "speaker": "Dalenda"
+    },
+    {
+      "clean_text": "زايد نخدم عند طبيب نعرف علاش.",
+      "id": 430,
+      "speaker": "Dalenda"
+    },
+    {
+      "clean_text": "آ، خارق العادة هاذي! قل لي، معناها عندك des",
+      "id": 431,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "patients تحت",
+      "id": 432,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "يدك؟ لا نحب نفهم، معناها كل ما تتنقل من طبيب",
+      "id": 433,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "لطبيب المرضى يتبعوك؟",
+      "id": 434,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "Oui docteur، عندي liste طويلة وعريضة.",
+      "id": 435,
+      "speaker": "Dalenda"
+    },
+    {
+      "clean_text": "يعطيك الصحة، بارك الله فيك. Bon، تنجم تتفضل،",
+      "id": 436,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "تويكا توا نعاود نعيطلك. حاضر docteur، خذ وقتك.",
+      "id": 437,
+      "speaker": "Dalenda"
+    },
+    {
+      "clean_text": "بربي سامحني، oui vous pouvez، تنجم تعيطلي",
+      "id": 438,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "للبنية اللي بعدك؟ حاضر docteur، حاضر.",
+      "id": 439,
+      "speaker": "Dalenda"
+    },
+    {
+      "clean_text": "Merci.",
+      "id": 440,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "خارق العادة، هاذي البنية اللي تصلح لي أنا،",
+      "id": 441,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "نقصد تصلح للـ bureau، وخاصة وراها برشا مرضى.",
+      "id": 442,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "إيه بالحق، ظاهر فيها نية، لا تخبش لا تنبش،",
+      "id": 443,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "راسها مطبس، حتى من لبستها فيها قناعة و",
+      "id": 444,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "الحشومية والحيا.",
+      "id": 445,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "أما صغيرة ومش معرسة، وخويا سي سليمان باش",
+      "id": 446,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "يعرس! ها أنتما، فرملية على روحها في",
+      "id": 447,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "bureau-ها وهو في bureau-ه، آش ربي يقول يا زينب؟",
+      "id": 448,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "خويا، أنا مهبول باش نلعب بخدمتي وبعيلتي",
+      "id": 449,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "على خاطر طفلة؟",
+      "id": 450,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "بنتي بربي صلي على النبي! أنا من",
+      "id": 451,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "رايي خذها. آش قالت رئيسة اللجنة؟",
+      "id": 452,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "شوف الطفلة الثالثة ومن بعد نعطيك رايي.",
+      "id": 453,
+      "speaker": "Zina"
+    },
+    {
+      "clean_text": "على السلامة، أنتما الزوز جايين على الخدمة؟",
+      "id": 454,
+      "speaker": "Guest"
+    },
+    {
+      "clean_text": "إيه، أنا تعديت، ما زالت كان الأخت هاذي، وإنتِ.",
+      "id": 455,
+      "speaker": "Dalenda"
+    },
+    {
+      "clean_text": "لا لا، هكا جاية",
+      "id": 456,
+      "speaker": "Guest"
+    },
+    {
+      "clean_text": "للـ recrutement؟ شبيني هكا لالة ما عجبتكش؟",
+      "id": 457,
+      "speaker": "Dalenda"
+    },
+    {
+      "clean_text": "لا، على خاطر بالحطة متاعك يا دوب تخدم خدمة",
+      "id": 458,
+      "speaker": "Guest"
+    },
+    {
+      "clean_text": "نجارة!",
+      "id": 459,
+      "speaker": "Guest"
+    },
+    {
+      "clean_text": "بربي؟ مالا نعلمك يا لالة اللي أنا بخدمتي!",
+      "id": 460,
+      "speaker": "Dalenda"
+    },
+    {
+      "clean_text": "ونزيد نعلمك اللي أنا بنت مولاة البلاصة",
+      "id": 461,
+      "speaker": "Azza"
+    },
+    {
+      "clean_text": "ومرت خو الطبيب اللي إنتِ ناوية تخدم عنده!",
+      "id": 462,
+      "speaker": "Azza"
+    },
+    {
+      "clean_text": "إيه، البنات صليوا على النبي!",
+      "id": 463,
+      "speaker": "Dalenda"
+    },
+    {
+      "clean_text": "بالحق؟ سامحني ساعة، ما تظهرش!",
+      "id": 464,
+      "speaker": "Guest"
+    },
+    {
+      "clean_text": "آ ريت الفايدة مش في المظهر! إيه نعم، مالا كان",
+      "id": 465,
+      "speaker": "Azza"
+    },
+    {
+      "clean_text": "نقول لك أنا ما قريتكش، مشى في بالي عليك لا ما",
+      "id": 466,
+      "speaker": "Azza"
+    },
+    {
+      "clean_text": "تقوم",
+      "id": 467,
+      "speaker": "Azza"
+    },
+    {
+      "clean_text": "تندبهم يا madame.",
+      "id": 468,
+      "speaker": "Azza"
+    },
+    {
+      "clean_text": "تفضلي. آه، عزة، شبيك؟ لا، جيت نتفقد في",
+      "id": 469,
+      "speaker": "Azza"
+    },
+    {
+      "clean_text": "الصالة.",
+      "id": 470,
+      "speaker": "Azza"
+    },
+    {
+      "clean_text": "بركة، مالا عيش بنتي ما تبعدش برشا لا يجي شي حد",
+      "id": 471,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "على... الله يبارك، عمي سليمان.",
+      "id": 472,
+      "speaker": "Guest"
+    },
+    {
+      "clean_text": "تفضلي، مرحبا بك يا لالة.",
+      "id": 473,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "تفضل، تسمح لي، هاك الـ fiche، شكرا. قلت لي شاهيناز،",
+      "id": 474,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "عمرك 25 سنة؟",
+      "id": 475,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "Célibataire، قريب إن شاء الله ناكل برج",
+      "id": 476,
+      "speaker": "Guest"
+    },
+    {
+      "clean_text": "البقلاوة! قولي بربي، عندك خبرة في",
+      "id": 477,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "الـ secrétariat؟ Bon، تنجم تقول، خدمت في des boîtes",
+      "id": 478,
+      "speaker": "Guest"
+    },
+    {
+      "clean_text": "de com وعملت جمعة في hôtel de vacances، والله خدمة!",
+      "id": 479,
+      "speaker": "Guest"
+    },
+    {
+      "clean_text": "خدمت في الـ réception، أما ما ساعدتنيش. تتصور",
+      "id": 480,
+      "speaker": "Guest"
+    },
+    {
+      "clean_text": "يعطيو في 800 دينار بركة! ويلزمني نكون",
+      "id": 481,
+      "speaker": "Guest"
+    },
+    {
+      "clean_text": "حاضرة ثمانية سوايع في النهار! كي قالوا لي",
+      "id": 482,
+      "speaker": "Guest"
+    },
+    {
+      "clean_text": "عاد هاو باش تخدم samedi، خليتها لهم واسعة",
+      "id": 483,
+      "speaker": "Guest"
+    },
+    {
+      "clean_text": "وعريضة! قالوا نخدم samedi! عندك الحق، ما",
+      "id": 484,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "تقوليش ما عندكش congé؟ زادة أنا ما نصحح",
+      "id": 485,
+      "speaker": "Guest"
+    },
+    {
+      "clean_text": "contrat إلا ما يضمنولي au moins شهرين",
+      "id": 486,
+      "speaker": "Guest"
+    },
+    {
+      "clean_text": "congé! عندك جمعتين للـ réveillon، جمعتين للـ soldes",
+      "id": 487,
+      "speaker": "Guest"
+    },
+    {
+      "clean_text": "في Paris bien sûr، عندك شهر للخلاعة",
+      "id": 488,
+      "speaker": "Guest"
+    },
+    {
+      "clean_text": "والتفرهيد!",
+      "id": 489,
+      "speaker": "Guest"
+    },
+    {
+      "clean_text": "تعرف يا شاهيناز، الـ dossier متاعك عنده حظوظ",
+      "id": 490,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "وافرة برشا باش ينجح، ولهذا في أمان الله،",
+      "id": 491,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "وتوا نعيطولك. Merci!",
+      "id": 492,
+      "speaker": "Guest"
+    },
+    {
+      "clean_text": "800 دينار؟!",
+      "id": 493,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "توا آش قولكم؟",
+      "id": 494,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "لا لا، هاو اسمع، أنا يظهر لي هاذيكة اسمها",
+      "id": 495,
+      "speaker": "Zina"
+    },
+    {
+      "clean_text": "دلندة، دلندة يظهر لي أحسن وحدة. حتى أنا",
+      "id": 496,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "موافقتها. حتى أنا",
+      "id": 497,
+      "speaker": "Zina"
+    },
+    {
+      "clean_text": "موافقها. مالا توا نعيطلها نتفاهم أنا وياها على",
+      "id": 498,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "الشهرية وما يتبعه، وأنتوما بارك الله",
+      "id": 499,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "فيكم، تنجموا تسامحوني توا، خليني نقعد أنا",
+      "id": 500,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "والطفلة راس",
+      "id": 501,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "لراس! يعطيني قصة في ها اللسان، يعطيني قصة",
+      "id": 502,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "في ها اللسان! خلي الناس الكل ترتاح.",
+      "id": 503,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "شوف لي حل، شوف لي حل، شوف شوف لي حل.",
+      "id": 505,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "شوف لي حل، شوف شوف لي حل، شوف لي حل، شوف.",
+      "id": 506,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "شوف لي حل.",
+      "id": 507,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "شوف لي حل، شوف لي حل.",
+      "id": 509,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "شوف لي حل، شوف لي حل.",
+      "id": 510,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "شوف لي حل، شوف لي حل.",
+      "id": 511,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "شوف لي حل.",
+      "id": 512,
+      "speaker": "Unknown"
+    }
+  ],
+  "scenes": [
+    {
+      "characters": [
+        "Slimen",
+        "Sboui"
+      ],
+      "end_sec": 1700,
+      "location": "Slimen's Clinic",
+      "start_sec": 1647,
+      "summary_en": "Slimen confronts Sboui about an engineered mishap in which someone falsely claimed the power supply (l'alimentation) burned out just to disrupt the job interview process. Slimen mocks Sboui's smug grin and fake engineering excuses before telling him to step aside so he can get back to work.",
+      "summary_fr": "Slimen confronte Sboui au sujet d'un incident monté de toutes pièces où l'on prétendait que l'alimentation avait grillé pour perturber l'entretien. Slimen se moque du sourire narquois et des excuses bidon de Sboui avant de lui demander de s'écarter pour le laisser travailler.",
+      "tags": [
+        "Choufli Hal",
+        "Slimen",
+        "Sboui",
+        "clinic",
+        "sabotage",
+        "alimentation",
+        "argument",
+        "entretien",
+        "سليمان",
+        "السبوعي",
+        "شوفلي حل",
+        "sboui",
+        "slimen",
+        "tunisian sitcom"
+      ],
+      "title_en": "Slimen Scolds Sboui Over Sabotaged Clinic Equipment",
+      "title_fr": "Slimen réprimande Sboui pour le sabotage au cabinet"
+    },
+    {
+      "characters": [
+        "Slimen",
+        "Dalenda",
+        "Fadhila",
+        "Zina",
+        "Sboui"
+      ],
+      "end_sec": 1794,
+      "location": "Slimen's Clinic (Office)",
+      "start_sec": 1708,
+      "summary_en": "Dalenda impresses Slimen during her interview by highlighting her years of medical office experience and a long list of loyal patients who follow her from doctor to doctor. After Dalenda steps out to call the next candidate, Fadhila praises her modest demeanor while Sboui teases Zina that Slimen might marry his young, unmarried secretary, prompting Zina to demand interviewing the third candidate first.",
+      "summary_fr": "Dalenda impressionne Slimen lors de son entretien en mettant en avant ses années d'expérience et une longue liste de patients fidèles qui la suivent d'un médecin à l'autre. Après son départ, Fadhila loue sa modestie tandis que Sboui taquine Zina sur un éventuel mariage entre Slimen et la jeune célibataire, poussant Zina à exiger de voir la troisième candidate.",
+      "tags": [
+        "Dalenda",
+        "job interview",
+        "secretary",
+        "Zina jealousy",
+        "Fadhila",
+        "Sboui teasing",
+        "entretien d'embauche",
+        "secrétaire",
+        "دلندة",
+        "زينة",
+        "فضيلة",
+        "recrutement",
+        "khedma"
+      ],
+      "title_en": "Dalenda's Interview and Family Committee Debate",
+      "title_fr": "L'entretien de Dalenda et le débat du comité familial"
+    },
+    {
+      "characters": [
+        "Guest",
+        "Dalenda",
+        "Azza",
+        "Fadhila",
+        "Slimen"
+      ],
+      "end_sec": 1874,
+      "location": "Slimen's Clinic (Waiting Room)",
+      "start_sec": 1807,
+      "summary_en": "The third candidate, Chahinez, arrives in the waiting room and insults Dalenda's modest attire, claiming she looks barely fit to work as a carpenter. Azza fiercely defends the clinic and puts Chahinez in her place by revealing she is the building owner's daughter and the doctor's sister-in-law before Slimen welcomes Chahinez in.",
+      "summary_fr": "La troisième candidate, Chahinez, arrive en salle d'attente et méprise la tenue modeste de Dalenda, affirmant qu'elle pourrait tout juste travailler comme menuisière. Azza remet Chahinez à sa place en révélant qu'elle est la fille de la propriétaire et la belle-sœur du docteur, juste avant que Slimen ne reçoive Chahinez.",
+      "tags": [
+        "waiting room",
+        "Azza",
+        "Dalenda",
+        "Chahinez",
+        "catfight",
+        "insult",
+        "salle d'attente",
+        "عزة",
+        "دلندة",
+        "شاهيناز",
+        "clash",
+        "azzoucha"
+      ],
+      "title_en": "Waiting Room Clash Between Chahinez, Dalenda, and Azza",
+      "title_fr": "Altercation en salle d'attente entre Chahinez, Dalenda et Azza"
+    },
+    {
+      "characters": [
+        "Slimen",
+        "Guest",
+        "Fadhila",
+        "Zina"
+      ],
+      "end_sec": 1994,
+      "location": "Slimen's Clinic (Office)",
+      "start_sec": 1879,
+      "summary_en": "During her interview, Chahinez scoffs at an 800-dinar salary for eight-hour days and Saturday shifts, demanding a contract guaranteeing two months of paid vacation including trips to Paris for New Year's Eve and shopping sales. After Slimen sarcastically dismisses her, he, Fadhila, and Zina unanimously choose Dalenda, though Slimen immediately regrets asking to meet Dalenda \"tête-à-tête\" when Zina glares at him.",
+      "summary_fr": "Lors de son entretien, Chahinez méprise un salaire de 800 dinars pour huit heures par jour et le travail le samedi, exigeant deux mois de congés payés dont des séjours à Paris pour le réveillon et les soldes. Une fois partie, Slimen, Fadhila et Zina choisissent Dalenda à l'unanimité, mais Slimen regrette aussitôt d'avoir proposé un tête-à-tête sous le regard jaloux de Zina.",
+      "tags": [
+        "Chahinez interview",
+        "800 dinars",
+        "Paris vacation",
+        "hiring Dalenda",
+        "Zina jealousy",
+        "tête-à-tête",
+        "salaire",
+        "congé",
+        "شاهيناز",
+        "دلندة",
+        "راس لراس",
+        "secrétariat"
+      ],
+      "title_en": "Chahinez's Outrageous Demands and Hiring Dalenda",
+      "title_fr": "Les exigences absurdes de Chahinez et l'embauche de Dalenda"
+    },
+    {
+      "characters": [
+        "Unknown"
+      ],
+      "end_sec": 2061,
+      "location": "End Credits",
+      "start_sec": 2007,
+      "summary_en": "The episode wraps up with the iconic Choufli Hal closing theme song playing over the end credits.",
+      "summary_fr": "L'épisode se termine sur le générique de fin emblématique de Choufli Hal.",
+      "tags": [
+        "outro",
+        "theme song",
+        "credits",
+        "Choufli Hal song",
+        "générique de fin",
+        "شوفلي حل",
+        "أغنية النهاية",
+        "choufli hal"
+      ],
+      "title_en": "End Credits Theme Song",
+      "title_fr": "Générique de fin"
+    }
+  ]
+}

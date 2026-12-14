@@ -1,0 +1,457 @@
+# S2007E10 — مسلسل شوفلي حل - الموسم 2007 - الحلقة العاشرة
+
+- **YouTube**: https://www.youtube.com/watch?v=T5Grs4f9wJQ
+- **Season**: 2007 | **Episode**: 10 | **Duration**: 32:59
+- **Transcript Source**: `audio_transcribed`
+- **Characters**: Sboui, Azza, Dalenda, Slimen, Fadhila, Beji, Zina, Amani, Guest, Patient, Fatma, Janet
+
+**Summary (EN)**: Opening Theme and Credits Azza Scolds Sboui Over Food in His Pockets Slimen Mocks Sboui's Late Arrival and Desk Calendar Fadhila's Mloukhia Aroma and Zina Teasing Sboui's Outfit Dalenda Critiques Sboui's Outfit and Suggests a Youthful Look Zina Scolds Amani About Late-Night Studying and Tata Foufa's Dinner Invite Slimen Analyzes Si Haykel's Proposal to Moufida and Maternal Attachment Beji Fixing Wiring Mistakes Stylish Sboui for a Tourist
+
+**Résumé (FR)**: Générique d'ouverture Azza réprimande Sboui pour la nourriture dans ses poches Slimen se moque du retard de Sboui et de son calendrier L'odeur de la mloukhia de Fadhila et Zina taquinant Sboui sur sa tenue Dalenda critique la tenue de Sboui et lui conseille un look jeune Zina gronde Amani sur ses révisions nocturnes et l'invitation de Tata Foufa Slimen analyse le projet de mariage de Si Haykel et son attachement maternel Beji répare des fils électriques et prend Sboui pour un touriste
+
+## Scenes Index
+
+- **[00:00–02:08](https://youtu.be/T5Grs4f9wJQ?t=0)** — **Opening Theme and Credits** (Opening Credits; )
+  - The opening title sequence and theme song of the Tunisian sitcom Choufli Hal play at the start of the episode.
+- **[02:08–03:36](https://youtu.be/T5Grs4f9wJQ?t=128)** — **Azza Scolds Sboui Over Food in His Pockets** (Sboui and Azza's House; Sboui, Azza)
+  - Sboui whistles happily as he leaves home for work, only for Azza to catch him stuffing food into the clean clothes she carefully picked out for him. Azza scolds him for constantly leaving oil, olive maqloub, bread crumbs, peanut shells, and biscuit crumbs in his pockets, comparing him to a grocer's apprentice instead of a doctor's assistant, and repeatedly shouts at him to put back the apple he tries to sneak out.
+- **[03:36–05:00](https://youtu.be/T5Grs4f9wJQ?t=216)** — **Slimen Mocks Sboui's Late Arrival and Desk Calendar** (Slimen's Clinic; Sboui, Dalenda, Slimen)
+  - Sboui arrives late at Slimen's clinic and learns from Dalenda that Slimen is furious because Sboui forgot to buy coffee after it ran out. Slimen sarcastically welcomes Sboui like a VIP, asks Dalenda for the date ("Le 6"), and tears pages out of Sboui's neglected desk calendar, mocking it as a piece of gruyere cheese and telling him he might as well put a couscous steamer on his desk.
+- **[05:00–06:00](https://youtu.be/T5Grs4f9wJQ?t=300)** — **Fadhila's Mloukhia Aroma and Zina Teasing Sboui's Outfit** (Slimen's Clinic; Sboui, Dalenda, Fadhila, Beji, Zina)
+  - Sboui and Dalenda notice the strong aroma of Fadhila's mloukhia, joking that it can be smelled across the Mediterranean and would make undocumented migrants in Lampedusa run straight back. Fadhila and Beji arrive, followed by Zina, who sarcastically compliments Sboui's outfit before pointing out that his jacket hangs poorly and does not match his trousers, much to Sboui's confusion since Azza chose it.
+- **[06:00–07:13](https://youtu.be/T5Grs4f9wJQ?t=360)** — **Dalenda Critiques Sboui's Outfit and Suggests a Youthful Look** (Slimen's Clinic Reception; Sboui, Dalenda)
+  - Sboui asks Dalenda for fashion feedback while trying on a jacket, shirt, pants, and shoes, joking that she left him naked after critiquing every piece. Dalenda advises him to ditch the gloomy colors that make him look older and switch to a youthful, colorful look. When she asks where he is sneaking off to and warns him about Slimen coming out, Sboui brushes it off, saying his day is already ruined anyway.
+- **[07:14–08:54](https://youtu.be/T5Grs4f9wJQ?t=434)** — **Zina Scolds Amani About Late-Night Studying and Tata Foufa's Dinner Invite** (Slimen and Zina's House; Zina, Amani, Guest)
+  - Zina chats with her visiting friend Tata Foufa about not having visited her boutique lately before Amani walks in late in the morning. Zina scolds Amani for staying up past midnight studying in the living room with the TV blaring instead of using a nightlight in her bedroom, while Amani argues Fatma cannot sleep with the light on and her French teacher is absent. Tata Foufa defends Amani and reminds Zina that she and Si Tayeb have invited the whole family, including Khalti Janet, to dinner tomorrow night.
+- **[08:54–11:20](https://youtu.be/T5Grs4f9wJQ?t=534)** — **Slimen Analyzes Si Haykel's Proposal to Moufida and Maternal Attachment** (Slimen's Clinic Office; Slimen, Patient)
+  - Slimen resumes a psychotherapy session with his patient Si Haykel, whose parents refuse to let him propose to Moufida, a widow with four children whose oldest daughter is nearly Haykel's age. Haykel insists he is emotionally balanced and genuinely loves Moufida and her children, claiming his open-minded parents only objected to this marriage. Slimen diagnoses an unresolved maternal attachment, explaining that men raised entirely under their mother's apron strings subconsciously seek a wife who is an exact replica of their mother.
+- **[11:21–12:00](https://youtu.be/T5Grs4f9wJQ?t=681)** — **Beji Fixing Wiring Mistakes Stylish Sboui for a Tourist** (Street / Outside Slimen's Building; Beji, Guest, Sboui)
+  - Beji is outside fixing electrical wiring with his young apprentice, instructing him to pull and untangle the white wire. They spot a stylishly dressed stranger approaching whom they initially mistake for a foreign tourist with great presence, before realizing it is actually Sboui in his brand-new outfit. The apprentice praises Sboui's sharp new look as if he lives abroad, and Beji jokes that his flashy shirt alone is so dazzling it could knock over a glass in the dark.
+- **[12:00–13:03](https://youtu.be/T5Grs4f9wJQ?t=720)** — **Sboui's "Green Grass" Tie and Dalenda's Dalí Joke** (Slimen's Clinic Reception; Sboui, Dalenda, Unknown)
+  - At Slimen's clinic reception, two visitors burst out laughing at Sboui's bright green tie and comical outfit, comparing him to a clown. Dalenda then inspects Sboui's mismatched shirt, tie, and vintage museum-like shoes, joking that he escaped from a Salvador Dalí painting and mocking his look as "stylisme chakchoukisme," while Sboui complains she told him to dress young.
+- **[13:03–14:19](https://youtu.be/T5Grs4f9wJQ?t=783)** — **Slimen Roasts Sboui's Outfit and Mentions Si Tayeb's Dinner** (Slimen's Clinic Reception; Slimen, Sboui, Patient, Dalenda)
+  - Slimen walks a patient out of his office and reminds him of next Friday's appointment before spotting Sboui's outrageous outfit. Outraged, Slimen compares Sboui to Bousaadia, a pile of thrift-store clothes, and a bag of chips, mentions tomorrow's dinner invitation at Si Tayeb's, and orders him to remove the parsley-bundle tie immediately; Sboui blames Dalenda, who retorts she meant young, not a young clown.
+- **[14:19–15:14](https://youtu.be/T5Grs4f9wJQ?t=859)** — **Azza Scolds Sboui and Confronts Dalenda Over His Clothes** (Slimen's Clinic Reception; Azza, Sboui, Dalenda)
+  - Azza arrives at the clinic and demands to know why Sboui is wearing a clownish outfit instead of the clothes she spent hours digging through thrift-store piles to pick out for him. When Sboui admits Dalenda claimed those clothes made him look like an old man, Azza angrily confronts Dalenda and warns her to stop meddling in Sboui's wardrobe since she is his wife.
+- **[15:17–16:27](https://youtu.be/T5Grs4f9wJQ?t=917)** — **Slimen Rejects Sboui's Second Outfit ("Stambali")** (Slimen's Clinic Reception; Slimen, Sboui, Dalenda)
+  - Sboui returns in a second mismatched outfit hoping for approval, only for Slimen to burst into laughter and ask if he traded Bousaadia for Stambali. Slimen mocks Sboui's jacket, tie, and lack of a mirror, telling him he has terrible taste and will never know how to dress; when Dalenda refuses to help after Azza's scolding, Sboui heads off to ask Zina and Foufa.
+- **[16:30–17:32](https://youtu.be/T5Grs4f9wJQ?t=990)** — **Zina and Foufa Debate Men's Fashion Over Sboui's Outfit** (Slimen and Zina's House; Sboui, Zina, Guest)
+  - Sboui visits Zina and her guest Foufa (Si Tayeb's wife) at home, begging them to help him dress properly so Slimen will be pleased. Zina and Foufa playfully bicker over who understands men's fashion better—Zina brags that she picks Slimen's ties and suits while Si Tayeb is always away on trips, while Foufa insists she even chooses Si Tayeb's underwear and claims she could turn Sboui into a super elegant man.
+- **[17:38–18:00](https://youtu.be/T5Grs4f9wJQ?t=1058)** — **Fadhila Comforts Sboui About Slimen's Harsh Criticism** (Slimen and Zina's House; Fadhila, Sboui)
+  - Fadhila notices Sboui's strange outfit change when he arrives and asks what happened. Frustrated and exhausted from everyone's mockery, Sboui complains that Slimen yelled at him and insulted his taste even though he followed orders to wear a tie, prompting Fadhila to vow she will confront Slimen over his harsh words to his brother.
+- **[18:00–18:58](https://youtu.be/T5Grs4f9wJQ?t=1080)** — **Fadhila Teaches Sboui About Traditional Tunisian Jebbas** (Slimen's house (living room); Sboui, Fadhila)
+  - Sboui complains to his mother Fadhila that Slimen keeps picking on his clothing choices, while Fadhila defends Slimen and says she only knows traditional Tunisian garments like jebba, barnous, and chechia. Fadhila fondly reminisces about Sboui's late father's impeccable traditional style, detailing specific fabrics and matching vests (qamraya, sakrouta, malef, farmla, badia, and chechia with kabbita), and mentions that Slimen still keeps a suitcase full of his father's old jebbas in her room because he used to trip over them as a child.
+- **[18:59–20:33](https://youtu.be/T5Grs4f9wJQ?t=1139)** — **Sboui Shocks Slimen at the Clinic Wearing a Traditional Jebba** (Slimen's clinic; Sboui, Dalenda, Slimen)
+  - Sboui arrives at Slimen's clinic dressed head-to-toe in his late father's traditional Tunisian jebba and chechia, surprising Dalenda who suggests he bring Slimen his coffee as a surprise. When Sboui enters the office and mimics Dalenda saying 'De rien, docteur!', Slimen bursts out laughing and mocks him as if he were marching in a Sufi procession (Sidi Ali El Hattab or Aissaouia) with banners and an incense burner. Sboui accuses Slimen of picking on him since he used to wear their father's jebbas as a boy, and Slimen clarifies that traditional attire belongs at weddings, circumcisions, and festivals rather than in a psychotherapist's clinic.
+- **[20:34–21:38](https://youtu.be/T5Grs4f9wJQ?t=1234)** — **Amani and Fatma Argue Over What to Wear to Fofa's Gathering** (Slimen's house (girls' bedroom); Fatma, Amani)
+  - Fatma teases her older sister Amani for planning to wear a fancy dress (robe) to Fofa's afternoon gathering instead of casual jeans and a jacket, arguing that dresses are not for their age. Amani fires back by calling Fatma a little kid who still gets chocolates and sweets, prompting Fatma to threaten to tell their mother Zina that Amani secretly uses her makeup. Amani retorts that Fatma sneaks into Zina's clothes and mocks her by saying they will take Fatma in a stroller with a pacifier to stop her tattling, until Fatma yells for her mother.
+- **[21:38–23:22](https://youtu.be/T5Grs4f9wJQ?t=1298)** — **Azza Scolds Sboui's Jebba and Picks His Outfit for Fofa's Dinner** (Slimen's house (living room); Azza, Sboui)
+  - Azza scolds Sboui when she sees him still wearing the traditional jebba, asking if he looks like a traditional performer and complaining that he ignored his morning clothes because he listened to Dalenda instead of her. Sboui admits he no longer knows what to wear for tomorrow's dinner invitation at Fofa and Si Tayeb's house, where Khalti Janet is also invited, and begs Azza to decide for him. Azza instructs him to wear his wedding suit with a different shirt, teases him when he asks if she will wear her wedding dress—reminding him it was rented and she is still paying it off—and keeps her own new look a secret.
+- **[23:23–24:00](https://youtu.be/T5Grs4f9wJQ?t=1403)** — **Zina Catches Amani Sneaking Out in Her Wardrobe Clothes** (Slimen's house (living room); Amani, Zina, Fadhila)
+  - As Amani tries to slip out of the house saying goodbye to her mother, Zina stops her immediately upon noticing that Amani is wearing clothes taken from her own wardrobe. Zina complains to Fadhila that Amani treats her closet like a self-service boutique, pointing out that Amani had only asked to borrow the outfit for tomorrow's dinner at Fofa's rather than today. Fadhila gently defends Amani as a young lady who likes to look neat like her mother, while Zina insists Amani should ask permission instead of rummaging through her things.
+- **[24:00–24:28](https://youtu.be/T5Grs4f9wJQ?t=1440)** — **Amani Keeps Zina's Sweater and Fadhila Visits Janet** (Slimen's house - living room; Fadhila, Fatma, Amani, Zina)
+  - Fadhila complains about the girls rummaging through clothes and wearing whatever they like, while Fatma teases that Fadhila's traditional fouta and blouza will soon be back in style. Amani asks Zina for permission to keep the borrowed pullover (pull), and Zina agrees on the condition that she always asks first, before Fadhila heads next door to tell Janet about Foufa's dinner invitation.
+- **[24:28–26:27](https://youtu.be/T5Grs4f9wJQ?t=1468)** — **Fadhila Persuades Janet to Attend Foufa's Dinner Party** (Janet's house; Azza, Janet, Fadhila)
+  - Azza tells Janet she is heading to the roof to collect the laundry, then welcomes Fadhila and directs her to Janet's room. Fadhila jokes that she only wants coffee without grounds so Janet will not read her fortune, and persuades a shy Janet to attend Foufa and her husband's dinner party tomorrow, while Azza and Fadhila hype up the huge feast of fish, meat, salads, tajines, and brik.
+- **[26:27–26:58](https://youtu.be/T5Grs4f9wJQ?t=1587)** — **Slimen Struggles With His Tie While Zina Helps Fix It** (Slimen's house - master bedroom; Zina, Slimen)
+  - Getting ready for the dinner party, Slimen asks Zina how he looks and gets annoyed when she gives a lukewarm "ça va." Zina points out that his tie (cravate) looks off, prompting Slimen to complain that it is his fourth time changing it and his shirt collar is already wrinkled before Zina steps in to fix it for him.
+- **[26:58–27:25](https://youtu.be/T5Grs4f9wJQ?t=1618)** — **Amani Sneaks Lip Gloss and Refuses to Share With Fatma** (Slimen's house - girls' bedroom; Fatma, Amani, Zina, Slimen)
+  - Fatma catches Amani putting on transparent lip gloss before the party and warns her that their father Slimen disapproves of makeup. After teasing Amani that her gloss is far too shiny to be discreet, Fatma immediately asks for some too, only for Amani to refuse using Fatma's own warning against her as Zina calls them to hurry up.
+- **[27:25–28:33](https://youtu.be/T5Grs4f9wJQ?t=1645)** — **Janet and Azza Arrive Dressed Up While Slimen Worries About Sboui** (Slimen's house - living room; Slimen, Zina, Fadhila, Azza, Janet)
+  - Slimen and Zina gather in the living room waiting for the girls, and Fadhila jokes that Amani and Fatma take after their mother by always being last. Janet and Azza arrive dressed up, earning compliments from Fadhila, while Slimen asks where Sboui is and worries aloud about what outrageous outfit Sboui might show up wearing.
+- **[28:33–29:17](https://youtu.be/T5Grs4f9wJQ?t=1713)** — **Azza Persuades Sboui to Wear a Gift Suit With a Pre-Tied Tie** (Janet's house - Sboui and Azza's room; Azza, Sboui)
+  - In a cut to Sboui getting dressed, Azza hands him a boxed gift suit (costume cadeau) complete with a shirt and pre-tied cravate so he looks sharp for the dinner. Sboui grumbles defensively about his current clothes before giving in once Azza insists it is a gift for her sake.
+- **[29:17–30:00](https://youtu.be/T5Grs4f9wJQ?t=1757)** — **Foufa Arrives and the Family Splits Up for the Car Ride** (Slimen's house - living room; Zina, Guest, Slimen, Azza, Amani, Fatma, Fadhila, Janet)
+  - Foufa arrives to pick up the family, and Slimen mutters prayers out of fear of whatever surprise Sboui might bring when he finally shows up. Foufa asks who will ride in her car; Amani and Fatma beg to go with her instead of Slimen's unreliable old car, sparking a playful retort from Slimen calling Fatma "mademoiselle bac project" before Foufa invites Fadhila, Janet, Azza, and Sboui into her car.
+- **[30:00–31:41](https://youtu.be/T5Grs4f9wJQ?t=1800)** — **Sboui's Outrageous New Outfit Embarrasses Slimen Before Going Out** (Slimen's house (living room); Slimen, Sboui, Zina, Fadhila, Azza, Amani, Fatma)
+  - As the family gets ready to head out and Fadhila insists only her son will drive her, Slimen prepares to pull Sboui out of his studio, only for Sboui to make a dramatic entrance in an outrageous new outfit. Amani, Fatma, and Fadhila praise his bold look while Azza proudly reveals to Zina that she styled him, teasing Sboui to ask Slimen for his opinion. Slimen is horrified by the flamboyant attire, questioning if it fits a doctor and psychotherapist's family and complaining to Zina about going out in public like that, while Sboui brushes him off, rallies his mother-in-law, and Fadhila ululates and recites a protective blessing over her sons.
+- **[31:41–32:59](https://youtu.be/T5Grs4f9wJQ?t=1901)** — **Choufli Hal Closing Credits and Outro Theme** (Closing credits; Unknown)
+  - The episode ends as the iconic upbeat Choufli Hal closing theme song plays over the end credits. Chorus vocals repeat the show's title phrase 'Choufli Hal' through the end of the episode.
+
+## Full Verified Transcript (Tunisian Dialect + French)
+
+- `[02:15]` **Sboui**: عزوزتي، أنا مشيت آه!
+- `[02:18]` **Azza**: في لامان!
+- `[02:20]` **Sboui**: أوبّا!
+- `[02:22]` **Azza**: يا وخيني هالراجل! موش قلتلك ما عادش تحط الماكلة في حوايجك؟
+- `[02:26]` **Sboui**: شني هي ياخي؟ حكاية كولها... كان ما تريّح، باش نشد بيها قلبي!
+- `[02:31]` **Azza**: شد قلبك! أنا يعلم بيا ربي كيفاش فرزتلك حويجات باهيين باش تنوّر بيهم قدّام الناس، وانت باقي في صنعتك! تحب روحك ديما مأنّق؟
+- `[02:42]` **Sboui**: أما تعرف عزوزتي اللي انت وليت تعيّدلي بحوايجي، وأنا زادة راهو ما نلبس كان اللي تقولي انت البس، عندي ثقة في الذوق متاعك!
+- `[02:52]` **Azza**: البس واستحفظ، موش كل يوم أنا نقعد نغسل ونعاود ونفرك في بقايع الزيت!
+- `[02:59]` **Sboui**: زيت؟
+- `[03:01]` **Azza**: هو زيت، هو مقلوب زيتون، هو فتافت خبز، هي قشور كاكاوية، هو معقّبات بسكوي... في بالي ماخذة واحد أنا يخدم عند طبيب، موش صانع متاع عطّار!
+- `[03:14]` **Sboui**: آه، أنا مشيت...
+- `[03:17]` **Azza**: سبوعي! رجّع التفاحة!
+- `[03:29]` **Azza**: سبوعي! رجّع التفاحة!
+- `[03:38]` **Sboui**: صباح الخير، صباح الخير دادو!
+- `[03:41]` **Dalenda**: صباح الخير سبوعي، إيجا هوني! أش بيك لتوا؟ خوك عمل شهراب! موش قلتلك البارح اشري القهوة على خاطر وفات؟
+- `[03:49]` **Sboui**: نسيت! خلّي نمشي نجيبها!
+- `[03:52]` **Dalenda**: لا لا لا إيجا إيجا! اقعد، قلّي قلّو ما يتحرّكش من بقعتو، باش ينقبلك نهارك!
+- `[03:58]` **Sboui**: يا خي خلّيه ينقبو هالنهار، شخلّا فيه هو الشر!
+- `[04:04]` **Slimen**: أهلا وسهلا! مرحبا بيك سيدي! أيّ تفضّل تفضّل!
+- `[04:10]` **Slimen**: هيه! شني أحوالك سي السبوعي؟ لاباس؟ أيّ هاتك اليوميّة متاعك هات!
+- `[04:18]` **Slimen**: دلندة، فانا نهار احنا اليوم؟
+- `[04:21]` **Dalenda**: Le 6.
+- `[04:23]` **Slimen**: Le 6، أه؟ Bien. Merci. تركّز! Bravo! Le 6، le 6، le 6، voilà! همم... ها! ها! Voilà!
+- `[04:36]` **Slimen**: هاوكا سي السبوعي، الليّامات متاعك الكل مشاو في الريح! من هكّة ما عادش تقولي تراه calendrier، تراه morceau الـ gruyère! وكان باش تكمّل هكّة، حطّ كسكاس قدّامك خير!
+- `[04:54]` **Sboui**: صحتك يا دّي، تتشمّت!
+- `[05:00]` **Sboui**: فاحت يا عرضي!
+- `[05:03]` **Dalenda**: شني هي اللي فاحت؟
+- `[05:04]` **Sboui**: ياخي ماكش قاعدة تشمّي؟ ريحة الملوخية!
+- `[05:09]` **Dalenda**: ملوخية خالتي فضيلة تتشمّ من البحر الأبيض المتوسط!
+- `[05:15]` **Sboui**: يعني كي يشمّها واحد حارق في لمبيدوزا...
+- `[05:18]` **Dalenda**: يرجع يجري!
+- `[05:21]` **Sboui**: أيوا، هاو جماعة الـ banlieue شمّوها جاو!
+- `[05:24]` **Sboui**: صباح الخير madame فوفا!
+- `[05:26]` **Fadhila**: Bonjour فوشيكا!
+- `[05:28]` **Dalenda**: Bonjour سي الباجي!
+- `[05:29]` **Beji**: Bonjour!
+- `[05:30]` **Sboui**: Ça va؟ إن شاء الله لاباس!
+- `[05:32]` **Beji**: شنوة أمورك ماشية؟
+- `[05:33]` **Sboui**: الحمد لله، الحمد لله.
+- `[05:34]` **Fadhila**: يا ربي يعينكم!
+- `[05:35]` **Beji**: يظهرلي صحن الملوخية اللي معمل عليه باش ترزّيك فيه فوفا!
+- `[05:38]` **Sboui**: آه، هذيكا تاكل صحن ملوخية؟ ذي كان تبلع زيتونة يجيبولها قابلة!
+- `[05:43]` **Zina**: صباح الخير دلندة!
+- `[05:44]` **Dalenda**: صباح الخير!
+- `[05:45]` **Zina**: صباح الخير سبوعي!
+- `[05:45]` **Beji**: والله هو يا سيدي!
+- `[05:46]` **Sboui**: صباح الخير!
+- `[05:47]` **Zina**: ياي ما أحلاها! ما أحلى هاللبسة تقتل! تعرف، قايلك ببّاز!
+- `[05:47]` **Guest**: شنوة ها الحطة وشنوة ها الوهرة يا سبوعي؟ والله تبدلت علينا ما عقلناكش!
+- `[05:51]` **Sboui**: آش قولكم في الـ look الجديد متاعي؟
+- `[05:52]` **Sboui**: دادو شبيها اللبسة؟ عزوزتي راو اختارتها لي، وهي كل جمعة تحضرلي ش نلبس، ترى بربي شوف شبيها!
+- `[05:53]` **Guest**: يا خويا look هبال! vraiment كأنك عايش في الخارج!
+- `[05:56]` **Zina**: Ça va سبوعي، أما طايحة شوية الـ veste!
+- `[05:56]` **Sboui**: بالحق باجي؟
+- `[05:57]` **Sboui**: الـ veste؟ شبيها الـ veste؟
+- `[05:57]` **Beji**: إيه بالحق يا سبوعي، تي السوريا وحدها تجهر، رد بالك تقب بيها كاس في الليل!
+- `[05:58]` **Zina**: موش مواتية السروال!
+- `[05:59]` **Sboui**: بالحق دادو؟
+- `[06:00]` **Sboui**: توا نبدلوها الفيستا، والباقي ça va؟
+- `[06:05]` **Dalenda**: Ça va... à part شوية السروال ماهوش مواتي الصباط.
+- `[06:10]` **Sboui**: زادة؟ باهي، توا نبدلوه السروال، والباقي ça va؟
+- `[06:15]` **Dalenda**: إيه، خلاف الفيستا والمريول والسروال، الباقي الكل ça va.
+- `[06:20]` **Sboui**: إيه عاد أش خليت فيها ددو! ياك عريتني!
+- `[06:24]` **Dalenda**: فضلك عليك أسبوعي، أقعد أقعد.
+- `[06:29]` **Dalenda**: بصراحة أسبوعي لبستك مش خايبة، أما تعرف عندك مشكل في الألوان. الألوان هذي ياسر مكبرتك، علاش ما تجربش look متاع jeunes؟
+- `[06:40]` **Sboui**: وأش بيه الـ look هذايا؟ مش باهي؟
+- `[06:43]` **Dalenda**: ماني قلتلك مكبرك برشا. علاش مش لبسة متاع شباب، ألوان حلوة، مواتية بعضها، آه؟ مش الألوان الحزينة هذي.
+- `[06:57]` **Dalenda**: إيه، أسبوعي وين ماشي؟
+- `[07:01]` **Sboui**: ها.. هاك جاي، هاني جاي.
+- `[07:05]` **Dalenda**: وكان يخرج خوك؟
+- `[07:08]` **Sboui**: همم، بعثو! هو النهار منقوب منقوب.
+- `[07:14]` **Zina**: و عليا، قداش عندي ما مشيتش للـ boutique.
+- `[07:17]` **Guest**: باهي عندك هاك الطفلة غادي، مهنيتك في كل شيء.
+- `[07:22]` **Amani**: صباح الخير تاتا فوفا! هاك هوني؟
+- `[07:24]` **Zina**: صباح الخير، ما تقوليش قمت توا!
+- `[07:28]` **Zina**: شفت ماو les gens biens وقتاش يقوموا.
+- `[07:33]` **Amani**: إنت ما ريتيش ماما حتى لوقتاش سهرت البارح.
+- `[07:37]` **Zina**: بالمجد، البارح حتى لبعد نص الليل وهي تقرا في الصالة.
+- `[07:42]` **Zina**: امم، والتلفزة محلولة bien sûr.
+- `[07:46]` **Amani**: التلفزة محلولة juste باش ما يجينيش النوم.
+- `[07:51]` **Zina**: وكتبت دروسك بالـ télécommande؟
+- `[07:54]` **Guest**: تي لا، عندها الحق زينوبة، التلفزة تونس، c'est la compagnie.
+- `[07:59]` **Amani**: هايك تاتا فوفا وتعرف.
+- `[08:02]` **Zina**: إيه، تاتاك فوفا ما عندهاش bac lettres السنة! وانت علاش ما تراجعش في بيتك؟ شنية هذي بيتها؟ وفاطمة كي تجي ترقد، هو ما تشعل veilleuse وتراجع على روحها وفاطمة ترقد؟
+- `[08:13]` **Amani**: لا لا ما تحبش، قالتلك ما نجمش نرقد والضو يشعل.
+- `[08:17]` **Zina**: امم، وانت عاد المراجعة في الليل لقيتها مجنتي والناسية باش تقوم مخر الصباح.
+- `[08:23]` **Amani**: أو يا ماما، ماني قلتلك نقرا العشرة، prof الـ français غايبة.
+- `[08:28]` **Guest**: أيا سيبها انت زينوبة، قولي شعملت في غدوة؟
+- `[08:32]` **Zina**: انت ماو حتى سي الطيب يكلم سليمان.
+- `[08:35]` **Guest**: تي لا، ذاك راهو كلمو! اسمعني غدوة باش تجيو الكل راهو، حتى من خالتي جنات.
+- `[08:40]` **Zina**: لوين نجيو؟
+- `[08:42]` **Guest**: ما هي فوفا وسي الطيب مستدعيينا غدوة للعشا بحذاهم.
+- `[08:46]` **Amani**: يا جو! ما تقوليش باش نتعشاو في دار تاتا فوفا!
+- `[08:50]` **Zina**: امم، هكا هو عاد انت، على الحس تقسم البق.
+- `[08:54]` **Slimen**: سامحني سي هيكل آه سامحني، وين وصلنا احنا؟
+- `[08:58]` **Patient**: دكتور، وصلنا لدارنا اللي ما حبوش يخطبولي مفيدة يا دكتور.
+- `[09:03]` **Slimen**: آه oui oui oui، مفيدة donc مفيدة، قلتلي هذايا جارتكم المطلقة بزوز صغار، مش هكا؟
+- `[09:10]` **Patient**: لا لا دكتور، هجالة، هجالة وعندها أربعة صغار.
+- `[09:16]` **Slimen**: آه سامحني سامحني، هجالة وعندها أربعة صغار. OK، هجالة، OK، عندها أربعة صغار.
+- `[09:23]` **Slimen**: قولي سي هيكل، قداش أعمارهم الصغار هذوما؟
+- `[09:27]` **Patient**: Bon دكتور، الصغير فيهم يعمل 14 سنة.
+- `[09:33]` **Slimen**: Oh quand même آه! ومالا الكبير يعمل نديدك!
+- `[09:39]` **Patient**: لا دكتور، قصدك الكبيرة، الكبيرة بنتها الأولى أصغر مني بشوية.
+- `[09:46]` **Slimen**: آه، مالا باهي.
+- `[09:49]` **Slimen**: قولي سي هيكل، بصراحة، شنوة اللي خلاك تشد الصحيح في ها المرا هذيا، مم؟
+- `[09:54]` **Slimen**: عندك نقص عاطفي؟
+- `[09:57]` **Slimen**: وإلا بالأحرى قولي، شنية علاقتك بالضبط مع أمك من اللي إنت صغير حتى لتوا؟
+- `[10:03]` **Patient**: أمي أنا؟
+- `[10:06]` **Slimen**: مم.
+- `[10:08]` **Patient**: دكتور وش دخل أمي في الحكاية؟ أنا...
+- `[10:12]` **Patient**: أنا نحكيلك على مفيدة يا دكتور، مفيدة المرا اللي نحب نخطبها. والله يا دكتور والله، نحبها هي وولادها والله.
+- `[10:20]` **Patient**: وكانك على تكويني العاطفي، équilibré راهو.
+- `[10:26]` **Patient**: والديا أمي وبابا معناها متفتحين على الآخر، ما جاو كان في هذي وكيكسو.
+- `[10:32]` **Slimen**: يكيكسو، يكيكسو، مالا.
+- `[10:36]` **Slimen**: شوف سي هيكل، في المشكلة هذيا، لاك الأولاني ولاك الآخراني.
+- `[10:41]` **Slimen**: برشا ناس هكايا كيفك إنت، من اللي هما صغار للي يكبروا، وهما عايشين في الجلباب متاع أمهم.
+- `[10:48]` **Slimen**: هي اللي توكل، هي اللي تشرب، هي اللي تتفقد الغطا في الليل.
+- `[10:53]` **Slimen**: هي اللي تهز للمكتب، هي اللي تعمل العرك عليك في الشارع، هي اللي تصنف الماكلة.
+- `[10:58]` **Slimen**: حتى لين يولي الإنسان ما عادش ينجم يتخلص من العلاقة هذيا.
+- `[11:03]` **Slimen**: حتى نهار اللي يطمح باش ياخذ مرا، ماذا بيه تكون نسخة مطابقة للأصل لأمو.
+- `[11:08]` **Patient**: معناتها دكتور، أنا نحب ناخذ مفيدة على خاطرها كيف أمي؟
+- `[11:13]` **Slimen**: إي نعم.
+- `[11:15]` **Patient**: أما دكتور، تنجم تزيد توضحلي؟
+- `[11:21]` **Beji**: يا ولدي سرح الخيط الأبيض موش لتم... أجبد الأبيض أجبد، أجبد.
+- `[11:27]` **Guest**: عرفي، شكونو السيد هذا، تعرفو؟
+- `[11:30]` **Beji**: تي ما نعرفوش، أول مرة نشوفو. زعما موش touriste؟
+- `[11:34]` **Guest**: با با با ملى حطة وملى وهرة، مش هكا عرفي؟
+- `[11:38]` **Beji**: هبلت؟ استنى استنى.
+- `[11:41]` **Guest**: سبوعي!
+- `[11:43]` **Sboui**: وي، مو جيك!
+- `[12:00]` وإنت ما شفتش هاك الكرافات خضرة gazon، vraiment قداش واتاتك يا سبوعي!
+- `[12:05]` **Sboui**: تـ تو اللي تقولوا فيه بالرسمي ولا تفدلكوا؟
+- `[12:09]` خسارتك يا سبوعي، كان جينا نفدلكوا رانا تفلقنا عليك بالضحك من اللوّل وقت اللي راك لابس كي الكراكوز! مش هكا عرفي؟
+- `[12:16]` إيه صحيح.
+- `[12:18]` **Sboui**: برجي عليكم الأولاد! واع!
+- `[12:27]` **Dalenda**: شنوّة هاذا يا سبوعي؟ تقول هارب من tableau نتاع دالي!
+- `[12:34]` **Sboui**: شكون موح الدالي؟ إنتي هاذا اللوك الجديد نتاعي!
+- `[12:39]` **Dalenda**: شبيك سبوعي؟ هاذا موش لوك، هاذا إسمو stylisme شكشوكيزم!
+- `[12:45]` **Sboui**: علاش، ما عجبكش اللوك الجديد؟
+- `[12:48]` **Dalenda**: توا السوريّة هاذي يلبس عليها cravate؟ En plus الألوان مش مواتية بعضها!
+- `[12:55]` **Dalenda**: والصبّاط! منين جبتو، من المتحف؟
+- `[12:59]` **Sboui**: إيه، مش قلتي إنتي اعمل لوك نتاع jeune!
+- `[13:03]` **Slimen**: تفضل، مرحبا بيك. أهاوك ما تنساش موعدنا الجمعة الجاية آه؟
+- `[13:08]` **Patient**: آه إن شاء الله، إن شاء الله. يعيشك، بارك الله فيك.
+- `[13:12]` **Sboui**: إش تاولك سيدي خويا؟
+- `[13:16]` **Slimen**: شنوّة هاذا؟ ها؟ شنوّة الكراكوز هاذا؟ شنوّة الطبلون اللي عاملو هاذا؟
+- `[13:23]` **Slimen**: هاذي هيئة نتاع واحد يخدم عند psychothérapeute؟
+- `[13:27]` **Sboui**: قـ قلت نبدّل اللوك نتاعي شوية سيدي خويا.
+- `[13:32]` **Slimen**: شنوّة؟ تبدّل اللوك؟ ياخي ولّيت بلوك! يا بوسعدية! تقولش عليك خارج من كودس نتاع friperie؟
+- `[13:39]` **Slimen**: ياخي فايق بروحك والّا؟ قل لي، ناوي تمشي معانا غدوة للعشاء عند السي الطيب هاكا؟ تقولش عليك باكو شيبس!
+- `[13:49]` **Sboui**: السي الطيب مستدعينا للعشاء؟
+- `[13:52]` **Slimen**: إيه نعم، السي الطيب مستدعينا للعشاء، إيه نعم.
+- `[13:56]` **Slimen**: هيا، تبرم من قدّامي توا، تبرم! وإمشي البس لبسة محترمة، وبدّل عليا ها الكرافات تقولش عليها قتّة معدنوس!
+- `[14:06]` **Slimen**: ما كانش ساقك ما عادش تعفطها هوني!
+- `[14:09]` **Sboui**: شفت جرايرك ددو؟
+- `[14:12]` **Dalenda**: جرايري؟ قلت لك البس jeune، مش jeune clown!
+- `[14:19]` **Azza**: شنيا ها اللبسة هاذي؟ وينهم حوايجك الآخرين؟ نتكلّم فيك راني!
+- `[14:24]` **Azza**: فهّمني، شنيا الحكاية؟
+- `[14:26]` **Sboui**: حبيت نبدّل اللوك.
+- `[14:28]` **Sboui**: نبدّل اللوك، الحوايج هاذوكم ردّوني كي راجل كبير.
+- `[14:32]` **Azza**: راجل كبير؟ اخترتهم لك بالقطعة! ظهري تقسم وأنا نغطس في كدس الفريب باش ننسيك في الهدايد اللي كنت تلبس فيهم قبل، ومش عاجبك؟!
+- `[14:42]` **Sboui**: ددو قالت لي هاذوكم مش مواتينك ويلزمك لوك نتاع jeune.
+- `[14:45]` **Azza**: ددو؟ سارهي اللي دبّرت عليك باش تعمل في روحك ها الحالة؟
+- `[14:49]` **Sboui**: إيه، قالت لي هاذوكم مكبّرينك.
+- `[14:51]` **Azza**: تشيهنّا هي؟ شدّخلها لالة ددو نتاعك؟ قوم، قوم نحّي عليّا الكراكوز اللي لابسو، ودلندة حتى نورّيك فيها!
+- `[14:57]` **Azza**: لالة دلندة! من وقتاش ولّيت تدبّر ع السبوعي آش يلبس؟ ما عجبوكش حوايجو؟
+- `[15:02]` **Dalenda**: أنا آش عندي قلت لو؟
+- `[15:04]` **Azza**: آش قلت لو؟ شبيه ذوقي؟ ما عجبكش؟
+- `[15:06]` **Dalenda**: تي آش قلت لو أنا؟ juste ع الألوان اللي لابسهم، وراو هو اللي قال لي اعطيني رايك.
+- `[15:09]` **Azza**: كي تولّي مرتو وقتها يبدأ عندك راي، أمّا توا راجلي أنا، وأنا اللي نتلها بحوايجو، مش إنتي!
+- `[15:17]` **Sboui**: هاني بدّلت سيدي خويا، ça va توا؟
+- `[15:22]` **Slimen**: شنوّة هاذا؟ ها؟
+- `[15:24]` **Slimen**: يا ربي يا ربي! بجاه ربي قل لي: نحّيت بوسعدية وحطّيت اسطنبالي؟
+- `[15:31]` **Sboui**: إي ما قلت لي حطّ كرافات باهية، هاني حطّيت!
+- `[15:34]` **Slimen**: هاذي كرافات باهية هاذي؟ ها؟ هاذي كرافات باهية؟ هاذي فيستة باهية هاذي؟ هاذي لبسة باهية؟
+- `[15:41]` **Slimen**: بجاه ربي قل لي، توا هاذا حدّ عقلك هاذا؟ ها؟ ياخي ما عندكش مرايا في بيتك؟
+- `[15:46]` **Sboui**: عندي مرايا في بيتي، علاه ما عنديش مرايا في بيتي؟ أمّا إنت موش عاجبك حتى شيء ومانيش فاهم علاش!
+- `[15:52]` **Slimen**: آه ما عرفتش نقول لك علاش؟ على خاطر ذوقك ذوق مهارس وما تعرفش تلبس!
+- `[15:57]` **Sboui**: أنا ذوقي ذوق مهارس وما نعرفش نلبس؟
+- `[15:59]` **Slimen**: إيه نعم ما تعرفش تلبس! وعمرك ماك باش تعرف تلبس!
+- `[16:05]` **Sboui**: شفت ما هو ددو؟ توا اللبسة هاذي زادة ما عجبتوش! بربي شبيها ترى؟
+- `[16:11]` **Dalenda**: اسمع سبوعي، أخطاني وما عادش تسألني. برّا لمرتك اللي فاحت فيّا، هاي قالت تعرف اللي يصلح بيك.
+- `[16:16]` **Sboui**: شنوّة توا ددو؟ باش تاخو عليها؟ ياخي شتفهم منو هي؟
+- `[16:19]` **Dalenda**: سبوعي، قلت لك أخطاني!
+- `[16:21]` **Sboui**: موش لازم! حتى نمشي لأختي زينب وفوفة، هوما يعرفو!
+- `[16:31]` **Sboui**: آه، أختي زينب!
+- `[16:33]` **Zina**: سبوعي! شنوّة ها اللوك هاذا؟ يا وخيي كان خلّيت لبستك نتاع قبيلة خير!
+- `[16:39]` **Guest**: نعم اسبوعي! أوه، شنوّة ها الكرافات اللي لابسها؟
+- `[16:44]` **Sboui**: والله لا عاد فاهم شيء أنا! بربي قولي لي إنت وأختي زينب شيلزمني نلبس، باش سيدي راجلك يرضى عليّا ترى!
+- `[16:51]` **Guest**: لا عاد كي باش تسأل، اسألني أنا نقول لك!
+- `[16:54]` **Zina**: أوف! وإنت من وقتاش تعرف لبسة الرجال؟
+- `[16:57]` **Guest**: آمالا زينب، تحكي بجدّك آه؟
+- `[17:00]` **Zina**: آه oui، أنا على الأقل نختار مع سليمان لي cravates ولي costumes نتاعو، أمّا إنت، السي الطيب ديما في لي voyages، ما تعرفش عليه حتى فاش قاعد يلبس البرّا!
+- `[17:07]` **Guest**: Mais non lalla, c'est pas vrai! السي الطيب أنا نختار لو حوايجو حتى من لي sous-vêtements!
+- `[17:16]` **Guest**: نقول لك حاجة؟ شفت السبوعي هاذا؟ أي السبوعي، كان جا راجلي أنا، شوف شلبّسو، لا ما نردّو super élégant!
+- `[17:25]` **Zina**: هاذا؟ super élégant؟
+- `[17:28]` **Guest**: أي قوم، قوم ما عجبتناش هيا بينا، قوم!
+- `[17:38]` **Fadhila**: جيت بابا؟ سبوعي وليدي، شنية ها التبديلة؟
+- `[17:42]` **Sboui**: إنت زادة يا أمي! بربي قيلوني عاد! حتى سيدي خويا ما عاد عجبتو شيء!
+- `[17:47]` **Fadhila**: هو قال لك البس هكا؟
+- `[17:49]` **Sboui**: إيه، قال لي البس cravate، أنا لبستها، وهو فاح فيّ وقال لي ذوقك ذوق مهارس!
+- `[17:54]` **Fadhila**: لا عاد، ما يجيش منّو! أتاو نتفاهم معاه، شنوة ها الكلام المرزي يقول فيه لخوه؟!
+- `[17:58]` **Sboui**: إيه، قاعد يتسبّن هذاكا، من وقت اللي...
+- `[18:00]` **Sboui**: برتو مش يعطيني الهوا، يلوجلي في عكايب باش كل مرة يعملي شوهة!
+- `[18:04]` **Fadhila**: ما ظهارليش، خوك يحبك، يحبك تلبس حاجة باهية قدام الناس.
+- `[18:08]` **Sboui**: أي شي الباهي اللي نلبسه، تره شنو هي؟
+- `[18:11]` **Fadhila**: وليدي وأنا وين نعرف؟ أنا ما نفرق كان في اللباس العربي: الجبايب، البرانس، الشواشي.
+- `[18:18]` **Sboui**: بربي يا أمي تو وقت الجبايب هو؟
+- `[18:20]` **Fadhila**: عندك الحق، ما تثبتش على أبوك، كان عنده زنسة تهنكيرة، الله واحد.
+- `[18:26]` **Fadhila**: راهو الجبايب كل جبة ووقتها: القمراية، السكروتا، الملف، والفرملة والبدعية يلزمهم يكونوا فرد لون هما والجبة.
+- `[18:34]` **Fadhila**: أما الشاشية بالكبيطة، اللهم صلي على النبي كانت زايدة فيه الشطر.
+- `[18:40]` **Sboui**: يعاد هذيكا لبسة عربي عاد.
+- `[18:42]` **Fadhila**: سليمان خوك يموت على اللباس العربي، اش خلاه لتو مستحفظ على حوايج أبوه، هايكة فاليجة معبية في بيتي.
+- `[18:49]` **Fadhila**: كان صغير يلبس الجبايب متاع أبوه كبار عليه، يبدا يدعثر واحنا باش نموتوا عليه بالضحك.
+- `[18:59]` **Sboui**: ددو! ددو، ددو!
+- `[19:02]` **Dalenda**: ووه، شنو هو هذا؟ منين جبت هاللبسة؟
+- `[19:07]` **Sboui**: آش قولك ددو؟ المرة هذي سيدي خويا موش يلقى ما يقول، آه؟
+- `[19:11]` **Dalenda**: نتصور باش تعجبه.
+- `[19:14]` **Dalenda**: آيه، آش قولك تدخله انت القهوة؟ هكيكة تعمل له surprise.
+- `[19:19]` **Sboui**: صحبة ددو! هات هات هات!
+- `[19:31]` **Slimen**: Merci دالندة.
+- `[19:34]` **Sboui**: De rien, docteur!
+- `[19:38]` **Sboui**: شنو هو رايك سيدي خويا؟
+- `[19:42]` **Slimen**: شنو هو؟ لا، هذي قتلة واسكتوا عاد! ما ناقصك تو كان السناجق ومبخرة! قلي، ماشي في خرجة سيدي علي الحطاب، ولا عيساوية البلوط؟
+- `[19:52]` **Sboui**: علاش سيدي خويا؟ هذي ما عجبتكش؟ تو فهمت الحكاية! ما هيش حكاية لبسة، انت قاعد تتسبب عليا!
+- `[19:59]` **Slimen**: انا نتسبب عليك انت؟ انا نتسبب عليك انت يا أنا؟ هذي جديدة هذي! فاش بابا نتسبب عليك؟
+- `[20:05]` **Sboui**: من وقت اللي أعطيتني الهوا وانت تلوجلي فيها!
+- `[20:08]` **Slimen**: انا نلوجلك فيها انا؟ انا نلوجلك فيها؟
+- `[20:11]` **Sboui**: إي إي تلوجلي فيها! من وقتاش انت ما تحبش اللبسة العربي اه؟ كي انت كنت صغير نهار كل وانت تلبس في الجبايب متاع أبوك، وأمي شاهدة!
+- `[20:19]` **Slimen**: لا يا سيد، اللبسة العربي نحبها ونموت عليها! أما واحد يلبس لبسة عربي في عرس، في طهور، في ملاك، في زردة، مش واحد يخدم بها في cabinet متاع psychothérapeute، يا سي السبوعي!
+- `[20:34]` **Fatma**: حقا أماني، بجدك باش تلبس robe؟ فوفا مستدعيتنا لعشية راو مش لعرس!
+- `[20:40]` **Amani**: مالا كيفاش تحبني نمشي؟ في jean و blouson؟
+- `[20:43]` **Fatma**: علاش ما نلبسوش normal؟ En plus، الـ robes مش نتاع عمرنا.
+- `[20:46]` **Amani**: مش نتاع عمرنا؟ ياخي آش بك حاطة روحك معايا؟ ما زلت غشيرة راك، انت اللي ماكش نتاع robes.
+- `[20:53]` **Fatma**: غشيرة؟ صحيتك يا madame أماني! قداش ما بيناتنا باش تقولي غشيرة؟
+- `[20:59]` **Amani**: تي انتي ما زالوا لتو يعطوا فيك في الشكلاطة والحلوى! يا دنوشو يا دنوشو!
+- `[21:06]` **Fatma**: أمان، والله لا ما نقول لـ maman اللي انت تستعمللها في maquillage-ها!
+- `[21:10]` **Amani**: محسوب! برا امشي قوللها، maman في بالها! واللي انت تلبسلها في حوايجها بالسرقة!
+- `[21:16]` **Fatma**: إيه عاد آش بيه؟ حوايجي ولا حوايجها كيف كيف، وزيد نختار اللي نحب، ça va؟
+- `[21:22]` **Amani**: أما انتي ما عندكش علاش تختار اللي تحب تلبس، خاطر باش نهزوك في poussette!
+- `[21:28]` **Amani**: وحقا، ما يلزمناش ننساو الـ sucette زادة!
+- `[21:31]` **Fatma**: فيما الـ sucette؟
+- `[21:32]` **Amani**: الـ sucette اللي باش نحطوهالك في فمك، باش ما تحلوش وتنسى القوادة!
+- `[21:36]` **Fatma**: Maman! إيجا لبنتك!
+- `[21:38]` **Azza**: السبوعي! لا عاد لا! هذي آخر طلعة! انت شني هي هاللبسة وانت تقول عليك طهار؟
+- `[21:45]` **Azza**: ياخي آش بك، آش بك، آش صار لك اليوم؟
+- `[21:48]` **Sboui**: خليني عزوزتي، ما عادش نعرف آش باش نلبس!
+- `[21:52]` **Azza**: كي انت ما تعرفش، علاش ما تسمعش الكلام؟ عاد خليت الحوايج متاع الصباح، عاطي وذنيك لدلندة ولا ما نعرفش شكون، ياخي تحب تضحك علينا الناس؟
+- `[22:01]` **Sboui**: ما عاد نلبس شيء، باهي؟
+- `[22:04]` **Azza**: هذاكا اللي مازالك انت عاد، كان باش تخرج عريان!
+- `[22:08]` **Sboui**: حتى من سيدي خويا، اللي نعمل له فيه باللبسة العربي ما عاد تعجبه شيء! ما عادش عارف آش باش نلبس أنا كي نمشيو غدوة بحذا فوفا!
+- `[22:16]` **Azza**: فوفا؟ شكون ماشي لفوفا؟
+- `[22:18]` **Sboui**: أمم، كلنا ماشيين، بحذا سي الطيب مستدعينا للعشاء، حتى من خالتي جنات زادة مستدعياها معانا.
+- `[22:25]` **Azza**: آه! وانت آش باش تلبس؟ الجبة ولا البومزين متاع بكري؟
+- `[22:29]` **Sboui**: آه، أنا... أنا... عزوزتي، اللي تقولي انت نلبسه نلبس!
+- `[22:37]` **Azza**: تو عزوزتي؟ إيه الحمد لله عليك كي فقت اللي انت يلزمك تسمع كلامي!
+- `[22:44]` **Sboui**: قولي آش نلبس عاد قولي!
+- `[22:48]` **Azza**: البس كسوة العرس!
+- `[22:51]` **Sboui**: كسوة العرس؟ رأتني بها فوفا، شو نعاود نمشيلها بها للعشاء؟
+- `[22:57]` **Azza**: إيه آش بيه؟ ما هي كسوة! بدل السورية وكهو!
+- `[23:02]` **Sboui**: وانت عزوزتي آش بتلبس؟ روبة العرس، كالحرير؟
+- `[23:07]` **Azza**: زيد زومر، روبة العرس مكرية! لتو ما زلت نخلص في كراها!
+- `[23:12]` **Sboui**: باهي أمان قوليلي آش باش تلبس عزوزتي؟
+- `[23:15]` **Azza**: أنا؟ ما نقولكش! حتى أنا زادة باش نبدل الـ look كيفك انت!
+- `[23:20]` **Sboui**: صلي على النبي عليك، عزوزتي!
+- `[23:23]` **Amani**: Bon، نخليك maman، راني مشيت. Ciao!
+- `[23:27]` **Zina**: إيه إيه إيه! إيجا هوني! شنو هو اللي لابسته هذاكا؟ شنو هو اللي لابسته؟ في بالك maman؟
+- `[23:34]` **Zina**: تو يعجبك هالعقار يا أمي فضيلة؟
+- `[23:38]` **Zina**: الـ garde-robe متاعي ولات self-service عند للا أماني! تدخل تفرز تلبس وتخرج!
+- `[23:44]` **Amani**: أمان maman، مش قلت لك عليها؟
+- `[23:46]` **Zina**: قلت لي عليها لغدوة، باش تلبسه كي نمشيو بحذا فوفا، مش لليوم!
+- `[23:50]` **Fadhila**: هذا كان زينوبة، بنتك تبارك الله ولات صبية، تحب روحها مرتوبة في لبستها كي ميمتها.
+- `[23:56]` **Zina**: أنا منبهة عليها كي تقولي نعطيها، مش تفرت لي حوايجي!
+- `[24:00]` **Fadhila**: تي هاذي بنتك يا شومي! مالا أنا هاوكا كل شي محلول و يلبسوا اللي يحبوا.
+- `[24:04]` **Fatma**: توك تولّي الفوتة و البلوزة و مراول فضيلة à la mode! تو تولّي تهزّ من عندك يا مي فضيلة.
+- `[24:09]` **Fadhila**: محسوب ما يجيكش عجب يرجعولهم!
+- `[24:12]` **Amani**: ها، آش قلت ماما؟ نخليه الـ pull؟
+- `[24:14]` **Zina**: خلّيه، أما هاني ننبّه عليك، ما عادش تهزّ حتى حاجة قبل ما تقولّي.
+- `[24:18]` **Amani**: حاضر ماما، bye bye.
+- `[24:22]` **Fadhila**: وينها؟ خلّيني نمشي لجنات نقولها لّي فوفة مستادعتها.
+- `[24:29]` **Azza**: نانا! هاني طالعة للسطح باش نهبّط الصابون.
+- `[24:32]` **Janet**: باهي، باهي.
+- `[24:38]` **Azza**: أمي فضيلة، مرحبا!
+- `[24:40]` **Fadhila**: تعيش بنتي، وين أختي جنات؟
+- `[24:43]` **Azza**: هاي في بيتها، تفضّل جوز.
+- `[24:48]` **Janet**: مرحبا!
+- `[24:50]` **Fadhila**: ينسّيك!
+- `[24:52]` **Janet**: مرحبا لا فضيلة، انتي وينك؟ هكّا تقولش الدار موش بحذا الدار؟
+- `[24:56]` **Fadhila**: الله غالب هانا.
+- `[24:58]` **Janet**: تفضّل اقعد. نعملك قهيوه؟
+- `[25:01]` **Fadhila**: كان شي بلاش تلوة، باش ما تقراهاش نانا!
+- `[25:05]` **Janet**: ليه! مو عندنا الصوري زادة!
+- `[25:09]` **Fadhila**: خلّي عليك، مازلت كي شربت كاس تاي تو.
+- `[25:16]` **Fadhila**: أنا جيت باش نستدعى أختي جنات لغدوة.
+- `[25:19]` **Janet**: آش عندكم غدوة؟
+- `[25:21]` **Fadhila**: ما إلا فوفة و راجلها عاملين عشاء، عاد يحبونا نمشيو حذاهم.
+- `[25:24]` **Janet**: يا وخيتي الناس ما نعرفهمش مليح، و نحشم.
+- `[25:28]` **Fadhila**: واه! الراجل قال ما تجيو كان و أختي جنات معاكم.
+- `[25:32]` **Janet**: عاد كي هوما عينهم بيّ نجي، آش بيها ما تجيش فوفة بيدها تستدعاني؟
+- `[25:38]` **Fadhila**: توا هكّا أختي جنات؟ تي احنا عايلة وحدة! يا قالولي ليّ أنا معناها قالولك ليك انتي.
+- `[25:44]` **Fadhila**: و زيد نمشيو ناخذو كلمة و نعطيو كلمة، ما قلقتش مالقعدة في الدار؟
+- `[25:49]` **Azza**: بالحق نانا، انتي عمرك ما تخرج منها الدار، هاي فرصة و زيد نتلموا الكل مع بعضنا.
+- `[25:55]` **Janet**: لا لا لا لا، امشيو انتوما، أنا نقعد هوني.
+- `[25:59]` **Fadhila**: خذ على كيفك، أنا قلت نتونسوا مع بعضنا و نشوفوا فوفة آش طيّبتلنا عشاء.
+- `[26:05]` **Azza**: آه! فوفة! هاذيكا باش تبدا تصنّف مالصباح! يا ماكلات، يا حوت، يا لحم، يا غلّة...
+- `[26:10]` **Fadhila**: يا طواجن، يا سلايط، يا بريك! آ مالا آش بيك راهم ناس بم بم، الصفرة متاعهم من هوني للدروج.
+- `[26:15]` **Fadhila**: آ مالا آش قالت أختي جنات؟
+- `[26:17]` **Janet**: والله آش باش نقلك يا لا فضيلة، كان باش نمشي، على خاطرك انتي.
+- `[26:20]` **Fadhila**: نعرف، حتى تقولي، كي ما تاخذش بخاطري أنا بخاطر شكون باش تاخذ؟
+- `[26:23]` **Azza**: نانا نانا، هاوكا غدوة مش لازم تطيّب آه، خلّي روحك في فورمة!
+- `[26:28]` **Zina**: ها سلومة، وين وصلت؟
+- `[26:31]` **Slimen**: قولّي زينب، توا ça va هكا؟
+- `[26:33]` **Zina**: ça va، ça va.
+- `[26:35]` **Slimen**: آش بيك تقولّي فيها هكا، تسكّت فيّ؟
+- `[26:37]` **Zina**: أو، بربي تحبني نقلك... موش extra أما ça va.
+- `[26:40]` **Slimen**: برّه هكاك معناتها. قلّي شنوّة اللي ماهوش normal؟
+- `[26:44]` **Zina**: ما نعرش، ظهرتلي الـ cravate.
+- `[26:48]` **Slimen**: أيوة، الـ cravate! هاذي رابع مرة توا نبدّل الـ cravate، حتى مرقبة السورية تشولقت! يا خويا خلّيها هكاك هاوكا على الله...
+- `[26:55]` **Zina**: استنّى استنّى، سايي، ها، سايي. يزّي، هاي.
+- `[26:59]` **Fatma**: أماني، حضرت شي؟ آه! فاش تعمل؟
+- `[27:01]` **Amani**: فاش ترى فيّ نعمل؟ في شوية gloss!
+- `[27:06]` **Fatma**: ياخي تعرفشي بابا ما يحبّش ها؟
+- `[27:09]` **Amani**: لا لا، بابا ما يفيقش. Discret، en plus transparent.
+- `[27:12]` **Fatma**: كان هذا discret مالا شعشاعي كيفاش؟
+- `[27:15]` **Amani**: أنا يعجبني، انتي شهمّك؟
+- `[27:17]` **Fatma**: أماني؟ تعطيني نعمل شوية؟
+- `[27:20]` **Amani**: لا! مو قلت بابا ما يحبّش!
+- `[27:22]` **Zina**: مالا ازرب روحك ما عادش علينا بكري!
+- `[27:25]` **Slimen**: هيا يا ولادي النهار راح، فوفة عدها جات!
+- `[27:28]` **Slimen**: هيا يهديك، هانا جينا، هانا جينا! ياخي البنات لتوا ما حضروش؟
+- `[27:31]` **Zina**: أوه، أماني! فاطمة! ما خرجتوش؟
+- `[27:34]` **Fadhila**: بسم الله عليهم عيني ما تضرهم، جاو لمّيمتهم، ديما الآخرانيين.
+- `[27:43]` **Fadhila**: مرحبا! صحة، صحة، صحة!
+- `[27:46]` **Azza**: يعيشك!
+- `[27:49]` **Fadhila**: صحة عزة، صحة صحة! ما حلاها روبتك تهبّل، ما حلاها!
+- `[27:55]` **Azza**: يعيشك.
+- `[27:58]` **Fadhila**: حتى انتي أختي جنات تبارك الله عليك، تقول عليك عروسة ليلة تطويتها.
+- `[28:04]` **Janet**: يعيشك، يعيشك.
+- `[28:06]` **Janet**: أختي فوفة مزالت ما جاتش؟
+- `[28:09]` **Fadhila**: توا عادك بيها.
+- `[28:11]` **Slimen**: أيا الحمد لله عليكم! ياخي السبوعي وينو؟
+- `[28:16]` **Azza**: خلّيتو يكمل يلبس، هاو قريب يخلط.
+- `[28:21]` **Slimen**: يا ستار يا جبار! يا لا ندراف أنا لبسة عاد توا باش يخرجلنا!
+- `[28:27]` **Fadhila**: سليمان!
+- `[28:31]` **Slimen**: آه نعم أمي؟
+- `[28:34]` **Azza**: أوي، استنّى... ça tombe bien!
+- `[28:39]` **Sboui**: شنوّة هذا؟
+- `[28:41]` **Azza**: شدّ برّا البس!
+- `[28:44]` **Sboui**: هاني لابس خير متاع عريان!
+- `[28:50]` **Azza**: أمان يا السبوعي، خذ بخاطري، costume cadeau عندي، توا تشوف قدّاش يجيك كي تلبسو، السورية هايكا معاه، و الـ cravate déjà مربوطة!
+- `[29:08]` **Sboui**: Cadeau، cadeau هاه؟ ما يسالش!
+- `[29:18]` **Zina**: ها، هاي جات! أهلا فوفة!
+- `[29:21]` **Guest**: Salut tout le monde! أيا حاضرين هاه؟
+- `[29:26]` **Slimen**: يا مرحبا يا مرحبا! هاو نستناو في ركب سي السبوعي حتى يحلّ!
+- `[29:31]` **Azza**: عجب، زعما آش بيه لتوا؟ ساعة خلّيتو قريب يكمل!
+- `[29:36]` **Slimen**: توا يجي، توا يجي... يا ستار يا جبار!
+- `[29:38]` **Zina**: واه! ياخي آش بيك تعزّم؟
+- `[29:41]` **Slimen**: ماني خايف، خايف من مفاجأة جديدة من عند سي السبوعي!
+- `[29:46]` **Guest**: أيا شكون يجي معايا في الكرهبة؟
+- `[29:49]` **Amani**: أنا! أنا يا طاطا فوفة!
+- `[29:51]` **Zina**: انتوما الاثنين معايا أنا و بوكم.
+- `[29:53]` **Fatma**: أوه يا ماما، باش نمشيو في الزمرّدة متاع بابا، كي ما تخدمش بربي!
+- `[29:55]` **Slimen**: آه مالعم؟ ما تخدمش؟ هاذيكا تخدم خير منك، يا mademoiselle مشروع باك!
+- `[29:58]` **Guest**: أيا مالا أمي فضيلة، تجي معايا انتي و عزة و السبوعي و خالتي جنات، ها؟
+- `[30:00]` **Zina**: والله فكرة باهية!
+- `[30:02]` **Fadhila**: لا، أنا ما يسوق بيّا كان ولدي.
+- `[30:05]` **Slimen**: ايا أمالا يا جماعة، هيا نمشيو.
+- `[30:08]` **Fadhila**: أيوا والسبوعي؟
+- `[30:10]` **Slimen**: هذاكا آتو نمشي نجبدو جبدان مالـ studio متاعو.
+- `[30:14]` **Slimen**: آ هاو جا سيدي.
+- `[30:17]` شنية هذا؟ شبيك؟ شنوة هاللبسة؟
+- `[30:27]` **Sboui**: آ، شبيكم؟ وقولو زادة الـ look هذايا ça va pas، تره!
+- `[30:32]` **Amani**: واو واو واو، تقتل! تهبّل لبستك!
+- `[30:35]` **Fatma**: ياسر c'est fun!
+- `[30:39]` **Azza**: زينوبة، شقولك؟ مازلت ما نعرفش نلبّس الرّجالة؟
+- `[30:46]` **Zina**: صار إنتي هي مولات العملة؟
+- `[30:49]` **Fadhila**: الله وحّد على ولدي، اللّي يلبس يواتيه، عربي ولّا صوري!
+- `[30:54]` **Sboui**: آ عزوزتي، شقولك في الـ look متاعي؟
+- `[30:59]` **Azza**: ما نعرفش، علاش ما تسألش خويا سليمان؟
+- `[31:05]` **Sboui**: آه سيدي خويا! كركوز ولّا بوسعدية؟ ها، شقولك؟ تقطّع لهوى!
+- `[31:14]` **Slimen**: شنوة هاذي؟ هذا ذوق متاع طبيب ومتاع psychothérapeute؟
+- `[31:20]` **Slimen**: أختي زينب، ياخي لازم باش يخرج معانا بالحطّة هاذي؟ ويعمل العار؟
+- `[31:28]` **Sboui**: اسكت فيّ!
+- `[31:30]` **Sboui**: آ عزوزتي، on y va!
+- `[31:35]` **Fadhila**: لولولولولوي! خمسة وخميس على وليداتي!

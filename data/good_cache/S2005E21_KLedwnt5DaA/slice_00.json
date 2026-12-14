@@ -1,0 +1,1167 @@
+{
+  "lines": [
+    {
+      "clean_text": "شوف شوف لي حل",
+      "id": 1,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "شوف لي حل",
+      "id": 2,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "شوف شوف لي [موسيقى] حل، شوف لي حل",
+      "id": 3,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "شوف شوف لي حل، شوف لي حل، شوف شوف لي",
+      "id": 4,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "شوف شوف لي [موسيقى] حل",
+      "id": 9,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "شوف لي حل",
+      "id": 10,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "شوف",
+      "id": 11,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "شوف لي حل",
+      "id": 12,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "شوف لي حل",
+      "id": 13,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "شوف",
+      "id": 14,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "شوف لي حل",
+      "id": 15,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "شوف لي حل",
+      "id": 16,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "شوف",
+      "id": 17,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "شوف لي [موسيقى] حل",
+      "id": 18,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "شوف شوف لي حل",
+      "id": 20,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "شوف لي حل",
+      "id": 21,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "شوف شوف لي حل [موسيقى] شوف لي حل",
+      "id": 22,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "شوف شوف شوف لي حل، شوف لي حل، شوف شوف لي",
+      "id": 23,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "حل",
+      "id": 24,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "با بلا با",
+      "id": 26,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "شوف",
+      "id": 28,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "لي حل، شوف لي حل",
+      "id": 29,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "شوف [موسيقى]",
+      "id": 30,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "شوف لي حل",
+      "id": 31,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "شوف لي حل",
+      "id": 32,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "شوف",
+      "id": 33,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "شوف لي حل",
+      "id": 34,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "شوف لي حل",
+      "id": 35,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "شوف",
+      "id": 36,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "شوف لي [موسيقى] حل",
+      "id": 37,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "كمّل افطر. — لا يزّيني، بكري على الخدمة.",
+      "id": 38,
+      "speaker": "Zina"
+    },
+    {
+      "clean_text": "ريت كيفاش ولّى يخدم كي المنقال؟ لو كان",
+      "id": 39,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "تزيد توسّع بالك معاه شوية، تو تشوفو كيفاش",
+      "id": 40,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "يولّي.",
+      "id": 41,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "إيه.",
+      "id": 42,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "زعما مزروب على الخدمة ولا على الكاتبة",
+      "id": 43,
+      "speaker": "Zina"
+    },
+    {
+      "clean_text": "الجديدة؟ شنوة زينب إنت توا، كل حد تلقاه",
+      "id": 44,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "خارج مزروب من ها الدار هذيا على خاطر",
+      "id": 45,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "الفرملية؟",
+      "id": 46,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "حقّا بابا، وين باش نعدّيو الـ réveillon سنى؟",
+      "id": 47,
+      "speaker": "Fatma"
+    },
+    {
+      "clean_text": "كل عام في بيت الصالة مربّعين، هكّا لازم",
+      "id": 48,
+      "speaker": "Fatma"
+    },
+    {
+      "clean_text": "كل عام نقعدو فيها؟ علاش ما نخرجوش كي العباد",
+      "id": 49,
+      "speaker": "Fatma"
+    },
+    {
+      "clean_text": "الكل؟",
+      "id": 50,
+      "speaker": "Fatma"
+    },
+    {
+      "clean_text": "ياخي ما تعرفش بوك ملّي عرّس ما عادش يحبّ",
+      "id": 51,
+      "speaker": "Amani"
+    },
+    {
+      "clean_text": "الخرجة؟",
+      "id": 52,
+      "speaker": "Amani"
+    },
+    {
+      "clean_text": "لا لا، مش صحيح، مش ما نحبّش الخرجة، ما عاد",
+      "id": 53,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "فيها ما يتخرج، دزّني وندزّك، وخاصة في",
+      "id": 54,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "الـ réveillon، تطيح القدر والغشّة والفاتورات",
+      "id": 55,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "اللي تجي تشحّت.",
+      "id": 56,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "يا فضيحتي! صاحبياتي الكل عاملين des programmes،",
+      "id": 57,
+      "speaker": "Amani"
+    },
+    {
+      "clean_text": "حتى كان أنا؟ ش باش نقولّلهم أنا توا؟",
+      "id": 58,
+      "speaker": "Amani"
+    },
+    {
+      "clean_text": "قولي",
+      "id": 59,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "لهم بابا بعقله، ما يحبّش يلوّح فلوسه من",
+      "id": 60,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "الشبّاك.",
+      "id": 61,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "يعطيك الصحة. — حقّا،",
+      "id": 62,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "أنا سنى باش نكمّر سهرية في الجريدة، قال",
+      "id": 63,
+      "speaker": "Amani"
+    },
+    {
+      "clean_text": "شنوة عدّيت réveillon يعشّق، إن شاء الله برك ما",
+      "id": 64,
+      "speaker": "Amani"
+    },
+    {
+      "clean_text": "يطلعش واحد من صحابي مشى لنفس السهرية.",
+      "id": 65,
+      "speaker": "Amani"
+    },
+    {
+      "clean_text": "حقّا، Françoise...",
+      "id": 66,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "صاحبة أمي اللي مستانسة تعدّي معاها الـ réveillon",
+      "id": 67,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "كل عام،",
+      "id": 68,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "السنة جاية هي وبنت بنتها باش يعدّيو Noël",
+      "id": 69,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "والـ réveillon في الجنوب.",
+      "id": 70,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "قلّي بربي، وبابا Noël باش يلقى في الجنوب",
+      "id": 72,
+      "speaker": "Fatma"
+    },
+    {
+      "clean_text": "cheminée باش يتعدّى منها؟",
+      "id": 73,
+      "speaker": "Fatma"
+    },
+    {
+      "clean_text": "ياخي أختي، déjà باش تعدّي معاها، و بوها non؟",
+      "id": 74,
+      "speaker": "Amani"
+    },
+    {
+      "clean_text": "هي مستانسة تعدّي معاها الـ réveillon كهو، أمّا",
+      "id": 75,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "سنى Noël زادة، على خاطر الطفلة يحبّو",
+      "id": 76,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "يبعدوها على دارهم، بوها وأمها على أبواب",
+      "id": 77,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "الطلاق.",
+      "id": 78,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "حقّا، قلّي زينب، توا إنت ماشية معايا للنادي ليلة",
+      "id": 79,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "راس العام ولا لا؟",
+      "id": 80,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "ما نعرفش، أتو نشوف نقولّك. — بربي استنّاو، مش",
+      "id": 81,
+      "speaker": "Zina"
+    },
+    {
+      "clean_text": "قلتو ماكمش خارجين في الـ réveillon؟ ياخي إنتما",
+      "id": 82,
+      "speaker": "Amani"
+    },
+    {
+      "clean_text": "طلعتو عندكم programme!",
+      "id": 83,
+      "speaker": "Amani"
+    },
+    {
+      "clean_text": "لا، ما عندناش programme، إحنا ماشيين لسهرية",
+      "id": 84,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "راس عام، نادي privé، ماهوش réveillon، وثانيا",
+      "id": 85,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "كاتبين على الاستدعاء الدكتور سليمان",
+      "id": 86,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "الأبيض وحرمه، لا حاطّين لا بنته لا الكبيرة",
+      "id": 87,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "ولا الصغيرة ولا ميمته.",
+      "id": 88,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "Voilà!",
+      "id": 89,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "قلّي زينب، توا ش نعمل؟ اعملي courage وامشي",
+      "id": 90,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "معايا.",
+      "id": 91,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "اسمع...",
+      "id": 92,
+      "speaker": "Zina"
+    },
+    {
+      "clean_text": "تحبّني نمشي وحدي؟",
+      "id": 93,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "بابا، علاش ما تقعدش تسهر بحذانا في الدفء",
+      "id": 94,
+      "speaker": "Fatma"
+    },
+    {
+      "clean_text": "العائلي؟ إيش قلت أمي؟",
+      "id": 95,
+      "speaker": "Fatma"
+    },
+    {
+      "clean_text": "اسمع إنت يا تعليم أساسي، مش وحدة كعبة",
+      "id": 96,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "بانيني كيفك باش تحكم فيّ أنا نسهر ولا ما",
+      "id": 97,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "نسهرش!",
+      "id": 98,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "أنا ما حكمتش فيك أنا!",
+      "id": 99,
+      "speaker": "Fatma"
+    },
+    {
+      "clean_text": "إنت، أنا ما حكمتش فيّ أنا، مش تحكم فيّ إنت!",
+      "id": 100,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "وأنا قلتلك اسبق بكري للخدمة معايا، bye.",
+      "id": 102,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "الحمد لله، الدنيا مازالت ما وفاتش.",
+      "id": 103,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "سيدي خويا، الكلمة متاعك جات...",
+      "id": 104,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "شوفها، وطرد فيّ بفخامة زادة، ربي يستر منّو",
+      "id": 105,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "نهار اليوم!",
+      "id": 106,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "أوف!",
+      "id": 107,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "وعلى سعدي، حشّمني قدّامهم خويا سليمان!",
+      "id": 108,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "شوف...",
+      "id": 109,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "عزّوزتي!",
+      "id": 110,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "توا كي تسامحينا، مش نعملو الخطبة؟",
+      "id": 111,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "وأنا منين نعرف؟ ما هو حتى أنا وإنت نتسامحو!",
+      "id": 112,
+      "speaker": "Azza"
+    },
+    {
+      "clean_text": "عزّوزتي...",
+      "id": 113,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "الـ réveillon قرّب، ش قولك...",
+      "id": 114,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "نعدّيوه مع بعضنا؟",
+      "id": 115,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "فين؟ في آنا هوتيلة؟",
+      "id": 116,
+      "speaker": "Azza"
+    },
+    {
+      "clean_text": "هكّا؟ الـ studio متاعي موجود وإنت تقولّي هوتيلة؟",
+      "id": 117,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "بربي قلّي، الـ studio متاعك قدّاش من نجمة؟ ولا",
+      "id": 118,
+      "speaker": "Azza"
+    },
+    {
+      "clean_text": "قول قدّاش من خنفوسة مع الشفيرو؟",
+      "id": 119,
+      "speaker": "Azza"
+    },
+    {
+      "clean_text": "نقولو فيه 30 نجمة de luxe، وبخير ما عشّشوش الصغار.",
+      "id": 120,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "ما عشّشوش الصغار!",
+      "id": 121,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "اسمع نقولّك، أنا نعدّي الـ réveillon على base، ومعناها",
+      "id": 122,
+      "speaker": "Azza"
+    },
+    {
+      "clean_text": "في أعز restaurant وألمع نجوم الرقص والطرب،",
+      "id": 123,
+      "speaker": "Azza"
+    },
+    {
+      "clean_text": "وإلا عاد...",
+      "id": 124,
+      "speaker": "Azza"
+    },
+    {
+      "clean_text": "نقعد في داري تستر عاري.",
+      "id": 125,
+      "speaker": "Azza"
+    },
+    {
+      "clean_text": "عزّوزتي، ما نحكيش على الـ restaurant، شوف نقعدو في الـ studio متاعي",
+      "id": 126,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "ونعملّك عشاء comme il faut بالشمع.",
+      "id": 127,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "وبعد؟",
+      "id": 128,
+      "speaker": "Azza"
+    },
+    {
+      "clean_text": "وكيف عالجو يا...",
+      "id": 130,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "أمّالا شنوة؟",
+      "id": 132,
+      "speaker": "Azza"
+    },
+    {
+      "clean_text": "تزيد تكمّل لي البرنامج!",
+      "id": 133,
+      "speaker": "Azza"
+    },
+    {
+      "clean_text": "شنوة بعد...",
+      "id": 134,
+      "speaker": "Azza"
+    },
+    {
+      "clean_text": "العشاء؟",
+      "id": 135,
+      "speaker": "Azza"
+    },
+    {
+      "clean_text": "نحطّلك موزيكا هادية،",
+      "id": 136,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "ونشطحو أنا وإنت slow.",
+      "id": 137,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "يا...",
+      "id": 138,
+      "speaker": "Azza"
+    },
+    {
+      "clean_text": "في بالك...",
+      "id": 139,
+      "speaker": "Azza"
+    },
+    {
+      "clean_text": "نصّ الليل... [ضحك]",
+      "id": 140,
+      "speaker": "Azza"
+    },
+    {
+      "clean_text": "عزّوزتي...",
+      "id": 141,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "ابعد!",
+      "id": 142,
+      "speaker": "Azza"
+    },
+    {
+      "clean_text": "استنّى عاد استنّى،",
+      "id": 143,
+      "speaker": "Azza"
+    },
+    {
+      "clean_text": "أنا عندي فكرة خير منّك.",
+      "id": 144,
+      "speaker": "Azza"
+    },
+    {
+      "clean_text": "قول قول، شوف لي خير.",
+      "id": 145,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "أنا مش نسهر",
+      "id": 146,
+      "speaker": "Azza"
+    },
+    {
+      "clean_text": "بحذانا،",
+      "id": 147,
+      "speaker": "Azza"
+    },
+    {
+      "clean_text": "باش نتفرّج في مسرحية من مسرحيات عادل إمام،",
+      "id": 148,
+      "speaker": "Azza"
+    },
+    {
+      "clean_text": "نشوف روحي كان مازلت حافظتهم ولا لا، بخاطرك",
+      "id": 149,
+      "speaker": "Azza"
+    },
+    {
+      "clean_text": "توا.",
+      "id": 150,
+      "speaker": "Azza"
+    },
+    {
+      "clean_text": "صباح الخير السبوعي، لاباس؟ — يا سيدي ما نيش",
+      "id": 151,
+      "speaker": "Beji"
+    },
+    {
+      "clean_text": "قد بعضي.",
+      "id": 152,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "إيش فمّا؟ احكي لي.",
+      "id": 153,
+      "speaker": "Beji"
+    },
+    {
+      "clean_text": "إنت، هاذيكا عزّة، إيش...",
+      "id": 154,
+      "speaker": "Beji"
+    },
+    {
+      "clean_text": "بها، إيش بها؟ حبّيت نعدّي الـ réveillon معاها رأس-لرأس",
+      "id": 155,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "في الـ studio متاعي، ولّات تتفشّخ عليّ، وما",
+      "id": 156,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "حقّهاش!",
+      "id": 157,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "أنا كنت ناوي نعمللها عشاء بالشمع في",
+      "id": 158,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "الـ studio متاعي في جو حميمي.",
+      "id": 159,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "قدّاشك romantique!",
+      "id": 160,
+      "speaker": "Beji"
+    },
+    {
+      "clean_text": "ريت بربي؟ ريت على زهري؟ — خصّني كان جا عندي",
+      "id": 161,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "شكون يعملّي dîner aux chandelles ليلة الـ réveillon،",
+      "id": 162,
+      "speaker": "Beji"
+    },
+    {
+      "clean_text": "musique douce وفي الـ studio متاعو!",
+      "id": 163,
+      "speaker": "Beji"
+    },
+    {
+      "clean_text": "حسرتك عالـ slow يا الباجي!",
+      "id": 164,
+      "speaker": "Beji"
+    },
+    {
+      "clean_text": "السبوعي، صحفة الهرڨمة في الفجاري وشوية شيشة",
+      "id": 165,
+      "speaker": "Beji"
+    },
+    {
+      "clean_text": "مع نص الليل.",
+      "id": 166,
+      "speaker": "Beji"
+    },
+    {
+      "clean_text": "نسيت، ذكّرتني يا... [ضحك]",
+      "id": 167,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "وينه عاد؟ زايد، هذا ما حبّتش.",
+      "id": 168,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "اسمع، ما تغشّش روحك، كي ما مشاتش هي بحذاك، شكون",
+      "id": 169,
+      "speaker": "Beji"
+    },
+    {
+      "clean_text": "يعرف، يمكن أنا نجي ونعدّي ليلة",
+      "id": 170,
+      "speaker": "Beji"
+    },
+    {
+      "clean_text": "الـ réveillon بحذاك.",
+      "id": 171,
+      "speaker": "Beji"
+    },
+    {
+      "clean_text": "إنت تجي؟",
+      "id": 172,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "إيه، علاش لا؟ أنا ما عنديش programme،",
+      "id": 173,
+      "speaker": "Beji"
+    },
+    {
+      "clean_text": "نحبّهم القعدات هاذوما، surtout كي تبدا إنت.",
+      "id": 174,
+      "speaker": "Beji"
+    },
+    {
+      "clean_text": "حقّا على ذكر الـ réveillon، الكوارط هاذوما متاع",
+      "id": 175,
+      "speaker": "Dalenda"
+    },
+    {
+      "clean_text": "الـ bonne année متاع سليمان، حطّيلهم تنابر وهزّهم",
+      "id": 176,
+      "speaker": "Dalenda"
+    },
+    {
+      "clean_text": "للبوسطة، أنا قريب نكمّلهم، شوف هذاكا...",
+      "id": 177,
+      "speaker": "Dalenda"
+    },
+    {
+      "clean_text": "عالأصحاب؟ [ضحك]",
+      "id": 178,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "يا السبوعي، هو مازال فمّا واحد يهنّي صاحبه",
+      "id": 179,
+      "speaker": "Dalenda"
+    },
+    {
+      "clean_text": "بالـ carte؟ هاذوما باعتهم للمصالحة.",
+      "id": 180,
+      "speaker": "Dalenda"
+    },
+    {
+      "clean_text": "باش نسألك،",
+      "id": 181,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "كي يبداو متعاركين ويبعثو لبعضهم كوارط،",
+      "id": 182,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "ينجّمو يتصالحو؟",
+      "id": 183,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "Bien sûr، علاش مجعولين les cartes de vœux؟",
+      "id": 184,
+      "speaker": "Dalenda"
+    },
+    {
+      "clean_text": "عندك carte زايدة؟",
+      "id": 185,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "يا وحيد، فهمتك! [ضحك]",
+      "id": 186,
+      "speaker": "Dalenda"
+    },
+    {
+      "clean_text": "تحب ترجّع المياه لمجاريها مع الـ chérie متاعك!",
+      "id": 187,
+      "speaker": "Dalenda"
+    },
+    {
+      "clean_text": "إيه.",
+      "id": 188,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "ددو، خلّيهم أربعة مرّة واحدة. [ضحك]",
+      "id": 189,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "يعطيك الصحة.",
+      "id": 190,
+      "speaker": "Dalenda"
+    },
+    {
+      "clean_text": "دوز.",
+      "id": 191,
+      "speaker": "Dalenda"
+    },
+    {
+      "clean_text": "ألو!",
+      "id": 193,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "أهلا أستاذي، شنو أحوالك؟ نعم؟ تي هذا كلام هذا؟",
+      "id": 194,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "يا سيدي مرحبا بك في كل وقت، نستنّى فيك في الـ cabinet.",
+      "id": 195,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "نستنّى فيك في أي وقت.",
+      "id": 196,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "ألو، إيجاني، حاجتي بيك.",
+      "id": 197,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "السبوعي، docteur سليمان يناديلي، شدّ حطّ",
+      "id": 198,
+      "speaker": "Dalenda"
+    },
+    {
+      "clean_text": "الكوارط هاذوما في جواباتهم حسب الأسامي، ردّ بالك لا تغلط.",
+      "id": 199,
+      "speaker": "Dalenda"
+    },
+    {
+      "clean_text": "ردّ بالك لا تغلط.",
+      "id": 200,
+      "speaker": "Dalenda"
+    },
+    {
+      "clean_text": "هاذوما 20 دينار متاع تنابر.",
+      "id": 201,
+      "speaker": "Dalenda"
+    },
+    {
+      "clean_text": "اسمع، وإنت جاي من البوسطة خوذ كعبتين pâté.",
+      "id": 202,
+      "speaker": "Dalenda"
+    },
+    {
+      "clean_text": "ددو، ياخي إنت ما تاكلش pâté؟ — واه، كعبة ليّ وكعبة ليك.",
+      "id": 203,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "وكعبة ليك، شوف أنا كعبة بركة، كعبتين...",
+      "id": 204,
+      "speaker": "Dalenda"
+    },
+    {
+      "clean_text": "يعملولي زرزور.",
+      "id": 205,
+      "speaker": "Dalenda"
+    },
+    {
+      "clean_text": "Oui, docteur.",
+      "id": 206,
+      "speaker": "Dalenda"
+    },
+    {
+      "clean_text": "قلّي دلندة،",
+      "id": 207,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "كلّمني professeur بن عمر أستاذي، قال باش يجي، بالله نعيّشك",
+      "id": 208,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "تستقبليه، تفرحي بيه، ما تخليهش يستنّى.",
+      "id": 210,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "أستاذي قرّاني، نقدّرو برشا، ما تخلّيش السبوعي يحكي معاه،",
+      "id": 211,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "المرّة الأخرى حشّمني معاه!",
+      "id": 212,
+      "speaker": "Slimen"
+    }
+  ],
+  "scenes": [
+    {
+      "characters": [
+        "Unknown"
+      ],
+      "end_sec": 128,
+      "location": "Title Sequence",
+      "start_sec": 7,
+      "summary_en": "The iconic opening theme song of Choufli Hal plays over the episode's intro credits, repeating the catchy refrain \"Choufli Hal.\"",
+      "summary_fr": "Le générique d'ouverture emblématique de Choufli Hal retentit avec le refrain entraînant « Choufli Hal ».",
+      "tags": [
+        "Choufli Hal",
+        "opening theme",
+        "générique",
+        "شوفلي حل",
+        "تونس",
+        "choufli hal intro",
+        "Tunisian sitcom",
+        "S2005E21"
+      ],
+      "title_en": "Opening Theme Song (Choufli Hal)",
+      "title_fr": "Générique d'ouverture (Choufli Hal)"
+    },
+    {
+      "characters": [
+        "Slimen",
+        "Zina",
+        "Fadhila",
+        "Amani",
+        "Fatma",
+        "Sboui"
+      ],
+      "end_sec": 327,
+      "location": "Slimen's House (Dining Room)",
+      "start_sec": 138,
+      "summary_en": "Over breakfast, Zina teases Slimen for rushing out to see his secretary, while Fadhila praises Sboui's punctuality. Amani and Fatma complain about always spending New Year's Eve (réveillon) at home in the living room, only to discover Slimen and Zina have a private doctors' club invitation for just the two of them. When Fatma tries to tell Slimen to stay home, he snaps at her, calling her a primary-school kid and a \"panini,\" before rushing out and telling Sboui to head to the clinic early.",
+      "summary_fr": "Au petit-déjeuner, Zina taquine Slimen qui se presse pour aller au cabinet, tandis que Fadhila loue la ponctualité de Sboui. Amani et Fatma se plaignent de passer chaque réveillon dans le salon, jusqu'à découvrir que Slimen et Zina sont invités tous les deux à un club privé. Lorsque Fatma tente de retenir son père, Slimen la rabroue avant de partir et de renvoyer sèchement Sboui au cabinet.",
+      "tags": [
+        "Slimen",
+        "Zina",
+        "Fadhila",
+        "Amani",
+        "Fatma",
+        "Sboui",
+        "réveillon",
+        "New Year's Eve",
+        "breakfast",
+        "راس العام",
+        "سليمان",
+        "زينة",
+        "أماني",
+        "فاطمة",
+        "reveillon dar slimen"
+      ],
+      "title_en": "Breakfast Debate Over New Year's Eve Plans & Slimen's Private Club Invite",
+      "title_fr": "Débat au petit-déjeuner sur le réveillon et l'invitation de Slimen"
+    },
+    {
+      "characters": [
+        "Sboui",
+        "Azza"
+      ],
+      "end_sec": 453,
+      "location": "Fadhila's House (Courtyard / Entrance)",
+      "start_sec": 331,
+      "summary_en": "Frustrated after Slimen dismisses him, Sboui runs into Azza and asks when they will make up and plan their engagement. He invites her to spend New Year's Eve together at his studio with a candlelight dinner and a slow dance, but Azza mocks his \"30-star de luxe\" studio for cockroaches and refuses. Instead, Azza says she wants either a top-tier restaurant with stars or to stay home watching an Adel Imam play to test if she still knows the lines by heart.",
+      "summary_fr": "Frustré par l'attitude de Slimen, Sboui croise Azza et lui propose de passer le réveillon dans son studio autour d'un dîner aux chandelles et d'un slow. Azza se moque de son studio soi-disant « 30 étoiles de luxe » et décline l'invitation, préférant rester chez elle regarder une pièce de théâtre d'Adel Imam.",
+      "tags": [
+        "Sboui",
+        "Azza",
+        "studio",
+        "candlelight dinner",
+        "Adel Imam",
+        "engagement",
+        "السبوعي",
+        "عزة",
+        "عزوزتي",
+        "عادل إمام",
+        "dîner aux chandelles",
+        "sboui azza",
+        "reveillon studio"
+      ],
+      "title_en": "Sboui's Candlelight Studio Proposal Rejected by Azza",
+      "title_fr": "Azza rejette le réveillon aux chandelles dans le studio de Sboui"
+    },
+    {
+      "characters": [
+        "Sboui",
+        "Beji"
+      ],
+      "end_sec": 542,
+      "location": "Slimen's Clinic (Reception)",
+      "start_sec": 464,
+      "summary_en": "At the clinic, Beji notices Sboui is down and hears how Azza turned down his romantic candlelight dinner and slow dance in his studio. Beji sympathizes, joking about a bowl of hargma at dawn and shisha at midnight, and offers to come spend New Year's Eve at Sboui's studio himself so Sboui won't be alone.",
+      "summary_fr": "Au cabinet, Béji remarque que Sboui a le moral à zéro et apprend qu'Azza a refusé son dîner romantique aux chandelles. Béji compatit en évoquant une bonne hargma à l'aube avec une chicha, puis propose de venir passer le réveillon avec Sboui pour lui tenir compagnie.",
+      "tags": [
+        "Sboui",
+        "Beji",
+        "Beji Matrix",
+        "hargma",
+        "shisha",
+        "romantique",
+        "السبوعي",
+        "الباجي",
+        "الهرڨمة",
+        "شيشة",
+        "beji matrix",
+        "sboui beji"
+      ],
+      "title_en": "Beji Comforts Sboui and Offers to Join Him for New Year's Eve",
+      "title_fr": "Béji réconforte Sboui et lui propose de passer le réveillon ensemble"
+    },
+    {
+      "characters": [
+        "Dalenda",
+        "Sboui",
+        "Slimen"
+      ],
+      "end_sec": 657,
+      "location": "Slimen's Clinic (Reception & Office)",
+      "start_sec": 547,
+      "summary_en": "Dalenda asks Sboui to put 20 dinars worth of stamps on Slimen's New Year's greeting cards and mail them, mentioning they are meant for reconciliation. Sboui jumps at the idea to patch things up with Azza and asks Dalenda for four extra cards, while Dalenda also asks him to bring back two pâtés from near the post office. Meanwhile, Slimen takes an enthusiastic phone call from his former professor, Dr. Ben Amor, before calling Dalenda on the intercom.",
+      "summary_fr": "Dalenda demande à Sboui de timbrer et poster les cartes de vœux du Nouvel An de Slimen, précisant qu'elles servent à se réconcilier. Sboui saisit l'occasion et lui en demande quatre pour reconquérir Azza, tandis que Dalenda lui commande deux pâtés en revenant de la poste. Pendant ce temps, Slimen reçoit un appel de son professeur Ben Amor avant d'appeler Dalenda à l'interphone.",
+      "tags": [
+        "Dalenda",
+        "Sboui",
+        "Slimen",
+        "cartes de vœux",
+        "New Year cards",
+        "pâté",
+        "post office",
+        "دلندة",
+        "ددو",
+        "السبوعي",
+        "كوارط البوناني",
+        "تنابر",
+        "pate",
+        "dalenda sboui"
+      ],
+      "title_en": "Dalenda & Sboui Prepare New Year's Cards as Slimen Receives a Call",
+      "title_fr": "Dalenda et Sboui préparent les cartes de vœux pendant l'appel du professeur Ben Amor"
+    },
+    {
+      "characters": [
+        "Slimen",
+        "Dalenda"
+      ],
+      "end_sec": 682,
+      "location": "Slimen's Clinic (Office)",
+      "start_sec": 665,
+      "summary_en": "In his office, Slimen tells Dalenda that his esteemed former teacher, Professor Ben Amor, is coming to visit and instructs her to welcome him warmly without making him wait. He strictly warns Dalenda not to let Sboui speak to the professor, recalling how Sboui embarrassed him the last time.",
+      "summary_fr": "Dans son bureau, Slimen informe Dalenda de la visite imminente de son ancien professeur, le Pr Ben Amor, et lui demande de l'accueillir chaleureusement sans le faire patienter. Il l'avertit surtout de ne pas laisser Sboui s'approcher ni parler au professeur, après l'incident embarrassant de la dernière fois.",
+      "tags": [
+        "Slimen",
+        "Dalenda",
+        "Professor Ben Amor",
+        "clinic office",
+        "سليمان",
+        "دلندة",
+        "بروفيسور بن عمر",
+        "السبوعي",
+        "slimen dalenda",
+        "cabinet slimane"
+      ],
+      "title_en": "Slimen Warns Dalenda to Keep Sboui Away from Professor Ben Amor",
+      "title_fr": "Slimen prévient Dalenda d'éloigner Sboui du professeur Ben Amor"
+    }
+  ]
+}

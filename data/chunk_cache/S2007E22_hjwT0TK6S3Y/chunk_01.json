@@ -1,0 +1,518 @@
+{
+  "lines": [
+    {
+      "end_sec": 4,
+      "speaker": "Slimen",
+      "start_sec": 0,
+      "text": "شنوة زينب تو شنوة هذا؟ وليت تغير من أمي؟"
+    },
+    {
+      "end_sec": 9,
+      "speaker": "Zina",
+      "start_sec": 4,
+      "text": "لا مانيش غايرة منها، أما لاحظت اللي إنت عندك مدة ما عادش لاهي بيا."
+    },
+    {
+      "end_sec": 15,
+      "speaker": "Slimen",
+      "start_sec": 9,
+      "text": "إيه هذا اللي عليك؟ ها تو نلهى بيك ها، تفضل. Voilà، أيوا!"
+    },
+    {
+      "end_sec": 18,
+      "speaker": "Slimen",
+      "start_sec": 15,
+      "text": "هاني لاهي بيك للا، فاش تحب نحكيو؟"
+    },
+    {
+      "end_sec": 21,
+      "speaker": "Zina",
+      "start_sec": 18,
+      "text": "ما نعرفش أنا، نحكيو في خدمتك مثلاً."
+    },
+    {
+      "end_sec": 27,
+      "speaker": "Slimen",
+      "start_sec": 21,
+      "text": "يا زينب، أنا ألف مرة نعاودلك قلتلك ما نجمش نحكي في أسرار مهنتي."
+    },
+    {
+      "end_sec": 36,
+      "speaker": "Unknown",
+      "start_sec": 28,
+      "text": "يعتمد على عدة مئات من أماكن تواجده في هذه المساحة المحمية، أصغر منه وطبعاً..."
+    },
+    {
+      "end_sec": 43,
+      "speaker": "Unknown",
+      "start_sec": 36,
+      "text": "كل مكان كان معانا أخبار كتير جداً لكن للأسف انتهى وقت حلقتنا النهاردة، نشوفكم..."
+    },
+    {
+      "end_sec": 47,
+      "speaker": "Sboui",
+      "start_sec": 43,
+      "text": "لا باس عزوزتي؟ شبيك تبدّل في التلفزة؟"
+    },
+    {
+      "end_sec": 55,
+      "speaker": "Azza",
+      "start_sec": 47,
+      "text": "ياسر مقينة، كل ما نبدا قالقة ونحب نتفرج في حاجة، الـ chaînes الكل تقول تفاهموا مع بعضهم باش يقينوا عليا."
+    },
+    {
+      "end_sec": 60,
+      "speaker": "Sboui",
+      "start_sec": 55,
+      "text": "شبيك قالقة عزوزتي؟ تحب ندورها بعزيك ونتقلّق؟"
+    },
+    {
+      "end_sec": 64,
+      "speaker": "Azza",
+      "start_sec": 60,
+      "text": "شوف الجو الطيارة اللي عاملهولي في الدار!"
+    },
+    {
+      "end_sec": 73,
+      "speaker": "Sboui",
+      "start_sec": 64,
+      "text": "ماهو كلو منك، زماري ما عادش يعجبك، كل ما نجي نفذلك معاك تنبزني وتنغر!"
+    },
+    {
+      "end_sec": 80,
+      "speaker": "Azza",
+      "start_sec": 73,
+      "text": "نقولك حاجة؟ إنت يظهرلي كيف اللي بعد العرس وليت ياسر هكا... ثقيل شوية."
+    },
+    {
+      "end_sec": 90,
+      "speaker": "Sboui",
+      "start_sec": 80,
+      "text": "ثقيل شوية؟ كان تشوف إنت شوليت بعد العرس... قينية، قينية وقينية!"
+    },
+    {
+      "end_sec": 95,
+      "speaker": "Azza",
+      "start_sec": 90,
+      "text": "أنا قينية قينية قينية؟! تعرفشي كيفاش مالا؟"
+    },
+    {
+      "end_sec": 100,
+      "speaker": "Azza",
+      "start_sec": 95,
+      "text": "هاني ماشية نتكب، وإنت اقعد فيها وحدك!"
+    },
+    {
+      "end_sec": 108,
+      "speaker": "Sboui",
+      "start_sec": 100,
+      "text": "ما ثماش! لا، خاطرك إنت بديت في الحكاية هاذي قبل، وهاو ما عندناش وقت، أرواح نعملو طرح كارطة إيجا!"
+    },
+    {
+      "end_sec": 114,
+      "speaker": "Azza",
+      "start_sec": 108,
+      "text": "القينية تقولك لا، وتزيدك زيادة: ما ثماش نوم في الفرش!"
+    },
+    {
+      "end_sec": 120,
+      "speaker": "Sboui",
+      "start_sec": 114,
+      "text": "علاش للا؟"
+    },
+    {
+      "end_sec": 124,
+      "speaker": "Azza",
+      "start_sec": 117,
+      "text": "على خاطر شخيرك ولا يقلقني، وزيد الفرش ما يرفعش زوز قينيات!"
+    },
+    {
+      "end_sec": 127,
+      "speaker": "Sboui",
+      "start_sec": 124,
+      "text": "باهي للا، وين باش نبات مالا أنا؟"
+    },
+    {
+      "end_sec": 131,
+      "speaker": "Azza",
+      "start_sec": 127,
+      "text": "بات في الصالة! في الصالة، شنوة تحبني نبات قاعد؟ إيش بيه، هاك متريّق تقعد، شنو المشكل؟"
+    },
+    {
+      "end_sec": 135,
+      "speaker": "Sboui",
+      "start_sec": 131,
+      "text": "نعم، نعم؟ باهي للا راني خارج، أففف، هايا!"
+    },
+    {
+      "end_sec": 141,
+      "speaker": "Sboui",
+      "start_sec": 136,
+      "text": "سيدي خويا، أمي هوني؟"
+    },
+    {
+      "end_sec": 146,
+      "speaker": "Slimen",
+      "start_sec": 141,
+      "text": "لا ما زالت ما روّحتش من الـ boîte. بربي وين تحبها تكون؟ هايكا في بيتها تراجع."
+    },
+    {
+      "end_sec": 153,
+      "speaker": "Slimen",
+      "start_sec": 146,
+      "text": "ضحكتك آه ضحكتك! ريت؟ Au moins الزمار متاعي رجع المياه لمجاريها."
+    },
+    {
+      "end_sec": 157,
+      "speaker": "Zina",
+      "start_sec": 153,
+      "text": "هاذي ما تكون كان فوفة. Allô فوفة؟"
+    },
+    {
+      "end_sec": 161,
+      "speaker": "Zina",
+      "start_sec": 157,
+      "text": "فوفة، شبيك عزيزتي؟ شبي صوتك هكا؟"
+    },
+    {
+      "end_sec": 167,
+      "speaker": "Zina",
+      "start_sec": 161,
+      "text": "تجي توّا؟ Eh bien sûr! Bien sûr! الدار دارك واه، إيجا في أي وقت."
+    },
+    {
+      "end_sec": 173,
+      "speaker": "Zina",
+      "start_sec": 167,
+      "text": "فوفة تكلم فيا، ما ندرى شبيها صوتها متبدل وتحكي بالشهقة."
+    },
+    {
+      "end_sec": 177,
+      "speaker": "Sboui",
+      "start_sec": 173,
+      "text": "آه باهي كي ما عادش تحكي بخشمها، باقي أحسن."
+    },
+    {
+      "end_sec": 184,
+      "speaker": "Zina",
+      "start_sec": 177,
+      "text": "برّا عاد! هاذي ما تكون كان للا عزة خالطة على سيدي خوك باش يحلقوا بحذا أمي فضيلة."
+    },
+    {
+      "end_sec": 191,
+      "speaker": "Sboui",
+      "start_sec": 184,
+      "text": "والله اللي يعجبني فيك إنت حتى كي تقطّعلي عيلتي، باقي بالقدر: سيدي وللا وخويا."
+    },
+    {
+      "end_sec": 198,
+      "speaker": "Zina",
+      "start_sec": 191,
+      "text": "فوفة! ادخل ادخل ادخل! شفتك كنت واقفة قدام الباب، شبيك ما دقيتش؟"
+    },
+    {
+      "end_sec": 202,
+      "speaker": "Guest",
+      "start_sec": 198,
+      "text": "ما حبيتش نحيركم."
+    },
+    {
+      "end_sec": 211,
+      "speaker": "Slimen",
+      "start_sec": 202,
+      "text": "لا لا، ما عندك ما تحير فينا، إحنا باقي متحيرين، مرة مع سي السبوعي ومرة مع البنات، عايشين في حوش عربي وسط palace سوري."
+    },
+    {
+      "end_sec": 215,
+      "speaker": "Zina",
+      "start_sec": 211,
+      "text": "سليمان، بربي اعفينا من تحاليلك النفسانية!"
+    },
+    {
+      "end_sec": 223,
+      "speaker": "Zina",
+      "start_sec": 215,
+      "text": "شبيك عزيزتي، لا باس؟ احكيلي!"
+    },
+    {
+      "end_sec": 228,
+      "speaker": "Guest",
+      "start_sec": 219,
+      "text": "أش من لا باس يا زينوبة، أش من لا باس! قول ربي يصبرني على اللي يستنى فيا!"
+    },
+    {
+      "end_sec": 233,
+      "speaker": "Zina",
+      "start_sec": 228,
+      "text": "أش قاوم بربي هالكلام؟ شصار احكيلي!"
+    },
+    {
+      "end_sec": 237,
+      "speaker": "Guest",
+      "start_sec": 231,
+      "text": "الطيّب، الطيّب راجلي! الطيّب راجلي!"
+    },
+    {
+      "end_sec": 241,
+      "speaker": "Slimen",
+      "start_sec": 237,
+      "text": "الطيّب؟ شبيه الطيّب راجلك؟ هاو لا باس!"
+    },
+    {
+      "end_sec": 246,
+      "speaker": "Guest",
+      "start_sec": 241,
+      "text": "لا، هو صيرتو الغادي من لا باس! أما أنا يا زينب، خذاني لحم ورماني عظم!"
+    },
+    {
+      "end_sec": 251,
+      "speaker": "Slimen",
+      "start_sec": 246,
+      "text": "Ah bon؟ صارا كنت أسمن من هكا إنت قبل العرس؟"
+    },
+    {
+      "end_sec": 259,
+      "speaker": "Guest",
+      "start_sec": 251,
+      "text": "آه يا زينوبة أختي، خلاني كي النوارة المذبالة، خلاني كي العصفورة اللي بلا جوانح!"
+    },
+    {
+      "end_sec": 263,
+      "speaker": "Slimen",
+      "start_sec": 259,
+      "text": "إي، كي الزرافة من غير بلالط."
+    },
+    {
+      "end_sec": 268,
+      "speaker": "Sboui",
+      "start_sec": 263,
+      "text": "سليمان! ونعفو ليه، صحبتك قامت تشعر علينا عقابة الليالي!"
+    },
+    {
+      "end_sec": 273,
+      "speaker": "Zina",
+      "start_sec": 268,
+      "text": "إي وإنت زادة احكيلنا الحكاية من غير مقدمات، أش صار احكيلي شبيه سي الطيب؟"
+    },
+    {
+      "end_sec": 278,
+      "speaker": "Guest",
+      "start_sec": 273,
+      "text": "الطيّب... يخون فيا! آآآه!"
+    },
+    {
+      "end_sec": 289,
+      "speaker": "Slimen",
+      "start_sec": 278,
+      "text": "أوه! شو الحلوف! والله العظيم في بالله الكريم، كان نفّق بيه لما نحيلو هالمتاهات الجنسية هاذيا وهالغرايز البهيمية متاعو كيما يقولوا الجرايد!"
+    },
+    {
+      "end_sec": 296,
+      "speaker": "Guest",
+      "start_sec": 289,
+      "text": "لا والمصيبة اللي أكبر: كيفاش يقابلها، يقولي خارج معاك إنت باش تشربوا حاجة!"
+    },
+    {
+      "end_sec": 300,
+      "speaker": "Zina",
+      "start_sec": 296,
+      "text": "Ah bon؟ إنت خرجت معاها؟"
+    },
+    {
+      "end_sec": 303,
+      "speaker": "Slimen",
+      "start_sec": 299,
+      "text": "والله، والله مرة برك!"
+    },
+    {
+      "end_sec": 307,
+      "speaker": "Guest",
+      "start_sec": 301,
+      "text": "زيد كذب عليا على خاطر هو صاحبك، أما إنت راك مشبوك في الحكاية!"
+    },
+    {
+      "end_sec": 310,
+      "speaker": "Slimen",
+      "start_sec": 306,
+      "text": "أنا مشبوك في الحكاية؟ أما حكاية زادة؟"
+    },
+    {
+      "end_sec": 317,
+      "speaker": "Azza",
+      "start_sec": 312,
+      "text": "يا أمي فضيلة! هالوقتاش صحيت؟"
+    },
+    {
+      "end_sec": 321,
+      "speaker": "Fadhila",
+      "start_sec": 317,
+      "text": "شتمّ عزة؟ مو لا باس؟"
+    },
+    {
+      "end_sec": 324,
+      "speaker": "Azza",
+      "start_sec": 321,
+      "text": "الحمد لله، علاه سمعت حاجة؟"
+    },
+    {
+      "end_sec": 329,
+      "speaker": "Fadhila",
+      "start_sec": 324,
+      "text": "إي، السبوعي قاللي اللي إنتوما مقبيلة..."
+    },
+    {
+      "end_sec": 333,
+      "speaker": "Azza",
+      "start_sec": 328,
+      "text": "ما تقوليش السبوعي قالك اللي عزة طردتني وتغششت عليا!"
+    },
+    {
+      "end_sec": 336,
+      "speaker": "Sboui",
+      "start_sec": 333,
+      "text": "إي، حكيتلها على كل شي!"
+    },
+    {
+      "end_sec": 345,
+      "speaker": "Azza",
+      "start_sec": 336,
+      "text": "يعطيك يا سبوعي، ياخي جبت عليك؟ هكا تمشي تحير أمي فضيلة في أوقات كي من هكا؟ والله حرام عليك والله!"
+    },
+    {
+      "end_sec": 350,
+      "speaker": "Sboui",
+      "start_sec": 345,
+      "text": "شو، معناتها أنا نكذب؟ ياخي ما تفهمش معناها تفدليك؟"
+    },
+    {
+      "end_sec": 354,
+      "speaker": "Azza",
+      "start_sec": 349,
+      "text": "إي، وأنا جيت نفذلك معاك! خسارة!"
+    },
+    {
+      "end_sec": 360,
+      "speaker": "Azza",
+      "start_sec": 354,
+      "text": "شوف، الحكاية وما فيها، اللي أنا والسبوعي عملنا خطة، ياخي هو خسر، كيف العادة، تفاهمنا اللي يخسر يبات في بيت الصالة!"
+    }
+  ],
+  "scenes": [
+    {
+      "characters": [
+        "Slimen",
+        "Zina"
+      ],
+      "end_sec": 43,
+      "location": "Slimen's house (living room)",
+      "start_sec": 0,
+      "summary_en": "Zina tells Slimen she feels he has been neglecting her lately, prompting Slimen to ask if she is jealous of his mother Fadhila. When Slimen sits down to give her attention, Zina suggests talking about his work, which Slimen firmly refuses by reminding her he cannot disclose professional secrets, while nature and news TV programs play in the background.",
+      "summary_fr": "Zina reproche à Slimen de la délaisser ces derniers temps, ce qui pousse Slimen à lui demander si elle est jalouse de sa mère Fadhila. Lorsqu'elle propose de parler de son travail, Slimen refuse catégoriquement d'évoquer le secret professionnel, tandis que la télévision diffuse un documentaire puis un journal en arrière-plan.",
+      "tags": [
+        "Slimen",
+        "Zina",
+        "jealousy",
+        "work secrets",
+        "professional confidentiality",
+        "marriage",
+        "Tunisian sitcom",
+        "أسرار مهنتي",
+        "غيرة",
+        "زينب",
+        "سليمان",
+        "slimen w zina",
+        "khedma"
+      ],
+      "title_en": "Zina asks Slimen for attention and work gossip",
+      "title_fr": "Zina demande de l'attention à Slimen et l'interroge sur son travail"
+    },
+    {
+      "characters": [
+        "Sboui",
+        "Azza"
+      ],
+      "end_sec": 135,
+      "location": "Sboui and Azza's apartment (bedroom)",
+      "start_sec": 43,
+      "summary_en": "Azza flips annoyed through TV channels complaining they all seem to conspire to irritate her, then tells Sboui he has become dull and heavy since their marriage. Sboui playfully teases her back by calling her \"ginya\" (annoying) and suggests playing a game of cards (tarh karta), but Azza complains about his snoring and banishes him to sleep sitting up in the living room (fi essala).",
+      "summary_fr": "Azza zappe avec agacement à la télévision et reproche à Sboui d'être devenu lourd et ennuyeux depuis le mariage. Sboui la taquine en l'appelant « ginya » et lui propose une partie de cartes, mais Azza se plaint de ses ronflements et l'expulse du lit pour qu'il aille dormir dans le salon.",
+      "tags": [
+        "Sboui",
+        "Azza",
+        "TV channels",
+        "snoring",
+        "card game",
+        "bedroom argument",
+        "living room",
+        "قينية",
+        "طرح كارطة",
+        "شخير",
+        "السبوعي وعزة",
+        "sboui w azza",
+        "nom fi essala"
+      ],
+      "title_en": "Azza kicks Sboui out of bed to sleep in the living room",
+      "title_fr": "Azza chasse Sboui du lit et l'envoie dormir au salon"
+    },
+    {
+      "characters": [
+        "Slimen",
+        "Zina",
+        "Sboui",
+        "Guest"
+      ],
+      "end_sec": 310,
+      "location": "Slimen's house (living room)",
+      "start_sec": 135,
+      "summary_en": "Sboui arrives at Slimen's house looking for Fadhila—whom Slimen jokes is out at a nightclub before saying she is studying in her room—just as Zina's friend Foufa calls and arrives in tears. Foufa reveals that her husband Tayeb is cheating on her and uses Slimen as an alibi by claiming he is going out with Slimen for drinks, prompting Slimen's jokes about wilted flowers and giraffes to backfire as Zina and Foufa question his own involvement.",
+      "summary_fr": "Sboui arrive chez Slimen en demandant où est Fadhila, tandis que Foufa, l'amie de Zina, appelle puis arrive en pleurs à la maison. Foufa confie que son mari Tayeb la trompe et utilise Slimen comme alibi en prétendant sortir boire un verre avec lui, mettant Slimen dans l'embarras face à Zina après ses plaisanteries sur le mariage.",
+      "tags": [
+        "Slimen",
+        "Zina",
+        "Sboui",
+        "Foufa",
+        "infidelity",
+        "alibi",
+        "cheating husband",
+        "Tayeb",
+        "خيانة زوجية",
+        "فوفة",
+        "الطيّب",
+        "تحاليل نفسانية",
+        "slimen w foufa",
+        "khiyana"
+      ],
+      "title_en": "Foufa arrives crying about her husband Tayeb cheating and implicating Slimen",
+      "title_fr": "Foufa arrive en larmes au sujet de l'infidélité de son mari Tayeb qui implique Slimen"
+    },
+    {
+      "characters": [
+        "Azza",
+        "Fadhila",
+        "Sboui"
+      ],
+      "end_sec": 360,
+      "location": "Slimen's house (Fadhila's room)",
+      "start_sec": 310,
+      "summary_en": "Azza drops by Fadhila's room and is caught off guard when Fadhila asks if everything is alright because Sboui told her Azza got angry and kicked him out. Azza scolds Sboui for worrying Fadhila with their banter, then laughs and explains to Fadhila that she and Sboui made a bet/plan and Sboui simply lost as usual, so he has to sleep in the living room.",
+      "summary_fr": "Azza passe voir Fadhila dans sa chambre et est surprise d'apprendre que Sboui lui a déjà raconté qu'elle l'avait chassé et s'était fâchée contre lui. Azza réprimande Sboui d'avoir inquiété Fadhila pour une plaisanterie, puis explique en riant qu'ils avaient fait un pari et que Sboui a perdu comme d'habitude, devant donc dormir au salon.",
+      "tags": [
+        "Azza",
+        "Fadhila",
+        "Sboui",
+        "bet",
+        "prank",
+        "misunderstanding",
+        "living room",
+        "خطة",
+        "تفدليك",
+        "بيت الصالة",
+        "أمي فضيلة",
+        "sboui w fadhila",
+        "azza w fadhila"
+      ],
+      "title_en": "Azza explains to Fadhila that kicking Sboui out was just a lost bet",
+      "title_fr": "Azza explique à Fadhila que l'expulsion de Sboui n'était qu'un pari perdu"
+    }
+  ]
+}
