@@ -1,0 +1,690 @@
+{
+  "lines": [
+    {
+      "end_sec": 2,
+      "speaker": "Azza",
+      "start_sec": 0,
+      "text": "أماني! إن شاء الله معومة."
+    },
+    {
+      "end_sec": 4,
+      "speaker": "Amani",
+      "start_sec": 2,
+      "text": "عيشك يا عزة."
+    },
+    {
+      "end_sec": 8,
+      "speaker": "Slimen",
+      "start_sec": 4,
+      "text": "آه، أماني بنتي... آه..."
+    },
+    {
+      "end_sec": 11,
+      "speaker": "Azza",
+      "start_sec": 8,
+      "text": "فاش ثم؟ تقولش عليها ماشية تقرا في الخارج!"
+    },
+    {
+      "end_sec": 13,
+      "speaker": "Slimen",
+      "start_sec": 11,
+      "text": "واش خص؟"
+    },
+    {
+      "end_sec": 22,
+      "speaker": "Slimen",
+      "start_sec": 13,
+      "text": "شوف يعيش بنتي، ما نوصيكش: تنفس مليح، ركز مليح، واقرا الـ sujet مليح مليح، وخذ وقتك."
+    },
+    {
+      "end_sec": 25,
+      "speaker": "Amani",
+      "start_sec": 22,
+      "text": "مليح مليح يا بابا، أيا عاد علاش هكا يا ربي!"
+    },
+    {
+      "end_sec": 30,
+      "speaker": "Slimen",
+      "start_sec": 25,
+      "text": "إي يعيش بنتي باهي، d'accord، تو، ها."
+    },
+    {
+      "end_sec": 41,
+      "speaker": "Beji",
+      "start_sec": 36,
+      "text": "سبوعي! إنت ما زلت هوني؟ يا ودي برا أمشي روح تو كي نصلح التليفون تو نجيبهولك."
+    },
+    {
+      "end_sec": 44,
+      "speaker": "Sboui",
+      "start_sec": 41,
+      "text": "لا يا باجي يا باجي، نحب نشوفك كيفاش تصلحو."
+    },
+    {
+      "end_sec": 47,
+      "speaker": "Beji",
+      "start_sec": 44,
+      "text": "إي وحي، تحب تتعلم عليا الصنعة؟"
+    },
+    {
+      "end_sec": 54,
+      "speaker": "Sboui",
+      "start_sec": 47,
+      "text": "لا لا لا يا باجي، أختي زينب قالت لي نحب عينيك محلولة كي الباجي يبربش التليفون."
+    },
+    {
+      "end_sec": 58,
+      "speaker": "Beji",
+      "start_sec": 54,
+      "text": "أمان، حسينو زايد، الباجي عندكم كيف لحمة الكرومة، متاكلة ومذمومة!"
+    },
+    {
+      "end_sec": 60,
+      "speaker": "Sboui",
+      "start_sec": 58,
+      "text": "هاي شلقيت فيه التليفون؟"
+    },
+    {
+      "end_sec": 63,
+      "speaker": "Beji",
+      "start_sec": 59,
+      "text": "ما لقيت فيه شيء، هاني حليتو وسكرتو وخليه تو نثبت فيه."
+    },
+    {
+      "end_sec": 66,
+      "speaker": "Sboui",
+      "start_sec": 60,
+      "text": "ما يسالش تو تثبت فيه وحيدك، أصلي نخلط، لفطور صباحي تلف!"
+    },
+    {
+      "end_sec": 73,
+      "speaker": "Zina",
+      "start_sec": 69,
+      "text": "يا رب، إن شاء الله بنيتي تعدي بالقدا اليوم، يا رب."
+    },
+    {
+      "end_sec": 79,
+      "speaker": "Fadhila",
+      "start_sec": 73,
+      "text": "إن شاء الله، إن شاء الله بجاه سيدي عبد القادر الله لا تخيبها."
+    },
+    {
+      "end_sec": 88,
+      "speaker": "Zina",
+      "start_sec": 85,
+      "text": "شبيك؟ وينو الـ portable متاعي؟"
+    },
+    {
+      "end_sec": 96,
+      "speaker": "Sboui",
+      "start_sec": 88,
+      "text": "الباجي أختي زينب، فركو كلو بربشو، ويظهر لي هلكو وقال ما عادش يتصلح جملة."
+    },
+    {
+      "end_sec": 101,
+      "speaker": "Zina",
+      "start_sec": 96,
+      "text": "هلكو؟ يا ربي portable يعمل ستميات ألف ها!"
+    },
+    {
+      "end_sec": 108,
+      "speaker": "Fadhila",
+      "start_sec": 101,
+      "text": "أواخي، portable بستميات ألف؟ هذوكم كان جاو عندي تو نشري بيهم gaz ولا frigidaire!"
+    },
+    {
+      "end_sec": 111,
+      "speaker": "Zina",
+      "start_sec": 108,
+      "text": "اسكت، اسكت معمولك لربي."
+    },
+    {
+      "end_sec": 118,
+      "speaker": "Fadhila",
+      "start_sec": 114,
+      "text": "أوووه! فجعتني يا سبوعي! ça y est هاني مت!"
+    },
+    {
+      "end_sec": 124,
+      "speaker": "Fadhila",
+      "start_sec": 118,
+      "text": "يا لالة لا يسويني، يا لالة لا يحرقني، ريثة الحق الحق، اثنين وليداتي أما هو أضمر من خوه."
+    },
+    {
+      "end_sec": 128,
+      "speaker": "Zina",
+      "start_sec": 124,
+      "text": "تي لا عاد يا أمي فضيلة، ضمار سلومة عسل يقطر."
+    },
+    {
+      "end_sec": 134,
+      "speaker": "Sboui",
+      "start_sec": 129,
+      "text": "إيه آش تعمل هاك خالتي كلثوم؟ خلي بعد ما نكملو تو نوصلو أنا للكوجينة."
+    },
+    {
+      "end_sec": 141,
+      "speaker": "Kalthoum",
+      "start_sec": 134,
+      "text": "لا لا خالي السبوعي، الله لا يتعبك، الناس الكل بش تفطر مع بعضها كي يجي خالي سليمان."
+    },
+    {
+      "end_sec": 148,
+      "speaker": "Sboui",
+      "start_sec": 141,
+      "text": "إيه أما أنا لازمني نفطر توا راهو، بش نمشي نرد بالي على الـ bureau وزيد ما عادش بكري على الخدمة."
+    },
+    {
+      "end_sec": 155,
+      "speaker": "Zina",
+      "start_sec": 148,
+      "text": "أوووه، par contre، الضمير المهني نتاع السبوعي أكثر من سليمان."
+    },
+    {
+      "end_sec": 160,
+      "speaker": "Fadhila",
+      "start_sec": 155,
+      "text": "أوووه يا سبوعي حشمتني! قوم، قوم نحط لك فطورك في دارنا."
+    },
+    {
+      "end_sec": 165,
+      "speaker": "Sboui",
+      "start_sec": 160,
+      "text": "لا أمي، تحبني نفلت فندق الغلة؟ أنا بش نستنى سيدي خويا."
+    },
+    {
+      "end_sec": 170,
+      "speaker": "Azza",
+      "start_sec": 165,
+      "text": "جاب ربي ريت كرهبتي قدام الـ lycée، منين عقلتها بالحس متاعها."
+    },
+    {
+      "end_sec": 172,
+      "speaker": "Beji",
+      "start_sec": 170,
+      "text": "صباحكم بالخير."
+    },
+    {
+      "end_sec": 173,
+      "speaker": "Zina",
+      "start_sec": 172,
+      "text": "نهارك زين."
+    },
+    {
+      "end_sec": 174,
+      "speaker": "Slimen",
+      "start_sec": 173,
+      "text": "أهلا بالباجي، صباح الخير."
+    },
+    {
+      "end_sec": 176,
+      "speaker": "Beji",
+      "start_sec": 174,
+      "text": "أنستك بنسيبتك خويا سليمان."
+    },
+    {
+      "end_sec": 177,
+      "speaker": "Slimen",
+      "start_sec": 176,
+      "text": "ينسك يعيشك."
+    },
+    {
+      "end_sec": 179,
+      "speaker": "Beji",
+      "start_sec": 177,
+      "text": "يا أخي أماني لتوا مشات تعدي؟"
+    },
+    {
+      "end_sec": 181,
+      "speaker": "Slimen",
+      "start_sec": 179,
+      "text": "إي يا حسرة من بكري، ماني أنا شيعتها."
+    },
+    {
+      "end_sec": 186,
+      "speaker": "Beji",
+      "start_sec": 181,
+      "text": "عجب شبيك ما عيطتليش؟ ساعة حبيت نعطيها شحنة بالتشجيعات، زيد يقولوا لي أنا وجهي مبروك ياسر."
+    },
+    {
+      "end_sec": 193,
+      "speaker": "Slimen",
+      "start_sec": 186,
+      "text": "يا لطيف خسارة، إن شاء الله غدوة غدوة، غدوة توا قبل ما نشيعها تو نعديها لك تسلم عليها."
+    },
+    {
+      "end_sec": 198,
+      "speaker": "Sboui",
+      "start_sec": 193,
+      "text": "ربي يهديك يا عزوز، حرمت عليا فطور قمقوم!"
+    },
+    {
+      "end_sec": 200,
+      "speaker": "Slimen",
+      "start_sec": 198,
+      "text": "باهي يا باجي باهي."
+    },
+    {
+      "end_sec": 204,
+      "speaker": "Sboui",
+      "start_sec": 200,
+      "text": "أوه! سيدي خويا جاء! توا نرجع نفطر معاك."
+    },
+    {
+      "end_sec": 206,
+      "speaker": "Azza",
+      "start_sec": 204,
+      "text": "لطف منك يا سبوعي."
+    },
+    {
+      "end_sec": 208,
+      "speaker": "Sboui",
+      "start_sec": 206,
+      "text": "صباح الخير غنديدوج!"
+    },
+    {
+      "end_sec": 213,
+      "speaker": "Fadhila",
+      "start_sec": 208,
+      "text": "يا سبوعي! أهلا بعزة! Alors، الـ bambino ça pousse؟"
+    },
+    {
+      "end_sec": 215,
+      "speaker": "Azza",
+      "start_sec": 213,
+      "text": "الحمد لله، لا باس."
+    },
+    {
+      "end_sec": 218,
+      "speaker": "Sboui",
+      "start_sec": 215,
+      "text": "هيا يا سيدي خويا فيسع، الجماعة يستناو فيك على الفطور!"
+    },
+    {
+      "end_sec": 221,
+      "speaker": "Slimen",
+      "start_sec": 218,
+      "text": "لا لا لا لا، ما عينيش، افطروا على رواحكم."
+    },
+    {
+      "end_sec": 224,
+      "speaker": "Sboui",
+      "start_sec": 221,
+      "text": "وحدك سيدي خويا! عزوز، أيا ترجع معايا؟"
+    },
+    {
+      "end_sec": 229,
+      "speaker": "Azza",
+      "start_sec": 224,
+      "text": "لا، عندي ما نعمل، بش نشرب قهوتي في داري."
+    },
+    {
+      "end_sec": 231,
+      "speaker": "Sboui",
+      "start_sec": 229,
+      "text": "على كيفك."
+    },
+    {
+      "end_sec": 234,
+      "speaker": "Azza",
+      "start_sec": 231,
+      "text": "بسلامة خالتي دوجة."
+    },
+    {
+      "end_sec": 234,
+      "speaker": "Fadhila",
+      "start_sec": 232,
+      "text": "بسلامة عزة."
+    },
+    {
+      "end_sec": 237,
+      "speaker": "Sboui",
+      "start_sec": 234,
+      "text": "أختي زينب، شوف شكون جبت لك معايا!"
+    },
+    {
+      "end_sec": 240,
+      "speaker": "Azza",
+      "start_sec": 237,
+      "text": "صباح الخير زينوبتي. صباح الخير ماما."
+    },
+    {
+      "end_sec": 243,
+      "speaker": "Janet",
+      "start_sec": 240,
+      "text": "Ça va، ma chérie؟"
+    },
+    {
+      "end_sec": 246,
+      "speaker": "Azza",
+      "start_sec": 243,
+      "text": "يا لطيف، ما خلتش على أماني!"
+    },
+    {
+      "end_sec": 248,
+      "speaker": "Zina",
+      "start_sec": 246,
+      "text": "أهلا أهلا، صباح الخير."
+    },
+    {
+      "end_sec": 249,
+      "speaker": "Azza",
+      "start_sec": 247,
+      "text": "صباح الخير خالتي."
+    },
+    {
+      "end_sec": 255,
+      "speaker": "Fadhila",
+      "start_sec": 249,
+      "text": "تي اش بيك يا مرا؟ يا أخي ما عادش تنجم تقوم بكري؟ في بالي بيك فخار زمان!"
+    },
+    {
+      "end_sec": 262,
+      "speaker": "Janet",
+      "start_sec": 255,
+      "text": "تهنى فضيلة ma chérie، تعرضت لها أماني قدام الـ lycée، d'ailleurs جابني سليمان."
+    },
+    {
+      "end_sec": 264,
+      "speaker": "Azza",
+      "start_sec": 262,
+      "text": "وحدك يا ماما!"
+    },
+    {
+      "end_sec": 270,
+      "speaker": "Kalthoum",
+      "start_sec": 264,
+      "text": "صباح الخير! مرحبا مرحبا بأمّادوج! وينك؟ واش أحوالك؟ لاباس؟"
+    },
+    {
+      "end_sec": 272,
+      "speaker": "Fadhila",
+      "start_sec": 270,
+      "text": "صباح الخير بـ كلثوم."
+    },
+    {
+      "end_sec": 275,
+      "speaker": "Kalthoum",
+      "start_sec": 272,
+      "text": "أخي، خالي سليمان لتوا ما جاش؟"
+    },
+    {
+      "end_sec": 279,
+      "speaker": "Fadhila",
+      "start_sec": 275,
+      "text": "يا منتي جا، وقال ما عينوش يفطر زادا!"
+    },
+    {
+      "end_sec": 282,
+      "speaker": "Fadhila",
+      "start_sec": 279,
+      "text": "يا ناري على وليدي، محير على بنته."
+    },
+    {
+      "end_sec": 285,
+      "speaker": "Zina",
+      "start_sec": 282,
+      "text": "يا بنتي، أنا ركايبي ترعش!"
+    },
+    {
+      "end_sec": 287,
+      "speaker": "Janet",
+      "start_sec": 285,
+      "text": "كان ترى أنا!"
+    },
+    {
+      "end_sec": 294,
+      "speaker": "Sboui",
+      "start_sec": 287,
+      "text": "أوووه، لو كان تشوفوا ركايبي أنا... من الجوع!"
+    },
+    {
+      "end_sec": 297,
+      "speaker": "Zina",
+      "start_sec": 294,
+      "text": "ها، اش قولكم نحط لكم تو تفطروا؟"
+    },
+    {
+      "end_sec": 300,
+      "speaker": "Azza",
+      "start_sec": 297,
+      "text": "كانك عليا أنا، ما عينيش."
+    },
+    {
+      "end_sec": 304,
+      "speaker": "Fadhila",
+      "start_sec": 300,
+      "text": "بنيتي، أنا مسقمة من عند ربي."
+    },
+    {
+      "end_sec": 307,
+      "speaker": "Janet",
+      "start_sec": 304,
+      "text": "أنا خذيت الـ p'tit déjeuner متاعي."
+    },
+    {
+      "end_sec": 312,
+      "speaker": "Sboui",
+      "start_sec": 307,
+      "text": "وإنا سيدي خويا قال لي برا افطر على روحك!"
+    },
+    {
+      "end_sec": 315,
+      "speaker": "Zina",
+      "start_sec": 312,
+      "text": "سبوعي، على شكون تجد هالهدرة؟"
+    },
+    {
+      "end_sec": 320,
+      "speaker": "Zina",
+      "start_sec": 315,
+      "text": "ما أقواك يا سبوعي كي تبدأ هكا تستنبط في الحكايات."
+    },
+    {
+      "end_sec": 325,
+      "speaker": "Sboui",
+      "start_sec": 320,
+      "text": "وراسك أختي زينب بالجد، اسأل خالتي دوجة مش قال لي قدامك؟"
+    },
+    {
+      "end_sec": 327,
+      "speaker": "Fadhila",
+      "start_sec": 325,
+      "text": "أبوه، وقتاش؟"
+    },
+    {
+      "end_sec": 330,
+      "speaker": "Sboui",
+      "start_sec": 327,
+      "text": "والله خالتي دوجة!"
+    },
+    {
+      "end_sec": 335,
+      "speaker": "Zina",
+      "start_sec": 330,
+      "text": "هيا برك، هيا، أرواح أرواح نحط لك فطورك في الكوجينة، أرواح هيا."
+    },
+    {
+      "end_sec": 339,
+      "speaker": "Zina",
+      "start_sec": 337,
+      "text": "شنو الوقت؟"
+    },
+    {
+      "end_sec": 341,
+      "speaker": "Azza",
+      "start_sec": 339,
+      "text": "تي راهم مزالو كي دخلو."
+    },
+    {
+      "end_sec": 345,
+      "speaker": "Janet",
+      "start_sec": 341,
+      "text": "إيه، تحبوا تبدلوا الجو؟ اش قولكم نخرجوا؟"
+    },
+    {
+      "end_sec": 351,
+      "speaker": "Zina",
+      "start_sec": 345,
+      "text": "والله فكرة! تو نكلم فوفا، نمشيو نعملو شوية shopping، ما فماش خير من الـ shopping ينقص الـ stress."
+    },
+    {
+      "end_sec": 353,
+      "speaker": "Fadhila",
+      "start_sec": 351,
+      "text": "ماشيين وحدكم؟"
+    },
+    {
+      "end_sec": 358,
+      "speaker": "Zina",
+      "start_sec": 353,
+      "text": "أيواه! تحبني نهز سليمان؟ تو أنا نقص من الـ stress وهو يزيد يـ stresser أكثر وأكثر!"
+    },
+    {
+      "end_sec": 360,
+      "speaker": "Fadhila",
+      "start_sec": 358,
+      "text": "أختي وإحنا اش بينا؟ هيا نخرجوا أنا وياك نمشيو للأسواق ونعملو shopping زادا إحنا! نخرجوا، استناني عاد."
+    }
+  ],
+  "scenes": [
+    {
+      "characters": [
+        "Azza",
+        "Amani",
+        "Slimen"
+      ],
+      "end_sec": 33,
+      "location": "Outside the high school (Lycée)",
+      "start_sec": 0,
+      "summary_en": "Azza wishes Amani good luck before her exam while Slimen sobs dramatically as if Amani were leaving to study abroad. Azza teases Slimen for overreacting, and Slimen earnestly advises Amani to breathe, focus, read the exam prompt carefully, and take her time before she heads inside.",
+      "summary_fr": "Azza souhaite bonne chance à Amani avant son examen tandis que Slimen sanglote de façon dramatique comme si elle partait étudier à l'étranger. Azza le taquine sur sa réaction excessive, et Slimen conseille vivement à Amani de bien respirer, de se concentrer, de lire attentivement le sujet et de prendre son temps.",
+      "tags": [
+        "Amani exam",
+        "Slimen crying",
+        "lycée",
+        "Baccalauréat",
+        "أماني تعدي في الامتحان",
+        "سليمان يبكي",
+        "إن شاء الله معومة",
+        "sujet",
+        "nchallah m3awma",
+        "bac tunisie",
+        "lycee"
+      ],
+      "title_en": "Slimen Tearfully Drops Amani Off at Her Exam",
+      "title_fr": "Slimen dépose Amani en larmes devant son lycée"
+    },
+    {
+      "characters": [
+        "Beji",
+        "Sboui"
+      ],
+      "end_sec": 66,
+      "location": "House courtyard",
+      "start_sec": 34,
+      "summary_en": "Beji tells Sboui to go home and promises to return Zina's mobile phone once he fixes it, but Sboui insists on watching because Zina told him to keep an eye on Beji while he tinkers with it. Beji complains he is unappreciated despite his work, admits he only opened and closed the phone so far, and Sboui rushes off hungry for breakfast.",
+      "summary_fr": "Beji dit à Sboui de rentrer chez lui en promettant de rapporter le téléphone de Zina une fois réparé, mais Sboui insiste pour le surveiller sur ordre de Zina. Beji se plaint de ne jamais être apprécié à sa juste valeur, avoue n'avoir fait qu'ouvrir et refermer le téléphone, et Sboui s'empresse d'aller prendre son petit-déjeuner.",
+      "tags": [
+        "Beji phone repair",
+        "Zina portable",
+        "tinkering",
+        "Sboui breakfast",
+        "الباجي يصلح التليفون",
+        "لحمة الكرومة متاكلة ومذمومة",
+        "فطور الصباح",
+        "beji matrix",
+        "portable zina",
+        "réparation téléphone"
+      ],
+      "title_en": "Sboui Supervises Beji Repairing Zina's Mobile Phone",
+      "title_fr": "Sboui surveille Beji en train de réparer le téléphone de Zina"
+    },
+    {
+      "characters": [
+        "Zina",
+        "Fadhila",
+        "Sboui",
+        "Kalthoum"
+      ],
+      "end_sec": 165,
+      "location": "Slimen and Zina's living room",
+      "start_sec": 67,
+      "summary_en": "Zina and Fadhila pray for Amani to do well in her exam, then Zina asks Sboui for her mobile phone and learns Beji took it apart and ruined it beyond repair. Furious over her 600-dinar phone while Fadhila marvels at spending that much instead of buying a stove or fridge, Zina teases Sboui after he startles Fadhila; meanwhile Sboui tries to rush Kalthoum for breakfast so he can head to the clinic office without missing Zina's lavish fruit spread.",
+      "summary_fr": "Zina et Fadhila prient pour la réussite d'Amani, puis Zina demande son téléphone portable et apprend de Sboui que Beji l'a démonté et cassé définitivement. Furieuse pour son téléphone à 600 dinars alors que Fadhila préférerait acheter une gazinière ou un frigo, Zina taquine Sboui qui essaie de presser Kalthoum pour le petit-déjeuner avant d'aller au cabinet sans rater le festin de fruits.",
+      "tags": [
+        "broken phone",
+        "600 dinars portable",
+        "Zina angry at Beji",
+        "breakfast spread",
+        "فندق الغلة",
+        "بربش التليفون وهلكو",
+        "portable بستميات ألف",
+        "gaz frigidaire",
+        "fondaq el ghalla",
+        "kalthoum"
+      ],
+      "title_en": "Zina Learns Beji Ruined Her 600-Dinar Phone While Sboui Waits for Breakfast",
+      "title_fr": "Zina apprend que Beji a détruit son portable à 600 dinars pendant que Sboui attend le petit-déjeuner"
+    },
+    {
+      "characters": [
+        "Azza",
+        "Beji",
+        "Zina",
+        "Slimen",
+        "Sboui",
+        "Fadhila"
+      ],
+      "end_sec": 234,
+      "location": "House entrance and courtyard",
+      "start_sec": 165,
+      "summary_en": "Azza arrives outside remarking on spotting the car at the high school, and Beji greets Slimen, disappointed he missed giving Amani an encouraging pep talk since he believes he brings good luck. Slimen promises Beji can greet Amani tomorrow morning; Sboui banters with Azza, greets Fadhila—who asks Azza about her pregnancy—and fails to convince Slimen to come eat breakfast.",
+      "summary_fr": "Azza arrive en racontant avoir repéré la voiture devant le lycée, et Beji salue Slimen en regrettant de ne pas avoir pu encourager Amani, persuadé de porter bonheur. Slimen lui promet de la voir le lendemain matin, tandis que Sboui taquine Azza, salue Fadhila qui s'enquiert de la grossesse d'Azza, et tente en vain de décider Slimen à venir déjeuner.",
+      "tags": [
+        "Beji good luck",
+        "Azza pregnancy",
+        "bambino ça pousse",
+        "Slimen refuses breakfast",
+        "وجهي مبروك ياسر",
+        "شحنة بالتشجيعات",
+        "خالتي دوجة",
+        "غنديدوج",
+        "beji mbrouk",
+        "lycee"
+      ],
+      "title_en": "Slimen Returns Home as Beji Offers Lucky Wishes for Amani",
+      "title_fr": "Slimen rentre chez lui et Beji veut porter chance à Amani"
+    },
+    {
+      "characters": [
+        "Sboui",
+        "Azza",
+        "Janet",
+        "Zina",
+        "Fadhila",
+        "Kalthoum"
+      ],
+      "end_sec": 360,
+      "location": "Slimen and Zina's living room",
+      "start_sec": 234,
+      "summary_en": "Sboui brings Azza into Zina's living room where Janet has also arrived with Slimen after seeing Amani at the high school, and Kalthoum greets Fadhila. While everyone admits their knees are shaking from exam nerves, Sboui jokes his knees are shaking from hunger, gets called out by Zina for lying about Slimen's orders, and is sent to eat in the kitchen as Zina, Janet, and Fadhila plan shopping trips to relieve stress.",
+      "summary_fr": "Sboui amène Azza dans le salon de Zina où Janet vient aussi d'arriver avec Slimen après avoir croisé Amani devant le lycée, et Kalthoum accueille Fadhila. Alors que toute la famille tremble de stress pour l'examen, Sboui avoue trembler de faim, se fait démasquer par Zina qui l'envoie manger à la cuisine, pendant que Zina, Janet et Fadhila décident de sortir faire du shopping pour décompresser.",
+      "tags": [
+        "shopping therapy",
+        "exam stress",
+        "Sboui hungry",
+        "Janet and Fadhila",
+        "ركايبي ترعش من الجوع",
+        "shopping ينقص الـ stress",
+        "نمشيو للأسواق",
+        "أرواح نحط لك فطورك في الكوجينة",
+        "sboui jaye3",
+        "shopping zina",
+        "khalet janet"
+      ],
+      "title_en": "Family Exam Nerves, Sboui's Hunger Excuse, and Shopping Plans",
+      "title_fr": "Stress familial pour l'examen, faim de Sboui et projets de shopping"
+    }
+  ]
+}

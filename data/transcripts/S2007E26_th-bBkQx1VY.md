@@ -1,0 +1,575 @@
+# S2007E26 — مسلسل شوفلي حل - الموسم 2007 - الحلقة السادسة والعشرون
+
+- **YouTube**: https://www.youtube.com/watch?v=th-bBkQx1VY
+- **Season**: 2007 | **Episode**: 26 | **Duration**: 39:58
+- **Transcript Source**: `audio_transcribed`
+- **Characters**: Slimen, Zina, Fadhila, Fatma, Sboui, Kalthoum, Fouchika, Amani, Janet, Beji, Client, Dalenda, Azza, Guest
+
+**Summary (EN)**: Opening Credits and Theme Song Fadhila Brings Yoyo Pastries to Slimen and Zina Fatma Presents Her Mother's Day Gift List to Slimen Slimen Sends Sboui to Check on the Building Permit Slimen brushes it off saying intention matters Kalthoum asks Fouchika for a job for Sidi Daoud Sboui and Kalthoum trade jabs outside Fouchika's door Kalthoum asks Fadhila to talk to Slimen about a job
+
+**Résumé (FR)**: Générique d'ouverture Fadhila apporte du yoyo à Slimen et Zina Fatma présente sa liste de cadeaux de fête des mères à Slimen Slimen envoie Sboui vérifier le permis de construire Slimen conclut que l'intention compte Kalthoum demande à Fouchika un travail pour Sidi Daoud Sboui et Kalthoum s'échangent des piques devant chez Fouchika Kalthoum demande à Fadhila d'intercéder auprès de Slimen
+
+## Scenes Index
+
+- **[00:00–01:27](https://youtu.be/th-bBkQx1VY?t=0)** — **Opening Credits and Theme Song** (Opening Credits; )
+  - The opening title sequence and theme song of Choufli Hal (2007 season) plays before the episode begins.
+- **[01:27–02:45](https://youtu.be/th-bBkQx1VY?t=87)** — **Fadhila Brings Yoyo Pastries to Slimen and Zina** (Slimen's house (living room); Slimen, Zina, Fadhila)
+  - In the living room at night, Fadhila brings freshly made yoyo pastries for Slimen and Zina while taking a plate to Azza and Sboui. Slimen asks Fadhila to call Sboui because he needs to talk to him, prompting Zina to tease him, and Zina prepares tea to go with the yoyo.
+- **[02:45–04:24](https://youtu.be/th-bBkQx1VY?t=165)** — **Fatma Presents Her Mother's Day Gift List to Slimen** (Slimen's house (living room); Slimen, Fatma, Sboui)
+  - Fatma hands Slimen a list of expensive Mother's Day gifts she wants to buy for Zina—a dress, a handbag, and shoes—and asks whether he will pay by cheque or cash. Slimen refuses to fund the list, jokes with Sboui who arrives during the conversation, and tells Fatma to use her pocket money or give Zina a symbolic gift like a flower.
+- **[04:24–06:00](https://youtu.be/th-bBkQx1VY?t=264)** — **Slimen Sends Sboui to Check on the Building Permit** (Slimen's house (living room); Slimen, Sboui, Zina)
+  - After Fatma leaves, Slimen remembers why he called Sboui and instructs him to go to the municipality first thing in the morning to ask an official named Jbara whether their building permit is ready. Slimen secretly hopes the upper floor gets rejected, Sboui jokes about building two floors downstairs instead, and Zina sarcastically asks if they plan to raise chickens on the roof before refusing the yoyo and tea.
+- **[06:00–06:11](https://youtu.be/th-bBkQx1VY?t=360)** — **Slimen brushes it off saying intention matters** (Slimen's house; Slimen, Unknown)
+  - Closing exchange of a conversation at home where someone remarks on being stingy, and Slimen brushes it off by saying what truly matters is good intention, just as he told Fatma earlier.
+- **[06:20–07:46](https://youtu.be/th-bBkQx1VY?t=380)** — **Kalthoum asks Fouchika for a job for Sidi Daoud** (Fouchika's doorstep; Kalthoum, Fouchika)
+  - Kalthoum knocks on her brother Fouchika's door early in the morning and asks him to help find a job for her unemployed husband Sidi Daoud, complaining that she has to pay for his coffee, cigarettes, and lost Chkobba card games. Fouchika suggests a guard or gardener post, which she dismisses, and urges her to ask Slimen or Taieb instead, though Kalthoum insists Fouchika help and showers him with blessings.
+- **[07:46–08:44](https://youtu.be/th-bBkQx1VY?t=466)** — **Sboui and Kalthoum trade jabs outside Fouchika's door** (Street outside Fouchika's house; Sboui, Kalthoum, Fouchika)
+  - Outside Fouchika's home, Sboui awkwardly greets Kalthoum and mocks her nosiness by asking if she is related to Fouchika or Beji, prompting Kalthoum to snap back with a sarcastic proverb. When Sboui questions why she is lingering nearby, Kalthoum turns the question on him, and Sboui admits he came to ask Fouchika for Mother's Day gift ideas for Fadhila.
+- **[08:46–10:07](https://youtu.be/th-bBkQx1VY?t=526)** — **Kalthoum asks Fadhila to talk to Slimen about a job** (Slimen's house (kitchen); Fadhila, Kalthoum)
+  - Kalthoum greets Fadhila in the kitchen and offers to help with housework, which Fadhila refuses while fondly recalling how her mother and sister-in-law used to finish all chores before sunrise. Kalthoum then asks Fadhila to persuade Slimen to find a job for Sidi Daoud, and Fadhila tells her to wait until Slimen finishes breakfast and settles into his clinic office before approaching him.
+- **[10:07–10:41](https://youtu.be/th-bBkQx1VY?t=607)** — **Slimen and Zina discuss a Mother's Day book gift** (Slimen's house; Slimen, Zina)
+  - Slimen asks Zina about her plans for the day and learns she is heading out to buy a book for her mother for Mother's Day. When Slimen jokingly suggests a French Harlequin romance novel, Zina surprises him by choosing Al-Jahiz's Book of Misers (Kitab al-Bukhala), explaining that her mother got excited about it after hearing Zina describe it.
+- **[10:43–12:00](https://youtu.be/th-bBkQx1VY?t=643)** — **Zina plots a Mother's Day gift prank with Amani and Fatma** (Slimen's house; Zina, Amani, Fatma)
+  - After Fatma finishes a phone call to meet classmates at the library, Zina teases her for waking up early to have fun after the bac blanc. Zina then recruits Amani and Fatma into a scheme to make Slimen look bad on Mother's Day: she will secretly give them money to buy gifts in front of him, asking for a perfume from Salwa's parfumerie for herself while telling them to get cheap Chinese prayer beads from the supermarket for Fadhila.
+- **[12:00–14:42](https://youtu.be/th-bBkQx1VY?t=720)** — **Breakfast banter, bac blanc stress, and family jokes at Slimen's house** (Slimen's house (breakfast table); Fadhila, Slimen, Zina, Janet, Amani, Fatma)
+  - During breakfast at Slimen's house, Fadhila asks who cleans Slimen's office, prompting Zina and Janet to tease him about his secretary Dalenda and exchange proverbs about appearing clean outside while being stingy inside. Amani rushes in eating standing up, talks about claiming a corner seat at the library, and explains that the bac blanc results are delayed because a teacher has not submitted grades yet, causing stress. Fadhila jokes about Amani eating yoyo pastries, Fatma asks for black coffee, and the family banters about Mother's Day, Tata Kalthoum, and a pun on 'tzarrag' (flattering vs. injecting for anemia).
+- **[14:43–17:16](https://youtu.be/th-bBkQx1VY?t=883)** — **Beji asks Fouchika to sell a suspicious prayer rug at the street stall** (Street market stall (nasba); Beji, Unknown, Client)
+  - Whistling down the street, Beji (calling himself Chabrouch in winter and Friguillo in summer) greets market vendor Fouchika and asks him to sell a supposedly Indian/Delhi prayer rug on behalf of an old woman, though Fouchika worries it might be stolen ('mbassia') until Beji threatens to lose his temper. After Beji leaves, a neighborhood passerby asks Fouchika about Beji ('Chabrouch'), warns him to report him to the police for scoping out houses, and mocks Fouchika as 'Rambo'. Fouchika then tries to sell the small rug to the passerby for 25 dinars and later 15 dinars as a Mother's Day gift, but the passerby refuses and jokes he will buy it on Fools' Day.
+- **[17:16–18:00](https://youtu.be/th-bBkQx1VY?t=1036)** — **Slimen ends a phone call and receives Kalthoum at his clinic office** (Slimen's clinic office; Slimen, Dalenda, Kalthoum)
+  - In his clinic office, Slimen finishes a phone call with Si Tayeb, politely declining expensive contacts and saying he prefers staying within his means before telling him to call when he returns to Tunis. Moments later, his secretary Dalenda rings him on the intercom to announce that Kalthoum has arrived. Annoyed at the unexpected visit, Slimen mutters to himself before telling Dalenda to send Kalthoum in and greeting her at the door.
+- **[18:00–19:25](https://youtu.be/th-bBkQx1VY?t=1080)** — **Kalthoum Asks Slimen to Find a Job for Daoud** (Slimen's Clinic Office; Kalthoum, Slimen)
+  - Kalthoum visits Slimen in his clinic office and asks him to help find a job for her husband, Sidi Daoud, who has been unemployed and spending all day hopping between cafés. Slimen complains that Daoud should look for work himself instead of expecting a job to knock on his door while he sleeps, though he reluctantly promises to check if he can find something official.
+- **[19:25–20:16](https://youtu.be/th-bBkQx1VY?t=1165)** — **Zina and Kalthoum Criticize Dalenda's Cleaning** (Clinic Reception Area; Zina, Dalenda, Kalthoum)
+  - In the clinic reception area, Zina remarks that the office needs thorough cleaning rather than careless dusting, and waits with Dalenda for Kalthoum to finish talking to Slimen. When Kalthoum emerges, she agrees with Zina's criticism of Dalenda, pointing out cobwebs in the corners of the office, while Zina makes a pointed comment about hiring a pampered secretary.
+- **[20:16–22:01](https://youtu.be/th-bBkQx1VY?t=1216)** — **Sboui Negotiates a Gift for Fadhila at a Street Stall** (Neighborhood Street Stall; Sboui, Unknown)
+  - Outside near a street stall, Sboui celebrates the news of a new building permit and chats with a local vendor who teases him about always looking for freebies while shopping for a gift for his mother, Fadhila. The vendor brings out a special item priced at 20 dinars cash, refuses credit, and suggests Sboui ask his brother Slimen for a celebratory gift over the building permit so he can pay for it.
+- **[22:01–23:37](https://youtu.be/th-bBkQx1VY?t=1321)** — **Slimen Refuses Sboui Money as Kalthoum Cleans the Office** (Slimen's Clinic & Office; Sboui, Dalenda, Zina, Kalthoum, Slimen)
+  - Sboui rushes back to the clinic hoping to get celebratory money from Slimen for the building permit, while Kalthoum brings cleaning tools and bosses Dalenda around to fetch water. Inside the office, Slimen refuses Sboui's request—calling his frugality tightening the belt—and is shocked to find Kalthoum sweeping cobwebs at Zina's instigation, giving her 15 minutes to finish before his 11:00 appointment.
+- **[23:37–24:00](https://youtu.be/th-bBkQx1VY?t=1417)** — **Sboui Visits Janet and Receives a Cold Greeting from Azza** (Janet's House; Sboui, Janet, Azza)
+  - Sboui knocks on Janet's door, greets her, and asks where Azza is. Janet calls Azza out from her room to tell her Sboui has arrived, and Azza greets Sboui coldly by asking why he came and what he wants.
+- **[24:00–25:28](https://youtu.be/th-bBkQx1VY?t=1440)** — **Sboui Asks Azza for Mother's Day Rug Money** (Slimen's house; Sboui, Azza, Fadhila, Slimen)
+  - Sboui complains that Azza has lost her honeymoon enthusiasm and asks her for 20 dinars from their shared salary to buy a small rug as a Mother's Day gift for his mother Fadhila. Azza refuses to spend that much and claims she does not even have 2,000 millimes on her, teasingly suggesting Fadhila give Sboui the 15 dinars herself. Fadhila praises Sboui's thoughtfulness while scolding Slimen, who dismisses commercial holidays and says his salary barely lasts the month.
+- **[25:28–26:04](https://youtu.be/th-bBkQx1VY?t=1528)** — **Slimen and Zina Argue Over Mother's Day and Commercial Holidays** (Slimen's house; Slimen, Zina)
+  - Slimen tells Zina he no longer recognizes commercial holidays exploited by merchants, sparking an argument over Mother's Day. Zina insists she deserves to be pampered once a year as the mother of his daughters, while Slimen sarcastically lists birthdays, anniversaries, Valentine's Day, Women's Day, and even Lady Diana's accident, complaining about the long wishlist she sent through Fatma. Zina snaps back that the constant arguing has made her lose the spirit of all occasions.
+- **[26:04–26:42](https://youtu.be/th-bBkQx1VY?t=1564)** — **Kalthoum Scrubs Sigmund Freud's Portrait with Bleach** (Slimen's clinic; Kalthoum, Slimen, Dalenda, Sboui)
+  - Cleaning lady Kalthoum proudly tells Slimen how spotless she made his office and how much dirt she cleared out. When Dalenda asks if she cleaned the framed pictures with bleach as instructed, Kalthoum mentions scrubbing the portrait of an old man with a white beard and asks if he is Slimen's relative. Slimen is horrified to realize Kalthoum scrubbed Sigmund Freud's portrait with bleach, while Sboui bursts into laughter.
+- **[26:42–27:46](https://youtu.be/th-bBkQx1VY?t=1602)** — **Sboui Flatters Dalenda and Borrows Coins at Clinic Reception** (Slimen's clinic reception; Dalenda, Sboui, Slimen)
+  - Slimen checks with Dalenda that his papers were not disturbed, tells Sboui to keep quiet until they settle scores later, and orders Dalenda to send patients straight in. Left at reception, Sboui vents to Dalenda that Slimen always has family problems yet blames him, then flatters her as an angel and begs for spare change. Touched, Dalenda gives Sboui all the coins she has on her, thrilled to help him toward his Mother's Day gift.
+- **[27:46–28:48](https://youtu.be/th-bBkQx1VY?t=1666)** — **Beji Tricks Sboui Over Water and Electricity Bill Change** (Slimen's clinic reception; Beji, Sboui, Dalenda)
+  - Handyman Beji arrives at the clinic and asks Sboui to urgently pay his overdue water and electricity bills from two weeks ago, while Sboui counts the 6 dinars Dalenda gave him and calculates he still needs 9 dinars for his rug. Sboui refuses at first, claiming Slimen is in a terrible mood, then agrees on the condition that he keeps the change from the two bills. Beji happily accepts and hands over the 130.500 dinar bills along with the exact amount, leaving Sboui groaning when he realizes there is zero change.
+- **[28:48–30:00](https://youtu.be/th-bBkQx1VY?t=1728)** — **Fouchika Sells Razor Blades and Debates Rug Pricing** (Neighborhood street stall; Client, Guest, Unknown)
+  - At street vendor Fouchika's stall, a female neighbor asks about razor blades for her husband, turns down aftershave, and gets briefly annoyed by Fouchika's joking remark before Fouchika offers a discount. An older man Fouchika calls Dad then arrives and criticizes her selling tactics after learning a customer wanted a small rug earlier that morning but walked away at her 10-dinar price. He urges her to drop the price of the rug to 5 dinars and promises to negotiate with the buyer if he returns.
+- **[30:00–30:13](https://youtu.be/th-bBkQx1VY?t=1800)** — **Street vendor negotiates 5,000 millimes** (Street; Unknown)
+  - A street vendor with a stall (nasba) negotiates with a woman over 5,000 millimes, refusing to sell for less until she agrees to give him the 5,000 millimes and he asks to keep an item as a souvenir.
+- **[30:13–31:39](https://youtu.be/th-bBkQx1VY?t=1813)** — **Sboui tricks Beji over utility bills with Dalenda's help** (Clinic / Beji's shop entrance; Sboui, Beji, Dalenda)
+  - Coached by Dalenda, Sboui uses reverse psychology on Beji regarding paying his electricity and utility bills, warning Beji he will lose Saturday clients if he closes his shop to pay them himself. Beji relents and hands Sboui 5,000 millimes (leaving 4,500 change after a 500 bill), and Dalenda calculates Sboui's total savings at 10,500 millimes before Sboui rushes off.
+- **[31:39–33:05](https://youtu.be/th-bBkQx1VY?t=1899)** — **Sboui buys a rug from Boujika and steals his sandwich** (Street / Boujika's shop; Sboui, Guest)
+  - Sboui runs into Boujika (Guest), who is heading out to pay bills, and admits he only gathered 10,500 millimes for the rug (zarbiya) meant as a Mother's Day gift for Aunt Fadhila. Boujika agrees to sell the rug for 10,500 millimes despite claiming a 5,000-millime loss, and Sboui pays him while sneakily pocketing back 500 millimes for Beji's bill and running off with Boujika's sandwich (kaskrout).
+- **[33:05–34:13](https://youtu.be/th-bBkQx1VY?t=1985)** — **Slimen fumes at clinic as Sboui returns claiming he begged** (Slimen's clinic; Slimen, Sboui, Dalenda)
+  - At the clinic, Slimen fumes to Dalenda that his patient is thirty minutes late and that Sboui has abandoned the reception desk again. Sboui walks in holding Boujika's sandwich and claims he went begging in the street, leaving Slimen exasperated and convinced Sboui is pulling another scheme.
+- **[34:13–36:18](https://youtu.be/th-bBkQx1VY?t=2053)** — **Mother's Day gifts at Slimen's house and Father's Day debate** (Slimen's house; Slimen, Zina, Fadhila, Amani, Fatma, Sboui, Guest)
+  - At Slimen's house for Mother's Day, Amani scolds her friend Hamza (Guest) for teasing her about her 8/20 bac blanc score, then joins Fatma in giving gifts to Zina and prayer beads (sebha) to Fadhila. Slimen grumbles that nobody celebrates Father's Day, prompting Hamza to rattle off its 1910 American history until Slimen kicks him out as 'le Petit Robert', Zina teases Slimen's jealousy with psychiatry jokes, and Sboui bursts in telling Fadhila to close her eyes for his surprise.
+- **[36:00–36:46](https://youtu.be/th-bBkQx1VY?t=2160)** — **Sboui Surprises Fadhila with a Mother's Day Gift** (Slimen and Fadhila's house - living room; Sboui, Fadhila, Slimen)
+  - Sboui blindfolds his mother Fadhila and surprises her with a Mother's Day gift, causing her to burst with joy and shower him with blessings. Turning to Slimen, Sboui playfully teases him about what he bought for their mother and laughs at Slimen's stunned, awkward reaction.
+- **[36:47–37:31](https://youtu.be/th-bBkQx1VY?t=2207)** — **Fatma Gives Zina a Chkobba Deck for Mother's Day** (Slimen and Zina's bedroom; Fatma, Zina)
+  - Fatma approaches Zina, who is still lying in bed, to wish her a happy Mother's Day and hand her a small present. Zina discovers it is a deck of Chkobba playing cards that Fatma bought with her 2,000 millimes, and gently reminds Fatma of her own earlier words that it is the thought and intention that count.
+- **[37:32–38:42](https://youtu.be/th-bBkQx1VY?t=2252)** — **Fadhila Comforts Slimen and Teases Him About Sboui's Gift** (Slimen's house - hallway; Fadhila, Slimen)
+  - Fadhila checks on a visibly upset Slimen, who admits he feels bad because Sboui brought her a Mother's Day gift while he did not. She reassures him that housing, feeding, and always taking her side despite Zina's complaints is the greatest gift a mother could ask for, though she walks back at the last second to playfully tease him that Sboui beat him this time.
+- **[38:42–39:58](https://youtu.be/th-bBkQx1VY?t=2322)** — **Closing Credits and Choufli Hal Theme Song** (Outro / Credits; Unknown)
+  - The episode concludes with the upbeat Choufli Hal closing theme song and end credits rolling after Fadhila's final punchline.
+
+## Full Verified Transcript (Tunisian Dialect + French)
+
+- `[01:30]` **Fadhila**: هاك، شنوة رايكم آ؟
+- `[01:33]` **Zina**: يااا مي فضيلة، إنت علاش هكا تتعبي في روحك؟
+- `[01:36]` **Fadhila**: وهي اللي تدلل كنتها تتعب؟
+- `[01:39]` **Slimen**: شفت يا مهبولة شفت؟
+- `[01:41]` **Fadhila**: نوصل هالصحين لعزة والسبوعي ونرجع نسهر معاكم.
+- `[01:45]` **Zina**: شفت يا مهبول شفت؟
+- `[01:47]` **Fadhila**: ياااه، يعطيني الفرح، نسيت! زينوبة، كا صحنكم في الكوجينة! تسخايل باش نخليكم بلاش؟
+- `[01:55]` **Fadhila**: هذا حد عقلك آ؟
+- `[01:57]` **Slimen**: شفت يا مهبولة شفت؟
+- `[01:59]` **Slimen**: آ أمي، أمي، بالله يعيشك نادي لي للسبوعي حاجتي بيه.
+- `[02:02]` **Fadhila**: والله ما عمل حتى شيء، وكان عمل حاجة راهو ما يقصدش.
+- `[02:05]` **Slimen**: آنا عارف ما عمل حتى شيء... هذا إلى حد الآن ما عمل شيء آ!
+- `[02:11]` **Slimen**: شنوة زينب، كتستنى في صحن اليويو باش يجي وحدو؟ يا ذنوبي كان يخلط قبل نص الليل، هيا.
+- `[02:16]` **Zina**: نعرف، نعرف، أما ما قلتش لإمك باش تعيطلك للسبوعي.
+- `[02:20]` **Slimen**: أووه يعطيك الصحة يا زينب على هالفتنة الفطرية اللي فيك! باهي باهي، جيبو بعد ما يخرجو.
+- `[02:32]` **Slimen**: شنوة زينب؟ ما صبرتش عاليويو؟
+- `[02:35]` **Zina**: تي لا، قلت نعملك كويس تاي، نعديو بيه صحين اليويو.
+- `[02:40]` **Slimen**: يعيشك، يعيشك chérie.
+- `[02:47]` **Slimen**: شنية هذي، استقالتك؟
+- `[02:52]` **Slimen**: روبة، وصاك، وصباط... شنوما هاذم؟
+- `[02:58]` **Fatma**: ياخي ما في بالكش اللي نهار...
+- `[03:00]` **Sboui**: السلام عليكم.
+- `[03:02]` **Slimen**: وعليكم السلام.
+- `[03:04]` **Sboui**: حاجتك بيا سيدي خويا؟
+- `[03:05]` **Slimen**: إي إيه اقعد دقيقة حتى نكمل مع ليستة العجب تاع لالة فطومة. أيوا!
+- `[03:10]` **Fatma**: ما في بالكش نهار الأحد عيد الأمهات؟ هاذوكم ليستة الـ cadeaux اللي باش ناخذهم لماما.
+- `[03:16]` **Slimen**: أووه، خرق العادة إيه!
+- `[03:18]` **Fatma**: معناها موافق؟
+- `[03:19]` **Slimen**: شنو موافق؟ ونزيد نقولك صحيت اللي تفكرت أمك اللي عاناتك تسعة شهور كاملين في كرشها.
+- `[03:27]` **Sboui**: سيدي خويا أنا أمي قاستني سبعة شهور بركة.
+- `[03:30]` **Slimen**: إييه أما لكن قعدنا نعانيو فيك أربعين سنة من بعد، وما زال ما زال.
+- `[03:36]` **Fatma**: ملا غدوة تعطيهملي chèque ولا liquide؟
+- `[03:38]` **Slimen**: اللي هما؟
+- `[03:40]` **Fatma**: فلوس الـ cadeau، papa!
+- `[03:42]` **Slimen**: شنية؟ بالله قلي! توة العيد متاع أمك وإنت اللي باش تهديلها الـ cadeau، وأنا آش مدخلني؟
+- `[03:50]` **Fatma**: منين باش نجيب حقو، papa، الـ cadeau؟
+- `[03:52]` **Slimen**: آه هكاكة، حقك راك لميت مالمصروف متاعك!
+- `[03:57]` **Slimen**: ولا تعرفش كيفاش؟ علاش ما تعمللهاش cadeau symbolique؟ الفايدة في النية راهو.
+- `[04:08]` **Fatma**: آه؟
+- `[04:09]` **Slimen**: وأنا ماماتك نعرفها بالقدا والقدة، حتى كي تهزلها cadeau هكايا نوارة، تفرح بيه.
+- `[04:25]` **Slimen**: حقا، آش تعمل هنا إنت؟
+- `[04:27]` **Sboui**: آه من جد، آش نعملو لهنا؟ خلي نمشي على روحي.
+- `[04:31]` **Slimen**: أووه، حقا oh là là! نسيت بالكل! اقعد، اقعد، اقعد، اقعد.
+- `[04:38]` **Slimen**: شوف سي السبوعي، غدوة عالصباح آ، تمشي للبلدية، وتسأل على واحد اسمو جبارة. وقت اللي توصللو، اسألو عالرخصة حضرتش.
+- `[04:50]` **Sboui**: آآ رخصة البني؟
+- `[04:51]` **Slimen**: لا لا، رخصة القمرق اللي باش نحلو لأمي!
+- `[04:55]` **Sboui**: قمرق؟
+- `[04:56]` **Slimen**: يا ولدي رخصة البني bien sûr!
+- `[05:00]` **Slimen**: إن شاء الله إن شاء الله ما يقبلولناش كالطابق الفوقاني.
+- `[05:04]` **Sboui**: موش مشكل سيدي خويا، نبنيوه زوج لوطة!
+- `[05:08]` **Zina**: والسطح شباش تعمل فيه؟ تربي فيه الدجاج والجرمان آ؟
+- `[05:13]` **Sboui**: تعملتي مبروك أختي زينب، تصبح على خير!
+- `[05:19]` **Slimen**: اسمع، مشيش تقوم مخر، وترصيلي...
+- `[05:25]` **Sboui**: لا سبق الخير سيدي خويا، سبق الخير!
+- `[05:31]` **Slimen**: هيا زينب عاد، قوم جيب لنا كاليويو خل نحفلوها، وخل نشربو كالتاي قبل ما يبرد، هيا!
+- `[05:43]` **Zina**: همم، اليويو ما عادش عيني فيه، والتاي...
+- `[05:46]` **Amani**: آه فهمتك ماما، تحب تعمل فازة لبابا!
+- `[05:50]` **Zina**: إيه فازة كيما تقول أنت، أنا خوذولي parfum من الـ parfumerie متاع سلوى صاحبتي تو نقوللكم عليها، وأمي فضيلة خوذولها...
+- `[05:55]` **Zina**: تي سبحة chinois، هاو كان موجودين في الـ supermarché.
+- `[05:57]` **Amani**: شكت معاك يا ماما.
+- `[06:00]` بخلت عليه.
+- `[06:02]` **Slimen**: آآه... أيا ميسالش ميسالش، ماهو كيما قلت لفاطمة قبيليكا، الفايدة في النية.
+- `[06:23]` **Fouchika**: كلثوم؟ والله لباس؟
+- `[06:27]` **Kalthoum**: صباح الخير. سامحني فجّعت وخيك كان نوّضتك بكري.
+- `[06:30]` **Fouchika**: هكا؟ اللي تفيقوه فجعة تقولوا نوّضتك؟
+- `[06:33]` **Kalthoum**: ويا سي فوشيكة، عدّيت شهرين في تونس نسيت أختك؟
+- `[06:37]` **Fouchika**: باهي باهي تفضّل، شحاجتك؟
+- `[06:40]` **Kalthoum**: آه فوشيكة يا حناني، أنايا جيت قصدتك في قاضية.
+- `[06:44]` **Fouchika**: إن شاء الله خير.
+- `[06:46]` **Kalthoum**: سيدي داود يا فوشيكة!
+- `[06:50]` **Fouchika**: شبيه؟ الدوام لله.
+- `[06:52]` **Kalthoum**: لطف عليه، إن شاء الله محصّن مضمّن، جعلت نهاري قبل نهاره. لا، لمكنتي وخيي البطالة كلاتله جنابه، وزدنا تهرية القهوة والدخان.
+- `[06:58]` **Kalthoum**: تزيد علاش؟ طراح الشكبة اللي يخسرهم ترسيلي في راسي أنايا نخلّصهم.
+- `[07:08]` **Fouchika**: صار!
+- `[07:10]` **Kalthoum**: والله يا فوشيكة، أمس مخلّصة زوز طراح وقجّي.
+- `[07:17]` **Fouchika**: إيه والله، تو نسأل نلقاش بلاصة متاع عسّاس ولا جنّان.
+- `[07:23]` **Kalthoum**: لا لا لا، الجنّان يديه موشو خاطره، موشو خاطره.
+- `[07:27]` **Fouchika**: باهي، تو اللي جايتني بيه أنا، علاش ما مشيتش لخويا سليمان؟ ولا للطيب راجل فوفة؟ موش خير؟
+- `[07:35]` **Kalthoum**: يا فوشيكة، أنت عملت مزية ودبّرتلي خدمة، كمّل مزيّتك ودبّر خدمة لسيدي داود، خويا.
+- `[07:42]` **Fouchika**: باهي باهي، إن شاء الله، إن شاء الله. عيشك.
+- `[07:47]` **Kalthoum**: برّا يفرّحك يا فوشيكة، يا فوشيكة يا ولد ربح، يجعلك وين تقبل تربح، يجعلك عمّار ثمّار، يجعلها خضرة وراك وقدّامك، يا فوشيكة، يا فوشيكة.
+- `[07:54]` **Sboui**: صباح الخير خالتي... ولا لالة، متاع كلثوم.
+- `[07:56]` **Kalthoum**: عاد ناديلي يا خالتي يا هو! خالي السبوعي، وين إن شاء الله على خير الصباح؟
+- `[08:02]` **Sboui**: آآه، حقّا نسيت! ياخي فوشيكة يقربلك شيء؟ أمالا الباجي يقربلك؟
+- `[08:09]` **Kalthoum**: لا، حتى الباجي ما يقربليش، علاش؟
+- `[08:13]` **Sboui**: لا، حبيت نعرف منين جاك التنسنيس!
+- `[08:17]` **Kalthoum**: حتى أنايا ملي ريت كرافتتك موكش تيدي تاد، أي وحايل تقرص ويدك تحتك.
+- `[08:24]` **Sboui**: برّبي يا كلثوم ما زلت تحب باخر؟ كلثوم؟ واش كاتعمل حذايا يا كلثوم؟
+- `[08:29]` **Kalthoum**: وأنت برّبي قولي، شجايبك تفيّق فيا عالصباح، شتحب؟
+- `[08:34]` **Sboui**: آآه، فوشيكة... حبيت يدبّر عليا شنادي لأمي في عيد الأمهات. فوشيكة!
+- `[08:46]` **Kalthoum**: صباح الخير، صباح الخير خالتي فضيلة. تحبّش نعاونك في حويجة؟
+- `[08:51]` **Fadhila**: آه راني أنايا، ما ثمّاش حاجة تنبّزني قد ما واحد يقولّي نعاونك في القضية! هاو لا حراير ولا لوّح.
+- `[08:58]` **Fadhila**: أمي كانت، وحتى مرة سيدي الله يرحمها.
+- `[09:08]` **Kalthoum**: الله يرحمهم وينعّمهم.
+- `[09:10]` **Fadhila**: ما تطلع الشمس إلا دارنا مسيّقة، ممسوحة، الصابون عالشريطة، الفطور فوق النار قريب يطيب.
+- `[09:18]` **Fadhila**: أحنا الصبايا كنّا كي نقوموا نتغشّوا.
+- `[09:22]` **Kalthoum**: تتغشّوا علاش نوّضوكم بكري؟
+- `[09:24]` **Fadhila**: لا! ما نلقاوا ما نعملوا صبحية كاملة، نقلقوا يا شومي.
+- `[09:29]` **Kalthoum**: حسرة... خالتي فضيلة، ياخي كان تحب تعاونيني بالرسمي، كلّملي خالي سليمان يلقاليش خدمة لسيدي داود.
+- `[09:38]` **Fadhila**: وشقام أنا نكلّمه؟ احكي معاه أنت، يحسبوا خوك.
+- `[09:43]` **Fadhila**: سليمان يظهر نرفوزي، أما والله حنين وقلبه باهي.
+- `[09:48]` **Kalthoum**: نمشي نكلّمه توة؟
+- `[09:50]` **Fadhila**: لا يا عاد، خلّيه يفطر الساعة. نكلّمه بعد الفطور؟ ما تكلّموش وهو عالطاولة، تلحق عليه للبيرو.
+- `[09:53]` **Fadhila**: أما خلّيه يرتاح ساعة في بيروه، وقبل ما يدخل مريض، أدخل أنت كلّمه.
+- `[10:01]` **Kalthoum**: شوف برّبي جاه موشو نرفوزي، لا مكنتي يلزمك تقانص في الوقت اللي يبدأ فيه خالي سليمان سارحتله في النوار.
+- `[10:06]` **Fadhila**: برّا حتى أنت!
+- `[10:07]` **Slimen**: آه زينب، شنو برنامجك اليوم؟ خارجة؟
+- `[10:11]` **Zina**: خارجة العشية، ماشية باش نشري كتاب لماما في عيد الأمهات.
+- `[10:15]` **Slimen**: أوووه، حاجة هايلة ياسر هذي! وأنا ننصحك، اشريلها كتاب بالصوري متاع الـ collection Harlequin، sûr يعجب mamie!
+- `[10:24]` **Zina**: زعمة؟ ساعة أنا قلت نشريلها كتاب الجاحظ.
+- `[10:28]` **Slimen**: Ah bon ? من وقتاش أمك تقرأ بالعربي، والجاحظ خاصةً!
+- `[10:34]` **Zina**: Justement، ماني حكيتلها على كتاب البخلاء، ياخي عجبها، شرهت، حبّت نشريهولها.
+- `[10:43]` **Fatma**: OK، باهي تو نتقابلوا في المكتبة. هايا ciao.
+- `[10:47]` **Amani**: صباح الخير ماما.
+- `[10:51]` **Zina**: صباح الخير. ياخي وين على خير؟ مش قلتوا الدروس تاقف بعد الـ bac blanc؟
+- `[10:55]` **Fatma**: تي إيه، ما تفاهمت أنا وأولاد كلاسي باش نتقابلوا نعملوا جو.
+- `[10:59]` **Zina**: آآه، هو أنا نقول شبيها صابحة تسري! كان جت قراية، راك لتوا تشخر.
+- `[11:06]` **Amani**: أنت تلهى بأمورك ما كانش والله...
+- `[11:09]` **Zina**: هيا يزّي تو، شطّو عرك عالصباح! اسمعوني.
+- `[11:13]` **Zina**: ماهو في بالكم اللي غدوة عيد الأمهات، نحبكم تهديولي cadeau ليا و cadeau لأمي فضيلة.
+- `[11:18]` **Amani**: وإيش خص يا ماما، ياخي مش قدّامك بابا ما حبّش؟ وأنا والله ترفر.
+- `[11:26]` **Fatma**: تعرف ماما، ما عندك علاش تحلّفني، خمّمت فيك وفي أمي أمي، ها ماما تعرف المصروف، يا دوبه يخلّطني نص الشهر.
+- `[11:33]` **Zina**: إيه إيه بركة، ما زعمكم كتابداو تتشكاو تتبكاو! تو أنا نعطيكم فلوس الكادوات، والحكاية تقعد بيناتنا.
+- `[11:41]` **Zina**: أما نحبكم تهديوهملنا قدّام بابا، تفاهمنا؟
+- `[12:00]` **Fadhila**: خي سليمان!
+- `[12:02]` **Slimen**: نعم.
+- `[12:03]` **Fadhila**: يا خي بربي مين منظّفلك في بيروك؟
+- `[12:06]` **Zina**: أشكون تحبّو يكون؟ ما هي الكاتبة العزيزة متاعو!
+- `[12:10]` **Zina**: مش هكا سليمان؟ ولاّ juste تنظّفلك الغبرة؟
+- `[12:13]` **Slimen**: لا يا لالة، مريرة في الشهر تعدّي عليه ركلات.
+- `[12:16]` **Fadhila**: إيه شومي يا قلّي، مرة في الشهر وبالركلات هي استرعت!
+- `[12:20]` **Slimen**: أنا بيرويا ديما نظيف وعمره ما يتوسّخ. هاي ça va هكا؟
+- `[12:24]` **Janet**: حتى إنت خي سليمان خويك ذاك الشي، نية رب العالمين، قالّك نظيف من برّا وشحالك من داخل.
+- `[12:30]` **Zina**: قلّي يا كريم من برّا، اشنوّ الشحّة من داخل؟
+- `[12:35]` **Janet**: أوه مدام زينب وخيتي، منين جبتيه ها المثل؟ ما مسطه!
+- `[12:40]` **Slimen**: هذيكا صبحة فاتت صندوق شنان شبوك على الصباح، يا خي لقاتو.
+- `[12:44]` **Amani**: صباح الخير.
+- `[12:46]` **Slimen**: صباح الخير.
+- `[12:47]` **Slimen**: مش قلتلك انتي نحيها السناسة متاع الماكلة بالواقفة؟ أقعد!
+- `[12:50]` **Amani**: مزروبة يا بابا، en plus لازمني نخلط على بلاصة باهية في المكتبة.
+- `[12:55]` **Slimen**: بربي قلّي شمعناتها تخلط على بلاصة باهية في المكتبة؟
+- `[12:59]` **Amani**: معناها بلاصة استراتيجية، ترى فيها شكون داخل وخارج والعباد ما يراوهاش، متركّنة.
+- `[13:05]` **Slimen**: حقا، يا خي طلعت الـ résultat متاع الـ bac blanc ولاّ؟ إشبيك ما تفكرنيش إنت يا بنتي؟
+- `[13:10]` **Amani**: ريت ماهو بابا، قالو ثمّة prof لتوّا ما عطى نوتاتو باش يعملو المعدّل، الله يهديهم ركّبولنا stress.
+- `[13:18]` **Fadhila**: لطف على بنتي مـ stress، ردّ بالك راهو يركّبلك الغزّول.
+- `[13:23]` **Amani**: أنا نقول الفايدة في الـ bac الرسمي راه.
+- `[13:26]` **Slimen**: نعم نعم، والـ bac blanc لواش مجعول؟ مو باش التلميذ يعرف الـ niveau متاعو والنقاط الضعف اللي يلزمو يتداركهم.
+- `[13:34]` **Amani**: كلامك حلو بابا، أما désolée لازمني نمشي.
+- `[13:39]` **Fadhila**: إيه، يا بنتي يزّي من اليويو! كان تكمل هكا ما تقعد عندك حتى نقطة ضعف في بدنك.
+- `[13:47]` **Amani**: Stress يا ماما، stress!
+- `[13:49]` **Zina**: خلّيها تاكل، اليويو متاعي خفيف، يتاكل فوق الشبع.
+- `[13:52]` **Fatma**: أنا والله ماذا بيا على قهوة كحلة تفيّقني.
+- `[13:55]` **Zina**: حكايتي في عمرك هذا وتحبي تشربي القهوة الكحلة؟ مالا كي تكبر شباش تشربي؟
+- `[14:00]` **Fatma**: نشرب البرودو.
+- `[14:02]` **Janet**: والله وكان جيتي بنتي مغنانيني...
+- `[14:05]` **Slimen**: تحب تستبناها؟ أهايكة قدامك، ونزيدك فوق منها شقالة وكسرونة، ريغالو!
+- `[14:11]` **Zina**: بسم الله على بنتي محصّنة، باهيشي، لو كان بمال الدنيا الكل ما نعطيهاش!
+- `[14:16]` **Fatma**: عايشكم يا مي! ما يسالش نمشي مع تاتا كلثوم... أما بعد عيد الأمّهات!
+- `[14:23]` **Zina**: مواه! الحوت على بنتي الحوت!
+- `[14:27]` **Slimen**: حتى إنت زادة تعلمت تزرق كيما أمّك؟
+- `[14:30]` **Zina**: إش به؟ حتى هي تعرف تزرق!
+- `[14:32]` **Zina**: يا حناني، مالا عود زرق لي ع فقر الدم.
+- `[14:35]` **Fadhila**: يا مشومة، عندك فقر الدم؟
+- `[14:37]` **Zina**: ريت يا خالتي فضيلة، الفقر خالط عليا حتى للدم!
+- `[14:46]` **Beji**: فوشيكة! صباح الدوقينة على صباح الخير متاعك!
+- `[14:50]` أهلا بشبروش! يا خويا وينك؟
+- `[14:53]` **Beji**: شبروش؟ هذاكا في الشتاء، أما في الصيف نولّي اسمي فريغيلو!
+- `[14:58]` وأنا نقول شبيه جنابي يقلّصو! يا خويا غطست عيد!
+- `[15:03]` **Beji**: شنوّة غيبة بركة؟ هاي جايك السعادة بابا! شوف ماما، شفت هاذيا الزربية؟ هاذيا من دلهي!
+- `[15:10]` شنوّة؟
+- `[15:11]` **Beji**: من الهند، خويا! صديقي إنت، نحبك تبيعها هاذيا، أنا محصور عندي قضية، تصرّف!
+- `[15:16]` شنوّة؟ مغصور ولاّ العينين عليك ياسر ها الأيامات؟
+- `[15:20]` **Beji**: لا الحمد لله، الأيامات هاذي الأمور مريغلة cinq cinq!
+- `[15:23]` أه بالحق؟ شقولك يا خويا، هاذي راهي سجادة! لا يا بابا، أنا ما نبيعش سجادات ما نعرفش منين جات!
+- `[15:28]` **Beji**: وراس خويا يا فوشيكة، حلال محلّل! هذي متاع العزوزة أمّي ميمة، الحنينة ريتها؟ هاذيكا كلّفتني باش نبيعها لها، تحبّني نشريلها سجادة سعف، فهمتني؟
+- `[15:37]` **Beji**: وهاذيا طريّة شوية، وقت اللي تصلّي يهزّها النوم، مرا كبيرة هي، شدّ تصرّف!
+- `[15:44]` توا ثابت أمورها مريغلة يا ولدي؟ راهي مباسية راه!
+- `[15:48]` **Beji**: أين مباسية؟ أنا نقولك أمورها خمسة على خمسة، خلّيك حديد فوشيكة ما تخافش مـ الحاكم!
+- `[15:53]` إيه مش على الحاكم، أما نخاف نهار آخر راهي واحد يتبشبط...
+- `[15:58]` **Beji**: تشنيا توا فوشيكة؟ تبشبط تفتيري توا؟ تي خلّيها برقبتي بيني بين مولايا أنا!
+- `[16:03]` **Beji**: شنوا هوا كان ما تحبش تبيعها حاجة أخرى وقتها نتغشّش بالحق! باهي، وأنا كي نتغشّش ما تعرف ترجعلي الحساسية متاع الفوارة، وما عادش نحبّ نرى حتى نصبة في الحومة!
+- `[16:10]` باهي وسّع بالك خويا وسّع بالك، قدّاش طالب فيها؟
+- `[16:14]` **Beji**: هاك جيت للصحيح! خوك فريغيلو باللي يبيع رابح.
+- `[16:17]` إيه، وتوا نحاول نشوف كيفاش نبيعها لك.
+- `[16:19]` **Beji**: حنيّن إنت! يا فوشيكة، تبّع فريغيلو تربح الـ gâteau بابا!
+- `[16:22]` **Client**: فوش! فوش! كان عندك شبروش؟
+- `[16:27]` إي.
+- `[16:28]` **Client**: شيريد عندك؟
+- `[16:29]` خذى سيجارو مـ النصبة.
+- `[16:31]` **Client**: ردّ بالك منّو، هذاكا كي تراه حقّك تعلم عليه الشرطة، ذاكا تلقاه جاي يقنّص في دار ولاّ في حانوت!
+- `[16:37]` أنا قانص يا باجي قالو قانص؟ يا ودي مدامني أنا نعسّ لهنا، ما يدور حدّ بالبلاصة!
+- `[16:42]` **Client**: عايشو رامبو!
+- `[16:45]` بيجي بيجي دقيقة! تاخو زربية صغيرة؟
+- `[16:48]` **Client**: فاش قا؟
+- `[16:49]` يا خي في بالكش غدوة عيد الأمهات؟
+- `[16:51]` **Client**: نعم يا خي أنا ميمتك باش تهديها لي؟
+- `[16:53]` تي إيه ماك كنت تعرفي، محسوب حاسبك يا بابا! يا خويا هاو نبيعهالك بـ 25 دينار بركة، خوذها cadeau للمرا!
+- `[17:01]` **Client**: أنا الأعياد هاذي ما تدورش عندي في الدار، على خاطر والحمد لله المرا مش فايقة بيهم!
+- `[17:06]` يا خويا نخليها لك بـ 15 دينار بركة! تي خوذها!
+- `[17:10]` **Client**: اسمع، هاو عيد البوهالية قرب، وقتها توا ناخذها من عندك!
+- `[17:16]` **Slimen**: لا يا سي الطيب يعيشك، ما تشخشبش روحك.
+- `[17:23]` **Slimen**: ما يسالش ما يسالش، توا ندبّر راسي وحدي.
+- `[17:26]` **Slimen**: وزيد الحقيقة صحابك مغلّاوين، وأنا ما نحب نمشي كان على قدّ خطوتي.
+- `[17:30]` **Slimen**: باهي باهي، اسمع كي تروّح لتونس أبقى كلّمني، هاه؟ D'accord، في الأمان.
+- `[17:39]` **Slimen**: Oui، دلندة؟
+- `[17:42]` **Slimen**: شنية؟ كلثوم؟!
+- `[17:46]` **Slimen**: وشـ تحبّ عندي زادة كلثوم؟!
+- `[17:48]` **Slimen**: باهي يلا قلّها تدخل.
+- `[17:53]` **Slimen**: هكاكا، ما ناقصني كان كلثوم أنا تجيني للبيرو!
+- `[17:57]` **Slimen**: آه كلثوم...
+- `[17:59]` **Kalthoum**: آه...
+- `[18:00]` **Kalthoum**: سامحني خالي سليمان كان عطّلتك.
+- `[18:03]` **Slimen**: لا لا ما عطّلتنيش، مو لاباس؟
+- `[18:06]` **Kalthoum**: أنا جيت قاصداتك في قضيّة.
+- `[18:09]` **Slimen**: إي إن شاء الله خير، أقعد أقعد.
+- `[18:14]` **Kalthoum**: سيدي داود يا خالي...
+- `[18:17]` **Slimen**: شبيه سيدك داود؟ تعمل عندي عليه؟
+- `[18:20]` **Kalthoum**: لا لا، نحبّك تدبّرليه خدمة.
+- `[18:24]` **Slimen**: نعم؟ أنا؟
+- `[18:26]` **Kalthoum**: إي إنت، إنت باهي وقلبك حنين، هو كلاته البطالة، وجا سيدي عبد القادر كمّل اثنين أخدم الشناتة رمضى.
+- `[18:36]` **Slimen**: الحقيقة باش نقولّك يا كلثوم، أنا ما عنديش معارف يخدموا، وكان في مقدوري باش نعمل حاجة توّا نقولّك، هذا إذا هو بالحقّ يحبّ يخدم آه!
+- `[18:46]` **Kalthoum**: هو لا محالة كركار، لكن هالأيّامات الكلّ يمرج فيّا يحبّني ندبّرليه خدمة.
+- `[18:52]` **Slimen**: بجاه ربّي توّه موش عوج هذا؟ علاش ما يفركسش خدمة وحده؟
+- `[18:56]` **Kalthoum**: والله مسيكين يسخّف، نهار الكلّ وهو من قهوة لقهوة، فمّاش ما يلقى حدّ يدبّرليه خدمة.
+- `[19:02]` **Slimen**: إي لا، ما كاروش، كارو قعد راقد في الدار، فمّاش ما تجيه خدمة تدقّ عليه الباب!
+- `[19:09]` **Slimen**: باهي يالله، هاو تو نشوف نلقالوشي حاجة مرسّمة.
+- `[19:13]` **Kalthoum**: عيّشك، يا ربّي حنّ، يا ربّي حنّ، يعطي لخالي سليمان على قدّ قلبه بجاه النبي والسيّد علي.
+- `[19:20]` **Slimen**: وإن شاء الله إنتي سيدي داود يولّي على قدّ يديّتك.
+- `[19:25]` **Zina**: ما قلتلكش؟ البيرو هذا يحبّ مسحان متاع حراير، موش مسحة متاع عرايس طبايب!
+- `[19:36]` **Zina**: ياخي ما تقوليش شبيها كلثوم لتوّا؟
+- `[19:39]` **Dalenda**: ياخي ما تعرفهاش كي تحلّ في الحديث؟
+- `[19:43]` **Dalenda**: هاي هاي جات.
+- `[19:47]` **Zina**: ها مشيتلو؟
+- `[19:49]` **Kalthoum**: إيه مشيتلو وقلتليه، والحقيقة متاع ربّي هنّاني.
+- `[19:54]` **Kalthoum**: إيه، أمّا تعرفي madame زينب، عندك الحقّ في اللّي قلتيه على دلندة.
+- `[19:59]` **Zina**: Ah bon?
+- `[20:01]` **Kalthoum**: أوووه، ثبّت في هاك البيرو يا حنانة بكلّو خبابي، هاك العنكبوت معشّش في التراكن.
+- `[20:07]` **Zina**: هذاكا اللّي خادم كاتبة فينو يدبّر راسه.
+- `[20:12]` **Kalthoum**: تعرف كي جيت في بلاصتك شـنعملّها؟ شـنددّي!
+- `[20:16]` **Sboui**: زغرتوش! زغرتوش، زغرت! صايي عطاولو رخصة البني!
+- `[20:22]` أيا خويا مبروك عليكم الشقاء والتعب متاع المرمة الجديدة!
+- `[20:27]` **Sboui**: يعيّشك، كبرّها عندك تتحلّ عليك مرمة كيما نعرف أنا!
+- `[20:31]` لا، إن شاء الله في راسك.
+- `[20:34]` سبوعي! راني فايق بيك كلّ ما تتعدّى من هوني تلهف حويجة.
+- `[20:38]` **Sboui**: أنا؟ وراسك لا، قاعد نثبّت ونشوف ما نلقاشي حاجة تتهدى.
+- `[20:44]` حقّ فكّرتني، ياخي مازلت حاير في الـ cadeau متاع الوالدة؟
+- `[20:49]` **Sboui**: أوه، إش نحكيلك، توّا قلت للنصّ، عملت دورة على الفترينات الكلّ. الصراحة الـ cadeaux موجودين، أمّا الأسوام... تشحط!
+- `[20:58]` باهي خويا، كي نعلمك ونقولّك صايي دبّرتلك cadeau هايل للوالدة؟ دقيقة، أتو نجيبوهولك من داخل.
+- `[21:06]` سبوعي، شوف كيفاش: تدخل معايا ساقي ساقك.
+- `[21:12]` **Sboui**: إيه، والنصبة تخلّيها وحدها؟
+- `[21:14]` يا بابا النصبة وحدها أضمن ماللّي إنت بحذاها! هايا خويا.
+- `[21:18]` ها سبعون، هاي القطعة خويا، جاتني فيها بيعة ما هانتش عليّا، قلت هاذيا ما تستاهلها كان خالتي فضيلة.
+- `[21:26]` **Sboui**: هات نشوف، هات نشوف... أوه! هاذي باش تعجب أمّي... في وجهك... أمّا ما نقولكش تكرديهالي؟
+- `[21:33]` نعم نعم، نكرديهالك، شوف خويا العزيز: القطعة هاذي نحبّ نبيعها فلوسها cash، و ليك إنتي بـ 20 دينار خاطرك معرفة.
+- `[21:40]` **Sboui**: أمّان خويا، ماناش إخوات أحنا؟ منين نجيب أنا عشرين ألف؟
+- `[21:45]` آ دبّر راسك، تسلّف من عند أمّك! - نعم؟ نمشي لأمّي نقولّلها بربّي أعطيني 20 دينار باش نعملّك cadeau؟
+- `[21:50]` وإش مدخّلني أنا يا خويا؟ برّا تسلّف من عند مرتك، ولا تعرف كيفاش؟ إمشي لخوك قولّو يعطيك مبروك الرخصة! زعمة في وجهها؟ شنو هو زعمة؟ مالا علاش مجعول هو المبروك؟ لو كان الواحد ما يدبّرش فيه راسه.
+- `[21:55]` **Sboui**: دقيقة راني جاييك! - شوف سبعون، ما تبطاش خاطر راي تنجّم تجيني فيها بيعة. - لا أمّان حطّها ورا خوك!
+- `[22:01]` **Sboui**: صباح الخير ددّو! - نهارك زين، وينك صباح كامل؟
+- `[22:06]` **Sboui**: اسمع ددّو، سيدي خويا prime، ترحية زيادة، من حينك على خاطر عطاو رخصة البني!
+- `[22:14]` **Zina**: يا إن شاء الله مبروكة! كلّي وحده؟ - إيه، وحده!
+- `[22:18]` **Sboui**: تسمح ندخل نبشّر ونقول مبروك، حتّى لا عشّيت بفلوس، أمّا بعد منّك ليه هاه!
+- `[22:23]` **Zina**: واه، أختي كلثوم شنوّا هذا؟ - شنّي شنّي هذا؟ ظاهر ما تعرفيش الـ matériel النظافة!
+- `[22:28]` **Kalthoum**: كان خالي سليمان وحده، قوليلي فضّيلي البيرو باش ننظّفهولك. - لا، ماهوش وحده.
+- `[22:33]` **Kalthoum**: مالا نبدا بالصالة! هاي، برّي عبّيلي الماء. - أنا؟
+- `[22:37]` **Kalthoum**: ترا يا حنانة نشوف يديّتك ترا! موشهم بالحنّة! فزّي عبّي الماء، فزّي!
+- `[22:43]` **Slimen**: مبروك؟ فاش قام المبروك؟ هاه؟ ياخي الرخصة لي أنا وحدي، ماو إنت زادة باش تبني فوق منّي!
+- `[22:49]` **Slimen**: وي دلندة؟ شنوّا؟ باهي باهي هاني جاي هاني جاي!
+- `[22:54]` **Sboui**: عمري ما كنت نتصوّر مشحاح لهالدرجة!
+- `[22:57]` **Slimen**: مشحاح؟ أنا مشحاح؟ لا يا سيّد، أنا حريص، وهذا يتسمّى كبساس سنتورة!
+- `[23:02]` **Slimen**: يا كلثوم، إش تعمل؟
+- `[23:05]` **Kalthoum**: يا خالي سليمان، يغاضني كيفاش البيرو متاعك الكلّ عنكبوت!
+- `[23:10]` **Slimen**: بجاه ربّي شكون دبّر عليك هالدّبارة؟ أمّي؟
+- `[23:14]` **Kalthoum**: لا، الحقيقة الحقّ متاع ربّي... مرت خالي. - شنوّا؟ مرت خالي؟ - Madame زينب.
+- `[23:20]` **Slimen**: صحّة عليك يا زينب، جيت هاه؟ - نخاف منّك!
+- `[23:24]` **Slimen**: شـقلت شـقلت؟ - موش عليك!
+- `[23:27]` **Slimen**: باهي، وقتاش عندي أوّل rendez-vous؟ - مع الـ 11 docteur.
+- `[23:31]` **Slimen**: Très très bien! إسمع كلثوم، في يدّك ربع ساعة باش تكمّل، ومن بعد تروّح. - تهنّى خالي سليمان. - توّه باش تمشي تعبّي الماء ولا؟
+- `[23:37]` **Sboui**: صباح الخير خالتي جنّات! - صباح الخير! - عزوزتي ويني؟
+- `[23:42]` **Janet**: هاهي في البيت، عزوز! عزّة! هاو السبوعي جا!
+- `[23:51]` **Azza**: آش مجيّبك؟ آش تحبّ؟
+- `[23:56]` **Janet**: واه يا بنيّتي، هكّا...
+- `[24:00]` **Azza**: ...تفرح برويجلك؟
+- `[24:02]` **Sboui**: ريت ما وخذ جنات؟ هاذيكا كي كنا مخطوبين أنا جيت وهي: وينك سبوعتي، نهار كامل ما ريتكشي، وتوا...
+- `[24:08]` **Azza**: وتوا طارت النفحة!
+- `[24:10]` **Sboui**: باهي، هات عشرين ألف حاجتي بيهم.
+- `[24:14]` **Azza**: وأنا آش مدخلني؟
+- `[24:16]` **Sboui**: آش مدخلك؟! ياخي موش إنت قاعدة تتصرفي في شهرينا؟
+- `[24:21]` **Azza**: شهرينا؟ هاه، إللي يسمع يفزع! وإنت شباش تعمل بيهم الفلوس؟
+- `[24:25]` **Sboui**: باش نعمل cadeau لأمي.
+- `[24:27]` **Azza**: علاه؟ ياخي اليوم عيد ميلادها؟
+- `[24:29]` **Sboui**: لا، ماو غدوة عيد الأمهات، باش ناخذ لها زربية صغيرة تسوى عشرين ألف.
+- `[24:35]` **Azza**: أوه! وإنت لازم عليك cadeau غالي؟ شوف ما أرخص!
+- `[24:39]` **Sboui**: باهي هات خمسطاش، تو تطيح خمسة.
+- `[24:42]` **Fadhila**: ريت ما؟ هاوكا هو لاخره يخمم يهدي حويجة لأمه، موش كيفك إنت لا تهدي لا تخلي شكون يهدي.
+- `[24:48]` **Slimen**: أنا هالأعياد متاع الكوّرة هاذوما ما نأمنش بيهم، تي هي شهريتي يجعلهاش توصلني لآخر الشهر.
+- `[24:57]` **Sboui**: آش معناها؟ ماكش باش تعطيني حق ال cadeau؟
+- `[25:00]` **Azza**: لا! على خاطرني أنا بيدي ما عنديش حقه هال cadeau، لو كان تهزني وتنفضني ما تلقاش فوقي أكثر من ألفين فرنك.
+- `[25:08]` **Sboui**: باهي موش لازم، آتو ندبر راسي!
+- `[25:11]` **Azza**: آه تعرفشي كيفاش؟ مادام نانا عذرتك وحاسة بيك، علاش ما تعطيهم لكشي هي الخمسطاش ألف؟
+- `[25:15]` **Sboui**: بجاه خالتي جنات... هي هات هات!
+- `[25:21]` **Fadhila**: واه، ياخي هو الفايدة كي تبدا الهدية غالية؟ أنا كان جيت في بلاصتك ناخو من عندها الألفين وناخو بيهم هدية، تي الفايدة في النية.
+- `[25:28]` **Slimen**: يا زينب، قلت لك ألف مرة إللي الأعياد هاذوما إللي يستغلوهم التجار أنا ما عادش نستعرف بيهم.
+- `[25:34]` **Zina**: حتى عيد الأمهات؟ هاه؟ حتى مرة في العام باش تفرح أم بناتك وتدللها، لا؟
+- `[25:41]` **Slimen**: أمان يا زينب! موش نفرح بيك في عيد ميلادك، في عيد ميلاد عرسنا، في عيد الحب، في عيد المرأة... ما زال لنا كان عيد l'accident إللي عملته Lady Diana ما احتفلناش بيه!
+- `[25:50]` **Zina**: هاه، زيد اجبد عليا بالمرتاح، زيد!
+- `[25:52]` **Slimen**: ما لا شنو ما عندو؟ بعثت لي liste طويلة وعريضة مع فاطمة! تي حتى من symbolique والروح متاع الحكاية تتفقد!
+- `[26:00]` **Zina**: هاه، أنا بيدي حتى من الروح متاع المناسبات الكل فقدتها!
+- `[26:04]` **Kalthoum**: يا خالي سليمان! وكان ريت ال bureau كيفاش رجعته لك، يبقص بقصان! وكان شفت الوسخ إللي خرجته، تقول تكذب!
+- `[26:14]` **Slimen**: همم... حاشاك يا لالة.
+- `[26:19]` **Dalenda**: آه كلثوم، حكيت الكواتروات بال javel كيما وصيتك؟
+- `[26:23]` **Kalthoum**: شني حكيت؟ استنى، ثم كواترو متاع شايوبة لحيته بيضة... خالي سليمان، ياخي يقرب لك؟
+- `[26:30]` **Slimen**: شنوة؟ شنوة؟ ما تقول ليش حكيت الكواترو متاع Freud بال javel؟!
+- `[26:35]` **Sboui**: (يضحك)
+- `[26:42]` **Dalenda**: تعرفني سبوعي، وراس خويا كان جا عندي ما شدتش عليك.
+- `[26:48]` **Slimen**: دلندة، وصيتك كلثوم ماو باش ما تفرعس ليش أوراقي؟
+- `[26:51]` **Dalenda**: إيه docteur، قعدت واقفة نعس عليها، وأنا نظمت لك ال bureau متاعك.
+- `[26:55]` **Slimen**: والله لا يعطينا ما يغلبنا.
+- `[26:58]` **Sboui**: آمين.
+- `[26:59]` **Slimen**: اسكت! المفاهمة معاك بعد إنت!
+- `[27:02]` **Sboui**: علاه، ياخي ش عاد عملت؟
+- `[27:05]` **Slimen**: ما نذكرش! أما حسك ما نحبش نسمعه! دلندة، كي يجي ال patient دخله direct، d'accord؟
+- `[27:10]` **Sboui**: ريت ماو ددو؟ هاوكو قدامك، ما عندي ما عملت له.
+- `[27:14]` **Dalenda**: تي وسع بالك، تلقاه عندو شوية مشاكل في الدار.
+- `[27:17]` **Sboui**: كل يوم عندو مشاكل، مع مرته، مع بناته، مع خوه، وبعد يقولوا أنا صاحب المشاكل!
+- `[27:23]` **Sboui**: إنت، إنت ملايكة تدبي على الأرض!
+- `[27:27]` **Sboui**: دبّر بربي في وجهك ددو... ما لا شي؟ ما عندك حتى فرنك؟
+- `[27:35]` **Dalenda**: تعرفش كيفاش؟ هاو آش عندي، خوذهم وإنت وزهرك.
+- `[27:41]` **Sboui**: وحدك يا ددوس!
+- `[27:46]` **Beji**: أهلاً بأختي ددو... سبوعي، حاجتي بيك بقضية.
+- `[27:51]` **Sboui**: من بعد من بعد، حتى نكمل نحسب!
+- `[27:53]` **Beji**: هي قضية مستعجلة باش تخلص لي فاتورات الماء والضوء، الأجل متاعهم وفى عندو جمعتين.
+- `[27:57]` **Sboui**: إيه وإنت علاش خليتهم لتوا؟
+- `[27:59]` **Beji**: إيه، الله غالب، ما نسيتهم.
+- `[28:01]` **Sboui**: يا ودي سامحني، ما نجمش نتحرك من هونيا، سيدي خويا الدجاج الأكحل داير بيه، ولا عمره عتب من جيهة المكينة والحاكم!
+- `[28:07]` **Beji**: شنوّة سبوعي؟ من وقتاش وليت تخاف من خوك؟
+- `[28:11]` **Dalenda**: هاو المشاكل باش تبدا!
+- `[28:13]` **Sboui**: ددو، هاذوما يجو محسوب ستة آلاف... بصح قداش مازال لي؟
+- `[28:17]` **Dalenda**: ارتاح، مازال لك محسوب تسعة آلاف!
+- `[28:20]` **Sboui**: الجو!
+- `[28:21]` **Beji**: هي آش قلت سبوعي؟
+- `[28:23]` **Sboui**: باجي، تحب نخلص الفاتورات؟ أما على شرط، ناخو الباقي متاع زوج فاتورات هاه!
+- `[28:29]` **Beji**: مشات معاك! إيه سيدي، هام الزوج فاتورات: يجيو مية وثلاثين دينار وخمس مية. هاذوما مية وثلاثين، وهذي الخمس مية.
+- `[28:37]` **Sboui**: باجي... والباقي؟
+- `[28:41]` **Beji**: الباقي ماو تفاهمنا باش تاخذه إنت!
+- `[28:44]` **Sboui**: أييي!
+- `[28:52]` **Client**: فوشيكة! يا فوشيكة!
+- `[28:56]` **Guest**: أهلاً بجارتي! آش تحب نعطيك لالة؟
+- `[28:59]` **Client**: قل لي، زعما هاللامات متاع الحجامة هاذوما باهين؟
+- `[29:02]` **Guest**: شنوة باهين! وعندي زادة l'after-shave!
+- `[29:06]` **Client**: لا، أنا ال monsieur ما يبدلش ال after-shave متاعه.
+- `[29:09]` **Guest**: آه، صار هما اللامات لل monsieur؟
+- `[29:12]` **Client**: مالا لشكون؟
+- `[29:14]` **Guest**: عندكش تتذومر حصيله، خلي لاماتك عندك، هاوكا كثر ربي كان نصب! شبيك تغششت يا جارتي؟ تي ايجا نفذلك معاك، ايجا تو نعمل لك فيهم سوم!
+- `[29:22]` شيكة! هاه، ما بعتش الزربية؟
+- `[29:26]` **Guest**: هاكا، دق وشق! ياخي وقتاش جبت إنت؟
+- `[29:30]` تي ما أنا مزروب، أما شوف، كنت نسمر فيك غادي وشفتك كيفاش تبيع، يظهر لي التكتيك متاع البيعان متاعك كعبة لا!
+- `[29:38]` **Guest**: آه، شكون قال لك؟ ساعة الصباح بركة شافها client وشها عليها، كي قلت له إللي هي بعشرة آلاف استغلاها.
+- `[29:46]` تبيع normal بخمسة.
+- `[29:49]` **Guest**: إيه، نبيعها بخمسة؟
+- `[29:51]` إيه، ماشي خمسة توة!
+- `[29:53]` **Guest**: نعم نعم؟ وشكون يضمن لي بابا إللي الشاري باش يرجع يشريها بخمسة آلاف؟
+- `[29:57]` تي normal، وقتها تعيط لي نحكي معاه بالضبط ونوريك فيه، أما توة ما تـ...
+- `[30:00]` ما نيش ماشي بخمسة آلاف، خاطر يظهرلي باش نهزّ النصبة نبيعها في الثنية ونورمال، باهي؟
+- `[30:06]` ما تتغشّش، باهي باهي ها تو نعطيك خمسة آلاف، ها يا خويا.
+- `[30:10]` يا حنين إنت... تفضّل.
+- `[30:11]` وهذيا خلّيها عندي souvenir، باهي؟
+- `[30:13]` **Dalenda**: أهو جا، اعمل كيما قلتلك، تفاهمنا؟
+- `[30:15]` **Sboui**: باهي أوكي.
+- `[30:17]` **Beji**: شنوة السبوعي، تو ما مشيت؟
+- `[30:19]` **Sboui**: شنوة باجي، ياخي موش تفاهمنا باش نخلصهم لك وناخو الباقي؟ ها تو نخلصهم لك!
+- `[30:22]` **Beji**: اش فاش تستنى، برّا امشي تو! ماك تعرف خدمتي بالضو، كان يقصّوها عليّ ما عاد ننجم نعمل حتى شيء!
+- `[30:29]` **Beji**: إيه، احنا موش متفاهمين ولاّ؟ والكلمة كلمة ولاّ؟
+- `[30:34]` **Sboui**: أما ما تفهمناش وقتاش!
+- `[30:36]` **Beji**: آه؟ موش قلت لك مزروب بيهم؟
+- `[30:38]` **Sboui**: إيه، يزّي هذاكا، أنا مانيش مزروب، في العقل تو نخلصهم، أما نوعدك باجوش نخلصهم من هنا لآخر الجمعة الجاية.
+- `[30:44]` **Beji**: موش لازم، تو نسكّر الحانوت نمشي نخلصهم وحدي!
+- `[30:47]` **Sboui**: حتى أنا قلت آش باش تقولها... إيه باهي، شد بجبوج هاو فاتوراتك، أما ما تنساش راهو اليوم نهار السبت، تسكّر الحانوت قبل ما تخسر الكليونات متاعك.
+- `[30:55]` **Sboui**: باجي، تحب نخلصهم لك؟
+- `[30:57]` **Beji**: إيه.
+- `[30:58]` **Sboui**: وتقعد في حانوتك مرتاح؟
+- `[30:59]` **Beji**: إيه.
+- `[31:00]` **Sboui**: ما تشقاش وتجي...
+- `[31:01]` **Beji**: أمان يا سبوعي، وليت كيفهم...
+- `[31:04]` **Sboui**: شكونهم باجي؟
+- `[31:05]` **Beji**: نخصّ الجماعة لي كيفي... صحة ليك، غلبتني وزيد سخّفتني!
+- `[31:10]` **Beji**: شد، هاذيكا الـ 500، شد هاي 5000، الباقي 4500 خليهم عندك.
+- `[31:16]` **Sboui**: واو الجو!
+- `[31:18]` **Beji**: هيا، فاش تستنى قبل ما يسكّروا؟
+- `[31:20]` **Sboui**: باهي!
+- `[31:21]` **Sboui**: ددّو، زعما تو قدّاش ولاّ عندي؟
+- `[31:24]` **Dalenda**: ماني قلتلك ما عادش تعب مخيخك، يطلعو بالمحسوب متاعك 10500.
+- `[31:29]` **Sboui**: أووه! تي موش ساعة 15000! ددّو، خلّ نمشي نخلص الفاتورات ونرجع.
+- `[31:36]` **Dalenda**: ما تبطاش.
+- `[31:38]` **Sboui**: باهي.
+- `[31:45]` **Sboui**: طبعون؟ ياخي وين ماش؟
+- `[31:48]` **Guest**: ماشي نخلص فاتورات.
+- `[31:50]` **Sboui**: صحة ليك!
+- `[31:52]` **Guest**: آيا، الحمد لله. قلّي...
+- `[31:55]` **Sboui**: آه؟
+- `[31:56]` **Guest**: ياخي آش عملت في الزربية؟
+- `[31:58]` **Sboui**: ما شفت شيء بوجيكة، ما دبّرت كان 10500.
+- `[32:03]` **Guest**: آكاهو؟ باهي يا سيدي، على خاطر الـ cadeau باش يكون لخالتي فضيلة، أنا مستعد باش نبيعلك الزربية بـ 10500.
+- `[32:16]` **Guest**: تعرف والله يا سبوعي، وراسك إنت دافع فيها 5000 من جيبي.
+- `[32:22]` **Sboui**: واحدك يا بوجيكة، المزية متاعك هذيا ما ننساهالكش طول عمري!
+- `[32:26]` **Guest**: ياخي عاد، ماناش صحاب ولاش مجعولين كان الواحد ما يستحقّهمش وقت الحاجة، هيا اطلع بيهم هات.
+- `[32:34]` **Sboui**: إيه... استنى استنى!
+- `[32:37]` **Guest**: شنوة هذي؟ هات شد.
+- `[32:41]` **Sboui**: هاذوما محسوب 6000، آه، هاو الباقي، هاذيا الباقي، voilà، ونعاود ناخو 500 هاذوما للفاتورة.
+- `[32:51]` **Guest**: سبوعي، ما فهمتش شيء...
+- `[32:56]` **Sboui**: الزربية وين هي؟
+- `[32:58]` **Guest**: هايكة لداخل.
+- `[33:00]` **Guest**: سبوعي، كاسكروتي!
+- `[33:03]` **Sboui**: نقولك عند الله!
+- `[33:06]` **Slimen**: آه دلندة، ياخي تو ما جا الـ patient؟ نص ساعة retard عندو، تشبهو مكى العباد ياخي نخدم عندو أنا؟
+- `[33:17]` **Slimen**: وسي السبوعي وين غبر ياخي؟ مسيّب bureau-ه وبايحا بلفتة هكاكا، زعيم كان النهار الكل، هات خميّس، هات عاشور، هات...
+- `[33:28]` **Slimen**: آه... أهلا بسي السبوعي، يا مرحبا يا مرحبا! وين كنت بابا؟
+- `[33:35]` **Sboui**: تحب تعرف وين كنت سيدي خويا؟
+- `[33:38]` **Slimen**: ماذا بيا.
+- `[33:39]` **Sboui**: ما من شوية كنت اللوطة في بلاصة الطلبة، مدّيت يدي قريب نتعلّق.
+- `[33:43]` **Slimen**: شنوة شنوة؟
+- `[33:44]` **Sboui**: إيه، والمارة شوف لا عباد اش عطاوني: كاسكروط، وهاذم، ها!
+- `[33:50]` **Slimen**: آه، ماشي، شوف... ريت يا دلندة؟ ريت هاوكا قدامك شفت آش نعاني؟
+- `[33:56]` **Slimen**: توا سيادتو يسخايبني أنا سيدي تاتة، جدّت عليا حكاية الطلبة! يالا ندرا شنيا العملة اللي عملها هذاكا، الله يهديك يا أمي.
+- `[34:18]` **Amani**: اسمع حمزة، شفيك تجبد عـ résultat متاع الـ bac blanc؟
+- `[34:21]` **Guest**: ساعة قلت لداركم ملّي جابت 8 معدّل؟
+- `[34:25]` **Amani**: من غير ما تنقّب جناب الطفل، في بالي بيك خليتني فضيحة قدام صحابك! تي اسكت عليا إنت!
+- `[34:32]` **Fatma**: Salut!
+- `[34:35]` **Amani**: Salut! عسلامة!
+- `[34:36]` **Guest**: صباح الخير طاطا، صباح الخير طاطا.
+- `[34:39]` **Slimen**: صباح الخير!
+- `[34:41]` **Amani**: ياخي وين هي أميامي؟
+- `[34:42]` **Slimen**: في بيتها.
+- `[34:43]` **Amani**: أميامي! إيجا أمان دقيقة حاجتي بيك!
+- `[34:47]` **Amani**: ماما، هذايا cadeau خذيتولك أنا وفاطمة.
+- `[34:51]` **Zina**: يوه، merci يعيشكم، تفكّرتوني، merci!
+- `[34:56]` **Amani**: كل عام وأنت حية بخير ماما.
+- `[34:58]` **Zina**: يعيشك يعيشك، فطومة إيجا بوسني! vraiment merci، يعطيكم الصحة، الحصيلو وحدكم!
+- `[35:06]` **Fadhila**: آ نعم، عيطتولي؟
+- `[35:08]` **Fatma**: إيه أميامي، اليوم عيد الأمهات، هذايا cadeau سبحة شريتهولك أنا وأماني.
+- `[35:14]` **Fadhila**: يا ربي فضّل لي بنياتي، يعيشو! إيجا أمي بوسني إيجا، يا ربي ينجّحكم إن شاء الله! شوف محلاها، تهبل!
+- `[35:22]` **Slimen**: إيه باهي، لو كان جا فما عيد الآباء، راكم ما عملتولوش هالقوق هذا الكل!
+- `[35:28]` **Guest**: لا لا، موجود عيد الآباء فما!
+- `[35:31]` **Slimen**: Ah bon ?
+- `[35:32]` **Guest**: إيه، يحتفلو بيه كل ثالث نهار متاع أحد من كل شهر جوان.
+- `[35:37]` **Slimen**: ملا لازم حكاية جديدة وأنا ما في باليش بيها.
+- `[35:42]` **Guest**: لا لا بالعكس، عندها برشا، هذي بداوها الأمريكان عام 1910، بالضبط بالضبط نهار 19 جوان.
+- `[35:50]` **Slimen**: أماني، فاطمة، هيا هزّو الـ Petit Robert معاكم وفرقو عليا ها العرضة!
+- `[35:55]` **Amani**: هيا قوم قوم حمزة هيا.
+- `[35:58]` **Zina**: اش بيك تتكوش إنت؟ تي ذاكا تلقاه عيد الأمهات ما يوالموش...
+- `[36:00]` **Sboui**: غمّضهم بالكدا.
+- `[36:01]` **Fadhila**: هاني مغمّضين.
+- `[36:02]` **Sboui**: ممّا ما تحلّهمش!
+- `[36:03]` **Fadhila**: ما حلّيتش.
+- `[36:04]` **Sboui**: ممّا ما تغزرش هاه!
+- `[36:05]` **Zina**: الحالة هذيا تعرفها موجودة في الـ psychiatrie، أما الحق نسيت اسمها.
+- `[36:05]` **Fadhila**: ما غزرتش.
+- `[36:09]` **Sboui**: أغزر توّا، أغزر! أغزر!
+- `[36:12]` **Fadhila**: يااي! ما أحلاها! شه شه شه مزيّنها!
+- `[36:13]` **Sboui**: أمي!
+- `[36:15]` **Fadhila**: أنعم؟
+- `[36:16]` **Sboui**: غمّض عينيك غمّض غمّض! ها!
+- `[36:16]` **Sboui**: عيد الأمهات متاعك مبروك أمّي!
+- `[36:19]` **Fadhila**: يسلّملي يديك يا بابا يزيد في رزقك، يا بابا يزيد في زادك، يفضّلك، تعيش وتجيب يا بابا، تعيش وتجيب!
+- `[36:28]` **Sboui**: ها سيدي خويا! هوّ أنت آش خذيت لأمّي؟
+- `[36:39]` **Sboui**: شبيك؟ لا باس سيدي خويا؟
+- `[36:47]` **Fatma**: نانا!
+- `[36:49]` **Zina**: هاني هوني.
+- `[36:51]` **Fatma**: واه، ياخي توّا مازلت قاعدة في الفرش؟
+- `[36:54]` **Zina**: آش تحبّني نعمل؟
+- `[36:57]` **Fatma**: تا تا تا تا! عيدك مبروك!
+- `[37:02]` **Fatma**: شفت نانا، حتّى أنا زادة ما نسيتش عيد الأمهات.
+- `[37:06]` **Zina**: زايد معاك، حتّى الكلّ، عالذمّة ما تنسانيش! يعيش بنتي يا ربّي!
+- `[37:13]` **Zina**: شنوّا هذا؟ شكوبّة؟
+- `[37:16]` **Fatma**: إيه نانا، هذاكا آش نجّمت نشري بالألفين اللّي عندي.
+- `[37:21]` **Zina**: واه، ياخي نسيت روحك آش قلت؟ مو الفايدة في النيّة!
+- `[37:36]` **Fadhila**: سليمان، آش بيك بابا؟
+- `[37:39]` **Slimen**: شيء أمّي.
+- `[37:41]` **Fadhila**: تخبّي على أمّك؟ قلّي يعيش ولدي.
+- `[37:47]` **Fadhila**: غاضتك كيفاش سبوعي جاب لي هديّة وأنتِ لا؟
+- `[37:51]` **Slimen**: إيه.
+- `[37:54]` **Fadhila**: شوف سليمان، سبوعي هذي أوّل مرّة يهدي لي فيها حاجة.
+- `[37:59]` **Fadhila**: وأنتِ، عمرك كامل مسكّنّي حذاك، تكسي وتوكّل وتشرّب، وقد ما مرتك مرجتك، ديما تجي من حميتي.
+- `[38:07]` **Fadhila**: موش هذي أعزّ هديّة تستنّاها لمّيمة من ولدها؟
+- `[38:11]` **Slimen**: يا أمّي هذا كلّ ماهوش مزيّة راهو.
+- `[38:13]` **Fadhila**: مزيّة ونصّ!
+- `[38:16]` **Fadhila**: آه يزّينا من الكلمات الفارغة عاد، ومن الهدايا. الاثنين أولادي وكيف كيف. أرجع اقعد حذانا يعيش ولدي، هيا!
+- `[38:24]` **Slimen**: باهي أمّي هاني خالط وراك.
+- `[38:31]` **Fadhila**: سليمان!
+- `[38:33]` **Slimen**: آه أمّي؟
+- `[38:34]` **Fadhila**: نقلّك حاجة؟
+- `[38:36]` **Slimen**: همم؟
+- `[38:37]` **Fadhila**: الحقّ الحقّ، المرّة هذي سبوعي غلبك! جاب هديّة وأنتِ لا!

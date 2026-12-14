@@ -1,0 +1,535 @@
+{
+  "lines": [
+    {
+      "end_sec": 5,
+      "speaker": "Zina",
+      "start_sec": 0,
+      "text": "ممم... بربي علاش هكا رقدت مالثلاثة متاع الصباح... خليني من بعد أمان."
+    },
+    {
+      "end_sec": 12,
+      "speaker": "Slimen",
+      "start_sec": 5,
+      "text": "يا زينب قوم عندي ما نحكي معاك حكاية هامة راهي، ومن بعد ارجع ارقد."
+    },
+    {
+      "end_sec": 16,
+      "speaker": "Slimen",
+      "start_sec": 12,
+      "text": "Bon زينب، أنا شاهي نستبناو وليد."
+    },
+    {
+      "end_sec": 22,
+      "speaker": "Zina",
+      "start_sec": 16,
+      "text": "شنوة؟ إنت توا اللي كنت تتكلم ولا أنا كنت نحلم؟"
+    },
+    {
+      "end_sec": 26,
+      "speaker": "Slimen",
+      "start_sec": 22,
+      "text": "لا لا أنا أنا، أنا بجودي."
+    },
+    {
+      "end_sec": 34,
+      "speaker": "Slimen",
+      "start_sec": 26,
+      "text": "شوف زينب، السبوعي ما في حالوش، وهاك خايف يطرطر من حكاية التوامة."
+    },
+    {
+      "end_sec": 43,
+      "speaker": "Slimen",
+      "start_sec": 34,
+      "text": "قلت لو كان إحنا ناخذوا وليد حتى نربيوه، ها؟ هاوكا بوه وأمه يبداو بحذاه، وإحنا نربيوه."
+    },
+    {
+      "end_sec": 47,
+      "speaker": "Slimen",
+      "start_sec": 43,
+      "text": "مش كنت ديما تقولي إنت شاهية تجيب وليد؟"
+    },
+    {
+      "end_sec": 55,
+      "speaker": "Zina",
+      "start_sec": 47,
+      "text": "إي، أما زعمة السبوعي يرضى لك؟ و surtout أمك؟"
+    },
+    {
+      "end_sec": 64,
+      "speaker": "Slimen",
+      "start_sec": 55,
+      "text": "يا بنتي السبوعي تهنى، إنت بالعكس إحنا نربحوا فيه ثواب، وكان وافق هو أمي مش مشكلة ما تقولش لا."
+    },
+    {
+      "end_sec": 73,
+      "speaker": "Zina",
+      "start_sec": 64,
+      "text": "تعرف، أنا بيدي من حبالة عزة وحبالة فوفة، شرهت على وليد."
+    },
+    {
+      "end_sec": 83,
+      "speaker": "Slimen",
+      "start_sec": 73,
+      "text": "مممم يا وحيدة قول تحب تعمل سهرية كما اللي عملتها فوفة!"
+    },
+    {
+      "end_sec": 87,
+      "speaker": "Zina",
+      "start_sec": 83,
+      "text": "إي، علاش لا."
+    },
+    {
+      "end_sec": 94,
+      "speaker": "Slimen",
+      "start_sec": 87,
+      "text": "مالا متفاهمين أه؟ اسمع مالا، اتوا باش نحكي أنا والبنات وإنت اخلط عليا للفطور، d'accord؟"
+    },
+    {
+      "end_sec": 96,
+      "speaker": "Zina",
+      "start_sec": 94,
+      "text": "حاضر عزيزي."
+    },
+    {
+      "end_sec": 105,
+      "speaker": "Sboui",
+      "start_sec": 96,
+      "text": "آه! شنوة عزوزتي كاهو؟ ما تقوليش رجعنا لـ régime فوفة؟"
+    },
+    {
+      "end_sec": 114,
+      "speaker": "Azza",
+      "start_sec": 105,
+      "text": "لا، أما قاعدة نستحفظ، يلزمنا نبداو نحزقوا السنتورة من توا، إيمالا باش نجموا نقاوموا المصروف اللي يستنى فينا."
+    },
+    {
+      "end_sec": 121,
+      "speaker": "Sboui",
+      "start_sec": 114,
+      "text": "أوه يا ربي شعملت، من توا بداو ياكلولي في قسمي!"
+    },
+    {
+      "end_sec": 130,
+      "speaker": "Azza",
+      "start_sec": 121,
+      "text": "هذا كلام تقوله السبوعي؟ يوسع بالك عاد. على كل حال أمي فضيلة عاملة فطور للناس الكل."
+    },
+    {
+      "end_sec": 137,
+      "speaker": "Azza",
+      "start_sec": 130,
+      "text": "ها تو تهز شبعتك مليح. أما هاني ننبه عليك، ما فماش عشا."
+    },
+    {
+      "end_sec": 144,
+      "speaker": "Sboui",
+      "start_sec": 137,
+      "text": "نعم؟! ما فماش عشا زادة؟ يا ربي إن شاء الله تطلع أمي جابت عشا..."
+    },
+    {
+      "end_sec": 148,
+      "speaker": "Sboui",
+      "start_sec": 144,
+      "text": "خالتي جنات!"
+    },
+    {
+      "end_sec": 156,
+      "speaker": "Janet",
+      "start_sec": 148,
+      "text": "أيا جاب ربي خلطت قبل ما تفطروا. آني جبتلكم فطوركم وفطور البيبيات."
+    },
+    {
+      "end_sec": 160,
+      "speaker": "Sboui",
+      "start_sec": 156,
+      "text": "ربي يفضلك لينا يا خالتي جنات!"
+    },
+    {
+      "end_sec": 164,
+      "speaker": "Azza",
+      "start_sec": 160,
+      "text": "آه مازلت نانا مازلت."
+    },
+    {
+      "end_sec": 169,
+      "speaker": "Janet",
+      "start_sec": 164,
+      "text": "أيا عاد أيا عاد باش ندلكم، أيا عاد."
+    },
+    {
+      "end_sec": 173,
+      "speaker": "Sboui",
+      "start_sec": 169,
+      "text": "عزوزتي، سما خالتي جنات تدلل فينا!"
+    },
+    {
+      "end_sec": 176,
+      "speaker": "Azza",
+      "start_sec": 173,
+      "text": "واه! ياخي وين نعرف عليها أنا. على كل حال يعطيها الصحة."
+    },
+    {
+      "end_sec": 179,
+      "speaker": "Sboui",
+      "start_sec": 176,
+      "text": "ممم مش هكا؟ طلع كلامي صح!"
+    },
+    {
+      "end_sec": 186,
+      "speaker": "Amani",
+      "start_sec": 179,
+      "text": "أنا موافقة. صحيح باش نبداو ثلاثة فرد بيت، أما ما يسالش، أنا من قبل نحب على خو صغرون."
+    },
+    {
+      "end_sec": 189,
+      "speaker": "Slimen",
+      "start_sec": 186,
+      "text": "Très très bien. هاه، وإنت فطومة؟"
+    },
+    {
+      "end_sec": 196,
+      "speaker": "Fatma",
+      "start_sec": 189,
+      "text": "أنا زادة موافقة. باش ندلو ونشيخوا، مش كيف ما عملت أختي الكبيرة."
+    },
+    {
+      "end_sec": 205,
+      "speaker": "Slimen",
+      "start_sec": 196,
+      "text": "باهي، ملا كي موافقين، الحكاية تقعد بيناتنا ها! تمشيوش تقولوا لأمي يا بنيات، حتى لين نتفاهم أنا والسبوعي، OK؟"
+    },
+    {
+      "end_sec": 207,
+      "speaker": "Amani",
+      "start_sec": 205,
+      "text": "OK."
+    },
+    {
+      "end_sec": 211,
+      "speaker": "Slimen",
+      "start_sec": 207,
+      "text": "أيا قوموا عاد، قوموا يزيو مالنوم واجوا افطروا، OK؟"
+    },
+    {
+      "end_sec": 213,
+      "speaker": "Fatma",
+      "start_sec": 211,
+      "text": "OK."
+    },
+    {
+      "end_sec": 217,
+      "speaker": "Slimen",
+      "start_sec": 214,
+      "text": "صباح الخير يا أمي."
+    },
+    {
+      "end_sec": 222,
+      "speaker": "Fadhila",
+      "start_sec": 217,
+      "text": "صباح الخير بابا. إي ماشية للمارشي أنا وكلثوم باش نقضيو للفطور."
+    },
+    {
+      "end_sec": 226,
+      "speaker": "Slimen",
+      "start_sec": 222,
+      "text": "Ah, très très bien! قولي أمي، سهريتك تعدات باهية البارح؟"
+    },
+    {
+      "end_sec": 232,
+      "speaker": "Fadhila",
+      "start_sec": 226,
+      "text": "وليدي لا تشكر لا تذم. ماك تعرف جنات وهبالها، عدات ليلة كاملة وهي تهتري بالبيبيات."
+    },
+    {
+      "end_sec": 236,
+      "speaker": "Slimen",
+      "start_sec": 232,
+      "text": "مو مسكينة ما عندهاش وليدات، ومتشوقة للبيبيات متاع السبوعي وعزة."
+    },
+    {
+      "end_sec": 238,
+      "speaker": "Kalthoum",
+      "start_sec": 236,
+      "text": "صباح الخير خاي سليمان."
+    },
+    {
+      "end_sec": 241,
+      "speaker": "Slimen",
+      "start_sec": 238,
+      "text": "صباح الخير كلثوم. شنوة؟ صبحت تهز في القفة لأمي؟"
+    },
+    {
+      "end_sec": 248,
+      "speaker": "Kalthoum",
+      "start_sec": 241,
+      "text": "أوف على أمي! آرا حتى إنت خاي سليمان، اللي ما يدري يقول سبول، نهارة طول أمي نهز في القفاف... وخاي الخبزة مرة."
+    },
+    {
+      "end_sec": 252,
+      "speaker": "Slimen",
+      "start_sec": 248,
+      "text": "مرة؟ لازم فيها بزايد خميرة!"
+    },
+    {
+      "end_sec": 260,
+      "speaker": "Slimen",
+      "start_sec": 252,
+      "text": "تي وينهم؟ أكاهو، ما يزيش توا البارح نسهر وحدي، واليوم نفطر فطور الصباح وحدي؟"
+    },
+    {
+      "end_sec": 266,
+      "speaker": "Slimen",
+      "start_sec": 260,
+      "text": "هاو جاي الحطاب توا يونسني، ها مالا..."
+    },
+    {
+      "end_sec": 269,
+      "speaker": "Azza",
+      "start_sec": 266,
+      "text": "ها يا سيدي، ماكش خارج تخدم؟"
+    },
+    {
+      "end_sec": 274,
+      "speaker": "Sboui",
+      "start_sec": 269,
+      "text": "خليني نعبّي عزوزتي، في بالك راني نترشق قد قد!"
+    },
+    {
+      "end_sec": 279,
+      "speaker": "Azza",
+      "start_sec": 274,
+      "text": "تستاهل، قلتلك ما تضربهاش قد قد، خلي بلاصة للفطور."
+    },
+    {
+      "end_sec": 285,
+      "speaker": "Sboui",
+      "start_sec": 279,
+      "text": "عزوزتي خليني نعبّيها اليوم، شكون يعرف على غدوة!"
+    },
+    {
+      "end_sec": 290,
+      "speaker": "Azza",
+      "start_sec": 285,
+      "text": "أنا ماشية بحذا نانا، وإنت دبر راسك مع خوك."
+    },
+    {
+      "end_sec": 302,
+      "speaker": "Sboui",
+      "start_sec": 290,
+      "text": "أوف... أوف... أوي أوي أوي..."
+    },
+    {
+      "end_sec": 306,
+      "speaker": "Slimen",
+      "start_sec": 302,
+      "text": "صباح الخير يا باجي. صباح الخير، ها شبيك مكشبر؟"
+    },
+    {
+      "end_sec": 318,
+      "speaker": "Beji",
+      "start_sec": 306,
+      "text": "برجولية، البلدية يلزم تلقالنا حل للقطاطس السايبة. توا جيت نكاري في الموبيلات بحذا البوبال، وينقز عليا جنس قطوس طيحلي قلبي!"
+    },
+    {
+      "end_sec": 327,
+      "speaker": "Slimen",
+      "start_sec": 318,
+      "text": "تعيا وإنت تقمض. تي هما ما لقاوش حل للناموس قدن هكا، باش يلقاو حل للقطاطس؟ هههه."
+    },
+    {
+      "end_sec": 332,
+      "speaker": "Slimen",
+      "start_sec": 327,
+      "text": "أوه! شنوة السبوعي؟ باقي تكركر!"
+    },
+    {
+      "end_sec": 339,
+      "speaker": "Sboui",
+      "start_sec": 332,
+      "text": "س س سيدي خويا، ص ص صباح الخير، ص ص صباح الخير باجي، و و والله سيدي خويا..."
+    },
+    {
+      "end_sec": 346,
+      "speaker": "Slimen",
+      "start_sec": 339,
+      "text": "لا لا لا لا، شبيك؟ شبيك petit frère؟ تي مرة جيت موخر، مرة في الفال، ياخي وفات الدنيا؟"
+    },
+    {
+      "end_sec": 355,
+      "speaker": "Slimen",
+      "start_sec": 346,
+      "text": "ما يسالش ما يسالش. قولي petit frère، أيا حل الباب وادخل معايا للبيرو، عندي ما نحكي معاك. أه، vite!"
+    }
+  ],
+  "scenes": [
+    {
+      "characters": [
+        "Slimen",
+        "Zina"
+      ],
+      "end_sec": 96,
+      "location": "Slimen and Zina's bedroom",
+      "start_sec": 0,
+      "summary_en": "Slimen wakes a sleepy Zina early in the morning to propose adopting and raising one of Sboui and Azza's expected twins, since Sboui is overwhelmed at the thought of having two babies. Zina worries about whether Sboui and Fadhila will agree, then admits that watching Azza and Foufa's pregnancies made her want a baby boy too, prompting Slimen to tease her about wanting a celebration like Foufa's before heading off to talk to their daughters.",
+      "summary_fr": "Slimen réveille Zina tôt le matin pour lui proposer d'adopter et d'élever l'un des jumeaux attendus par Sboui et Azza, car Sboui est dépassé à l'idée d'avoir deux bébés. Zina se demande si Sboui et Fadhila accepteront, puis avoue que voir les grossesses d'Azza et de Foufa lui a donné envie d'avoir un garçon, tandis que Slimen la taquine avant d'aller parler à leurs filles.",
+      "tags": [
+        "adoption",
+        "twins",
+        "baby boy",
+        "bedroom conversation",
+        "adoption jumeaux",
+        "bébé garçon",
+        "توامة",
+        "تبني وليد",
+        "حبالة عزة",
+        "سهرية فوفة",
+        "Slimen w Zina",
+        "twema",
+        "stebnaw wlayed"
+      ],
+      "title_en": "Slimen Proposes Adopting One of Sboui's Twins to Zina",
+      "title_fr": "Slimen propose à Zina d'adopter l'un des jumeaux de Sboui"
+    },
+    {
+      "characters": [
+        "Sboui",
+        "Azza",
+        "Janet"
+      ],
+      "end_sec": 179,
+      "location": "Sboui and Azza's apartment",
+      "start_sec": 96,
+      "summary_en": "Sboui complains that Azza is restricting food and tightening the belt ahead of the twins' expenses, joking that they are already cutting into his share and panicking when she warns there is no dinner. Aunt Janet arrives just before breakfast carrying generous food for the couple and the babies, leaving Sboui overjoyed and gloating to Azza that Janet is spoiling them.",
+      "summary_fr": "Sboui se plaint qu'Azza restreigne les repas et serre la ceinture en prévision des dépenses des jumeaux, paniquant lorsqu'elle lui annonce qu'il n'y aura pas de dîner. Tante Janet arrive juste avant le petit-déjeuner avec de quoi nourrir le couple et les bébés, ce qui ravit Sboui qui se réjouit d'être choyé par Janet.",
+      "tags": [
+        "breakfast",
+        "austerity",
+        "twins expenses",
+        "food delivery",
+        "petit-déjeuner",
+        "économies",
+        "نحزقو السنتورة",
+        "فطور البيبيات",
+        "خالتي جنات",
+        "رجيم فوفة",
+        "Sboui w Azza",
+        "masrouf",
+        "khalti Janet"
+      ],
+      "title_en": "Azza Tightens the Belt Before Janet Arrives With Breakfast",
+      "title_fr": "Azza serre la ceinture avant que Janet n'apporte le petit-déjeuner"
+    },
+    {
+      "characters": [
+        "Slimen",
+        "Amani",
+        "Fatma"
+      ],
+      "end_sec": 213,
+      "location": "Amani and Fatma's bedroom",
+      "start_sec": 179,
+      "summary_en": "Slimen consults his daughters Amani and Fatma about bringing Sboui's baby boy into the family, and both girls enthusiastically agree to share their room and help spoil a baby brother. Slimen swears them to secrecy so their grandmother Fadhila does not find out before he talks to Sboui, then tells them to get up for breakfast.",
+      "summary_fr": "Slimen consulte ses filles Amani et Fatma au sujet de l'accueil du bébé de Sboui, et les deux filles acceptent avec enthousiasme de partager leur chambre et de choyer un petit frère. Slimen leur fait promettre de garder le secret vis-à-vis de leur grand-mère Fadhila avant qu'il ne parle à Sboui, puis leur demande de se lever pour le petit-déjeuner.",
+      "tags": [
+        "daughters",
+        "baby brother",
+        "family secret",
+        "filles de Slimen",
+        "petit frère",
+        "secret de famille",
+        "أماني وفاطمة",
+        "خو صغرون",
+        "موافقة البنات",
+        "Slimen w bnetou",
+        "khou sghayroun",
+        "secret"
+      ],
+      "title_en": "Amani and Fatma Enthusiastically Agree to a Baby Brother",
+      "title_fr": "Amani et Fatma acceptent avec enthousiasme d'avoir un petit frère"
+    },
+    {
+      "characters": [
+        "Slimen",
+        "Fadhila",
+        "Kalthoum"
+      ],
+      "end_sec": 266,
+      "location": "Fadhila's living room and dining area",
+      "start_sec": 213,
+      "summary_en": "Slimen greets his mother Fadhila as she heads to the market with Kalthoum, and Fadhila remarks that Janet stayed up all night babbling excitedly about the twins. Kalthoum complains about constantly carrying heavy market baskets and makes a pun about bitter bread, leaving Slimen alone at the breakfast table joking to himself before heading out.",
+      "summary_fr": "Slimen salue sa mère Fadhila alors qu'elle part au marché avec Kalthoum, et Fadhila raconte que Janet a passé toute la nuit à délirer sur les jumeaux. Kalthoum se plaint de porter sans cesse les paniers du marché et plaisante sur le pain amer, laissant Slimen seul à table pour le petit-déjeuner.",
+      "tags": [
+        "market shopping",
+        "mother and son",
+        "bread pun",
+        "marché",
+        "courses",
+        "المارشي",
+        "القفة",
+        "فطور الصباح",
+        "جنات والبيبيات",
+        "Fadhila w Slimen",
+        "Kalthoum",
+        "goffa"
+      ],
+      "title_en": "Fadhila and Kalthoum Head to the Market While Slimen Eats Alone",
+      "title_fr": "Fadhila et Kalthoum partent au marché pendant que Slimen déjeune seul"
+    },
+    {
+      "characters": [
+        "Azza",
+        "Sboui"
+      ],
+      "end_sec": 302,
+      "location": "Sboui and Azza's apartment",
+      "start_sec": 266,
+      "summary_en": "Azza urges Sboui to leave for work while he frantically stuffs himself with food, insisting he needs to eat everything today since tomorrow is uncertain. Refusing to let him finish the whole loaf so there is some left, Azza leaves to visit her mother Janet, while Sboui chokes and coughs dramatically on his hurried mouthful.",
+      "summary_fr": "Azza presse Sboui de partir travailler pendant qu'il se gave précipitamment, affirmant qu'il doit profiter de manger aujourd'hui sans savoir ce que réserve demain. Azza part rejoindre sa mère Janet en lui disant de se débrouiller avec son frère, tandis que Sboui s'étouffe comiquement avec sa bouchée.",
+      "tags": [
+        "gluttony",
+        "choking on food",
+        "running late",
+        "gourmandise",
+        "étouffement",
+        "السبوعي ياكل",
+        "نترشق قد قد",
+        "ماكش خارج تخدم",
+        "Sboui yekel",
+        "Azza w Sboui",
+        "khouk"
+      ],
+      "title_en": "Sboui Stuffs Himself and Chokes as Azza Leaves for Janet's",
+      "title_fr": "Sboui se gave et s'étouffe alors qu'Azza part chez Janet"
+    },
+    {
+      "characters": [
+        "Slimen",
+        "Beji",
+        "Sboui"
+      ],
+      "end_sec": 360,
+      "location": "Outside Slimen's clinic building",
+      "start_sec": 302,
+      "summary_en": "Outside the building, Slimen greets a grumpy Beji, who complains that the municipality needs to deal with stray cats after a cat jumped on him while he was parking his moped near the garbage bin. A terrified, stuttering Sboui arrives late expecting a scolding, but Slimen warmly reassures him and tells him to open the clinic door because they need to talk in the office.",
+      "summary_fr": "Devant l'immeuble, Slimen salue un Beji grognon qui se plaint des chats errants après qu'un chat lui a sauté dessus alors qu'il garait sa mobylette près de la poubelle. Sboui arrive en retard, terrifié et bégayant, mais Slimen le rassure gentiment et lui demande d'ouvrir le cabinet pour qu'ils discutent dans le bureau.",
+      "tags": [
+        "stray cats",
+        "moped parking",
+        "arriving late",
+        "municipality complaint",
+        "chats errants",
+        "mobylette",
+        "retard au travail",
+        "الباجي ماتريكس",
+        "القطاطس السايبة",
+        "الموبيلات والبوبال",
+        "البلدية والناموس",
+        "Beji w Slimen",
+        "Sboui mwakhir",
+        "ktates"
+      ],
+      "title_en": "Beji Complains About Stray Cats and Slimen Calls Sboui Inside",
+      "title_fr": "Beji se plaint des chats errants et Slimen appelle Sboui au bureau"
+    }
+  ]
+}

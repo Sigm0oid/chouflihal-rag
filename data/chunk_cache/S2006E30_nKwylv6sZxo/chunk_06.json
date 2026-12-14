@@ -1,0 +1,84 @@
+{
+  "lines": [
+    {
+      "end_sec": 324,
+      "speaker": "Unknown",
+      "start_sec": 319,
+      "text": "شوف شوف شوف، شوفلي حل، شوفلي حل."
+    },
+    {
+      "end_sec": 329,
+      "speaker": "Unknown",
+      "start_sec": 324,
+      "text": "شوف شوف شوف، شوفلي حل، شوفلي حل."
+    },
+    {
+      "end_sec": 334,
+      "speaker": "Unknown",
+      "start_sec": 329,
+      "text": "شوف شوف شوف، شوفلي حل، شوفلي حل."
+    },
+    {
+      "end_sec": 338,
+      "speaker": "Unknown",
+      "start_sec": 334,
+      "text": "شوف شوف شوف، شوفلي حل."
+    }
+  ],
+  "scenes": [
+    {
+      "characters": [],
+      "end_sec": 313,
+      "location": "Unknown (Silent Audio)",
+      "start_sec": 0,
+      "summary_en": "The first 5 minutes and 12.65 seconds of this audio chunk (0s to 312.65s) contain complete digital silence (-91.0 dB) with no spoken dialogue, sound effects, or music. No character voices or scene audio are present in this portion of the recording.",
+      "summary_fr": "Les 5 premières minutes et 12,65 secondes de cet extrait audio (0 s à 312,65 s) contiennent un silence numérique complet (-91,0 dB) sans dialogue, bruitage ni musique. Aucune voix de personnage ni son de scène n'est présent dans cette partie de l'enregistrement.",
+      "tags": [
+        "silence",
+        "no dialogue",
+        "muted audio",
+        "missing audio",
+        "silence numérique",
+        "sans dialogue",
+        "audio muet",
+        "سكات",
+        "ما فماش صوت",
+        "صمت",
+        "sket",
+        "ma fammech sout",
+        "choufli hal",
+        "شوفلي حل"
+      ],
+      "title_en": "Silent Audio Segment (No Dialogue)",
+      "title_fr": "Segment audio silencieux (sans dialogue)"
+    },
+    {
+      "characters": [
+        "Unknown"
+      ],
+      "end_sec": 360,
+      "location": "Closing Credits",
+      "start_sec": 313,
+      "summary_en": "At 312.65s (5:12.65), the audio resumes directly with the upbeat closing credits theme song of Choufli Hal. The chorus sings the signature refrain 'Chouf chouf chouf, choufli hal' four times with its answering vocal echo (319s–338s), followed by the lively instrumental brass and synthesizer outro playing through the end of the chunk at 360s.",
+      "summary_fr": "À 312,65 s (5:12,65), l'audio reprend directement avec le générique de fin entraînant de Choufli Hal. Le chœur chante le refrain emblématique « Chouf chouf chouf, choufli hal » à quatre reprises avec sa réponse vocale en écho (319 s–338 s), suivi de l'outro instrumentale entraînante aux cuivres et au synthétiseur jusqu'à la fin de l'extrait à 360 s.",
+      "tags": [
+        "closing credits",
+        "theme song",
+        "outro music",
+        "choufli hal theme",
+        "générique de fin",
+        "chanson du générique",
+        "musique de fin",
+        "شارة النهاية",
+        "أغنية شوفلي حل",
+        "شوف شوف شوف شوفلي حل",
+        "موسيقى النهاية",
+        "choufli hal",
+        "chouf chouf chouf",
+        "generique fin"
+      ],
+      "title_en": "Closing Credits Theme Song (Choufli Hal)",
+      "title_fr": "Générique de fin (Choufli Hal)"
+    }
+  ]
+}
