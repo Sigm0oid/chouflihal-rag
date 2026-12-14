@@ -1,0 +1,54 @@
+{
+  "lines": [
+    {
+      "end_sec": 5,
+      "speaker": "Unknown",
+      "start_sec": 0,
+      "text": "شوف، شوفلي حل! شوفلي حل!"
+    },
+    {
+      "end_sec": 10,
+      "speaker": "Unknown",
+      "start_sec": 5,
+      "text": "شوف، شوفلي حل! شوفلي حل!"
+    },
+    {
+      "end_sec": 15,
+      "speaker": "Unknown",
+      "start_sec": 10,
+      "text": "شوف، شوفلي حل! شوفلي حل!"
+    },
+    {
+      "end_sec": 18,
+      "speaker": "Unknown",
+      "start_sec": 15,
+      "text": "شوف، شوفلي حل!"
+    }
+  ],
+  "scenes": [
+    {
+      "characters": [],
+      "end_sec": 18,
+      "location": "Closing Credits / Outro",
+      "start_sec": 0,
+      "summary_en": "The episode concludes with the upbeat Choufli Hal closing theme song and credits jingle. A chorus repeatedly sings the signature refrain \"Chouf, Choufli Hal\" with echoing backup vocals as the music fades out.",
+      "summary_fr": "L'épisode se termine sur le générique de fin entraînant de Choufli Hal. Le chœur répète le refrain emblématique « Chouf, Choufli Hal » accompagné de voix en écho jusqu'à la fin de la musique.",
+      "tags": [
+        "Choufli Hal",
+        "outro",
+        "closing credits",
+        "theme song",
+        "générique de fin",
+        "chanson",
+        "شوفلي حل",
+        "شارة النهاية",
+        "موسيقى",
+        "choufli hal",
+        "generique",
+        "song"
+      ],
+      "title_en": "Closing Theme Song and Credits Outro",
+      "title_fr": "Générique de fin de Choufli Hal"
+    }
+  ]
+}

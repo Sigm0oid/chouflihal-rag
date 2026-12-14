@@ -1,0 +1,666 @@
+{
+  "lines": [
+    {
+      "end_sec": 4,
+      "speaker": "Fadhila",
+      "start_sec": 1,
+      "text": "ياخي ما تقوليش شبيها كلثوم لتوة ما جاتش؟"
+    },
+    {
+      "end_sec": 9,
+      "speaker": "Zina",
+      "start_sec": 4,
+      "text": "كلمتني بكري قالت لي بنتها مريضة. والله أعلم عاد."
+    },
+    {
+      "end_sec": 12,
+      "speaker": "Fadhila",
+      "start_sec": 11,
+      "text": "إي وشبيك منرفزة؟"
+    },
+    {
+      "end_sec": 15,
+      "speaker": "Zina",
+      "start_sec": 12,
+      "text": "إنتي مانيش متنرفزة على خاطرها، صابرة بالسيف على نتيجة أماني."
+    },
+    {
+      "end_sec": 17,
+      "speaker": "Fadhila",
+      "start_sec": 15,
+      "text": "وهي وقتاش النتيجة؟"
+    },
+    {
+      "end_sec": 20,
+      "speaker": "Zina",
+      "start_sec": 17,
+      "text": "اليوم تخرج بالتليفون وغدوة يعلقوا الـ liste في الـ lycée."
+    },
+    {
+      "end_sec": 26,
+      "speaker": "Fadhila",
+      "start_sec": 21,
+      "text": "ما فهمتش، أنا وقتاش نزغرت؟ اليوم وإلا غدوة؟"
+    },
+    {
+      "end_sec": 34,
+      "speaker": "Zina",
+      "start_sec": 26,
+      "text": "نحيتش الكتاب من يدك؟ اللي يراك يقول لاهي بيا ومدللني، وإنتي تقول مرتك ما هيش حبلة."
+    },
+    {
+      "end_sec": 39,
+      "speaker": "Slimen",
+      "start_sec": 34,
+      "text": "يا عزوزتي، هكا الكريشة هاديكا مازالت ما كبرتش، حسب الكتاب قال لك الجنين يبدا يتكون مالشهر..."
+    },
+    {
+      "end_sec": 43,
+      "speaker": "Zina",
+      "start_sec": 39,
+      "text": "يزيد شي توة، وإنتي وليت تتكلم كي الطبيبة متاعي!"
+    },
+    {
+      "end_sec": 45,
+      "speaker": "Guest",
+      "start_sec": 43,
+      "text": "على السلامة."
+    },
+    {
+      "end_sec": 47,
+      "speaker": "Azza",
+      "start_sec": 45,
+      "text": "يا! وسيم!"
+    },
+    {
+      "end_sec": 49,
+      "speaker": "Guest",
+      "start_sec": 47,
+      "text": "شنوة أحوالك عزة؟ ça va؟"
+    },
+    {
+      "end_sec": 51,
+      "speaker": "Azza",
+      "start_sec": 49,
+      "text": "لاباس الحمد لله يعيشك."
+    },
+    {
+      "end_sec": 54,
+      "speaker": "Guest",
+      "start_sec": 51,
+      "text": "يعيشك. أهلا السبوعي. لاباس؟"
+    },
+    {
+      "end_sec": 58,
+      "speaker": "Azza",
+      "start_sec": 54,
+      "text": "تعرف؟ ما تبدلتش بالكل بالكل."
+    },
+    {
+      "end_sec": 69,
+      "speaker": "Guest",
+      "start_sec": 66,
+      "text": "على السلامة madame. Ça va؟"
+    },
+    {
+      "end_sec": 73,
+      "speaker": "Guest",
+      "start_sec": 71,
+      "text": "وإلا mademoiselle أه؟ mademoiselle."
+    },
+    {
+      "end_sec": 76,
+      "speaker": "Dalenda",
+      "start_sec": 73,
+      "text": "Mademoiselle. وإنتي سي وسيم مش هكا؟"
+    },
+    {
+      "end_sec": 80,
+      "speaker": "Guest",
+      "start_sec": 76,
+      "text": "ما قوى سعدي، هاني طلعت مشهور وما في باليش."
+    },
+    {
+      "end_sec": 85,
+      "speaker": "Azza",
+      "start_sec": 81,
+      "text": "ما هو أنا ديما نحكي لها عليك. يا حسرة، تتفكر كي كنت étudiant وأنا ديما..."
+    },
+    {
+      "end_sec": 87,
+      "speaker": "Sboui",
+      "start_sec": 85,
+      "text": "وش فخرك بش تحكي لها عليه؟"
+    },
+    {
+      "end_sec": 92,
+      "speaker": "Dalenda",
+      "start_sec": 87,
+      "text": "أه سي وسيم، توة شنوة يناديوا لك؟ وسيم ماتريكس؟"
+    },
+    {
+      "end_sec": 95,
+      "speaker": "Guest",
+      "start_sec": 92,
+      "text": "إن شاء الله ما ظهرتلكش نشبه لخالي؟"
+    },
+    {
+      "end_sec": 97,
+      "speaker": "Dalenda",
+      "start_sec": 95,
+      "text": "ليه، جاب ربي."
+    },
+    {
+      "end_sec": 101,
+      "speaker": "Guest",
+      "start_sec": 97,
+      "text": "الحمد لله. حقا، مبروك العرس!"
+    },
+    {
+      "end_sec": 103,
+      "speaker": "Azza",
+      "start_sec": 101,
+      "text": "يعيشك وسيم."
+    },
+    {
+      "end_sec": 107,
+      "speaker": "Guest",
+      "start_sec": 103,
+      "text": "سامحوني ما نجمتش نجي، جاتني urgence، ولادة مأخر."
+    },
+    {
+      "end_sec": 110,
+      "speaker": "Azza",
+      "start_sec": 107,
+      "text": "يا! إنتي تولّد؟"
+    },
+    {
+      "end_sec": 112,
+      "speaker": "Sboui",
+      "start_sec": 110,
+      "text": "أي! هيا تلم عاد!"
+    },
+    {
+      "end_sec": 117,
+      "speaker": "Guest",
+      "start_sec": 112,
+      "text": "أختي عزة ماني وليت بيطري، ليلتها ولّدت بقرة."
+    },
+    {
+      "end_sec": 120,
+      "speaker": "Sboui",
+      "start_sec": 117,
+      "text": "يا! جابت جابت!"
+    },
+    {
+      "end_sec": 125,
+      "speaker": "Azza",
+      "start_sec": 120,
+      "text": "إيه، بربي شنوة تحب تجيب؟ غزالة؟ ما هو عجل!"
+    },
+    {
+      "end_sec": 130,
+      "speaker": "Sboui",
+      "start_sec": 125,
+      "text": "أيا سي وسيم، ماك جاي بش تقلب الكرهبة؟ يالله تبعني!"
+    },
+    {
+      "end_sec": 139,
+      "speaker": "Guest",
+      "start_sec": 136,
+      "text": "إن شاء الله معرفة طيبة."
+    },
+    {
+      "end_sec": 140,
+      "speaker": "Dalenda",
+      "start_sec": 139,
+      "text": "Merci."
+    },
+    {
+      "end_sec": 142,
+      "speaker": "Guest",
+      "start_sec": 140,
+      "text": "يعيشك. بالسلامة."
+    },
+    {
+      "end_sec": 144,
+      "speaker": "Azza",
+      "start_sec": 142,
+      "text": "بالسلامة خويا وسيم."
+    },
+    {
+      "end_sec": 148,
+      "speaker": "Dalenda",
+      "start_sec": 146,
+      "text": "هاني خالطة عليهم."
+    },
+    {
+      "end_sec": 150,
+      "speaker": "Azza",
+      "start_sec": 148,
+      "text": "شبيك تضحك أختي دلندة؟"
+    },
+    {
+      "end_sec": 152,
+      "speaker": "Dalenda",
+      "start_sec": 150,
+      "text": "حبيت نخلط عليهم."
+    },
+    {
+      "end_sec": 155,
+      "speaker": "Azza",
+      "start_sec": 152,
+      "text": "فماش ما توحم على وسيم! أطو!"
+    },
+    {
+      "end_sec": 160,
+      "speaker": "Janet",
+      "start_sec": 156,
+      "text": "اش بش نقول لك بنيتي، أنا نرى في مكتوبك مش باطي."
+    },
+    {
+      "end_sec": 166,
+      "speaker": "Client",
+      "start_sec": 160,
+      "text": "يا خالتي جنات، عندك أربع سنين وإنتي تقولي مكتوبك ما هوش باطي، وأنا لتوة ما ريت حتى شيء."
+    },
+    {
+      "end_sec": 172,
+      "speaker": "Janet",
+      "start_sec": 167,
+      "text": "إيه عاد، إنتي زادة كالكة في الدار، منين بش يراك سي مكتوبك؟"
+    },
+    {
+      "end_sec": 177,
+      "speaker": "Client",
+      "start_sec": 172,
+      "text": "إيه، أنا شنوة ذنبي إذا كان بابا وخواتي الأولاد حزّارة؟"
+    },
+    {
+      "end_sec": 188,
+      "speaker": "Client",
+      "start_sec": 177,
+      "text": "تي هاك تراش، سكن بحذانا معلم، وليد هكا عاقل ودافي، عايش وحدو مسكين، يغسل ويطيب وحدو ويسيق دارو وحدو."
+    },
+    {
+      "end_sec": 190,
+      "speaker": "Janet",
+      "start_sec": 188,
+      "text": "جا يشكيلك هو؟"
+    },
+    {
+      "end_sec": 196,
+      "speaker": "Client",
+      "start_sec": 190,
+      "text": "أش خص؟ أش خص كان ياقف هكا نهار ويحكي معايا؟ أما هو ديما الراس مطبس والفم ساكت."
+    },
+    {
+      "end_sec": 206,
+      "speaker": "Janet",
+      "start_sec": 197,
+      "text": "تيا هو عويقل، إيه! كثر على ما وصوه، وزيد لا عندو لا دخلة لا خرجة، كان طارت تجيش بحذاه أمو مرة في الشهر، كي تجي بش تعدي في الرابطة."
+    },
+    {
+      "end_sec": 210,
+      "speaker": "Janet",
+      "start_sec": 207,
+      "text": "إيه، إنتي حاولتش هكا تجبدو بالحديث؟"
+    },
+    {
+      "end_sec": 216,
+      "speaker": "Client",
+      "start_sec": 210,
+      "text": "وين نسلم عليه يعطي على ساقيه، حتى الجواب ما يجاوبنيش."
+    },
+    {
+      "end_sec": 221,
+      "speaker": "Client",
+      "start_sec": 216,
+      "text": "أمان خالتي جنات، حاول تشوف لي العطالة منين، راني فغمت مالحسرة."
+    },
+    {
+      "end_sec": 228,
+      "speaker": "Janet",
+      "start_sec": 221,
+      "text": "شوف، الدخول لقلب الراجل ينجم يكون من أكثر من باب راهو، وفم المعدة أوسع ثنية."
+    },
+    {
+      "end_sec": 235,
+      "speaker": "Client",
+      "start_sec": 228,
+      "text": "قد ما هزيت لو ماكلة وشي! مرة يقبل وعشرة لا، خاصة كي نهز لو كسكسي بالعصبان."
+    },
+    {
+      "end_sec": 241,
+      "speaker": "Client",
+      "start_sec": 235,
+      "text": "صدقني نعملو بنين بنين، تاكل خيوطك... تي صوابعك معاه."
+    },
+    {
+      "end_sec": 246,
+      "speaker": "Janet",
+      "start_sec": 242,
+      "text": "هذا ظاهر فيه بر ياسر، لازمنا نحصروه في بلاصة."
+    },
+    {
+      "end_sec": 250,
+      "speaker": "Client",
+      "start_sec": 246,
+      "text": "اسمع... هاني جبت لك قطيعة من حوايجو، بلكش تعاونك عالشوفان."
+    },
+    {
+      "end_sec": 251,
+      "speaker": "Janet",
+      "start_sec": 250,
+      "text": "شنية هاذي؟"
+    },
+    {
+      "end_sec": 254,
+      "speaker": "Client",
+      "start_sec": 251,
+      "text": "ماني رميت يدي في بركونو، جبدت المريول مالشريط."
+    },
+    {
+      "end_sec": 258,
+      "speaker": "Client",
+      "start_sec": 255,
+      "text": "إيه، شم شم هك الريحة، شم!"
+    },
+    {
+      "end_sec": 262,
+      "speaker": "Janet",
+      "start_sec": 260,
+      "text": "شنية هالريحة؟"
+    },
+    {
+      "end_sec": 269,
+      "speaker": "Client",
+      "start_sec": 262,
+      "text": "ريت مسكين، حتى مريول ما ينجمش يغسلو وحدو. بربي قل لي، مش يلزمو هكا مرا كيفي أنا تتلهى لو بدويرتو؟"
+    },
+    {
+      "end_sec": 270,
+      "speaker": "Janet",
+      "start_sec": 269,
+      "text": "يلزمو ويلزمو!"
+    },
+    {
+      "end_sec": 272,
+      "speaker": "Client",
+      "start_sec": 270,
+      "text": "ملا هاو عندك المريول."
+    },
+    {
+      "end_sec": 281,
+      "speaker": "Slimen",
+      "start_sec": 273,
+      "text": "أه دلندة، بطى عليك السبوعي مش هكا؟ ما تعرفش كيفاش؟ برّ امشي روّح، هاني أنا في الصالة."
+    },
+    {
+      "end_sec": 286,
+      "speaker": "Dalenda",
+      "start_sec": 281,
+      "text": "نروّح؟ معقول هذا docteur؟ إنتي ما روّحتش أنا ما نتحرّكش مالـ bureau."
+    },
+    {
+      "end_sec": 288,
+      "speaker": "Slimen",
+      "start_sec": 286,
+      "text": "وضيفانك اللي يستناو؟"
+    },
+    {
+      "end_sec": 291,
+      "speaker": "Dalenda",
+      "start_sec": 288,
+      "text": "مش مشكل، خدمتي أبجل."
+    },
+    {
+      "end_sec": 297,
+      "speaker": "Slimen",
+      "start_sec": 291,
+      "text": "شنوة دلندة؟ آش يكون منك الضمير المهني؟"
+    },
+    {
+      "end_sec": 300,
+      "speaker": "Guest",
+      "start_sec": 297,
+      "text": "على السلامة docteur."
+    },
+    {
+      "end_sec": 303,
+      "speaker": "Slimen",
+      "start_sec": 300,
+      "text": "أهلا أهلا سي وسيم! لاباس عليك؟ لاباس، الحمد لله."
+    },
+    {
+      "end_sec": 307,
+      "speaker": "Slimen",
+      "start_sec": 303,
+      "text": "يا خويا مبروك التخرّج، ولو مأخر شوية. يبارك فيك يعيشك."
+    },
+    {
+      "end_sec": 312,
+      "speaker": "Slimen",
+      "start_sec": 307,
+      "text": "وسامحني قبيليكة ما خرجتلكش، على خاطر كنت في مكالمة هامة. لا لا مش مشكل."
+    },
+    {
+      "end_sec": 321,
+      "speaker": "Slimen",
+      "start_sec": 312,
+      "text": "إيه، عالتخرّج! تعرف؟ عام اللي تخرجت أنا، direct مشيت عرّست. إنتي هاكم خممت بش تشري كرهبة، صحة ليك!"
+    },
+    {
+      "end_sec": 324,
+      "speaker": "Guest",
+      "start_sec": 321,
+      "text": "يعيشك، أما هذا ما يمنعش هذا."
+    },
+    {
+      "end_sec": 327,
+      "speaker": "Slimen",
+      "start_sec": 324,
+      "text": "أش بيك إنتي؟ شنية الحالة اللي فيك؟"
+    },
+    {
+      "end_sec": 333,
+      "speaker": "Sboui",
+      "start_sec": 327,
+      "text": "ما هيك الخردة... ما هي كرهبتك ما حبتش تخدم رصات لي بربشت الـ moteur!"
+    },
+    {
+      "end_sec": 336,
+      "speaker": "Slimen",
+      "start_sec": 333,
+      "text": "أش لمسك في الـ moteur، أش لمسك؟"
+    },
+    {
+      "end_sec": 340,
+      "speaker": "Sboui",
+      "start_sec": 336,
+      "text": "ما هو هاذيكا عندها برشة ما خدمتش، لازمها تسخن شوية كهو."
+    },
+    {
+      "end_sec": 345,
+      "speaker": "Slimen",
+      "start_sec": 340,
+      "text": "إيه، هذاكا اش قلت لو أنا. تعرفش كيفاش؟ أطو نهبط أنا وياك للـ garage وتو نخدمها قدامك."
+    },
+    {
+      "end_sec": 351,
+      "speaker": "Guest",
+      "start_sec": 345,
+      "text": "فيش قام بش نهبطو للـ garage مرة أخرى، تي أنا شفتها وعجبتني ونحب ناخذها. ندخلوا نحكيو عالمهرة؟"
+    },
+    {
+      "end_sec": 353,
+      "speaker": "Slimen",
+      "start_sec": 351,
+      "text": "اه؟ مهر؟"
+    },
+    {
+      "end_sec": 356,
+      "speaker": "Guest",
+      "start_sec": 353,
+      "text": "نقصد الفلوس، فلوس متاع الكرهبة."
+    },
+    {
+      "end_sec": 360,
+      "speaker": "Slimen",
+      "start_sec": 356,
+      "text": "أوه! والله عجبتني حكاية المهر هاذي، جابت فيها! تعرف، تقولش..."
+    }
+  ],
+  "scenes": [
+    {
+      "characters": [
+        "Fadhila",
+        "Zina"
+      ],
+      "end_sec": 26,
+      "location": "Slimen's house",
+      "start_sec": 0,
+      "summary_en": "Fadhila asks Zina why Kalthoum has not arrived yet, and Zina replies that Kalthoum called earlier saying her daughter is sick. Zina explains she is actually tense waiting for Amani's high school exam results, which come out by phone today and get posted on the lycée list tomorrow, prompting Fadhila to joke about whether she should ululate today or tomorrow.",
+      "summary_fr": "Fadhila demande à Zina pourquoi Kalthoum n'est pas encore venue, et Zina répond que sa fille est malade. Zina avoue être nerveuse dans l'attente des résultats scolaires d'Amani, annoncés par téléphone aujourd'hui et affichés au lycée demain, ce qui fait demander à Fadhila si elle doit lancer ses youyous aujourd'hui ou demain.",
+      "tags": [
+        "Fadhila",
+        "Zina",
+        "Amani",
+        "Kalthoum",
+        "exam results",
+        "lycée",
+        "نتيجة أماني",
+        "زغرتة",
+        "كلثوم",
+        "نتيجة الباك",
+        "natija",
+        "zaghrouta",
+        "Choufli Hal",
+        "شوفلي حل"
+      ],
+      "title_en": "Waiting for Amani's Exam Results",
+      "title_fr": "En attendant les résultats d'Amani"
+    },
+    {
+      "characters": [
+        "Zina",
+        "Slimen"
+      ],
+      "end_sec": 43,
+      "location": "Slimen's house",
+      "start_sec": 26,
+      "summary_en": "Zina scolds Slimen for constantly reading his medical pregnancy book instead of pampering her, accusing him of acting as if she is not pregnant. Slimen affectionately defends himself by citing the book's details on early fetal development, and Zina teases him for sounding just like her doctor.",
+      "summary_fr": "Zina reproche à Slimen d'avoir toujours le nez dans son livre de grossesse au lieu de s'occuper d'elle. Slimen se défend tendrement en citant le développement du fœtus selon le livre, et Zina se moque de lui en disant qu'il parle désormais comme sa médecin.",
+      "tags": [
+        "Zina",
+        "Slimen",
+        "pregnancy",
+        "baby book",
+        "fetus",
+        "grossesse",
+        "حمل",
+        "حبلة",
+        "جنين",
+        "كتاب",
+        "طبيبة",
+        "7obla",
+        "zouzti"
+      ],
+      "title_en": "Slimen's Pregnancy Book Teasing",
+      "title_fr": "Les taquineries sur le livre de grossesse"
+    },
+    {
+      "characters": [
+        "Guest",
+        "Azza",
+        "Sboui",
+        "Dalenda"
+      ],
+      "end_sec": 155,
+      "location": "Slimen's clinic reception",
+      "start_sec": 43,
+      "summary_en": "Wassim, Beji Matrix's nephew and an old acquaintance of Azza, arrives at the clinic reception to inspect Slimen's car for sale. He charms Dalenda (whom he addresses carefully as mademoiselle), jokes about becoming a veterinarian who recently delivered a calf during a cow's emergency birth, and heads out with Sboui to check the car while Azza teases Dalenda for seeming smitten with him.",
+      "summary_fr": "Wassim, neveu de Béji Matrix et vieille connaissance d'Azza, arrive à la réception du cabinet pour voir la voiture à vendre. Il charme Dalenda en l'appelant mademoiselle, raconte en plaisantant son nouveau métier de vétérinaire après avoir accouché une vache, puis sort avec Sboui voir la voiture tandis qu'Azza taquine Dalenda.",
+      "tags": [
+        "Wassim",
+        "Azza",
+        "Sboui",
+        "Dalenda",
+        "Beji Matrix",
+        "veterinarian",
+        "car inspection",
+        "vétérinaire",
+        "وسيم ماتريكس",
+        "بيطري",
+        "توحم على وسيم",
+        "كرهبَة",
+        "mademoiselle",
+        "karhba"
+      ],
+      "title_en": "Wassim Visits the Clinic Reception",
+      "title_fr": "La visite de Wassim au cabinet"
+    },
+    {
+      "characters": [
+        "Janet",
+        "Client"
+      ],
+      "end_sec": 273,
+      "location": "Janet's house",
+      "start_sec": 155,
+      "summary_en": "A young female client visits Khalti Janet for fortune-telling and complains that despite four years of promises, she is still unmarried because her father and brothers are overly strict. She asks Janet for help winning over a shy, quiet schoolteacher who moved in next door, explaining she even tried bringing him couscous with osban and stole an unwashed shirt from his balcony clothesline so Janet can use its strong odor for divination.",
+      "summary_fr": "Une jeune cliente consulte Khalti Janet pour lui lire l'avenir et se plaint que ses parents stricts l'empêchent de rencontrer quelqu'un. Elle demande à Janet de l'aider à séduire un jeune instituteur timide qui vient d'emménager à côté, avouant lui avoir apporté du couscous au osban et avoir dérobé un maillot sale sur son balcon pour le tirage.",
+      "tags": [
+        "Janet",
+        "Client",
+        "fortune telling",
+        "marriage",
+        "teacher neighbor",
+        "couscous osban",
+        "stolen shirt",
+        "شوفان",
+        "خالتي جنات",
+        "مكتوب",
+        "كسكسي بالعصبان",
+        "مريول",
+        "معلم",
+        "choufen",
+        "maktoub"
+      ],
+      "title_en": "Khalti Janet's Love Advice and the Teacher's Shirt",
+      "title_fr": "Les conseils de Khalti Janet et le maillot du voisin"
+    },
+    {
+      "characters": [
+        "Slimen",
+        "Dalenda",
+        "Guest",
+        "Sboui"
+      ],
+      "end_sec": 360,
+      "location": "Slimen's clinic reception",
+      "start_sec": 273,
+      "summary_en": "At the clinic, Slimen tells Dalenda she can go home since Sboui is late, but she loyally insists on staying until Slimen leaves. Wassim returns to thank Slimen, who congratulates him on graduating and buying a car, just as Sboui walks in dirty after tinkering with the stalled car's engine. Wassim skips going back to the garage and asks to discuss the car's price, amusing Slimen by mistakenly calling the payment a \"mahr\" (dowry).",
+      "summary_fr": "Au cabinet, Slimen propose à Dalenda de rentrer chez elle, mais elle insiste pour rester par conscience professionnelle. Wassim revient saluer Slimen qui le félicite pour son diplôme, tandis que Sboui arrive les mains sales après avoir bricolé le moteur de la voiture en panne. Wassim préfère conclure l'achat tout de suite et fait rire Slimen en appelant le prix de la voiture une « dot » (mahr).",
+      "tags": [
+        "Slimen",
+        "Dalenda",
+        "Sboui",
+        "Wassim",
+        "car sale",
+        "moteur",
+        "garage",
+        "dowry joke",
+        "مهر",
+        "كرهبة",
+        "موتور",
+        "الضمير المهني",
+        "تخرج",
+        "mahr",
+        "tomobil"
+      ],
+      "title_en": "Negotiating the Car's \"Dowry\" with Slimen",
+      "title_fr": "Négociation de la « dot » de la voiture avec Slimen"
+    }
+  ]
+}

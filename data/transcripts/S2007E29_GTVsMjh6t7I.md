@@ -1,0 +1,527 @@
+# S2007E29 — مسلسل شوفلي حل - الموسم 2007 - الحلقة التاسعة والعشرون
+
+- **YouTube**: https://www.youtube.com/watch?v=GTVsMjh6t7I
+- **Season**: 2007 | **Episode**: 29 | **Duration**: 37:43
+- **Transcript Source**: `audio_transcribed`
+- **Characters**: Slimen, Beji, Zina, Sboui, Dalenda, Fadhila, Guest, Azza, Janet, Client, Fatma, Amani
+
+**Summary (EN)**: Choufli Hal Opening Credits and Theme Song Slimen Tells Beji He Is Selling His Car Sboui Reads a Pregnancy Book and Practices Breathing Exercises With Zina Slimen Sends Sboui to Show the Car at the Garage and Jokes at the Clinic Waiting for Amani's Exam Results Slimen's Pregnancy Book Teasing Wassim Visits the Clinic Reception Khalti Janet's Love Advice and the Teacher's Shirt
+
+**Résumé (FR)**: Générique d'ouverture de Choufli Hal Slimen confie à Beji qu'il vend sa voiture Sboui lit un livre sur la grossesse et s'entraîne à respirer avec Zina Slimen envoie Sboui montrer la voiture au garage et plaisante au cabinet En attendant les résultats d'Amani Les taquineries sur le livre de grossesse La visite de Wassim au cabinet Les conseils de Khalti Janet et le maillot du voisin
+
+## Scenes Index
+
+- **[00:00–02:07](https://youtu.be/GTVsMjh6t7I?t=0)** — **Choufli Hal Opening Credits and Theme Song** (Opening Credits; )
+  - The opening credits and signature theme song of Choufli Hal ("Choufli Hal") play in full with instrumental breaks and chorus vocals before the episode opens.
+- **[02:08–03:55](https://youtu.be/GTVsMjh6t7I?t=128)** — **Slimen Tells Beji He Is Selling His Car** (Street outside Slimen's clinic; Slimen, Beji)
+  - Slimen greets Beji on the street and appears deeply stressed; Beji assumes it is about Amani's exam results, which Slimen says will arrive by mobile phone at noon. Slimen reveals he is selling his beloved old car because he is exhausted by bank loan deductions and slow summer clinic business. Beji offers to connect him with his nephew Wassim, a newly graduated veterinarian looking for a clean used car, and tries to use Slimen's phone to call him because his own phone has no credit.
+- **[03:58–05:07](https://youtu.be/GTVsMjh6t7I?t=238)** — **Sboui Reads a Pregnancy Book and Practices Breathing Exercises With Zina** (Slimen's House; Zina, Sboui)
+  - At home, Zina teases Sboui about suddenly reading a book, and misunderstands "Al-Haml" as the Aries zodiac sign before Sboui clarifies it is a pregnancy book for Azza. Sboui demonstrates loud breathing exercises meant to ease childbirth, prompting Zina to joke that Azza already huffs and puffs without training. Before heading out, Zina reminds Sboui to call her as soon as Amani's exam results come out, noting she is expecting guests at home.
+- **[05:07–05:59](https://youtu.be/GTVsMjh6t7I?t=307)** — **Slimen Sends Sboui to Show the Car at the Garage and Jokes at the Clinic** (Slimen's Clinic; Slimen, Dalenda, Sboui)
+  - At the clinic, Slimen checks with Dalenda and learns he has no morning appointments, then instructs Sboui to take Beji's nephew Wassim down to the garage to inspect his car. Sboui and Dalenda tease Slimen that his old car is an antique that belongs in a museum. Slimen hands Sboui the car keys with strict orders not to let Wassim drive the car outside, then mocks Sboui's reading habits by warning that unused things break down, prompting Dalenda to quip "like your car."
+- **[06:00–06:26](https://youtu.be/GTVsMjh6t7I?t=360)** — **Waiting for Amani's Exam Results** (Slimen's house; Fadhila, Zina)
+  - Fadhila asks Zina why Kalthoum has not arrived yet, and Zina replies that Kalthoum called earlier saying her daughter is sick. Zina explains she is actually tense waiting for Amani's high school exam results, which come out by phone today and get posted on the lycée list tomorrow, prompting Fadhila to joke about whether she should ululate today or tomorrow.
+- **[06:26–06:43](https://youtu.be/GTVsMjh6t7I?t=386)** — **Slimen's Pregnancy Book Teasing** (Slimen's house; Zina, Slimen)
+  - Zina scolds Slimen for constantly reading his medical pregnancy book instead of pampering her, accusing him of acting as if she is not pregnant. Slimen affectionately defends himself by citing the book's details on early fetal development, and Zina teases him for sounding just like her doctor.
+- **[06:43–08:35](https://youtu.be/GTVsMjh6t7I?t=403)** — **Wassim Visits the Clinic Reception** (Slimen's clinic reception; Guest, Azza, Sboui, Dalenda)
+  - Wassim, Beji Matrix's nephew and an old acquaintance of Azza, arrives at the clinic reception to inspect Slimen's car for sale. He charms Dalenda (whom he addresses carefully as mademoiselle), jokes about becoming a veterinarian who recently delivered a calf during a cow's emergency birth, and heads out with Sboui to check the car while Azza teases Dalenda for seeming smitten with him.
+- **[08:35–10:33](https://youtu.be/GTVsMjh6t7I?t=515)** — **Khalti Janet's Love Advice and the Teacher's Shirt** (Janet's house; Janet, Client)
+  - A young female client visits Khalti Janet for fortune-telling and complains that despite four years of promises, she is still unmarried because her father and brothers are overly strict. She asks Janet for help winning over a shy, quiet schoolteacher who moved in next door, explaining she even tried bringing him couscous with osban and stole an unwashed shirt from his balcony clothesline so Janet can use its strong odor for divination.
+- **[10:33–12:00](https://youtu.be/GTVsMjh6t7I?t=633)** — **Negotiating the Car's "Dowry" with Slimen** (Slimen's clinic reception; Slimen, Dalenda, Guest, Sboui)
+  - At the clinic, Slimen tells Dalenda she can go home since Sboui is late, but she loyally insists on staying until Slimen leaves. Wassim returns to thank Slimen, who congratulates him on graduating and buying a car, just as Sboui walks in dirty after tinkering with the stalled car's engine. Wassim skips going back to the garage and asks to discuss the car's price, amusing Slimen by mistakenly calling the payment a "mahr" (dowry).
+- **[12:00–12:24](https://youtu.be/GTVsMjh6t7I?t=720)** — **Arriving at the Clinic with the Car Buyer** (Slimen's clinic reception; Slimen, Dalenda, Sboui, Guest)
+  - Slimen brings the car buyer Si Wassim into the clinic, joking that parting with his car feels like giving away his daughter. He tells Dalenda she can head home, and she offers to make coffee first before asking Sboui about Azza, who tells her he chased Azza out of the garage for nagging too much.
+- **[12:24–13:47](https://youtu.be/GTVsMjh6t7I?t=744)** — **Unusual Car Price Negotiation with Si Wassim** (Slimen's clinic office; Slimen, Guest)
+  - Inside his office, Slimen asks Si Wassim what he thinks of the car, and Si Wassim showers it with praise instead of haggling down. Amused by this inverted bargaining tactic, Slimen asks for 10 million and settles immediately when Si Wassim offers 8.5 million ("ثمانية ونص"), admiring his uniquely effective negotiating style.
+- **[13:47–14:17](https://youtu.be/GTVsMjh6t7I?t=827)** — **Sboui Teases Dalenda While Serving Coffee** (Slimen's clinic reception and office; Dalenda, Sboui, Slimen, Guest)
+  - While preparing coffee at the reception, Dalenda asks Sboui how she looks, and Sboui teases her about expecting a tip ("pourboire") and brown-nosing ("القفة") to win favor in the office. Dalenda calls him silly and brings the coffee into Slimen's office for Si Wassim and Slimen.
+- **[14:18–15:11](https://youtu.be/GTVsMjh6t7I?t=858)** — **Closing the Car Deal and Clarifying Insurance** (Slimen's clinic office; Slimen, Guest, Dalenda)
+  - Slimen and Si Wassim joke about future big deals involving celebratory drinks and pastries ("روزاطة ودراجي", "pâtisserie"), while Dalenda congratulates Si Wassim on buying the car. Slimen emphasizes how attached he is to the car, clarifies that the insurance ("l'assurance") is not included in the sale, tells Dalenda again to go home, and reminds Si Wassim to drink his cooling coffee.
+- **[15:15–15:59](https://youtu.be/GTVsMjh6t7I?t=915)** — **Fadhila Asks Azza About Lunch and Amani's Bac Results** (Fadhila's house; Fadhila, Azza)
+  - At home, Fadhila calls out to Azza wondering why she cannot smell lunch cooking. Azza reminds her that they are invited over with the family because Amani's Baccalauréat ("الباك") exam results come out today and lunch will follow the results, prompting Fadhila to complain about the last-minute notice and joke about showing up for both moments.
+- **[15:59–17:41](https://youtu.be/GTVsMjh6t7I?t=959)** — **Seeing Off Si Wassim and Preparing Amani's Bac Celebration** (Slimen's clinic; Slimen, Guest, Sboui, Dalenda, Azza)
+  - Slimen bids farewell to Si Wassim, setting Monday to sign the contract and promising to inspect the car's starter and engine ("démarrage", "moteur") himself. Dalenda admits she stayed past closing to wait for Amani's Bac SMS result, leading Sboui to accuse her of angling for treats while he missed his 10am snack ("كاسكروط العشرة"); Azza then arrives, sends Sboui to shower, and hands him Zina's money to buy soda ("gazeuse") and 4 kilos of mixed pastries if Amani passes.
+- **[17:47–18:00](https://youtu.be/GTVsMjh6t7I?t=1067)** — **Waiting for Lunch and Fatma Teasing Zina About Cooking** (Family house kitchen/living room; Slimen, Fadhila, Fatma, Zina)
+  - At the house, Slimen asks his mother Fadhila if lunch will still take long, and Fadhila replies that she could barely cook because her knees are shaking. Fatma jokes that her mother Zina does not even know how to find her way around the kitchen, making Zina snap back asking whether Fatma is her daughter or her co-wife ("بنتي ولا ضرتي").
+- **[18:00–19:55](https://youtu.be/GTVsMjh6t7I?t=1080)** — **Anxiously Waiting for Amani's Baccalauréat Results** (Slimen's house (living room); Slimen, Fadhila, Zina, Amani)
+  - Slimen, Fadhila, Zina, and Amani wait anxiously in the living room for Amani's Baccalauréat (الباك) exam results, while Slimen teases Zina about Amani's 8/20 bac blanc and 9/20 yearly average. Amani talks on the phone to her friend Aicha, shocked that their studious classmate Hizemi—whose parents are lycée teachers—was deferred to the contrôle session despite exhaustive studying. Zina complains they should have used connections (Foufa and Si Taieb) to get the result four hours early, while Slimen insists he is against nepotism and starts bragging about passing his own Bac with a mention until Zina cuts him off.
+- **[19:55–21:00](https://youtu.be/GTVsMjh6t7I?t=1195)** — **Car Buyer and Uncle Discuss Slimen's Car and Vehicle Costs** (Street / outside Slimen's building (Le Palace); Unknown)
+  - An unnamed nephew and his older uncle discuss the purchase of Slimen's old car, with the uncle explaining that he bargained Slimen down by at least one million. The uncle jokes that he has never owned a car because it costs more than a wife—listing the purchase price, carte grise, insurance, vignette, essence, and parking—and the nephew adds fourrière fines and radar tickets before noting he needs a car for work. After finishing his errand, the uncle prepares to leave and laughs as his nephew reminds him of the time he lived next door in an atelier.
+- **[21:00–23:15](https://youtu.be/GTVsMjh6t7I?t=1260)** — **Amani Passes the Baccalauréat and Family Celebrates** (Slimen's house (living room); Amani, Fadhila, Fatma, Slimen, Sboui, Zina, Dalenda)
+  - Amani despairs after failing to retrieve her Baccalauréat result and running out of phone credit (رصيد), so Slimen lends her his phone after Fatma declines. Sboui walks in asking why lunch isn't served yet and gets shushed right before Amani screams with joy that she passed, triggering loud ululations (زغاريد) and hugs from the whole family while Fatma nearly gives away that Slimen had doubted Amani. Dalenda arrives to congratulate Amani and hurries back home to welcome guests with sweets according to Tunisian hospitality, while Zina sends Sboui out to buy supplies for the celebration.
+- **[23:15–24:00](https://youtu.be/GTVsMjh6t7I?t=1395)** — **Sboui Jokes Outside Le Palace About Slimen's Old Car and Ululations** (Outside Slimen's building (Le Palace); Sboui, Unknown)
+  - Sboui runs out of the building (Le Palace) laughing and joking sarcastically that the ululations inside are because Slimen sold his old junk car (الخردة متاعو) for eight and a half million. Watching him rush out, the nephew tells his uncle not to mind Sboui, explaining that whenever Sboui sprints out of Le Palace happy, he either pulled a stunt or has good news—meaning Amani definitely passed her Baccalauréat since ululations ("وروروري") mean success in Tunisia. The uncle then invites his nephew home for a dish of madfouna prepared by his wife followed by tea after lunch.
+- **[24:00–24:22](https://youtu.be/GTVsMjh6t7I?t=1440)** — **Beji and His Nephew Wassim Debate Leaving** (Beji's shop / clinic entrance; Beji, Guest)
+  - Beji jokes with his nephew Wassim about spending a pleasant afternoon together eating peanuts. Wassim hesitates, saying he needs to leave later, and Beji presses him to decide whether he wants to stay or go right now.
+- **[24:23–25:46](https://youtu.be/GTVsMjh6t7I?t=1463)** — **Lunch Plans and Beji Urged to Congratulate Slimen** (Slimen's clinic reception; Slimen, Dalenda, Sboui, Beji, Guest)
+  - At Slimen's clinic, Sboui complains that his stomach is growling while waiting for lunch with french fries. Dalenda congratulates Slimen again on Amani's Baccalauréat success and leaves, while Beji's nephew Wassim convinces Beji to go congratulate Slimen immediately instead of waiting until tomorrow so Slimen doesn't get upset.
+- **[25:47–26:20](https://youtu.be/GTVsMjh6t7I?t=1547)** — **Wassim Offers Dalenda a Ride Before Sboui Interrupts** (Outside Slimen's clinic; Guest, Dalenda, Sboui)
+  - Outside the clinic, Beji's nephew Wassim approaches Dalenda to offer her a ride by taxi, bus, or even on foot so he can talk to her privately. Sboui interrupts them loudly, joking about the ululations for Amani's Bac exam and reminding them to congratulate her, prompting Dalenda and Wassim to hurry off.
+- **[26:22–26:55](https://youtu.be/GTVsMjh6t7I?t=1582)** — **Sboui Laughs Hysterically Mocking Wassim and Dalenda** (Slimen's clinic reception; Sboui)
+  - Left alone at the clinic reception, Sboui bursts into uncontrollable laughter while mocking Wassim's awkward attempt to flirt with Dalenda and repeating congratulations to both Wassim and Dandou.
+- **[26:56–27:45](https://youtu.be/GTVsMjh6t7I?t=1616)** — **Beji Declines Slimen's Lunch Invitation as Sboui Teases Him** (Slimen's house entrance; Slimen, Beji, Sboui)
+  - At the doorway of Slimen's house, Slimen invites Beji to stay for lunch, but Beji declines because his nephew Wassim is waiting at the shop to eat with him at home. Sboui mocks Beji for abandoning his shop and teases him with Amani's Bac sweets while laughing.
+- **[27:45–29:06](https://youtu.be/GTVsMjh6t7I?t=1665)** — **Amani Tells Zina Hamza Got Deferred to Contrôle** (Amani's bedroom in Slimen's house; Amani, Zina)
+  - Amani speaks on the phone with Hamza, offering to study with him for his Bac retake (contrôle). When Zina calls her to lunch and asks about Hamza's honors, Amani explains that Hamza got deferred to contrôle and wants to drop out or repeat the year, so Zina lets Amani go cheer him up.
+- **[29:06–30:00](https://youtu.be/GTVsMjh6t7I?t=1746)** — **Janet Fakes a Stomachache to Avoid Giving Amani 50 Dinars** (Slimen's house; Azza, Janet)
+  - Azza calls her mother Janet to lunch and asks if she brought money for Amani's Bac graduation gift. When Azza insists that everyone gave money and Janet must give at least 50 dinars, Janet suddenly pretends to have a severe stomachache to avoid paying and tells Azza to go eat without her.
+- **[30:00–32:33](https://youtu.be/GTVsMjh6t7I?t=1800)** — **Amani Celebrates Passing, Sboui Blocks Boujika, and Khalti Douja Arrives** (Outside Slimen's building / Staircase; Amani, Sboui, Guest)
+  - Amani excitedly celebrates passing her exam with neighbor Boujika before heading home, leaving Boujika alone outside. Sboui then exits crying and refuses to let Boujika inside, confessing he told the family Boujika took the missing sodas and sweets when Sboui had actually handed them out to neighbors. Soon after, Khalti Douja arrives carrying a heavy box, and Boujika gallantly offers to carry it upstairs so he can slip inside with her.
+- **[32:33–34:18](https://youtu.be/GTVsMjh6t7I?t=1953)** — **Slimen in Mechanic Overalls and Water Heater Teasing** (Slimen's house (Living room); Slimen, Zina, Sboui, Fadhila, Azza, Fatma, Guest)
+  - Boujika and Khalti Douja enter Slimen's apartment to Sboui's surprise. Zina notices Slimen wearing mechanic overalls (salopette) after he went down to inspect a car that wouldn't start and that Sboui meddled with, then asks him as a "plumber" to fix the bathroom water heater (chauffe-eau) since the water has been lukewarm for two weeks. Sboui, Fatma, Azza, and Fadhila burst out laughing and tease Slimen about looking like Charlie Chaplin, lending the overalls to pregnant Azza, or resembling a black-and-white Egyptian film actor.
+- **[34:18–35:01](https://youtu.be/GTVsMjh6t7I?t=2058)** — **Learning About Hamza's Bac Contrôle and Sboui's "Ihtibat" Slip** (Slimen's house (Living room); Slimen, Zina, Sboui, Fadhila)
+  - Slimen asks about Amani and learns from Zina that she came home with her classmate Hamza and is comforting him alone in her bedroom because he was top of the lycée yet got deferred to the Bac contrôle session and is deeply depressed. Sboui hilariously mispronounces the Arabic word for frustration/depression (ihbat) as "ihtibat," prompting Slimen to correct him before heading to Amani's room to counsel Hamza while Sboui keeps cracking jokes behind his back.
+- **[35:01–36:00](https://youtu.be/GTVsMjh6t7I?t=2101)** — **Slimen's Cosmic Psychology Pep Talk to Hamza** (Slimen's house (Amani's bedroom); Slimen, Amani, Guest)
+  - Slimen knocks on Amani's bedroom door, greets Hamza, and asks Amani to step out so he can speak with Hamza one-on-one. Slimen delivers a dramatic psychotherapeutic speech about partial failure being part of the cosmic order and the flavor of life, noting Hamza's passion for psychology. To Slimen's surprise, Hamza replies that he is actually fine and has already decided to sit the contrôle exam and pass his Bac, leading Slimen to boast about how fast his consultation worked.
+- **[36:00–36:11](https://youtu.be/GTVsMjh6t7I?t=2160)** — **Madame Janet's Advice and the Exam Outcome** (Interior (Slimen's house or clinic); Slimen, Unknown)
+  - Slimen remarks in surprise that something turned out to be effective ("efficace"), concluding the episode's final conversation. A young male speaker calling Slimen "tonton" replies that Amani took him to Madame Janet, explaining that Janet is the one who made it succeed and told him his exam ("contrôle") is in destiny ("el-maktoub").
+- **[36:12–37:43](https://youtu.be/GTVsMjh6t7I?t=2172)** — **End Credits and Closing Theme Song** (End credits; Unknown)
+  - The episode transitions into the closing credits accompanied by the upbeat Choufli Hal theme song. The choir repeatedly sings the "Choufli Hal" refrain over the brass and percussion instrumental outro until the end of the episode.
+
+## Full Verified Transcript (Tunisian Dialect + French)
+
+- `[02:08]` **Slimen**: صباح الخير يا باجي.
+- `[02:10]` **Beji**: صباح الخير خويا سليمان.
+- `[02:15]` **Beji**: أش بيك سليمان، لباس؟
+- `[02:18]` **Slimen**: هكاكا و برا.
+- `[02:20]` **Slimen**: حاسس عليها يا باجي، حاسس عليها ما تصوّرش.
+- `[02:24]` **Slimen**: الله غالب، شيء أقوى مني.
+- `[02:27]` **Beji**: يا راجل ما تخافش، وسّع بالك وإن شاء الله مربوحة.
+- `[02:31]` **Slimen**: تعرف باجي، باللي باش نبيعها، باللي باش نبيعها خاسر فيها.
+- `[02:38]` **Beji**: باش تبيعها؟! استنّى، أنت ماكش متحير على نتيجة أماني؟
+- `[02:42]` **Slimen**: Mais bien sûr متحير على نتيجة أماني، نتيجة أماني تطلع بالـ portable في القايلة.
+- `[02:47]` **Slimen**: أما نحكي لك على كرهبتي، باش نبيعها.
+- `[02:51]` **Beji**: لآه؟ والله؟ قل لي، ناوي تشري كرهبة جديدة؟
+- `[02:57]` **Slimen**: بربي يا باجي يزّي من التفدليك متاعك، قال لي نشري كرهبة جديدة!
+- `[03:01]` **Slimen**: أنا نقول لك باش نبيع كرهبتي على خاطر خوك تعب، تعبت من القصان متاع البانكة، وماك تعرف في الصيف يقلّوا عليا المرضى.
+- `[03:06]` **Beji**: اسمع، وسيم ولد أختي موصّيني على كرهبة occasion نظيفة.
+- `[03:10]` **Beji**: ما تصلح بيك كان كرهبتك، نعرفك مستحفظ عليها وما تمشيش بيها برشا.
+- `[03:17]` **Slimen**: والله يا باجي ما عندكش علاش تحلّفني، الزيت نفقدوا لها في وقتو، كل جمعة نغسلها مرّة.
+- `[03:22]` **Slimen**: وتعرف بيناتنا كي نقعد نهارين على بعضهم ما نشوفهاش، نتوحّشها.
+- `[03:26]` **Beji**: باهي، مالا خلّي نكلّمو قبل ما تندم.
+- `[03:28]` **Slimen**: وسيم هذايا موش اللي يسكن بحذاك هوني؟
+- `[03:31]` **Beji**: إي نعم هذاكا هو، ماهو تخرّج ولّى طبيب متاع حوايش.
+- `[03:34]` **Slimen**: يزّي؟! وهيّا كل شيء بالبركة، مبروك يا باجي مبروك!
+- `[03:38]` **Slimen**: أنت هكا دبّرتها باش هكاكا تولّي تعدّي عندو بلاش!
+- `[03:41]` **Beji**: هات تيليفونك خلّيني نكلّمو.
+- `[03:44]` **Slimen**: وعلاش، شبيه portable-وك؟ بلاش رصيد كي الـ compte متاعي أنا؟
+- `[03:49]` **Beji**: القضية قضيتك، فاش قام نكلّم فيه بتيليفوني؟
+- `[03:58]` **Zina**: سبوعون، ما تقولّيش شنيّا ها الغرام بالمطالعة اللي هبط عليك اليوم؟
+- `[04:07]` **Zina**: تي على شنوّة يحكي الكتاب؟
+- `[04:12]` **Sboui**: عالحمل.
+- `[04:14]` **Zina**: وآه؟ شكون فيكم من برج الحمل، أنت ولا عزّة؟
+- `[04:19]` **Sboui**: حتّى حدّ.
+- `[04:20]` **Zina**: مالا علاش تقرا على برج الحمل؟
+- `[04:24]` **Sboui**: تي لا، الكتاب هذايا يحكي عالحبالة، مو هي جابتو فوفا لعزّة.
+- `[04:28]` **Zina**: آه، وشنوّة تعلّمت؟
+- `[04:30]` **Sboui**: آه، قال لك المرا الحامل يلزمها تعمل تمارين متاع تنفّس، تجبد النفس مليح وتنفخ بقوّة، هكا شوف...
+- `[04:35]` **Sboui**: هاذوما باش تسهّل لها الولادة.
+- `[04:39]` **Zina**: عاد عزّة ديما تنفخ من غير ما تترينا.
+- `[04:42]` **Sboui**: والله عندك الحق، إن شاء الله كي يشدّها الحسّ ما نبداش بحذاها.
+- `[04:48]` **Zina**: واه؟ علاش؟
+- `[04:49]` **Sboui**: إي، هي تعيّط هكاكا من غير حسّ وتكسّر لي راسي، خلّي توّا باش تعيّط بالحسّ عاد!
+- `[04:54]` **Zina**: حقّا سبعون، كي تطلع نتيجة أماني كلّمني، تمشيش تنسى.
+- `[05:00]` **Sboui**: وعاد ما تخرجش حتّى تطلع.
+- `[05:03]` **Sboui**: ما تقولّيش خايمة أختي زينب؟
+- `[05:05]` **Zina**: تي لا، عنّا ضيفان جايين.
+- `[05:07]` **Slimen**: دلندة، عندي rendez-vous-ات الصباح؟
+- `[05:11]` **Dalenda**: لا، docteur.
+- `[05:12]` **Slimen**: Très très bien.
+- `[05:13]` **Slimen**: أنت يا سي الشباب، وسيم ولد أخت الباجي جاي، هبّطو للـ garage باش يشوف الكرهبة.
+- `[05:17]` **Sboui**: أوه! يبان لي وسيم ولّى مغروم بالأنتيكة! أنتيكة!
+- `[05:21]` **Dalenda**: سامحني docteur، نجم نروّح بكري اليوم؟
+- `[05:24]` **Slimen**: إي bien sûr، روّح على روحك.
+- `[05:26]` **Slimen**: آه ولّا تعرفش كيفاش، حتّى يرجع السبوعي من المهمّة متاعو، وقتها تنجّم تروّح.
+- `[05:30]` **Sboui**: أوه! مالا كرهبتك ولّات مشهورة! ما قلتلكش، سيدي خويا، حقّها في المتحف!
+- `[05:37]` **Slimen**: ما يفيدش من التفمار متاعك توّا.
+- `[05:41]` **Slimen**: الراجل جاي باش يقلّب الكرهبة، يحب يشريها. و شدّ...
+- `[05:44]` **Slimen**: أعطيه المفاتح هاذوما، لربّما يحب يخدمها باش يجرّبها، أما ما تخلّيهش يخرجها لبرا، آه!
+- `[05:45]` **Guest**: فيش قام بش نهبطو للـ garage مرة أخرى، تي أنا شفتها وعجبتني ونحب ناخذها. ندخلوا نحكيو عالمهرة؟
+- `[05:47]` **Sboui**: حاضر.
+- `[05:48]` **Slimen**: اسمع إي، ونقّص من القراية لا مخّك يتعب، ماك تعرف، الحاجة إذا واحد يقعد برشا ما يخدمهاش، تنجّم تطيح لو en panne.
+- `[05:51]` **Slimen**: اه؟ مهر؟
+- `[05:52]` **Dalenda**: كي كرهبتك!
+- `[05:53]` **Guest**: نقصد الفلوس، فلوس متاع الكرهبة.
+- `[05:56]` **Slimen**: أوه! والله عجبتني حكاية المهر هاذي، جابت فيها! تعرف، تقولش...
+- `[06:01]` **Fadhila**: ياخي ما تقوليش شبيها كلثوم لتوة ما جاتش؟
+- `[06:04]` **Zina**: كلمتني بكري قالت لي بنتها مريضة. والله أعلم عاد.
+- `[06:11]` **Fadhila**: إي وشبيك منرفزة؟
+- `[06:12]` **Zina**: إنتي مانيش متنرفزة على خاطرها، صابرة بالسيف على نتيجة أماني.
+- `[06:15]` **Fadhila**: وهي وقتاش النتيجة؟
+- `[06:17]` **Zina**: اليوم تخرج بالتليفون وغدوة يعلقوا الـ liste في الـ lycée.
+- `[06:21]` **Fadhila**: ما فهمتش، أنا وقتاش نزغرت؟ اليوم وإلا غدوة؟
+- `[06:26]` **Zina**: نحيتش الكتاب من يدك؟ اللي يراك يقول لاهي بيا ومدللني، وإنتي تقول مرتك ما هيش حبلة.
+- `[06:34]` **Slimen**: يا عزوزتي، هكا الكريشة هاديكا مازالت ما كبرتش، حسب الكتاب قال لك الجنين يبدا يتكون مالشهر...
+- `[06:39]` **Zina**: يزيد شي توة، وإنتي وليت تتكلم كي الطبيبة متاعي!
+- `[06:43]` **Guest**: على السلامة.
+- `[06:45]` **Azza**: يا! وسيم!
+- `[06:47]` **Guest**: شنوة أحوالك عزة؟ ça va؟
+- `[06:49]` **Azza**: لاباس الحمد لله يعيشك.
+- `[06:51]` **Guest**: يعيشك. أهلا السبوعي. لاباس؟
+- `[06:54]` **Azza**: تعرف؟ ما تبدلتش بالكل بالكل.
+- `[07:06]` **Guest**: على السلامة madame. Ça va؟
+- `[07:11]` **Guest**: وإلا mademoiselle أه؟ mademoiselle.
+- `[07:13]` **Dalenda**: Mademoiselle. وإنتي سي وسيم مش هكا؟
+- `[07:16]` **Guest**: ما قوى سعدي، هاني طلعت مشهور وما في باليش.
+- `[07:21]` **Azza**: ما هو أنا ديما نحكي لها عليك. يا حسرة، تتفكر كي كنت étudiant وأنا ديما...
+- `[07:25]` **Sboui**: وش فخرك بش تحكي لها عليه؟
+- `[07:27]` **Dalenda**: أه سي وسيم، توة شنوة يناديوا لك؟ وسيم ماتريكس؟
+- `[07:32]` **Guest**: إن شاء الله ما ظهرتلكش نشبه لخالي؟
+- `[07:35]` **Dalenda**: ليه، جاب ربي.
+- `[07:37]` **Guest**: الحمد لله. حقا، مبروك العرس!
+- `[07:41]` **Azza**: يعيشك وسيم.
+- `[07:43]` **Guest**: سامحوني ما نجمتش نجي، جاتني urgence، ولادة مأخر.
+- `[07:47]` **Azza**: يا! إنتي تولّد؟
+- `[07:50]` **Sboui**: أي! هيا تلم عاد!
+- `[07:52]` **Guest**: أختي عزة ماني وليت بيطري، ليلتها ولّدت بقرة.
+- `[07:57]` **Sboui**: يا! جابت جابت!
+- `[08:00]` **Azza**: إيه، بربي شنوة تحب تجيب؟ غزالة؟ ما هو عجل!
+- `[08:05]` **Sboui**: أيا سي وسيم، ماك جاي بش تقلب الكرهبة؟ يالله تبعني!
+- `[08:16]` **Guest**: إن شاء الله معرفة طيبة.
+- `[08:19]` **Dalenda**: Merci.
+- `[08:20]` **Guest**: يعيشك. بالسلامة.
+- `[08:22]` **Azza**: بالسلامة خويا وسيم.
+- `[08:26]` **Dalenda**: هاني خالطة عليهم.
+- `[08:28]` **Azza**: شبيك تضحك أختي دلندة؟
+- `[08:30]` **Dalenda**: حبيت نخلط عليهم.
+- `[08:32]` **Azza**: فماش ما توحم على وسيم! أطو!
+- `[08:36]` **Janet**: اش بش نقول لك بنيتي، أنا نرى في مكتوبك مش باطي.
+- `[08:40]` **Client**: يا خالتي جنات، عندك أربع سنين وإنتي تقولي مكتوبك ما هوش باطي، وأنا لتوة ما ريت حتى شيء.
+- `[08:47]` **Janet**: إيه عاد، إنتي زادة كالكة في الدار، منين بش يراك سي مكتوبك؟
+- `[08:52]` **Client**: إيه، أنا شنوة ذنبي إذا كان بابا وخواتي الأولاد حزّارة؟
+- `[08:57]` **Client**: تي هاك تراش، سكن بحذانا معلم، وليد هكا عاقل ودافي، عايش وحدو مسكين، يغسل ويطيب وحدو ويسيق دارو وحدو.
+- `[09:08]` **Janet**: جا يشكيلك هو؟
+- `[09:10]` **Client**: أش خص؟ أش خص كان ياقف هكا نهار ويحكي معايا؟ أما هو ديما الراس مطبس والفم ساكت.
+- `[09:17]` **Janet**: تيا هو عويقل، إيه! كثر على ما وصوه، وزيد لا عندو لا دخلة لا خرجة، كان طارت تجيش بحذاه أمو مرة في الشهر، كي تجي بش تعدي في الرابطة.
+- `[09:27]` **Janet**: إيه، إنتي حاولتش هكا تجبدو بالحديث؟
+- `[09:30]` **Client**: وين نسلم عليه يعطي على ساقيه، حتى الجواب ما يجاوبنيش.
+- `[09:36]` **Client**: أمان خالتي جنات، حاول تشوف لي العطالة منين، راني فغمت مالحسرة.
+- `[09:41]` **Janet**: شوف، الدخول لقلب الراجل ينجم يكون من أكثر من باب راهو، وفم المعدة أوسع ثنية.
+- `[09:48]` **Client**: قد ما هزيت لو ماكلة وشي! مرة يقبل وعشرة لا، خاصة كي نهز لو كسكسي بالعصبان.
+- `[09:55]` **Client**: صدقني نعملو بنين بنين، تاكل خيوطك... تي صوابعك معاه.
+- `[10:02]` **Janet**: هذا ظاهر فيه بر ياسر، لازمنا نحصروه في بلاصة.
+- `[10:06]` **Client**: اسمع... هاني جبت لك قطيعة من حوايجو، بلكش تعاونك عالشوفان.
+- `[10:10]` **Janet**: شنية هاذي؟
+- `[10:11]` **Client**: ماني رميت يدي في بركونو، جبدت المريول مالشريط.
+- `[10:15]` **Client**: إيه، شم شم هك الريحة، شم!
+- `[10:20]` **Janet**: شنية هالريحة؟
+- `[10:22]` **Client**: ريت مسكين، حتى مريول ما ينجمش يغسلو وحدو. بربي قل لي، مش يلزمو هكا مرا كيفي أنا تتلهى لو بدويرتو؟
+- `[10:29]` **Janet**: يلزمو ويلزمو!
+- `[10:30]` **Client**: ملا هاو عندك المريول.
+- `[10:33]` **Slimen**: أه دلندة، بطى عليك السبوعي مش هكا؟ ما تعرفش كيفاش؟ برّ امشي روّح، هاني أنا في الصالة.
+- `[10:41]` **Dalenda**: نروّح؟ معقول هذا docteur؟ إنتي ما روّحتش أنا ما نتحرّكش مالـ bureau.
+- `[10:46]` **Slimen**: وضيفانك اللي يستناو؟
+- `[10:48]` **Dalenda**: مش مشكل، خدمتي أبجل.
+- `[10:51]` **Slimen**: شنوة دلندة؟ آش يكون منك الضمير المهني؟
+- `[10:57]` **Guest**: على السلامة docteur.
+- `[11:00]` **Slimen**: أهلا أهلا سي وسيم! لاباس عليك؟ لاباس، الحمد لله.
+- `[11:03]` **Slimen**: يا خويا مبروك التخرّج، ولو مأخر شوية. يبارك فيك يعيشك.
+- `[11:07]` **Slimen**: وسامحني قبيليكة ما خرجتلكش، على خاطر كنت في مكالمة هامة. لا لا مش مشكل.
+- `[11:12]` **Slimen**: إيه، عالتخرّج! تعرف؟ عام اللي تخرجت أنا، direct مشيت عرّست. إنتي هاكم خممت بش تشري كرهبة، صحة ليك!
+- `[11:21]` **Guest**: يعيشك، أما هذا ما يمنعش هذا.
+- `[11:24]` **Slimen**: أش بيك إنتي؟ شنية الحالة اللي فيك؟
+- `[11:27]` **Sboui**: ما هيك الخردة... ما هي كرهبتك ما حبتش تخدم رصات لي بربشت الـ moteur!
+- `[11:33]` **Slimen**: أش لمسك في الـ moteur، أش لمسك؟
+- `[11:36]` **Sboui**: ما هو هاذيكا عندها برشة ما خدمتش، لازمها تسخن شوية كهو.
+- `[11:40]` **Slimen**: إيه، هذاكا اش قلت لو أنا. تعرفش كيفاش؟ أطو نهبط أنا وياك للـ garage وتو نخدمها قدامك.
+- `[12:00]` **Slimen**: عليّ باش نعطي بنتي مش باش نبيع كرهبتي! الله غالب، أي تفضل تفضل معايا.
+- `[12:04]` **Slimen**: يا دلندة، تنجم تمشي تروح راهو.
+- `[12:07]` **Dalenda**: أه، نعمل لكم قهوة ونروح docteur.
+- `[12:10]` **Slimen**: توة قهوة؟ باهي، اعمل.
+- `[12:12]` **Dalenda**: حقا، ياخي وين هي عزة؟ مش هبطت معاكم؟
+- `[12:17]` **Sboui**: إيه، أما كثرت لها م التلوزيق، ياخي طردتها م الـ garage.
+- `[12:24]` **Slimen**: ملا قلت لي عجبتك سي وسيم؟
+- `[12:29]` **Slimen**: سي وسيم؟
+- `[12:32]` **Guest**: نعم؟
+- `[12:33]` **Slimen**: سامحني، ملا قلت لي عجبتك؟
+- `[12:36]` **Guest**: شنوة عجبتني؟ حاجة ما ثماش.
+- `[12:40]` **Slimen**: Ah oui, oui hein! Elle est unique هذيكا، هذيكا الوحيدة في البلاد.
+- `[12:46]` **Guest**: إلا ما تقول لي، عمري ما ريت الزين متاعها.
+- `[12:49]` **Slimen**: Ah oui hein! وأنا مستحفظ عليها ياسر ياسر، محسوب هذيكا راهو première main، هو ظاهر.
+- `[12:55]` **Slimen**: سي وسيم سامحني، توة أنا البايع وأنت الشاري. م المفروض نبدا أنا نشكر ونمجد في كرهبتي وأنت تبدا تسب وتقسطط، فماش ما أنا نطيح لك في السوم.
+- `[13:05]` **Guest**: أنت اشرط وأنا ننفذ. الغالي وتلبع رخيصة. شنوة سومك أنت؟
+- `[13:10]` **Slimen**: سومي.. لا إله إلا الله محمد رسول الله، توكلنا على الله.. أعطيني، أعطيني عشرة ملاين.
+- `[13:22]` **Guest**: شنوة؟ عشرة؟ عشرة ملاين؟
+- `[13:25]` **Slimen**: إيه عشرة.
+- `[13:27]` **Guest**: باش تردها لي Mercedes؟ لا لا، لا لا ما نجمش أنا. شوف، اللي نقدر عليه نقولهولك، بصراحة: ثمانية ونص.
+- `[13:33]` **Slimen**: ثمانية ونص؟ OK!
+- `[13:36]` **Guest**: OK، adjugé! إن شاء الله مبروك.
+- `[13:39]` **Slimen**: مبروك، يعيشك، يعيشك.
+- `[13:41]` **Slimen**: بالله قل لي، بين قوسين سي وسيم، عندك طريقة هكا غريبة شوية في البيع والشراء، أما ياسر efficace!
+- `[13:47]` **Dalenda**: سبوعي، أش قولك فيّا هكا ça va؟
+- `[13:51]` **Sboui**: ça va، ça va.. قل لي ساعة، ياخي سيدي خويا قاعد باش يدير لك الـ pourboire كي تسربي له القهوة؟
+- `[13:57]` **Dalenda**: أوه، ما مسطك!
+- `[14:00]` **Sboui**: ما مسطني؟ ربي يستر، قال لك القفة إذا تضربعت في خدمته تنجم تعدي الـ bureau كله.
+- `[14:04]` **Dalenda**: أي تفضل.
+- `[14:07]` **Guest**: Merci.
+- `[14:10]` **Slimen**: تعيشك يا دلندة.
+- `[14:18]` **Slimen**: ملا سي وسيم، نقولوا إن شاء الله في لافاريات الكبيرة.
+- `[14:22]` **Guest**: إن شاء الله، إن شاء الله. عاد وقتها نسربيو الروزاطة والدراجي.
+- `[14:25]` **Slimen**: اللهم وقتها عاد باش نبيع لك pâtisserie!
+- `[14:31]` **Dalenda**: تفاهمتوا ع الكرهبة ça y est؟ أي مبروك سي وسيم.
+- `[14:34]` **Guest**: يعيشك، يبارك فيك.
+- `[14:36]` **Slimen**: والله ما تصورش قداش فرحان اللي أنت باش تشري كرهبتي، خاطر أنا متأكد اللي أنت باش تحبها وتتلهى بيها كيف ما أنا بالضبط.
+- `[14:42]` **Guest**: تهنى، تهنى، هذا وعد مني.
+- `[14:45]` **Slimen**: ملا، وقتاش تحب نكتبوا الـ contrat؟ أه؟ باش هكا تحضر أوراقك.
+- `[14:53]` **Slimen**: أما اسمع يعيش ولدي، l'assurance راهو.. l'assurance ماهيش داخلة في اللعبة راهو.
+- `[14:57]` **Guest**: إيه، إيه، أه، OK.
+- `[14:59]` **Slimen**: دلندة، تنجم تمشي تروح راهو.
+- `[15:02]` **Slimen**: يا سي وسيم!
+- `[15:05]` **Guest**: نعم؟
+- `[15:06]` **Slimen**: اشرب قهوتك عندها بردت.
+- `[15:15]` **Fadhila**: عزة! يا عزة!
+- `[15:19]` **Azza**: نعم نانا، شبيك؟ لا باس؟
+- `[15:23]` **Fadhila**: ياخي قل لي، شبيني ما نيش نشم في ريحة الفطور؟
+- `[15:27]` **Azza**: ياخي ما قلتلكش أنا؟ لا؟ ما انا مستدعين بحذا الجماعة، نتيجة الباك متاع أماني تطلع اليوم!
+- `[15:33]` **Fadhila**: صار؟! وتوة تقول لي؟ تهينا نمشيو راهم الجماعة يستناو فينا!
+- `[15:39]` **Azza**: اصبر يا نانا، اصبر. الفطور بعد ما تطلع النتيجة.
+- `[15:44]` **Fadhila**: صار؟! ملا برا اسبق أنت، وبعد اش عيط لي.
+- `[15:48]` **Azza**: وقتاش تحب نعيط لك؟ كي تطلع النتيجة ولا كي نجيو نفطروا؟
+- `[15:53]` **Fadhila**: في وقتين!
+- `[15:59]` **Slimen**: Bon سي وسيم، نقول لك توة في الأمان، وملتقانا إن شاء الله نهار الاثنين باش نتموا حكاية الـ contrat، أه؟
+- `[16:04]` **Guest**: اتفقنا.
+- `[16:06]` **Slimen**: شوف، كانك على حكاية الـ démarrage، مش مشكل راهو، تو نهبط أنا بيدي ونتفقد الـ moteur.
+- `[16:12]` **Slimen**: باهي، باهي. ملا توة في الأمان. أي في الأمان.
+- `[16:15]` **Guest**: بسلامة سبوعي.
+- `[16:16]` **Sboui**: بسلامة.
+- `[16:17]` **Guest**: بسلامة mademoiselle.
+- `[16:19]` **Dalenda**: أه باش نقعد شوية بحذا خالي أنا.
+- `[16:21]` **Slimen**: إيه، إيه، d'accord.
+- `[16:23]` **Slimen**: قل لي دلندة، شنوة حكايتك أنت حتى لتوة ماكش حابة تروح؟
+- `[16:28]` **Dalenda**: الحق الحق docteur، ما عطانيش قلبي نروح قبل ما تطلع نتيجة أماني.
+- `[16:34]` **Slimen**: أه صح، أه، ah oui، c'est vrai، c'est vrai، النتيجة! ها يا عدى طلعت بالـ SMS. ربي إن شاء الله يكون معاها ومعانا.
+- `[16:44]` **Dalenda**: Docteur، نفاتحك؟
+- `[16:46]` **Slimen**: على السريع.
+- `[16:48]` **Sboui**: يا وحيدة! راك كثرت لنا اليوم بالقفة، وفقت بيك علاش!
+- `[16:54]` **Dalenda**: علاش؟
+- `[16:56]` **Sboui**: خاطر مبروك أماني، وكي تجي تشوف أنا زادة! هذاكا علاش اليوم نسيت فيك كاسكروط العشرة!
+- `[17:06]` **Dalenda**: يا ربي إن شاء الله تنجح، أكيكة ما يطيحلكش السكر!
+- `[17:11]` **Azza**: دلندة، ياخي شبيك لتوة ما روحت؟
+- `[17:15]` **Dalenda**: حبيت نستنى نتيجة أماني.
+- `[17:17]` **Azza**: سبوعي، برا امشي دوش ما دام أنا حضرت لك حوايجك، وهاذم عطاتهملك أختي زينب.
+- `[17:25]` **Azza**: قالت لك كان أماني نجحت، برا امشي فيسع للعطار، خوذ لنا الـ gazeuse، وتعدى للـ pâtisserie خوذ لنا أربعة كيلو حلو مخلط!
+- `[17:33]` **Sboui**: يا ربي نجحها! يا ربي نجحها!
+- `[17:47]` **Slimen**: أمي، مازال الفطور يبطى؟
+- `[17:49]` **Fadhila**: وليدي ياك اللقمة ما ركبتها كان بالسيف، ركابي ترعش.
+- `[17:53]` **Fatma**: وماما راك تعرفها، الكوجينة ما تعرفش حتى كيفاش تشبلها.
+- `[17:57]` **Zina**: قل لي أنت: بنتي ولا ضرتي؟
+- `[18:00]` **Slimen**: هايا نبداو نطلبو؟
+- `[18:02]` **Fadhila**: لا يعيش ولدي، أماني حلفتنا باش ما تطلب كان هي.
+- `[18:06]` **Slimen**: علاه؟ خايفة علينا م الصدمة؟
+- `[18:09]` **Zina**: ووه سليمان، هالفال!
+- `[18:11]` **Slimen**: فاله، فاله! نسيت لالة زينب؟ نسيت ثمانية معدل في الـ bac blanc؟ تسعة معدل في وسط العام؟
+- `[18:20]` **Zina**: اي عاد شبيك، ما تعرش عليها.
+- `[18:23]` **Amani**: يزي عاد! ششش... تفدلك، تفدلك!
+- `[18:27]` **Amani**: حزامي طاحت contrôle؟ آه؟ كيف حزامي القراية وما نجحتش ش نقول أنا؟
+- `[18:31]` **Amani**: ش نقول أنا في المجهود اللي عملتو، والمراجعة اللي ما خليتش البعد درس وما راجعتوش؟
+- `[18:39]` **Amani**: اسمع عيشة، كان سمعت نتيجة أخرى كلمني أمان، آه؟ هايا، ciao.
+- `[18:46]` **Zina**: قولي، النتيجة طلعت؟
+- `[18:48]` **Amani**: تي لا، أما فمة شكون عرف بالمسبق. حزامي بوها وأمها أساتذة في الـ lycée.
+- `[18:54]` **Zina**: شفت ماو، شفت؟ كان خليتني كلمت فوفة، راهي كلمت سي الطيب عندو شكون ينجم يعرفلنا النتيجة قبل بأربعة سوايع.
+- `[19:02]` **Slimen**: ماك تعرفني أنا يا لالة زينب، ضد التدخلات. أنا ما نحشمش وجهي على جال أربعة سوايع.
+- `[19:09]` **Fadhila**: يا ولادي فهموني، قداش مازاللها ها النتيجة؟
+- `[19:13]` **Amani**: قريب تطلع... يا ربي، حس في راسي باش يتكسر. باش نعمل حربوشة أنا، ما عادش ننجم.
+- `[19:19]` **Zina**: ووه القسم على الله منو ها الباك، والله العزيز كرهتو!
+- `[19:24]` **Slimen**: شبيه الباك؟ شبيه الباك، آه؟ أنا ثبت، وهاي تقولك أمي.
+- `[19:28]` **Slimen**: عامت اللي عديت الباك وقتها خذيتو بـ mention d'ailleurs. وقت اللي دخلت للـ classe وغزرت للأستاذ في عينيه، طلعت الـ sujet شنوة...
+- `[19:39]` **Zina**: سليمان، بجاه ربي، اليوم اليوم... أعفينا من ذكرياتك مع الباك!
+- `[19:47]` **Slimen**: Très, très bien.
+- `[19:55]` حقك خليتني مشيت معاك.
+- `[19:58]` راني حشمتو سليمان وراهو طيحلك على الأقل على الأقل مليون، يا ابني ربي يهديك.
+- `[20:03]` آش الله غالب توة يا خالي ش باش نعملو، اللي صار صار على كل حال. إن شاء الله مبروك، والعقبة للجديد.
+- `[20:08]` ههه، الجديد غالي يا خالي.
+- `[20:12]` شوف، أنا عمري ما كسبت كرهبة على خاطر تتكلف أغلى من مرا.
+- `[20:19]` Ah bon?
+- `[20:20]` إي نعم آ سيدي! ساعة تتشحط بسومها، وبعد تسجيل carte grise، وبعد يا سيدي l'assurance...
+- `[20:26]` والـ vignette كل عام، والـ essence كل يوم، والـ parking كل خرجة.
+- `[20:32]` وما تنساش الـ fourrière والـ radar، عندك الحق، تتكلف غالية. أما أنا يلزمني كرهبة في الخدمة.
+- `[20:38]` Bon، أنا توة كملت ونجمو نروحو. سامحني يا وليدي كان عطلتك وشديتك بالحديث.
+- `[20:45]` لا لا بالعكس خالي، القعدة معاك حلوة ياسر. آ خالي، تتفكر وقت اللي كنت نسكن بحذاك هنايا في الـ atelier، وجاتك مولات البلاصة وشريتهالك على خاطري تتفكرها؟
+- `[20:53]` ههه، شنوة نتفكرها؟ ههههه!
+- `[21:00]` **Amani**: شيء، ما نجمتش، ما نجمتش!
+- `[21:05]` **Fadhila**: تي عاد أماني عيش بنتي courage، جاية توا حُصِّل ما في الصدور، ربي معاك وراس بنتي ربي معاك، هايا!
+- `[21:13]` **Amani**: ياااه!
+- `[21:15]` **Fadhila**: ش بيك؟
+- `[21:16]` **Amani**: ما عادش عندي رصيد في تليفوني! عيش أختي فاطمة، أعطيني تليفونك أمان.
+- `[21:20]` **Fatma**: والله مونا ما نجمش، ما عادش...
+- `[21:23]` **Slimen**: أو عليا أو، هاو تليفوني أطلب منو!
+- `[21:38]` **Sboui**: السلام عليكم! ياخي لتوة ما حطيتو الفطور؟
+- `[21:42]` **Zina**: شششش!
+- `[21:44]` **Sboui**: شفت روحك معاهم، يا نهارت اللي طردونا!
+- `[21:48]` **Fadhila**: يا عيش بنتي، ش فمة؟
+- `[21:51]` **Amani**: بابا، سد وذنيك!
+- `[21:53]` **Slimen**: آه؟
+- `[21:54]` **Amani**: زغرتو يا أمي، نجحت!!
+- `[21:58]` **Fadhila**: ولولولولوي! يا ربي لك الحمد، الحمد لله يا ربي، مبروك بنيتي!
+- `[22:11]` **Amani**: الحمد لله مونا نجحت! منعتني م الفضيحة قدام صحابي، كلهم قالولي ما تنجحش، ياخي إنت نجحت ومونا نجحت مالا هكا فطومة؟
+- `[22:21]` **Fatma**: تي بابا بيدو قاللي ذنوبي كان تـ...
+- `[22:24]` **Slimen**: فطومة!!
+- `[22:26]` **Dalenda**: أماني، نسمع في الزغريط، نجحتي؟ نجحتي؟! هاهاها!
+- `[22:32]` **Sboui**: نزغرت خير منك يا ذنوبي!
+- `[22:35]` **Zina**: هاو راك فايدة في الزغريط هو وأمي فضيلة!
+- `[22:38]` **Dalenda**: آي مبروك، مبروك!
+- `[22:41]` **Zina**: يعيشك دلندة، العقبة عندك يجيك هكا وليد الحلال jeune ويهنيك.
+- `[22:45]` **Dalenda**: يعيشك madame زينب! Bon، أنا نمشي نشوف صحابي ش عملو، آه؟
+- `[22:50]` **Fadhila**: تفضل، تفضل، أقعد بنتي، تفضل.
+- `[22:53]` **Dalenda**: يعيشك أمي فضيلة، أما شوية برك جايينا ضيفان.
+- `[22:56]` **Slimen**: شنوة؟ شنوة دلندة؟ توا وليت مزروبة ع الضيفان؟
+- `[23:00]` **Dalenda**: لا عاد، إحنا في صبرنا اللي يجي يهني، ما يخرج إلا ما يحلي!
+- `[23:04]` **Zina**: سبوعي، برا امشي جيب اللي وصيتك!
+- `[23:07]` **Sboui**: فسخت الجو هذاكا كلو! هههه! اسمعوني عاد، ما تفطرو لما نجي، آه؟
+- `[23:13]` **Zina**: برّ بالله!
+- `[23:15]` **Sboui**: ها السبوعي، سمعت الزغريط؟ أماني ما نجحتش؟ ها الزغريت هذا خاطر سيدي خويا باع الخردة متاعو بثمان ملاين ونص! هههه يقلّك...
+- `[23:27]` ش بيه؟ ش قاعد يحكي؟
+- `[23:30]` يا ودي ما تاخذش عليه، هذاك كي يبدى خارج مالبالاص يجري، يا عامل عملة يا واحد يجري وراه، يا عندو فلتة كيما توة.
+- `[23:38]` ملا السبوعي ساعة ما كانش هكا!
+- `[23:41]` إيه، ما دام خرج فرحان، لازم البنية أماني نجحت. ماك تعرف في بلادنا: وروروري معناها نجحت.
+- `[23:49]` آيا برا عاد نمشيو، راهي مرت خالك حضرتلنا زوز مدفونة تركب ستة وستين كيف، هايا عاد هيا!
+- `[23:56]` يا خالي، خليني نقعدو شوية، والله راني متوحشها. / يا ولدي متوحشني... ايجا امشي معايا للدار، وبعد الفطور نعملولها كويس تاي...
+- `[24:00]` **Beji**: كاكاوية. تعرف، إلا ما نعديو عشوية أباثا!
+- `[24:04]` **Guest**: يا لطيف يا خالي ما نجمش، على خاطرني بعد لازمني نمشي...
+- `[24:09]` **Beji**: يا ثبّتلي روحك، تحب تقعد ولا تمشي توا؟
+- `[24:12]` **Guest**: إيه، نحب نقعد، وبعداش نمشي.
+- `[24:23]` **Dalenda**: بشفا، الله يشفيكم.
+- `[24:25]` **Sboui**: يا ما طابش يا الفطور؟ والله م قبيلة وأنا كرشي تغروط.
+- `[24:29]` **Dalenda**: يا هو قريب يطيب. أمك يا أمك قاعدة تقلي في الفريت.
+- `[24:34]` **Sboui**: خسارة دلندة، كان ماجاش عندكم ضياف والله راك قعدت فطرت معانا.
+- `[24:41]` **Slimen**: شفت، خسارة vraiment خسارة.
+- `[24:46]` **Dalenda**: الله غالب. أمالا مبروك مرة أخرى، وشهية طيبة، بالسلامة.
+- `[24:51]` **Slimen**: يعيشك يا دلندة، يعيشك.
+- `[24:52]` **Dalenda**: لا لا docteur، ما تقلقش روحك.
+- `[24:54]` **Slimen**: Vraiment dommage.
+- `[24:59]` **Guest**: خالي، كان تحب نمشيو نمشيو آه؟
+- `[25:02]` **Beji**: نمشيو، ها توا وقيت.
+- `[25:05]` **Beji**: شهية طيبة mademoiselle.
+- `[25:08]` **Dalenda**: شهية طيبة. سي الباجي، ياخي ماكش باش تمشي تهني صاحبك؟ أماني نجحت راه.
+- `[25:13]` **Beji**: إيه، سمعت الزغاريد، قلت توا نمشيلو غدوة بالذمة.
+- `[25:17]` **Dalenda**: على كيفك، شهية طيبة.
+- `[25:19]` **Guest**: يا خالي علاش غدوة باش تمشيلو؟ برّة كلمو كلمتين في الباب وكهو.
+- `[25:25]` **Beji**: هكاكا نمشي توا وفطوري يستنى فيا، معناها ما يجيش وقت فطور.
+- `[25:30]` **Guest**: علاش ما يجيش؟ شوف من رايي أنا، كان ما تمشيلوش توا باش ياخذ في خاطرو راهو.
+- `[25:36]` **Beji**: زعمة؟
+- `[25:38]` **Beji**: إيه إيه! نمشيلو هاني لهنا.
+- `[25:41]` **Guest**: امشي خالي.
+- `[25:47]` **Guest**: Mademoiselle دلندة، لو سمحت. نجم نوصلك؟
+- `[25:53]` **Dalenda**: باش؟ حتى الكهربا مزلت ما خذيتهاش.
+- `[25:56]` **Guest**: يا عاد شبيه، taxi، car، نستعد نوصلك حتى على ساقيا. بصراحة نحب نحكي معاك.
+- `[26:03]` **Sboui**: هاكا السبوعي كان تغلّط فينا، ياو الزغاريد طلع متاع عرس، تي متاع باك، باك أماني!
+- `[26:09]` **Sboui**: وانتوما وين ماشيين؟ ماهو شوفو حاجة مبروك أماني!
+- `[26:13]` **Dalenda**: أنا ماشية على بكري، باي سبوعي.
+- `[26:16]` **Guest**: حتى أنا لازمني نمشي، بالسلامة.
+- `[26:22]` **Sboui**: وسيم! توا نجم نقول عديت مبروك لوسيم، وعديت مبروك لدندو!
+- `[26:32]` **Sboui**: ولا مرة دندو زادت تخلات عن بوخو...
+- `[26:56]` **Slimen**: توا هكا يا باجي هكا، ما تقعدش تفطر بحذانا لخرة؟
+- `[26:58]` **Beji**: يعيشك خويا سليمان ما نجمش، ولد أختي لصق فيا يستنى فيا في الحانوت، باش يمشي يفطر معايا في داري.
+- `[27:04]` **Slimen**: على كيفك، إن شاء الله مرة أخرى.
+- `[27:06]` **Beji**: يعيشك، بالسلامة، ياخذ بخاطرك.
+- `[27:11]` **Sboui**: عجب! خلّى الحانوت وحدها وفصع! لا فطر ولا خلّى شكون يفطر!
+- `[27:19]` **Sboui**: باجبوج! ها تاخو مبروك أماني؟
+- `[27:22]` **Beji**: ما عينيش! ما نحبش نفسد فطوري البارد اللي يستنى فيا!
+- `[27:27]` **Sboui**: وهذا مبروك الباجي!
+- `[27:30]` **Sboui**: إي، باجبوج، تهنيت عليه، أيوا، هكاك العادة.
+- `[27:45]` **Amani**: تي هيا عاد شوية courage.
+- `[27:48]` **Amani**: اسمع اسمع، اش رايك نجي نراجع معاك حتى تكمل الـ contrôle؟
+- `[27:53]` **Amani**: باهي، خمّم تو نعاود نكلمك آه. هيا à tout'.
+- `[27:58]` **Zina**: هيا عاد أمونة، نستناو فيك عالفطور راه.
+- `[28:01]` **Amani**: ما عينيش يا ماما، نحس في روحي مسقّمة بالنجاح.
+- `[28:04]` **Zina**: Bon على كيفك. قلّي، حمزة خذاها mention bien ولا très très bien كيما يقول بوك؟
+- `[28:11]` **Amani**: مسكين، طاح contrôle.
+- `[28:13]` **Zina**: Impossible! تحكي بجدك ولا تفدلك؟
+- `[28:17]` **Amani**: والله كيف ما نقلك ماما! ماللول ظهرولو المواضيع الكل ساهلين، ولّى خمّم قال باس ثم بلاتش، ياخي دخّلها بعضها.
+- `[28:24]` **Zina**: يا لطيف! شكون قال إنت تنجح وهو لا؟
+- `[28:27]` **Zina**: تي نقصد حبيتكم تنجحو الاثنين م الضربة الأولى.
+- `[28:32]` **Amani**: مسكين، راهو في حالة.
+- `[28:34]` **Amani**: عارف روحو ماللول ما عدّاش مليح، أما المشكل مش حاب يعدّي الـ contrôle، قال شنوة يعاودها عام الجاي وياخوها بـ mention، وإلا يبطّل الباك جملة!
+- `[28:43]` **Zina**: لا عاد! وبرّا خذاه contrôle، ماو بعدادو نتاع وسط العام ينجم يجيب معدل باهي.
+- `[28:49]` **Amani**: إن شاء الله. ماما، ما يسالش نمشي بحذاه نهزلو شوية الـ moral؟
+- `[28:53]` **Zina**: إي واه bien sûr! شو، اليوم تنجم تعمل اللي تحب، حتى الـ p'tite. ولا نقلك، الـ p'tite لا آه!
+- `[29:02]` **Amani**: Allô حمزة، هاني جيتك توا توا.
+- `[29:06]` **Azza**: نانا، هاي الفطور حضر والجماعة يستناو فينا.
+- `[29:10]` **Janet**: هاني جيت الحمد لله، حتى أنا باش نموت بالجوع.
+- `[29:15]` **Azza**: حقّا نانا، جبت معاك الفلوس ما؟
+- `[29:18]` **Janet**: وه، لوين؟ فاش قال؟ ياخي باش نخلصو الماكلة باش ناكلوها؟
+- `[29:22]` **Azza**: لا، أما الطفلة نجحت، ولازمنا نهزولها cadeau.
+- `[29:26]` **Janet**: هيه، إنت في العقل توا كي تواتي نعطيها، هيا هيا هيا.
+- `[29:31]` **Azza**: نانا، راهو عيب، يا نانا راهو عيب! رانا محسوب ولينا عايلة وحدة. أمي فضيلة عطاتها فلوس، أمها وبوها عطاوها فلوس، إلا إحنا!
+- `[29:40]` **Janet**: باهي برك قداش عطاوها الجماعة؟
+- `[29:43]` **Azza**: ما نعرفش بالضبط قداه، أما إنت لازمك تعطيها مش أقل، مش أقل من خمسين دينار!
+- `[29:48]` **Janet**: آه؟ هاه... خمسين... آه آي!
+- `[29:52]` **Azza**: شبيك؟
+- `[29:53]` **Janet**: آه آي! اللطف يا صاحب اللطف! شدّتني وجيعة في معدتي، ووه عليا ووه! باهي برّا امشي إنت ما يسالش افطر، أنا خليني هوني، توا كيف نتفرهد توا ناكل حويجة. ووه عليا معدتي ووه!
+- `[30:03]` **Amani**: بوجيكة! نجحت يا بوجيكة نجحت!
+- `[30:07]` **Guest**: بالحق بالحق نجحت؟
+- `[30:10]` **Amani**: والله والله نجحت!
+- `[30:12]` **Guest**: أيا مبروك مبروك! ما تصوّرش قدّاش فرحت لك يا أماني!
+- `[30:15]` **Amani**: يعيشك! تعرف شويّ آخر نطلع لداركم ونهنّيهم. حتى هوما خلّيتهم قاعدين يفطروا. أيا ciao!
+- `[30:21]` **Guest**: Ciao! Bye-bye!
+- `[30:23]` **Guest**: يفطروا... آه، سردينة تولي تنجم تقعد للعشاء.
+- `[30:41]` **Sboui**: سبوعي! آه... أيا مبروك نجاح أماني!
+- `[30:47]` **Guest**: يبارك فيك! عيشك، شهية طيبة. سبوعي شبيك؟ جيت نبارك للجماعة راهو!
+- `[30:53]` **Sboui**: آه، الجماعة لاهين يفطروا.
+- `[30:57]` **Guest**: آه شبيه خي؟ أنا برّاني؟ تبعد أبعد.
+- `[31:01]` **Sboui**: بوجيكة، ما تنجمش! الجماعة متغشّين عليك!
+- `[31:06]` **Sboui**: إي، خذيت زوج كازوزات، كعبة حلو قبل مبروك أماني!
+- `[31:12]` **Guest**: أنا؟ وقتاش؟ لأ لأ، خلّي ندخل نفسّر لهم!
+- `[31:17]` **Sboui**: وبوجيكة عيش خويا... أوبا بوجيكة... بصراحة بصراحة، كيف رجعت لهم باللوّح كازوز والحلو ناقص، قلت لهم راني فرّقت على الجيران بمبروك أماني. ياخي هبطوا على الحلو... وأنت معاهم!
+- `[31:26]` **Guest**: أمان يا سبوعي! لا يزّي تتهمني بالباطل وتزيد تحرمني من زوج مبروكات؟
+- `[31:34]` **Sboui**: يا بوجيكة... ما تحضرش، ما عادش بكري على فطوري راهو برد!
+- `[31:45]` **Guest**: باهي... باهي يا سبوعي باهي.
+- `[31:58]` **Guest**: Salut بوجيكة!
+- `[32:01]` **Guest**: أو طاطا دوجة! أيا مبروك مبروك نجاح أماني!
+- `[32:06]` **Guest**: Merci, merci! قلّي خرجوا الجماعة؟
+- `[32:09]` **Guest**: آه، لأ! كيف شفتك من الدربوز مثقّلة بالصندوق، قلت نستنّاك نهزّ عليك الصندوق وندخلوا مع بعضنا.
+- `[32:15]` **Guest**: Ooh! قدّاشك galant!
+- `[32:18]` **Guest**: Normal! أيا تفضّل، تفضّل.
+- `[32:22]` **Guest**: Merci!
+- `[32:33]` **Sboui**: تي شنوّة بوجيكة؟!
+- `[32:36]` **Sboui**: خالتي دوجة، مرحبا بيك!
+- `[32:40]` **Guest**: Salut tout le monde!
+- `[32:43]` **Zina**: أهلاً خالتي دوجة، مرحبا!
+- `[32:52]` **Zina**: سليمان! شتعمل؟ شبيك لابس هكا؟
+- `[32:58]` **Slimen**: هبطت باش نشوف الكرهبة، ما حبّتش تخدم لوسيم. وزيد سي السبوعي بربشها، ربي يستر لا يطلع فسّد فيها حاجة.
+- `[33:07]` **Zina**: تعرف، ما حلاك! تقتل هكا en mécanicien!
+- `[33:10]` **Slimen**: نعلمك يا madame اللي أنا نقتل حتى en plombier!
+- `[33:14]` **Zina**: Ooh! قلّي سي الـ plombier، تنجّم تصلّح لنا الـ chauffe-eau نتاع بيت البانو؟ خاطر الماء عنده جمعتين وهو ملذّذ.
+- `[33:22]` **Slimen**: عندي الجواب! نعلمك للا زينب اللي نحنا داخلين على فصل الصيف، ويظهرلي ما حاجتناش بالماء السخون يحرق. مازالوا عندنا ضيفان؟
+- `[33:29]` **Zina**: لا لا، روّحوا الكل، حتى من ماما. ما قعد كان أمّك وخوك ومرت خوك وبناتك.
+- `[33:34]` **Slimen**: Très bien!
+- `[33:37]` **Slimen**: شبيكم تضحكوا؟ ريتوني لابس كي شرلو؟
+- `[33:43]` **Sboui**: إي سيدي خويا! عزّوزتي تستعمل الـ salopette تاع حبالة، قلت كي كرشها تكبر شويّ نسلفو من عندك الـ salopette!
+- `[33:53]` **Azza**: سبوعي! يزّي... احشم!
+- `[33:58]` **Fatma**: والله طونطو عندو الحق! هاك توّا استانس بالكرش الكبيرة!
+- `[34:03]` **Fadhila**: يا حسرة عليكم، خمسة وخميس على ذاك القد وذاك الزين! باللبسة هاذي خرجت كانك ممثّل مصري!
+- `[34:08]` **Sboui**: عندك الحق يا أمّي! قلش عليه بطل نتاع فيلم noir et blanc!
+- `[34:12]` **Slimen**: اسمع أنت! عسّ على جنابك مليح مليح! أنت لسانك بدا يطوال من اللّي...
+- `[34:16]` **Zina**: من اللّي عرّس!
+- `[34:18]` **Sboui**: وآه! قول أنت، ولّيت تنزل عليّ بزايد من اللّي عزّوزتي حبلت!
+- `[34:23]` **Slimen**: تسمع فيه أمّي؟ تسمع فيه شِيقُول؟
+- `[34:26]` **Fadhila**: يا غالبك، احشم! خوك أكبر منك شنوّة هذا؟
+- `[34:29]` **Slimen**: باهي... أنسيت! نعم. Très, très bien. أيا... حقّا، أمّونتي ما روّحتش؟
+- `[34:34]` **Zina**: روّحت روّحت، وجابت معاها حمزة. هايك مبدّلة، مزيّنة، وتواسي فيه في البيت.
+- `[34:39]` **Slimen**: شـ... شنوّة؟ وحدهم؟
+- `[34:41]` **Zina**: إي وحدهم! تصوّر أنت الأولاني نتاع الـ lycée وما ينجحش يطيح contrôle. فاش تصوّره يخمم تراه وهو قاعد مع زميلته كي أخته؟
+- `[34:47]` **Slimen**: بالجد؟ حلف ما عادش يعاود يعدّي؟
+- `[34:50]` **Zina**: أوف! شنوّة؟ هذا الكل déprimé!
+- `[34:52]` **Sboui**: مش déprimé برك يا سيدي خويا! عنده كيما تقول أنت الاحتباط!
+- `[34:55]` **Slimen**: الاحتباط؟ قولو إحباط، إحباط! Très, très bien! هاتوا نمشي نشوفه.
+- `[34:57]` **Sboui**: يا سيدي خويا، بربّي سبّقني! هزّ لي قلت لي الحباطة ذي... أنسى ولا اسكر؟ أمّي شفتو؟!
+- `[35:01]` **Amani**: أدخل!
+- `[35:03]` **Slimen**: Salut! آه حمزة، ça va؟
+- `[35:07]` **Guest**: إي، لا تشكر لا تذم، طونطو.
+- `[35:09]` **Slimen**: أماني، تنجّم تخلّيني أنا وحمزة راس راس؟
+- `[35:11]` **Amani**: حاضر بابا، أما ما تبطاوش هاه! Mhm!
+- `[35:20]` **Slimen**: شوف حمزة ولدي. الدنيا هاذيا ساعات تظهر لنا صعيبة وقاسية.
+- `[35:28]` **Slimen**: وحتّى الإخفاق فيها ولو جزئياً، هو راهو داخل في المنظومة الكونية، اللي هي في حدّ نفسها تمثّل النكهة نتاع الحياة.
+- `[35:38]` **Slimen**: سامحني لو كان نكلّم فيك بالصعيب، على خاطر نعرفك ذكي، et surtout، et surtout، مغروم بالـ psychologie.
+- `[35:47]` **Guest**: يعيشك طونطو! أما لا باس راهو، قرّرت باش نعدّي contrôle وناخو الـ bac.
+- `[35:52]` **Slimen**: Ah bon؟ ملاّ الـ consultation هاذي جات خفّافي!
+- `[35:56]` **Slimen**: هاك شفت كيفاش الخبرة متاعي والذكاء...
+- `[36:00]` **Slimen**: ...اك! طلعو efficace!
+- `[36:02]` تي ليه طونطون، ما هو أماني هزّتني لمدام جنات، هذيكا اللي نجّحتها، وقالت لي الكونترول في المكتوب!
+- `[36:24]` شوف، شوفلي حل، شوف، شوفلي حل
+- `[36:34]` شوف، شوفلي حل، شوف، شوفلي حل
+- `[36:44]` شوف شوف شوف، شوف شوف شوف، شوفلي حل، شوف شوف، شوفلي حل
+- `[36:54]` شوف شوف شوف، شوف شوف شوف، شوفلي حل، شوف شوف، شوفلي حل
+- `[37:04]` شوف، شوفلي حل، شوف، شوفلي حل
+- `[37:16]` شوف، شوفلي حل، شوف، شوفلي حل
+- `[37:29]` شوفلي حل، شوفلي حل

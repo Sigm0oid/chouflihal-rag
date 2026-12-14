@@ -1,0 +1,661 @@
+{
+  "lines": [
+    {
+      "end_sec": 2,
+      "speaker": "Azza",
+      "start_sec": 0,
+      "text": "...تفرح برويجلك؟"
+    },
+    {
+      "end_sec": 8,
+      "speaker": "Sboui",
+      "start_sec": 2,
+      "text": "ريت ما وخذ جنات؟ هاذيكا كي كنا مخطوبين أنا جيت وهي: وينك سبوعتي، نهار كامل ما ريتكشي، وتوا..."
+    },
+    {
+      "end_sec": 10,
+      "speaker": "Azza",
+      "start_sec": 8,
+      "text": "وتوا طارت النفحة!"
+    },
+    {
+      "end_sec": 14,
+      "speaker": "Sboui",
+      "start_sec": 10,
+      "text": "باهي، هات عشرين ألف حاجتي بيهم."
+    },
+    {
+      "end_sec": 16,
+      "speaker": "Azza",
+      "start_sec": 14,
+      "text": "وأنا آش مدخلني؟"
+    },
+    {
+      "end_sec": 21,
+      "speaker": "Sboui",
+      "start_sec": 16,
+      "text": "آش مدخلك؟! ياخي موش إنت قاعدة تتصرفي في شهرينا؟"
+    },
+    {
+      "end_sec": 25,
+      "speaker": "Azza",
+      "start_sec": 21,
+      "text": "شهرينا؟ هاه، إللي يسمع يفزع! وإنت شباش تعمل بيهم الفلوس؟"
+    },
+    {
+      "end_sec": 27,
+      "speaker": "Sboui",
+      "start_sec": 25,
+      "text": "باش نعمل cadeau لأمي."
+    },
+    {
+      "end_sec": 29,
+      "speaker": "Azza",
+      "start_sec": 27,
+      "text": "علاه؟ ياخي اليوم عيد ميلادها؟"
+    },
+    {
+      "end_sec": 35,
+      "speaker": "Sboui",
+      "start_sec": 29,
+      "text": "لا، ماو غدوة عيد الأمهات، باش ناخذ لها زربية صغيرة تسوى عشرين ألف."
+    },
+    {
+      "end_sec": 39,
+      "speaker": "Azza",
+      "start_sec": 35,
+      "text": "أوه! وإنت لازم عليك cadeau غالي؟ شوف ما أرخص!"
+    },
+    {
+      "end_sec": 42,
+      "speaker": "Sboui",
+      "start_sec": 39,
+      "text": "باهي هات خمسطاش، تو تطيح خمسة."
+    },
+    {
+      "end_sec": 48,
+      "speaker": "Fadhila",
+      "start_sec": 42,
+      "text": "ريت ما؟ هاوكا هو لاخره يخمم يهدي حويجة لأمه، موش كيفك إنت لا تهدي لا تخلي شكون يهدي."
+    },
+    {
+      "end_sec": 57,
+      "speaker": "Slimen",
+      "start_sec": 48,
+      "text": "أنا هالأعياد متاع الكوّرة هاذوما ما نأمنش بيهم، تي هي شهريتي يجعلهاش توصلني لآخر الشهر."
+    },
+    {
+      "end_sec": 60,
+      "speaker": "Sboui",
+      "start_sec": 57,
+      "text": "آش معناها؟ ماكش باش تعطيني حق ال cadeau؟"
+    },
+    {
+      "end_sec": 68,
+      "speaker": "Azza",
+      "start_sec": 60,
+      "text": "لا! على خاطرني أنا بيدي ما عنديش حقه هال cadeau، لو كان تهزني وتنفضني ما تلقاش فوقي أكثر من ألفين فرنك."
+    },
+    {
+      "end_sec": 71,
+      "speaker": "Sboui",
+      "start_sec": 68,
+      "text": "باهي موش لازم، آتو ندبر راسي!"
+    },
+    {
+      "end_sec": 75,
+      "speaker": "Azza",
+      "start_sec": 71,
+      "text": "آه تعرفشي كيفاش؟ مادام نانا عذرتك وحاسة بيك، علاش ما تعطيهم لكشي هي الخمسطاش ألف؟"
+    },
+    {
+      "end_sec": 81,
+      "speaker": "Sboui",
+      "start_sec": 75,
+      "text": "بجاه خالتي جنات... هي هات هات!"
+    },
+    {
+      "end_sec": 88,
+      "speaker": "Fadhila",
+      "start_sec": 81,
+      "text": "واه، ياخي هو الفايدة كي تبدا الهدية غالية؟ أنا كان جيت في بلاصتك ناخو من عندها الألفين وناخو بيهم هدية، تي الفايدة في النية."
+    },
+    {
+      "end_sec": 94,
+      "speaker": "Slimen",
+      "start_sec": 88,
+      "text": "يا زينب، قلت لك ألف مرة إللي الأعياد هاذوما إللي يستغلوهم التجار أنا ما عادش نستعرف بيهم."
+    },
+    {
+      "end_sec": 101,
+      "speaker": "Zina",
+      "start_sec": 94,
+      "text": "حتى عيد الأمهات؟ هاه؟ حتى مرة في العام باش تفرح أم بناتك وتدللها، لا؟"
+    },
+    {
+      "end_sec": 110,
+      "speaker": "Slimen",
+      "start_sec": 101,
+      "text": "أمان يا زينب! موش نفرح بيك في عيد ميلادك، في عيد ميلاد عرسنا، في عيد الحب، في عيد المرأة... ما زال لنا كان عيد l'accident إللي عملته Lady Diana ما احتفلناش بيه!"
+    },
+    {
+      "end_sec": 112,
+      "speaker": "Zina",
+      "start_sec": 110,
+      "text": "هاه، زيد اجبد عليا بالمرتاح، زيد!"
+    },
+    {
+      "end_sec": 120,
+      "speaker": "Slimen",
+      "start_sec": 112,
+      "text": "ما لا شنو ما عندو؟ بعثت لي liste طويلة وعريضة مع فاطمة! تي حتى من symbolique والروح متاع الحكاية تتفقد!"
+    },
+    {
+      "end_sec": 124,
+      "speaker": "Zina",
+      "start_sec": 120,
+      "text": "هاه، أنا بيدي حتى من الروح متاع المناسبات الكل فقدتها!"
+    },
+    {
+      "end_sec": 134,
+      "speaker": "Kalthoum",
+      "start_sec": 124,
+      "text": "يا خالي سليمان! وكان ريت ال bureau كيفاش رجعته لك، يبقص بقصان! وكان شفت الوسخ إللي خرجته، تقول تكذب!"
+    },
+    {
+      "end_sec": 139,
+      "speaker": "Slimen",
+      "start_sec": 134,
+      "text": "همم... حاشاك يا لالة."
+    },
+    {
+      "end_sec": 143,
+      "speaker": "Dalenda",
+      "start_sec": 139,
+      "text": "آه كلثوم، حكيت الكواتروات بال javel كيما وصيتك؟"
+    },
+    {
+      "end_sec": 150,
+      "speaker": "Kalthoum",
+      "start_sec": 143,
+      "text": "شني حكيت؟ استنى، ثم كواترو متاع شايوبة لحيته بيضة... خالي سليمان، ياخي يقرب لك؟"
+    },
+    {
+      "end_sec": 155,
+      "speaker": "Slimen",
+      "start_sec": 150,
+      "text": "شنوة؟ شنوة؟ ما تقول ليش حكيت الكواترو متاع Freud بال javel؟!"
+    },
+    {
+      "end_sec": 162,
+      "speaker": "Sboui",
+      "start_sec": 155,
+      "text": "(يضحك)"
+    },
+    {
+      "end_sec": 168,
+      "speaker": "Dalenda",
+      "start_sec": 162,
+      "text": "تعرفني سبوعي، وراس خويا كان جا عندي ما شدتش عليك."
+    },
+    {
+      "end_sec": 171,
+      "speaker": "Slimen",
+      "start_sec": 168,
+      "text": "دلندة، وصيتك كلثوم ماو باش ما تفرعس ليش أوراقي؟"
+    },
+    {
+      "end_sec": 175,
+      "speaker": "Dalenda",
+      "start_sec": 171,
+      "text": "إيه docteur، قعدت واقفة نعس عليها، وأنا نظمت لك ال bureau متاعك."
+    },
+    {
+      "end_sec": 178,
+      "speaker": "Slimen",
+      "start_sec": 175,
+      "text": "والله لا يعطينا ما يغلبنا."
+    },
+    {
+      "end_sec": 179,
+      "speaker": "Sboui",
+      "start_sec": 178,
+      "text": "آمين."
+    },
+    {
+      "end_sec": 182,
+      "speaker": "Slimen",
+      "start_sec": 179,
+      "text": "اسكت! المفاهمة معاك بعد إنت!"
+    },
+    {
+      "end_sec": 185,
+      "speaker": "Sboui",
+      "start_sec": 182,
+      "text": "علاه، ياخي ش عاد عملت؟"
+    },
+    {
+      "end_sec": 190,
+      "speaker": "Slimen",
+      "start_sec": 185,
+      "text": "ما نذكرش! أما حسك ما نحبش نسمعه! دلندة، كي يجي ال patient دخله direct، d'accord؟"
+    },
+    {
+      "end_sec": 194,
+      "speaker": "Sboui",
+      "start_sec": 190,
+      "text": "ريت ماو ددو؟ هاوكو قدامك، ما عندي ما عملت له."
+    },
+    {
+      "end_sec": 197,
+      "speaker": "Dalenda",
+      "start_sec": 194,
+      "text": "تي وسع بالك، تلقاه عندو شوية مشاكل في الدار."
+    },
+    {
+      "end_sec": 203,
+      "speaker": "Sboui",
+      "start_sec": 197,
+      "text": "كل يوم عندو مشاكل، مع مرته، مع بناته، مع خوه، وبعد يقولوا أنا صاحب المشاكل!"
+    },
+    {
+      "end_sec": 207,
+      "speaker": "Sboui",
+      "start_sec": 203,
+      "text": "إنت، إنت ملايكة تدبي على الأرض!"
+    },
+    {
+      "end_sec": 215,
+      "speaker": "Sboui",
+      "start_sec": 207,
+      "text": "دبّر بربي في وجهك ددو... ما لا شي؟ ما عندك حتى فرنك؟"
+    },
+    {
+      "end_sec": 221,
+      "speaker": "Dalenda",
+      "start_sec": 215,
+      "text": "تعرفش كيفاش؟ هاو آش عندي، خوذهم وإنت وزهرك."
+    },
+    {
+      "end_sec": 226,
+      "speaker": "Sboui",
+      "start_sec": 221,
+      "text": "وحدك يا ددوس!"
+    },
+    {
+      "end_sec": 231,
+      "speaker": "Beji",
+      "start_sec": 226,
+      "text": "أهلاً بأختي ددو... سبوعي، حاجتي بيك بقضية."
+    },
+    {
+      "end_sec": 233,
+      "speaker": "Sboui",
+      "start_sec": 231,
+      "text": "من بعد من بعد، حتى نكمل نحسب!"
+    },
+    {
+      "end_sec": 237,
+      "speaker": "Beji",
+      "start_sec": 233,
+      "text": "هي قضية مستعجلة باش تخلص لي فاتورات الماء والضوء، الأجل متاعهم وفى عندو جمعتين."
+    },
+    {
+      "end_sec": 239,
+      "speaker": "Sboui",
+      "start_sec": 237,
+      "text": "إيه وإنت علاش خليتهم لتوا؟"
+    },
+    {
+      "end_sec": 241,
+      "speaker": "Beji",
+      "start_sec": 239,
+      "text": "إيه، الله غالب، ما نسيتهم."
+    },
+    {
+      "end_sec": 247,
+      "speaker": "Sboui",
+      "start_sec": 241,
+      "text": "يا ودي سامحني، ما نجمش نتحرك من هونيا، سيدي خويا الدجاج الأكحل داير بيه، ولا عمره عتب من جيهة المكينة والحاكم!"
+    },
+    {
+      "end_sec": 251,
+      "speaker": "Beji",
+      "start_sec": 247,
+      "text": "شنوّة سبوعي؟ من وقتاش وليت تخاف من خوك؟"
+    },
+    {
+      "end_sec": 253,
+      "speaker": "Dalenda",
+      "start_sec": 251,
+      "text": "هاو المشاكل باش تبدا!"
+    },
+    {
+      "end_sec": 257,
+      "speaker": "Sboui",
+      "start_sec": 253,
+      "text": "ددو، هاذوما يجو محسوب ستة آلاف... بصح قداش مازال لي؟"
+    },
+    {
+      "end_sec": 260,
+      "speaker": "Dalenda",
+      "start_sec": 257,
+      "text": "ارتاح، مازال لك محسوب تسعة آلاف!"
+    },
+    {
+      "end_sec": 261,
+      "speaker": "Sboui",
+      "start_sec": 260,
+      "text": "الجو!"
+    },
+    {
+      "end_sec": 263,
+      "speaker": "Beji",
+      "start_sec": 261,
+      "text": "هي آش قلت سبوعي؟"
+    },
+    {
+      "end_sec": 269,
+      "speaker": "Sboui",
+      "start_sec": 263,
+      "text": "باجي، تحب نخلص الفاتورات؟ أما على شرط، ناخو الباقي متاع زوج فاتورات هاه!"
+    },
+    {
+      "end_sec": 277,
+      "speaker": "Beji",
+      "start_sec": 269,
+      "text": "مشات معاك! إيه سيدي، هام الزوج فاتورات: يجيو مية وثلاثين دينار وخمس مية. هاذوما مية وثلاثين، وهذي الخمس مية."
+    },
+    {
+      "end_sec": 281,
+      "speaker": "Sboui",
+      "start_sec": 277,
+      "text": "باجي... والباقي؟"
+    },
+    {
+      "end_sec": 284,
+      "speaker": "Beji",
+      "start_sec": 281,
+      "text": "الباقي ماو تفاهمنا باش تاخذه إنت!"
+    },
+    {
+      "end_sec": 288,
+      "speaker": "Sboui",
+      "start_sec": 284,
+      "text": "أييي!"
+    },
+    {
+      "end_sec": 296,
+      "speaker": "Client",
+      "start_sec": 292,
+      "text": "فوشيكة! يا فوشيكة!"
+    },
+    {
+      "end_sec": 299,
+      "speaker": "Guest",
+      "start_sec": 296,
+      "text": "أهلاً بجارتي! آش تحب نعطيك لالة؟"
+    },
+    {
+      "end_sec": 302,
+      "speaker": "Client",
+      "start_sec": 299,
+      "text": "قل لي، زعما هاللامات متاع الحجامة هاذوما باهين؟"
+    },
+    {
+      "end_sec": 306,
+      "speaker": "Guest",
+      "start_sec": 302,
+      "text": "شنوة باهين! وعندي زادة l'after-shave!"
+    },
+    {
+      "end_sec": 309,
+      "speaker": "Client",
+      "start_sec": 306,
+      "text": "لا، أنا ال monsieur ما يبدلش ال after-shave متاعه."
+    },
+    {
+      "end_sec": 312,
+      "speaker": "Guest",
+      "start_sec": 309,
+      "text": "آه، صار هما اللامات لل monsieur؟"
+    },
+    {
+      "end_sec": 314,
+      "speaker": "Client",
+      "start_sec": 312,
+      "text": "مالا لشكون؟"
+    },
+    {
+      "end_sec": 322,
+      "speaker": "Guest",
+      "start_sec": 314,
+      "text": "عندكش تتذومر حصيله، خلي لاماتك عندك، هاوكا كثر ربي كان نصب! شبيك تغششت يا جارتي؟ تي ايجا نفذلك معاك، ايجا تو نعمل لك فيهم سوم!"
+    },
+    {
+      "end_sec": 326,
+      "speaker": "Unknown",
+      "start_sec": 322,
+      "text": "شيكة! هاه، ما بعتش الزربية؟"
+    },
+    {
+      "end_sec": 330,
+      "speaker": "Guest",
+      "start_sec": 326,
+      "text": "هاكا، دق وشق! ياخي وقتاش جبت إنت؟"
+    },
+    {
+      "end_sec": 338,
+      "speaker": "Unknown",
+      "start_sec": 330,
+      "text": "تي ما أنا مزروب، أما شوف، كنت نسمر فيك غادي وشفتك كيفاش تبيع، يظهر لي التكتيك متاع البيعان متاعك كعبة لا!"
+    },
+    {
+      "end_sec": 346,
+      "speaker": "Guest",
+      "start_sec": 338,
+      "text": "آه، شكون قال لك؟ ساعة الصباح بركة شافها client وشها عليها، كي قلت له إللي هي بعشرة آلاف استغلاها."
+    },
+    {
+      "end_sec": 349,
+      "speaker": "Unknown",
+      "start_sec": 346,
+      "text": "تبيع normal بخمسة."
+    },
+    {
+      "end_sec": 351,
+      "speaker": "Guest",
+      "start_sec": 349,
+      "text": "إيه، نبيعها بخمسة؟"
+    },
+    {
+      "end_sec": 353,
+      "speaker": "Unknown",
+      "start_sec": 351,
+      "text": "إيه، ماشي خمسة توة!"
+    },
+    {
+      "end_sec": 357,
+      "speaker": "Guest",
+      "start_sec": 353,
+      "text": "نعم نعم؟ وشكون يضمن لي بابا إللي الشاري باش يرجع يشريها بخمسة آلاف؟"
+    },
+    {
+      "end_sec": 360,
+      "speaker": "Unknown",
+      "start_sec": 357,
+      "text": "تي normal، وقتها تعيط لي نحكي معاه بالضبط ونوريك فيه، أما توة ما تـ..."
+    }
+  ],
+  "scenes": [
+    {
+      "characters": [
+        "Sboui",
+        "Azza",
+        "Fadhila",
+        "Slimen"
+      ],
+      "end_sec": 88,
+      "location": "Slimen's house",
+      "start_sec": 0,
+      "summary_en": "Sboui complains that Azza has lost her honeymoon enthusiasm and asks her for 20 dinars from their shared salary to buy a small rug as a Mother's Day gift for his mother Fadhila. Azza refuses to spend that much and claims she does not even have 2,000 millimes on her, teasingly suggesting Fadhila give Sboui the 15 dinars herself. Fadhila praises Sboui's thoughtfulness while scolding Slimen, who dismisses commercial holidays and says his salary barely lasts the month.",
+      "summary_fr": "Sboui se plaint qu'Azza a perdu son enthousiasme d'antan et lui demande 20 dinars sur leur salaire pour acheter un petit tapis comme cadeau de fête des mères pour sa mère Fadhila. Azza refuse cette dépense, affirmant n'avoir même pas 2 000 millimes sur elle, et suggère par taquinerie que Fadhila lui donne elle-même les 15 dinars. Fadhila félicite Sboui tout en reprochant à Slimen son manque de générosité, ce dernier rejetant les fêtes commerciales.",
+      "tags": [
+        "Mother's Day",
+        "gift money",
+        "small rug",
+        "Fête des mères",
+        "tapis",
+        "عيد الأمهات",
+        "زربية صغيرة",
+        "السبوعي وعزة",
+        "شهرية",
+        "cadeau",
+        "3id el ommehet",
+        "zarbiya",
+        "flous"
+      ],
+      "title_en": "Sboui Asks Azza for Mother's Day Rug Money",
+      "title_fr": "Sboui demande à Azza de l'argent pour le cadeau de la fête des mères"
+    },
+    {
+      "characters": [
+        "Slimen",
+        "Zina"
+      ],
+      "end_sec": 124,
+      "location": "Slimen's house",
+      "start_sec": 88,
+      "summary_en": "Slimen tells Zina he no longer recognizes commercial holidays exploited by merchants, sparking an argument over Mother's Day. Zina insists she deserves to be pampered once a year as the mother of his daughters, while Slimen sarcastically lists birthdays, anniversaries, Valentine's Day, Women's Day, and even Lady Diana's accident, complaining about the long wishlist she sent through Fatma. Zina snaps back that the constant arguing has made her lose the spirit of all occasions.",
+      "summary_fr": "Slimen déclare à Zina qu'il ne reconnaît plus les fêtes commerciales exploitées par les commerçants, déclenchant une dispute sur la fête des mères. Zina réclame d'être choyée au moins une fois par an, tandis que Slimen énumère ironiquement toutes leurs célébrations jusqu'à l'accident de Lady Diana et lui reproche sa longue liste envoyée avec Fatma. Zina finit par avouer qu'elle a perdu l'esprit de toutes ces occasions.",
+      "tags": [
+        "Slimen and Zina",
+        "Mother's Day argument",
+        "Lady Diana joke",
+        "wishlist",
+        "Fête des mères",
+        "dispute de couple",
+        "عيد الأمهات",
+        "سليمان وزينة",
+        "عيد الحب",
+        "عيد المرأة",
+        "3id el ommehet",
+        "Slimen w Zina"
+      ],
+      "title_en": "Slimen and Zina Argue Over Mother's Day and Commercial Holidays",
+      "title_fr": "Slimen et Zina se disputent au sujet de la fête des mères"
+    },
+    {
+      "characters": [
+        "Kalthoum",
+        "Slimen",
+        "Dalenda",
+        "Sboui"
+      ],
+      "end_sec": 162,
+      "location": "Slimen's clinic",
+      "start_sec": 124,
+      "summary_en": "Cleaning lady Kalthoum proudly tells Slimen how spotless she made his office and how much dirt she cleared out. When Dalenda asks if she cleaned the framed pictures with bleach as instructed, Kalthoum mentions scrubbing the portrait of an old man with a white beard and asks if he is Slimen's relative. Slimen is horrified to realize Kalthoum scrubbed Sigmund Freud's portrait with bleach, while Sboui bursts into laughter.",
+      "summary_fr": "La femme de ménage Kalthoum se vante auprès de Slimen d'avoir nettoyé son bureau à fond. Lorsque Dalenda lui demande si elle a nettoyé les cadres à l'eau de Javel, Kalthoum répond avoir frotté le portrait d'un vieil homme à barbe blanche en demandant s'il est de la famille de Slimen. Slimen découvre avec horreur qu'elle a passé le portrait de Sigmund Freud à la Javel, provoquant l'hilarité de Sboui.",
+      "tags": [
+        "Sigmund Freud portrait",
+        "bleach cleaning",
+        "office cleaning",
+        "tableau de Freud",
+        "eau de Javel",
+        "فرويد",
+        "جافيل",
+        "كلثوم",
+        "كواتروات",
+        "شايوبة لحيته بيضة",
+        "javel",
+        "Kalthoum",
+        "Freud"
+      ],
+      "title_en": "Kalthoum Scrubs Sigmund Freud's Portrait with Bleach",
+      "title_fr": "Kalthoum nettoie le portrait de Sigmund Freud à l'eau de Javel"
+    },
+    {
+      "characters": [
+        "Dalenda",
+        "Sboui",
+        "Slimen"
+      ],
+      "end_sec": 226,
+      "location": "Slimen's clinic reception",
+      "start_sec": 162,
+      "summary_en": "Slimen checks with Dalenda that his papers were not disturbed, tells Sboui to keep quiet until they settle scores later, and orders Dalenda to send patients straight in. Left at reception, Sboui vents to Dalenda that Slimen always has family problems yet blames him, then flatters her as an angel and begs for spare change. Touched, Dalenda gives Sboui all the coins she has on her, thrilled to help him toward his Mother's Day gift.",
+      "summary_fr": "Slimen vérifie auprès de Dalenda que ses papiers sont intacts, somme Sboui de se taire et lui demande de faire entrer directement les patients. Sboui se plaint alors à Dalenda que Slimen lui met tous les problèmes sur le dos, la couvre de compliments et lui demande quelques pièces. Touchée, Dalenda lui donne tout ce qu'elle a en poche pour son cadeau.",
+      "tags": [
+        "clinic reception",
+        "borrowing money",
+        "spare change",
+        "cabinet médical",
+        "أوراق سليمان",
+        "دلندة والسبوعي",
+        "ملايكة تدبي على الأرض",
+        "ددوس",
+        "flous",
+        "Dalenda",
+        "Sboui"
+      ],
+      "title_en": "Sboui Flatters Dalenda and Borrows Coins at Clinic Reception",
+      "title_fr": "Sboui flatte Dalenda et lui emprunte de la monnaie à la réception"
+    },
+    {
+      "characters": [
+        "Beji",
+        "Sboui",
+        "Dalenda"
+      ],
+      "end_sec": 288,
+      "location": "Slimen's clinic reception",
+      "start_sec": 226,
+      "summary_en": "Handyman Beji arrives at the clinic and asks Sboui to urgently pay his overdue water and electricity bills from two weeks ago, while Sboui counts the 6 dinars Dalenda gave him and calculates he still needs 9 dinars for his rug. Sboui refuses at first, claiming Slimen is in a terrible mood, then agrees on the condition that he keeps the change from the two bills. Beji happily accepts and hands over the 130.500 dinar bills along with the exact amount, leaving Sboui groaning when he realizes there is zero change.",
+      "summary_fr": "Le bricoleur Beji arrive au cabinet et demande à Sboui de payer d'urgence ses factures d'eau et d'électricité en retard, tandis que Sboui compte les 6 dinars donnés par Dalenda. Sboui accepte finalement la course à condition de garder la monnaie des deux factures. Beji accepte aussitôt et lui remet les factures de 130,500 dinars avec la somme exacte, laissant Sboui dépité devant l'absence de monnaie.",
+      "tags": [
+        "Beji",
+        "water and electricity bills",
+        "exact change trick",
+        "factures d'eau et d'électricité",
+        "الباجي",
+        "فاتورات الماء والضوء",
+        "الباقي",
+        "ستة آلاف",
+        "تسعة آلاف",
+        "fatorat el ma wedhaw",
+        "Beji Matrix"
+      ],
+      "title_en": "Beji Tricks Sboui Over Water and Electricity Bill Change",
+      "title_fr": "Beji piège Sboui sur la monnaie des factures d'eau et d'électricité"
+    },
+    {
+      "characters": [
+        "Client",
+        "Guest",
+        "Unknown"
+      ],
+      "end_sec": 360,
+      "location": "Neighborhood street stall",
+      "start_sec": 288,
+      "summary_en": "At street vendor Fouchika's stall, a female neighbor asks about razor blades for her husband, turns down aftershave, and gets briefly annoyed by Fouchika's joking remark before Fouchika offers a discount. An older man Fouchika calls Dad then arrives and criticizes her selling tactics after learning a customer wanted a small rug earlier that morning but walked away at her 10-dinar price. He urges her to drop the price of the rug to 5 dinars and promises to negotiate with the buyer if he returns.",
+      "summary_fr": "À l'étal de la vendeuse Fouchika, une voisine demande des lames de rasoir pour son mari, refuse l'après-rasage et se vexe d'une plaisanterie avant que Fouchika ne lui propose un prix. Un homme plus âgé que Fouchika appelle papa critique ensuite sa méthode de vente après avoir appris qu'un client intéressé par un tapis l'avait trouvé trop cher à 10 dinars. Il lui conseille de le vendre à 5 dinars et promet de négocier avec l'acheteur.",
+      "tags": [
+        "Fouchika",
+        "street stall",
+        "razor blades",
+        "aftershave",
+        "rug haggling",
+        "tapis à 5 dinars",
+        "فوشيكة",
+        "زربية",
+        "لامات الحجامة",
+        "السوم",
+        "Fouchika zarbiya",
+        "soum"
+      ],
+      "title_en": "Fouchika Sells Razor Blades and Debates Rug Pricing",
+      "title_fr": "Fouchika vend des lames de rasoir et débat du prix d'un tapis"
+    }
+  ]
+}

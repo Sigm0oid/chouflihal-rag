@@ -1,0 +1,597 @@
+{
+  "lines": [
+    {
+      "end_sec": 4,
+      "speaker": "Patient",
+      "start_sec": 0,
+      "text": "كله بعثتلك طبلية تاع شوكلاطة من دبي cadeau."
+    },
+    {
+      "end_sec": 14,
+      "speaker": "Slimen",
+      "start_sec": 4,
+      "text": "Ah bon? Merci! لا شكر على واجب، أنا نخدم في خدمتي. بربي سلم عليها وقلها قالك docteur سليمان، merci."
+    },
+    {
+      "end_sec": 19,
+      "speaker": "Slimen",
+      "start_sec": 14,
+      "text": "قلي، أمك مشات لدبي en vacances ولا shopping؟"
+    },
+    {
+      "end_sec": 26,
+      "speaker": "Patient",
+      "start_sec": 19,
+      "text": "لا docteur، مشات حضرت العرس تاع أختي غاديكا. وما نحكيلكش على الجو docteur، مش normal."
+    },
+    {
+      "end_sec": 32,
+      "speaker": "Slimen",
+      "start_sec": 26,
+      "text": "Bon، سي محمد علي، قلنا اليوم باش نخدمو شوية على المشية."
+    },
+    {
+      "end_sec": 39,
+      "speaker": "Patient",
+      "start_sec": 32,
+      "text": "واه شبها مشيتي docteur ياه واه... واه. السماح docteur راني قاعد نتحسن."
+    },
+    {
+      "end_sec": 46,
+      "speaker": "Slimen",
+      "start_sec": 39,
+      "text": "Bon، شي ما بها مشيتك، تبقى شنوة ناقصة ثبات."
+    },
+    {
+      "end_sec": 48,
+      "speaker": "Patient",
+      "start_sec": 46,
+      "text": "كيفاه، كيفاش؟"
+    },
+    {
+      "end_sec": 55,
+      "speaker": "Slimen",
+      "start_sec": 48,
+      "text": "قوم، قوم توا نوريك، قوم. ترا، امشي على طول البيرو وارجع قدامي."
+    },
+    {
+      "end_sec": 67,
+      "speaker": "Slimen",
+      "start_sec": 57,
+      "text": "شوف سي محمد علي، تعرف لو كان جاء عندي مراية كبيرة في البيرو توا نوريك كيفاش المشية متاعك ما هياش طالعة عليك."
+    },
+    {
+      "end_sec": 70,
+      "speaker": "Patient",
+      "start_sec": 67,
+      "text": "وشبها مشيتي؟ هاني نمشي كيما خلق ربي الكل."
+    },
+    {
+      "end_sec": 80,
+      "speaker": "Slimen",
+      "start_sec": 70,
+      "text": "إي d'accord، أما ناقصة trop chic. ها كيفاش تمشي انت، توا نوريك بالضبط هاك شوف كيفاش. تعمل هكايا تمشي تمشي تمشي وساقك اليمين ترخ، ما يلزمهاش ترخ."
+    },
+    {
+      "end_sec": 83,
+      "speaker": "Patient",
+      "start_sec": 80,
+      "text": "لازم فلتت مني docteur."
+    },
+    {
+      "end_sec": 92,
+      "speaker": "Slimen",
+      "start_sec": 83,
+      "text": "Voilà، هاو باش نعملو توايكا شوية réglage. تبعني أنا. ننفخ صدري، نهز راسي الفوق، مش برشا برشا ها."
+    },
+    {
+      "end_sec": 101,
+      "speaker": "Slimen",
+      "start_sec": 92,
+      "text": "ونمشى، نمشي direct هكا، نمشي نمشي نمشي ونبعث ساقي لقدام، d'accord؟ نمشي نمشي نمشي ونبعث ساقي لقدام."
+    },
+    {
+      "end_sec": 104,
+      "speaker": "Patient",
+      "start_sec": 101,
+      "text": "عملت militaire docteur قبل؟"
+    },
+    {
+      "end_sec": 112,
+      "speaker": "Slimen",
+      "start_sec": 104,
+      "text": "أي، courage، courage. تعرف ماني مسيبك اليوم من هنا إلا ما نمشيك مستوي."
+    },
+    {
+      "end_sec": 117,
+      "speaker": "Azza",
+      "start_sec": 113,
+      "text": "دلندة، ما عادش عندك باكو آخر بسكوي؟"
+    },
+    {
+      "end_sec": 122,
+      "speaker": "Dalenda",
+      "start_sec": 117,
+      "text": "لا، هذاكا الآخر. خبيتو على السبوعي يتسمى منع."
+    },
+    {
+      "end_sec": 126,
+      "speaker": "Azza",
+      "start_sec": 122,
+      "text": "فوالا... ياخي بطى ولا ما جا؟"
+    },
+    {
+      "end_sec": 130,
+      "speaker": "Dalenda",
+      "start_sec": 126,
+      "text": "تاعب مسكين، يمشي بالسيف."
+    },
+    {
+      "end_sec": 134,
+      "speaker": "Azza",
+      "start_sec": 131,
+      "text": "أيا وجا، عمرو طويل."
+    },
+    {
+      "end_sec": 138,
+      "speaker": "Sboui",
+      "start_sec": 134,
+      "text": "قول ما طول الثنية..."
+    },
+    {
+      "end_sec": 142,
+      "speaker": "Azza",
+      "start_sec": 138,
+      "text": "سبوعي، شنوة هذاكا؟ ولشكون؟"
+    },
+    {
+      "end_sec": 149,
+      "speaker": "Sboui",
+      "start_sec": 142,
+      "text": "عندك دم! هاذيك كعبة croissant متاع سيدي خويا، لو كان تنقص منها فتفاتة يتسمى نهاري مقلوب."
+    },
+    {
+      "end_sec": 153,
+      "speaker": "Azza",
+      "start_sec": 149,
+      "text": "أمان سبوعي، شتيتها!"
+    },
+    {
+      "end_sec": 155,
+      "speaker": "Sboui",
+      "start_sec": 153,
+      "text": "لا، معناها لا."
+    },
+    {
+      "end_sec": 161,
+      "speaker": "Azza",
+      "start_sec": 155,
+      "text": "باهي، مش لازم هاذيكا. برا امشي اشري لي كعبة أخرى كيفها."
+    },
+    {
+      "end_sec": 168,
+      "speaker": "Sboui",
+      "start_sec": 161,
+      "text": "شنوة توا عزوزتي؟ ما مشيت أنا وجيت كان بالسيف، تحب تعاود تبعثني نقطع الثنية؟"
+    },
+    {
+      "end_sec": 180,
+      "speaker": "Azza",
+      "start_sec": 168,
+      "text": "يا ربي، ياخي قاعدة ناكل فيه ليا أنا؟ اش تحبني نعملو؟ هاو طلع عروبي ووكال كيما بوه!"
+    },
+    {
+      "end_sec": 189,
+      "speaker": "Sboui",
+      "start_sec": 180,
+      "text": "باهي يا عزوزتي، نمشي نشاور سيدي خويا ونمشي نجيبلك كعبة croissant، كي قدر عليا ربي."
+    },
+    {
+      "end_sec": 196,
+      "speaker": "Sboui",
+      "start_sec": 189,
+      "text": "تاتاتاتا... شني لي خلى سيدي خويا..."
+    },
+    {
+      "end_sec": 204,
+      "speaker": "Slimen",
+      "start_sec": 196,
+      "text": "هاه! التميلة لا، نحي التميلة. نحي، اقف اركد على ساقيك. اقف، اقف، اقف. C'est bien، صحيت. هاي يزي توا يزي، اقعد."
+    },
+    {
+      "end_sec": 211,
+      "speaker": "Slimen",
+      "start_sec": 205,
+      "text": "شنوة تكدم فيا انت؟ مو لاباس شنوة لي تحب؟ هاه؟"
+    },
+    {
+      "end_sec": 216,
+      "speaker": "Sboui",
+      "start_sec": 211,
+      "text": "سيدي خويا، شوف، نجم نعاود نخرج مرة أخرى؟"
+    },
+    {
+      "end_sec": 220,
+      "speaker": "Slimen",
+      "start_sec": 216,
+      "text": "علاش؟ وين على خير؟"
+    },
+    {
+      "end_sec": 220,
+      "speaker": "Sboui",
+      "start_sec": 218,
+      "text": "باش نجيب لعزة قضية أكيدة."
+    },
+    {
+      "end_sec": 223,
+      "speaker": "Slimen",
+      "start_sec": 220,
+      "text": "اشنية هالقضية الأكيدة هاذي؟"
+    },
+    {
+      "end_sec": 226,
+      "speaker": "Sboui",
+      "start_sec": 223,
+      "text": "اشتات croissant كيما متاعك."
+    },
+    {
+      "end_sec": 232,
+      "speaker": "Patient",
+      "start_sec": 226,
+      "text": "الشهوة، اش نقولك وخيي؟ الشهوة رد بالك تلعب بها، جيب لها croissant، أنا عندي باكو..."
+    },
+    {
+      "end_sec": 239,
+      "speaker": "Slimen",
+      "start_sec": 232,
+      "text": "سي محمد علي، سي محمد علي، من فضلك يعيشك! بالله قلي توا تسلم في الخدمة متاعك وتمشي تجيب croissant لمرتك؟"
+    },
+    {
+      "end_sec": 245,
+      "speaker": "Sboui",
+      "start_sec": 239,
+      "text": "أمان سيدي خويا، مش انت قلتلي جيب لي الـ croissant؟ داخل فينيتي تاع خدمة الكرسي."
+    },
+    {
+      "end_sec": 250,
+      "speaker": "Slimen",
+      "start_sec": 245,
+      "text": "باهي يا سيدي باهي، برا توا باهي، خليني نتلهى بالراجل ومن بعد ربي يعمل دليل."
+    },
+    {
+      "end_sec": 256,
+      "speaker": "Sboui",
+      "start_sec": 250,
+      "text": "عيشو سيدي خويا، هاو كعبة الـ croissant متاعك عند دلندة، وندس بالراجل لا يفوح... فوه، كبس."
+    },
+    {
+      "end_sec": 259,
+      "speaker": "Sboui",
+      "start_sec": 256,
+      "text": "الله يحفظك عيش خويا."
+    },
+    {
+      "end_sec": 266,
+      "speaker": "Sboui",
+      "start_sec": 260,
+      "text": "يبارك سيدي خويا ولى يداوي بالتشطيح؟"
+    },
+    {
+      "end_sec": 269,
+      "speaker": "Dalenda",
+      "start_sec": 266,
+      "text": "تشطيح؟ ما في باليش."
+    },
+    {
+      "end_sec": 272,
+      "speaker": "Sboui",
+      "start_sec": 269,
+      "text": "وفت كراعي ولا لا، تصدق؟"
+    },
+    {
+      "end_sec": 280,
+      "speaker": "Dalenda",
+      "start_sec": 272,
+      "text": "كي نحكيلك على عزوزتك، كيفاش هزت كعبة الـ croissant متاع خوك وهربت... تصدق ولا ما تصدقش؟"
+    },
+    {
+      "end_sec": 286,
+      "speaker": "Sboui",
+      "start_sec": 280,
+      "text": "نصدق! ونحلف عليها راهي زردتها قبل ما تدخل لدار خالتي جنات!"
+    },
+    {
+      "end_sec": 289,
+      "speaker": "Dalenda",
+      "start_sec": 286,
+      "text": "واش باش تعمل توا؟"
+    },
+    {
+      "end_sec": 294,
+      "speaker": "Sboui",
+      "start_sec": 289,
+      "text": "اش عندي باش نعمل؟ نمشي ناخولو كعبة أخرى."
+    },
+    {
+      "end_sec": 302,
+      "speaker": "Janet",
+      "start_sec": 295,
+      "text": "أيا جينا وقالو جات... كلثوم! إيجا إيجا."
+    },
+    {
+      "end_sec": 305,
+      "speaker": "Janet",
+      "start_sec": 303,
+      "text": "اش قولك في عمران؟"
+    },
+    {
+      "end_sec": 311,
+      "speaker": "Kalthoum",
+      "start_sec": 305,
+      "text": "العمران القديم ولا العمران الأعلى؟ عجل الزوز خدمت فيهم، قبل ما ناخذ سيدي داوود."
+    },
+    {
+      "end_sec": 318,
+      "speaker": "Janet",
+      "start_sec": 311,
+      "text": "يا بنتي لا، اسم عمران. خاطر ناوية كان ربي رزق السبوعي بولد باش نسميه على اسم بوه."
+    },
+    {
+      "end_sec": 327,
+      "speaker": "Kalthoum",
+      "start_sec": 318,
+      "text": "اح! انت فينك يا حماتي، سمتلي ذريتي الكل! هاكا نعرفو، الأولاد يسميوهم جدودهم. هذاك علاش يجيو الأسامي أنتيكة كي اسمي أني."
+    },
+    {
+      "end_sec": 330,
+      "speaker": "Janet",
+      "start_sec": 327,
+      "text": "واه! شبيه كلثوم الساعة ما أحلاه؟"
+    },
+    {
+      "end_sec": 337,
+      "speaker": "Kalthoum",
+      "start_sec": 330,
+      "text": "احلي ايامك! وراهو كي تجي للرسمي، راني سماني خالي الله يرحمه، كان يموت على عبد الوهاب."
+    },
+    {
+      "end_sec": 339,
+      "speaker": "Janet",
+      "start_sec": 337,
+      "text": "واه، اش دخل عبد الوهاب؟"
+    },
+    {
+      "end_sec": 347,
+      "speaker": "Kalthoum",
+      "start_sec": 339,
+      "text": "يا بنتي ماني كي جيت طفلة، ولاو سموني كلثوم، على اسم أم كلثوم، قال نا قريب برشا لعبد الوهاب!"
+    },
+    {
+      "end_sec": 352,
+      "speaker": "Janet",
+      "start_sec": 347,
+      "text": "ربي يهديك مالتخلويض، برا، برا من قدامي برا، ما نسالك ونتي..."
+    },
+    {
+      "end_sec": 359,
+      "speaker": "Kalthoum",
+      "start_sec": 352,
+      "text": "ما تبكيش يا جميلة إن شاء الله نتلاقو يا يما..."
+    },
+    {
+      "end_sec": 363,
+      "speaker": "Azza",
+      "start_sec": 360,
+      "text": "واه، شبيك سبوعي لاباس؟"
+    },
+    {
+      "end_sec": 367,
+      "speaker": "Sboui",
+      "start_sec": 363,
+      "text": "مانيش لاباس. الـ croissant وفى، وجهدي معاه وفى."
+    },
+    {
+      "end_sec": 370,
+      "speaker": "Azza",
+      "start_sec": 367,
+      "text": "أي شفتش فماش croissant في pâtisserie أخرى؟"
+    },
+    {
+      "end_sec": 373,
+      "speaker": "Sboui",
+      "start_sec": 370,
+      "text": "أوه! أوه! ما جاش لبالي!"
+    },
+    {
+      "end_sec": 379,
+      "speaker": "Slimen",
+      "start_sec": 373,
+      "text": "هي تفضل سي محمد علي. خلي، خلي. اليوم offert من عندي أنا."
+    },
+    {
+      "end_sec": 386,
+      "speaker": "Patient",
+      "start_sec": 379,
+      "text": "Merci docteur، c'est très gentil. شوف لي rendez-vous متاع المرة الجاية أما ماذا بيا مش الصباح بكري أماه."
+    },
+    {
+      "end_sec": 388,
+      "speaker": "Dalenda",
+      "start_sec": 386,
+      "text": "تعرفش كيفاش؟ توا نكلمك."
+    },
+    {
+      "end_sec": 390,
+      "speaker": "Patient",
+      "start_sec": 388,
+      "text": "OK، بالسلامة."
+    },
+    {
+      "end_sec": 395,
+      "speaker": "Slimen",
+      "start_sec": 391,
+      "text": "آه سي شباب، قهوتي حضرتش؟"
+    },
+    {
+      "end_sec": 402,
+      "speaker": "Slimen",
+      "start_sec": 395,
+      "text": "هاه؟ قهوتي حضرتش؟ لا! هاه، الـ croissant باش ناكلها شايحة؟ يا ولدي تكلم هاو لاباس..."
+    }
+  ],
+  "scenes": [
+    {
+      "characters": [
+        "Slimen",
+        "Patient"
+      ],
+      "end_sec": 112,
+      "location": "Slimen's clinic office",
+      "start_sec": 0,
+      "summary_en": "In Slimen's clinic office, patient Si Mohamed Ali gives Slimen a box of chocolate from Dubai sent by his mother, who recently attended a wedding there. Slimen then evaluates Si Mohamed Ali's gait and coaches him through an upright, military-style walk with his chest puffed out and head raised so he stops dragging his right leg.",
+      "summary_fr": "Dans le cabinet de Slimen, le patient Si Mohamed Ali offre à Slimen une boîte de chocolats de Dubaï envoyée par sa mère qui y a assisté à un mariage. Slimen évalue ensuite la démarche de son patient et lui fait une démonstration militaire, le torse bombé et la tête haute, pour l'aider à marcher droit sans laisser traîner sa jambe droite.",
+      "tags": [
+        "Choufli Hal",
+        "Slimen",
+        "Si Mohamed Ali",
+        "patient",
+        "walking posture",
+        "Dubai chocolate",
+        "clinic office",
+        "سليمان",
+        "سي محمد علي",
+        "المشية",
+        "شوكلاطة دبي",
+        "عيادة",
+        "thérapie",
+        "cabinet"
+      ],
+      "title_en": "Slimen Coaching Patient Si Mohamed Ali on His Walk",
+      "title_fr": "Slimen entraîne son patient Si Mohamed Ali à marcher avec assurance"
+    },
+    {
+      "characters": [
+        "Azza",
+        "Dalenda",
+        "Sboui",
+        "Slimen"
+      ],
+      "end_sec": 204,
+      "location": "Clinic reception and Slimen's office",
+      "start_sec": 113,
+      "summary_en": "At the clinic reception, pregnant Azza looks for biscuits and then begs an exhausted Sboui for Slimen's croissant, calling him stingy and greedy like his father when he refuses. Giving in to her tears, Sboui opens Slimen's office door to ask permission to buy another croissant and is stunned to find Slimen marching across the room while coaching Si Mohamed Ali.",
+      "summary_fr": "À l'accueil du cabinet, Azza, enceinte, réclame des biscuits à Dalenda puis supplie un Sboui épuisé de lui donner le croissant de Slimen, le traitant d'avare quand il refuse. Cédant à ses larmes, Sboui ouvre la porte du bureau pour demander la permission d'en racheter un et reste sidéré en voyant Slimen marcher au pas avec son patient.",
+      "tags": [
+        "Azza",
+        "Sboui",
+        "Dalenda",
+        "Slimen",
+        "croissant",
+        "pregnancy craving",
+        "marching",
+        "عزة",
+        "السبوعي",
+        "دلندة",
+        "كرواسون",
+        "الشهوة",
+        "عزوزتي",
+        "3azza",
+        "sboui"
+      ],
+      "title_en": "Pregnant Azza Craves Slimen's Croissant and Sboui Catches Slimen Marching",
+      "title_fr": "Azza enceinte réclame le croissant de Slimen et Sboui le surprend en train de défiler"
+    },
+    {
+      "characters": [
+        "Slimen",
+        "Sboui",
+        "Patient",
+        "Dalenda"
+      ],
+      "end_sec": 294,
+      "location": "Slimen's office and clinic reception",
+      "start_sec": 205,
+      "summary_en": "Sboui asks Slimen for leave to go buy a croissant for Azza's pregnancy craving, backed up by patient Si Mohamed Ali, and Slimen reluctantly lets him go. Back in reception, Sboui jokes with Dalenda that Slimen has started curing patients by dancing, only for Dalenda to reveal that Azza snatched Slimen's croissant and ran off to Janet's house.",
+      "summary_fr": "Sboui demande à Slimen la permission de ressortir acheter un croissant pour la fringale d'Azza, soutenu par le patient Si Mohamed Ali, et Slimen finit par accepter. De retour à l'accueil, Sboui plaisante avec Dalenda sur la prétendue thérapie par la danse de Slimen, avant que Dalenda ne lui annonce qu'Azza a filé chez Janet avec le croissant de Slimen.",
+      "tags": [
+        "Sboui",
+        "Slimen",
+        "Dalenda",
+        "Azza",
+        "Si Mohamed Ali",
+        "croissant theft",
+        "dancing therapy joke",
+        "السبوعي",
+        "سليمان",
+        "دلندة",
+        "تشطيح",
+        "كرواسون",
+        "هربت",
+        "chati7"
+      ],
+      "title_en": "Sboui Asks Leave for Azza's Craving While Azza Steals Slimen's Croissant",
+      "title_fr": "Sboui demande à sortir pour Azza pendant qu'elle vole le croissant de Slimen"
+    },
+    {
+      "characters": [
+        "Janet",
+        "Kalthoum"
+      ],
+      "end_sec": 359,
+      "location": "Janet's house",
+      "start_sec": 295,
+      "summary_en": "At Janet's house, Janet asks Kalthoum what she thinks of the name Omrane for Sboui and Azza's future son after his grandfather, which Kalthoum hilariously mistakes for the Tunis neighborhoods El Omrane and El Omrane Supérieur. Kalthoum then complains about old-fashioned family names, explaining that her late uncle named her Kalthoum after Oum Kalthoum because he adored Abdel Wahab.",
+      "summary_fr": "Chez Janet, celle-ci demande à Kalthoum son avis sur le prénom Omrane pour le futur fils de Sboui, ce que Kalthoum confond comiquement avec les quartiers d'El Omrane et El Omrane Supérieur à Tunis. Kalthoum se plaint ensuite des prénoms anciens et raconte que son oncle l'avait baptisée Kalthoum d'après Oum Kalthoum parce qu'il admirait Abdel Wahab.",
+      "tags": [
+        "Janet",
+        "Kalthoum",
+        "Omrane",
+        "El Omrane",
+        "baby name",
+        "Oum Kalthoum",
+        "Abdel Wahab",
+        "جنات",
+        "كلثوم",
+        "عمران",
+        "العمران القديم",
+        "أم كلثوم",
+        "عبد الوهاب",
+        "أنتيكة"
+      ],
+      "title_en": "Janet and Kalthoum Debate Naming Sboui's Future Baby Omrane",
+      "title_fr": "Janet et Kalthoum discutent du prénom Omrane pour le futur bébé de Sboui"
+    },
+    {
+      "characters": [
+        "Azza",
+        "Sboui",
+        "Slimen",
+        "Patient",
+        "Dalenda"
+      ],
+      "end_sec": 402,
+      "location": "Clinic reception",
+      "start_sec": 360,
+      "summary_en": "Sboui returns to the clinic reception exhausted and empty-handed, telling Azza the croissants were sold out and realizing too late that he never checked another pâtisserie. Slimen escorts Si Mohamed Ali out and waives his consultation fee, then asks Dalenda and Sboui for his coffee so he won't have to eat his croissant dry—unaware that Azza already ate it.",
+      "summary_fr": "Sboui revient à l'accueil épuisé et bredouille, annonçant à Azza qu'il n'y avait plus de croissants et réalisant trop tard qu'il aurait dû chercher dans une autre pâtisserie. Slimen raccompagne Si Mohamed Ali en lui offrant la séance, puis réclame son café pour ne pas manger son croissant sec, ignorant qu'Azza l'a déjà dévoré.",
+      "tags": [
+        "Sboui",
+        "Azza",
+        "Slimen",
+        "Dalenda",
+        "Si Mohamed Ali",
+        "pâtisserie",
+        "coffee",
+        "free session",
+        "السبوعي",
+        "عزة",
+        "سليمان",
+        "قهوتي",
+        "كرواسون",
+        "offert"
+      ],
+      "title_en": "Sboui Returns Empty-Handed and Slimen Looks for His Coffee and Croissant",
+      "title_fr": "Sboui revient bredouille et Slimen réclame son café et son croissant"
+    }
+  ]
+}

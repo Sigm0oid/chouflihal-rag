@@ -1,0 +1,598 @@
+{
+  "lines": [
+    {
+      "end_sec": 4,
+      "speaker": "Azza",
+      "start_sec": 0,
+      "text": "ياخي هو تنرفز وخرج متغشش."
+    },
+    {
+      "end_sec": 8,
+      "speaker": "Fadhila",
+      "start_sec": 5,
+      "text": "بربي، بربي يا سبوعي يزي من الغش."
+    },
+    {
+      "end_sec": 11,
+      "speaker": "Sboui",
+      "start_sec": 8,
+      "text": "يا أمي والله راني بالي عليك يا أمي!"
+    },
+    {
+      "end_sec": 15,
+      "speaker": "Fadhila",
+      "start_sec": 11,
+      "text": "قول أنت نغار وفيسع ما تتنرفز."
+    },
+    {
+      "end_sec": 18,
+      "speaker": "Sboui",
+      "start_sec": 15,
+      "text": "أنا؟ ما نتغششش يا أمي!"
+    },
+    {
+      "end_sec": 25,
+      "speaker": "Azza",
+      "start_sec": 18,
+      "text": "أيا سبعون، هيّ قلب علينا الصحن! خلينا نفرحوا بأمي فضيلة راهي جيتها عزيزة. شو، بش تكمل السهرية معايا؟ مكاش تتغش."
+    },
+    {
+      "end_sec": 28,
+      "speaker": "Fadhila",
+      "start_sec": 25,
+      "text": "يعز مقدارك يا بنيتي. أيا اقعد عاد."
+    },
+    {
+      "end_sec": 34,
+      "speaker": "Azza",
+      "start_sec": 29,
+      "text": "تحب نجيبلك ليموناضة باردة تعمل الكيف؟"
+    },
+    {
+      "end_sec": 36,
+      "speaker": "Fadhila",
+      "start_sec": 34,
+      "text": "ما يسالش."
+    },
+    {
+      "end_sec": 39,
+      "speaker": "Azza",
+      "start_sec": 36,
+      "text": "وأنت سبعون؟"
+    },
+    {
+      "end_sec": 41,
+      "speaker": "Sboui",
+      "start_sec": 39,
+      "text": "ما نحب شيء أنا!"
+    },
+    {
+      "end_sec": 47,
+      "speaker": "Azza",
+      "start_sec": 41,
+      "text": "سامحني يا أمي فضيلة، نخطف روحي لفريجيدير نانا نجيب الليموناضة، ماك تعرف ما عندناش فريجيدير."
+    },
+    {
+      "end_sec": 51,
+      "speaker": "Fadhila",
+      "start_sec": 47,
+      "text": "ما يسالش ربي كريم."
+    },
+    {
+      "end_sec": 53,
+      "speaker": "Sboui",
+      "start_sec": 52,
+      "text": "صحة ليها! صحة ليها!"
+    },
+    {
+      "end_sec": 55,
+      "speaker": "Azza",
+      "start_sec": 53,
+      "text": "هكا؟ تخليني مبهدلة قدام المرأة؟"
+    },
+    {
+      "end_sec": 57,
+      "speaker": "Sboui",
+      "start_sec": 55,
+      "text": "يا أمي راهي..."
+    },
+    {
+      "end_sec": 61,
+      "speaker": "Fadhila",
+      "start_sec": 56,
+      "text": "اسكت! ما عادش تقول حتى كلمة! والله مازلت تزيد عليها لما نوريك! أحمد ربي ماخذ ياقوتة كيما هاذي، لو كان ماخذ مشومة قرّومة شتعمل؟"
+    },
+    {
+      "end_sec": 63,
+      "speaker": "Sboui",
+      "start_sec": 61,
+      "text": "راني شكيتلك وما صدقتنيش!"
+    },
+    {
+      "end_sec": 69,
+      "speaker": "Slimen",
+      "start_sec": 63,
+      "text": "يا فوفة، يا فوفة، وراس... وراس زينب آه ما في بالي بحد شيء!"
+    },
+    {
+      "end_sec": 71,
+      "speaker": "Zina",
+      "start_sec": 69,
+      "text": "هم، زيد احلف براس أمك."
+    },
+    {
+      "end_sec": 77,
+      "speaker": "Slimen",
+      "start_sec": 71,
+      "text": "عجب! عجب يا زينب! راني حلفت براسك راو، وتعرف معزة راسك عندي."
+    },
+    {
+      "end_sec": 79,
+      "speaker": "Zina",
+      "start_sec": 77,
+      "text": "هم باهي، merci، أما ما يسالش، زيد احلف براس أمك."
+    },
+    {
+      "end_sec": 81,
+      "speaker": "Slimen",
+      "start_sec": 79,
+      "text": "عجب! باقي ماكش مصدقتني؟"
+    },
+    {
+      "end_sec": 83,
+      "speaker": "Zina",
+      "start_sec": 81,
+      "text": "مصدقتك، أما باش فوفة تتهنى."
+    },
+    {
+      "end_sec": 89,
+      "speaker": "Guest",
+      "start_sec": 83,
+      "text": "تي ما تتعاركوش على خاطري، واقعدوا concentrés في محنتي!"
+    },
+    {
+      "end_sec": 92,
+      "speaker": "Guest",
+      "start_sec": 89,
+      "text": "وسامحني عزيزتي..."
+    },
+    {
+      "end_sec": 95,
+      "speaker": "Zina",
+      "start_sec": 91,
+      "text": "يزي زاد أنت من البكاء توة. تعشيتش لخرى؟"
+    },
+    {
+      "end_sec": 102,
+      "speaker": "Guest",
+      "start_sec": 95,
+      "text": "بعدني في عشاء؟ أما كان تحبوا تعملوا عليا مزية خلوني نبات بحذاكم، ما نحبش نحير ماما وبابا."
+    },
+    {
+      "end_sec": 105,
+      "speaker": "Zina",
+      "start_sec": 102,
+      "text": "Bien sûr الدار دارك."
+    },
+    {
+      "end_sec": 107,
+      "speaker": "Zina",
+      "start_sec": 105,
+      "text": "آه، شقال صاحب سي الطيب؟"
+    },
+    {
+      "end_sec": 110,
+      "speaker": "Slimen",
+      "start_sec": 107,
+      "text": "صاحب سي الطيب ما عندو ما يقول، وبش نمشي نتكب ونرقد أنا."
+    },
+    {
+      "end_sec": 116,
+      "speaker": "Zina",
+      "start_sec": 110,
+      "text": "لا عاد! فوفة هي اللي بش تبات بحذايا! تحبهم البنات يقوموا الصباح ويلقاوها في الحالة هاذي؟"
+    },
+    {
+      "end_sec": 122,
+      "speaker": "Slimen",
+      "start_sec": 116,
+      "text": "Justement! وكي يقوموا البنات ويلقاوني مكبوب لهنا، آش بش يقولوا؟"
+    },
+    {
+      "end_sec": 126,
+      "speaker": "Zina",
+      "start_sec": 122,
+      "text": "هم! ماك psy طيارة، اتصرف! قوم عزيزتي قوم."
+    },
+    {
+      "end_sec": 133,
+      "speaker": "Guest",
+      "start_sec": 126,
+      "text": "سليمان، تعرف كان تطلع ما عندك حتى دخل في الحكاية، وجهي وجهي ورحمة للّا، لا عمري لا ننسالك هالـ geste!"
+    },
+    {
+      "end_sec": 136,
+      "speaker": "Slimen",
+      "start_sec": 134,
+      "text": "ها باه، تقولش مش مصدقيني!"
+    },
+    {
+      "end_sec": 148,
+      "speaker": "Slimen",
+      "start_sec": 137,
+      "text": "كان حلفتلهم بولي ولا بسيدي كلافص، راهم أمنوني."
+    },
+    {
+      "end_sec": 167,
+      "speaker": "Fadhila",
+      "start_sec": 163,
+      "text": "آيا، خلّي نقوم أنا غدوة عندي مكتب، بنيتي."
+    },
+    {
+      "end_sec": 173,
+      "speaker": "Azza",
+      "start_sec": 167,
+      "text": "ما زال بكري يا أمي فضيلة! الساعة ما أحلاها قاعدة! شو، زيد شوية زيد شوية."
+    },
+    {
+      "end_sec": 181,
+      "speaker": "Fadhila",
+      "start_sec": 173,
+      "text": "وراس بنتي ما نجم، إن شاء الله فرحة عازب، وقتها نقعد حذاك ليل ونهار، غير ما تقلقش برك."
+    },
+    {
+      "end_sec": 186,
+      "speaker": "Azza",
+      "start_sec": 181,
+      "text": "هاذاك اللي ما زال! هو فمّا بنية تقلق من ميمتها؟"
+    },
+    {
+      "end_sec": 192,
+      "speaker": "Fadhila",
+      "start_sec": 187,
+      "text": "يعيش بنتي، وربي يعطيك على قد قلبك يا عزة."
+    },
+    {
+      "end_sec": 198,
+      "speaker": "Fadhila",
+      "start_sec": 192,
+      "text": "وأنت، رد بالك على مرتك ووسّع بالك معاها، وتعلم اقبل الفدلكة كي العباد."
+    },
+    {
+      "end_sec": 201,
+      "speaker": "Sboui",
+      "start_sec": 198,
+      "text": "آه باهي برك، هاو نوصلك يا أمي."
+    },
+    {
+      "end_sec": 207,
+      "speaker": "Fadhila",
+      "start_sec": 201,
+      "text": "توصلها؟ فاش قامة على الثلاث خطوات بين داري ودارك؟"
+    },
+    {
+      "end_sec": 213,
+      "speaker": "Sboui",
+      "start_sec": 207,
+      "text": "يا خويا الدنيا ليل وما نجم شيء، ونزيد باش سيدي خويا يعشّيني بقضية."
+    },
+    {
+      "end_sec": 216,
+      "speaker": "Fadhila",
+      "start_sec": 213,
+      "text": "أيا تصبح على خير أميّمة وربي يهنيكم."
+    },
+    {
+      "end_sec": 218,
+      "speaker": "Azza",
+      "start_sec": 216,
+      "text": "تصبح على خير أمي فضيلة."
+    },
+    {
+      "end_sec": 220,
+      "speaker": "Azza",
+      "start_sec": 218,
+      "text": "سبعون! هاني نستنى فيك ما تبطاش!"
+    },
+    {
+      "end_sec": 229,
+      "speaker": "Fadhila",
+      "start_sec": 226,
+      "text": "سليمان! شبيك بش ترقد هوني؟ زينوبة عملتلك حاجة؟"
+    },
+    {
+      "end_sec": 232,
+      "speaker": "Sboui",
+      "start_sec": 229,
+      "text": "ماهو قريتو! هو تصدقو قبل ما يشكيلك!"
+    },
+    {
+      "end_sec": 233,
+      "speaker": "Fadhila",
+      "start_sec": 232,
+      "text": "يا ولدي اسكت!"
+    },
+    {
+      "end_sec": 237,
+      "speaker": "Slimen",
+      "start_sec": 234,
+      "text": "لا يا أمي لاباس لاباس. فوفة عندها مشكلة في حالة، جات بش تبات بحذا زينب."
+    },
+    {
+      "end_sec": 239,
+      "speaker": "Fadhila",
+      "start_sec": 237,
+      "text": "آه يجيب ربي، هنيتني!"
+    },
+    {
+      "end_sec": 243,
+      "speaker": "Fadhila",
+      "start_sec": 239,
+      "text": "وأنت كمّل فيسع قضيتك مع خوك وارجع لعزّة ما تخليهاش متحيرة وحدها. أيا تصبح على خير."
+    },
+    {
+      "end_sec": 246,
+      "speaker": "Slimen",
+      "start_sec": 244,
+      "text": "تصبح على خير أمي."
+    },
+    {
+      "end_sec": 251,
+      "speaker": "Slimen",
+      "start_sec": 246,
+      "text": "أيا سيدي اشكي اشكي، اشكي برك روحك، ناوي نرقد راو."
+    },
+    {
+      "end_sec": 258,
+      "speaker": "Sboui",
+      "start_sec": 251,
+      "text": "سيدي خويا، عندي برك نسألك على راسك عند مرتك."
+    },
+    {
+      "end_sec": 260,
+      "speaker": "Slimen",
+      "start_sec": 258,
+      "text": "شنوة؟ شتحكي؟"
+    },
+    {
+      "end_sec": 270,
+      "speaker": "Sboui",
+      "start_sec": 260,
+      "text": "لا، حبيت نقول أنت عندك مدة معرّس كايو وعندك خبرة عليا، خوك راني نحس في مخي بش يتوشّط!"
+    },
+    {
+      "end_sec": 273,
+      "speaker": "Slimen",
+      "start_sec": 270,
+      "text": "لا لا اتأنى، أنت مخك tellement فيه courant d'air اللي عمرو ما يتحرق."
+    },
+    {
+      "end_sec": 284,
+      "speaker": "Slimen",
+      "start_sec": 273,
+      "text": "وكانك على العرس من جد، أنا عندي عشرين سنة خبرة، عشرين سنة كلهم نضال وتحدّي وجهاد."
+    },
+    {
+      "end_sec": 292,
+      "speaker": "Sboui",
+      "start_sec": 284,
+      "text": "آه باهي برك، أنا عكست سيدي خويا، أنا كل ما نزيد نقدم هكايا في العرس كل ما تزيد عزوزتي تتعقد."
+    },
+    {
+      "end_sec": 295,
+      "speaker": "Slimen",
+      "start_sec": 292,
+      "text": "شوف شوف، المرأة... المرأة كي الكرهبة راهي."
+    },
+    {
+      "end_sec": 300,
+      "speaker": "Sboui",
+      "start_sec": 295,
+      "text": "هيه! برّ عاد، شوف شكون بش ترجعنا لحكاية الكرهبة اللي ما تحبش تخدم هاذي!"
+    },
+    {
+      "end_sec": 307,
+      "speaker": "Slimen",
+      "start_sec": 300,
+      "text": "لا، حبيت نفهمك اللي المرأة راهي متكونة من système مشربك ومعقد، أما شنوّة؟ يمشي كي المنقالة!"
+    },
+    {
+      "end_sec": 315,
+      "speaker": "Zina",
+      "start_sec": 307,
+      "text": "إذا كان فما حاجة مشربكة ومعقدة في ها الدنيا، هو الراجل! لا، وتعدّي معاه عشرين سنة، وهو باقي ما زال كي طرح الشطرنج اللي ما يوفاش!"
+    },
+    {
+      "end_sec": 317,
+      "speaker": "Slimen",
+      "start_sec": 315,
+      "text": "منين جبتها هاذي زينوبة؟"
+    },
+    {
+      "end_sec": 322,
+      "speaker": "Zina",
+      "start_sec": 317,
+      "text": "قريتها في مجلّة، قالها واحد ملاعبي نتاع شطرنج ولا هو فيلسوف روسي، تي المهم اسمو كاسباروف."
+    },
+    {
+      "end_sec": 325,
+      "speaker": "Guest",
+      "start_sec": 323,
+      "text": "تعرف أحسن جملة تقالت على الرجال؟"
+    },
+    {
+      "end_sec": 328,
+      "speaker": "Slimen",
+      "start_sec": 325,
+      "text": "شكون قالها؟ فيلسوف ولا psychologue؟"
+    },
+    {
+      "end_sec": 334,
+      "speaker": "Guest",
+      "start_sec": 328,
+      "text": "قالتها خالتي مباركة اللي كانت تعملنا العولة في دار بابا! قتلك: الرجال والزمان ما فيهم أمان."
+    },
+    {
+      "end_sec": 337,
+      "speaker": "Slimen",
+      "start_sec": 334,
+      "text": "وزيد مطلعين فينا اللي أحنا والزمان ما فيناش أمان!"
+    },
+    {
+      "end_sec": 340,
+      "speaker": "Sboui",
+      "start_sec": 337,
+      "text": "سيدي خويا بصراحة ما فهمت شيء راني!"
+    },
+    {
+      "end_sec": 345,
+      "speaker": "Slimen",
+      "start_sec": 340,
+      "text": "ما تحاولش تفهم يا ولدي، تصرف كيف ما جا جا! هكا ولا هكا أنت ماكن ستاكا."
+    },
+    {
+      "end_sec": 346,
+      "speaker": "Sboui",
+      "start_sec": 345,
+      "text": "والحل؟"
+    },
+    {
+      "end_sec": 350,
+      "speaker": "Slimen",
+      "start_sec": 346,
+      "text": "الحل الوحيد هو l'entretien، كي الكرهبة!"
+    },
+    {
+      "end_sec": 360,
+      "speaker": "Sboui",
+      "start_sec": 350,
+      "text": "أووه! باقي جت صعبة الكرهبة... باهي، زيد ناخو بقدرك، قول سيدي أنا ما نعرفش نسوق، أكاكا وخرجت ونحس في روحي ندخّل الريح!"
+    }
+  ],
+  "scenes": [
+    {
+      "characters": [
+        "Azza",
+        "Fadhila",
+        "Sboui"
+      ],
+      "end_sec": 63,
+      "location": "Sboui and Azza's house",
+      "start_sec": 0,
+      "summary_en": "Sboui sulks and acts jealous during Fadhila's visit at his and Azza's house, prompting Fadhila to call him out for getting worked up easily. Azza tries to lighten the mood and goes next door to her grandmother's fridge for cold lemonade because they do not own a refrigerator yet, but Sboui makes a snide remark that embarrasses Azza in front of Fadhila. Fadhila scolds Sboui sharply and reminds him to appreciate having a gem like Azza.",
+      "summary_fr": "Sboui boude et se montre jaloux lors de la visite de Fadhila chez lui et Azza, ce qui pousse Fadhila à lui reprocher de s'énerver trop vite. Azza tente de détendre l'atmosphère et va chercher de la limonade fraîche dans le réfrigérateur de sa grand-mère car ils n'en ont pas encore, mais Sboui fait une remarque moqueuse qui l'embarrasse devant Fadhila. Fadhila réprimande alors sévèrement Sboui en lui rappelant la chance qu'il a d'avoir épousé une perle comme Azza.",
+      "tags": [
+        "Sboui",
+        "Azza",
+        "Fadhila",
+        "jealousy",
+        "lemonade",
+        "refrigerator",
+        "scolding",
+        "jalousie",
+        "limonade",
+        "السبوعي",
+        "عزة",
+        "فضيلة",
+        "فريجيدير",
+        "ليموناضة",
+        "Sbou3i"
+      ],
+      "title_en": "Sboui's Jealousy and Fadhila Scolding Him in Front of Azza",
+      "title_fr": "La jalousie de Sboui et les reproches de Fadhila devant Azza"
+    },
+    {
+      "characters": [
+        "Slimen",
+        "Zina",
+        "Guest"
+      ],
+      "end_sec": 150,
+      "location": "Slimen and Zina's living room",
+      "start_sec": 63,
+      "summary_en": "A tearful female guest named Foufa stays at Slimen and Zina's house over a personal crisis and doubts Slimen's innocence despite him swearing on Zina's and his mother's heads. Foufa asks to spend the night so she does not worry her parents, and Zina tells Slimen to sleep on the couch so their daughters do not find Foufa crying in the morning. Left alone, Slimen complains that they would only believe him if he swore by a saint like Sidi Klafes.",
+      "summary_fr": "Une invitée en larmes nommée Foufa se trouve chez Slimen et Zina à cause d'une épreuve personnelle et doute de l'innocence de Slimen malgré ses serments sur la tête de Zina et de sa mère. Foufa demande à passer la nuit sur place pour ne pas inquiéter ses parents, et Zina envoie Slimen dormir sur le canapé pour épargner cette scène à leurs filles le matin. Resté seul, Slimen grommelle qu'elles ne le croiraient que s'il jurait par un saint comme Sidi Klafes.",
+      "tags": [
+        "Slimen",
+        "Zina",
+        "Foufa",
+        "Guest",
+        "sleepover",
+        "couch",
+        "swearing",
+        "serment",
+        "canapé",
+        "سليمان",
+        "زينة",
+        "فوفة",
+        "سيدي كلافص",
+        "Slimen w Zina"
+      ],
+      "title_en": "Foufa Crying at Slimen's House and Zina Sending Slimen to the Couch",
+      "title_fr": "Foufa en larmes chez Slimen et Zina envoyant Slimen dormir sur le canapé"
+    },
+    {
+      "characters": [
+        "Fadhila",
+        "Azza",
+        "Sboui"
+      ],
+      "end_sec": 220,
+      "location": "Sboui and Azza's house",
+      "start_sec": 163,
+      "summary_en": "Fadhila prepares to leave Sboui and Azza's house because she has work at the office the next morning, declining Azza's request to stay longer while promising to stay day and night once they have a baby. Before leaving, Fadhila advises Sboui to be patient with Azza and learn to take jokes like normal people. Sboui insists on walking Fadhila the three steps back to Slimen's house as an excuse to get dinner and talk with his brother, while Azza calls after him not to take long.",
+      "summary_fr": "Fadhila se prépare à quitter la maison de Sboui et Azza car elle a du travail au bureau le lendemain matin, refusant l'invitation d'Azza à rester plus longtemps tout en promettant d'être là jour et nuit quand un bébé arrivera. Avant de partir, Fadhila conseille à Sboui d'être patient avec Azza et d'apprendre à accepter les plaisanteries. Sboui insiste pour raccompagner sa mère sur les trois pas jusqu'à chez Slimen afin de dîner et parler à son frère, tandis qu'Azza lui demande de ne pas tarder.",
+      "tags": [
+        "Fadhila",
+        "Azza",
+        "Sboui",
+        "marriage advice",
+        "goodnight",
+        "walking home",
+        "conseils mariage",
+        "bonne nuit",
+        "فضيلة",
+        "عزة",
+        "السبوعي",
+        "فدلكة",
+        "تصبح على خير",
+        "3azza w Sbou3i"
+      ],
+      "title_en": "Fadhila Leaving Azza's House and Advising Sboui on Patience",
+      "title_fr": "Le départ de Fadhila et ses conseils de patience à Sboui"
+    },
+    {
+      "characters": [
+        "Fadhila",
+        "Sboui",
+        "Slimen",
+        "Zina",
+        "Guest"
+      ],
+      "end_sec": 360,
+      "location": "Slimen and Zina's living room",
+      "start_sec": 226,
+      "summary_en": "Arriving at Slimen's house, Fadhila checks why Slimen is sleeping in the living room before heading to bed, leaving Sboui to ask his brother for marriage advice as he feels overwhelmed and complains about his mother-in-law getting more difficult. Slimen jokes that Sboui's brain has too much draft to ever overheat, compares women to a complex car whose system runs like clockwork, and sparks a humorous debate when Zina quotes chess grandmaster Garry Kasparov and Foufa recites Aunt Mbarka's proverb that neither men nor time can be trusted. Slimen concludes that marriage requires regular maintenance like a car, leaving a bewildered Sboui joking that he does not even know how to drive.",
+      "summary_fr": "En arrivant chez Slimen, Fadhila s'étonne de le voir dormir au salon avant d'aller se coucher, laissant Sboui demander conseil à son frère sur la vie conjugale car il sent son esprit surchauffer et sa belle-mère devenir plus compliquée. Slimen plaisante sur le fait que le cerveau de Sboui a trop de courants d'air pour griller et compare les femmes à une voiture dont le système complexe tourne comme une horloge. Zina réplique en citant le joueur d'échecs Kasparov et Foufa rapporte le proverbe de tante Mbarka selon lequel on ne peut faire confiance ni aux hommes ni au temps, avant que Slimen ne conclue que le mariage demande un entretien régulier comme une voiture.",
+      "tags": [
+        "Slimen",
+        "Sboui",
+        "Zina",
+        "Fadhila",
+        "marriage advice",
+        "car metaphor",
+        "chess",
+        "Kasparov",
+        "proverb",
+        "entretien",
+        "voiture",
+        "شطرنج",
+        "كرةبة",
+        "سليمان والسبوعي",
+        "el karhba"
+      ],
+      "title_en": "Slimen and Sboui's Marriage Talk, Car Metaphors, and Kasparov Debate with Zina",
+      "title_fr": "Discussion conjugale entre Slimen et Sboui, métaphore de la voiture et citation de Kasparov"
+    }
+  ]
+}

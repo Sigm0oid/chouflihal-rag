@@ -54,10 +54,11 @@ Example output:
 |---|---|
 | Playlist entries | 130 (102 available, 28 private/deleted on YouTube) |
 | Seasons | 2005 (29 eps), 2006 (29), 2007 (29), 2009 (15) |
-| Verified episodes in this repo | **89 / 102** (13 more are in progress, see below) |
-| Scenes (titled + summarized EN/FR) | ~2,400 |
-| Timestamped dialogue lines | ~41,000 |
-| 45 s overlapping clip windows | ~9,900 |
+| Verified episodes in this repo | **102 / 102** available (65.3 hours) |
+| Scenes (titled + summarized EN/FR) | 2,799 |
+| Timestamped dialogue lines | 47,059 |
+| 45 s overlapping clip windows | 11,387 |
+| Source | 31 from verified YouTube captions, 71 transcribed from audio |
 
 ### Repository layout
 
@@ -126,12 +127,10 @@ plus `data/scene_tfidf.npz`. The index is rebuilt automatically.
 
 ### Status
 
-- ✅ 89 episodes verified and indexed.
-- ⏳ 13 episodes still being transcribed (paused by an LLM quota limit):
-  S2006E26–E30 and S2007E22, E23, E25–E30.
-  Their partial chunk outputs are already in `data/chunk_cache/`. To finish them, run
-  `scripts/wf_transcribe_audio.py` (Antigravity `run_workflow`, Args `{"seasons":[2006,2007]}`),
-  which only processes missing chunks, then `python3 choufli_rag.py build`.
+- ✅ All 102 available episodes verified and indexed (sanity-checked: timestamps within
+  episode duration and in order, normal line density, Arabic-script dominant).
+- To re-run any part of the pipeline: the caches in `data/good_cache/` and `data/chunk_cache/`
+  mean the workflows only process missing pieces. After editing `data/verified/`, run `python3 choufli_rag.py build`.
 - ❌ 28 playlist entries are private/deleted on YouTube (playlist indexes 47, 89–114, 125),
   so they cannot be transcribed. See `data/manifest.json`.
 

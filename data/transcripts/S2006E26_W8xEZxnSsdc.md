@@ -1,0 +1,476 @@
+# S2006E26 — مسلسل شوفلي حل - الموسم 2006 - الحلقة السادسة والعشرون
+
+- **YouTube**: https://www.youtube.com/watch?v=W8xEZxnSsdc
+- **Season**: 2006 | **Episode**: 26 | **Duration**: 39:27
+- **Transcript Source**: `audio_transcribed`
+- **Characters**: Slimen, Zina, Sboui, Azza, Dalenda, Guest, Patient, Janet, Beji, Fadhila, Fatma, Amani, Client
+
+**Summary (EN)**: Choufli Hal Opening Theme Song Slimen and Zina Argue Over New Gold Jewelry for Sboui's Fatiha Sboui and Azza Fight Over Haggling at the Jeweler and Wedding Budget Slimen Tells Dalenda About a Singer He Saw on TV TV Joke and Zina's Jewelry Bargain at the Clinic Reception Zina's Friend and Dalenda Chat About the Gossip Show Slimen and Zina Argue Over the Check and Ramadan Expenses Zina Storms Out and Sboui Wishes for a Check
+
+**Résumé (FR)**: Générique d'ouverture de Choufli Hal Slimen et Zina se disputent pour l'achat de nouveaux bijoux pour la fatiha de Sboui Sboui et Azza se disputent à propos du marchandage chez le bijoutier et du budget du mariage Slimen parle à Dalenda d'un chanteur vu à la télévision Blague télévisée et trouvaille de bijoux de Zina à la réception Discussion entre l'amie de Zina et Dalenda sur l'émission de télé Dispute entre Slimen et Zina à propos du chèque et des dépenses Zina part en colère et Sboui rêve d'un chèque
+
+## Scenes Index
+
+- **[00:00–02:08](https://youtu.be/W8xEZxnSsdc?t=0)** — **Choufli Hal Opening Theme Song** (Opening Credits; Unknown)
+  - The iconic Choufli Hal opening credits theme song plays twice with upbeat brass and chorus vocals singing "Chouf li hal" (Find me a solution).
+- **[02:08–04:06](https://youtu.be/W8xEZxnSsdc?t=128)** — **Slimen and Zina Argue Over New Gold Jewelry for Sboui's Fatiha** (Slimen's House; Slimen, Zina)
+  - Slimen whistles cheerfully while getting ready in the morning until Zina startles him, causing him to recite a prayer of protection. Zina informs him that Sboui has already bought the wedding gold jewelry (syagha) for Azza, and hints that Slimen should buy her new jewelry for the fatiha marriage contract ceremony. Slimen refuses the unnecessary expense, teasing Zina that she is not the bride and jokingly encouraging her and their daughters to skip the ceremony so the whole family can save on purchasing power.
+- **[04:06–05:43](https://youtu.be/W8xEZxnSsdc?t=246)** — **Sboui and Azza Fight Over Haggling at the Jeweler and Wedding Budget** (Sboui and Fadhila's House; Sboui, Azza)
+  - Azza catches Sboui sniffling in the morning and scolds him for embarrassing her the night before at the jeweler's, where he haggled aggressively and raised his voice because the seller refused to lower the price further. Sboui defends his bargaining by pointing out their one-million-millime budget, while Azza mocks his broken pre-engagement promises and complains she escaped one stingy household only to fall into another. Sboui tries to smooth things over by quoting a TV soap opera saying love matters more than money (worthless as caraway, "karawiyya"), prompting Azza to joke she will love him in proportion to his money—or his caraway.
+- **[05:43–06:00](https://youtu.be/W8xEZxnSsdc?t=343)** — **Slimen Tells Dalenda About a Singer He Saw on TV** (Slimen's Clinic; Slimen, Dalenda)
+  - Slimen arrives at his psychotherapy clinic and greets his secretary Dalenda, asking whether she watched the TV show "Dhaif Yaamel El Kif" the previous evening. When Dalenda says she does not watch much television, Slimen laughs and tells her it was hilarious because they hosted a singer whom he badly wants to examine as a patient. Dalenda asks what was wrong with the singer right as the segment ends.
+- **[06:00–07:03](https://youtu.be/W8xEZxnSsdc?t=360)** — **TV Joke and Zina's Jewelry Bargain at the Clinic Reception** (Slimen's Clinic (Reception); Slimen, Dalenda, Zina, Guest)
+  - Slimen finishes telling Dalenda a joke from a television comedy show about a singer who says he only performs at weddings and has never sung a cappella abroad, making Dalenda laugh. Zina arrives at the clinic reception with her friend and asks if they were joking alone, while Slimen explains they were talking about last night's TV program. Zina then whispers to Slimen that she found a gold bracelet and necklace set at a jeweler named Faoufa for a bargain price and asks to discuss it privately in his office.
+- **[07:03–07:27](https://youtu.be/W8xEZxnSsdc?t=423)** — **Zina's Friend and Dalenda Chat About the Gossip Show** (Slimen's Clinic (Reception); Dalenda, Guest)
+  - While Slimen and Zina go into his office, Zina's friend remains in the reception area and asks Dalenda about the TV show she and Slimen were discussing. Dalenda sighs and replies that the program is all about gossip and meddling, and Zina's friend laughs as she notes that people say it has caused a sensation across the country.
+- **[07:27–09:04](https://youtu.be/W8xEZxnSsdc?t=447)** — **Slimen and Zina Argue Over the Check and Ramadan Expenses** (Slimen's Clinic (Office); Slimen, Zina)
+  - Inside his office, Slimen scolds Zina for embarrassing him in front of her friend and tells her to cut down on household spending before her friend's lifestyle bankrupts him. Zina insists that he sign a check for the jewelry, citing slow sales at her boutique and heavy Ramadan food expenses, and suggests their houseguest Fouchika should chip in since he started working. After arguing over charity, family pride, and Zina threatening to borrow from her mother, Slimen reluctantly signs and offers the check, but Zina refuses it in anger and storms out.
+- **[09:04–09:41](https://youtu.be/W8xEZxnSsdc?t=544)** — **Zina Storms Out and Sboui Wishes for a Check** (Slimen's Clinic (Reception); Slimen, Zina, Guest, Sboui, Dalenda)
+  - Zina rushes out of the office with her friend, brushing off her friend's concern as Slimen chases after her claiming he was only joking and holding out the check. Watching Slimen stand awkwardly in the hallway, Sboui lets out a chuckle, drawing an angry snap from Slimen before he orders Dalenda to bring his research floppy disk into the office. Left at the reception desk, Sboui mutters that he wishes Slimen would write him a check too, and Dalenda tells him to hush before Slimen hears.
+- **[09:41–11:38](https://youtu.be/W8xEZxnSsdc?t=581)** — **Slimen Asks Dalenda to Format His Research Paper at Home** (Slimen's Clinic (Office); Slimen, Dalenda)
+  - Dalenda brings the floppy disk into Slimen's office, where he explains he is pressed for time and asks for her help formatting the layout of his research paper and scientific studies for a committee review. Rather than keeping her late from cooking iftar at home, they agree Dalenda will take his laptop and disks home to handle the layout while he works on her computer, and Slimen promises to dedicate the first page to her despite her joking worry about Zina's jealousy. Before she swaps seats to back up his files onto the laptop, Slimen reassures her that his data is safe with her and compliments her on having the aura of a psychotherapist.
+- **[11:38–12:00](https://youtu.be/W8xEZxnSsdc?t=698)** — **Slimen and a Friend Commiserate Over Bad Deals and Expenses** (Unknown; Slimen, Unknown)
+  - Slimen vents to a male acquaintance that his hair is turning gray and he is losing his mind over his wife's spending, admitting that what he thought was a good deal left him stuck suffering. His acquaintance empathizes by revealing he himself lost one thousand two hundred dinars in one stroke and compares Slimen's bad bargain to buying a cat in a bag. Slimen blames the friend who recommended it to him just before the segment cuts off.
+- **[12:00–13:17](https://youtu.be/W8xEZxnSsdc?t=720)** — **Sboui and the Patient's Car-vs-Wife Misunderstanding** (Slimen's Clinic Reception / Waiting Room; Sboui, Patient)
+  - Sboui and a clinic visitor (Si Rhouma) get into a comedic double-entendre misunderstanding while chatting in the waiting area. Sboui complains about high consumption and wanting to kick and beat his vehicle, while the visitor thinks Sboui is talking about his wife and worries about the children; the visitor then talks about his 17-year-old German car with rust on its sides needing a paint voile, leading Sboui to think he has a 17-year-old wife. When Sboui realizes the mix-up, the visitor jokes that maintaining a car's papers, fuel, and upkeep is practically like being married to a second wife.
+- **[13:17–14:17](https://youtu.be/W8xEZxnSsdc?t=797)** — **Dalenda Books Si Rhouma's Appointment and Leaves Early** (Slimen's Clinic Reception; Dalenda, Patient, Sboui)
+  - Dalenda greets the visitor Si Rhouma at the clinic reception and asks if he has a rendez-vous with the doctor, to which he jokes he is seeing the mechanic. Because Slimen is unavailable today and tomorrow, Dalenda offers Thursday, which Si Rhouma declines due to his car's technical inspection (visite), and they book his appointment for Friday at 10:30. Dalenda then says goodbye to Sboui because her boss allowed her to leave early, prompting Sboui to grumble that even sneaking out early from work has become about favoritism.
+- **[14:17–16:03](https://youtu.be/W8xEZxnSsdc?t=857)** — **Azza Refuses to Postpone Her Engagement Over Sick Cows** (Janet's House; Janet, Azza)
+  - After hanging up a phone call, Janet calls Azza over to break the news that Azza's uncle cannot attend her Fatiha (engagement ceremony) because his cows fell ill and the veterinarian said they need a month to recover. Azza initially panics thinking something terrible happened to her uncle, then becomes furious that his cows are prioritized over her Fatiha. When Janet suggests postponing the celebration to Eid/Ftar after Ramadan because her fortune-telling income drops during Ramadan, Azza flatly refuses any postponement of her engagement regardless of the cows or Sboui.
+- **[16:03–18:00](https://youtu.be/W8xEZxnSsdc?t=963)** — **Slimen and Sboui Banter During an Empty Afternoon at the Clinic** (Slimen's Clinic Office; Sboui, Slimen)
+  - In a quiet afternoon at the clinic with no patients, Sboui complains to Slimen about Dalenda leaving early while Slimen would scold him for doing the same. Slimen scolds Sboui for gossiping despite having zero productivity, mocking Sboui's claim of pure intentions by comparing them to a salt marsh (sebkha). Bored and whistling at his desk, Slimen threatens to send Sboui on errands to Souk El Blat unless he stays quiet, and when Sboui asks why he even sits at his desk with no afternoon patients, Slimen snaps that Sboui sits there just to collect his monthly salary.
+- **[18:00–18:45](https://youtu.be/W8xEZxnSsdc?t=1080)** — **Azza angrily kicks Sboui out of the house** (Janet's house (doorway); Azza, Sboui)
+  - An angry Azza shouts at Sboui to leave the house, telling him he can go home or sleep elsewhere. Moments later, Sboui knocks on the door again explaining he finished work early and came to check if she needed anything, only for Azza to scream at him and slam the door so she can wallow in misery alone.
+- **[18:48–19:38](https://youtu.be/W8xEZxnSsdc?t=1128)** — **Beji's Wi-Fi shisha invention and Sboui crying about Azza's knife** (Neighborhood café; Beji, Unknown, Sboui)
+  - At the neighborhood café, Beji explains his idea for a high-tech shisha fitted with a water filter, a smoke filter, and an electric heating resistance instead of coal, while his sidekick Bouchika jokes about adding an antenna and batteries to make a "Wi-Fi shisha." Sboui then arrives in tears, telling them Azza pulled a knife on him and threw him out; Bouchika claims she dropped her mask after securing the wedding gold, while Beji suspects she is upset over a fight with her aunt Janet.
+- **[19:40–21:01](https://youtu.be/W8xEZxnSsdc?t=1180)** — **Janet refuses to postpone Azza's fatiha past Laylat 27** (Janet's house; Janet, Azza)
+  - Janet calls her brother El Hajj on the phone and firmly tells him they cannot postpone Azza's fatiha ceremony any longer, insisting Azza wants it held on Laylat 27 and inviting him to attend or stay with his cows. Afterward, Janet shares the news with Azza, who forgets her bad mood and joyfully hugs her aunt, calling her the kindest grandmother-figure in the palace and humming happily.
+- **[21:02–22:35](https://youtu.be/W8xEZxnSsdc?t=1262)** — **Beji coaches Sboui to confront Azza over the wedding gold** (Neighborhood café and Janet's doorstep; Beji, Unknown, Sboui, Azza)
+  - Beji compares a woman taking control of a man to a car without steering, urging Sboui to stand up for himself after Azza forced him to buy expensive wedding gold and pulled a knife on him. Following Beji's advice, Sboui marches back to Janet's door to demand his gold back and act tough, while Beji and Bouchika watch in amusement; instead of fighting, Azza melts at Sboui's angry look and sweetly invites him inside to wear the gold for their engagement night.
+- **[22:36–24:00](https://youtu.be/W8xEZxnSsdc?t=1356)** — **Slimen wakes up grumpy before Maghrib and complains about Zina and Foufa** (Slimen's house (living room); Slimen, Fadhila, Fatma, Amani)
+  - Slimen wakes up grumpy from his Ramadan afternoon nap right before Maghrib, scolding his family for blaring the TV and music so loudly while he tries to rest. His daughters tease him that he is irritable from fasting until iftar, and Slimen grows annoyed with Zina's friend Foufa after Fadhila tells him Zina still hasn't returned from going out sewing and shopping with her.
+- **[24:00–26:00](https://youtu.be/W8xEZxnSsdc?t=1440)** — **Foufa visits to book an appointment and leaves with "À toute"** (Slimen and Fadhila's house; Fadhila, Sboui, Slimen, Guest, Zina)
+  - Guest Foufa stops by Slimen and Fadhila's house with Zina to ask if she can send another friend to Slimen's clinic without a rendez-vous, claiming her previous friend recovered and praised him everywhere. Fadhila jokes that all of Foufa's friends need their brains examined, and Zina invites Foufa to stay for Iftar, though Foufa declines because she is invited to her sister-in-law's house. Before she leaves, Sboui calls her Madame Fayka and teases her into saying "à toute", leaving Slimen and Sboui joking about her eccentric behavior.
+- **[26:00–27:47](https://youtu.be/W8xEZxnSsdc?t=1560)** — **Pre-Iftar preparations and Janet's salad visit before the Adhan** (Slimen and Fadhila's house; Slimen, Sboui, Fadhila, Janet)
+  - Shortly before the Maghrib Adhan, Sboui returns from the nut roaster (hammas) and Fadhila points out that the dining table is already packed with food. Aunt Janet arrives bringing extra salad, and Sboui jokes with her while anxiously trying to stop her from taking away the macaroni or tajine. Once the Adhan sounds, Sboui quickly thanks Janet for the salad so she leaves, then complains about Beji's bad advice and declares he is ending his sulking because nobody messes with his food.
+- **[27:47–28:36](https://youtu.be/W8xEZxnSsdc?t=1667)** — **Family Iftar dinner and Slimen eating lightly before night work** (Slimen and Fadhila's house; Sboui, Slimen, Fadhila, Zina, Fatma)
+  - The family begins eating Iftar together, and Slimen refuses more soup after Zina asks if it tastes a bit too salty, asking Fadhila for just two spoonfuls of macaroni instead. Fadhila wonders why he is eating like a bird, and Slimen explains he wants to stay light because he has work to do at his office and will eat properly later. Zina is surprised that he is doing consultations at night, while Fatma and Sboui tease him about studying as if he has exams.
+- **[28:36–30:00](https://youtu.be/W8xEZxnSsdc?t=1716)** — **Foufa's repeated phone calls interrupting Iftar to invite Zina out** (Slimen and Fadhila's house; Fadhila, Sboui, Zina, Fatma, Amani)
+  - The house phone rings during Iftar, annoying Sboui, who realizes it is Foufa calling and deliberately calls her "Lalla Fouta" while telling her that Zina is not going out tonight. Fatma and Amani both ask Zina to take them along if she goes out, and the phone rings a second time right after Sboui complains that mobile phones are meant for endless chatter. Sboui answers Foufa again, jokes that her sister-in-law's dinner was salty, and hands the phone to Zina, who tells Foufa she wants to take the girls out to cheer them up before saying goodbye.
+- **[30:00–30:16](https://youtu.be/W8xEZxnSsdc?t=1800)** — **Slimen Ends a Phone Call and Declines Tea from Fadhila** (Slimen's dining area / home office entrance; Slimen, Fadhila)
+  - Slimen ends a phone call in French and Tunisian Arabic, stating he is heading to his office. Fadhila urges him to finish his dinner and drink a cup of tea, but Slimen complains that he has completely lost his appetite and even his digestion feels cut off.
+- **[30:16–30:59](https://youtu.be/W8xEZxnSsdc?t=1816)** — **Beji and Sboui Plan a Nap, Shisha, and Tea Thermos Scheme** (Living room / lounge area; Beji, Sboui)
+  - After stuffing himself with food, Beji complains he can barely move and proposes taking a nap instead of opening his shop, brushing off a visitor who has guests. He suggests Sboui bring a thermos of Fadhila's tea so they can go smoke a shisha afterwards, and Sboui eagerly agrees to grab a thermos from his office kitchenette.
+- **[30:59–32:36](https://youtu.be/W8xEZxnSsdc?t=1859)** — **Amani and Fatma Ask Slimen for Pocket Money in His Office** (Slimen's home office; Slimen, Amani, Fatma)
+  - Amani visits Slimen in his office pretending to check on his well-being before asking for pocket money to go out with Zina, then complains when he only gives her 5,000 millimes. Moments later, younger daughter Fatma flatters Slimen and asks for crisp banknotes ("karta t-hok fi karta"), prompting Slimen to hand her a single coin with a sarcastic apology.
+- **[32:36–33:30](https://youtu.be/W8xEZxnSsdc?t=1956)** — **Janet Visits Fadhila While Azza Finishes Watching Her Show** (Slimen's house entryway and living room; Fadhila, Janet)
+  - Janet arrives at the house and exchanges Ramadan evening greetings with Fadhila, who playfully scolds her for only visiting when invited. Janet asks where Azza and the rest of the family are; Fadhila explains Azza is finishing a TV series, Slimen is working in his office, and Zina and the girls went out, before going to make tea and bouza for Slimen.
+- **[33:30–35:17](https://youtu.be/W8xEZxnSsdc?t=2010)** — **Sboui Sneaks Into Slimen's Dark Office and Breaks Glasses** (Slimen's home office; Sboui, Slimen)
+  - Sboui tiptoes into Slimen's dark office to snatch the tea thermos, startling Slimen who yells thinking he is an intruder. After scolding Sboui to leave him alone so he can work, Slimen relents and lets him take the thermos, only for Sboui to knock something over and shatter glasses on his way out, driving Slimen furious.
+- **[35:17–36:00](https://youtu.be/W8xEZxnSsdc?t=2117)** — **Sboui Drops Off the Thermos and Fadhila Brings Slimen a Tray** (Kitchen, hallway, and Slimen's home office; Sboui, Fadhila, Slimen)
+  - Sboui greets Fadhila and asks her to brew him some tea, which she refuses so she won't leave Janet alone, mentioning Azza hasn't arrived yet. Sboui leaves the thermos in the kitchen and takes sweets from the living room table, while Fadhila quietly brings a tray of tea and bouza into Slimen's office so he can keep working undisturbed.
+- **[36:00–36:20](https://youtu.be/W8xEZxnSsdc?t=2160)** — **Sboui Jokes About Aunt Janet Eating All the Sweets** (Fadhila and Janet's house / kitchen hallway; Sboui, Azza)
+  - Azza asks Sboui why he did not take any sweets with him before heading out. Sboui jokes that Aunt Janet ate everything and even licked the plate clean, then hurries Azza along as he rushes out the door.
+- **[36:20–36:47](https://youtu.be/W8xEZxnSsdc?t=2180)** — **Sboui Joins Zina Empty-Handed to Watch Her Soap Opera** (Slimen and Zina's house (living room); Sboui, Zina)
+  - Sboui knocks on Zina's door, interrupting her while she is absorbed in watching her TV soap opera. He awkwardly repeats that Fadhila and Janet sent him to keep her company so she would not be alone, and Zina sighs that he came empty-handed as usual before letting him in.
+- **[36:47–37:24](https://youtu.be/W8xEZxnSsdc?t=2207)** — **Slimen Snaps at a Client Who Mistakes Him for Sboui** (Slimen's clinic office (cabinet); Slimen, Client)
+  - A client walks into Slimen's clinic office calling out for Sboui and apologizes when he realizes it is Slimen. Already exhausted and stressed, Slimen snaps that he wishes he were as carefree as Sboui, yells at the man to get out, and swears he will explode if anyone else bothers him, causing the startled man to trip outside the door.
+- **[37:25–38:24](https://youtu.be/W8xEZxnSsdc?t=2245)** — **Sboui Refuses to See Slimen and Crashes Into Trouble** (House courtyard / hallway outside the clinic; Sboui, Azza, Slimen)
+  - Sboui laughs uncontrollably at the commotion and banters with Azza about who is making the tea while Fadhila prepares it. When Azza warns Sboui that Slimen just stepped out urgently looking for him, Sboui stubbornly refuses to go because Slimen kicked him out of the office earlier, only to collide loudly in a crash moments later as Slimen yells that he is going to kill him today.
+- **[38:24–39:27](https://youtu.be/W8xEZxnSsdc?t=2304)** — **Closing Credits and Choufli Hal Theme Song** (Closing credits; )
+  - The episode concludes with the upbeat closing credits theme song "Choufli Hal" playing to the end of the broadcast.
+
+## Full Verified Transcript (Tunisian Dialect + French)
+
+- `[00:00]` شوف شوف شوف، شوف لي حل، شوف لي حل...
+- `[00:33]` شوف، شوف لي حل، شوف لي حل...
+- `[01:04]` شوف شوف شوف، شوف لي حل، شوف لي حل...
+- `[01:36]` شوف، شوف لي حل، شوف لي حل...
+- `[02:25]` **Zina**: صباح الخير سلومة!
+- `[02:29]` **Slimen**: بسم الله العظيم المانع الستار، بجاه ربي علاش تفجع فيّ عالصباح يا زينب؟
+- `[02:45]` **Zina**: قل لي سلوم، في بالك بالسبوعي؟
+- `[02:48]` **Slimen**: شبيه زادة، مو لاباس؟
+- `[02:50]` **Zina**: تي لا، ماو ça y est، شرى الصياغة لعزّة.
+- `[02:54]` **Slimen**: أوه! إيا مبروك، مبروك، مبروك عليهم الزوز.
+- `[02:58]` **Zina**: وأنا سلومة؟ شكون باش يشري لي قطعة صياغة جديدة؟
+- `[03:06]` **Slimen**: شفت شكون زعما، ترى شكون زعما.
+- `[03:10]` **Slimen**: وإنتِ يا زينوبتي علاش هالمصروف الزايد؟
+- `[03:14]` **Zina**: يا سلومة، تحبني نتصدّر في الفاتحة من غير قطعة صياغة جديدة؟
+- `[03:18]` **Slimen**: أولاً نفكّرك اللي ماكش إنتِ اللي باش تتصدّر يا زينوبتي.
+- `[03:24]` **Slimen**: ثانياً هاذي مقيدة في العادات والتقاليد متاع الفاتحة؟
+- `[03:30]` **Slimen**: وين سمعت إنتِ في أنا تصيلة وأنا قبيلة اللي مرّة خو الخطيب يلزمها تشري صياغة جديدة يا زينوبتي؟
+- `[03:40]` **Zina**: هاك يا سلومة، ياخي لازم يقولوها هوما؟ ما هي معروفة، كل فرح لازمو حاجة جديدة.
+- `[03:47]` **Slimen**: هاو، هاو أنا هاه! خذيت شي صياغة جديدة؟ هانا في الهوى سوى يا زينوبتي!
+- `[03:52]` **Zina**: نقول لك حاجة سلومة، أنا الفرح مانيش حضرتو.
+- `[03:58]` **Slimen**: خرق للعادة! وكمّل هز بناتك معاك، وهكاكا نقصتو في الطاقة الكلنا، الطاقة الشرائية bien sûr، يا زينوبتي!
+- `[04:14]` **Azza**: قمت البكية يا...
+- `[04:17]` **Sboui**: شنوة توّا عزّوزتي، بديناها عالصباح؟ ما هي حكاية وفات ومشات!
+- `[04:22]` **Azza**: هاه! وإلا نجم ننسى هاك الفضيحة اللي عملتها البارح في الليل عند الصايغي؟ متّ بالحشمة، تمنيت لو كان البركة تبلعني!
+- `[04:32]` **Sboui**: أوووه إنتِ لواش تسمّي فيها فضيحة؟
+- `[04:36]` **Azza**: ما تقوليش نسيت كيفاش تعنكشت في الصايغي، وقمت تغرّد على خاطر ما حبّش يزيد ينقّص لك في السوم!
+- `[04:43]` **Sboui**: إيه هذاكا راو يتسمّى بيع وشراء، وكان تشوف كلّو منّك! إحنا ذرعنا الصياغة ما تفوتش المليون!
+- `[04:51]` **Azza**: باهي وبرّا، زايدة مية، تي... آه، خسارة فيّا؟ تي هوما أمّك وننّا عجبتهم وقالوا أفهر بيه!
+- `[04:59]` **Azza**: أبابابابابا! ما أسحمكم إنتوما الرجال في البراطا! تتفكّر روحك مو قبل ما نوافق عليك: "أشرط يا عزّوزتي، نعمل لك يا عزّوزتي، نجيب لك يا عزّوزتي!"
+- `[05:07]` **Sboui**: تي أنا الكسيب ثلاث ملاين؟! زاز وصياغة وعرس!
+- `[05:13]` **Azza**: يوه ربي! هربت من القديدة، باش نطيح في حجر قديدة أخرى!
+- `[05:19]` **Sboui**: وشْ خصّ؟ نقصد موش فايدة في قيمة الزاز، ياخي ما سمعتش البارح في المسلسل كي قالت لو: "الفايدة فيك إنتِ يا عادل، الفلوس قدّام حبي ليك كرويّة!"
+- `[05:28]` **Azza**: آه، وما لا تعرفش كيفاش؟ أتاو نولّي نحبّك على قد فلوسك!
+- `[05:34]` **Sboui**: آه، عيشتي عزّوزتي! نقصد على قد كرويتي!
+- `[05:44]` **Slimen**: أيّ تفضّل دلندة.
+- `[05:45]` تحكيلي أنا على حكاية؟ خوك البارح بركة تحيّت مليون وميتين على فرد جنب!
+- `[05:46]` **Slimen**: آه حقّا! ما تفرّجتش البارح في التلفزة في برنامج "ضيف يعمل الكيف"؟
+- `[05:50]` **Slimen**: عاد أنا تغشيت فيها! في بالي عملت affaire وباش نتهنى، ياخي رصّاتلي في يديّا نقاسي!
+- `[05:52]` **Dalenda**: لا لا، مانيش مغرومة برشا بالتلفزة.
+- `[05:54]` **Slimen**: حقّك تفرّجت! مقتلة متاع ضحك! جابوا واحد مغنّي شهّاني نعدّي عليه!
+- `[05:55]` ياخي هكاكا ما تعرفهاش قضية قطوس شكارة؟!
+- `[05:57]` **Slimen**: مو صاحبي الله يسامحو، الله يسامحو، هو اللي قالي عليها! والحقيقة...
+- `[05:59]` **Dalenda**: علاش بيه؟
+- `[06:00]` **Slimen**: سألته المنشطة قالت له: انت تغني a cappella؟ تعرف آش جاوبها؟ قالها: لا، أنا نغني en mariage أو طيامي، أما a cappella هاذيا ما نعرفهاش، عمري ما سافرت للخارج!
+- `[06:18]` **Dalenda**: تي ياو كعبة ليه!
+- `[06:22]` **Zina**: Salut! ما تقولوليش كنتوا تنكتوا وحدكم!
+- `[06:26]` **Slimen**: لا يا madame نتأسف، ما كناش ننكتوا وحدنا، كنا نتكلموا على برنامج عدّاوه البارح في التلفزة. Bien sûr انت ما تفرجتش فيه مشيت رقدت.
+- `[06:34]` **Zina**: حتى أنا ما تفرجتش فيه، خسارة! ظاهر فيه يضحك برشا هالبرنامج.
+- `[06:39]` **Slimen**: إي، ياسر يضحك. وأنتما، هالخطا السعيد؟
+- `[06:46]` **Zina**: سليمان، لقيت بلالة وشاركة عند صايغ تعرفو فوفا، محسوب بلاش!
+- `[06:54]` **Slimen**: وبقداش ها لي محسوب بلاش؟
+- `[06:57]` **Zina**: توا نقولك وحدنا في البيرو، راس راس.
+- `[07:03]` **Guest**: ملّا كنتوا تحكيو على برنامج البارح آه؟
+- `[07:08]` **Dalenda**: إيه.
+- `[07:11]` **Guest**: وعلى شنوة يحكي هالبرنامج؟
+- `[07:15]` **Dalenda**: عالتنسنيس.
+- `[07:18]` **Guest**: قالك عامل حالة في البلاد!
+- `[07:22]` **Dalenda**: تي ولّا يعدي اللطف!
+- `[07:25]` **Guest**: Ah bon !
+- `[07:27]` **Slimen**: وهاو ننبه عليك آه! ما عادش تحشمني قدام صاحبتك. ونقص نقص، نقص من فضلك من المصروف!
+- `[07:36]` **Zina**: شنوة توا؟ باش تمررلي الشيك؟ صحّح.
+- `[07:40]` **Slimen**: باهي.
+- `[07:42]` **Slimen**: وزيد ما فيبالكش اللي صادم علينا فاتحة مفتوحة كلها مصروف هاه؟ وكان باش تعيش بالـ rythme متاع صاحبتك راك باش تفلسني راه!
+- `[07:52]` **Zina**: برّا عاد! توا العيب الكل ولاّ في صاحبتي؟ يا ولدي ماك تعرف مصروف سيدي رمضان! En plus أنا أمور الـ boutique متاعي راقدة. بسم الله العظيم، الناس الكل داهة في كروشها! هات.
+- `[08:07]` **Slimen**: نعرفو نعرفو مصروف سيدي رمضان، نعرفو منّي ليه، وفلوسي هوما فلوسو. وزيد تبارك الله الخاطر بالزايد عليا في الدار.
+- `[08:17]` **Zina**: هم، قول لروحك مستدعي سي فوشيكة! يا هوكا ولاّ يخدم، قلو يعاون في المصروف.
+- `[08:24]` **Slimen**: نعم نعم لالة نعم! تحب تخليني ذيحة في البلاد غادي؟ وبوه الله يرحمو مزاياه سابقة، والولد زوالي، نعتبرها صدقة!
+- `[08:32]` **Zina**: هم، إي مالا كي حاسبها صدقة، فاش قام تقانقين؟ هاه؟ تعرف اللي ينجم يتنحالك الثواب!
+- `[08:39]` **Slimen**: وأنا تعرف اللي نجم ما نعطيهولكش الشيك هذايا؟ زادة أنا مانيش مجبور كل قعد يهبطوا عليا بلالة أنا!
+- `[08:46]` **Zina**: وأنت تعرف اللي أنا نجم نتسلف من عند مامّا، وقتها بالمنجد نخليك فضيحة!
+- `[08:52]` **Slimen**: يا بنتي إيجا! يا بنتي إيجا انت يزّي من الفضايح متاعك! شد، الراجل على كلمتو.
+- `[08:59]` **Zina**: هم! خليه عندك!
+- `[09:01]` **Slimen**: إيجا! إيجا!
+- `[09:04]` **Guest**: زينب، ça va؟ شبيك؟
+- `[09:07]` **Zina**: Ça va ça va، لاباس.
+- `[09:10]` **Slimen**: نفدلك معاك! ياخي ما عادش تعرف تفدليك آه؟ Bon، هايك شطّ... إي شدّ!
+- `[09:20]` **Slimen**: شنوة اللي يضحك فيك؟ هاه؟
+- `[09:24]` **Sboui**: آه؟ لا... حتى شيء!
+- `[09:27]` **Slimen**: دلندة، من فضلك يعيشك اخلط عليا للبيرو وجيب معاك الـ disquette متاع البحث متاعي.
+- `[09:32]` **Dalenda**: حاضر docteur.
+- `[09:34]` **Sboui**: وآش خص لو كان يعطيني أنا زادة شيك، ما عادش يفدلك معايا!
+- `[09:39]` **Dalenda**: اسكت لا يسمعك!
+- `[09:41]` **Dalenda**: تفضل docteur.
+- `[09:44]` **Slimen**: شكراً دلندة، merci. اقعد اقعد، تفضل.
+- `[09:49]` **Slimen**: شوف دلندة، أنا تغصرت بالوقت ياسر، ولذا ماذا بيك تعاوني في الـ mise en page متاع الدراسة متاعي والبحوث العلمية اللي باش نقدمهم قدام اللجنة.
+- `[10:01]` **Dalenda**: حاضر docteur، avec plaisir.
+- `[10:04]` **Slimen**: باهي، ملّا تهنيني من غدوة؟
+- `[10:07]` **Dalenda**: وعلاش ما نقعدش العشية نخدمهم في البيرو؟
+- `[10:10]` **Slimen**: لا، اليوم في العشية لا، خاطر اليوم العشية وفي الليل ماذا بيا نعمل فيهم شوية تروشيكات، وزيد ما نحبش نحصرك معايا، نعرف عندك كوجينة وشقان فطر و...
+- `[10:22]` **Dalenda**: أنا عندي فكرة باش نربحوا الوقت: توا نهز معايا الـ disquettes والـ ordinateur متاعك ونعمل mise en page في دارنا، وأنت تنجم تكمل تخدم على الـ ordinateur متاعي.
+- `[10:32]` **Slimen**: هكا؟ يا بنتي بلاكش نفسدلك سهريتك! عندك برامج تلفزية تبع فيهم ولاّ حاجة آه؟
+- `[10:39]` **Dalenda**: لا والله ما يسالش docteur، ما أنا قلتلك بكري مانيش مغرومة برشا بالتلفزة.
+- `[10:45]` **Slimen**: تعرف دلندة، انت عاونتني برشا برشا في الخدمة هاذيا، ولذا أنا قررت باش نعملك dédicace في الصفحة الأولى متاع خدمتي!
+- `[10:54]` **Dalenda**: إي، يعيشك docteur! أما نخاف كان تعملها ترسيلك في مشكل مع madame زينب.
+- `[11:00]` **Slimen**: Mais non! ياخي madame زينب منين باش تشوفها؟
+- `[11:04]` **Dalenda**: يعيشك docteur، يكونلي شرف عظيم إنو اسمي يكون مكتوب مع اسمك.
+- `[11:10]` **Slimen**: باهي، ملّا تنجم تروح توا، هاه؟ وما تاخذليش مواعيد لا اليوم العشية لا غدوة الصباح.
+- `[11:16]` **Dalenda**: حاضر docteur، أما قبل ما نهز الـ portable، يلزمني نسجلك خدمتك باش هكاكة ما يضيعوش معطياتك.
+- `[11:22]` **Slimen**: لا ما تخافش دلندة، ما تخافش، معطياتي ما يضيعوش. ما دامك الـ secrétaire متاعي بقدرة ربي ما يضيعوش.
+- `[11:28]` **Slimen**: Bon bon، هيا إيجا، إيجا تفضل اقعد في بلاصتي.
+- `[11:31]` **Dalenda**: Pardon، سامحني.
+- `[11:33]` **Slimen**: تعرف دلندة، تبارك الله عليك آه، عندك وهرة متاع psychothérapeute!
+- `[11:38]` إي، إي ومن بعد؟
+- `[11:41]` **Slimen**: هاو باش نكملك: الحاصل يا سيدي شعري شاب منها، وراسي تعرّى بمصروفها!
+- `[12:00]` **Sboui**: يا عجبتني وخذيتها، و100% بعد ما خذيتها تكلّبت!
+- `[12:04]` **Patient**: اللطف، اللطف، أش موصلنا لهذا يا راجل؟
+- `[12:08]` **Sboui**: أما عيبها الوحيد، تاكل ياسر.
+- `[12:11]` **Patient**: كيفاه؟
+- `[12:13]` **Sboui**: تاكل ياسر! شوف، والله لا منقسم أنا ساعة ساعة نقول ندخل عليها باليد وبالساق، باليد وبالساق حتى نرتاح منها.
+- `[12:20]` **Patient**: يا ودي صلّي عالنبي! أما غايضيني الأولاد، غايضيني الأولاد، آش باش يعملوا من غيرها؟
+- `[12:27]` **Sboui**: سيّر، ديما يجيو صغار في العرضة... بربي باش نسألك، قدّاش عمرها؟
+- `[12:35]` **Patient**: Bon، ماهيش صغيرة برشا، محسوب... 17 سنة.
+- `[12:44]` **Sboui**: نعم؟ 17، وماهيش صغيرة برشا؟
+- `[12:47]` **Patient**: آه، هي ألمانية يا سيدي، عندها بقلبها والـ tôlerie، Bon عندها شوية صدى على الجناب، قلت تو ناخذ الـ prime تاع آخر العام ونعمللها voile و...
+- `[12:58]` **Sboui**: بييه! بربي يا سيدنا تو قداش ساعة وأنا نحكي معاك ماشي في بالي تحكي على مرتك وإنت طلعت تحكي على كرهبتك!
+- `[13:06]` **Patient**: لا لا يا راجل، مانيش نحكي على مرتي يا سيد! هو في الحقيقة نجم نقولك اللي ما يبعدوش على بعضهم راهم! اللي كسب توا كرهبة يا سيد ما بين الأوراق وما بين الـ essence وما بين الـ entretien، تنجم تقول اللي هو معرّس على مرة أخرى!
+- `[13:15]` **Sboui**: إيه صحيح، نعم يا سيدي!
+- `[13:17]` **Dalenda**: آه، على السلامة!
+- `[13:19]` **Patient**: يسلّمك.
+- `[13:20]` **Dalenda**: عندك rendez-vous مع الطبيب؟
+- `[13:23]` **Patient**: لا لا، مع الـ mécanicien!
+- `[13:25]` **Patient**: في الحقيقة أنا ما عنديش موعد معاه، أما جيتك على غفلة وماذا بيا نقابلو.
+- `[13:30]` **Dalenda**: آه لا، سامحنا، اليوم مش ممكن، حتى غدوة صعيب. أما كان تحب... نهار الخميس يساعدك؟
+- `[13:37]` **Patient**: نهار الخميس لا، سامحني، نهار الخميس عندي الـ visite تاع الكرهبة، ما نجمش نعمل الـ visite تاعي أنا نهار الجمعة يعيشك؟
+- `[13:47]` **Dalenda**: باهي، نهار الجمعة العشرة ونص.
+- `[13:53]` **Patient**: نهار الجمعة العشرة ونص باهي.
+- `[13:55]` **Dalenda**: السي...؟
+- `[13:57]` **Patient**: سي رحومة، رحومة.
+- `[13:59]` **Dalenda**: سي رحومة، الله يبارك.
+- `[14:01]` **Patient**: يعيشك. في الأمان. سلّمنا على العروسة!
+- `[14:04]` **Dalenda**: OK، مالا السبوعي، شهية طيبة.
+- `[14:07]` **Sboui**: شنوّة؟ مروّحة من توا؟
+- `[14:09]` **Dalenda**: إيه، عارفي قال لي تنجم تروّح بكري! هيا bye!
+- `[14:13]` **Sboui**: شنوّة؟ حتى مالفصع ولاّت بالوجوه؟
+- `[14:17]` **Janet**: باهي... حاضر... على كل حال إن شاء الله لاباس. تهنّى، تهنّى، تو نقوللها. في الأمان.
+- `[14:30]` **Janet**: عزّة! يا عزّة!
+- `[14:35]` **Azza**: آه نانا!
+- `[14:37]` **Janet**: اقعد، اقعد أميمة عندي ما نحكيلك.
+- `[14:43]` **Azza**: واه؟ آش بيك نانا؟ فجعتني راك!
+- `[14:47]` **Janet**: لا، وراس بنيتي آش ما فمّا. إن شاء الله لاباس، أما خالك...
+- `[14:52]` **Azza**: ياااه! صارتلو حاجة خالي؟! يا ناري يا ناري والله عرفت! وإنت من بكري أميمة، وبنيتي! آش بيه خالي؟!
+- `[15:05]` **Janet**: يا بنيتي ودّي خلّيتي نكمّل الحكاية! خالك يا لالة عندو البقرات مرضولو، جابلهم الطبيب متاع الفلاحة، قالو يلزمو شهر باش يبرا. عاد ما ينجمش يجي للفاتحة.
+- `[15:22]` **Azza**: بربي! صار هذه هي الحكاية؟ معناها بقراتو أبجل منّي أنا ومن الفاتحة متاعي؟ ونرّفع ليه أنا؟
+- `[15:33]` **Janet**: بالك فيها خيرة! وكي تزيد تشوف أحسن! أنا في رمضان مدخولي يقلّ، أما خير نعملو الفرح في الفطار بالوساع، ولا نعملوه بين المغرب والسحور؟
+- `[15:49]` **Azza**: آآآه! معناها حتى إنتي ولّات التوخيرة مساعدتك؟ باهي! أمّالا نعلمك يا لالة، اللي المرة هذه ما فمّاش توخير خطبة، حتى ولو كان بقرات خالي مرضى، أحسن شي، يغيبشي سبوعي وما ينجمش يجي، الخطبة عملتها معناها عملتها! داكوردو؟!
+- `[16:22]` **Sboui**: شنوّة سيدي خويا؟ نهارتها فصعت قبل ما تكمل خدمتها، كان جيت أنا فصعت من خدمتي راك شنّعتني!
+- `[16:29]` **Slimen**: كنّلحق عيني! ههه!
+- `[16:33]` **Slimen**: قلّي سي كركار، كي إنت ما فيك حتى أمل لا في الإنتاج، لا في الإنتاجية، فاش قام تنبّر عالعباد؟ ماو ادخل في ببوشتك واقعد رايض!
+- `[16:44]` **Sboui**: نسأل وبرّا أنا، نيتي صافية!
+- `[16:49]` **Slimen**: هي هي هي، شنوّة صافية؟ كيما السبخة!
+- `[16:54]` **Sboui**: لطف عليّا مالسبخة!
+- `[17:15]` **Slimen**: اسمع إنت، قدّامك حلّين: يا تقعد في بلاصتك وساكت، يا نبعثك تقضي من سوق البلاط!
+- `[17:23]` **Sboui**: همم... هانا سكتنا.
+- `[17:26]` **Sboui**: شكون توصّل عادني نقضي من سوق البلاط؟ تشريلي بلاطة نسخّتك بيها إذا ما تقعدش ساكت!
+- `[17:35]` **Sboui**: سيدي خويا، عندك مرضى إنت اليوم العشية؟
+- `[17:40]` **Slimen**: أوف... لا ما عنديش.
+- `[17:44]` **Sboui**: آآآه... مالا لواش قاعد في البيرو أنا؟
+- `[17:50]` **Slimen**: باش سيادتك كل عقاب شهر تضرب شهرية وإنت قاعد في بيروك!
+- `[17:57]` **Sboui**: ياك إنتي قاعد في البيرو! اسمع...
+- `[18:00]` **Azza**: بجاه ربّي شو تحب شو تحب؟ تحب تخرج؟ تحب تروح؟ تحب ترقد؟ يا سيدي vas-y، vas-y تنجم تروح، برّا برّا برّا! أخرج عليّا! أخرج عليّا كان ما تخرجش توّا لما نقول فيها أوه! أخرج!
+- `[18:11]` **Sboui**: ما تنرفزش...
+- `[18:12]` **Azza**: برّا!
+- `[18:13]` **Sboui**: لوين أخرج يا خي...
+- `[18:27]` **Azza**: أش تحب زادة؟
+- `[18:30]` **Sboui**: لا، لا شيء، أنا كملت الخدمة بكري قلت نتعدّى نشوفك تحبّشي...
+- `[18:35]` **Azza**: ما نحبّش! ما نحبّش! ما نحبّش! وتوّا خلّيني نندب على أيّامي!
+- `[18:48]` **Beji**: قلت نركّبلها filtre متاع ماء في الصاري من اللوطة، وfiltre متاع دخان في أوّل الجبّاد، وفي بلاصة الولعة نركّبلها résistance.
+- `[18:59]` إيّا عرفي، علاش ما تعملش للجبّاد antenne وتزيدو كعبتين piles؟ هكاكا تولّي شيشة م اللي يعيطولو الـ Wi-Fi!
+- `[19:08]` **Beji**: Wi-Fi؟ تتزومط يا بوشيكة؟
+- `[19:12]` **Beji**: السبوعي، أش بيك ماك لاباس؟
+- `[19:15]` **Sboui**: عزّة...
+- `[19:16]` **Beji**: أش بيها عزّة؟
+- `[19:18]` **Sboui**: عزّة جبدت عليّ سكّينة وطردتني!
+- `[19:22]` سكّينة؟ normal، هذيكا ضامنة الصياغة ومن بعد طيّحت الـ masque!
+- `[19:28]` **Beji**: يزّي قالو masque، عزّة موش متاع هذايا، هذيكا لازم راهي متغششة على حاجة، ولا بالاك عاملة عركة مع خالتها السحّارة!
+- `[19:35]` **Sboui**: وأنا؟ آش مدخّلني؟
+- `[19:40]` **Janet**: ألو، يا حاج، جنّات معاك. اسمع وخاي، راني خمّمت في اللي قلتهولي بكري.
+- `[19:52]` **Janet**: ما نجمش نوخّرها الفاتحة. شنقولي علاش؟ خاطر وخّرناها برشا مرات.
+- `[20:01]` **Janet**: وعزّة شادّة صحيح تحب تعملها ليلة 27. كان جيت، مرحبا.
+- `[20:09]` **Janet**: ما كانش تهنّى، عزّة راهي بنتي من البارح موش من اليوم. في الأمان، في الأمان.
+- `[20:20]` **Janet**: عزّة! يا عزّة!
+- `[20:23]` **Azza**: أنعم!
+- `[20:24]` **Janet**: بيك تحوّس بسكّينتك؟ توّا كنت نحكي أنا وخالك في التليفون.
+- `[20:29]` **Azza**: عليه؟ يطيّر في السمّ على بقراتو؟
+- `[20:32]` **Janet**: بشوية، بشوية! قلتلو موش معقول كل مرة نقعدوا نوخّروا في الفاتحة، هاي مرتك ماتت، هاو باش تعرّس ببنت خالتك.
+- `[20:40]` **Azza**: أي ومن بعد؟
+- `[20:41]` **Janet**: شو من بعد؟ قلتلو ماناش موخّرينها الفاتحة. كان تنجّم تجي مرحبا بيك، وكان قعدت ربّي يفرّج عليك أنت وبقراتك.
+- `[20:49]` **Azza**: بالمنجد نانا؟ ربّي يفضّلك، ربّي يفضّلك يا أحنّ نانا في الـ palace!
+- `[20:55]` **Janet**: في الـ palace بركا؟
+- `[20:57]` **Azza**: في الدنيا كلّها!
+- `[20:59]` **Janet**: بشوية!
+- `[21:02]` **Beji**: فهمت يا عاد، المرأة إذا خذات اللفة على الراجل، تقول كرهبة ما غير direction.
+- `[21:10]` **Sboui**: ووقتاش خذات عليّ اللفة؟
+- `[21:12]` **Beji**: هاو توا كنت تحكي لبوشيكة كيفاش شراتك في الصياغة على كيفها هي وبالسوم غالي. تي فيق يا سبوعي، وقف روحك مادام الحكاية سخونة، ولا تشهاها جبدان السكاكين؟
+- `[21:23]` المرة الجاية تحلّك الباب بكاتيوشا!
+- `[21:27]` **Beji**: ولذا، نصيحتي ليك: تمشي توّا وتعاود تدق الباب وتعفس عليها، إذا لزمك، وتقوللها رجّعلي الصياغة متاعي، ما كانش خويا، ليّا وليك ربّي!
+- `[21:43]` عرفي، يظهري لزّيتلو شوية المغبون، مشى يكاميكازي لعزّة!
+- `[21:51]` **Beji**: إيجا نتفرّجوا، أما أضحك بالسيسة، وكانك على السبوعي وعزّة، ما تخافش عليهم.
+- `[22:03]` **Azza**: أهلا سبعونتي!
+- `[22:06]` **Sboui**: ما أهلاش! كلمتين: جيبتشي صياغتي؟ وما نرجعلك إلا ما تولّي normal! هيّا يالّا! طيّحتلي قدري ياسر، وأنا ما عادش يساعدني!
+- `[22:15]` **Azza**: ياه، ما أحلاك سبعونتي كي تتغشّش! تعرف؟ ياسر تعجبني هكّا! قلتلي تحبّ على الصياغة؟ أدخل هزّها... أما موش باش تلبّسهالي ليلة خطبتنا؟
+- `[22:27]` تعرف عرفي، أما أنت تظهر تفهم مليح في النساء! إسمع، عود ديما أنصحو هكّا تو أمورو تتحسّن.
+- `[22:36]` **Slimen**: أيييه، أش بيها للاّ زينب ما قيّمتنيش؟ المغرب قريب يأذّن. آه...
+- `[22:50]` **Fadhila**: صحّة تعسيلتك!
+- `[22:52]` **Slimen**: يعطيك الصحّة يا أمّي.
+- `[22:54]` **Fatma**: صحّة النوم بابا، صافانا؟
+- `[22:57]` **Slimen**: شنوّة صافان؟ وأنتوما ما تخليوش شكون يقيّل؟ التلفزة مسيّبة على الآخر، الموسيقى تشرقع، خاصّكم تجيبوا فرقة نحاسيّة!
+- `[23:11]` **Amani**: يزّينا عاد بابا، نعرفوك توّا صايم ومحشّش، تو بعد شقان الفطر تستفرح.
+- `[23:19]` **Slimen**: أيا شهيّة طيّبة، شهيّة طيّبة سيدي!
+- `[23:23]` **Slimen**: بجاه ربّي يا أمّي قلّي، نحب نعرف زينب شبيها لتوّا؟
+- `[23:31]` **Fadhila**: وليدي ملّي خرجت هي وصاحبتها فوفة ما رجعتش.
+- `[23:37]` **Slimen**: والله أنا بدات تطيرلي من هاذي فوفة هاذيّا! كثّرت على ما وصّاوها!
+- `[23:44]` **Fatma**: تي لا عاد بابا، الساعة Tante Foufa تهبّل!
+- `[23:49]` **Slimen**: أي justement وعلاش قلتها؟ هبّلت أمّكم! خاطر النهار والليل وهما يخيّطوا من بقعة لبقعة!
+- `[23:57]` **Fadhila**: بالسيف يا حميمي و...
+- `[24:00]` **Fadhila**: مغرّقتهم في الدلّاع.
+- `[24:02]` **Sboui**: إيه إيه.
+- `[24:03]` **Slimen**: آيا الحمد لله عليك يا أمي.
+- `[24:05]` **Guest**: Salut أمي فضيلة! أهلا بسلومة، ça va؟
+- `[24:08]` **Slimen**: Ça va، ça va.
+- `[24:11]` **Guest**: Docteur سليمان، طلعت مع زينوبة juste باش نقولك اللي غدوة باش نبعثلك حبيبتي.
+- `[24:16]` **Slimen**: آنا هي؟ متاع المرّة الأخرى؟
+- `[24:19]` **Guest**: أه، لا، متاع المرّة الأخرى هذيك برات. Bon enfin هي قالت برات، وعملت تليفون، وكلمت معارفها الكل تشكر فيك وتعاود.
+- `[24:26]` **Guest**: لا، هذي حبيبتي وحدة أخرى، كلمتني قالت لي نجمشي نمشي لـ docteur سليمان؟ قلت لها: Ouh! Rendez-vous! Ça va pas!
+- `[24:34]` **Guest**: أحبابي يمشيو راجل حبيبتي بلا rendez-vous؟!
+- `[24:38]` **Slimen**: يا للا مرحبا بيك وبحبابك وحبيباتك وحباب حبيباتك!
+- `[24:42]` **Guest**: تعرف، ورحمة الله ورحمة الله، ماذا بيا نبعثهم لك الكل أنا!
+- `[24:47]` **Fadhila**: للا فوفة، عيشك قلّي، أحبابك الكل يلزمهم يعدّيو على مخاخهم؟
+- `[24:53]` **Guest**: سبّتك برشا أمي فضيلة! لا لا، موضة موضة أمي فضيلة! هاو المرا توا ماذا بيها تخرّج تسيبعها في الزيت!
+- `[25:02]` **Guest**: آي bon، لازمني نمشي أنا.
+- `[25:06]` **Zina**: أما أنتِ فوفة، ياخي ماكش باش تقعد تشق فطرك بحذانا؟
+- `[25:09]` **Guest**: لا عزيزتي، أنا invitée في دار لوستي، d'ailleurs باش نخلط مأخر، وحليّ وحليّ! هيا بالسلامة!
+- `[25:18]` **Zina**: بالله سلّم لي عليها.
+- `[25:20]` **Guest**: إن شاء الله!
+- `[25:22]` **Sboui**: يا مدام فايقة!
+- `[25:25]` **Guest**: آني قلت لك عاد عيّط لي فوفة!
+- `[25:28]` **Sboui**: يا مدام فوفة، يظهر لي نسيت حاجة.
+- `[25:32]` **Guest**: Ah bon؟ إيه؟ صاكي؟ ساعتي؟
+- `[25:37]` **Sboui**: لا لا لا لا لا لا، نسيت... à toute!
+- `[25:42]` **Guest**: يفكّرك في الشهادة! البنات à toute! À toute أمي فضيلة!
+- `[25:49]` **Sboui**: À toute!
+- `[25:52]` **Slimen**: الهبال وحلة...
+- `[25:55]` **Sboui**: والعقل زريعة.
+- `[26:03]` **Slimen**: هاو فوشيك! شبيك مطوّل؟ راهو قريب يأذن!
+- `[26:07]` **Sboui**: مشيت للحمّاص خذيت حرّاس واقف.
+- `[26:12]` **Sboui**: هذي ما تكون كان أمي جابت لنا حاجة أخرى!
+- `[26:16]` **Fadhila**: صلّي عالنبي! الطاولة تقول لها أرّ ترحل بالماكلة، وباقي تفرّقس على حاجة أخرى؟
+- `[26:22]` **Sboui**: عزوزتي ادخل ادخل!
+- `[26:26]` **Janet**: عملت زايد سلاطة، ياخي خمّمت فيكم.
+- `[26:30]` **Sboui**: ما خمّمت فينا كان في الحشيش؟ لواش ننّتك ما تستعرفش باللحم والدجاج؟
+- `[26:36]` **Janet**: حشيش؟ أمّالا ذوق الحشيش وتفكّرني!
+- `[26:40]` **Sboui**: أنا عزوزتي ديما نتفكّرك، تقعد تشق فطرك بحذانا؟
+- `[26:45]` **Janet**: واش خص! أما ما نجمش نخلي نانا وحدها.
+- `[26:51]` **Sboui**: آه، عزوزتي شبيك راهو قريب يأذن؟
+- `[26:55]` **Janet**: كان شادد صحيح، تو نهزّ المقرونة... وإلّا الطاجين!
+- `[27:05]` **Sboui**: آي الحمد لله أذّن! شهية طيبة، وmerci على ذيك السلاطة!
+- `[27:12]` **Janet**: صحة بابوشي!
+- `[27:16]` **Sboui**: أووف، آخ! ريت كيف تقفّصت عليها بكري كيف شدّت الصينية؟ الزايد مع الباجي ونصايحه!
+- `[27:27]` **Fadhila**: أسبوعي! أنا خفت كان على ذيك المقرونة والطاجين، أما كان هزّت الشربة... ندوخ لك هوني!
+- `[27:35]` **Sboui**: تمسّ الماكلة، ça va pas أنتِ؟! والله، والله بطّلناها الغضبة! اسمع أنا نلعب مع كل شي إلّا كابورتي!
+- `[27:47]` **Sboui**: هيا سمّي بسم الله.
+- `[27:49]` **Slimen**: بسم الله.
+- `[27:51]` **Fadhila**: نزيدك شوية شربة؟
+- `[27:54]` **Slimen**: لا يا أمي، يزّيني يعيشك.
+- `[27:57]` **Zina**: حتى أنتَ ظهرت لك الشربة هكّا كلّي مالحة زايد شوية؟
+- `[28:02]` **Fadhila**: هات نهزّ لك صحين مقرونة، هات.
+- `[28:05]` **Slimen**: كان شي مغيرفتين برك يا أمي، يعيشك.
+- `[28:08]` **Fadhila**: شبيك الليلة تتعشى كي العصفور؟ ياخي شكون قطع لك شهية الماكلة؟
+- `[28:14]` **Slimen**: لا لا يا أمي، نحب نقعد خفيف، على خاطر عندي شوية خدمة في البيرو، تو كي نرجع نتعشى مليح.
+- `[28:21]` **Zina**: Ah bon؟ ياخي من وقتاش ولّيت تعمل في les consultations متاعك في الليل؟
+- `[28:26]` **Fatma**: شنوة بابا؟ حتى أنتَ طحت للـ révision؟
+- `[28:29]` **Sboui**: ريت قداش مرّجع؟ حتى من شهية الفطور طيّرها!
+- `[28:33]` **Slimen**: هذاكا للي راجع ليل صلّى الله.
+- `[28:36]` **Fadhila**: بسم الله! ياخي شكون اللي يطلبنا توا؟
+- `[28:40]` **Sboui**: شفت يا أمي، شفت؟
+- `[28:45]` **Sboui**: Oui، allô؟
+- `[28:47]` **Sboui**: آه، صار أنتِ؟ لا لا لا، اللي يقصّ لي على شقان فطري ما نعقلوش!
+- `[28:53]` **Fadhila**: شكون؟
+- `[28:55]` **Zina**: ويني نعرف أنا؟ بالك شي وحدة من صاحبات البنات؟ شكون تحبّه يطلبنا في هالوقت؟
+- `[29:00]` **Sboui**: باهي، باهي، d'accord يا للا فوطة! تو نسألها.
+- `[29:04]` **Sboui**: للا زينب، للا فوطة متاعك قالت لك خارجة الليلة في الليل ولا لا؟
+- `[29:09]` **Zina**: باهي، قول لها...
+- `[29:11]` **Sboui**: قالت لك مانيش خارجة! أيا تصبح على خير! Voilà.
+- `[29:16]` **Zina**: ياخي مش قاعدة تتعشى؟
+- `[29:18]` **Sboui**: والـ portable يا أمي لشنوّه مجعول؟ ما هو لدقّ الحنك!
+- `[29:23]` **Fatma**: أمان ماما، نحب نخرج معاك.
+- `[29:25]` **Amani**: حتى أنا ماما كان خارجة هزّيني معاك.
+- `[29:29]` **Sboui**: لا عاد! ما تعيا لا تكلّ هذي؟
+- `[29:32]` **Fadhila**: لا لا تهنّى يا أمي، ما ظاهر لي كان هي، خاطر قبيلة...
+- `[29:36]` **Sboui**: Allô؟
+- `[29:38]` **Sboui**: لا عاد، تو عقلتك! كيفاش ما عقلتك شي؟
+- `[29:42]` **Sboui**: باهي، بربّي قلّي، عشا لوستك ما عجبكش؟
+- `[29:45]` **Zina**: مالح شوية...
+- `[29:47]` **Sboui**: يظهر لي مالح شوية، non؟
+- `[29:50]` **Sboui**: باهي باهي. هايا للا زينب تفضّل، هاي صاحبتك للا فوفة حاجتها بيك تحب تكلّمك. تفضّل.
+- `[29:55]` **Zina**: أهلا فوفة، صحة شريبتك! الليلة؟
+- `[29:57]` **Zina**: أما والله خاطرني نحب نخرج البنات نفرهدهم. OK هايا، à toute، ciao.
+- `[30:00]` **Slimen**: Très très bien! باهي، حتى أنا زادة، à toute! هاني في بيرويا.
+- `[30:05]` **Fadhila**: سليمان، كمل عشاك واشرب كاس تاي القرح.
+- `[30:10]` **Slimen**: لا يا أمي، حتى من شهية الهضم تقطعت لي.
+- `[30:16]` **Beji**: تعرف سبوعي، على ما عبيتها ما عادش ننجم نتحرك سنتي.
+- `[30:21]` **Sboui**: أوه، كان تشوفني أنا! كرشو الوسع متاعها وقارب ذراع!
+- `[30:27]` **Beji**: برجولية، برجولية يا سبوعي، حلها تعسيلة.
+- `[30:31]` **Sboui**: صحتك! وكي يعرف يلقى حانوته مسكر؟
+- `[30:34]` **Beji**: قال مانيش جاي، عنده ضياف.
+- `[30:37]` **Sboui**: شنوة؟ ما عند بالكش تحل الحانوت؟
+- `[30:40]` **Beji**: يا ولدي تعرف كيفاش، نعملوا لها تعسيلة، ومن بعد نمشيوا نعملوا شيشة قبقوب.
+- `[30:45]` **Beji**: وأنت احرك لنا هكا في ترموس تاي باهي من عند خالتي فضيلة، ها؟ أشنوة رأيك في البرنامج؟
+- `[30:52]` **Sboui**: مشيت معاك! أنا عندي راهو ترموس في كوجينة البيرو، تو بعد نمشي نهزه لأمي!
+- `[31:03]` **Slimen**: وي، شكون؟
+- `[31:05]` **Amani**: أنا بابونيه.
+- `[31:07]` **Slimen**: نتشرفوا.
+- `[31:09]` **Amani**: آه، ça va papa؟ ماكش تاعب ماء؟
+- `[31:13]` **Slimen**: لا لا، لا باس! علاش جيتك نشكي؟
+- `[31:16]` **Amani**: والله هنيتني، قلبي كان محير عليك، ما تصورش قداش...
+- `[31:21]` **Slimen**: اسمع اسمع اسمع عيش بنتي، إيجا مالآخر وقول لي آش تحب.
+- `[31:26]` **Amani**: اللي فيه الخير ربي يسهل فيه بابا. خارجة أنا وماما ونحب على شوية مصروف.
+- `[31:31]` **Slimen**: باهي لالة، تفضل أي.
+- `[31:38]` **Slimen**: هاك... وتوا خلي بابا يخدم على روحه.
+- `[31:43]` **Amani**: خمسة آلاف؟ يحرز جيت ترفر! ما كانش والله لا ناخذها!
+- `[31:48]` **Slimen**: شنوة؟ شنوة؟
+- `[31:52]` **Slimen**: شكون؟... ها، أشنوة زادة؟
+- `[31:59]` **Fatma**: برجولية يا بابا، أنت ياسر تعجبني! ما تعرفش علاش؟ خاطر كل واحد تعطيه حقه.
+- `[32:07]` **Slimen**: آه، أنت زادة تحب على مصروفك؟
+- `[32:12]` **Fatma**: إيه أما موش مصروفي بالتعبير المجازي، نحبه كارتة تحك في كارتة.
+- `[32:20]` **Slimen**: Très très bien. تفضل يالاه، ها. تفضل.
+- `[32:27]` **Slimen**: ها، désolé، ما عندي كان بياسة، وما هياش تحك في بياسة أخرى. تفضل!
+- `[32:45]` **Fadhila**: أهلاً ومرحباً!
+- `[32:49]` **Janet**: صحة شريبتك.
+- `[32:51]` **Fadhila**: يعطيك الصحة.
+- `[32:53]` **Fadhila**: أنت وينك يا بنتي؟ هكا ما تجي إلا ما نستدعاوك؟ تي رانا عيلة وحدة!
+- `[33:01]` **Janet**: نعرف نعرف، الله غالب، الدار والقضية والخدمة، آش باش نحكي لك؟ وشبيك وحدك؟ ويني عزة؟
+- `[33:09]` **Fadhila**: عزة قالت تكمل المسلسل وتخلط علينا.
+- `[33:14]` **Janet**: ياخي الجماعة وينهم؟
+- `[33:17]` **Fadhila**: سليمان وليدي يخدم في بيرويه، وزينوبة والبنات خرجوا. تفضل تفضل اقعد، ماكش برانية.
+- `[33:21]` **Fadhila**: سامحني دقيقة برك، نحضر كويس تاي وكويس بوزة لسليمان.
+- `[33:26]` **Janet**: خذ راحتك، مانيش برانية.
+- `[34:03]` **Slimen**: ش تعملولي؟!
+- `[34:05]` **Sboui**: بسم الله العظيم الرحمن الرحيم!
+- `[34:08]` **Sboui**: أووه، صار أنت سيدي خويا! سامحني راهو ريت الضو يشعل، سخايب سارق!
+- `[34:14]` **Slimen**: هكا؟ هكا باش تطيح لي قلبي؟ الله يهلكك إن شاء الله! اخرج علي اخرج! اخرج خليني نخدم على روحي! اخرج!
+- `[34:24]` **Slimen**: ها الهم هذا...
+- `[34:30]` **Sboui**: إيه، سامحني سيدي خويا، ما يسالش نهز التيرموس تاع التاي؟
+- `[34:37]` **Slimen**: إيه! برا! برا!
+- `[34:42]` **Sboui**: أخ، مناخذوش مع روحي...
+- `[34:48]` **Sboui**: طاح وحده!
+- `[35:01]` **Sboui**: آه، سامحني سيدي خويا عالحس. كيسان فلتوا من يدي، موش بالعاني راهو.
+- `[35:12]` **Slimen**: اخرج! اخرج! اخرج! اخرج!
+- `[35:18]` **Sboui**: صحة شريبتك أمي.
+- `[35:21]` **Fadhila**: صحة شريبتك.
+- `[35:23]` **Sboui**: نحب تعملي لي شوية تاي.
+- `[35:25]` **Fadhila**: لا ما ننجمش، خليت خالتك جنات وحدها.
+- `[35:29]` **Sboui**: وعزة جات معاها؟
+- `[35:31]` **Fadhila**: لا، تكمل تتفرج في المسلسل وتخلط. يا وحلي، وأنت علاش تسأل؟
+- `[35:36]` **Sboui**: لا لا، حتى شيء. هاني باش نحط التيرموس في الكوجينة وبعد تو نرجع نهزه أه.
+- `[35:42]` **Fadhila**: باهي، هز طرف حلوى هاوكة في الصالة عالطاولة.
+- `[35:46]` **Sboui**: يعيشك يا أمي.
+- `[35:49]` **Slimen**: أشكون زادة؟ آه أمي...
+- `[35:51]` **Fadhila**: كمل كمل، اخدم على روحك، احسبني ما جيتش.
+- `[35:54]` **Slimen**: علاه يا أمي علاه تشقي في روحك هكاية؟
+- `[35:57]` **Fadhila**: باش نخلي الطبق ونمشي. ربي يعينك.
+- `[35:59]` **Slimen**: يعيشك يا أمي، يعيشك.
+- `[36:03]` **Azza**: شبيك ما هزيتش شوية حلو؟
+- `[36:06]` **Sboui**: أوووه، خالتي جنات خلات حاجة؟ ذي حتى من الصحن لحساتو! فيسع فيسع ياخي دخلتلك للكوجينة؟
+- `[36:11]` **Azza**: اللطف، جاب ربي ما بطيتش!
+- `[36:13]` **Sboui**: فيسع يا عمي فيسع!
+- `[36:23]` **Zina**: أوووه، صار هو إنتِ؟ فيسع اش تحب، قاعدة نتبع في المسلسل!
+- `[36:28]` **Sboui**: أمي وخالتي جنات قالولي برا تفرج بحذاها في التلفزة وما تخليهاش وحدها.
+- `[36:34]` **Zina**: آه، وكالعادة جاي بيديك فارغة! باهي سيدي، تفضل.
+- `[36:51]` **Client**: سبوعي!
+- `[36:52]` **Slimen**: شنوة؟
+- `[36:53]` **Client**: سي سليمان، سامحني نسحايلك...
+- `[36:55]` **Slimen**: أنا سبوعي تاعك؟ أنا سبوعي؟!
+- `[36:56]` **Client**: اش عملتلك شبيك؟
+- `[36:58]` **Slimen**: اش خص لو كان جيت سبوعي! راني بايعة بالفتة! هكا توا؟ هكا؟ واحد لا يرتاح لا يخدم معاكم؟
+- `[37:05]` **Slimen**: توا ناقصك إنتِ، ناقصك؟ اخرج عليا اخرج، اخرج! بالله العظيم في بالله الكريم مازال واحد يجي يقلقني، إلا ما نڨلج بو!
+- `[37:11]` **Client**: باهي عاد، ما تغشش روحك!
+- `[37:13]` **Slimen**: امشي!
+- `[37:14]` **Client**: هاني خارج!
+- `[37:17]` **Slimen**: شالّيلة هذه!
+- `[37:21]` **Client**: أوووه! ووووه!
+- `[37:25]` **Sboui**: هاهاهاها! شنوة رجع بيك إنتِ؟ ما حضرتش الشاي؟
+- `[37:36]` **Azza**: وإنتِ حضرت التاي؟
+- `[37:39]` **Sboui**: أووو، أمي قاعدة تحضر فيه، وأنا ماشي نشوف!
+- `[37:47]` **Azza**: سبوعي، سبوعي! حقى، اجي اجي!
+- `[37:50]` **Sboui**: أه؟
+- `[37:51]` **Azza**: فيسع فيسع! خويا سليمان توا خرج ينشد عليك، يظهرلي حاجتو بيك.
+- `[37:56]` **Sboui**: توا ولا حاجتو بيا؟ تقبيلة بركة طردني مالبيرو! مانيش ماشيلو!
+- `[38:02]` **Azza**: شوف... شوف خويا، أنا قلتلك وإنتِ دبر راسك، أما يظهرلي حاجتو بيك في حاجة أكيدة.
+- `[38:08]` **Sboui**: ما يهمنيش!
+- `[38:16]` **Sboui**: أوووه! آآي! آآي! واااك!
+- `[38:20]` **Slimen**: اليوم قاتلك اليوم! قاتلك اليوم!

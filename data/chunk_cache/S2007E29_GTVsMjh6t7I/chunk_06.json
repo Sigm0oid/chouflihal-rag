@@ -1,0 +1,114 @@
+{
+  "lines": [
+    {
+      "end_sec": 2,
+      "speaker": "Slimen",
+      "start_sec": 0,
+      "text": "...اك! طلعو efficace!"
+    },
+    {
+      "end_sec": 11,
+      "speaker": "Unknown",
+      "start_sec": 2,
+      "text": "تي ليه طونطون، ما هو أماني هزّتني لمدام جنات، هذيكا اللي نجّحتها، وقالت لي الكونترول في المكتوب!"
+    },
+    {
+      "end_sec": 34,
+      "speaker": "Unknown",
+      "start_sec": 24,
+      "text": "شوف، شوفلي حل، شوف، شوفلي حل"
+    },
+    {
+      "end_sec": 44,
+      "speaker": "Unknown",
+      "start_sec": 34,
+      "text": "شوف، شوفلي حل، شوف، شوفلي حل"
+    },
+    {
+      "end_sec": 54,
+      "speaker": "Unknown",
+      "start_sec": 44,
+      "text": "شوف شوف شوف، شوف شوف شوف، شوفلي حل، شوف شوف، شوفلي حل"
+    },
+    {
+      "end_sec": 64,
+      "speaker": "Unknown",
+      "start_sec": 54,
+      "text": "شوف شوف شوف، شوف شوف شوف، شوفلي حل، شوف شوف، شوفلي حل"
+    },
+    {
+      "end_sec": 76,
+      "speaker": "Unknown",
+      "start_sec": 64,
+      "text": "شوف، شوفلي حل، شوف، شوفلي حل"
+    },
+    {
+      "end_sec": 89,
+      "speaker": "Unknown",
+      "start_sec": 76,
+      "text": "شوف، شوفلي حل، شوف، شوفلي حل"
+    },
+    {
+      "end_sec": 103,
+      "speaker": "Unknown",
+      "start_sec": 89,
+      "text": "شوفلي حل، شوفلي حل"
+    }
+  ],
+  "scenes": [
+    {
+      "characters": [
+        "Slimen",
+        "Unknown"
+      ],
+      "end_sec": 11,
+      "location": "Interior (Slimen's house or clinic)",
+      "start_sec": 0,
+      "summary_en": "Slimen remarks in surprise that something turned out to be effective (\"efficace\"), concluding the episode's final conversation. A young male speaker calling Slimen \"tonton\" replies that Amani took him to Madame Janet, explaining that Janet is the one who made it succeed and told him his exam (\"contrôle\") is in destiny (\"el-maktoub\").",
+      "summary_fr": "Slimen s'étonne que quelque chose se soit révélé efficace, concluant ainsi le dernier échange de l'épisode. Un jeune homme appelant Slimen « tonton » lui répond qu'Amani l'a emmené chez Madame Janet, expliquant que c'est elle qui a fait réussir la chose et qu'elle lui a dit que son contrôle est dans le destin (« el-maktoub »).",
+      "tags": [
+        "efficace",
+        "tonton",
+        "Madame Janet",
+        "Amani",
+        "contrôle",
+        "exam",
+        "destiny",
+        "fortune teller",
+        "مدام جنات",
+        "الكونترول",
+        "المكتوب",
+        "أماني",
+        "طونطون",
+        "maktoub",
+        "controle"
+      ],
+      "title_en": "Madame Janet's Advice and the Exam Outcome",
+      "title_fr": "Les prédictions de Madame Janet et le contrôle"
+    },
+    {
+      "characters": [
+        "Unknown"
+      ],
+      "end_sec": 103,
+      "location": "End credits",
+      "start_sec": 12,
+      "summary_en": "The episode transitions into the closing credits accompanied by the upbeat Choufli Hal theme song. The choir repeatedly sings the \"Choufli Hal\" refrain over the brass and percussion instrumental outro until the end of the episode.",
+      "summary_fr": "L'épisode se termine avec le générique de fin accompagné de la chanson entraînante de Choufli Hal. Le chœur répète le refrain « Choufli Hal » sur la musique instrumentale jusqu'à la fin de l'épisode.",
+      "tags": [
+        "end credits",
+        "closing theme",
+        "outro music",
+        "générique de fin",
+        "chanson",
+        "شوفلي حل",
+        "جنيريك النهاية",
+        "موسيقى",
+        "choufli hal",
+        "generique"
+      ],
+      "title_en": "End Credits and Closing Theme Song",
+      "title_fr": "Générique de fin de Choufli Hal"
+    }
+  ]
+}
