@@ -1,0 +1,1274 @@
+{
+  "lines": [
+    {
+      "clean_text": "شوف شوف شوف، شوفلي حل، شوفلي حل، شوف شوف",
+      "id": 1,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "شوف، شوفلي حل، شوفلي حل، شوف شوف شوف شوف",
+      "id": 2,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "لي حل، شوفلي حل، شوف شوف شوف، شوفلي حل",
+      "id": 3,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "شوف، شوفلي حل، شوفلي حل، شوف، شوف حل، شوفلي حل",
+      "id": 5,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "شوف، شوف حل، شوفلي حل",
+      "id": 6,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "شوف، شوف حل",
+      "id": 7,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "شوف شوف شوف، شوف حل، شوف حل، شوف شوف شوف",
+      "id": 9,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "شوف حل، شوف حل، شوف شوف شوف، شوف حل، شوف حل",
+      "id": 10,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "شوف شوف شوف، شوف حل",
+      "id": 11,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "شوف شوف، شوفلي، شوفلي",
+      "id": 13,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "حل، شوف شوف، شوفلي، شوفلي",
+      "id": 14,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "حل، شوف شوف شوف شوف",
+      "id": 15,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "حل، شوف شوف، شوفني، شوفني",
+      "id": 16,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "حل، شوف شوف",
+      "id": 18,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "شوف شوف شوف، شوفلي، شوف شوف، شوفلي، شوفلي",
+      "id": 19,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "حل، شوف شوف، شوفلي، شوف شوف، شوفلي، شوف شوف",
+      "id": 20,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "شوفلي، شوفلي",
+      "id": 21,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "حل، شوف شوف، شوفلي، شوف شوف، شوفلي، شوف شوف",
+      "id": 22,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "شوفلي، شوفلي",
+      "id": 23,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "حل، شوف شوف، شوفلي، شوف شوف، شوفلي، شوف شوف",
+      "id": 24,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "شوفلي، شوفلي حل",
+      "id": 25,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "حقّا السبوعي، ما تنساش من بعد باش تاخذلي",
+      "id": 26,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "كيلو فرينة وربع إترة زيت زيتونة، ياخي...",
+      "id": 27,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "باش تعمللنا ملاوي؟ - آنا ملاوي متاعك؟ هاذيك قضية",
+      "id": 28,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "العصيدة متاع غدوة! - عصيدة زقوقو؟ خذيتوا زقوقو؟",
+      "id": 29,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "زقوقو؟ إيش بيك ياخي ما تعرفش أمّي ما تحب",
+      "id": 30,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "كان على العصيدة البيضا، قال شنو أحسن للصحة!",
+      "id": 31,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "وهو فما خير منها بالله؟ - إي، فما عصيدة زقوقو",
+      "id": 32,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "بالكريمة والفاكية اللي تعملنا أمي. - كل بلاد",
+      "id": 33,
+      "speaker": "Zina"
+    },
+    {
+      "clean_text": "ورطالها، إحنا في سبرنا ما نعملو كان العصيدة",
+      "id": 34,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "متاع الفرينة. - إي، وفي سبرهم زادة ما يحلّو",
+      "id": 35,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "الحلو في العيد الصغير وما يذبحو العلوش في",
+      "id": 36,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "العيد الكبير! - أنا المولد من غير زقوقو الحق مانيش",
+      "id": 37,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "مستانس بيه. - مستانس؟ - مستانس، أما اللي استانست بيه",
+      "id": 38,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "أنا من الصغر...",
+      "id": 39,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "عصيدة بيضا! سليمان، ولدي، مستانسين نعديوه",
+      "id": 40,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "المولد على عصيدة بيضا. - يا أمي، مش على",
+      "id": 41,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "حاجة! - أنا على المصروف، ما فيها باس أنا زادة",
+      "id": 42,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "كي نكبس السمّورة حتى نخلص كرياتي، اتهنى.",
+      "id": 43,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "بابا، كانك ع الزقوقو والفاكية شريتهم أنا على",
+      "id": 44,
+      "speaker": "Amani"
+    },
+    {
+      "clean_text": "حسابي! محسوب هي العصيدة البيضا تكلف رخيصة؟",
+      "id": 45,
+      "speaker": "Amani"
+    },
+    {
+      "clean_text": "إنت ماك زيت زيتونة وسمن وزبدة عربي، أما",
+      "id": 46,
+      "speaker": "Amani"
+    },
+    {
+      "clean_text": "العسل الحر عاد ما قال حد لحد! - وإنتي كلثوم،",
+      "id": 47,
+      "speaker": "Amani"
+    },
+    {
+      "clean_text": "عصيدتك كيفاش تعملها؟ - لا سيدي، داود السنا",
+      "id": 48,
+      "speaker": "Kalthoum"
+    },
+    {
+      "clean_text": "قال باش ياخذلنا عصيدة حاضرة، ياك ماما؟ - ماما",
+      "id": 49,
+      "speaker": "Kalthoum"
+    },
+    {
+      "clean_text": "تاخذها من عند madame شوشو؟ - سي داود؟ من عند",
+      "id": 50,
+      "speaker": "Zina"
+    },
+    {
+      "clean_text": "شكون؟ - من عند العطار، ياخذلنا قوطو على عداد...",
+      "id": 51,
+      "speaker": "Kalthoum"
+    },
+    {
+      "clean_text": "والله فكرة، وكمل خذ حكتين yaourt nature في عوض",
+      "id": 52,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "الكريمة! فكرتني في الكريمة، يا زينة! البارح",
+      "id": 53,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "النصر الكل درته ع الدنيا ولا حد يعرفها!",
+      "id": 54,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "يا وليدي، تمشي للنصر؟ أبعث السبوعي يشريلنا",
+      "id": 55,
+      "speaker": "Kalthoum"
+    },
+    {
+      "clean_text": "100 غرام! - الله يبارك يا عمي، وقله يتعدى",
+      "id": 56,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "عقاب العشية يهز صحفته هو زادة، باهي",
+      "id": 57,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "يا عمي! - إيه، هذا أول مولد يعديه ولدي بعيد",
+      "id": 58,
+      "speaker": "Guest"
+    },
+    {
+      "clean_text": "عليّ. - إنت وين بعيد عليك يا عمي؟ بربي وين؟",
+      "id": 59,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "إنت هاكم فرد بلاد! اللي يسمع كلامك تـ...",
+      "id": 60,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "تقول إنت هوني وهو في سيبيريا! - بسم الله",
+      "id": 61,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "على ولدي، إن شاء الله بحذايا جنبي ما يمشيش!",
+      "id": 62,
+      "speaker": "Kalthoum"
+    },
+    {
+      "clean_text": "par contre أنا ماشي نخدم على روحي، وإنتي كان قصت",
+      "id": 63,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "شي حاجة... - ما عندي شي،",
+      "id": 64,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "كان...",
+      "id": 65,
+      "speaker": "Kalthoum"
+    },
+    {
+      "clean_text": "فكرتني، سامحني نسيت اللي صنعوا الـ portable للقضية!",
+      "id": 66,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "ألو منّة، سامحني بربي تنجم تعيطلي لمولى دارك يعيشك؟",
+      "id": 67,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "أنهو منهم؟ سليمان ولا سي داود؟",
+      "id": 68,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "مولى الدار اللي ساكن...",
+      "id": 69,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "هوني. - دقيقة،",
+      "id": 70,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "يجيك. - سليمان، يحب عليك! - إن شاء الله خير.",
+      "id": 71,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "صباح الخير مدير. - صباح الخير سيدي، وسامحني",
+      "id": 73,
+      "speaker": "Guest"
+    },
+    {
+      "clean_text": "راني أنا مانيش مدير، أنا docteur. وإنت؟ - وأنا",
+      "id": 74,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "خوك الرزقي، الرزقي اللي ننظفلكم في",
+      "id": 75,
+      "speaker": "Guest"
+    },
+    {
+      "clean_text": "الحومة، ونهز في الـ poubelles ونبرقش في",
+      "id": 76,
+      "speaker": "Guest"
+    },
+    {
+      "clean_text": "الدنيا. - إنت متاع البلدية؟ - لا لا، أنا خوك",
+      "id": 77,
+      "speaker": "Guest"
+    },
+    {
+      "clean_text": "نخدم في شركة حرة. - يا سيدي نتشرف بيك ياسر،",
+      "id": 78,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "وبارك الله فيك على الشي اللي تعمل فيه.",
+      "id": 79,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "يعيشك يأخذ بخاطرك، وإن شاء الله مولدك",
+      "id": 80,
+      "speaker": "Guest"
+    },
+    {
+      "clean_text": "مبروك! - إن شاء الله مبروك علينا الكل، يعيشك.",
+      "id": 81,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "أنا حبيت نقولك إن شاء الله برك نخلط،",
+      "id": 82,
+      "speaker": "Guest"
+    },
+    {
+      "clean_text": "خوك، ناخذ حق العصيدة. - آه؟",
+      "id": 83,
+      "speaker": "Guest"
+    },
+    {
+      "clean_text": "آ سي الرزقي، ياخي المولد عصيدة برك؟",
+      "id": 84,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "سامحني، ما يلزمكش تغلط. المولد هو احتفال",
+      "id": 85,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "مبني أولا وقبل كل شيء على قيم ثابتة، هي",
+      "id": 86,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "مفتاح النجاح في الحياة... - سامحني خويا،",
+      "id": 87,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "ماشي نخدم على روحي، سامحني بالك أنا عطلتك",
+      "id": 88,
+      "speaker": "Guest"
+    },
+    {
+      "clean_text": "ولا حاجة؟ - لا، تفضل! في العيد، في نص العام،",
+      "id": 89,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "وين تحب نصيحة من عند خوك، بلاش!",
+      "id": 90,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "تفضل، فرينة بيضا يا ددو؟ الشي هذا قال بيه",
+      "id": 91,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "ربي؟ بصراحة أنا ما نجمش، ما نجمش! - أوّه السبوعي،",
+      "id": 92,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "يزي عاد! م اللي جيت وإنت تقنّن! تعرفش كيفاش؟",
+      "id": 93,
+      "speaker": "Dalenda"
+    },
+    {
+      "clean_text": "نجيبلك ثلاثة صحافي من عند أمي، وحدة ليك،",
+      "id": 94,
+      "speaker": "Dalenda"
+    },
+    {
+      "clean_text": "وحدة لعزة، ووحدة لخالتي جنات! - merci عليك ددو!",
+      "id": 95,
+      "speaker": "Dalenda"
+    },
+    {
+      "clean_text": "أما بربي جيب الزقوقو، متاع الأخرى هاذيك الكموشة لا!",
+      "id": 96,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "باهي يا سيدي، تو نجيبلك الزقوقو، أما يزي من الغش",
+      "id": 97,
+      "speaker": "Dalenda"
+    },
+    {
+      "clean_text": "وانسى الحكاية! - أنا ي...",
+      "id": 98,
+      "speaker": "Dalenda"
+    },
+    {
+      "clean_text": "الجو، بعد ما تكمل تعصّد، تعطيني نلحس وبعد نلحس",
+      "id": 99,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "كسرونة الكريمة!",
+      "id": 100,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "يا... يعطيك السبوعي! طلعت لحّاس القصعة! أصل...",
+      "id": 101,
+      "speaker": "Dalenda"
+    },
+    {
+      "clean_text": "القصعة برك؟ هو المدلك والمغرفة الكل نظفهم! أمي",
+      "id": 102,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "ما تلقاش تغسل مع سيادتك! تعرف وين نعمل الجو",
+      "id": 103,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "أنا؟ وين تكمل تحط العصيدة فوق القازة،",
+      "id": 104,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "وتزيّن في الصحافي، كعبة الفاكية المعوجة المكسرة",
+      "id": 105,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "الصغيرة بالكل، نلمهم الكل ونعطيهم للكرش!",
+      "id": 106,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "وحدك يا لهيف متاع الفاكية! - ريتي يا ددو الجو",
+      "id": 107,
+      "speaker": "Dalenda"
+    },
+    {
+      "clean_text": "هذا الكل باش نتحرم منه مرة وحدة؟",
+      "id": 108,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "المولدي، هذا هو المولد اللي باش يتعدى لك",
+      "id": 109,
+      "speaker": "Dalenda"
+    },
+    {
+      "clean_text": "génial، اللي باش تعديه مع مرتك وصغارك ومع",
+      "id": 110,
+      "speaker": "Dalenda"
+    },
+    {
+      "clean_text": "نصيب كموشة اللي فيه كان فرينة وزيت! نحب",
+      "id": 111,
+      "speaker": "Dalenda"
+    },
+    {
+      "clean_text": "نقولك الرسمي: أنا فرحانة اللي ماكش تاكل",
+      "id": 112,
+      "speaker": "Dalenda"
+    },
+    {
+      "clean_text": "برشا عصيدة، الآخرة يعمل...",
+      "id": 113,
+      "speaker": "Dalenda"
+    },
+    {
+      "clean_text": "تهنّى، يالله كان نزيد شهرين آخرين ناكل ع النمط هذا،",
+      "id": 114,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "لما نذوب ونولي معادش نترا! - باهي بركة، يزي بلا",
+      "id": 115,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "تشكية! عيشك كي تمشي تاخذ النعناع جيبلي معاك",
+      "id": 116,
+      "speaker": "Dalenda"
+    },
+    {
+      "clean_text": "باكو couches، أما رد بالك عاد تاخذ صبّة من عند",
+      "id": 117,
+      "speaker": "Dalenda"
+    },
+    {
+      "clean_text": "المغلاوي! - وآه فاش بيكم تعيطولو مغلاوي، مغلاوي؟",
+      "id": 118,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "وسّكت، النصبة متاعو أغلى من حوانت الـ Lac!",
+      "id": 119,
+      "speaker": "Dalenda"
+    },
+    {
+      "clean_text": "السبوعي، ما تنساش ترجعلي الباقي، يا أمان!",
+      "id": 120,
+      "speaker": "Dalenda"
+    },
+    {
+      "clean_text": "السبوعي باش ياكلك في الباقي؟!",
+      "id": 121,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "إي، تضحك إنت؟ بربي ما تعملش هكا للراجل.",
+      "id": 122,
+      "speaker": "Dalenda"
+    },
+    {
+      "clean_text": "أهلا",
+      "id": 123,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "بالـ boss! آ شبيه موتورك؟",
+      "id": 124,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "مريّح، ما فماش مشكلة!",
+      "id": 125,
+      "speaker": "Guest"
+    },
+    {
+      "clean_text": "إيه يا سيدي مبروك الـ...",
+      "id": 126,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "جديدو؟ يبارك فيك خويا! قضيتوا للعصيدة ولا لا؟ أخوكم",
+      "id": 127,
+      "speaker": "Guest"
+    },
+    {
+      "clean_text": "البارح تهنيت، ما نحبش الزحمة يا لطيف! جبت سلعة",
+      "id": 128,
+      "speaker": "Guest"
+    },
+    {
+      "clean_text": "هايلة، فاكية حاجة من الـ prima!",
+      "id": 129,
+      "speaker": "Guest"
+    },
+    {
+      "clean_text": "لا، بجد؟",
+      "id": 130,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "لا، آ شنوة، تيجي تاخذ فكرة على السلعة، كان لقيت حاجة نعطيك!",
+      "id": 131,
+      "speaker": "Guest"
+    },
+    {
+      "clean_text": "قداش تبيع فيه؟ - بـ 6500، تحب نوزنلك كيلو؟ - قلّك قفّي",
+      "id": 132,
+      "speaker": "Guest"
+    },
+    {
+      "clean_text": "يرك...",
+      "id": 133,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "راس جنود الخفاء! شنوة، تلعب في الـ catch على",
+      "id": 134,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "الصباح؟ - لا لا خويا سليمان، بعت فيه ع الصباح",
+      "id": 135,
+      "speaker": "Guest"
+    },
+    {
+      "clean_text": "في...",
+      "id": 136,
+      "speaker": "Guest"
+    },
+    {
+      "clean_text": "الفاكية. - عندك السلعة الكل متاع العصيدة؟",
+      "id": 137,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "حقّا يا فوشيك، عندكش pignons؟ - لا خويا سليمان،",
+      "id": 138,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "الله غالب، الـ pignons ما عنديش، غالي برشا",
+      "id": 139,
+      "speaker": "Guest"
+    },
+    {
+      "clean_text": "الأيامات، تعرف الكيلو وصل أكثر من 40 دينار",
+      "id": 140,
+      "speaker": "Guest"
+    },
+    {
+      "clean_text": "وأنا ما تساعدنيش في الـ",
+      "id": 141,
+      "speaker": "Guest"
+    },
+    {
+      "clean_text": "commerce. - الله",
+      "id": 142,
+      "speaker": "Guest"
+    },
+    {
+      "clean_text": "يعينك! - بدينار...",
+      "id": 143,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "شكون شعل الضو هذا؟ - هذاك ضو ربي من الفجر يشعل!",
+      "id": 144,
+      "speaker": "Amani"
+    },
+    {
+      "clean_text": "قوموا أماني، أماني قومي! - بربي أمي خلّيني نرقد",
+      "id": 145,
+      "speaker": "Zina"
+    },
+    {
+      "clean_text": "شوية! - يزيك م الشخير، قومي حاجتي بيك، أماني قومي!",
+      "id": 146,
+      "speaker": "Zina"
+    },
+    {
+      "clean_text": "خلّيني نرجع نرقد، حتى إنت ماك ترجع ترقد!",
+      "id": 147,
+      "speaker": "Amani"
+    },
+    {
+      "clean_text": "الآخر... قومي تعلمي على أختك كيفاش تعصّد!",
+      "id": 148,
+      "speaker": "Zina"
+    },
+    {
+      "clean_text": "نعصّد؟ وآنا منين نعرف باش نتعلم؟",
+      "id": 149,
+      "speaker": "Amani"
+    },
+    {
+      "clean_text": "خاطر نعلمك تشدّي الصف قدّام madame شوشو ع",
+      "id": 150,
+      "speaker": "Zina"
+    },
+    {
+      "clean_text": "الصباح؟ - ياخي مش مستحسن نعصّدو في الليل؟ - ووقتاش",
+      "id": 151,
+      "speaker": "Amani"
+    },
+    {
+      "clean_text": "يترحى ويتصفّى، والفاكية وقتاش تتقشر",
+      "id": 152,
+      "speaker": "Zina"
+    },
+    {
+      "clean_text": "وتترحى؟ - ننصحك حطّوه في الـ robot وبعد حطّوه في",
+      "id": 153,
+      "speaker": "Amani"
+    },
+    {
+      "clean_text": "الـ cocotte وانسوه سويعة من زمان، لي هو طاب!",
+      "id": 154,
+      "speaker": "Amani"
+    },
+    {
+      "clean_text": "وفيسع...",
+      "id": 155,
+      "speaker": "Zina"
+    },
+    {
+      "clean_text": "ما فمّاش! قومي افطري واخلطي ع الـ",
+      "id": 156,
+      "speaker": "Zina"
+    },
+    {
+      "clean_text": "كوجينة! - صباح الخير عم ساسي! - من عندي...",
+      "id": 157,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "شهيّة أختي! - من عندي...",
+      "id": 158,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "اسمع السبوعي، إنت منبّه عليك تتعدى تخش النصبة",
+      "id": 159,
+      "speaker": "Beji"
+    },
+    {
+      "clean_text": "متاعي جملة! - ومانيش قاصدك! وزيد وصّاوني ما ناخذ من",
+      "id": 160,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "عندك حتى شي على خاطر مغلاوي! - أنا مغلاوي؟",
+      "id": 161,
+      "speaker": "Beji"
+    },
+    {
+      "clean_text": "على 20 فرنك نربح فيهم في القطعة؟ - فـ... فرنك؟",
+      "id": 162,
+      "speaker": "Beji"
+    },
+    {
+      "clean_text": "ربحك في الشكلاطة ولا في الحلوى، أما في الـ couches",
+      "id": 163,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "قاعد تضرب في الـ double! - أنا الـ couches",
+      "id": 164,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "بالباكو، هذا اللي بيك، اسمع يا خويا،",
+      "id": 165,
+      "speaker": "Beji"
+    },
+    {
+      "clean_text": "نبيعلك الـ couches بالباكو ونعملك سوم! - قدّاش تحسبلي؟",
+      "id": 166,
+      "speaker": "Beji"
+    },
+    {
+      "clean_text": "لك إنت بـ 11 ألف برك! - لا باهي، برّ بـ 3",
+      "id": 167,
+      "speaker": "Beji"
+    },
+    {
+      "clean_text": "ولا 4 آلاف شنوة ما سوم؟ - السبوعي، 3 آلاف ما يجيوش 5%...",
+      "id": 168,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "أغلى من الـ pharmacie! ما تاكليش بالفرنك، خلّيني",
+      "id": 169,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "نسـ...",
+      "id": 170,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "5%؟ صباح الخير عم صادق، نهارك زين! - أهلا،",
+      "id": 171,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "صباح الخير! - آه عم صادق، ايش عملت في قضية",
+      "id": 172,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "العصيدة؟ - أنا ماشي توا للـ marché. - كيفاش، قايم",
+      "id": 173,
+      "speaker": "Guest"
+    },
+    {
+      "clean_text": "تقعد تكالي في القضية من الـ marché؟ حتى أنا...",
+      "id": 174,
+      "speaker": "Beji"
+    },
+    {
+      "clean_text": "إنت هذي قضية؟",
+      "id": 175,
+      "speaker": "Guest"
+    },
+    {
+      "clean_text": "ناخذ 100 غرام فاكية، راسي في البارد، فيه ألف",
+      "id": 176,
+      "speaker": "Guest"
+    },
+    {
+      "clean_text": "بركة! - عم صادق، قايم ماشي من هنا للـ marché وأنا",
+      "id": 177,
+      "speaker": "Beji"
+    },
+    {
+      "clean_text": "عندي سلعة من الـ prima! ها، شوف واحكم وحدك!",
+      "id": 178,
+      "speaker": "Beji"
+    },
+    {
+      "clean_text": "ما نحبش نشوف، الباجي قوامك أغلى من الـ pharmacie!",
+      "id": 179,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "باجي؟ باهي يا باجي، هذي صحبة ولا",
+      "id": 180,
+      "speaker": "Beji"
+    },
+    {
+      "clean_text": "بلاش؟ ياو هذاك الموجود، السوام عندي قارة،",
+      "id": 181,
+      "speaker": "Beji"
+    },
+    {
+      "clean_text": "اللي عجبه يشري من عندي يتفضل مرحبا، ما عجبوش",
+      "id": 182,
+      "speaker": "Beji"
+    },
+    {
+      "clean_text": "في أمان الله! مرحبا،",
+      "id": 183,
+      "speaker": "Beji"
+    },
+    {
+      "clean_text": "مرحبا كلثوم، إنتي نهارك سعيد...",
+      "id": 184,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "عطيو...",
+      "id": 185,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "معاك بالتونسي ولا بالـ français؟ - ah bon؟ ما تقوليش زادة",
+      "id": 187,
+      "speaker": "Kalthoum"
+    },
+    {
+      "clean_text": "تقيدتي في دروس محو الأمية؟ - oui،",
+      "id": 188,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "c'est... لا، أما قاعدة نتعلّم في الـ centre متاع الحومة. - ah bon؟",
+      "id": 189,
+      "speaker": "Kalthoum"
+    },
+    {
+      "clean_text": "غادي ما ثما كان الـ soirée و au revoir، bonjour، désolé...",
+      "id": 190,
+      "speaker": "Kalthoum"
+    },
+    {
+      "clean_text": "يا طبلّي بالـ soirée! وتنطق تقولش مولودة في",
+      "id": 192,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "Versailles!",
+      "id": 193,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "يعيشك يأخذ بخاطرك! - آش نجيبلك تشربي؟ un جي؟ - لا،",
+      "id": 194,
+      "speaker": "Kalthoum"
+    },
+    {
+      "clean_text": "ما يقولوش جي، يقولولو jus!",
+      "id": 195,
+      "speaker": "Kalthoum"
+    },
+    {
+      "clean_text": "jus؟ formidable! مرحبا بيك مرحبا، وينك يا مرا",
+      "id": 196,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "هكا وقت اللي قربنا حذاك ساقك رزنت علينا؟ - لا",
+      "id": 197,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "يا أختي فضيلة، قعدت لاهية نحضر في أوراق",
+      "id": 198,
+      "speaker": "Kalthoum"
+    },
+    {
+      "clean_text": "الـ CNAM. - آه، هذي اللي باش تعوّض",
+      "id": 199,
+      "speaker": "Kalthoum"
+    },
+    {
+      "clean_text": "الـ CNSS؟ - c'est ça أختي فضيلة، هاذيكا هي! تعرف زينوتي، شفت وقت",
+      "id": 200,
+      "speaker": "Kalthoum"
+    },
+    {
+      "clean_text": "اللي نعمّر في الأوراق كلهم بهتوا فيّ، اللي",
+      "id": 201,
+      "speaker": "Kalthoum"
+    },
+    {
+      "clean_text": "جامي ما مشيت لطبيب في العمر هذا! - خاطر هو",
+      "id": 202,
+      "speaker": "Kalthoum"
+    },
+    {
+      "clean_text": "قاعد يجيك، مو أختي فضيلة؟ - معناها يا عيني، بسم",
+      "id": 203,
+      "speaker": "Kalthoum"
+    },
+    {
+      "clean_text": "الله، بسم الله عال العال! - dommage الـ bouillon مش",
+      "id": 204,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "داخلين في الـ CNAM! - لا عاد ماما، أمّي فضيلة",
+      "id": 205,
+      "speaker": "Zina"
+    },
+    {
+      "clean_text": "تبارك الله عليها فخّار بكري راهي، وزيد",
+      "id": 206,
+      "speaker": "Zina"
+    },
+    {
+      "clean_text": "صحتها عال العال! - هي فخّار بكري وأنا...",
+      "id": 207,
+      "speaker": "Kalthoum"
+    }
+  ],
+  "scenes": [
+    {
+      "characters": [
+        "Unknown"
+      ],
+      "end_sec": 150,
+      "location": "Opening sequence",
+      "start_sec": 0,
+      "summary_en": "The episode opens with the signature Choufli Hal title sequence and upbeat theme song repeating the catchphrase 'choufli hal' before transitioning into the morning household preparations.",
+      "summary_fr": "L'épisode s'ouvre sur le générique emblématique de Choufli Hal et sa chanson rythmée répétant le refrain 'choufli hal', avant de passer aux préparatifs matinaux de la famille.",
+      "tags": [
+        "Choufli Hal",
+        "opening credits",
+        "theme song",
+        "générique",
+        "chanson",
+        "شوفلي حل",
+        "جينيريك",
+        "choufli hal generique",
+        "saison 2008",
+        "S2008E11"
+      ],
+      "title_en": "Opening Credits and Choufli Hal Theme Song",
+      "title_fr": "Générique d'ouverture et chanson Choufli Hal"
+    },
+    {
+      "characters": [
+        "Fadhila",
+        "Sboui",
+        "Slimen",
+        "Zina",
+        "Amani"
+      ],
+      "end_sec": 234,
+      "location": "Slimen's house",
+      "start_sec": 158,
+      "summary_en": "Fadhila asks Sboui to buy flour and olive oil to prepare traditional white assida for the upcoming Mouled, sparking protests from Slimen, Zina, and Sboui who prefer zgougou assida with cream and nuts. Fadhila defends her thrifty choice saying she needs to save money to pay her rent, while Amani points out she bought the zgougou and nuts herself and reminds Fadhila that white assida still requires expensive olive oil, smen, butter, and pure honey.",
+      "summary_fr": "Fadhila demande à Sboui d'acheter de la farine et de l'huile d'olive pour préparer l'assida blanche traditionnelle du Mouled, provoquant les protestations de Slimen, Zina et Sboui qui préfèrent l'assida au zgougou avec crème et fruits secs. Fadhila défend ses économies pour payer son loyer, tandis qu'Amani précise qu'elle a acheté le zgougou et les fruits secs elle-même.",
+      "tags": [
+        "Mouled",
+        "assida",
+        "white assida",
+        "zgougou",
+        "olive oil",
+        "flour",
+        "Fadhila",
+        "Sboui",
+        "Slimen",
+        "العصيدة البيضاء",
+        "عصيدة زقوقو",
+        "المولد النبوي",
+        "3sida",
+        "3sidet zgougou"
+      ],
+      "title_en": "Fadhila's White Assida vs. Zgougou Debate for Mouled",
+      "title_fr": "Débat sur l'assida blanche de Fadhila contre le zgougou pour le Mouled"
+    },
+    {
+      "characters": [
+        "Kalthoum",
+        "Guest",
+        "Zina",
+        "Slimen",
+        "Unknown"
+      ],
+      "end_sec": 324,
+      "location": "House in Slimen's neighborhood",
+      "start_sec": 234,
+      "summary_en": "Kalthoum explains that Si Daoud plans to buy ready-made assida this year, prompting jokes about Madame Chouchou, buying a tin from the grocer, and substituting cream with plain yogurt. Slimen teases Si Daoud about worrying over his son spending his first Mouled away in the same country as if he were in Siberia, then prepares to leave for work just before a phone call comes asking for Slimen.",
+      "summary_fr": "Kalthoum raconte que Si Daoud compte acheter de l'assida prête cette année, déclenchant des plaisanteries sur Madame Chouchou et le yaourt nature à la place de la crème. Slimen taquine Si Daoud qui s'inquiète pour son fils passant le Mouled loin de lui, puis s'apprête à partir travailler juste avant un coup de fil le demandant.",
+      "tags": [
+        "Kalthoum",
+        "Si Daoud",
+        "Madame Chouchou",
+        "assida",
+        "Mouled",
+        "yogurt",
+        "Ennasr",
+        "phone call",
+        "كلثوم",
+        "سي داود",
+        "عصيدة",
+        "النصر",
+        "3sida",
+        "khalti kalthoum"
+      ],
+      "title_en": "Kalthoum and Si Daoud's Ready-Made Assida and Phone Call for Slimen",
+      "title_fr": "Les préparatifs de Kalthoum et Si Daoud pour le Mouled et coup de fil pour Slimen"
+    },
+    {
+      "characters": [
+        "Slimen",
+        "Guest"
+      ],
+      "end_sec": 392,
+      "location": "Street outside Slimen's house / neighborhood",
+      "start_sec": 332,
+      "summary_en": "On his way to the clinic, Slimen meets El Rezgui, a private-company street cleaner who empties the neighborhood trash bins and wishes him a happy Mouled while subtly asking for an assida tip. Instead of giving him money, Slimen launches into a philosophical lecture about the core values of Mouled, prompting El Rezgui to politely excuse himself while Slimen offers free advice anytime.",
+      "summary_fr": "En allant au cabinet, Slimen croise El Rezgui, l'agent de propreté du quartier qui vide les poubelles et lui souhaite un bon Mouled tout en espérant un petit billet pour l'assida. Au lieu de lui donner de l'argent, Slimen lui fait un sermon philosophique sur les valeurs du Mouled, poussant El Rezgui à s'esquiver poliment.",
+      "tags": [
+        "Slimen",
+        "El Rezgui",
+        "street cleaner",
+        "Mouled tip",
+        "lecture",
+        "advice",
+        "trash bins",
+        "الرزقي",
+        "حق العصيدة",
+        "سليمان",
+        "نصيحة",
+        "poubelles",
+        "mouled",
+        "nasi7a"
+      ],
+      "title_en": "Slimen Lectures Street Cleaner El Rezgui Instead of Giving a Mouled Tip",
+      "title_fr": "Slimen fait la morale à El Rezgui le balayeur au lieu de lui donner une étrenne"
+    },
+    {
+      "characters": [
+        "Sboui",
+        "Dalenda"
+      ],
+      "end_sec": 508,
+      "location": "Slimen's clinic",
+      "start_sec": 397,
+      "summary_en": "At the clinic, Sboui vents to Dalenda about Fadhila making white assida and fondly describes licking the mixing bowl, spoon, cream pot, and eating leftover broken nuts while decorating. Dalenda promises to bring him three bowls of zgougou from her mother and asks him to buy a pack of diapers on his way, warning him not to buy from Beji 'El Maghlaoui' whose stall is more expensive than Les Berges du Lac.",
+      "summary_fr": "Au cabinet, Sboui se plaint à Dalenda de l'assida blanche de Fadhila et raconte avec gourmandise comment il lèche la casserole de crème et grignote les fruits secs cassés. Dalenda lui promet trois bols de zgougou de chez sa mère et lui demande d'acheter un paquet de couches en évitant l'étal de Beji dit 'El Maghlaoui', jugé plus cher que le Lac.",
+      "tags": [
+        "Sboui",
+        "Dalenda",
+        "clinic",
+        "zgougou",
+        "cream pot",
+        "diapers",
+        "couches",
+        "Maghlaoui",
+        "Les Berges du Lac",
+        "السبوعي",
+        "دلندة",
+        "المغلاوي",
+        "كوش",
+        "sboui",
+        "dalenda"
+      ],
+      "title_en": "Sboui Misses Licking Zgougou Bowls and Dalenda Sends Him for Diapers",
+      "title_fr": "Sboui regrette le bol de zgougou et Dalenda l'envoie chercher des couches"
+    },
+    {
+      "characters": [
+        "Slimen",
+        "Guest"
+      ],
+      "end_sec": 592,
+      "location": "Street / neighborhood",
+      "start_sec": 515,
+      "summary_en": "Slimen runs into neighborhood vendor Fouchik on his motorbike, who boasts about bringing top-grade nuts early to avoid the Mouled rush and selling at 6,500 millimes. Slimen jokes about his bundled-up appearance looking like a wrestler and asks for pine nuts (pignons), which Fouchik refuses to stock because they have topped 40 dinars a kilo.",
+      "summary_fr": "Slimen croise le vendeur Fouchik sur sa moto, qui se vante d'avoir ramené des fruits secs de premier choix pour éviter la cohue du Mouled. Slimen le taquine sur son accoutrement de catcheur et lui demande des pignons, mais Fouchik explique qu'il n'en vend pas car le kilo dépasse les 40 dinars.",
+      "tags": [
+        "Slimen",
+        "Fouchik",
+        "motorbike",
+        "nuts",
+        "pignons",
+        "pine nuts",
+        "40 dinars",
+        "فوشيك",
+        "فاكية",
+        "بنيون",
+        "موتور",
+        "fakya",
+        "pignons",
+        "moto"
+      ],
+      "title_en": "Slimen Chats With Vendor Fouchik About Assida Nuts and Expensive Pignons",
+      "title_fr": "Slimen discute avec le vendeur Fouchik des fruits secs et du prix des pignons"
+    },
+    {
+      "characters": [
+        "Zina",
+        "Amani"
+      ],
+      "end_sec": 649,
+      "location": "Slimen's house (bedroom)",
+      "start_sec": 599,
+      "summary_en": "Zina turns on the light and wakes a sleepy Amani to come to the kitchen and learn how to prepare Mouled assida instead of queuing outside Madame Chouchou. Amani tries to negotiate sleeping longer and jokingly suggests grinding and pressure-cooking everything in a food processor and cocotte in an hour, which Zina immediately dismisses.",
+      "summary_fr": "Zina allume la lumière et réveille Amani pour qu'elle vienne aider en cuisine et apprendre à faire l'assida au lieu d'aller faire la queue chez Madame Chouchou. Amani tente de rester au lit et propose en plaisantant de tout passer au robot et à la cocotte-minute.",
+      "tags": [
+        "Zina",
+        "Amani",
+        "waking up",
+        "assida",
+        "robot",
+        "cocotte",
+        "Madame Chouchou",
+        "kitchen",
+        "زينة",
+        "أماني",
+        "العصيدة",
+        "الكوجينة",
+        "amani",
+        "zina",
+        "cocotte"
+      ],
+      "title_en": "Zina Wakes Amani Up to Learn Assida Preparation Instead of Sleeping",
+      "title_fr": "Zina réveille Amani pour qu'elle apprenne à préparer l'assida"
+    },
+    {
+      "characters": [
+        "Sboui",
+        "Beji",
+        "Guest"
+      ],
+      "end_sec": 756,
+      "location": "Neighborhood market / Beji's stall",
+      "start_sec": 650,
+      "summary_en": "At the market, Beji spots Sboui passing his stall and accuses him of avoiding him, while Sboui calls him 'Maghlaoui' for charging double on diapers—11 dinars a pack instead of 3 or 4 dinars—and being pricier than a pharmacy. When neighborhood elder Am Sadek walks by heading to the marché for 100 grams of nuts, Beji tries to lure him with his 'prima' stock, only for Sboui to warn him away.",
+      "summary_fr": "Au marché, Beji interpelle Sboui qui passe devant son étal sans acheter, et Sboui le traite de 'Maghlaoui' en lui reprochant de vendre les couches à 11 dinars le paquet, plus cher qu'une pharmacie. Lorsque Am Sadek passe pour aller au marché, Beji tente de l'attirer avec sa marchandise de premier choix, mais Sboui le dissuade.",
+      "tags": [
+        "Sboui",
+        "Beji",
+        "Maghlaoui",
+        "Am Sadek",
+        "diapers",
+        "couches",
+        "pharmacy",
+        "market",
+        "nuts",
+        "السبوعي",
+        "الباجي",
+        "المغلاوي",
+        "عم صادق",
+        "النصبة",
+        "beji"
+      ],
+      "title_en": "Sboui Argues With Beji 'El Maghlaoui' Over Diaper and Nut Prices at the Market",
+      "title_fr": "Sboui se dispute avec Beji dit 'El Maghlaoui' au marché sur les prix des couches et des fruits secs"
+    },
+    {
+      "characters": [
+        "Fadhila",
+        "Kalthoum",
+        "Zina"
+      ],
+      "end_sec": 864,
+      "location": "Slimen's house (living room)",
+      "start_sec": 757,
+      "summary_en": "Kalthoum visits Fadhila and playfully shows off French expressions like 'soirée', 'bonjour', 'au revoir', and 'désolé' from her neighborhood center classes, even correcting Fadhila's pronunciation of 'jus'. Kalthoum then explains she was busy preparing her CNAM health insurance paperwork and boasts that everyone was amazed she has never visited a doctor at her age, teasing Fadhila while Zina praises Fadhila's strong old-school health.",
+      "summary_fr": "Kalthoum rend visite à Fadhila et étale les expressions françaises apprises au centre du quartier comme 'soirée', 'bonjour' et 'désolé', allant jusqu'à corriger la prononciation du mot 'jus' de Fadhila. Elle raconte ensuite avoir préparé ses papiers de la CNAM, se vantant de n'être jamais allée chez le médecin, tout en taquinant Fadhila.",
+      "tags": [
+        "Fadhila",
+        "Kalthoum",
+        "Zina",
+        "French class",
+        "Versailles",
+        "jus",
+        "CNAM",
+        "CNSS",
+        "health insurance",
+        "فضيلة",
+        "كلثوم",
+        "الكنام",
+        "فخار بكري",
+        "kalthoum",
+        "fadhila"
+      ],
+      "title_en": "Kalthoum Shows Off Her French Classes and CNAM Insurance Bragging to Fadhila",
+      "title_fr": "Kalthoum exhibe ses cours de français et sa carte CNAM devant Fadhila"
+    }
+  ]
+}

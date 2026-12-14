@@ -1,0 +1,124 @@
+{
+  "lines": [
+    {
+      "clean_text": "شكون؟ بالله قولوا لهم",
+      "id": 208,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "يدخلوا، يا مرحبا يا مرحبا! هاه آش عملتوا من",
+      "id": 209,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "عملة زادة؟ أخويا سليمان، اليوم شاركت في",
+      "id": 210,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "الإذاعة des portables، السبوعي غنّي لي شوية",
+      "id": 211,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "تغنّي؟ في بالي، في بالي سمعتك",
+      "id": 212,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "هذا البرنامج ما عجبنيش، حتى أمي فضيلة",
+      "id": 213,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "ما عجبهاش، سمعت وغشّت وهاكا قاعدة تلمّ في دبشها بش تروّح",
+      "id": 214,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "بذمّتك أمي",
+      "id": 215,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "مروّحة؟",
+      "id": 216,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "باش نجيب...",
+      "id": 217,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "للنصر عاد، هي إذا تحب تروّح أنا ما عندي",
+      "id": 218,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "ما نعمل لها، كلّمها خويا",
+      "id": 219,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "أن...",
+      "id": 220,
+      "speaker": "Unknown"
+    }
+  ],
+  "scenes": [
+    {
+      "characters": [
+        "Slimen",
+        "Sboui",
+        "Fadhila"
+      ],
+      "end_sec": 925,
+      "location": "Slimen's house (Ennasr)",
+      "start_sec": 876,
+      "summary_en": "Slimen welcomes visitors inside and asks what mischief they have been up to. Sboui excitedly tells his brother Slimen that he called into a radio show and sang on air, but Slimen replies that he heard him, disliked the program, and reveals that their mother Fadhila got upset listening to it and is packing her bags to leave for Ennasr. Shocked to hear Fadhila is leaving, Sboui asks about it, and Slimen tells him there is nothing he can do if she wants to go and urges Sboui to go talk to her.",
+      "summary_fr": "Slimen accueille les visiteurs et demande quelle bêtise ils ont encore faite. Sboui raconte avec enthousiasme à son frère qu'il a participé à une émission de radio et chanté à l'antenne, mais Slimen répond qu'il l'a entendu, n'a pas aimé le programme, et révèle que leur mère Fadhila s'est fâchée en l'écoutant et fait ses valises pour rentrer à Ennasr. Surpris, Sboui s'inquiète de son départ, et Slimen lui dit qu'il n'y peut rien et l'envoie lui parler.",
+      "tags": [
+        "radio show",
+        "Sboui singing on radio",
+        "Fadhila packing bags",
+        "family argument",
+        "Ennasr",
+        "émission radio",
+        "Fadhila fâchée",
+        "valises",
+        "الإذاعة",
+        "أمي فضيلة تغششت",
+        "تلم في دبشها",
+        "السبوعي يغني",
+        "Choufli Hal S2008E07",
+        "Sboui w Slimen",
+        "Fadhila mrawha"
+      ],
+      "title_en": "Sboui's Radio Appearance Upsets Fadhila",
+      "title_fr": "Le passage radio de Sboui fâche Fadhila"
+    },
+    {
+      "characters": [
+        "Unknown"
+      ],
+      "end_sec": 1621,
+      "location": "Unknown",
+      "start_sec": 1618,
+      "summary_en": "Brief closing caption fragment at the very end of the episode.",
+      "summary_fr": "Bref fragment de sous-titre à la toute fin de l'épisode.",
+      "tags": [
+        "episode ending",
+        "closing fragment",
+        "outro",
+        "fin d'épisode",
+        "générique de fin",
+        "نهاية الحلقة",
+        "شوفلي حل 2008",
+        "Choufli Hal S2008E07"
+      ],
+      "title_en": "Episode Closing Fragment",
+      "title_fr": "Fragment de fin d'épisode"
+    }
+  ]
+}

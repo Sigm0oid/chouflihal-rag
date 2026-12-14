@@ -73,6 +73,7 @@ def parse_season_and_episode(title: str | None, playlist_index: int) -> tuple[in
 PLAYLISTS = [
     ("PLGVCmnMvZA2_q2ee6Q2VSRiYfImKHwUhe", ROOT / "data" / "playlist_meta.json"),
     ("PLPx6HWQk-A0h5Og71MXJnosuUkE_oPoJB", ROOT / "data" / "playlist2_meta.json"),
+    ("PLJ42SUYk3_Q_n8dmyc_2QOwiP5sN2ax6D", ROOT / "data" / "playlist3_meta.json"),  # Season 2008
 ]
 
 

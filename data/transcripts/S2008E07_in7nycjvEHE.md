@@ -1,0 +1,251 @@
+# S2008E07 — مسلسل شوفلي حل - الموسم 2008 - الحلقة السابعة
+
+- **YouTube**: https://www.youtube.com/watch?v=in7nycjvEHE
+- **Season**: 2008 | **Episode**: 7 | **Duration**: 27:14
+- **Transcript Source**: `youtube_captions_verified`
+- **Characters**: Slimen, Beji, Sboui, Guest, Azza, Zina, Fadhila, Kalthoum, Janet, Dalenda
+
+**Summary (EN)**: Choufli Hal Opening Theme Beji Tells Slimen About the Radio Show "Forum w Nagham" Slimen Kicks Sboui Out to Listen to the Radio Docteur Sadika Introduces the Topic and Beji Critiques Modern Music Azza Calls the Radio Show Under an Alias as Slimen and Zina Listen Fadhila Argues with Kalthoum as Azza Ends Her Radio Call Beji and Slimen Confront Sboui About Azza's Radio Confession Fadhila Storms Home Furious and Demands a Moving Truck
+
+**Résumé (FR)**: Générique d'ouverture de Choufli Hal Beji parle à Slimen de l'émission radio « Forum w Nagham » Slimen renvoie Sboui pour écouter la radio Docteur Sadika lance le thème et Beji critique la musique moderne Azza appelle l'émission sous un faux nom pendant que Slimen et Zina écoutent Fadhila se dispute avec Kalthoum tandis qu'Azza conclut son appel radio Beji et Slimen confrontent Sboui au sujet des aveux d'Azza à la radio Fadhila rentre furieuse et exige un camion de déménagement
+
+## Scenes Index
+
+- **[00:00–02:27](https://youtu.be/in7nycjvEHE?t=0)** — **Choufli Hal Opening Theme** (Opening Credits; )
+  - The opening title sequence and signature theme song "Choufli Hal" play at the start of the episode.
+- **[02:46–04:37](https://youtu.be/in7nycjvEHE?t=166)** — **Beji Tells Slimen About the Radio Show "Forum w Nagham"** (Street / Outside Slimen's Clinic; Slimen, Beji, Sboui)
+  - Beji meets Slimen and tells him about a new radio call-in show called "Forum w Nagham" hosted by a psychotherapist named Docteur Sadika. Slimen scoffs at the idea of a professor listening to the radio yet secretly asks what time it airs, before Beji greets Sboui and leaves to prepare to listen before work.
+- **[04:41–05:32](https://youtu.be/in7nycjvEHE?t=281)** — **Slimen Kicks Sboui Out to Listen to the Radio** (Slimen's Clinic; Slimen, Sboui)
+  - At the clinic in the morning, Sboui chats with Slimen about his newborn twins, worrying about Fadhila, Janet, a baby carrier (porte-bébé), and fevers. Slimen abruptly tells Sboui to leave his office so he can listen to "Forum w Nagham" right as it begins, teasing him about preparing chicha with maassel.
+- **[05:35–06:56](https://youtu.be/in7nycjvEHE?t=335)** — **Docteur Sadika Introduces the Topic and Beji Critiques Modern Music** (Radio Broadcast / Clinic Backroom; Guest, Beji, Sboui)
+  - Docteur Sadika opens "Forum w Nagham" by introducing the day's theme: new parents adjusting to a first baby and handling interference from mothers and mothers-in-law, before playing a music break. While waiting, Beji complains about modern pop hits like "Shakhbat Shakhabit" and "El Wawa" compared to classic songs, quoting Docteur Sadika's previous remarks on nostalgia.
+- **[07:00–09:52](https://youtu.be/in7nycjvEHE?t=420)** — **Azza Calls the Radio Show Under an Alias as Slimen and Zina Listen** (Radio Broadcast / Slimen's Office; Guest, Azza, Slimen, Zina)
+  - Azza calls into "Forum w Nagham" under the alias "Ain" to complain that since having twins 40 days ago, Sboui refuses to change diapers or make bottles, while she lives with her fortune-teller mother Janet and her mother-in-law Fadhila, who stayed behind instead of moving to Slimen's new house. Listening in his office with Zina, Slimen boasts that he is a better doctor than Docteur Sadika, while Zina mocks Azza for airing family problems on air and warns that an angry Fadhila will move in with them tonight.
+- **[09:56–10:43](https://youtu.be/in7nycjvEHE?t=596)** — **Fadhila Argues with Kalthoum as Azza Ends Her Radio Call** (Kalthoum's House / Radio Broadcast; Fadhila, Kalthoum, Guest, Azza)
+  - Agitated after hearing the radio broadcast, Fadhila argues with her friend Kalthoum, refusing to stay over to keep her company despite Kalthoum inviting her for tea after lunch and telling her to take her radio and finish her errands. On air, Docteur Sadika wishes "Ain" courage and promises to follow up, as Azza thanks the host and radio technicians before hanging up.
+- **[10:46–11:58](https://youtu.be/in7nycjvEHE?t=646)** — **Beji and Slimen Confront Sboui About Azza's Radio Confession** (Clinic Backroom; Beji, Slimen, Sboui)
+  - Right after the show ends, Slimen walks in on Beji and Sboui, noting that the smell of their chicha reached all the way to his office. Beji scolds Sboui for never helping Azza with diapers or bottles for the twins, leaving Sboui confused about who told them until Slimen reveals that Azza exposed the whole family live on the radio.
+- **[11:59–14:06](https://youtu.be/in7nycjvEHE?t=719)** — **Fadhila Storms Home Furious and Demands a Moving Truck** (Sboui and Azza's House; Fadhila, Janet, Sboui, Azza)
+  - Furious after hearing the gossip at the market without even finishing half her shopping, Fadhila storms home and confronts Janet, Sboui, and Azza over the radio scandal. Dismissing Azza's and Janet's pleas and apologies, Fadhila insists she will not stay another day to be humiliated and orders Sboui to go bring a moving truck (camion) immediately so she can pack her clothes and leave.
+- **[14:12–14:32](https://youtu.be/in7nycjvEHE?t=852)** — **Slimen and Zina Laugh Over the Broadcast as a Patient Arrives** (Slimen's Clinic; Slimen, Zina, Dalenda)
+  - Back at the clinic, Zina laughs hysterically at the broadcast and tells Slimen to thank God that Azza didn't name him directly on the forum. Slimen admits he worried she would drag Professor Slimen Labiadh into it, mocks her calling him "سلفي", and says goodbye to Zina as Dalenda alerts him that his next patient has arrived.
+- **[14:36–15:25](https://youtu.be/in7nycjvEHE?t=876)** — **Sboui's Radio Appearance Upsets Fadhila** (Slimen's house (Ennasr); Slimen, Sboui, Fadhila)
+  - Slimen welcomes visitors inside and asks what mischief they have been up to. Sboui excitedly tells his brother Slimen that he called into a radio show and sang on air, but Slimen replies that he heard him, disliked the program, and reveals that their mother Fadhila got upset listening to it and is packing her bags to leave for Ennasr. Shocked to hear Fadhila is leaving, Sboui asks about it, and Slimen tells him there is nothing he can do if she wants to go and urges Sboui to go talk to her.
+- **[26:58–27:01](https://youtu.be/in7nycjvEHE?t=1618)** — **Episode Closing Fragment** (Unknown; Unknown)
+  - Brief closing caption fragment at the very end of the episode.
+
+## Full Verified Transcript (Tunisian Dialect + French)
+
+- `[00:00]` شوف شوف شوف شوفلي حل، شوفلي حل، شوف شوف
+- `[00:05]` شوف شوفلي حل، شوفلي حل، شوف شوف شوف شوف
+- `[00:10]` لي حل، شوفلي حل، شوف شوف شوف شوفلي حل
+- `[00:34]` شوفلي حل، شوفلي حل، شوف شوف حل، شوفلي حل
+- `[00:42]` شوفلي حل، شوفلي حل
+- `[00:46]` شوف، شوفلي حل
+- `[01:07]` شوف شوف شوف شوفلي حل، شوفلي حل، شوف شوف شوف
+- `[01:12]` شوف حل، شوف حل، شوف شوف شوف شوف حل، شوف حل
+- `[01:19]` شوف شوف شوف شوفلي حل
+- `[01:32]` شوف شوف شوفلي، شوفلي
+- `[01:35]` حل، شوف شوف شوفلي، شوفلي
+- `[01:39]` حل، شوف شوف شوف شوف
+- `[01:44]` حل، شوف شوف شوف شوفلي
+- `[01:56]` حل، شوف شوف
+- `[01:58]` شوف شوف شوف شوفلي، شوف شوف شوفلي، شوفلي
+- `[02:05]` حل، شوف شوف شوفلي، شوف شوف شوفلي، شوف شوف
+- `[02:10]` شوفلي، شوفلي
+- `[02:13]` حل، شوف شوف شوفلي، شوف شوف شوفلي، شوف شوف
+- `[02:19]` شوفلي، شوفلي
+- `[02:21]` حل، شوف شوف شوفلي، شوف شوف شوفلي، شوف شوف
+- `[02:27]` شوفلي، شوفلي حل
+- `[02:46]` **Beji**: صباح الخير سليمان. صباح الخير الباجي، إيش بيك
+- `[02:49]` **Slimen**: تتسوس كأنك هارب من حد؟ نعم؟ أنا نتلوّج في شخص،
+- `[02:54]` **Beji**: كنت نسأل عليك. سمعتكشي البرنامج الجديد في
+- `[02:57]` **Slimen**: الإذاعة؟ إش من برنامج جديد؟
+- `[03:00]` **Slimen**: هذا 100% ما يكون كان متاع كورة! لا لا هذا
+- `[03:04]` **Beji**: برنامج إسمو forum ونغم، تقدّم فيه وحدة زميلتك.
+- `[03:08]` **Slimen**: شـ... شنوّة زميلتي؟ أستاذة كيفي أنا؟ لا لا هاذي
+- `[03:12]` **Beji**: وحدة psychothérapeute.
+- `[03:15]` **Slimen**: thérapeute؟
+- `[03:18]` **Slimen**: Psycho! وكيفاه البرنامج هذا؟ كل يوم تحكي
+- `[03:21]` **Beji**: على موضوع وتعمل forum، وتبدا العباد تطلب
+- `[03:24]` **Beji**: فيها بالتليفون، وهي الدكتورة الصديقة تبدا
+- `[03:28]` **Beji**: تجاوب فيهم بالواحد بالواحد، وما بيناتهم تعمل
+- `[03:32]` **Slimen**: أغنية. مش وحش معناتها! وقتاش يتعدّى هالـ
+- `[03:36]` **Slimen**: البرنامج؟
+- `[03:39]` **Slimen**: نعم؟ أنا البروفيسور سليمان الأبيض نسمع
+- `[03:42]` **Slimen**: راديو؟!
+- `[03:46]` **Slimen**: في الـ réalité يا
+- `[03:49]` **Slimen**: الباجي! وقيّت يتعدّى؟
+- `[04:01]` **Beji**: السبوعي!
+- `[04:10]` **Sboui**: برّا وين...
+- `[04:13]` **Beji**: أرواح...
+- `[04:17]` **Beji**: ونهار اليوم توّة، من غير ما نحكي في الخدمة...
+- `[04:30]` **Sboui**: آه يا سي الباجي، الله المستعان! يعيّشك يا سيدي.
+- `[04:33]` **Beji**: أنا لازمني نحضّر قعدة forum ونغم هذايا قبل
+- `[04:37]` **Beji**: الخدمة.
+- `[04:41]` **Sboui**: سيدي خويا صباح الخير! صباح الخير.
+- `[04:48]` دكتور، بشويّة تفيّق...
+- `[04:52]` **Slimen**: مرتو تحكي عليه، علاه بابا خايف لا نانا ولا
+- `[04:58]` **Sboui**: أمي فضيلة يشوفوها؟ لا لا ما يصيرلها حاجة،
+- `[05:02]` **Sboui**: مثلا porte-bébé ليه يتهنّى، نقعد نقعد ونتفقّد.
+- `[05:07]` **Sboui**: شكون يعرف بلكشي تطلعله السخانة، يا مولاي!
+- `[05:11]` **Slimen**: إسمع، نقّص...
+- `[05:13]` **Slimen**: شنوّة؟ برّا أخرج أخرج، فمّا برنامج نحب نسمعو!
+- `[05:16]` **Sboui**: راهو قريب؟
+- `[05:25]` **Sboui**: يبداو، اسّيّد معاك! ما يحسّ بالجمرة كان
+- `[05:30]` **Sboui**: مسّاها!
+- `[05:32]` **Slimen**: إش بيك، ما تقوليش عملت معسّل؟
+- `[05:35]` **Guest**: كالعادة، برنامج من إعداد وتقديم الدكتورة
+- `[05:45]` **Guest**: الصديقة. أهلا بكم. موضوع اليوم،
+- `[05:49]` **Guest**: أصدقائنا المستمعين، يهمّ خاصة الناس اللي
+- `[05:51]` **Guest**: مازالت تولد لأول مرة، ومدى تعاملهم مع المحيط
+- `[05:55]` **Guest**: اللي داير بيهم، مثلا كيفاش يتعايشوا مع
+- `[05:58]` **Guest**: الـ bébé اللي يدخل في حياة الزوج والزوجة،
+- `[06:01]` **Guest**: وكيفاش يغيّر العلاقة الزوجية، وخاصة تدخّل
+- `[06:05]` **Guest**: الحماة وبعض الأحيان الأم في تربية
+- `[06:09]` **Guest**: الـ bébé. في انتظار مكالماتكم الهاتفية، لنـ...
+- `[06:13]` **Guest**: نسمعوا هالأغنية.
+- `[06:27]` **Beji**: هذا بالربّي قلّي يا خويا علاش الفن متاع قبل خير
+- `[06:31]` **Beji**: من الفن متاع توّة؟ المرة اللي فاتت دكتورة
+- `[06:34]` **Beji**: صديقة حكات على هذا الموضوع وقالت اللي
+- `[06:37]` **Beji**: إحنا يعجبنا الفن القديم على خاطر يفكرنا
+- `[06:40]` **Beji**: في
+- `[06:41]` **Beji**: صغرنا. تقول إنت بعد 30 سنة، الجيل متاع توّة
+- `[06:45]` **Beji**: يبدا يسمع في "شخبط شخابيط" و"الواوا" وهو عامل
+- `[06:48]` **Beji**: جوّ، يقول يا حسرة على فن بكري! لا، هي تبدا
+- `[06:52]` **Beji**: تقول "شخبط شخبيط شخبط شخبيط" وهو يبدا وراها
+- `[06:56]` **Beji**: يقول "آه يا ليل يا عين"!
+- `[07:00]` **Guest**: معكم أول المكالمات الهاتفية في
+- `[07:03]` **Guest**: البرنامج.
+- `[07:05]` **Guest**: Allô, allô! يظهرلي فمّا مشكل في الخط، لو كان
+- `[07:10]` **Guest**: الزملاء التقنيين ينجّموا يصفيو المكالمة... Allô!
+- `[07:14]` **Azza**: Allô دكتورة صديقة؟ مرحبا بيك في برنامجنا!
+- `[07:18]` **Guest**: شكون الأخت المستمعة؟ أنا عزة، أمّا ما نحبّ
+- `[07:21]` **Azza**: حتى حد يعقلني، تنجّم تعيطلي...
+- `[07:25]` **Slimen**: "عين"! أخت عين؟ عزة متاعنا! اسكت اسكت!
+- `[07:30]` **Guest**: يظهرلي لا محالة الطلب جا متأخر، أمّا ما يسالش،
+- `[07:33]` **Guest**: نرحّب بيك أختي عين. قلّي مالا إنت أمّ
+- `[07:37]` **Azza**: جديدة؟ إي، أنا أول مرة نولد وجبت توامة. آه،
+- `[07:42]` **Guest**: مبروك مبروك مبروك! قلّي أولاد ولا بنات؟ بنـ...
+- `[07:51]` **Guest**: وقدّاش عندك ملي ولدت؟ محسوب 40 يوم. مالا قلتلي زوز
+- `[07:56]` **Guest**: توام، يعني التعب مضاعف بالنسبة... راجلك قاعد
+- `[08:00]` **Azza**: يعاون فيك؟ لا جملة! قالّك البكاء متاع
+- `[08:04]` **Azza**: الـ bébés كي يبدا عندهم الـ gaz يقلقو، وما
+- `[08:08]` **Azza**: يعطيه قلبو باش يبدّلهم الـ couche، وما ينجّمش
+- `[08:10]` **Guest**: يعمل الـ biberon! لا عادي عادي عين، راجلك كما
+- `[08:14]` **Guest**: أغلبية الرجال الكل يخافوا من المسؤولية
+- `[08:17]` **Azza**: الجديدة، أمّا ما تخافش. لا محسوب خايف على روحو،
+- `[08:21]` **Azza**: توّا جبت الصيد من
+- `[08:22]` **Azza**: وذنو!
+- `[08:24]` **Guest**: تحلّيل! إنت تخدمي؟ لا، أنا قاعدة في الدار
+- `[08:29]` **Azza**: نربّي. إي وتعيش إنت وراجلك وحدكم؟ لا معانا
+- `[08:34]` **Azza**: نانا، عرفتي، محسوب أمي هي اللي ربّاتني. باهي،
+- `[08:39]` **Guest**: نجموا نقولوا اللي إنت تخدمي معينة منزلية؟ إي،
+- `[08:43]` **Azza**: أمّا تعلّمت شويّة هكا عرافة على نانا...
+- `[08:47]` **Guest**: معناها. مفهوم، مفهوم، مفهوم... ظهر فيها حالة
+- `[08:51]` **Guest**: عائلية شائكة! تقولّي يا عين ما فمّاش حد
+- `[08:54]` **Azza**: آخر ساكن معاكم؟ إي، فمّا حماتي زادة اللي
+- `[08:58]` **Azza**: قاعدة بحذانا وما نقلتش مع سلفي وقت اللي
+- `[09:01]` **Azza**: نقل لدارو الجديدة. سلفي هذا هو بيدو docteur
+- `[09:04]` **Azza**: كيفك!
+- `[09:06]` **Slimen**: راهو خير منها! باهي، باهي أختي عين، سامحني،
+- `[09:11]` **Guest**: قبل ما نواصلوا هالحديث الشيّق معاك، شنوّة رايك
+- `[09:14]` **Guest**: كان نسمعوا أغنية أخرى؟ هاكا تضرب ضربة وتجي
+- `[09:18]` **Slimen**: في قاع الحانوت! بالربّي هذا برنامج يعجب
+- `[09:21]` **Zina**: العباد؟ هذا كان تسمعو أمي فضيلة، إلا ما تتغشّش!
+- `[09:24]` **Zina**: أمّا أحسن، خلّيها تعرف كنّتها المفضّلة كيفاش!
+- `[09:28]` **Slimen**: علاش تتغشّش له، مسكينة إش قالت؟ قالت كان
+- `[09:31]` **Zina**: الواقع! D'accord، ما فيهاش قوّام تحكي على خنارها...
+- `[09:34]` **Zina**: خنار عائلتها في الراديو؟! لا، كان تتغشّش
+- `[09:37]` **Slimen**: أمي فضيلة، راني نعرفها، الليلة ما تبات كان هنا في الدار!
+- `[09:41]` **Slimen**: في الدار.
+- `[09:42]` **Zina**: تقول إنت ترجع تسكن بحذانا؟ مسكينة،
+- `[09:46]` **Slimen**: وين عندها تمشي، ياخي مشي دار ولدها؟ الحقيقة
+- `[09:49]` **Zina**: تعجبني كي تظلّ تصول وتجول في الدار. قلتها
+- `[09:52]` **Slimen**: بفمّك، باش ترجع تصول وتجول، مش خصّها إلا الأخرى...
+- `[09:56]` **Fadhila**: طيّر عليّا القلق! أمان كلثوم، مانيش قاعدة معاك
+- `[10:01]` **Kalthoum**: في الدار، أنا مانيش نونّس فيك! هاو منّتك يجيك
+- `[10:04]` **Kalthoum**: حد ما تخلّينيش نقعد حذاك وتظلّي توتي إنت...
+- `[10:07]` **Kalthoum**: وإمّا دوشة صار هذا اللي عليك! توّا كل يوم بعد
+- `[10:11]` **Kalthoum**: الفطور نضربولها زويّز كيسان تاي نقعدوا
+- `[10:15]` **Kalthoum**: نهدرزو، مش خير؟ إنت عندي شرط، ما نبنّكو إلا ما
+- `[10:20]` **Kalthoum**: تغسل معاي، يظهرلك؟ وتوّا هزّ راديوك وامشي كمّل
+- `[10:25]` **Kalthoum**: قضيتك!
+- `[10:27]` **Guest**: Bon, écoute، إن شاء الله أختي عين نلقاو حل للمشكلة
+- `[10:30]` **Azza**: ونتّصل بيك. بارك الله فيك دكتورة صديقة،
+- `[10:33]` **Azza**: نشكرك ونشكر الإذاعة ونشكر التقنيين ونشكر...
+- `[10:38]` **Guest**: زادة... شكر على واجب أختي عين. وتوّا أصدقائنا
+- `[10:41]` **Guest**: المستمعين، ما بقالي كان نقولكم إلى اللقاء في
+- `[10:43]` **Guest**: موضوع جديد من حصّتكم forum ونغم.
+- `[10:46]` **Beji**: أمّا عزة يا سيدي طلعت تعرف تتكلّم!
+- `[10:52]` **Slimen**: خويا هاو السبوعي! الباجي، هيا نشدّو عليه شويّة!
+- `[10:56]` **Slimen**: شويّة! الأولاد راكم عاملين جوّ وحدكم،
+- `[10:59]` **Slimen**: تعرف ريحة الشيشة وصلت حتى للـ bureau، ضحّكم قلب البلاصة!
+- `[11:04]` **Beji**: لا ماناش باش نضحّكوك معانا على خاطرنا
+- `[11:08]` **Sboui**: متغشّشين عليك! علاه، إش عملت أنا؟ تعمل روحك ما في بالكش إش عملت؟
+- `[11:12]` **Beji**: روحك إش عملت؟ شرّها بيك إش عملت وإنت...
+- `[11:16]` **Beji**: لا، تحبّ نقولّك بابا إش عملت؟ أولا ماكش قاعد
+- `[11:20]` **Beji**: تعاون في مرتك على الـ bébés!
+- `[11:23]` **Sboui**: أنا هكا؟ لا couche لا biberon، ما تحبّش الأولاد تجيب فيهم؟
+- `[11:28]` **Beji**: ما نحبّش صغاري الباجي؟ إي السبوعي ما تحبّش صغارك!
+- `[11:31]` **Beji**: يظهرلي حتى بكاهم يقلّقك! ياخي ما
+- `[11:34]` **Beji**: عندكش كبدة؟ والله لا كنت مخيّلك هكا بصراحة!
+- `[11:37]` **Sboui**: شكون حكالكم الحكاية هاذي؟ عزة؟ لا، من...
+- `[11:43]` **Slimen**: شكون؟ السبوعي إيجاني لهون عمّك،
+- `[11:46]` **Slimen**: اسمع مرتك إش قالت عليك! شنوّة؟ هاذي قالت...
+- `[11:50]` **Slimen**: وشكون؟ قالت للبلاد الكل! فضحتنا في...
+- `[11:54]` **Sboui**: الإذاعة! في الإذاعة؟! إش بيا أنا في باليش...
+- `[11:58]` **Fadhila**: بعد اللي تفضّح...
+- `[11:59]` **Fadhila**: ماعادش نحطّ على الخزرة، حتى شطر القضية ما قضيتوش
+- `[12:04]` **Fadhila**: بالغشّ! فضيلة، لاباس؟ مانيش لاباس يا أختي
+- `[12:08]` **Fadhila**: جنات، أنا مثقّلة عليكم هون في دار ولدي!
+- `[12:11]` **Fadhila**: قلتولي باهي، علاش الفضايح في الإذاعة؟ أمي عيّشك،
+- `[12:16]` **Sboui**: قولّي إش فمّا؟ إش فمّا؟ عزة طلبت الإذاعة تتشكّى
+- `[12:20]` **Fadhila**: وتبكي! بداتها بيك إنت، قال شنوّة ماكش تعاون
+- `[12:23]` **Fadhila**: فيها على التوامة، ومن بعد دارت عليّا يا
+- `[12:27]` **Fadhila**: غلبة! أمي مثبّتة عزة تكلّمت؟ أنا مثبّتة
+- `[12:31]` **Fadhila**: وإشطر المرشي مثبّت! وبعدها قالت على إسمها
+- `[12:35]` **Janet**: من الأول في الإذاعة؟ وين، وين جبدتني ولا لا؟
+- `[12:39]` **Fadhila**: إنت قالتلك تخدم فيها معاك عرافة، وأنا وإياك
+- `[12:43]` **Fadhila**: داخلين لها في أمورها. هكا قالت؟ إي اسمع، إي
+- `[12:47]` **Janet**: يطلع منها هالكلّو...
+- `[12:49]` **Janet**: حيدة...
+- `[12:51]` **Sboui**: عزة! يا عزة! عزة إيجا يا عزة، إنت وينك؟ نعم!
+- `[12:57]` **Azza**: مش إش بيكم ياخي أمي فضيلة؟ جيت جيت! ياخي
+- `[13:03]` **Sboui**: تكلّمت قبيلة في الإذاعة؟ إي، سمعتوني؟ تكلّمت...
+- `[13:07]` **Sboui**: فرحانة؟ أمي سمعتك متغشّشة! وعلاه هاك؟ قلتلي
+- `[13:12]` **Fadhila**: حماتك مثقّلة علينا! علاه، من اللي ولدت
+- `[13:16]` **Fadhila**: ولّي نحنا نتكلفو بيك؟ أنا نقول هكا؟ إي!
+- `[13:20]` **Azza**: علاه إش بيني مهبولة؟ شوف شوف، الكلام الكلّو
+- `[13:23]` **Fadhila**: زايد! ورحمة بابا الحاج ورحمة اللي شافوني،
+- `[13:29]` **Fadhila**: زايدة فيها نهار! برّا أخرج جيبلي camion نلمّ
+- `[13:31]` **Fadhila**: حوايجي! تحرّك! أمان أمي فضيلة ما تتغشّش، والله
+- `[13:36]` **Azza**: والله تكلّمت على نيتي وما نقصد شي! أمي ما
+- `[13:41]` **Azza**: تمشيش وتخلّيني وحدي في وسطهم! أنا خير لي
+- `[13:44]` **Fadhila**: نكرّم لحيتي بيدي، ولا نهار نروّح مـ المرشي
+- `[13:47]` **Fadhila**: نلقى حوايجي قدّام البيت! يا خي فضيلة، باش
+- `[13:52]` **Janet**: تخلّي علينا بلاصة قدّ الدنيا! إيّه عاد أمي
+- `[13:56]` **Sboui**: فضيلة ما تمشيش وإنت غضبانة بربي، لا غشّاشة
+- `[13:59]` **Azza**: يا أمي فضيلة! تحرّكت؟ احسبني كما بنتك!
+- `[14:02]` **Fadhila**: تحرّك جيبلي camion!
+- `[14:06]` **Fadhila**: تحرّك! عزة فرحانة توّة باللي عملتو؟ شفت
+- `[14:12]` **Janet**: روحك! وفيت يا زينة مـ الضحك إنت؟ لا إنت
+- `[14:16]` **Zina**: احمد ربّي، باقي تصوّر لو كان جبدتك في
+- `[14:19]` **Slimen**: الـ forum! لا لا، أنا قعدت متغصّص، قلت مشيش تقول
+- `[14:22]` **Slimen**: زادة البروفيسور سليمان الأبيض!
+- `[14:26]` **Slimen**: "سلفي"... بون زينب salut، توّة يظهرلي عندي
+- `[14:29]` **Slimen**: patient!
+- `[14:32]` **Slimen**: آه، oui دلندة!
+- `[14:36]` **Slimen**: شكون؟ بالله قولوا لهم
+- `[14:41]` **Slimen**: يدخلوا، يا مرحبا يا مرحبا! هاه آش عملتوا من
+- `[14:47]` **Sboui**: عملة زادة؟ أخويا سليمان، اليوم شاركت في
+- `[14:51]` **Sboui**: الإذاعة des portables، السبوعي غنّي لي شوية
+- `[14:55]` **Slimen**: تغنّي؟ في بالي، في بالي سمعتك
+- `[14:59]` **Slimen**: هذا البرنامج ما عجبنيش، حتى أمي فضيلة
+- `[15:02]` **Slimen**: ما عجبهاش، سمعت وغشّت وهاكا قاعدة تلمّ في دبشها بش تروّح
+- `[15:09]` **Sboui**: بذمّتك أمي
+- `[15:12]` **Sboui**: مروّحة؟
+- `[15:14]` **Sboui**: باش نجيب...
+- `[15:15]` **Slimen**: للنصر عاد، هي إذا تحب تروّح أنا ما عندي
+- `[15:19]` **Slimen**: ما نعمل لها، كلّمها خويا
+- `[26:58]` أن...

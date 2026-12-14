@@ -1,0 +1,1283 @@
+{
+  "lines": [
+    {
+      "clean_text": "الفوق.",
+      "id": 208,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "salopette.",
+      "id": 209,
+      "speaker": "Amani"
+    },
+    {
+      "clean_text": "شوف برّا، وقتاش تعمل coupe حلوة وقت اللي نفرح بيك؟",
+      "id": 210,
+      "speaker": "Amani"
+    },
+    {
+      "clean_text": "عزيزتي هذيك أمّك وصّاتني، إنتِ إيجا وقت تحبّ",
+      "id": 211,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "نعملك coupe.",
+      "id": 212,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "أمي بينا هذا؟ فيه نكتة، لا fête ولا physique، قوموا!",
+      "id": 213,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "ما عادش بكري، دوّشوا، بدّلوا",
+      "id": 214,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "حوايجكم! وإنتَ يا ميدو شنوة عملت؟",
+      "id": 215,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "مريم.",
+      "id": 216,
+      "speaker": "Guest"
+    },
+    {
+      "clean_text": "مريم، نقدّملك مريم، يعني ميمي، esthéticienne من الـ Prima.",
+      "id": 217,
+      "speaker": "Guest"
+    },
+    {
+      "clean_text": "على السلامة مريم، تفضّلي.",
+      "id": 218,
+      "speaker": "Zina"
+    },
+    {
+      "clean_text": "تفضّل، merci madame زينب...",
+      "id": 219,
+      "speaker": "Guest"
+    },
+    {
+      "clean_text": "عملت des stages في لبنان، في دبي وفي Nice. وشنوّ...",
+      "id": 221,
+      "speaker": "Guest"
+    },
+    {
+      "clean_text": "الاختصاصات متاعك؟ — نعمل...",
+      "id": 222,
+      "speaker": "Zina"
+    },
+    {
+      "clean_text": "نعمل maquillage، coiffure، الحوايج الكلّ، وعندي...",
+      "id": 223,
+      "speaker": "Guest"
+    },
+    {
+      "clean_text": "spécialité جديدة زادة تعلّمتها في فرنسا، هي موش...",
+      "id": 224,
+      "speaker": "Guest"
+    },
+    {
+      "clean_text": "موجودة برشا في تونس.",
+      "id": 225,
+      "speaker": "Guest"
+    },
+    {
+      "clean_text": "لا؟ وشنوّ هاذي؟ — madame، هاذي spécialité صعيبة برشا،",
+      "id": 226,
+      "speaker": "Zina"
+    },
+    {
+      "clean_text": "يلزمك تقعد تقرا خمس جمعات بعد...",
+      "id": 227,
+      "speaker": "Guest"
+    },
+    {
+      "clean_text": "الـ diplôme، هاذي spécialité فيها كلّ ما يتعلّق...",
+      "id": 228,
+      "speaker": "Guest"
+    },
+    {
+      "clean_text": "بالـ peau africaine، يعني نعمل les soins، نعمل الـ maquillage...",
+      "id": 229,
+      "speaker": "Guest"
+    },
+    {
+      "clean_text": "africain. — الـ spécialité هاذي مليحة، شنوّ، ماشية؟",
+      "id": 230,
+      "speaker": "Zina"
+    },
+    {
+      "clean_text": "فوق ما تتصوّر! قلتلك madame، ميمي هي اللّي...",
+      "id": 231,
+      "speaker": "Guest"
+    },
+    {
+      "clean_text": "تلزمنا. — يا أخي إيش بيه بحذا الـ docteur مغلّق عليه؟",
+      "id": 232,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "وعلاش، شنوة عملك فيه؟ هانا إيجا اقعد بحذوني وحطّ وذنك...",
+      "id": 233,
+      "speaker": "Dalenda"
+    },
+    {
+      "clean_text": "مع الباب تصنّط عليه! يا أخي أنا شنوّ فيه، موش...",
+      "id": 234,
+      "speaker": "Dalenda"
+    },
+    {
+      "clean_text": "حكاية!",
+      "id": 235,
+      "speaker": "Dalenda"
+    },
+    {
+      "clean_text": "حيّد، هاو جا!",
+      "id": 236,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "وعلاش تسأل؟",
+      "id": 237,
+      "speaker": "Dalenda"
+    },
+    {
+      "clean_text": "تعرف في مجلّة سيّدتي الجميلة قالّك الحبّ...",
+      "id": 238,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "الأوّلاني يقعد ديما القلب منّو يعاني. — شنوّ هذا؟",
+      "id": 239,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "مطلع مغنّى؟",
+      "id": 240,
+      "speaker": "Dalenda"
+    },
+    {
+      "clean_text": "أغنية قديمة؟ ولا، أنا سي شكيب من وقت العملة...",
+      "id": 241,
+      "speaker": "Dalenda"
+    },
+    {
+      "clean_text": "متاعو شطّبت عليه بالقلم الأحمر! — القلم...",
+      "id": 242,
+      "speaker": "Dalenda"
+    },
+    {
+      "clean_text": "الأحمر عندك وأنا نلوّج...",
+      "id": 243,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "عليه! — Bon، سي...",
+      "id": 244,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "شكيب، إنتَ شدّ صحيح، à la prochaine. Bon، تفضّل خوذ...",
+      "id": 245,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "موعد برّا ولا نكلّمك أنا في الـ téléphone على...",
+      "id": 246,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "الموعد الجاي.",
+      "id": 247,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "D'accord، قدّاش يلزمك docteur؟ — لا لا حتى شي، 40...",
+      "id": 248,
+      "speaker": "Patient"
+    },
+    {
+      "clean_text": "دينار. قلّي إنتَ، إيش يعمل هوني هذا؟ — آه عزيزي...",
+      "id": 250,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "عزّة خلّتني نعسّ على التوأم! يا أخي أنا جبت talkie-",
+      "id": 251,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "walkie باش كي يفيقوا نسمعهم ومن غير ما نغيب على...",
+      "id": 252,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "خدمتي! ريت شو قدّاش عندهم...",
+      "id": 253,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "راقدين من الصباح؟ — من الصباح؟ والله شمّيتها شمّ...",
+      "id": 254,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "والـ tactique متاعك! في بالك اللّي قاعد تستعمل...",
+      "id": 255,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "في الـ talkie-walkie بالمقلوب؟ هذا الـ émetteur-",
+      "id": 256,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "récepteur، اللّي بيه الفايدة باش تسمع بيه...",
+      "id": 257,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "وين حطّيتو؟ عند...",
+      "id": 258,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "روسهم! ما فاقوش خالص، برك...",
+      "id": 259,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "بكري يسمعوا فيك!",
+      "id": 260,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "يفسّرلك!",
+      "id": 261,
+      "speaker": "Dalenda"
+    },
+    {
+      "clean_text": "تفضّلي.",
+      "id": 262,
+      "speaker": "Amani"
+    },
+    {
+      "clean_text": "طاطا؟ Merci، كلثوم عيشك، قولي أختي فضيلة مازالت...",
+      "id": 263,
+      "speaker": "Kalthoum"
+    },
+    {
+      "clean_text": "ما حضرتش، هاو جاية، وإنتِ أحوالك لا باس عليك يا...",
+      "id": 264,
+      "speaker": "Guest"
+    },
+    {
+      "clean_text": "كلثوم؟ — في روحي مدقدقة شوية. — تخفّي تخفّي، كبرت...",
+      "id": 265,
+      "speaker": "Kalthoum"
+    },
+    {
+      "clean_text": "برّا شنوّ؟",
+      "id": 266,
+      "speaker": "Guest"
+    },
+    {
+      "clean_text": "كبرت إنتِ، كبرت زادة!",
+      "id": 267,
+      "speaker": "Kalthoum"
+    },
+    {
+      "clean_text": "مازال فيّ عزوزة؟",
+      "id": 268,
+      "speaker": "Kalthoum"
+    },
+    {
+      "clean_text": "قدّامك! تعب، على خاطر عندي نهارين وأنا في ها...",
+      "id": 269,
+      "speaker": "Kalthoum"
+    },
+    {
+      "clean_text": "السخانة نفرّق في الـ prospectus!",
+      "id": 270,
+      "speaker": "Kalthoum"
+    },
+    {
+      "clean_text": "يعطيك الصحّة!",
+      "id": 271,
+      "speaker": "Guest"
+    },
+    {
+      "clean_text": "واخذين حانوت madame زينب!",
+      "id": 272,
+      "speaker": "Kalthoum"
+    },
+    {
+      "clean_text": "والله قلتلها أعطيني كمشة نفرّقهم في...",
+      "id": 273,
+      "speaker": "Kalthoum"
+    },
+    {
+      "clean_text": "الحيّ متاعنا، أختي ما حبّتش! قالتلي يا كلثوم إنتِ على...",
+      "id": 274,
+      "speaker": "Kalthoum"
+    },
+    {
+      "clean_text": "خاطر الحيّ متاعكم بعيد على الحيّ متاعنا، donc...",
+      "id": 275,
+      "speaker": "Kalthoum"
+    },
+    {
+      "clean_text": "جماعة حومتك يبخلوا باش يجيو حتى للنصر!",
+      "id": 276,
+      "speaker": "Kalthoum"
+    },
+    {
+      "clean_text": "قلتلها لا لا لا يا مرا، إيه إيه، خدمت هني، نجي لـ...",
+      "id": 277,
+      "speaker": "Kalthoum"
+    },
+    {
+      "clean_text": "حيّ النصر للجيران، يجيو يتفرّجوا في...",
+      "id": 278,
+      "speaker": "Kalthoum"
+    },
+    {
+      "clean_text": "الـ vitrines ويتفرّجوا في...",
+      "id": 279,
+      "speaker": "Kalthoum"
+    },
+    {
+      "clean_text": "الخلق. — أهلا أختي دوجة، أهلا مرحبا بيك! ما...",
+      "id": 280,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "قصّرتش، جيت بكري! آي تحبّ نعمل؟ ما هي تأكّد وتعاود...",
+      "id": 281,
+      "speaker": "Guest"
+    },
+    {
+      "clean_text": "لزينب! Bien sûr، تعرف كان ما جتش بنتي...",
+      "id": 282,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "أماني، لا، ما نجمش نخرج فيها...",
+      "id": 283,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "يا بنتي، أنا بيدي تأكّد عليّ وتعاود: أمّي...",
+      "id": 284,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "فضيلة عيشك البس حاجة soirée شوية، يعجبكش كان...",
+      "id": 285,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "نمشيلها بفوطة وبلوزة! آه حقّ، عيني...",
+      "id": 286,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "نوشّمها!",
+      "id": 287,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "ريت الحقّ؟",
+      "id": 288,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "يا ناري، تبدّلت شوية، حوّلنا...",
+      "id": 289,
+      "speaker": "Kalthoum"
+    },
+    {
+      "clean_text": "للنصر! جارها خير من تحوّل باب دارها، أخت فضيلة!",
+      "id": 290,
+      "speaker": "Guest"
+    },
+    {
+      "clean_text": "نضحكوا شوية العشية!",
+      "id": 291,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "docteur، إيجا...",
+      "id": 292,
+      "speaker": "Dalenda"
+    },
+    {
+      "clean_text": "في قلوب الطفلة...",
+      "id": 293,
+      "speaker": "Dalenda"
+    },
+    {
+      "clean_text": "صابرة، خلّيت السبوعي في...",
+      "id": 294,
+      "speaker": "Dalenda"
+    },
+    {
+      "clean_text": "الـ guichet، عمران عمران طال صبري!",
+      "id": 295,
+      "speaker": "Dalenda"
+    },
+    {
+      "clean_text": "وقعد يبكي!",
+      "id": 296,
+      "speaker": "Dalenda"
+    },
+    {
+      "clean_text": "وشكري إنشاء الله برك ما يطلعش غرق في...",
+      "id": 297,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "الديون! ماشية معانا للتدشين على خاطر زينب،",
+      "id": 298,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "وبطبيعة أنا شدّيت صحيح باش تشرفنا. — إي docteur،",
+      "id": 299,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "ماشية معاكم، ما فيها حتى défaut!",
+      "id": 300,
+      "speaker": "Dalenda"
+    },
+    {
+      "clean_text": "العشية نمشي أنا وإيّاك راس راس! — حاضر docteur!",
+      "id": 301,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "وهكّا نزيد نحكيلك على شكيب...",
+      "id": 302,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "متاعك!",
+      "id": 303,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "شكيب نعمل exception صغيرة فيما يخصّ المهنة...",
+      "id": 304,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "متاعي، يجي تشوف، يلزمني نحكي معاك على خاطر عندك...",
+      "id": 305,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "دخل كبير ياسر في العلاج متاعو. — يا أخي شكيب...",
+      "id": 306,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "بالجدّ مريض؟ — آه، من ناحية مريض، مريض! ما تتصوّرش...",
+      "id": 307,
+      "speaker": "Dalenda"
+    },
+    {
+      "clean_text": "قدّاش نادم على العملة الحمومة اللّي عملها!",
+      "id": 308,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "ما تقوليش مازال؟ — صحيح! السبب، شوف حسب كلامو هو...",
+      "id": 309,
+      "speaker": "Dalenda"
+    },
+    {
+      "clean_text": "حسب نظريتو إلتجأ لمرا أخرى على...",
+      "id": 310,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "خاطرك! على خاطرها عكسك إنتِ، موش...",
+      "id": 311,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "صعيبة! ها العشية docteur، موش...",
+      "id": 312,
+      "speaker": "Dalenda"
+    },
+    {
+      "clean_text": "هيه، حاضر.",
+      "id": 313,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "يعزّك! اسمع آخر...",
+      "id": 314,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "لقطة!",
+      "id": 315,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "يا أخي اليوم العشية عاملين تدشين في النصر...",
+      "id": 316,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "يا باجي! حمزة نعتهم للبنات، وقالّك احنا موش...",
+      "id": 317,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "مستدعيين! — أحسن، أحسن!",
+      "id": 318,
+      "speaker": "Beji"
+    },
+    {
+      "clean_text": "آه، لازم الـ tomback، تكيّف من هاذي، يا أخي فاشلك؟",
+      "id": 319,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "عندهم الحقّ ما يستدعيونيش! ما تعرفش اللّي أنا...",
+      "id": 320,
+      "speaker": "Beji"
+    },
+    {
+      "clean_text": "عطبة؟ أنا في بالي الصباح بركة، ياك شوية...",
+      "id": 321,
+      "speaker": "Beji"
+    },
+    {
+      "clean_text": "اللي يصبّح عليّ، ترسيلو في مشكل! تعرف يا...",
+      "id": 322,
+      "speaker": "Beji"
+    },
+    {
+      "clean_text": "باجي، الحكاية هاذي فارغة وأفرغ من فارغة!",
+      "id": 323,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "وتظهّرلي حشاك ماستة على خاطر إنتَ قالك عطبة...",
+      "id": 324,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "أخويا، وكان...",
+      "id": 325,
+      "speaker": "Beji"
+    },
+    {
+      "clean_text": "ما دام زعما فاشك، شنوّ هي زعما؟ والله نحكيلك يا...",
+      "id": 326,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "باجي، الحكاية الكلّ زهر! أنا مثلاً عمري ما...",
+      "id": 327,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "صبّحت عليك وبعدها صارتلي حاجة خايبة! أنا...",
+      "id": 328,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "التابعة تبع فيّ بطبيعتها من اللّي أنا صغير!",
+      "id": 329,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "زهّيتني بوجهك! آه يا خويا اعمل جبدات شيشة يا...",
+      "id": 330,
+      "speaker": "Beji"
+    },
+    {
+      "clean_text": "سيدي، واعمل رشفة من القهوة، عيش بابا، تعرف...",
+      "id": 331,
+      "speaker": "Beji"
+    },
+    {
+      "clean_text": "كيف ما قلت، برجولية، ما حقّهمش شنوّ، اللّي...",
+      "id": 332,
+      "speaker": "Beji"
+    },
+    {
+      "clean_text": "خرّجوا فيك حكاية عطبة هاذي! لا، ما استدعوناش...",
+      "id": 333,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "للتدشين متاع الـ centre. ها باجي صاحبي، بالحقّ، اللّي...",
+      "id": 334,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "نعرفو، يا أخي احنا مناش متاع الـ centres هذايا ولا...",
+      "id": 335,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "متاع الـ salons ولا مناش متاع حيّ النصر! اسمع،",
+      "id": 336,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "وزيد سقسيت الأولاد، حمزة قالّك عاملين événement...",
+      "id": 337,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "كبير! آي والله ما نحكيلك يا باجي، قالّك...",
+      "id": 338,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "أختي زينب مستدعية أكثر من 100 رقبة! هاك توا...",
+      "id": 339,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "على زوز رقابي باش يفيقوا؟ ريت موش يا باجي...",
+      "id": 340,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "خويا، إنتَ ما تتعوّقش، مفهوم علاش، أمّا أنا شـ...",
+      "id": 341,
+      "speaker": "Beji"
+    },
+    {
+      "clean_text": "عملتلهم؟ — إيش...",
+      "id": 342,
+      "speaker": "Beji"
+    },
+    {
+      "clean_text": "تقصد؟ — حتّى شي!",
+      "id": 343,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "هات، آيا شاف كوجينة،",
+      "id": 344,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "ما سخنش هالفطور؟",
+      "id": 345,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "هاو يسخن، وتكلّم بشوية، ما زوز أبواق... — شنوّ...",
+      "id": 346,
+      "speaker": "Azza"
+    },
+    {
+      "clean_text": "أبواق؟! خيت، ما أبشعها هالكلمة! تنجّم تقول...",
+      "id": 347,
+      "speaker": "Azza"
+    },
+    {
+      "clean_text": "وليداتي، الصغيرات،",
+      "id": 348,
+      "speaker": "Azza"
+    },
+    {
+      "clean_text": "الـ bébés! شبيك ما تحجّمتش؟ لابس تبلية راقد...",
+      "id": 349,
+      "speaker": "Azza"
+    },
+    {
+      "clean_text": "ما بقاش حوايج التدشين! شنوّ تدشين والـ bébés موش...",
+      "id": 350,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "قالتلك عزّة ما تخرّجهمش في...",
+      "id": 351,
+      "speaker": "Azza"
+    },
+    {
+      "clean_text": "السخانة في الـ taxi! عندها كلمة...",
+      "id": 352,
+      "speaker": "Azza"
+    },
+    {
+      "clean_text": "و... تتقدّم وحدك!",
+      "id": 353,
+      "speaker": "Azza"
+    },
+    {
+      "clean_text": "يجعلك بفضلك خلّي الطفلة راقدة!",
+      "id": 355,
+      "speaker": "Azza"
+    },
+    {
+      "clean_text": "والله...",
+      "id": 356,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "عليها...",
+      "id": 357,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "نمشيو مع بعضنا!",
+      "id": 358,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "taxi، الـ bébés وأنا نشدّ...",
+      "id": 359,
+      "speaker": "Azza"
+    },
+    {
+      "clean_text": "باش تشدّ راس الـ chauffeur وتشدّ الـ sac وتشدّ في...",
+      "id": 360,
+      "speaker": "Azza"
+    },
+    {
+      "clean_text": "الـ tableau de bord، على خاطر أقلّ coup de frein راسك...",
+      "id": 361,
+      "speaker": "Azza"
+    },
+    {
+      "clean_text": "يصقع في الـ pare-brise! حتى اللّي يخمّم نهار...",
+      "id": 362,
+      "speaker": "Azza"
+    },
+    {
+      "clean_text": "يصنعوا أسباب جدد يجيو...",
+      "id": 363,
+      "speaker": "Azza"
+    },
+    {
+      "clean_text": "قدّك! سعيدك هو شدّ يدّك بالعدس، حتى الفطور شدّ...",
+      "id": 364,
+      "speaker": "Azza"
+    },
+    {
+      "clean_text": "ربّي...",
+      "id": 365,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "آه بابا، حاصيلو وحدك في الأوراق!",
+      "id": 366,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "طول عمري وأنا نحلم باش نعمل مشروع ونقف...",
+      "id": 367,
+      "speaker": "Zina"
+    },
+    {
+      "clean_text": "وراء...",
+      "id": 368,
+      "speaker": "Zina"
+    },
+    {
+      "clean_text": "الـ caisse متاعي! مالا تفاهمنا مريم، ومرحبا بيك في...",
+      "id": 369,
+      "speaker": "Zina"
+    },
+    {
+      "clean_text": "الـ équipe. — متفاهمين madame، وإن شاء الله الخدمة...",
+      "id": 370,
+      "speaker": "Zina"
+    },
+    {
+      "clean_text": "تمشي، هذيك الفايدة. — آيا ميمي نعملك دورة في...",
+      "id": 371,
+      "speaker": "Guest"
+    },
+    {
+      "clean_text": "الـ centre. يا أخي فوفة ويني؟ — خرجت، قالت باش تحضّر...",
+      "id": 372,
+      "speaker": "Zina"
+    },
+    {
+      "clean_text": "روحها للتدشين! مشات للدار باش تبدّل حوايجها...",
+      "id": 373,
+      "speaker": "Guest"
+    },
+    {
+      "clean_text": "ومن بعد باش تمشي، يا أختي، لـ ساشا ولا شوشيت...",
+      "id": 374,
+      "speaker": "Guest"
+    },
+    {
+      "clean_text": "والله ما نعرف، باش تعمل مشطة وتجي! — يا...",
+      "id": 375,
+      "speaker": "Guest"
+    },
+    {
+      "clean_text": "فضيحتها وفضيحتي! نهار تدشين الـ centre تمشي...",
+      "id": 376,
+      "speaker": "Zina"
+    },
+    {
+      "clean_text": "تعمل مشطة في centre آخر!",
+      "id": 377,
+      "speaker": "Zina"
+    },
+    {
+      "clean_text": "صلّي على محمّد وغيّب إبليس وخميسة، الله، خمسة وخميس!",
+      "id": 379,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "أمّي فضيلة! ماما، شنوّ اللّي لابسينو هذايا؟ — هذا...",
+      "id": 380,
+      "speaker": "Amani"
+    },
+    {
+      "clean_text": "اللّي نوصّي فيكم... يا تفجع جدّتكم...",
+      "id": 381,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "عليها الكـ...",
+      "id": 382,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "نزغرط! نزغرط بالرسمي موش...",
+      "id": 383,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "نفدلك!",
+      "id": 384,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "عند...",
+      "id": 385,
+      "speaker": "Fatma"
+    },
+    {
+      "clean_text": "أحلام؟ نعملو افتتاح فرقة تراث؟ — يا سيدي التراث...",
+      "id": 386,
+      "speaker": "Amani"
+    },
+    {
+      "clean_text": "اليوم وغدوة يجيه نهار ويولّي mode! إي قالت...",
+      "id": 387,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "أختي دوجة نعملو شوية...",
+      "id": 388,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "traditionnel مع ما نحضّر...",
+      "id": 389,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "الـ buffet، وقيت!",
+      "id": 390,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "إيش بيك تفجع يا راجل؟ سي الطيّب، إيش مجيبك... قصدي...",
+      "id": 392,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "مخرجك في ها السخانة؟ — يا أخي يا سخانة؟ الكرهبة...",
+      "id": 393,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "climatiseur! أنا جيتك باش نمشيو للتدشين مع بعضنا.",
+      "id": 394,
+      "speaker": "Guest"
+    },
+    {
+      "clean_text": "آه إنتَ تشقّي في روحك علاه؟ تبارك الله...",
+      "id": 395,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "الـ taxis موجودة بالزوفرة، ما فيها حتى شقاء! برّاكا نمشيو...",
+      "id": 396,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "زينب تستنّى فينا!",
+      "id": 397,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "حقّ، قلتلها تمشي معانا؟",
+      "id": 398,
+      "speaker": "Guest"
+    },
+    {
+      "clean_text": "السبوعي، إنتَ هوني باقي صغارك وحدهم، ما تخافش؟",
+      "id": 399,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "المرّة هاذي ما غلطتش، جبت الـ récepteur...",
+      "id": 400,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "مع بعضهم! — يا السبوعي، يا أخي تتكلّم...",
+      "id": 401,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "من جدّك؟ — معاك سيدي خويا! الصغيرات محضّرين في الصالة،",
+      "id": 402,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "نخرجوا! — الصغار جايين معانا؟ يا ربّي جبت علينا...",
+      "id": 403,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "هكّاكا مرتاحين! يا سي الطيّب، برّ إنتَ، عندك كرهبة...",
+      "id": 404,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "أنا حاطّ شهيّة نركب فيها! — يلا توا تركب فيها...",
+      "id": 405,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "وتسوقها زادة! — خويا، توا إنتَ docteur؟ جاب ربّي...",
+      "id": 406,
+      "speaker": "Guest"
+    },
+    {
+      "clean_text": "خلطت عليك! — ما لا باس؟ — آي منين لا باس؟ يلزمني...",
+      "id": 407,
+      "speaker": "Patient"
+    },
+    {
+      "clean_text": "نحكيلك إيش صارلي، docteur! — اسمع خويا، أنا...",
+      "id": 408,
+      "speaker": "Patient"
+    },
+    {
+      "clean_text": "توا ما نجمش على خاطر عندي موعد لبرا، كان تحبّ...",
+      "id": 409,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "ارجع غدوة. — غدوة؟ غدوة شوف تخلط عليّ حيّ ولا...",
+      "id": 410,
+      "speaker": "Patient"
+    },
+    {
+      "clean_text": "ميّت، docteur! كان نحكيلك شنيّة اللّي في قلبي، لا ما...",
+      "id": 411,
+      "speaker": "Patient"
+    },
+    {
+      "clean_text": "هدّي روحك، هدّي روحك، هدّي روحك، هدّي...",
+      "id": 412,
+      "speaker": "Slimen"
+    }
+  ],
+  "scenes": [
+    {
+      "characters": [
+        "Fadhila",
+        "Amani"
+      ],
+      "end_sec": 843,
+      "location": "Slimen's House",
+      "start_sec": 818,
+      "summary_en": "At Slimen's house, the family prepares for the opening of Zina's beauty center. Amani talks about her salopette and asks when she will get a nice haircut (coupe), while Fadhila reminds her that her mother gave instructions for it and then urges everyone to hurry up, shower, and change their clothes because it is getting late.",
+      "summary_fr": "Chez Slimen, la famille se prépare pour l'ouverture du centre de beauté de Zina. Amani parle de sa salopette et demande quand elle aura une belle coupe, tandis que Fadhila lui rappelle les consignes de sa mère et presse tout le monde de se doucher et de se changer car il se fait tard.",
+      "tags": [
+        "getting ready",
+        "haircut",
+        "coupe",
+        "salopette",
+        "family preparation",
+        "ouverture centre",
+        "famille Labidi",
+        "تجهيز للحفلة",
+        "شوفلي حل",
+        "قصّة شعر",
+        "salopette amani",
+        "tunisian sitcom"
+      ],
+      "title_en": "Family Getting Ready and Haircut Talk at Slimen's House",
+      "title_fr": "Préparatifs en famille et discussion sur une coupe de cheveux"
+    },
+    {
+      "characters": [
+        "Zina",
+        "Guest"
+      ],
+      "end_sec": 906,
+      "location": "Zina's Beauty Center (Ennasr)",
+      "start_sec": 844,
+      "summary_en": "At Zina's new beauty center in Ennasr, a colleague introduces Myriam (Mimi), a Prima-trained esthetician who completed internships in Lebanon, Dubai, and Nice. Mimi details her expertise in makeup, coiffure, and a rare French specialty in African skin care (peau africaine) and makeup requiring five weeks of post-diploma study, convincing Zina's associate that Mimi is exactly who they need.",
+      "summary_fr": "Dans le nouveau centre de beauté de Zina à Ennasr, une collègue présente Myriam (Mimi), une esthéticienne formée à Prima ayant fait des stages au Liban, à Dubaï et à Nice. Mimi explique ses compétences en maquillage, coiffure et sa spécialité rare sur la peau africaine, ce qui convainc l'équipe de l'embaucher.",
+      "tags": [
+        "beauty center",
+        "esthetician",
+        "Mimi",
+        "peau africaine",
+        "maquillage",
+        "coiffure",
+        "centre de beauté",
+        "Ennasr",
+        "صالون تجميل",
+        "ماكياج",
+        "زينب",
+        "centre zina"
+      ],
+      "title_en": "Hiring Mimi the Esthetician at Zina's Beauty Center",
+      "title_fr": "Recrutement de Mimi l'esthéticienne au centre de Zina"
+    },
+    {
+      "characters": [
+        "Slimen",
+        "Sboui",
+        "Dalenda",
+        "Patient"
+      ],
+      "end_sec": 1025,
+      "location": "Slimen's Clinic",
+      "start_sec": 906,
+      "summary_en": "Outside Slimen's office, Sboui tries to eavesdrop on patient Chakib and teases Dalenda with a Sayidati magazine quote about first love, while Dalenda insists she crossed Chakib out in red ink. Inside, Slimen finishes Chakib's session for 40 dinars, then catches Sboui using a walkie-talkie (talkie-walkie) backwards to monitor his twin babies at home—meaning the twins have been listening to Sboui all morning through the émetteur-récepteur instead of Sboui hearing them.",
+      "summary_fr": "Devant le bureau de Slimen, Sboui tente d'écouter la séance du patient Chakib et taquine Dalenda avec une citation de Sayidati sur le premier amour, mais elle assure l'avoir rayé au stylo rouge. Après le départ de Chakib, Slimen découvre que Sboui utilise un talkie-walkie à l'envers pour surveiller ses jumeaux, si bien que les bébés l'entendent depuis le matin.",
+      "tags": [
+        "Slimen clinic",
+        "Chakib",
+        "Dalenda",
+        "walkie-talkie",
+        "talkie-walkie",
+        "twin babies",
+        "eavesdropping",
+        "consultation 40 dinars",
+        "توكي ووكي",
+        "شكيب ودلندة",
+        "عيادة سليمان",
+        "sboui talkie walkie"
+      ],
+      "title_en": "Chakib's Therapy Session and Sboui's Backwards Walkie-Talkie",
+      "title_fr": "Séance de Chakib et le talkie-walkie à l'envers de Sboui"
+    },
+    {
+      "characters": [
+        "Fadhila",
+        "Kalthoum",
+        "Amani",
+        "Guest"
+      ],
+      "end_sec": 1141,
+      "location": "Slimen's House",
+      "start_sec": 1026,
+      "summary_en": "Neighbor Kalthoum arrives exhausted after spending two days in the heat distributing flyers (prospectus) for Zina's new beauty shop, complaining that Zina thought Kalthoum's neighborhood was too far from Ennasr (حي النصر) for clients to visit. Neighbor Douja joins them and chats with Fadhila, who shares that Amani insisted she dress in something soirée-appropriate rather than a traditional fouta and blousa for the evening opening.",
+      "summary_fr": "La voisine Kalthoum arrive épuisée après avoir distribué pendant deux jours sous la chaleur des prospectus pour le salon de Zina, déplorant que Zina juge son quartier trop loin d'Ennasr. La voisine Douja arrive également et discute avec Fadhila, qui raconte qu'Amani a insisté pour qu'elle porte une tenue de soirée plutôt qu'une fouta et blousa.",
+      "tags": [
+        "Kalthoum",
+        "Douja",
+        "Fadhila",
+        "prospectus",
+        "flyers",
+        "Ennasr",
+        "fouta et blousa",
+        "tenue de soirée",
+        "كلثوم",
+        "فوطة وبلوزة",
+        "حي النصر",
+        "fadhila kalthoum"
+      ],
+      "title_en": "Kalthoum and Douja Visit Fadhila Before the Inauguration",
+      "title_fr": "Visite de Kalthoum et Douja chez Fadhila avant l'inauguration"
+    },
+    {
+      "characters": [
+        "Slimen",
+        "Dalenda"
+      ],
+      "end_sec": 1238,
+      "location": "Slimen's Clinic",
+      "start_sec": 1142,
+      "summary_en": "Slimen mentions Sboui and hopes Chokri isn't buried in debt, then firmly invites Dalenda to accompany him to Zina's beauty center inauguration that evening. Making a professional exception, Slimen tells Dalenda that her ex, Chakib, is genuinely unwell with regret over what he did and claims Chakib only turned to another woman because she is the opposite of tough Dalenda.",
+      "summary_fr": "Slimen évoque Sboui et espère que Chokri n'est pas noyé dans les dettes, puis invite fermement Dalenda à l'accompagner le soir même à l'inauguration du centre de Zina. Faisant une exception professionnelle, il confie à Dalenda que Chakib regrette profondément son erreur et s'est tourné vers une autre femme à cause du caractère difficile de Dalenda.",
+      "tags": [
+        "Slimen and Dalenda",
+        "invitation",
+        "inauguration",
+        "Chakib therapy",
+        "regret",
+        "Chokri debts",
+        "exception professionnelle",
+        "دلندة وشكيب",
+        "تدشين زينب",
+        "سليمان ودلندة",
+        "slimen dalenda",
+        "chakib"
+      ],
+      "title_en": "Slimen Invites Dalenda to the Opening and Discusses Chakib",
+      "title_fr": "Slimen invite Dalenda à l'inauguration et évoque le cas de Chakib"
+    },
+    {
+      "characters": [
+        "Sboui",
+        "Beji"
+      ],
+      "end_sec": 1344,
+      "location": "Café",
+      "start_sec": 1239,
+      "summary_en": "Over shisha and coffee at a café, Sboui tells Beji Matrix that Zina is throwing a massive inauguration (تدشين) in Ennasr with over 100 guests, yet neither of them was invited. Beji says people exclude him because they consider him a bad-luck jinx (عطبة), while Sboui dismisses the rumor as nonsense, blaming his own lifelong bad luck (التابعة) and scoffing that they don't belong in fancy Ennasr salons anyway.",
+      "summary_fr": "Au café autour d'une chicha et d'un café, Sboui raconte à Béji Matrix que Zina organise une grande inauguration à Ennasr avec plus de 100 invités, sans les convier. Béji pense être écarté parce qu'on le dit porte-malheur (atba), mais Sboui rejette cette idée, plaisantant sur sa propre malchance et affirmant qu'ils ne sont pas faits pour les salons chics d'Ennasr.",
+      "tags": [
+        "Beji Matrix",
+        "Sboui",
+        "café",
+        "shisha",
+        "bad luck jinx",
+        "atba",
+        "not invited",
+        "porte-malheur",
+        "الباجي ماتريكس",
+        "شيشة وقهوة",
+        "عطبة",
+        "beji sboui cafe"
+      ],
+      "title_en": "Sboui and Beji Matrix Complain About Not Being Invited",
+      "title_fr": "Sboui et Béji Matrix se plaignent de ne pas être invités"
+    },
+    {
+      "characters": [
+        "Sboui",
+        "Azza"
+      ],
+      "end_sec": 1438,
+      "location": "Sboui's House",
+      "start_sec": 1345,
+      "summary_en": "Sboui comes home asking Azza for lunch and calls their twin babies \"two sirens/horns\" (زوز أبواق), prompting Azza to scold him and insist he call them little ones or bébés. When Sboui insists on bringing the twins to the opening, Azza refuses to take them in the heat inside a taxi, vividly acting out how hard it is to hold the babies, the bag, and brace against the dashboard so your head doesn't slam into the windshield on every sudden brake.",
+      "summary_fr": "Sboui rentre déjeuner et surnomme leurs jumeaux « deux sirènes », ce qui agace Azza qui exige qu'il les appelle ses bébés. Comme Sboui veut les emmener à l'inauguration, Azza refuse de les sortir sous la chaleur en taxi, décrivant la galère de tenir les bébés et le sac tout en se retenant au tableau de bord pour ne pas cogner le pare-brise à chaque coup de frein.",
+      "tags": [
+        "Azza and Sboui",
+        "twins",
+        "bébés",
+        "taxi heat",
+        "tableau de bord",
+        "pare-brise",
+        "lunch",
+        "عزة والسبوعي",
+        "التوأم",
+        "تاكسي والسخانة",
+        "azza sboui babies",
+        "zouj abwaq"
+      ],
+      "title_en": "Sboui and Azza Argue Over Taking the Twins in a Taxi",
+      "title_fr": "Dispute entre Sboui et Azza sur le trajet en taxi avec les jumeaux"
+    },
+    {
+      "characters": [
+        "Zina",
+        "Guest"
+      ],
+      "end_sec": 1480,
+      "location": "Zina's Beauty Center (Ennasr)",
+      "start_sec": 1439,
+      "summary_en": "Zina shares her lifelong dream of owning a business and standing behind her cash register (la caisse), officially welcoming Mimi to her beauty center team. When Zina asks where Foufa is, she is outraged to learn Foufa went to get her hair styled at a competitor's salon on the very day of Zina's own beauty center inauguration.",
+      "summary_fr": "Zina confie qu'elle a toujours rêvé de tenir son propre projet derrière sa caisse et accueille officiellement Mimi dans son équipe. En demandant où est Foufa, elle est scandalisée d'apprendre que celle-ci est partie se faire coiffer dans un autre salon le jour même de l'inauguration de leur centre.",
+      "tags": [
+        "Zina beauty center",
+        "Mimi hired",
+        "la caisse",
+        "Foufa scandal",
+        "rival salon",
+        "hairstyle",
+        "inauguration day",
+        "فوفة",
+        "مشطة في سنتر آخر",
+        "زينب وميمي",
+        "zina caisse",
+        "foufa salon"
+      ],
+      "title_en": "Zina Welcomes Mimi and Learns Foufa Went to Another Salon",
+      "title_fr": "Zina accueille Mimi et découvre que Foufa est allée chez un concurrent"
+    },
+    {
+      "characters": [
+        "Fadhila",
+        "Amani",
+        "Fatma"
+      ],
+      "end_sec": 1537,
+      "location": "Slimen's House",
+      "start_sec": 1481,
+      "summary_en": "Fadhila showers Amani and Fatma with traditional blessings and threatens to ululate (تزغرط) over their outfits, while the girls complain and joke about looking like a folklore heritage troupe opening. Fadhila defends the look by saying heritage always comes back in fashion (mode) and mentions Douja's suggestion to include something traditional alongside the buffet as it is time to leave.",
+      "summary_fr": "Fadhila bénit Amani et Fatma et menace de lancer des youyous devant leurs tenues, tandis que les filles râlent en demandant si elles inaugurent une troupe folklorique. Fadhila affirme que le patrimoine revient toujours à la mode et rappelle l'idée de Douja d'ajouter une touche traditionnelle avec le buffet alors que l'heure approche.",
+      "tags": [
+        "traditional outfits",
+        "Amani and Fatma",
+        "Fadhila ululations",
+        "heritage troupe",
+        "mode",
+        "buffet",
+        "youyous",
+        "تراث وموضة",
+        "زغرودة فضيلة",
+        "أماني وفاطمة",
+        "traditionnel buffet",
+        "tunisian dress"
+      ],
+      "title_en": "Amani and Fatma Complain About Wearing Traditional Outfits",
+      "title_fr": "Amani et Fatma se plaignent de leurs tenues traditionnelles"
+    },
+    {
+      "characters": [
+        "Slimen",
+        "Sboui",
+        "Guest",
+        "Patient"
+      ],
+      "end_sec": 1615,
+      "location": "Slimen's Clinic",
+      "start_sec": 1538,
+      "summary_en": "Guest Si Tayeb arrives at Slimen's clinic to drive him to Zina's opening in his air-conditioned car, though Slimen insists taxis are plentiful. Slimen then learns Sboui didn't leave his twins alone—he brought them right into the waiting hall to come along—and Sboui eagerly asks to ride in and drive Si Tayeb's car, just as a desperate patient rushes in begging Slimen to hear his plight immediately before tomorrow.",
+      "summary_fr": "Si Tayeb passe à la clinique pour emmener Slimen à l'inauguration dans sa voiture climatisée, bien que Slimen dise que les taxis abondent. Slimen découvre alors que Sboui a amené ses jumeaux dans le hall pour partir avec eux, et Sboui rêve de conduire la voiture de Si Tayeb, juste avant qu'un patient paniqué ne fasse irruption en suppliant Slimen de l'écouter sur-le-champ.",
+      "tags": [
+        "Si Tayeb",
+        "air-conditioned car",
+        "climatiseur",
+        "Sboui twins",
+        "Slimen clinic",
+        "panicked patient",
+        "emergency consultation",
+        "سي الطيب",
+        "كرهبة مكيفة",
+        "مريض مستعجل",
+        "si tayeb car",
+        "sboui kids clinic"
+      ],
+      "title_en": "Si Tayeb's Air-Conditioned Car, Sboui's Twins, and a Panicked Patient",
+      "title_fr": "La voiture climatisée de Si Tayeb, les jumeaux de Sboui et un patient affolé"
+    }
+  ]
+}

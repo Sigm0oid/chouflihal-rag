@@ -1,0 +1,1221 @@
+{
+  "lines": [
+    {
+      "clean_text": "شوف شوف شوف، شوف لي حل، شوف لي حل، شوف شوف",
+      "id": 1,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "شوف، شوف لي حل، شوف لي حل، شوف شوف، شوف شوف",
+      "id": 2,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "لي حل، شوف لي حل، شوف شوف شوف، شوف لي حل",
+      "id": 3,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "شوف لي حل، شوف لي حل، شوف شوف حل، شوف لي حل",
+      "id": 5,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "شوف شوف حل، شوف لي حل",
+      "id": 6,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "شوف، شوف لي حل",
+      "id": 7,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "شوف شوف شوف، شوف حل، شوف حل، شوف شوف شوف",
+      "id": 9,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "شوف حل، شوف حل، شوف شوف شوف، شوف لي حل، شوف",
+      "id": 10,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "حل، شوف شوف شوف، شوف حل",
+      "id": 11,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "شوف شوف، شوف لي، شوف لي",
+      "id": 13,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "حل، شوف شوف، شوف لي، شوف",
+      "id": 14,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "حل، شوف شوف شوف شوف",
+      "id": 15,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "حل، شوف شوف شوف، شوف لي",
+      "id": 16,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "حل، شوف شوف شوف",
+      "id": 18,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "شوف شوف، شوف لي، شوف شوف، شوف لي، شوف لي",
+      "id": 19,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "حل، شوف شوف، شوف لي، شوف شوف، شوف لي، شوف شوف",
+      "id": 20,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "شوف لي، شوف لي",
+      "id": 21,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "حل، شوف شوف، شوف لي، شوف شوف، شوف لي، شوف شوف",
+      "id": 22,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "شوف لي، شوف لي",
+      "id": 23,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "حل، شوف شوف، شوف لي، شوف شوف، شوف لي، شوف شوف",
+      "id": 24,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "شوف لي، شوف لي حل",
+      "id": 25,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "أختي زينب، قالوا غدوة فيشتة، إحنا نخدموا؟",
+      "id": 26,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "مالا إيه، إحنا خدمتنا تكثر أكثر...",
+      "id": 27,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "الفيشتة هكة دبّرتها، غدوة فيشتة وبعد غدوة",
+      "id": 28,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "سبت، شرّاد يعمل بـ... معناها غدوة كان جا أحد...",
+      "id": 29,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "يا خويا لا، بابا إحنا نخدموا واللي يجي يخلص",
+      "id": 30,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "في الجرّة!",
+      "id": 31,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "اللي ما يجيش نهار وقع فيه فيشتة ما يخلصوش!",
+      "id": 32,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "يا عمي الفيشتة هذي chômée، كان جا يخلص ما جاش ما يخلصش!",
+      "id": 33,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "خالص ولا موش خالص، الفيشتة فيشتة، وشخصيا",
+      "id": 34,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "ما نفلّت حتى...",
+      "id": 35,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "فيشتتكم نتوما، أما غدوة لا، عندي ضيف!",
+      "id": 36,
+      "speaker": "Zina"
+    },
+    {
+      "clean_text": "ضيف شكون؟ فاكر ولد خالتي!",
+      "id": 37,
+      "speaker": "Zina"
+    },
+    {
+      "clean_text": "تتفكر هذاك متاع الكندا؟ هذاك هو، كلمني",
+      "id": 38,
+      "speaker": "Zina"
+    },
+    {
+      "clean_text": "البارح وقاللي اللي هو جا لتونس باش يعدّي",
+      "id": 39,
+      "speaker": "Zina"
+    },
+    {
+      "clean_text": "أيامات vacances، وكي سمع بينا عملنا دار جديدة",
+      "id": 40,
+      "speaker": "Zina"
+    },
+    {
+      "clean_text": "حب يجي يباركلنا ويعدّي بحذانا أيامات. شنوة؟",
+      "id": 41,
+      "speaker": "Zina"
+    },
+    {
+      "clean_text": "باش يعدّي بحذانا أيامات زينوبة ولد خالتك؟",
+      "id": 42,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "هذاك اللي يعيش لبرّا وجا يقيل في بيتي",
+      "id": 43,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "ويموت على كسكسيّي؟ هذاك هو أمي فضيلة، تبارك",
+      "id": 44,
+      "speaker": "Zina"
+    },
+    {
+      "clean_text": "الله عليه. آه تفكرتو، ماهو حليلتو متربي",
+      "id": 45,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "ولاباس. هذاك هو، ما حسّيتوش",
+      "id": 46,
+      "speaker": "Zina"
+    },
+    {
+      "clean_text": "راجل fin وكيف وتنساه؟ تعرفيش كيفاش madame",
+      "id": 47,
+      "speaker": "Zina"
+    },
+    {
+      "clean_text": "زينب، ياخي غدوة جايين نخدموا؟ ما",
+      "id": 48,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "تسالش madame جنات، ماشي نجيب زوج بانيني،",
+      "id": 49,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "واحد لأنا وواحد لميمي، تحب حاجة؟ شنو هو",
+      "id": 50,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "البانيني؟ آه، نوع متاع سندويتش بنين ورهيف ومطبّق",
+      "id": 51,
+      "speaker": "Janet"
+    },
+    {
+      "clean_text": "وفيه فرماج يذوب!",
+      "id": 52,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "تحكي على المطبّقة؟ يا ذنوبي كان الطليان جابوهم مطبّقة!",
+      "id": 53,
+      "speaker": "Janet"
+    },
+    {
+      "clean_text": "madame جنات، موش لازم، أنا ماكلة الشارع ما نحبّهاش.",
+      "id": 54,
+      "speaker": "Janet"
+    },
+    {
+      "clean_text": "هاه، ماكلة الشارع ما تحبّهاش ولا مصروف؟",
+      "id": 55,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "ها الماكلة قالّك تسمّن وأنا نحب نقعد ضعيفة هكة.",
+      "id": 56,
+      "speaker": "Janet"
+    },
+    {
+      "clean_text": "شنوة ضعيفة madame جنات؟ تقول...",
+      "id": 57,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "mannequin!",
+      "id": 58,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "جدّ؟ قولي لها إن شاء الله بالشفاء. يعيشك كلثوم.",
+      "id": 59,
+      "speaker": "Kalthoum"
+    },
+    {
+      "clean_text": "على عزوزتي، ياخي لتوا ما هزّيتش...",
+      "id": 60,
+      "speaker": "Zina"
+    },
+    {
+      "clean_text": "دبّرتك تحب تكمل فطورنا؟ أنا بالعكس عزيزتي، نحب نوصّل عليك الطبق باش مرتي ما تتعبش.",
+      "id": 61,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "نحب نوصّل عليك...",
+      "id": 62,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "الطبق باش مرتي ما تتعبش!",
+      "id": 63,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "هكة، هك الشيع اللي طيّحت الطبق من إيديا، ياخي شبيك شبيك؟",
+      "id": 64,
+      "speaker": "Zina"
+    },
+    {
+      "clean_text": "باش تنحي الوير متاعك؟ سمعتها أمي سمعتك، باش تمطر عليا حتى إنت؟",
+      "id": 65,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "ساعات تكثرلها، طرف فايدة ما تكسبهاش!",
+      "id": 66,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "يا سي سليمان وينو؟ هاو خرج يعفس في...",
+      "id": 67,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "الطاجين يا قعر! شنو هو هذا، منين تجيب في هالكلام؟ جاب ربي مزالنا نحكيو على...",
+      "id": 68,
+      "speaker": "Zina"
+    },
+    {
+      "clean_text": "طاجين يا قعر! شنو هو هذا، منين تجيب في هالكلام؟ جاب ربي مزالنا نحكيو على...",
+      "id": 69,
+      "speaker": "Zina"
+    },
+    {
+      "clean_text": "هالكلام، جاب ربي مزالنا نحكيو على...",
+      "id": 70,
+      "speaker": "Zina"
+    },
+    {
+      "clean_text": "الضياف كلهم، حضرتش فضيلة...",
+      "id": 71,
+      "speaker": "Zina"
+    },
+    {
+      "clean_text": "باركم في الطاولة!",
+      "id": 72,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "بسم الله، يظهرلي كل جذور، ثمة جذور أقوى منو!",
+      "id": 73,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "ثمة جذور أقوى منو.",
+      "id": 74,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "يا راجل شبيك شبيك؟ ما تقوليش غاير في ها العمر!",
+      "id": 75,
+      "speaker": "Zina"
+    },
+    {
+      "clean_text": "نعم؟ نعم أنا غاير؟ السيّد هذاك ما نحملوش هكة من عند ربي، سمّيك!",
+      "id": 76,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "السيّد هذاك ما نحملوش هكة من عند ربي، سمّيك!",
+      "id": 77,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "ما يسالش، خوذ بخاطري وافرح بيه، ما أنا كل weekend وأنا فرحانة بعيلتك، يلا غدوة بعد غدوة نخدم، افرح بيه إنت في عقلك. salut، أهلا!",
+      "id": 78,
+      "speaker": "Zina"
+    },
+    {
+      "clean_text": "weekend وأنا فرحانة بعيلتك، يلا غدوة بعد غدوة نخدم، افرح بيه إنت في عقلك.",
+      "id": 79,
+      "speaker": "Zina"
+    },
+    {
+      "clean_text": "غدوة نخدم، افرح بيه إنت في عقلك. salut، أهلا!",
+      "id": 80,
+      "speaker": "Zina"
+    },
+    {
+      "clean_text": "ياخي وينكم وقت الفطور؟ فطرنا عند التركي!",
+      "id": 81,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "ما فكّمش البيتزات متاع البلاد باش ترسّي نصرف على ترك؟ يا بابا متاع الشاورما عندو sauce بالثوم تقتل!",
+      "id": 82,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "نصرف على ترك؟ يا بابا متاع الشاورما عندو sauce بالثوم تقتل!",
+      "id": 83,
+      "speaker": "Fatma"
+    },
+    {
+      "clean_text": "sauce بالثوم تقتل! ابعد عليا، ابعد عليا، ما نحملش ريحة الثوم!",
+      "id": 84,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "شبيه بابا؟ شنوة ماما، إنت غشّشتيه؟",
+      "id": 85,
+      "speaker": "Fatma"
+    },
+    {
+      "clean_text": "لا، بوك متنرفّز على خاطر غدوة فيشتة وهو يخدم، خدمة خدمة!",
+      "id": 86,
+      "speaker": "Zina"
+    },
+    {
+      "clean_text": "يخدم، خدمة خدمة. إنت وقتاش ناوي باش تتلهى بينا يا بابا؟ ننصحك بابا، بربي استغل الأوقات الحلوة اللي قعدنا مع بعضنا!",
+      "id": 87,
+      "speaker": "Amani"
+    },
+    {
+      "clean_text": "يا بابا ننصحك، بربي استغل الأوقات الحلوة اللي قعدنا مع بعضنا!",
+      "id": 88,
+      "speaker": "Amani"
+    },
+    {
+      "clean_text": "غدوة نعرسو، نهزّو حوايجنا على راسنا ونخرجو من هالدار!",
+      "id": 89,
+      "speaker": "Amani"
+    },
+    {
+      "clean_text": "على راسنا ونخرجو من هالدار!",
+      "id": 90,
+      "speaker": "Amani"
+    },
+    {
+      "clean_text": "تهنّاو الزوز، ما فمّاش عرس إلا ما تكملوا قرايتكم! بربي قولولي أنتما الزوز توا، أنا كي نكبر ونولّي راجل شايب تقبلوا تسكّنوني بحذاكم؟",
+      "id": 91,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "تكملوا قرايتكم! بربي قولولي أنتما الزوز توا، أنا كي نكبر ونولّي راجل شايب تقبلوا تسكّنوني بحذاكم؟",
+      "id": 92,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "أنا كي نكبر ونولّي راجل شايب تقبلوا تسكّنوني بحذاكم؟",
+      "id": 93,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "أنا كان تزيدني في المصروف مرحبا بيك على راسي وعيني!",
+      "id": 94,
+      "speaker": "Fatma"
+    },
+    {
+      "clean_text": "على راسي وعيني! bon بابا، وأنا ماني ناوية نعيش في كندا، كان تطيق البرد مرحبا بيك بحذايا!",
+      "id": 95,
+      "speaker": "Amani"
+    },
+    {
+      "clean_text": "نعيش في كندا، كان تطيق البرد مرحبا بيك بحذايا!",
+      "id": 96,
+      "speaker": "Amani"
+    },
+    {
+      "clean_text": "لا يعيش بنتي، merci beaucoup، أنا الكندا موش جوّي.",
+      "id": 97,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "دق على عينكم نحسبو ملوّح؟ تهنى بابا، تولّي في قفّة من الريش! شايب كيفي؟ أنا ما نخليك بدني حي، أنا زادة ما نلوّحكش، نتلهى بيك!",
+      "id": 98,
+      "speaker": "Amani"
+    },
+    {
+      "clean_text": "تولّي في قفّة من الريش! شايب كيفي؟ أنا ما نخليك بدني حي، أنا زادة ما نلوّحكش، نتلهى بيك!",
+      "id": 99,
+      "speaker": "Fatma"
+    },
+    {
+      "clean_text": "نخليك بدني حي، أنا زادة ما نلوّحكش، نتلهى بيك!",
+      "id": 100,
+      "speaker": "Amani"
+    },
+    {
+      "clean_text": "يعذّبك أخويا ولا كسّر، يا ميمتي على وليدي ما أحنّو!",
+      "id": 101,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "تفضّلي أختي.",
+      "id": 102,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "بالشفاء، صحّة الكسكروت!",
+      "id": 103,
+      "speaker": "Janet"
+    },
+    {
+      "clean_text": "سامحني، البانيني وهذاك بانيني هو؟ تعرف كان يسمع الطلياني اللي في حي النصر يعمل في بانيني بالطاجين، والله إلا ما يدورها لبلابي بالـ parmesan وباش ياخذو بالثار متاعهم!",
+      "id": 104,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "يسمع الطلياني اللي في حي النصر يعمل في بانيني بالطاجين، والله إلا ما يدورها لبلابي بالـ parmesan وباش ياخذو بالثار متاعهم!",
+      "id": 105,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "بالطاجين، والله إلا ما يدورها لبلابي بالـ parmesan وباش ياخذو بالثار متاعهم! قل لي، ياخي نانا مازالت تفطر؟ ناناك فارشة منديلة فوق الطاولة متاع الـ massage ودومّارك ريت ماو كان تسمع madame زينب إلا ما تغشّش، وكان ما تسبّش الصب... إنت madame زينب كيفاش تسمع هي؟",
+      "id": 106,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "قل لي، ياخي نانا مازالت تفطر؟ ناناك فارشة منديلة فوق الطاولة متاع الـ massage ودومّارك ريت ماو كان تسمع madame زينب إلا ما تغشّش، وكان ما تسبّش الصب... إنت madame زينب كيفاش تسمع هي؟",
+      "id": 107,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "لي ياخي نانا مازالت تفطر؟ ناناك فارشة منديلة فوق الطاولة متاع الـ massage!",
+      "id": 108,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "منديلة فوق الطاولة متاع الـ massage ودومّارك ريت ماو كان تسمع madame زينب إلا ما تغشّش!",
+      "id": 109,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "ماو كان تسمع madame زينب إلا ما تغشّش، وكان ما تسبّش الصباح... إنت madame زينب كيفاش تسمع هي؟",
+      "id": 110,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "إنت madame زينب كيفاش تسمع هي؟",
+      "id": 111,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "آه كملت فطورك؟ بنين ياسر البانيني يقتل! إن شاء الله يعمل intoxication ما يقتل، خاطر نخاف عليك أختي، وهاك الـ mayonnaise اللي فيه راهو هك كعبة الـ cholestérol!",
+      "id": 112,
+      "speaker": "Janet"
+    },
+    {
+      "clean_text": "شاء الله يعمل intoxication ما يقتل، خاطر نخاف عليك أختي، وهاك الـ mayonnaise اللي فيه راهو هك كعبة الـ cholestérol!",
+      "id": 113,
+      "speaker": "Janet"
+    },
+    {
+      "clean_text": "عليك أختي، وهاك الـ mayonnaise اللي فيه راهو هك كعبة الـ cholestérol!",
+      "id": 114,
+      "speaker": "Janet"
+    },
+    {
+      "clean_text": "كعبة الـ cholestérol!",
+      "id": 115,
+      "speaker": "Janet"
+    },
+    {
+      "clean_text": "madame، تفضّلي الـ cabine.",
+      "id": 116,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "آ سي ميدو، العباد راهم يقولوا cabine، هذيك بالفرونسي يقولوا cabine، نحنا بالدارجة نقولوا كابينة! نوخروا بكري و surtout هذوكا... اشكون؟ امشي اخدم على روحك!",
+      "id": 117,
+      "speaker": "Janet"
+    },
+    {
+      "clean_text": "cabine، هذيك بالفرونسي يقولوا cabine، نحنا بالدارجة نقولوا كابينة! نوخروا بكري و surtout هذوكا... اشكون؟ امشي اخدم على روحك!",
+      "id": 118,
+      "speaker": "Janet"
+    },
+    {
+      "clean_text": "بالدارجة نقولوا كابينة، نوخروا بكري و surtout هذوكا... اشكون؟ امشي اخدم على روحك!",
+      "id": 119,
+      "speaker": "Janet"
+    },
+    {
+      "clean_text": "هذوكا... اشكون؟ امشي اخدم على روحك!",
+      "id": 120,
+      "speaker": "Janet"
+    },
+    {
+      "clean_text": "خلّ نمشي للصالة أنا نحاول نهضم، كليت يحبّلي ساعتين على الـ tapis!",
+      "id": 121,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "يحبّلي ساعتين على الـ tapis!",
+      "id": 122,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "أهلا عس... أهلا أختي زينب، حقا قالتلك مريم لازمنا نشريو الحرقوس خاطر قريب يوفى. هزّي مية آلاف من الـ caisse واشري من الأسواق أما نهار الاثنين حتى نروح للبلاصة عيشي. والـ weekend وين ناوية تعدّيه؟",
+      "id": 123,
+      "speaker": "Azza"
+    },
+    {
+      "clean_text": "مريم لازمنا نشريو الحرقوس خاطر قريب يوفى. هزّي مية آلاف من الـ caisse واشري من الأسواق أما نهار الاثنين حتى نروح للبلاصة عيشي. والـ weekend وين ناوية تعدّيه؟",
+      "id": 124,
+      "speaker": "Azza"
+    },
+    {
+      "clean_text": "مية آلاف من الـ caisse واشري من الأسواق أما نهار الاثنين حتى نروح للبلاصة عيشي. والـ weekend وين ناوية تعدّيه؟",
+      "id": 125,
+      "speaker": "Zina"
+    },
+    {
+      "clean_text": "نهار الاثنين حتى نروح للبلاصة عيشي. والـ weekend وين ناوية تعدّيه؟ مع أمي فضيلة، ربي يفضلها!",
+      "id": 126,
+      "speaker": "Zina"
+    },
+    {
+      "clean_text": "مع أمي فضيلة، ربي يفضلها، شدّت فيها صحيح، أنا والسبوعي باش نعدّيو أيامات الفيشتة بحذاها...",
+      "id": 127,
+      "speaker": "Azza"
+    },
+    {
+      "clean_text": "شدّت فيها صحيح، أنا والسبوعي باش نعدّيو أيامات الفيشتة بحذاها...",
+      "id": 128,
+      "speaker": "Azza"
+    },
+    {
+      "clean_text": "أيامات الفيشتة بحذاها...",
+      "id": 129,
+      "speaker": "Azza"
+    },
+    {
+      "clean_text": "هكة؟ ما تقوليش نانتك ناوية تعدّي الفيشتة بحذانا؟",
+      "id": 130,
+      "speaker": "Zina"
+    },
+    {
+      "clean_text": "نانا لا لا، ما حبّتش، قالت يا فضيلة مادام أختي زينب ما استدعتنيش نحشم نعدّي أيام على فرد جنب!",
+      "id": 131,
+      "speaker": "Azza"
+    },
+    {
+      "clean_text": "أختي زينب ما استدعتنيش نحشم نعدّي أيام على فرد جنب، ياخي أمي فضيلة شدّت فيها صحيح قالتلها...",
+      "id": 132,
+      "speaker": "Azza"
+    },
+    {
+      "clean_text": "فرد جنب، ياخي أمي فضيلة شدّت فيها صحيح قالتلها...",
+      "id": 133,
+      "speaker": "Azza"
+    },
+    {
+      "clean_text": "ياخي أمي فضيلة شدّت فيها صحيح قالتلها... شنوة؟ إنت شنوة؟ هي ولاّت توافقت؟ عقد الله عينكم!",
+      "id": 134,
+      "speaker": "Azza"
+    },
+    {
+      "clean_text": "شنوة؟ إنت شنوة؟ هي ولاّت توافقت؟ عقد الله عينكم!",
+      "id": 135,
+      "speaker": "Zina"
+    },
+    {
+      "clean_text": "مريم ويني؟ مع client؟",
+      "id": 136,
+      "speaker": "Zina"
+    },
+    {
+      "clean_text": "هذيك شافتك إنت جيت هربت بجلدها، خافت لا تسبّلها في مشكلة.",
+      "id": 137,
+      "speaker": "Azza"
+    },
+    {
+      "clean_text": "لا تسبّلها في مشكلة. علاش بيا أنا مشاكلي؟",
+      "id": 138,
+      "speaker": "Zina"
+    },
+    {
+      "clean_text": "لا، أنا ما قلتش مشاكلك، أما تطلع بطلعات أنجب جباع الشواطن ما يستنبطوهومش!",
+      "id": 139,
+      "speaker": "Azza"
+    },
+    {
+      "clean_text": "جباع الشواطن ما يستنبطوهومش!",
+      "id": 140,
+      "speaker": "Azza"
+    },
+    {
+      "clean_text": "ما يستنبطوهومش!",
+      "id": 141,
+      "speaker": "Azza"
+    },
+    {
+      "clean_text": "صحيح، ميدو مش حاجتك بيه؟ هاوكا في الـ salle de sport يهضم في كعيبة بانيني!",
+      "id": 142,
+      "speaker": "Azza"
+    },
+    {
+      "clean_text": "معاه؟ هاوكا في الـ salle de sport يهضم في كعيبة بانيني!",
+      "id": 143,
+      "speaker": "Azza"
+    },
+    {
+      "clean_text": "كعيبة بانيني!",
+      "id": 144,
+      "speaker": "Azza"
+    },
+    {
+      "clean_text": "ميدو! حاجتي بيك! اقعد غادي، خلي نـ disjoncter الـ machine!",
+      "id": 145,
+      "speaker": "Zina"
+    },
+    {
+      "clean_text": "ميدو نحب نطلب منك حاجة... موش فلوس، شتفضّل؟ إيش بيك؟ نحبك تنقّصلي شوية جراير!",
+      "id": 146,
+      "speaker": "Janet"
+    },
+    {
+      "clean_text": "موش فلوس، شتفضّل؟ إيش بيك؟ نحبك تنقّصلي شوية جراير!",
+      "id": 147,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "تنقّصلي شوية جراير! أي عزوز ما تلهى في... قال شنوة أنا مانيش fine!",
+      "id": 148,
+      "speaker": "Janet"
+    },
+    {
+      "clean_text": "قال شنوة أنا مانيش fine! أي عندها الحق، ماكش fine جملة! بون شو مدخلني شو مدخلك، ما جيتك تجرّني وتعلّمني شوية finesse!",
+      "id": 149,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "fine جملة! bon شو مدخلني شو مدخلك، ما جيتك تجرّني وتعلّمني شوية finesse!",
+      "id": 150,
+      "speaker": "Janet"
+    },
+    {
+      "clean_text": "تجرّني وتعلّمني شوية finesse! يا بنتي إيش بيك متنرفزة؟ إنت نوبّوك نبدّلك قلب وشوف وشوف!",
+      "id": 151,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "إيش بيك متنرفزة؟ إنت نوبّوك نبدّلك قلب وشوف وشوف!",
+      "id": 152,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "وشوف وشوف!",
+      "id": 153,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "ميدو، فهمتني عاد أختي فوفا، خويا سليمان ماك تعرفو قديش يغيّر من فاكر! هي قالتلو جاي وهو وجهو تقول شليح ما بيناتهم، أي حتى أختي زينب على الأعصاب!",
+      "id": 154,
+      "speaker": "Azza"
+    },
+    {
+      "clean_text": "ماك تعرفو قديش يغيّر من فاكر! هي قالتلو جاي وهو وجهو تقول شليح ما بيناتهم، أي حتى أختي زينب على الأعصاب!",
+      "id": 155,
+      "speaker": "Azza"
+    },
+    {
+      "clean_text": "وهو وجهو تقول شليح ما بيناتهم، أي حتى أختي زينب على الأعصاب!",
+      "id": 156,
+      "speaker": "Azza"
+    },
+    {
+      "clean_text": "زينب على الأعصاب! اسمع إيش بتحكي لين حكيت لك يا غلبة، تعرفيني نعاود حديث هنا؟",
+      "id": 157,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "لك يا غلبة، تعرفيني نعاود حديث هنا؟",
+      "id": 158,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "هنا؟",
+      "id": 159,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "جيت؟ أهلا وسهلا، أهلا، ça va لاباس؟",
+      "id": 160,
+      "speaker": "Zina"
+    },
+    {
+      "clean_text": "هاني، زينوبة بالحق لاحمة بينك وبين سليمان؟",
+      "id": 161,
+      "speaker": "Guest"
+    },
+    {
+      "clean_text": "شكون اللي قاللك؟ عزة؟ شنوة لاحمة؟ سيادتو متنرفز، كيفاش أنا قلتلو نحب mon cousin يجي يعدّي بحذانا أيامات...",
+      "id": 162,
+      "speaker": "Zina"
+    },
+    {
+      "clean_text": "متنرفز، كيفاش أنا قلتلو نحب mon cousin يجي يعدّي بحذانا أيامات...",
+      "id": 163,
+      "speaker": "Zina"
+    },
+    {
+      "clean_text": "يعدّي بحذانا أيامات... زينوبة، فاكر ماهوش cousin متاع الـ cousins الكل، مش يحب عليك؟ حكاية قديمة وفاتت!",
+      "id": 164,
+      "speaker": "Guest"
+    },
+    {
+      "clean_text": "متاع الـ cousins الكل، مش يحب عليك؟ حكاية قديمة وفاتت!",
+      "id": 165,
+      "speaker": "Zina"
+    },
+    {
+      "clean_text": "وفاتت! لا وزيد أمي فضيلة لمّتلي العرش متاعها الكل باش يعدّي بحذانا أيامات الفيشتة، وأنا حاجتي بالبلاصة نظيفة!",
+      "id": 166,
+      "speaker": "Zina"
+    },
+    {
+      "clean_text": "الكل باش يعدّي بحذانا أيامات الفيشتة، وأنا حاجتي بالبلاصة نظيفة!",
+      "id": 167,
+      "speaker": "Zina"
+    },
+    {
+      "clean_text": "بالبلاصة نظيفة!",
+      "id": 168,
+      "speaker": "Zina"
+    },
+    {
+      "clean_text": "نظيفة، ريت ماه؟ ريت، لا وتوا كنت نحكي معاه في التليفون، تعرف تجاوبني؟ جاوبك؟ قاللي هوما touristes باش يلقاو بيوت فارغة يلزمهم يعملو réservation على الأقل قبل بستّة أشهر!",
+      "id": 169,
+      "speaker": "Zina"
+    },
+    {
+      "clean_text": "التليفون، تعرف تجاوبني؟ جاوبك؟ قاللي هوما touristes باش يلقاو بيوت فارغة يلزمهم يعملو réservation على الأقل قبل بستّة أشهر!",
+      "id": 170,
+      "speaker": "Zina"
+    },
+    {
+      "clean_text": "touristes باش يلقاو بيوت فارغة يلزمهم يعملو réservation على الأقل قبل بستّة أشهر!",
+      "id": 171,
+      "speaker": "Zina"
+    },
+    {
+      "clean_text": "réservation على الأقل قبل بستّة أشهر! كي تفطر ما تحطّش مرافقك على الطاولة، هكة موش باهي!",
+      "id": 172,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "تحطّش مرافقك على الطاولة، هكة موش باهي، وكي تاكل وتمضغ ما تمرقش بلق بلق بلق، c'est pas poli، تفهمنا؟",
+      "id": 173,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "تاكل وتمضغ ما تمرقش بلق بلق بلق، c'est pas poli، تفهمنا؟ كي تثاوب ولا تضحك، رعما كان فيك، ركّز معايا، زيد تحطهم هكة، فهمنا؟",
+      "id": 174,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "c'est pas poli، تفهمنا؟ كي تثاوب ولا تضحك، رعما كان فيك، ركّز معايا، زيد تحطهم هكة، فهمنا؟",
+      "id": 175,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "ركّز معايا، زيد تحطهم هكة، فهمنا؟",
+      "id": 176,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "هكة، فهمنا؟ merci عليك وإن شاء الله ربي ما يمسّ منهم حتى وحدة، اقعد غادي ترّس، خلّ نجرب نحكيلك نكتة ونشوف كيفاش تضحك!",
+      "id": 177,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "منهم حتى وحدة، اقعد غادي ترّس، خلّ نجرب نحكيلك نكتة ونشوف كيفاش تضحك!",
+      "id": 178,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "نحكيلك نكتة ونشوف كيفاش تضحك! احكي، نموت على النكت!",
+      "id": 179,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "على النكت! d'accord، قاللك ملك الغابة لمّ الحيوانات متاعو الكل...",
+      "id": 180,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "الحيوانات متاعو الكل... نعرفها! وعيّط يا سيدي...",
+      "id": 181,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "يا سيدي... قلتلك فيها فار! شكون قالك الحكاية فيها فار؟ المرة الجاية واحد يحكيلك في حكاية ما تقصّش عليه، c'est pas poli، تفهمنا ولا؟ حط في مخّك!",
+      "id": 182,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "فيها فار؟ المرة الجاية واحد يحكيلك في حكاية ما تقصّش عليه، c'est pas poli، تفهمنا ولا؟ حط في مخّك!",
+      "id": 183,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "ما تقصّش عليه، c'est pas poli، تفهمنا ولا؟ حط في مخّك! ركّز معايا! donc ملك الغابة يحكم في الحيوانات، ماهو عيطلهم، ياخي جا القرد...",
+      "id": 184,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "ركّز معايا! donc ملك الغابة يحكم في الحيوانات، ماهو عيطلهم، ياخي جا القرد...",
+      "id": 185,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "الحيوانات، ماهو عيطلهم، ياخي جا القرد... ما كملتش النكتة!",
+      "id": 186,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "القرد... ما كملتش النكتة!",
+      "id": 187,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "يضحك، شكون يضحك عليه بابا؟ شتفهمنا؟ موش تضحك وتحل الـ garage متاعك علينا هكة، صوابعك هذوما الزوز تحطهم هكة مفر... شنوة الـ numéro توا؟ تحب تعلّم فينا ولا تحب تولّي مهراس؟",
+      "id": 189,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "تضحك وتحل الـ garage متاعك علينا هكة، صوابعك هذوما الزوز تحطهم هكة مفر... شنوة الـ numéro توا؟ تحب تعلّم فينا ولا تحب تولّي مهراس؟",
+      "id": 190,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "الزوز تحطهم هكة مفر... شنوة الـ numéro توا؟ تحب تعلّم فينا ولا تحب تولّي مهراس؟",
+      "id": 191,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "تعلّم فينا ولا تحب تولّي مهراس؟",
+      "id": 192,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "والله قتلنا السبوعي بالضحك يا زينب، تعرف شو عملنا؟",
+      "id": 193,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "زينب، تعرف شو عملنا؟",
+      "id": 194,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "عيني باش نعرف إيش عملتو؟ راني كملت السهرية مع عايلتك يا بو...",
+      "id": 195,
+      "speaker": "Zina"
+    },
+    {
+      "clean_text": "السهرية مع عايلتك... خسارة، ساعة فاتتك ضحكة ونصبة خارقة للعادة، خاصة الكويّسين متاع النعناع، أمي يا لطيف!",
+      "id": 196,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "خسارة، ساعة فاتتك ضحكة ونصبة خارقة للعادة، خاصة الكويّسين متاع النعناع، أمي يا لطيف!",
+      "id": 197,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "العادة، خاصة الكويّسين متاع النعناع، أمي يا لطيف!",
+      "id": 198,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "سعدنا، حبيتكم هكة تعملوا جو وتاخذوا راحتكم!",
+      "id": 199,
+      "speaker": "Zina"
+    },
+    {
+      "clean_text": "راحتكم. شنوة زينب، رجعنا للزرار؟ ارفق من فضلك على عايلتي شوية، وكيما يقول المثل: اللي شدّ الصبع يشدّ اليد كاملة! آه هاك قلتها!",
+      "id": 200,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "من فضلك على عايلتي شوية، وكيما يقول المثل: اللي شدّ الصبع يشدّ اليد كاملة! آه هاك قلتها!",
+      "id": 201,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "اللي شدّ الصبع يشدّ اليد كاملة. آه هاك قلتها! اللي شد يد موش ثلاثة ولا أربعة يدين!",
+      "id": 202,
+      "speaker": "Zina"
+    },
+    {
+      "clean_text": "قلتها، اللي شد يد موش ثلاثة ولا أربعة يدين!",
+      "id": 203,
+      "speaker": "Zina"
+    },
+    {
+      "clean_text": "وتوا بربي سامحني، خليني نكمل نقرا كتابي، راهو على...",
+      "id": 204,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "راهو على...",
+      "id": 205,
+      "speaker": "Slimen"
+    }
+  ],
+  "scenes": [
+    {
+      "characters": [
+        "Unknown"
+      ],
+      "end_sec": 158,
+      "location": "Opening Credits",
+      "start_sec": 0,
+      "summary_en": "The opening theme song and title sequence of the Tunisian sitcom Choufli Hal plays with the recurring chorus \"Choufli Hal\".",
+      "summary_fr": "Le générique d'ouverture de la sitcom tunisienne Choufli Hal est diffusé avec le refrain récurrent « Choufli Hal ».",
+      "tags": [
+        "Choufli Hal",
+        "générique",
+        "opening theme",
+        "شوفلي حل",
+        "موسيقى البداية",
+        "sitcom tunisienne",
+        "choufli hal generique",
+        "تونس"
+      ],
+      "title_en": "Opening Theme Song",
+      "title_fr": "Générique d'ouverture"
+    },
+    {
+      "characters": [
+        "Sboui",
+        "Slimen",
+        "Zina",
+        "Fadhila"
+      ],
+      "end_sec": 239,
+      "location": "Slimen and Zina's house",
+      "start_sec": 158,
+      "summary_en": "Sboui asks Zina whether they have to work on the upcoming holiday (fichta), sparking a debate with Slimen about unpaid chômé days and working on holidays. Zina cuts the debate short by announcing that her cousin Faker from Canada is visiting Tunisia to congratulate them on their new house and stay for a few days, which delights Fadhila as she remembers how much he loves her couscous.",
+      "summary_fr": "Sboui demande à Zina s'ils doivent travailler pendant le jour férié (fichta), lançant un débat avec Slimen sur les jours chômés. Zina annonce que son cousin Faker du Canada vient en Tunisie pour les féliciter de leur nouvelle maison et passer quelques jours chez eux, ce qui ravit Fadhila qui se souvient combien il adore son couscous.",
+      "tags": [
+        "fichta",
+        "holiday work",
+        "Faker Canada",
+        "couscous Fadhila",
+        "new house",
+        "فيشتة",
+        "فاكر الكندا",
+        "كسكسي فضيلة",
+        "دار جديدة",
+        "fishta",
+        "faker canada",
+        "jour férié"
+      ],
+      "title_en": "Holiday Work Debate & Faker's Visit Announcement",
+      "title_fr": "Débat sur le jour férié et annonce de la visite de Faker"
+    },
+    {
+      "characters": [
+        "Zina",
+        "Janet",
+        "Kalthoum",
+        "Unknown"
+      ],
+      "end_sec": 289,
+      "location": "Zina's beauty center",
+      "start_sec": 239,
+      "summary_en": "At Zina's beauty center, a worker checks with Madame Zineb about tomorrow's schedule before Mido offers to fetch paninis for himself and Mimi and explains to Janet that a panini is a thin, folded sandwich with melting cheese like Tunisian mtabga. Janet declines street food claiming it makes people gain weight and she wants to stay slim like a mannequin, while Mido teases her.",
+      "summary_fr": "Au centre de beauté de Zina, un employé demande à Madame Zineb si l'équipe travaille le lendemain, puis Mido propose d'acheter des paninis et explique à Janet ce qu'est un panini en le comparant à la mtabga tunisienne. Janet refuse la nourriture de rue pour garder sa ligne de mannequin, sous les taquineries de Mido.",
+      "tags": [
+        "panini",
+        "mtabga",
+        "mannequin",
+        "beauty center",
+        "street food",
+        "بانيني",
+        "مطبقة",
+        "ماكلة الشارع",
+        "مدام جنات",
+        "salons de beauté",
+        "tabga"
+      ],
+      "title_en": "Panini vs. Mtabga Joke at the Beauty Center",
+      "title_fr": "Blague sur le panini et la mtabga au centre de beauté"
+    },
+    {
+      "characters": [
+        "Zina",
+        "Slimen",
+        "Fadhila",
+        "Amani",
+        "Fatma"
+      ],
+      "end_sec": 454,
+      "location": "Slimen and Zina's house",
+      "start_sec": 289,
+      "summary_en": "At home, Zina scolds Slimen for accidentally dropping a tray while trying to help and accuses him of being jealous of her cousin Faker at his age, while Fadhila chimes in about family roots. Amani and Fatma come home after eating Turkish shawarma with strong garlic sauce, tease Slimen about always working on holidays, and jokingly promise to care for him in old age—Fatma asking for more allowance and Amani inviting him to Canada—touching Fadhila's heart.",
+      "summary_fr": "À la maison, Zina gronde Slimen d'avoir fait tomber le plateau et l'accuse d'être jaloux de son cousin Faker. Amani et Fatma rentrent après avoir mangé un shawarma à la sauce à l'ail, taquinent Slimen sur son acharnement au travail et lui promettent en plaisantant de s'occuper de lui quand il sera vieux, touchant profondément Fadhila.",
+      "tags": [
+        "jealousy Faker",
+        "dropped tray",
+        "shawarma garlic sauce",
+        "Canada",
+        "old age care",
+        "غيرة سليمان",
+        "شاورما بالثوم",
+        "أماني وفاطمة",
+        "طبق الفطور",
+        "jalousie",
+        "shawarma thoum"
+      ],
+      "title_en": "Tray Mishap, Slimen's Jealousy & Daughters' Future Plans",
+      "title_fr": "Incident du plateau, jalousie de Slimen et projets des filles"
+    },
+    {
+      "characters": [
+        "Janet",
+        "Unknown"
+      ],
+      "end_sec": 519,
+      "location": "Zina's beauty center",
+      "start_sec": 454,
+      "summary_en": "Back at the beauty center, Mido jokes that if the Italian chef in Ennasr saw paninis grilled on a tajine, he would take revenge by making lablabi with parmesan. The staff gossips about Nana eating on the massage table without Madame Zineb noticing, warns about mayonnaise causing intoxication and cholesterol, and Janet corrects Mido's pronunciation of the French word \"cabine\" versus Tunisian \"kabina\" before he heads to the gym to burn off the panini on the treadmill.",
+      "summary_fr": "Au centre de beauté, Mido plaisante en disant que le chef italien d'Ennasr se vengerait en préparant du lablabi au parmesan s'il voyait des paninis cuits sur un tajine. On s'inquiète de voir Nana manger sur la table de massage sans que Madame Zineb l'apprenne, on parle de mayonnaise et de cholestérol, et Janet corrige la prononciation du mot « cabine » avant que Mido n'aille courir sur le tapis.",
+      "tags": [
+        "Ennasr Italian",
+        "lablabi parmesan",
+        "massage table",
+        "cabine pronunciation",
+        "treadmill tapis",
+        "حي النصر",
+        "لبلابي بالبارميزان",
+        "طاولة الماساج",
+        "كابينة",
+        "mayonnaise cholestérol",
+        "lablabi parmesan"
+      ],
+      "title_en": "Lablabi with Parmesan Joke, Massage Table & Cabine Lesson",
+      "title_fr": "Blague du lablabi au parmesan, table de massage et leçon sur « cabine »"
+    },
+    {
+      "characters": [
+        "Azza",
+        "Zina",
+        "Janet",
+        "Guest",
+        "Unknown"
+      ],
+      "end_sec": 712,
+      "location": "Zina's beauty center",
+      "start_sec": 519,
+      "summary_en": "Azza arrives at the salon to tell Zina that Meriem needs harqous from the souk, and Zina instructs her to take 100 dinars from the caisse. Azza reveals she, Sboui, and Fadhila plan to spend the holiday weekend at Slimen and Zina's house, exasperating Zina, who then checks on the salon machine and Mido. Later, a friend visits and asks Zina about her tension with Slimen over Faker's old crush and Fadhila inviting the whole clan over, while Zina mentions Faker said hotel reservations require six months' notice.",
+      "summary_fr": "Azza arrive au salon pour prévenir Zina qu'il faut acheter du harqous, et Zina lui dit de prendre 100 dinars dans la caisse. Azza révèle qu'elle, Sboui et Fadhila comptent passer le week-end férié chez Slimen et Zina, ce qui agace Zina. Plus tard, une amie interroge Zina sur les tensions avec Slimen au sujet de Faker et de l'invitation de Fadhila.",
+      "tags": [
+        "harqous",
+        "caisse",
+        "weekend plans",
+        "Faker crush",
+        "hotel reservation",
+        "الحرقوس",
+        "عزة والسبوعي",
+        "أمي فضيلة",
+        "réservation hôtel",
+        "machine salon",
+        "7arqous"
+      ],
+      "title_en": "Azza's Weekend Plans & Zina Venting About Faker",
+      "title_fr": "Projets de week-end d'Azza et confidences de Zina sur Faker"
+    },
+    {
+      "characters": [
+        "Slimen",
+        "Sboui"
+      ],
+      "end_sec": 796,
+      "location": "Slimen and Zina's house",
+      "start_sec": 712,
+      "summary_en": "At home, Slimen drills Sboui on refined table manners and polite etiquette (\"c'est pas poli\") ahead of Faker's arrival, forbidding elbows on the table and noisy chewing. To test Sboui's laugh, Slimen tells the King of the Jungle joke, but Sboui keeps interrupting (\"there's a mouse in it!\") and laughing wide-mouthed like an open garage before the punchline, driving Slimen crazy.",
+      "summary_fr": "À la maison, Slimen donne à Sboui une leçon de bonnes manières (« c'est pas poli ») avant l'arrivée de Faker, lui interdisant de poser les coudes sur la table ou de mâcher bruyamment. Pour tester son rire, Slimen raconte la blague du roi de la jungle, mais Sboui l'interrompt sans cesse et rit bouche grande ouverte comme un garage.",
+      "tags": [
+        "etiquette lesson",
+        "c'est pas poli",
+        "King of the Jungle joke",
+        "garage laugh",
+        "table manners",
+        "درس الإتيكيت",
+        "ملك الغابة",
+        "نكتة الفار",
+        "سليمان والسبوعي",
+        "etiquette sboui"
+      ],
+      "title_en": "Slimen's Etiquette Lesson & The King of the Jungle Joke",
+      "title_fr": "Leçon de bonnes manières de Slimen et blague du roi de la jungle"
+    },
+    {
+      "characters": [
+        "Fadhila",
+        "Sboui",
+        "Zina",
+        "Slimen"
+      ],
+      "end_sec": 841,
+      "location": "Slimen and Zina's house",
+      "start_sec": 796,
+      "summary_en": "Fadhila and Sboui are still laughing about their hilarious evening and glasses of mint tea when Zina comes in sarcastically complaining about spending the evening with Slimen's family. Slimen and Zina clash over respecting each other's relatives, trading the proverb \"whoever grabs the finger grabs the whole hand\" before Slimen abruptly cuts off the argument to return to his book.",
+      "summary_fr": "Fadhila et Sboui rient encore de leur soirée et des verres de thé à la menthe lorsque Zina rentre, sarcastique après avoir passé la soirée avec la famille de Slimen. Slimen et Zina s'opposent à coups de proverbes sur le respect de la belle-famille avant que Slimen ne coupe court pour reprendre sa lecture.",
+      "tags": [
+        "mint tea",
+        "in-laws conflict",
+        "proverb finger hand",
+        "reading book",
+        "family tension",
+        "شاي بالنعناع",
+        "مشاكل العايلة",
+        "اللي شد الصبع",
+        "نقرا كتابي",
+        "bella-famille"
+      ],
+      "title_en": "Zina's Sarcastic Return & Proverb Clash Over In-Laws",
+      "title_fr": "Retour sarcastique de Zina et dispute de proverbes sur la belle-famille"
+    }
+  ]
+}

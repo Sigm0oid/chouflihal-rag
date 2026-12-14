@@ -1,0 +1,1281 @@
+{
+  "lines": [
+    {
+      "clean_text": "شوف شوف شوف شوفلي حل شوفلي حل شوف شوف",
+      "id": 2,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "شوف شوفلي حل شوفلي حل شوف شوف شوف شوف",
+      "id": 3,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "لي حل شوفلي حل شوف شوف شوف شوفلي حل",
+      "id": 4,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "شوف شوفلي حل شوفلي حل شوف شوف حل شوفلي حل",
+      "id": 6,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "شوف شوف حل شوفلي حل",
+      "id": 7,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "شوف شوفلي حل",
+      "id": 8,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "شوف شوف شوف شوف حل شوف حل شوف شوف شوف",
+      "id": 10,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "شوف حل شوف حل شوف شوف شوف شوفلي حل شوفلي",
+      "id": 11,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "حل شوف شوف شوف شوفلي حل",
+      "id": 12,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "شوف شوف شوفلي شوفلي",
+      "id": 14,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "حل شوف شوف شوفلي شوف",
+      "id": 15,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "حل شوف شوف شوف شوف",
+      "id": 16,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "حل شوف شوف شوف شوفلي",
+      "id": 17,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "حل شوف شوف شوف",
+      "id": 19,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "شوف شوف شوفلي شوف شوف شوفلي شوفلي",
+      "id": 20,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "حل شوف شوف شوفلي شوف شوف شوفلي شوف شوف",
+      "id": 21,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "شوفلي شوفلي",
+      "id": 22,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "حل شوف شوف شوفلي شوف شوف شوفلي شوف شوف",
+      "id": 23,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "شوفلي شوفلي",
+      "id": 24,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "حل شوف شوف شوفلي شوف شوف شوفلي شوف شوف",
+      "id": 25,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "شوفلي شوفلي حل",
+      "id": 26,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "زينب، زينب، تعقل عليها الكسوة هذي؟ عندي خمس",
+      "id": 27,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "سنين ما لبستهاش، شفت ياك رجعت تجي قدّي، قاعدة",
+      "id": 28,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "نشوف، أما كبّك الكريشة ما لابساها تنطر و...",
+      "id": 29,
+      "speaker": "Zina"
+    },
+    {
+      "clean_text": "تتحلّ؟ بالعكس كرشي شربت من الـ sport نلعب فيه في",
+      "id": 30,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "الـ salle متاعك، ولاّ ماشية وين على السّنين؟",
+      "id": 31,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "مريومة؟",
+      "id": 32,
+      "speaker": "Zina"
+    },
+    {
+      "clean_text": "تنحّيلو شوية من مخّو وين؟",
+      "id": 33,
+      "speaker": "Zina"
+    },
+    {
+      "clean_text": "ماشي يا حاجة، على ما ينصّ...",
+      "id": 34,
+      "speaker": "Zina"
+    },
+    {
+      "clean_text": "مش فيك وحدك أمورك واقفة يا حاجة،",
+      "id": 35,
+      "speaker": "Zina"
+    },
+    {
+      "clean_text": "أنا بيدي الـ salle مش قاعدة تخدم، حتى التلامذة",
+      "id": 36,
+      "speaker": "Zina"
+    },
+    {
+      "clean_text": "ما صاب، باهي يا خويا باهي آخر الجمعة! آه يا",
+      "id": 37,
+      "speaker": "Zina"
+    },
+    {
+      "clean_text": "فضيلة!",
+      "id": 38,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "السبوعي، شبيك؟",
+      "id": 39,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "لاباس؟ وشبيك؟ مانيش ناقصتك يا السبوعي، إيش",
+      "id": 40,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "بيك؟ سيدي خويا عطاني نخلّص فاتورة التليفون،",
+      "id": 41,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "ياخي ضيّعت الفلوس! الله الله الله! ياخي مش",
+      "id": 42,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "مستانس يعطيك chèque باش تخلّص الفاتورات؟",
+      "id": 43,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "بالله ضيّعت chèque فاتورة الضو، حلف ما عادش يعطيني",
+      "id": 44,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "كان espèces! وقدّاش ضيّعت؟ ما نعرفش ما حسبتهمش في...",
+      "id": 45,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "السبوعي، الفاتورة، الفاتورة قدّاش",
+      "id": 46,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "فيها؟ ضيّعتها مع الفلوس!",
+      "id": 47,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "إي، على السلامة، على السلامة، بالله سامحوني،",
+      "id": 48,
+      "speaker": "Client"
+    },
+    {
+      "clean_text": "قالولي فمّا عرّافة باهية في البلاصة هذي، فين",
+      "id": 49,
+      "speaker": "Client"
+    },
+    {
+      "clean_text": "تلقاها يعيّشك؟ آه تحكي على خالتي جنات! لا ça y est،",
+      "id": 50,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "عملت مشروع في النصر، يا لطيف! عندكم الـ adresse",
+      "id": 51,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "في النصر؟ والله يا أختي أنا النصر ما",
+      "id": 52,
+      "speaker": "Zina"
+    },
+    {
+      "clean_text": "نعرفوش مليح، أما ها هو ذا نسيبها ينجّم",
+      "id": 53,
+      "speaker": "Zina"
+    },
+    {
+      "clean_text": "يعطيك الـ adresse!",
+      "id": 54,
+      "speaker": "Zina"
+    },
+    {
+      "clean_text": "صحيحة؟ مانيش",
+      "id": 55,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "حافظها آه...",
+      "id": 56,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "باهي شنو رأيكم تدبّرولي",
+      "id": 57,
+      "speaker": "Client"
+    },
+    {
+      "clean_text": "الـ adresse؟ نحاول، ولاّ تعرفش كيفاش، ها هو السبوعي",
+      "id": 58,
+      "speaker": "Zina"
+    },
+    {
+      "clean_text": "توا ينشد خوه ويجيبلنا الـ adresse صحيحة، إيه!",
+      "id": 59,
+      "speaker": "Zina"
+    },
+    {
+      "clean_text": "فكرة! أما خويا باهي؟ نمشي نسألو، على كلّ حال",
+      "id": 60,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "إفهموا في بعضكم، أنا توا نوصل نقضي قضيّة ومن بعد",
+      "id": 61,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "نرجع، d'accord؟ فضيلة، فضيلة! هكّا يا السبوعي تسرّق",
+      "id": 62,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "فيّا قدّام المرأة؟ ما قدّرتكش في بايك أنا؟ إيه،",
+      "id": 63,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "يلزمني نلمّ فلوس حقّ الفاتورة ما كانش سيدي",
+      "id": 64,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "خويا يعمل فيّا! والمرّة هذي عندو الحقّ حتى أنا",
+      "id": 65,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "كثّرتـ...",
+      "id": 66,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "ـلها! هاك ماك صاحبي، ما ينجّمش صاحبك يجري ماما",
+      "id": 67,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "يقولوها، زار يسلّم في مراكز! آش باش نعمل أنا توا؟",
+      "id": 68,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "توا تطلع للـ bureau،",
+      "id": 69,
+      "speaker": "Zina"
+    },
+    {
+      "clean_text": "تجيبلنا من عند خوك الـ adresse متاع النصر وتكمّل",
+      "id": 70,
+      "speaker": "Zina"
+    },
+    {
+      "clean_text": "تشوف مع ددو وتعطيك الفاتورة قدّاش فيها، برّا",
+      "id": 71,
+      "speaker": "Zina"
+    },
+    {
+      "clean_text": "وبعد ارجع، آه نشوفولها",
+      "id": 72,
+      "speaker": "Zina"
+    },
+    {
+      "clean_text": "حلّ! آوا خاصّ كلّ واحد يجي يسأل على عرّافة",
+      "id": 73,
+      "speaker": "Zina"
+    },
+    {
+      "clean_text": "يكحّ!",
+      "id": 74,
+      "speaker": "Zina"
+    },
+    {
+      "clean_text": "عشرة آلاف، تفضّل يا سيدي، كثّرهم",
+      "id": 75,
+      "speaker": "Client"
+    },
+    {
+      "clean_text": "عليك!",
+      "id": 76,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "السبوعي، السبوعي!",
+      "id": 77,
+      "speaker": "Beji"
+    },
+    {
+      "clean_text": "لاباس؟ قلّي، إيه...",
+      "id": 78,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "تعاونّي؟ سلّفني",
+      "id": 79,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "فلوس! فلوس؟ يجي عندي أكثر من نهارين ما جاني",
+      "id": 80,
+      "speaker": "Beji"
+    },
+    {
+      "clean_text": "حتى سيّد! خرج بالـ vidéo توحّشك جا يطلّ عليك!",
+      "id": 81,
+      "speaker": "Beji"
+    },
+    {
+      "clean_text": "السيّد هذاك مسكين راجل معوّز حبّ يبيع الـ vidéo باش يشري قشّ،",
+      "id": 82,
+      "speaker": "Beji"
+    },
+    {
+      "clean_text": "و...",
+      "id": 83,
+      "speaker": "Beji"
+    },
+    {
+      "clean_text": "هاك شفت المشكلة وعلاش حلّفني!",
+      "id": 84,
+      "speaker": "Beji"
+    },
+    {
+      "clean_text": "المشكلة وعلاش حلّفني...",
+      "id": 85,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "السبوعي!",
+      "id": 86,
+      "speaker": "Dalenda"
+    },
+    {
+      "clean_text": "لاباس؟ مالا إيش",
+      "id": 87,
+      "speaker": "Dalenda"
+    },
+    {
+      "clean_text": "بيك؟ من قبيلة نسأل فيه ما حبّش يقولّي على حتى شي!",
+      "id": 88,
+      "speaker": "Dalenda"
+    },
+    {
+      "clean_text": "علاش تحبّو يقولّك؟ باش الحكاية تفوح في الـ place",
+      "id": 89,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "وحتى في الخليج والشرق الأوسط؟ نعم؟ نعم؟ نعم؟",
+      "id": 90,
+      "speaker": "Dalenda"
+    },
+    {
+      "clean_text": "اسمع إنت يا mademoiselle، وسّعي بالك أختي، إحنا في",
+      "id": 91,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "سبرنا ما نخبّيو على بعضنا حتى شي، خاصّة اللي يلعب تحت",
+      "id": 92,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "الساقين! أيوا صحيح، ماك عسّاسة الأخبار الغالطة",
+      "id": 93,
+      "speaker": "Dalenda"
+    },
+    {
+      "clean_text": "وتشعل في النار وتعمّر في ولد أختك هذاك،",
+      "id": 94,
+      "speaker": "Dalenda"
+    },
+    {
+      "clean_text": "علاش تحبّو يولّي...",
+      "id": 95,
+      "speaker": "Dalenda"
+    },
+    {
+      "clean_text": "حتى نصّ، مصلحة العائلة فوق كلّ اعتبار يا",
+      "id": 96,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "لالّا! لالّا، كلّ مرّة ما تنساش، والصبّ باقي عاد فيك،",
+      "id": 97,
+      "speaker": "Dalenda"
+    },
+    {
+      "clean_text": "وأنا نسيت اللي الـ docteur عملّك fiche عندنا؟ نعم؟",
+      "id": 98,
+      "speaker": "Dalenda"
+    },
+    {
+      "clean_text": "نعم؟ تسمع فيها سي السبوعي؟ شاهد آش قاعدة",
+      "id": 99,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "تقول عليّا! آه يا أمّي شاهد، واللي قالتو",
+      "id": 100,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "كلّه صحيح، هذي الناس... ومشان درت على الكلّ",
+      "id": 101,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "معاه؟!",
+      "id": 102,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "باهي ربّي يعمل دليل، إيش، احكيـ",
+      "id": 103,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "ـلي، مش باش تقوليلي فاتورة التليفون قدّاش جا فيها",
+      "id": 104,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "فلوس؟ علاه ش عملت زيادة؟ إي، مرحبا بكم،",
+      "id": 105,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "وبالله بلّغولي تحيّتي لـ madame خولة اللي",
+      "id": 106,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "بعثتكم لي. بعثتنا هي، أما أنا خطيني راني، أنا",
+      "id": 107,
+      "speaker": "Patient"
+    },
+    {
+      "clean_text": "normal، هي ديما تهلوس! أنا مش normal",
+      "id": 108,
+      "speaker": "Patient"
+    },
+    {
+      "clean_text": "وهلوسة؟ يا جماعة، يا جماعة من فضلكم، شنو من",
+      "id": 109,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "المرّة هذي بدينا نناقشوا؟ من فضلكم خلّينا نفهموا",
+      "id": 110,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "الحكاية من الأوّل! Madame، قلّي الـ monsieur هو",
+      "id": 111,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "الـ patient؟ Patient؟ اسكت يا docteur، الله يرحم",
+      "id": 112,
+      "speaker": "Patient"
+    },
+    {
+      "clean_text": "أمّ كلثوم مش قالت للصبر حدود؟ شوف، ضربني وبكى،",
+      "id": 113,
+      "speaker": "Patient"
+    },
+    {
+      "clean_text": "سبقني وشكى!",
+      "id": 114,
+      "speaker": "Patient"
+    },
+    {
+      "clean_text": "يضرب فيك؟ يضرب؟ هذاكا اللي مزال! شنو هو docteur،",
+      "id": 115,
+      "speaker": "Patient"
+    },
+    {
+      "clean_text": "رجّعتني مهبول ونضرب وتحبّني مريض زادة؟ من",
+      "id": 116,
+      "speaker": "Patient"
+    },
+    {
+      "clean_text": "فضلك، من فضلك يعيّشك! إي، من هكّا حتى حدّ ما",
+      "id": 117,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "عاد يجاوب في بلاصة غيرو! يا madame، قلّي",
+      "id": 118,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "علاش جبت الـ monsieur لهنا؟ على خاطرو ولّى يتّهم",
+      "id": 119,
+      "speaker": "Patient"
+    },
+    {
+      "clean_text": "فيّا اللي أنا مغيارة برشا! هي مغيارة برشا",
+      "id": 120,
+      "speaker": "Patient"
+    },
+    {
+      "clean_text": "docteur، برشا مغيارة! من فضلك! وإنت علاش تتّهم",
+      "id": 121,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "فيها اللي هي مغيارة برشا؟ على خاطر مخّها ديما",
+      "id": 122,
+      "speaker": "Patient"
+    },
+    {
+      "clean_text": "يمشي لبعيد، إيه docteur، ديما ديما des visions هكّا،",
+      "id": 123,
+      "speaker": "Patient"
+    },
+    {
+      "clean_text": "ديما ديما تفكّر كان في الـ négatif، وخاصّة",
+      "id": 124,
+      "speaker": "Patient"
+    },
+    {
+      "clean_text": "كيف... بربّي سامحني",
+      "id": 125,
+      "speaker": "Patient"
+    },
+    {
+      "clean_text": "docteur. Oui.",
+      "id": 126,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "إي لا لا تهنّى، هاني بحذا الطبيب. باهي باهي، لا ça va،",
+      "id": 127,
+      "speaker": "Patient"
+    },
+    {
+      "clean_text": "ça va، ça va، مانيش منرفز، ça va، باهي كي نخرج",
+      "id": 128,
+      "speaker": "Patient"
+    },
+    {
+      "clean_text": "نكلّمك، okay يا عزيزتي، okay okay، bisou! اسمع،",
+      "id": 129,
+      "speaker": "Patient"
+    },
+    {
+      "clean_text": "في شكون كان يكلّم؟ تفهم كلّ شي! في شكون كنت",
+      "id": 130,
+      "speaker": "Patient"
+    },
+    {
+      "clean_text": "تتكلّم يا سيّد؟ في مرتي الأولى، وين المشكلة؟",
+      "id": 131,
+      "speaker": "Patient"
+    },
+    {
+      "clean_text": "شنو مرتك الأولى؟! إيه، شنو فاتورة بـ 90 دينار؟!",
+      "id": 132,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "ريت ما فاش شيك، والمشكل كيفاش باش ننجّم نلمّها؟",
+      "id": 133,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "غريبة كيفاش تجيب فاتورة متاع تليفون أقلّ",
+      "id": 134,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "من 100 دينار! ما تزيدش يا خويا، متربّص على",
+      "id": 135,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "التليفون؟ باهي المفيد إيش عملت في الـ adresse متاع",
+      "id": 136,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "النصر؟",
+      "id": 137,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "شدّ كيفاش دبّرت! قلت لأمّي توحّشت عزوزتي و",
+      "id": 138,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "حبّينا نبعثولها جواب!",
+      "id": 139,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "صدّقتك وعطاتك الـ adresse؟ باهي، قلتلها على",
+      "id": 140,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "الفاتورة، الفاتورة قلتلها نبعثها مع فرج يخلّصها،",
+      "id": 141,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "ويريّح الفلوس! أمان السبوعي هي هي وحّلتها في",
+      "id": 142,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "راسي!",
+      "id": 143,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "ما صدّقتني، وقالتلي ما ننجّم نسلّفك كان 20",
+      "id": 144,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "دينار هذيكا الكسيبة! معناتها يقعدلك باش تكمّل",
+      "id": 145,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "70 دينار! لا، 65، نسيت! باهي، قلتلي ماك تقدّمني",
+      "id": 146,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "فيهم؟ آه تحكي على الجعالة اللي عطاتنا",
+      "id": 147,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "المرأة قبيلة؟ يا خويا توا نصرف ونعطيك بايك!",
+      "id": 148,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "وإنت علاش ما تعطينيش الكلّ؟ ما أنا قلتلك",
+      "id": 149,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "والله ما عندي، إيش باش نعمل؟ أمّي السلّفة من",
+      "id": 150,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "عندها خايبة، من عينها، وزاد ذبّت عليّا ملّي ضيّعت",
+      "id": 151,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "الـ chèque المرّة اللي فاتت! ش نقولّك أنا؟ خوذ",
+      "id": 152,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "من عند عزّة! نعم؟ نسلّف من عند مرتي؟ رجولتي",
+      "id": 153,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "ما تسمحليش برّا! باهي يا خويا تسلّف من عند",
+      "id": 154,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "نسيبتك خالتك جنات! عندك الحقّ ما تعفّش، هذيكا",
+      "id": 155,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "بطّلت خدمة العرافة ولات تشكي، يا خويا",
+      "id": 156,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "تستاهل، كانت لهنا تصوّر في الفلوس كي التراب ولّات",
+      "id": 157,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "مشات عملتلي مشروع في النصر!",
+      "id": 158,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "سبوعي، عندي فكرة",
+      "id": 159,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "هبال، اللي هي...",
+      "id": 160,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "السلام عليكم، آه دبّرت الـ adresse؟ إي عندي!",
+      "id": 161,
+      "speaker": "Client"
+    },
+    {
+      "clean_text": "تفضّلي! أو يعيّشك، هات! إي أمّا حبّيت نقولّك",
+      "id": 162,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "حاجة قبل، قلّي، الـ adresse يا أختي ما عادش تصلحـ",
+      "id": 163,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "ـلك، خاطر قالولنا نسابنا اللي madame جنات",
+      "id": 164,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "بدّلت الـ plan وما عادش عرّافة! يا لطيف، برّا عاد",
+      "id": 165,
+      "speaker": "Client"
+    },
+    {
+      "clean_text": "منين نلقى عرّافة باهية توا؟ أمان، كانك مزروبة ننجّم",
+      "id": 166,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "ناخذلك موعد مع باش عرّاف، معروف من أقصى",
+      "id": 167,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "المغرب لأقصى الشرق، أعرف عرّاف، يجوه من فرنسا",
+      "id": 168,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "ومن أوروبا زادة! يا بالحقّ؟ اسمع، خوذ خوذ، كان",
+      "id": 169,
+      "speaker": "Client"
+    },
+    {
+      "clean_text": "تعمل مزيّة في أقرب وقت وأنا ما ننساكش! حاضر",
+      "id": 170,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "أختي، خلّيني ناخو نومرو التليفون متاعك ونقيّد",
+      "id": 171,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "ونكلّمك! أكيد! نستنّى التليفون متاعك آه، يا...",
+      "id": 172,
+      "speaker": "Client"
+    },
+    {
+      "clean_text": "في لامان، أما تهنّى! سامحني يا خويا، أنا ماذا بيّا",
+      "id": 173,
+      "speaker": "Client"
+    },
+    {
+      "clean_text": "لو كان ما تبعدش على الـ centre-ville، خاطر ننجّم",
+      "id": 174,
+      "speaker": "Client"
+    },
+    {
+      "clean_text": "نرڨل أموري ونكمّل موعد بعد شويّة! لا تهنّى،",
+      "id": 175,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "هنا هوني في الدويرة! في لامان! ما تنسانيش",
+      "id": 176,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "أمان!",
+      "id": 177,
+      "speaker": "Client"
+    },
+    {
+      "clean_text": "شبيك ما يستحقّش تصرف، إنت تاخذ عشرة وأنا عشرة!",
+      "id": 178,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "سبوعي خويا، إنسى الكوارط بـ 10 والـ pièces",
+      "id": 179,
+      "speaker": "Beji"
+    },
+    {
+      "clean_text": "بـ خمسة، عندي ليك مشروع باش يدخّلّي أنا ويّاك",
+      "id": 180,
+      "speaker": "Beji"
+    },
+    {
+      "clean_text": "فلوس كي التراب! شنو المشروع؟ مشروع يا خويا باش",
+      "id": 181,
+      "speaker": "Beji"
+    },
+    {
+      "clean_text": "يحلّي مشاكلي ويحلّك مشاكلك، طلعتش فصّ بعظمة زادة!",
+      "id": 182,
+      "speaker": "Beji"
+    },
+    {
+      "clean_text": "ها السبوعي، علاه اللي قاعدين يعملوا في",
+      "id": 183,
+      "speaker": "Beji"
+    },
+    {
+      "clean_text": "المشاريع خير مننا؟ أذكى",
+      "id": 184,
+      "speaker": "Beji"
+    },
+    {
+      "clean_text": "منّا؟ شوف، تلقاها راكحة عليها... شوف خويا، توا حلّلي",
+      "id": 185,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "وذنيك واسمعني مليح، توا فهمتني سي حمادي؟",
+      "id": 186,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "فهمت!",
+      "id": 187,
+      "speaker": "Patient"
+    },
+    {
+      "clean_text": "يلزمك ديما تخلّي أكل المسافة بينك وبين",
+      "id": 188,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "زوجتك الأوّلانية! ريت يا docteur؟ قلّه بربّي!",
+      "id": 189,
+      "speaker": "Patient"
+    },
+    {
+      "clean_text": "وهما كلّ يوم هام بالـ SMS، بالـ portable،",
+      "id": 190,
+      "speaker": "Patient"
+    },
+    {
+      "clean_text": "بالـ internet، لا وهذا خطّ، rendez-vous، ها فطور، ها",
+      "id": 191,
+      "speaker": "Patient"
+    },
+    {
+      "clean_text": "قهوة! ياخي جريمة باش الواحد يربط علاقة",
+      "id": 192,
+      "speaker": "Patient"
+    },
+    {
+      "clean_text": "صداقة مع طليقتو يا",
+      "id": 193,
+      "speaker": "Patient"
+    },
+    {
+      "clean_text": "docteur؟ علاش؟ وإيّاك ما نطلّقوا، أصدقاء إنت وطليقتك؟!",
+      "id": 194,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "ردّ بالك حمادي! تبقى طليقتك! وأنا ش قلتلك؟",
+      "id": 195,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "قلتلك يلزمك ديما تخلّي المسافة متاع الأمان",
+      "id": 196,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "بينك وبين طليقتك! يا docteur، إحنا أصدقاء، علاقة",
+      "id": 197,
+      "speaker": "Patient"
+    },
+    {
+      "clean_text": "صداقة، صداقة، تعرف ش معناها صداقة؟! اسمع،",
+      "id": 198,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "إنت يظهرلي فيك سرحت لبعيد! كيف هي؟ آه من",
+      "id": 199,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "فضلك يعيّشك ما تكلّمنيش هكّا! وأنا راني مانيش",
+      "id": 200,
+      "speaker": "Patient"
+    },
+    {
+      "clean_text": "شاكك في صحبتكم، ماهوش دوري، en plus آش شنو",
+      "id": 201,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "أكثر من الطلاق يمسّط العرس؟ معناها تحبّ",
+      "id": 202,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "ترجّعني أنا غالط معاها توا؟ لا يا ولدي ماكش",
+      "id": 203,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "غالط، أما شنو يظهرلي إنت بايح بلفتة",
+      "id": 204,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "أكثر من لازم ومرتك هذي يظهرلي أولى!",
+      "id": 205,
+      "speaker": "Slimen"
+    }
+  ],
+  "scenes": [
+    {
+      "characters": [
+        "Unknown"
+      ],
+      "end_sec": 147,
+      "location": "Opening Credits",
+      "start_sec": 0,
+      "summary_en": "The opening title sequence of the episode plays with the iconic \"Choufli Hal\" theme song chorus repeating over the cast and crew credits.",
+      "summary_fr": "Le générique d'ouverture de l'épisode est diffusé avec le refrain emblématique de la chanson « Choufli Hal ».",
+      "tags": [
+        "opening credits",
+        "theme song",
+        "generique",
+        "choufli hal",
+        "شوفلي حل",
+        "جينيريك",
+        "موسيقى البداية",
+        "générique"
+      ],
+      "title_en": "Opening Credits and Theme Song",
+      "title_fr": "Générique d'ouverture"
+    },
+    {
+      "characters": [
+        "Fadhila",
+        "Zina",
+        "Sboui"
+      ],
+      "end_sec": 251,
+      "location": "Slimen's house",
+      "start_sec": 170,
+      "summary_en": "Fadhila models a dress she has not worn in five years for Zina, bragging that exercising in Zina's gym shrank her belly, while Zina complains that business at the gym is slow and students stopped coming. Sboui bursts in calling for Fadhila in panic because he lost both the telephone bill and the cash Slimen gave him to pay it, after Slimen refused to give him a cheque following the lost electricity bill cheque.",
+      "summary_fr": "Fadhila essaie une vieille robe devant Zina en affirmant avoir maigri grâce à la salle de sport, tandis que Zina se plaint du manque d'élèves. Sboui arrive affolé en avouant qu'il a perdu la facture de téléphone et l'argent liquide que Slimen lui avait confié après l'incident du chèque de facture d'électricité perdu.",
+      "tags": [
+        "dress",
+        "gym",
+        "salle de sport",
+        "lost money",
+        "phone bill",
+        "electricity bill",
+        "cheque",
+        "كسوة",
+        "فاتورة التليفون",
+        "فاتورة الضو",
+        "فلوس ضايعة",
+        "Fadhila",
+        "Zina",
+        "Sboui"
+      ],
+      "title_en": "Fadhila's Old Dress and Sboui Losing the Phone Bill Money",
+      "title_fr": "La vieille robe de Fadhila et l'argent perdu par Sboui"
+    },
+    {
+      "characters": [
+        "Client",
+        "Zina",
+        "Sboui",
+        "Fadhila"
+      ],
+      "end_sec": 351,
+      "location": "Slimen's house",
+      "start_sec": 255,
+      "summary_en": "A female client arrives asking for the fortune teller Janet (\"خالتي جنات\") and learns that Janet moved her project to Ennasr. Fadhila leaves to run an errand while Zina tells Sboui to go upstairs to Slimen's clinic to get Janet's Ennasr address and check the phone bill total with Dalenda, and the client pays Sboui 10 dinars (10,000 millimes) as a fee to get the address.",
+      "summary_fr": "Une cliente vient chercher la voyante Janet (« Khalti Janet ») et apprend qu'elle a déménagé à Ennasr. Zina conseille à Sboui de monter au cabinet de Slimen demander l'adresse à son frère et vérifier la facture avec Dalenda, tandis que la cliente donne dix dinars à Sboui pour obtenir l'adresse.",
+      "tags": [
+        "fortune teller",
+        "Janet",
+        "Ennasr",
+        "address",
+        "tip",
+        "voyante",
+        "عرّافة",
+        "خالتي جنات",
+        "النصر",
+        "عشرة آلاف",
+        "جعالة",
+        "Sboui",
+        "Zina"
+      ],
+      "title_en": "Client Pays Sboui for Janet's Fortune-Telling Address",
+      "title_fr": "Une cliente paie Sboui pour l'adresse de Janet"
+    },
+    {
+      "characters": [
+        "Beji",
+        "Sboui"
+      ],
+      "end_sec": 381,
+      "location": "Courtyard outside Slimen's house",
+      "start_sec": 353,
+      "summary_en": "Outside, Sboui runs into Beji and tries to borrow money from him to cover the lost phone bill. Beji complains that he has not had a single customer in over two days, mentioning a poor man who wanted to sell his VCR (vidéo) just to buy clothes.",
+      "summary_fr": "Sboui croise Beji et essaie de lui emprunter de l'argent, mais Beji se plaint de n'avoir eu aucun client depuis plus de deux jours et évoque un homme démuni qui voulait vendre son magnétoscope pour acheter des vêtements.",
+      "tags": [
+        "Beji",
+        "Sboui",
+        "loan",
+        "VCR",
+        "video",
+        "no customers",
+        "magnétoscope",
+        "سلفة",
+        "الباجي",
+        "فيديو",
+        "فلوس",
+        "السبوعي"
+      ],
+      "title_en": "Sboui Asks Beji for a Loan",
+      "title_fr": "Sboui demande un prêt à Beji"
+    },
+    {
+      "characters": [
+        "Dalenda",
+        "Fadhila",
+        "Sboui"
+      ],
+      "end_sec": 448,
+      "location": "Slimen's clinic reception",
+      "start_sec": 391,
+      "summary_en": "In the clinic waiting area, Dalenda complains to Fadhila that Sboui refuses to tell her what is wrong, sparking an argument where Fadhila accuses Dalenda of gossiping and Dalenda reminds Fadhila that Slimen opened a patient file for her. When Fadhila asks Sboui to back her up, he agrees with Dalenda instead and asks Dalenda how much the phone bill came to.",
+      "summary_fr": "À la réception du cabinet, Dalenda se plaint à Fadhila du mutisme de Sboui, déclenchant une dispute entre les deux femmes où Dalenda rappelle à Fadhila que Slimen lui a ouvert un dossier médical. Sboui donne raison à Dalenda au grand dam de sa mère, puis lui demande le montant de la facture de téléphone.",
+      "tags": [
+        "Dalenda",
+        "Fadhila",
+        "Sboui",
+        "argument",
+        "patient file",
+        "fiche",
+        "gossip",
+        "dispute",
+        "دلندة",
+        "فضيلة",
+        "فاتورة التليفون",
+        "عيادة سليمان"
+      ],
+      "title_en": "Fadhila and Dalenda Argue at the Clinic Reception",
+      "title_fr": "Dispute entre Fadhila et Dalenda à la réception du cabinet"
+    },
+    {
+      "characters": [
+        "Slimen",
+        "Patient"
+      ],
+      "end_sec": 534,
+      "location": "Slimen's clinic office",
+      "start_sec": 448,
+      "summary_en": "Slimen welcomes a married couple referred by Madame Khawla who immediately bicker over who is the real patient. The husband, Si Hammadi, insists his wife is excessively jealous and always thinks negatively—until his phone rings mid-session and he affectionately calls the caller \"أعزيزتي\" and sends a kiss (\"bisou\"), admitting to his furious wife that he was speaking to his ex-wife.",
+      "summary_fr": "Slimen reçoit un couple envoyé par Madame Khawla qui se dispute immédiatement pour savoir qui est le véritable patient. Le mari, Si Hammadi, accuse sa femme d'être excessivement jalouse jusqu'à ce qu'il reçoive un appel affectueux avec « bisou » de son ex-femme en pleine consultation.",
+      "tags": [
+        "therapy session",
+        "jealousy",
+        "ex-wife",
+        "phone call",
+        "bisou",
+        "Slimen",
+        "consultation",
+        "jalousie",
+        "طليقة",
+        "سي حمادي",
+        "مغيارة",
+        "طبيب نفسي"
+      ],
+      "title_en": "Therapy Session Interrupted by Si Hammadi's Ex-Wife Phone Call",
+      "title_fr": "Consultation interrompue par l'appel de l'ex-femme de Si Hammadi"
+    },
+    {
+      "characters": [
+        "Sboui",
+        "Slimen"
+      ],
+      "end_sec": 643,
+      "location": "Slimen's clinic",
+      "start_sec": 534,
+      "summary_en": "Sboui is stunned that the phone bill is 90 dinars, while Slimen jokes that it is surprisingly under 100 dinars. Sboui explains he tricked Fadhila into giving him Janet's Ennasr address by pretending he missed his mother-in-law, though Fadhila only offered to lend him 20 dinars; Sboui refuses to borrow from Azza out of pride, and Slimen sarcastically mocks Janet's new Ennasr venture before starting to pitch a wild idea.",
+      "summary_fr": "Sboui s'étonne d'une facture téléphonique de 90 dinars et raconte à Slimen qu'il a soutiré l'adresse de Janet à Fadhila en prétextant vouloir lui écrire, n'obtenant qu'un prêt de 20 dinars. Refusant d'emprunter à Azza par fierté, Sboui écoute Slimen se moquer du projet de Janet à Ennasr avant que Slimen n'évoque une idée folle.",
+      "tags": [
+        "phone bill",
+        "90 dinars",
+        "20 dinars",
+        "Ennasr",
+        "Janet",
+        "Azza",
+        "loan",
+        "pride",
+        "فاتورة التليفون",
+        "90 دينار",
+        "عزوزتي",
+        "عزة",
+        "السبوعي",
+        "سليمان"
+      ],
+      "title_en": "90-Dinar Phone Bill and Sboui's Loan Dilemma",
+      "title_fr": "La facture de 90 dinars et les soucis d'argent de Sboui"
+    },
+    {
+      "characters": [
+        "Client",
+        "Sboui"
+      ],
+      "end_sec": 705,
+      "location": "Slimen's clinic reception",
+      "start_sec": 643,
+      "summary_en": "The female client returns to get Janet's address, and Sboui tells her that Janet quit fortune-telling altogether. Seeing an opportunity, Sboui offers to book her an appointment right nearby near the city center with a world-famous \"chief fortune teller\" (باش عرّاف) whose clients come from France and Europe, and the eager client pays him to call her back quickly.",
+      "summary_fr": "La cliente revient chercher l'adresse de Janet, mais Sboui lui annonce que Janet a arrêté la voyance. Opportuniste, Sboui lui propose un rendez-vous tout près du centre-ville avec un célèbre « grand voyant » réputé jusqu'en France et en Europe, et la cliente lui laisse de l'argent pour être rappelée au plus vite.",
+      "tags": [
+        "fortune teller",
+        "scam",
+        "centre-ville",
+        "Ennasr",
+        "Janet",
+        "client",
+        "voyant",
+        "باش عرّاف",
+        "عرّافة",
+        "فرنسا",
+        "الدويرة",
+        "السبوعي"
+      ],
+      "title_en": "Sboui Pitches a Fake \"Chief Fortune Teller\" to the Client",
+      "title_fr": "Sboui propose à la cliente un rendez-vous avec un « grand voyant »"
+    },
+    {
+      "characters": [
+        "Sboui",
+        "Beji"
+      ],
+      "end_sec": 740,
+      "location": "Slimen's clinic reception",
+      "start_sec": 707,
+      "summary_en": "Sboui mentions splitting 10 dinars each without needing change, and Beji urges Sboui to forget small 10-dinar errands and 5-dinar spare parts (\"بياسات بـ 5\"). Beji proposes a lucrative joint project that will solve both their problems and bring in money \"like dirt\" (\"فلوس كي التراب\").",
+      "summary_fr": "Sboui parle de partager dix dinars chacun sans faire de monnaie, puis Beji lui propose d'oublier les petites réparations à cinq dinars pour se lancer dans un projet commun censé régler leurs problèmes et rapporter énormément d'argent.",
+      "tags": [
+        "Beji",
+        "Sboui",
+        "scheme",
+        "business project",
+        "spare parts",
+        "money",
+        "projet",
+        "pièces",
+        "مشروع",
+        "بياسات",
+        "فلوس كي التراب",
+        "الباجي"
+      ],
+      "title_en": "Beji Proposes a Get-Rich Project to Sboui",
+      "title_fr": "Beji propose un projet lucratif à Sboui"
+    },
+    {
+      "characters": [
+        "Slimen",
+        "Patient"
+      ],
+      "end_sec": 805,
+      "location": "Slimen's clinic office",
+      "start_sec": 740,
+      "summary_en": "Back in the therapy office, Slimen warns Si Hammadi that he must always keep a \"safety distance\" from his ex-wife. Si Hammadi argues that there is nothing wrong with staying friends via SMS, mobile phone, internet, lunches, and coffee, while his wife protests; Slimen tells him he is giving his ex-wife far too much attention and that his current wife comes first.",
+      "summary_fr": "De retour en consultation, Slimen conseille à Si Hammadi de garder une distance de sécurité avec son ex-femme. Si Hammadi défend leur « amitié » par SMS, portable, internet, déjeuners et cafés sous les protestations de son épouse, mais Slimen lui reproche d'accorder beaucoup trop d'attention à son ex-femme au détriment de sa femme actuelle.",
+      "tags": [
+        "Slimen",
+        "therapy session",
+        "ex-wife",
+        "safety distance",
+        "SMS",
+        "internet",
+        "rendez-vous",
+        "si hammadi",
+        "سي حمادي",
+        "طليقة",
+        "مسافة الأمان",
+        "صداقة",
+        "طبيب نفسي"
+      ],
+      "title_en": "Slimen Advises Si Hammadi to Keep Distance from His Ex-Wife",
+      "title_fr": "Slimen conseille à Si Hammadi de garder ses distances avec son ex-femme"
+    }
+  ]
+}

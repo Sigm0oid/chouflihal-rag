@@ -1,0 +1,1221 @@
+{
+  "lines": [
+    {
+      "clean_text": "شويّة خاطر نسيت روحي إلّي أنا مانيش في",
+      "id": 208,
+      "speaker": "Patient"
+    },
+    {
+      "clean_text": "consultation، آه يا حسرة على الـ consultation أنا يا",
+      "id": 209,
+      "speaker": "Patient"
+    },
+    {
+      "clean_text": "docteur، ما عرفت...",
+      "id": 210,
+      "speaker": "Patient"
+    },
+    {
+      "clean_text": "بالله حاسس في روحي...",
+      "id": 211,
+      "speaker": "Patient"
+    },
+    {
+      "clean_text": "لقيت الفايدة.",
+      "id": 212,
+      "speaker": "Patient"
+    },
+    {
+      "clean_text": "تو خلّ نمشي docteur. — ما تمشيش، ما تمشيش. — لا نجي،",
+      "id": 213,
+      "speaker": "Patient"
+    },
+    {
+      "clean_text": "نجي علاش ما نجيش.",
+      "id": 214,
+      "speaker": "Patient"
+    },
+    {
+      "clean_text": "نجي نقولّك إن شاء الله",
+      "id": 215,
+      "speaker": "Patient"
+    },
+    {
+      "clean_text": "مبروك. — يعيشك merci.",
+      "id": 216,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "ألف مبروك، merci.",
+      "id": 217,
+      "speaker": "Patient"
+    },
+    {
+      "clean_text": "يعيشك.",
+      "id": 218,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "merci، ما تنساش تجيب معاك الـ madame. — العاقبة ليك!",
+      "id": 219,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "مازال...",
+      "id": 220,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "مازال تهنّى، أنا سي وإسمو عربي تجيني هاكّاكا؟",
+      "id": 221,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "الـ thérapie والـ séances جاي واحد طلّان طيّح كل شي",
+      "id": 222,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "في الماء سيدي خويا! ياخي مش حرام متاع",
+      "id": 223,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "قوري؟ — هو قلتلك أسلم معناتها ولّى حلال",
+      "id": 224,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "محلّل. — معناتها أنا كان حبّيت ناخذ وحدة قوريّة",
+      "id": 225,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "ما نعرف ما تستسلم معاك بالو يلزمها تسلم",
+      "id": 226,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "أمرها لله. دلندة، دلندة اطلبلي محمد علي في الحين،",
+      "id": 227,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "محمد علي ميدو! ميدو اطلبلي قبل ما يبدّل",
+      "id": 228,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "اسمه حتى هو. — حاضر docteur. — أنا حسبت الهبوط",
+      "id": 229,
+      "speaker": "Dalenda"
+    },
+    {
+      "clean_text": "وكراء العام يطلعوا تقريب 60 مليون، يقعدولنا",
+      "id": 230,
+      "speaker": "Zina"
+    },
+    {
+      "clean_text": "15 مليون لتصليح المحل، دهينة وخلاص،",
+      "id": 231,
+      "speaker": "Zina"
+    },
+    {
+      "clean_text": "والخدّامة ما تنساش شرى الـ matériel، يلزمنا نشريو",
+      "id": 232,
+      "speaker": "Zina"
+    },
+    {
+      "clean_text": "matériel جديد: الطاولة متاع الـ massage، الماكينة متاع الـ...",
+      "id": 233,
+      "speaker": "Zina"
+    },
+    {
+      "clean_text": "الـ sauna، surtout الـ matériel متاع الـ salle de sport! — ياخي",
+      "id": 234,
+      "speaker": "Zina"
+    },
+    {
+      "clean_text": "لازمنا نشريو جديد؟ والله قلت الحق، علاش مش",
+      "id": 235,
+      "speaker": "Janet"
+    },
+    {
+      "clean_text": "نهار الأحد نعملوا دعسة للملاسين؟ والله",
+      "id": 236,
+      "speaker": "Janet"
+    },
+    {
+      "clean_text": "العجب غاديكا تلقاه! — شوف حكاية الـ matériel خلّينا",
+      "id": 237,
+      "speaker": "Zina"
+    },
+    {
+      "clean_text": "نحكيو فيها من بعد، هاو نشوفوا الـ personnel، ما",
+      "id": 238,
+      "speaker": "Zina"
+    },
+    {
+      "clean_text": "يلزمنا أستاذ متاع sport وكيّاس متاع massage؟ — لا لا،",
+      "id": 239,
+      "speaker": "Zina"
+    },
+    {
+      "clean_text": "أنا سألت على جماعة الـ diplôme، قالّك يغليو",
+      "id": 240,
+      "speaker": "Janet"
+    },
+    {
+      "clean_text": "برشا. أنا من رايي كانك على الـ massage هاو نعرف",
+      "id": 241,
+      "speaker": "Janet"
+    },
+    {
+      "clean_text": "مرا كبيرة حارزة في الحمّام باللازم عندها",
+      "id": 242,
+      "speaker": "Janet"
+    },
+    {
+      "clean_text": "سيف التمسيد إلّي يقولّك، وترضى بفي بركة،",
+      "id": 243,
+      "speaker": "Janet"
+    },
+    {
+      "clean_text": "حارز... — ça va pas؟ ياخي تحكي بجدّك إنتي ولا",
+      "id": 244,
+      "speaker": "Zina"
+    },
+    {
+      "clean_text": "تفدلك؟ — والله ما نفدلك.",
+      "id": 245,
+      "speaker": "Janet"
+    },
+    {
+      "clean_text": "تفضّلوا، مرحبا بيكم. — يعيشك عزة من غير مزيّة.",
+      "id": 246,
+      "speaker": "Azza"
+    },
+    {
+      "clean_text": "شوف، أنا يظهرلي يلزمنا نشوفوا واحد يعمل",
+      "id": 247,
+      "speaker": "Zina"
+    },
+    {
+      "clean_text": "massage على قاعدة. — نانا هزّ",
+      "id": 248,
+      "speaker": "Azza"
+    },
+    {
+      "clean_text": "قهوتك. — علاش مش عزة تمسّد؟ والله في",
+      "id": 249,
+      "speaker": "Janet"
+    },
+    {
+      "clean_text": "الحمّام عندها تمسيد إلّي يقولّك، وبلاش حمّام!",
+      "id": 250,
+      "speaker": "Janet"
+    },
+    {
+      "clean_text": "أكهو بهي، أنا نمسّدلكم ما يقلقني، أما على شرط:",
+      "id": 251,
+      "speaker": "Azza"
+    },
+    {
+      "clean_text": "نمسّد النساء برك، الرجال لا، ومش ببلاش. — إي",
+      "id": 252,
+      "speaker": "Azza"
+    },
+    {
+      "clean_text": "والرجال شكون باش يمسّد لهم زعمة؟ شكون؟ — Madame",
+      "id": 253,
+      "speaker": "Zina"
+    },
+    {
+      "clean_text": "Janet!",
+      "id": 254,
+      "speaker": "Azza"
+    },
+    {
+      "clean_text": "لا، Madame Janet تعرف الفرنساوية! تقولّي شي",
+      "id": 255,
+      "speaker": "Janet"
+    },
+    {
+      "clean_text": "Madame Janet، هاكي يقول الشاطر شدّتها وحدة",
+      "id": 256,
+      "speaker": "Janet"
+    },
+    {
+      "clean_text": "فرنساوية!",
+      "id": 257,
+      "speaker": "Janet"
+    },
+    {
+      "clean_text": "يا والله إبليس، هبال الـ centre ضرب عندك يا",
+      "id": 258,
+      "speaker": "Zina"
+    },
+    {
+      "clean_text": "نانا! حقّا فكّرتني عزة، شحكيت أنا وخالتي في",
+      "id": 259,
+      "speaker": "Zina"
+    },
+    {
+      "clean_text": "الـ centre؟ بربي إلّي تفاهمنا ياخي المشروع مش",
+      "id": 260,
+      "speaker": "Zina"
+    },
+    {
+      "clean_text": "يتسمّى",
+      "id": 261,
+      "speaker": "Zina"
+    },
+    {
+      "clean_text": "باسمي؟ — لا، باسم Madame Janet يا Madame...",
+      "id": 262,
+      "speaker": "Janet"
+    },
+    {
+      "clean_text": "Janet! سألوا ميدو في بالكم، ياسر ولّيتوا تمشيو فيه",
+      "id": 264,
+      "speaker": "Azza"
+    },
+    {
+      "clean_text": "وتجيبوا. — يا جماعة! واو، شنو هالحطة؟ عجبك",
+      "id": 265,
+      "speaker": "Guest"
+    },
+    {
+      "clean_text": "الـ look والـ style؟ — عندك، ورد منك لطف عليّ قال",
+      "id": 266,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "mannequin! — أنا artiste نحبّ الـ danse ونتفنّن في",
+      "id": 267,
+      "speaker": "Guest"
+    },
+    {
+      "clean_text": "الـ look متاع كل ما هو visage، معناها إنت خليقتك",
+      "id": 268,
+      "speaker": "Guest"
+    },
+    {
+      "clean_text": "نقلب... — ظاهر عليك! قولي ما كمّلتش قرايتك؟ امتحان",
+      "id": 269,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "النظري عدّيته؟ — تقصد النظري؟ هذاك هو تعدّى",
+      "id": 270,
+      "speaker": "Guest"
+    },
+    {
+      "clean_text": "حلو، ومازال التطبيقي. — ش هذا يعلّمكم تعملوا",
+      "id": 271,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "المطبّقة؟ — ديما غول، مهمّتك الـ look... آزاي نفهمك ناخذ",
+      "id": 272,
+      "speaker": "Guest"
+    },
+    {
+      "clean_text": "واحد باهي كي إنت وتبقاو هكّا، ما قلتلكم سبقت...",
+      "id": 273,
+      "speaker": "Guest"
+    },
+    {
+      "clean_text": "كرب بابا بابا... آه... أيوا كي سمعت",
+      "id": 274,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "الضحك متاعكم عرفت إلّي إنت جيت. — صباح",
+      "id": 275,
+      "speaker": "Guest"
+    },
+    {
+      "clean_text": "الخير يا docteur، قالولي إنت حاجتك بيّا urgent.",
+      "id": 276,
+      "speaker": "Guest"
+    },
+    {
+      "clean_text": "urgent، بربي urgent؟ هذاك علاش إنت عملت تتيحة متاع",
+      "id": 277,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "ضحك وزهو؟ — مش خير؟ مصحّك docteur، الخدمة bon!",
+      "id": 278,
+      "speaker": "Guest"
+    },
+    {
+      "clean_text": "bon، اجا معايا نقدّمك للجماعة. — وانا جماعة؟",
+      "id": 279,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "الخدمة إلّي قلتلك عليها باش تعمل entretien d'embauche",
+      "id": 280,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "ويلزمك تنجح، فهمت؟ — فهمتك docteur، docteur ما",
+      "id": 281,
+      "speaker": "Guest"
+    },
+    {
+      "clean_text": "عندك كان الرجال!",
+      "id": 282,
+      "speaker": "Guest"
+    },
+    {
+      "clean_text": "اقعد...",
+      "id": 283,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "نشوف ما تفاهمناش نرجّعوها الحكاية، يا ودّي نتعاركوا",
+      "id": 284,
+      "speaker": "Zina"
+    },
+    {
+      "clean_text": "عليها؟ Madame Janet تشدّ الـ caisse، أنا الـ bureau،",
+      "id": 285,
+      "speaker": "Zina"
+    },
+    {
+      "clean_text": "الحسابات والخدامة، وعزّة تستقبل",
+      "id": 286,
+      "speaker": "Zina"
+    },
+    {
+      "clean_text": "العباد وتنظّم الـ",
+      "id": 287,
+      "speaker": "Zina"
+    },
+    {
+      "clean_text": "rendez-vous... حلّوا",
+      "id": 288,
+      "speaker": "Zina"
+    },
+    {
+      "clean_text": "الباب! نخدم معاكم حقّا...",
+      "id": 289,
+      "speaker": "Azza"
+    },
+    {
+      "clean_text": "إيش بيكم يا عزة ساعة كاملة تحلّوا الباب؟",
+      "id": 290,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "سامحني خويا سليمان، كنت لاهية مع الجماعة،",
+      "id": 291,
+      "speaker": "Azza"
+    },
+    {
+      "clean_text": "تفضّل",
+      "id": 292,
+      "speaker": "Azza"
+    },
+    {
+      "clean_text": "ادخل. — على سلامتكم، يا مرحبا بيك في داري يا",
+      "id": 293,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "خويا، تفضّل تفضّل اقعد. عزة، اعملي قهوة لجنات...",
+      "id": 294,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "يعيشك، مزروب عندي مريض قريب يجي. شوف، أنا",
+      "id": 295,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "جبتلكم الولد محمد علي إلّي حكيتلكم عليه،",
+      "id": 296,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "يجيكم أحسن profil لهوني تعملوه.",
+      "id": 297,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "زينه واحد صحيح، سليمان يحبّ...",
+      "id": 298,
+      "speaker": "Janet"
+    },
+    {
+      "clean_text": "يخدم... تشرب قهوة يا سيدي...",
+      "id": 299,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "فيسع قبل ما تروح. — حاضر docteur.",
+      "id": 300,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "محمد علي، سليمان قال تقرا في الـ",
+      "id": 301,
+      "speaker": "Zina"
+    },
+    {
+      "clean_text": "esthétique...",
+      "id": 302,
+      "speaker": "Zina"
+    },
+    {
+      "clean_text": "اختصاصي... — بشويّة عليّا، فسّرلي بالعربي.",
+      "id": 303,
+      "speaker": "Janet"
+    },
+    {
+      "clean_text": "الـ esthétique هو جمال خاص بالبدن بصفة عامة، والـ visagisme هو",
+      "id": 304,
+      "speaker": "Guest"
+    },
+    {
+      "clean_text": "جمال خاص بالوجه، يعني ينصح العباد شنوة",
+      "id": 305,
+      "speaker": "Guest"
+    },
+    {
+      "clean_text": "الـ maquillage والمشطة إلّي تمشي معاهم، واللبسة زادة، لازم",
+      "id": 306,
+      "speaker": "Guest"
+    },
+    {
+      "clean_text": "حاجة... — يرحم قرايتك ورا وليدي!",
+      "id": 307,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "ميدو، أنا مثلاً شنو هو الـ look إلّي يواتيني؟",
+      "id": 308,
+      "speaker": "Janet"
+    },
+    {
+      "clean_text": "يعيشك، الـ look... آه خلّينا",
+      "id": 309,
+      "speaker": "Guest"
+    },
+    {
+      "clean_text": "نشوف، إنتي وخيّتي يلزمني عشويّة كاملة باش نفسّرلك.",
+      "id": 310,
+      "speaker": "Guest"
+    },
+    {
+      "clean_text": "سامحوني شويّة، شنوة هذا؟ تابع الاختصاص",
+      "id": 311,
+      "speaker": "Zina"
+    },
+    {
+      "clean_text": "متاعه يا خالتي جنات! شوف يا Madame Janet...",
+      "id": 312,
+      "speaker": "Zina"
+    },
+    {
+      "clean_text": "عليها ذكيك ساعة وأنا من الأول سخابلي يحكي على",
+      "id": 313,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "دواء!",
+      "id": 314,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "أه يا باجي، حس حاجة، لكن أنا راني في حركة في",
+      "id": 315,
+      "speaker": "Beji"
+    },
+    {
+      "clean_text": "دار خالتك جنات. — شنوة بجبوج، تعسّ حتى على",
+      "id": 316,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "بنيات البلاد؟ — يا ودّي مش نحكي على بنت الفلّاح",
+      "id": 317,
+      "speaker": "Beji"
+    },
+    {
+      "clean_text": "ولا بنت صاحب الـ quincaillerie، نحكي على دار خوك!",
+      "id": 318,
+      "speaker": "Beji"
+    },
+    {
+      "clean_text": "سابقاً قول من الأول خالتك جنات! — إي وانش",
+      "id": 319,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "قلتلك؟ باهي شنوة تحب تعرف؟ تحب تعرف علاش أختي زينة",
+      "id": 320,
+      "speaker": "Beji"
+    },
+    {
+      "clean_text": "حبّت خالتك جنات؟ وتحب تعرف زادة علاش سيدي خويا",
+      "id": 321,
+      "speaker": "Beji"
+    },
+    {
+      "clean_text": "هزّ ميدو وخلّاه في وسطهم وخرج؟ إي وتحبني نحكيلك",
+      "id": 322,
+      "speaker": "Beji"
+    },
+    {
+      "clean_text": "زادة على المشروع الجديد متاع الجماعة؟ — إيه، احكيلي!",
+      "id": 323,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "احكيلي! — سيدي خويا، هاو يحكيلك بالتفصيل، مش",
+      "id": 324,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "فاهم ملّا باس؟ — لا لا، ما فاهم حد شي! — وإنت سيدي،",
+      "id": 325,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "إيش تعمل برّا هوني؟ — حد شي، عمّي الباجي عيّطلي وقعد",
+      "id": 326,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "يسأل فيّا شلّي صاير وخالتك جنات صار... — أنا؟! أنا كنت نستقصي فيك يا...؟ — برّا إنت برّا، برّا شدّ الـ bureau متاعك! والباجي تو نحكي معاه أنا.",
+      "id": 327,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "يسأل فيّا شلّي صاير وخالتك...",
+      "id": 328,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "خالتك جنات صار... أنا؟! أنا كنت نستقصي فيك يا...؟",
+      "id": 329,
+      "speaker": "Beji"
+    },
+    {
+      "clean_text": "برّا إنت برّا، برّا شدّ الـ bureau متاعك! والباجي تو نحكي معاه أنا.",
+      "id": 330,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "شنوة خويا باجي، مازلت تتبّع في حكايات",
+      "id": 331,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "النساء؟ — أنا؟ أبداً، عمري ما دخّلت خشمي في",
+      "id": 332,
+      "speaker": "Beji"
+    },
+    {
+      "clean_text": "حكايات ما تهمّنيش! — ملّا علاش تعمل في سين وجيم؟ — لا نسأل فيه برّا ما فيها شي. — تعرف يا باجي، أنا يلزمني نعدّي عليك والله sérieusement على خاطر التسنيس متاعك هذايا ولّالك مرض نفساني! — شوف سليمان، ردّيتني مهبول؟ — لا لا أنا ما قلتش مهبول، أما juste psychopathe. — هنّيتني! قولي المرض هذا معدي؟ — شنو؟ — معدي، وما يبراش! هاكي المرا متاعي هي إلّي عدّتني، تعرف كان عدّتها في الحومة كانوا يعيّطولها البريد السريع!",
+      "id": 333,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "لا نسأل فيه برّا ما فيها شي. — تعرف يا باجي،",
+      "id": 334,
+      "speaker": "Beji"
+    },
+    {
+      "clean_text": "أنا يلزمني نعدّي عليك والله sérieusement",
+      "id": 335,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "على خاطر التسنيس متاعك هذايا ولّالك مرض",
+      "id": 336,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "نفساني! — شوف سليمان، ردّيتني مهبول؟ — لا لا أنا ما",
+      "id": 337,
+      "speaker": "Beji"
+    },
+    {
+      "clean_text": "قلتش مهبول، أما juste",
+      "id": 338,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "psychopathe. — هنّيتني! قولي المرض هذا معدي؟ — شنو؟ — معدي، وما يبراش! هاكي المرا متاعي هي إلّي عدّتني، تعرف كان عدّتها في الحومة كانوا يعيّطولها البريد السريع!",
+      "id": 339,
+      "speaker": "Beji"
+    },
+    {
+      "clean_text": "معدي، وما يبراش! هاكي المرا متاعي هي إلّي عدّتني،",
+      "id": 340,
+      "speaker": "Beji"
+    },
+    {
+      "clean_text": "تعرف كان عدّتها في الحومة كانوا يعيّطولها البريد السريع!",
+      "id": 341,
+      "speaker": "Beji"
+    },
+    {
+      "clean_text": "البريد السريع!",
+      "id": 342,
+      "speaker": "Beji"
+    },
+    {
+      "clean_text": "ماشيين فيها! خالتي، ياسر هايلة النكتة متاعك، هايلة ياسر! حكولك ولا سمعتها في...؟",
+      "id": 343,
+      "speaker": "Zina"
+    },
+    {
+      "clean_text": "النكتة متاعك هايلة ياسر، حكولك ولا سمعتها في...؟",
+      "id": 344,
+      "speaker": "Zina"
+    },
+    {
+      "clean_text": "سمعتها في...؟",
+      "id": 345,
+      "speaker": "Zina"
+    },
+    {
+      "clean_text": "تنسنسوا، يعطيكم شيحة ريقي!",
+      "id": 346,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "donc نعملوا des cabines، مقصورات Madame Janet.",
+      "id": 347,
+      "speaker": "Guest"
+    },
+    {
+      "clean_text": "bon الـ cliente إلّي تدخل نعملولها الـ gommage، نفرحوا بيها، وإنتي تزغرتي...",
+      "id": 348,
+      "speaker": "Guest"
+    },
+    {
+      "clean_text": "تزغرتيلها! — أسمع، إنت تجي تخدم الخدمة الكل وحدك؟ ما يلزم تكون معاك زعمة... — bien sûr لزمني assistant، تتصوّرني نعمل الشي هذاكا الكل وحدي؟ — bon فيما يخصّ الـ salle de sport، مش لازم نجيبوا من الأول prof d'éducation physique، أستاذ تربية بدنية، Madame Janet. كي يحنّ علينا ربي وتولّي ثمة فلوس وقتها نجيبوا واحد متاع البدن يعمل الـ musculation. — أما يظهرلي الصباح آه... علاش مش نهار كامل؟ — أنا يظهرلي c'est pas rentable، rentable معناها تدخل الفلوس، لزمني نحفظها رطب... الصالة العشية نردّها cours de danse. — نانا، معناها دروس متاع شطيح؟ — إي، أما أنا مانيش موافقة، منّا نخلّصوا إحنا prof de danse؟ — لا لا، أنا يا ختي مش لازم prof، أنا شنعمل هوني؟ الرقص، الـ salsa والهنداوي والـ tecktonik زادة! — شنو الـ tecktonik؟ — واحدة شطحة Madame Janet باعوها الغيبة متاع الحمّام كي نقصت عليهم الخدمة.",
+      "id": 349,
+      "speaker": "Guest"
+    },
+    {
+      "clean_text": "أسمع، إنت تجي تخدم الخدمة الكل وحدك؟ ما يلزم تكون معاك زعمة...",
+      "id": 350,
+      "speaker": "Janet"
+    },
+    {
+      "clean_text": "bien sûr لزمني assistant، تتصوّرني نعمل الشي هذاكا الكل وحدي؟",
+      "id": 351,
+      "speaker": "Guest"
+    },
+    {
+      "clean_text": "bon فيما يخصّ الـ salle de sport، مش لازم نجيبوا من الأول prof d'éducation physique، أستاذ تربية بدنية، Madame Janet. كي يحنّ علينا ربي وتولّي ثمة فلوس وقتها نجيبوا واحد متاع البدن يعمل الـ musculation.",
+      "id": 352,
+      "speaker": "Guest"
+    },
+    {
+      "clean_text": "فيما يخصّ الـ salle de sport، مش لازم نجيبوا من الأول prof d'éducation physique، أستاذ تربية بدنية، Madame Janet. كي يحنّ علينا ربي وتولّي ثمة فلوس وقتها نجيبوا واحد متاع البدن يعمل الـ musculation.",
+      "id": 353,
+      "speaker": "Guest"
+    },
+    {
+      "clean_text": "الأول prof d'éducation physique، أستاذ تربية بدنية، Madame Janet. كي يحنّ علينا ربي وتولّي ثمة فلوس وقتها نجيبوا واحد متاع البدن يعمل الـ musculation.",
+      "id": 354,
+      "speaker": "Guest"
+    },
+    {
+      "clean_text": "Madame Janet، كي يحنّ علينا ربي وتولّي ثمة فلوس وقتها نجيبوا واحد متاع البدن يعمل الـ musculation.",
+      "id": 355,
+      "speaker": "Guest"
+    },
+    {
+      "clean_text": "وقتها نجيبوا واحد متاع البدن يعمل الـ musculation.",
+      "id": 356,
+      "speaker": "Guest"
+    },
+    {
+      "clean_text": "أما يظهرلي الصباح آه... علاش مش نهار كامل؟",
+      "id": 357,
+      "speaker": "Janet"
+    },
+    {
+      "clean_text": "أنا يظهرلي c'est pas rentable، rentable معناها تدخل الفلوس، لزمني نحفظها رطب... الصالة العشية نردّها cours de danse.",
+      "id": 358,
+      "speaker": "Guest"
+    },
+    {
+      "clean_text": "تدخل الفلوس، لزمني نحفظها رطب... الصالة العشية نردّها cours de danse.",
+      "id": 359,
+      "speaker": "Guest"
+    },
+    {
+      "clean_text": "الصالة العشية نردّها cours de danse. — نانا، معناها دروس متاع شطيح؟ — إي، أما أنا مانيش موافقة، منّا نخلّصوا إحنا prof de danse؟ — لا لا، أنا يا ختي مش لازم prof، أنا شنعمل هوني؟ الرقص، الـ salsa والهنداوي والـ tecktonik زادة! — شنو الـ tecktonik؟ — واحدة شطحة Madame Janet باعوها الغيبة متاع الحمّام كي نقصت عليهم الخدمة.",
+      "id": 360,
+      "speaker": "Zina"
+    },
+    {
+      "clean_text": "نانا، معناها دروس متاع شطيح؟ — إي، أما أنا مانيش موافقة، منّا نخلّصوا إحنا prof de danse؟",
+      "id": 361,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "منّا نخلّصوا إحنا prof de danse؟ — لا لا، أنا يا ختي مش لازم prof، أنا شنعمل هوني؟ الرقص، الـ salsa والهنداوي والـ tecktonik زادة!",
+      "id": 362,
+      "speaker": "Guest"
+    },
+    {
+      "clean_text": "مش لازم prof، أنا شنعمل هوني؟ الرقص، الـ salsa والهنداوي والـ tecktonik زادة!",
+      "id": 363,
+      "speaker": "Guest"
+    },
+    {
+      "clean_text": "الـ salsa والهنداوي والـ tecktonik زادة!",
+      "id": 364,
+      "speaker": "Guest"
+    },
+    {
+      "clean_text": "زادة، الـ tecktonik زادة! — شنو الـ tecktonik؟ — واحدة شطحة Madame Janet باعوها الغيبة متاع الحمّام كي نقصت عليهم الخدمة.",
+      "id": 365,
+      "speaker": "Janet"
+    },
+    {
+      "clean_text": "واحدة شطحة Madame Janet باعوها الغيبة متاع الحمّام كي نقصت عليهم الخدمة.",
+      "id": 366,
+      "speaker": "Guest"
+    },
+    {
+      "clean_text": "الخدمة. — محمد علي، والله سليمان عنده الحق يشكرك. أنا من الأول قلت يحب يجيبلنا واحد من معارفه باش يتجسّس علينا، ياخي ظهر عنده الحق: إنت الرجل المناسب في المكان المناسب. — merci يعيشك. — إي إن شاء الله ديما تحت حسن الظن. — أنا مش هكّا يقولوها... خلّ نمشي معايا عاد... — سي محمد علي مازلنا ما حكيناش في الشهريّة! — آه، مش مزروبين إحنا، تو نحكيو المرة الجاية، معادش بكري، الـ docteur يستنّى فيّا، خلّ نمشي، ciao! — سي محمد علي! — أقولّك نفرحك، بلاش تنجّم تعيّطلي ميدو، c'est plus simple. — ميدو، ما قلتلناش كيفاش ننجّم نتّصل بيك. — www.mido.com! نفدلك، نقولّك أنا pour le moment ما عنديش carte de visite، اطلب ددّو تقولّكم على كل شي وتتّصل بيّا. ciao! J'adore Madame Janet, j'adore! ما احلاها ما احلاها...",
+      "id": 367,
+      "speaker": "Guest"
+    },
+    {
+      "clean_text": "محمد علي، والله سليمان عنده الحق يشكرك. أنا من الأول قلت يحب يجيبلنا واحد من معارفه باش يتجسّس علينا، ياخي ظهر عنده الحق: إنت الرجل المناسب في المكان المناسب.",
+      "id": 368,
+      "speaker": "Janet"
+    },
+    {
+      "clean_text": "أنا من الأول قلت يحب يجيبلنا واحد من معارفه باش يتجسّس علينا، ياخي ظهر عنده الحق: إنت الرجل المناسب في المكان المناسب.",
+      "id": 369,
+      "speaker": "Janet"
+    },
+    {
+      "clean_text": "يتجسّس علينا، ياخي ظهر عنده الحق: إنت الرجل المناسب في المكان المناسب.",
+      "id": 370,
+      "speaker": "Janet"
+    },
+    {
+      "clean_text": "عندهم الحق: إنت الرجل المناسب في المكان المناسب.",
+      "id": 371,
+      "speaker": "Janet"
+    },
+    {
+      "clean_text": "merci يعيشك. — إي إن شاء الله ديما تحت حسن الظن.",
+      "id": 372,
+      "speaker": "Guest"
+    },
+    {
+      "clean_text": "تحت حسن الظن. — أنا مش هكّا يقولوها... خلّ نمشي معايا عاد...",
+      "id": 373,
+      "speaker": "Guest"
+    },
+    {
+      "clean_text": "سي محمد علي مازلنا ما حكيناش في الشهريّة!",
+      "id": 374,
+      "speaker": "Zina"
+    },
+    {
+      "clean_text": "آه، مش مزروبين إحنا، تو نحكيو المرة الجاية، معادش بكري، الـ docteur يستنّى فيّا، خلّ نمشي، ciao!",
+      "id": 375,
+      "speaker": "Guest"
+    },
+    {
+      "clean_text": "الـ docteur يستنّى فيّا، خلّ نمشي، ciao! — سي محمد علي!",
+      "id": 376,
+      "speaker": "Guest"
+    },
+    {
+      "clean_text": "أقولّك نفرحك، بلاش تنجّم تعيّطلي ميدو، c'est plus simple.",
+      "id": 377,
+      "speaker": "Guest"
+    },
+    {
+      "clean_text": "تعيّطلي ميدو، c'est plus simple. — ميدو، ما قلتلناش كيفاش ننجّم نتّصل بيك.",
+      "id": 378,
+      "speaker": "Janet"
+    },
+    {
+      "clean_text": "www.mido.com! نفدلك، نقولّك أنا pour le moment ما عنديش carte de visite، اطلب ددّو تقولّكم على كل شي وتتّصل بيّا. ciao! J'adore Madame Janet, j'adore! ما احلاها ما احلاها...",
+      "id": 379,
+      "speaker": "Guest"
+    },
+    {
+      "clean_text": "www.mido.com!",
+      "id": 380,
+      "speaker": "Guest"
+    },
+    {
+      "clean_text": "نفدلك، نقولّك أنا pour le moment ما عنديش carte de visite، اطلب ددّو تقولّكم على كل شي وتتّصل بيّا. ciao! J'adore Madame Janet, j'adore! ما احلاها ما احلاها...",
+      "id": 381,
+      "speaker": "Guest"
+    },
+    {
+      "clean_text": "اطلب ددّو تقولّكم على كل شي وتتّصل بيّا. ciao! J'adore Madame Janet, j'adore! ما احلاها ما احلاها...",
+      "id": 382,
+      "speaker": "Guest"
+    },
+    {
+      "clean_text": "ciao! J'adore Madame Janet, j'adore! ما احلاها ما احلاها...",
+      "id": 383,
+      "speaker": "Guest"
+    },
+    {
+      "clean_text": "ما احلاها ما احلاها...",
+      "id": 384,
+      "speaker": "Guest"
+    },
+    {
+      "clean_text": "أقولّك، تعرفني... ما تخاف، حجتي بالسلام...",
+      "id": 385,
+      "speaker": "Beji"
+    },
+    {
+      "clean_text": "حجتي بالسلام...",
+      "id": 386,
+      "speaker": "Beji"
+    },
+    {
+      "clean_text": "إنت زادة عيّطولك الجماعة؟ شكون إنت ساعة؟",
+      "id": 387,
+      "speaker": "Guest"
+    },
+    {
+      "clean_text": "أنا الباجي ماتريكس، حبيب الجماعة. — آه سي الباجي ماتريكس، سامحني نسمع بيك. — مش مشكل، مش مشكل، إيش قلتلهم؟",
+      "id": 388,
+      "speaker": "Beji"
+    },
+    {
+      "clean_text": "آه سي الباجي ماتريكس، سامحني نسمع بيك. — مش مشكل، مش مشكل، إيش قلتلهم؟",
+      "id": 389,
+      "speaker": "Guest"
+    },
+    {
+      "clean_text": "مش مشكل، إيش قلتلهم؟ — آه تحب تعرفها؟ اجا نقولّك: قلتلهم الكلام إلّي قاله سي الباجي ما عندي ما نزيد عليه، وإلّي قاله هو هذاك هو.",
+      "id": 390,
+      "speaker": "Beji"
+    },
+    {
+      "clean_text": "قلتلهم الكلام إلّي قاله سي الباجي ما عندي ما نزيد عليه، وإلّي قاله هو هذاك هو.",
+      "id": 391,
+      "speaker": "Guest"
+    },
+    {
+      "clean_text": "وإلّي قاله هو هذاك هو.",
+      "id": 392,
+      "speaker": "Guest"
+    },
+    {
+      "clean_text": "عاد أهلاً بالدار من عمل النهار يا فطومة، يا حسرة على الأغنية هذي من قاع الخابية! ورّيني فاش تطلّع...",
+      "id": 394,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "يا فطومة، يا حسرة على الأغنية هذي من قاع الخابية! ورّيني فاش تطلّع...",
+      "id": 395,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "الأغنية هذي من قاع الخابية! ورّيني فاش تطلّع...",
+      "id": 396,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "ورّيني فاش تطلّع...",
+      "id": 397,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "أمين معلوف...",
+      "id": 398,
+      "speaker": "Fatma"
+    },
+    {
+      "clean_text": "معلوف...",
+      "id": 399,
+      "speaker": "Fatma"
+    },
+    {
+      "clean_text": "جدّان فيه... العشية...",
+      "id": 400,
+      "speaker": "Fatma"
+    },
+    {
+      "clean_text": "العشية... — فاطمة، قولي ريتش وين حطّيت أنا ورقة الـ garantie متاع التلفزة؟",
+      "id": 401,
+      "speaker": "Fatma"
+    },
+    {
+      "clean_text": "فاطمة، قولي ريتش وين حطّيت أنا ورقة الـ garantie متاع التلفزة؟",
+      "id": 402,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "ليه عليه؟ — على خاطر يا بنتي فيها défaut من الدار، حتى تبدا طافية تسخن، ما نعرفش زعما ما نعرفش، لا وحتى الـ télécommande إنتي تطفيها وهي تنقّز وتبعد عليك، تقولش عليك ما كنتش تستعمل فيها.",
+      "id": 403,
+      "speaker": "Fatma"
+    },
+    {
+      "clean_text": "فيها défaut من الدار، حتى تبدا طافية تسخن، ما نعرفش زعما ما نعرفش، لا وحتى الـ télécommande إنتي تطفيها وهي تنقّز وتبعد عليك، تقولش عليك ما كنتش تستعمل فيها.",
+      "id": 404,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "ما نعرفش زعما ما نعرفش، لا وحتى الـ télécommande إنتي تطفيها وهي تنقّز وتبعد عليك، تقولش عليك ما كنتش تستعمل فيها.",
+      "id": 405,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "لا وحتى الـ télécommande إنتي تطفيها وهي تنقّز وتبعد عليك، تقولش عليك ما كنتش تستعمل فيها.",
+      "id": 406,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "إنتي تطفيها وهي تنقّز وتبعد عليك، تقولش عليك ما كنتش تستعمل فيها.",
+      "id": 407,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "يا بابا واحد بلاش مرّة هكّا غلبتي...",
+      "id": 408,
+      "speaker": "Fatma"
+    },
+    {
+      "clean_text": "واحد بلاش مرّة هكّا غلبتي...",
+      "id": 409,
+      "speaker": "Fatma"
+    }
+  ],
+  "scenes": [
+    {
+      "characters": [
+        "Slimen",
+        "Sboui",
+        "Dalenda",
+        "Patient"
+      ],
+      "end_sec": 969,
+      "location": "Slimen's Clinic",
+      "start_sec": 892,
+      "summary_en": "A patient finishes his consultation at Slimen's clinic, expressing relief and exchanging wedding congratulations before leaving. Afterward, Sboui complains to Slimen about a European/Italian man ruining therapy sessions and asks comical questions about converting to Islam (\"aslem\" vs \"istaslem\") to marry a foreign woman, while Slimen asks Dalenda to call Mohamed Ali (\"Midou\") right away.",
+      "summary_fr": "Un patient termine sa consultation au cabinet de Slimen, se dit soulagé et échange des félicitations avant de partir. Ensuite, Sboui se plaint à Slimen d'un Européen qui aurait gâché les séances de thérapie et pose des questions comiques sur la conversion religieuse pour épouser une étrangère, tandis que Slimen demande à Dalenda d'appeler Mohamed Ali (\"Midou\").",
+      "tags": [
+        "Choufli Hal",
+        "Slimen clinic",
+        "consultation",
+        "Sboui comedy",
+        "qouri foreigner",
+        "Dalenda",
+        "Mohamed Ali Midou",
+        "عيادة سليمان",
+        "سيدي خويا",
+        "السبوعي",
+        "دلندة",
+        "choufli hal s2008e16",
+        "sboui"
+      ],
+      "title_en": "Clinic Consultation, Sboui's Marriage Questions, and Calling Midou",
+      "title_fr": "Consultation au cabinet, questions de Sboui et appel à Midou"
+    },
+    {
+      "characters": [
+        "Zina",
+        "Janet",
+        "Azza"
+      ],
+      "end_sec": 1106,
+      "location": "Fadhila's / Slimen's House",
+      "start_sec": 969,
+      "summary_en": "Zina and Janet plan the budget and staffing for their upcoming beauty and wellness center, calculating rent, renovations, and equipment like massage tables, sauna machines, and gym gear—with Janet suggesting buying secondhand items at the El Mellassine flea market. They debate hiring a massage therapist versus having Azza massage only women, joke about Janet massaging French clients, and argue over whose name the center will carry.",
+      "summary_fr": "Zina et Janet préparent le budget et le recrutement de leur futur centre de beauté et de bien-être, calculant le loyer, les travaux et l'achat de matériel (table de massage, sauna, salle de sport), Janet proposant même d'aller chiner à El Mellassine. Elles discutent ensuite d'employer Azza uniquement pour masser les femmes et se disputent sur le nom à donner au projet.",
+      "tags": [
+        "beauty center project",
+        "wellness center budget",
+        "El Mellassine flea market",
+        "massage table sauna",
+        "Janet and Zina",
+        "Azza massage",
+        "centre de bien-être",
+        "الملاسين",
+        "مشروع السنتر",
+        "خالتي جنات",
+        "زينة وعزة",
+        "choufli hal centre"
+      ],
+      "title_en": "Planning the Wellness Center Budget, Equipment, and Staffing",
+      "title_fr": "Planification du budget, du matériel et du personnel du centre"
+    },
+    {
+      "characters": [
+        "Slimen",
+        "Sboui",
+        "Guest",
+        "Dalenda"
+      ],
+      "end_sec": 1167,
+      "location": "Slimen's Clinic",
+      "start_sec": 1106,
+      "summary_en": "Mohamed Ali (\"Midou\"), a stylish aesthete and visagiste, arrives at Slimen's clinic and shows off his fashion look while Sboui mocks his practical and theoretical exams with a pun on \"mtabga\" flatbread. Slimen steps out of his office upon hearing the laughter and escorts Midou to a job interview (\"entretien d'embauche\") with the women.",
+      "summary_fr": "Mohamed Ali (« Midou »), esthéticien et visagiste au style extraverti, arrive au cabinet de Slimen et exhibe son look tandis que Sboui se moque de ses examens théoriques et pratiques. Slimen sort de son bureau en entendant les rires et emmène Midou passer son entretien d'embauche auprès du groupe.",
+      "tags": [
+        "Midou Mohamed Ali",
+        "visagiste look style",
+        "Sboui pun mtabga",
+        "entretien d'embauche",
+        "clinic reception",
+        "ميدو محمد علي",
+        "السبوعي والمطبقة",
+        "اللوك والستايل",
+        "عيادة سليمان",
+        "choufli hal midou"
+      ],
+      "title_en": "Midou Arrives at the Clinic and Sboui Teases His Style",
+      "title_fr": "Arrivée de Midou au cabinet et taquineries de Sboui"
+    },
+    {
+      "characters": [
+        "Zina",
+        "Janet",
+        "Fadhila",
+        "Azza",
+        "Slimen",
+        "Guest"
+      ],
+      "end_sec": 1314,
+      "location": "Fadhila's / Slimen's House",
+      "start_sec": 1169,
+      "summary_en": "While Zina, Janet, Fadhila, and Azza divide roles—Janet at the cash register, Zina handling accounts, and Azza managing reception—Slimen arrives with Midou and introduces him as the ideal candidate before rushing back to a patient. Midou explains his specialty in aesthetics and \"visagisme\" (makeup, hairstyles, and wardrobe advice), leaving Janet asking what look suits her and Fadhila joking she thought he was talking about medicine.",
+      "summary_fr": "Alors que Zina, Janet, Fadhila et Azza se répartissent les rôles (la caisse pour Janet, les comptes pour Zina, l'accueil pour Azza), Slimen arrive avec Midou pour le présenter avant de repartir voir un patient. Midou explique sa spécialité d'esthétique et de visagisme, suscitant la curiosité de Janet sur son propre look et l'étonnement amusé de Fadhila.",
+      "tags": [
+        "job interview at home",
+        "role division caisse bureau",
+        "esthétique and visagisme",
+        "Midou explains makeup",
+        "Madame Janet look",
+        "توزيع الأدوار",
+        "الاستيتيك والفيزاجيزم",
+        "جنات وفضيلة",
+        "entretien d'embauche",
+        "choufli hal visagiste"
+      ],
+      "title_en": "Midou's Job Interview with Janet, Zina, Fadhila, and Azza",
+      "title_fr": "Entretien d'embauche de Midou avec Janet, Zina, Fadhila et Azza"
+    },
+    {
+      "characters": [
+        "Beji",
+        "Sboui",
+        "Slimen"
+      ],
+      "end_sec": 1435,
+      "location": "Street Outside Slimen's Clinic",
+      "start_sec": 1334,
+      "summary_en": "Beji catches Sboui outside and starts gossiping about the women's new wellness center project and why Slimen brought Midou over to Janet's gathering. Slimen walks out, catches them snooping, sends Sboui back to his reception desk, and diagnoses Beji's compulsive gossiping as a \"psychopath\" mental illness—to which Beji jokes his wife infected him and that neighbors call her \"Express Mail\" (\"El Barid El Saria\").",
+      "summary_fr": "Beji interpelle Sboui dehors pour commérer sur le nouveau projet de centre et sur la venue de Midou chez Janet. Slimen les surprend, renvoie Sboui à son bureau et diagnostique la manie de fouiner de Beji comme un trouble psychopathe, ce à quoi Beji rétorque avec humour que sa femme l'a contaminé et qu'on la surnomme « La Poste Rapide » dans le quartier.",
+      "tags": [
+        "Beji Matrix gossiping",
+        "Sboui and Beji",
+        "Slimen diagnoses Beji",
+        "psychopathe joke",
+        "Express Mail wife joke",
+        "الباجي ماتريكس",
+        "البريد السريع",
+        "التسنيس والنميمة",
+        "beji sboui slimen",
+        "choufli hal beji"
+      ],
+      "title_en": "Beji Snoops on the Project and Slimen Diagnoses His Gossiping",
+      "title_fr": "Beji fouine dans le projet et Slimen diagnostique sa curiosité"
+    },
+    {
+      "characters": [
+        "Guest",
+        "Janet",
+        "Zina",
+        "Fadhila"
+      ],
+      "end_sec": 1579,
+      "location": "Fadhila's / Slimen's House",
+      "start_sec": 1435,
+      "summary_en": "Midou pitches his full vision for the wellness center, proposing private gommage cabins, a daytime gym, and evening dance classes teaching salsa, Indian dance, and Tecktonik—joking that Tecktonik was invented by hammam scrubbers during slow business. Impressed, Janet praises Slimen's choice as \"the right man in the right place,\" while Midou playfully refuses to discuss salary yet, tells them to call Dalenda instead of a business card, and exits showering Janet with \"J'adore!\".",
+      "summary_fr": "Midou détaille son plan pour le centre : cabines de gommage, salle de sport et cours de danse en soirée incluant salsa, danse indienne et Tecktonik, qu'il attribue avec humour aux masseurs de hammam en manque de clients. Séduite, Janet le félicite d'être l'homme de la situation, tandis que Midou reporte la discussion sur le salaire, renvoie vers Dalenda faute de carte de visite et part en s'exclamant « J'adore Madame Janet ! ».",
+      "tags": [
+        "Midou business pitch",
+        "gommage cabins",
+        "salsa Indian dance Tecktonik",
+        "hammam joke",
+        "J'adore Madame Janet",
+        "ساعات الرقص تكتونيك",
+        "مقصورات القوماج",
+        "صال دو سبور",
+        "mido com",
+        "choufli hal tecktonik"
+      ],
+      "title_en": "Midou Pitches Gommage Cabins, Gym, and Tecktonik Dance Classes",
+      "title_fr": "Midou présente les cabines de gommage, le sport et les cours de Tecktonik"
+    },
+    {
+      "characters": [
+        "Beji",
+        "Guest"
+      ],
+      "end_sec": 1615,
+      "location": "Neighborhood Street",
+      "start_sec": 1589,
+      "summary_en": "Leaving the house, Midou bumps into Beji, who introduces himself as \"Beji Matrix, darling of the group\" and eagerly fishes for inside information on what Midou told the women. Midou diplomatically brushes Beji off by saying he simply repeated and endorsed whatever Beji had already said.",
+      "summary_fr": "En sortant, Midou croise Beji qui se présente comme « Beji Matrix, l'ami du groupe » et tente de lui soutirer ce qu'il a dit aux femmes. Midou l'esquive habilement en affirmant qu'il n'a fait que confirmer les propos mêmes de Beji.",
+      "tags": [
+        "Beji Matrix",
+        "Midou meets Beji",
+        "fishing for gossip",
+        "diplomatic brush-off",
+        "الباجي ماتريكس وميدو",
+        "حبيب الجماعة",
+        "beji matrix",
+        "choufli hal street scene"
+      ],
+      "title_en": "Beji Matrix Tries to Pump Midou for Gossip in the Street",
+      "title_fr": "Beji Matrix tente de soutirer des informations à Midou dans la rue"
+    },
+    {
+      "characters": [
+        "Slimen",
+        "Fatma"
+      ],
+      "end_sec": 1692,
+      "location": "Slimen's House",
+      "start_sec": 1634,
+      "summary_en": "At home, Slimen nostalgically hums an old tune with his younger daughter Fatma, who is reading Amin Maalouf, before asking her where he put the television's warranty paper (\"garantie\"). Slimen complains that the TV has a factory defect—heating up even when turned off and ignoring the remote control that seems to jump away—while Fatma teases him about it.",
+      "summary_fr": "À la maison, Slimen fredonne une vieille chanson avec sa fille cadette Fatma, occupée avec Amin Maalouf, puis lui demande où il a rangé la garantie de la télévision. Il se plaint que le téléviseur a un défaut d'usine, chauffant même éteint et échappant à la télécommande, sous les taquineries de Fatma.",
+      "tags": [
+        "Slimen and Fatma",
+        "TV warranty garantie",
+        "broken TV heating up",
+        "télécommande remote control",
+        "Amin Maalouf",
+        "فاطمة وسليمان",
+        "غارانتي التلفزة",
+        "ديفو التلفزة والريموت",
+        "choufli hal fatma",
+        "fadhila slimane house"
+      ],
+      "title_en": "Slimen Looks for the TV Warranty with Fatma",
+      "title_fr": "Slimen cherche la garantie de la télé avec Fatma"
+    }
+  ]
+}

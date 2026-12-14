@@ -1,0 +1,516 @@
+# S2008E15 — مسلسل شوفلي حل - الموسم 2008 - الحلقة الخامسة عشر
+
+- **YouTube**: https://www.youtube.com/watch?v=VX1MikEuAh8
+- **Season**: 2008 | **Episode**: 15 | **Duration**: 34:01
+- **Transcript Source**: `youtube_captions_verified`
+- **Characters**: Slimen, Fadhila, Fatma, Zina, Janet, Sboui, Azza, Guest, Patient, Kalthoum, Dalenda
+
+**Summary (EN)**: Opening Credits & Theme Song Late-Night Mint Tea, Oum Kalthoum, and Bedtime Banter Janet Counts Her Cash and Plans a Surprise Visit to Ennasr Slimen Argues About Fadhila's Project and Cuts Off Sboui's Call Sboui Teaches the Babies to Say Baba and Learns of Janet's Freezer Stash Slimen Debates Fadhila Over Staffing Her Discreet Wellness Center Morning Banter Between Sonia and Fifi Before University Class Missing Cash from Janet's Refrigerator
+
+**Résumé (FR)**: Générique d'ouverture Thé à la menthe tardif, Oum Kalthoum et discussions avant de dormir Janet compte son argent et prévoit une visite surprise à Ennasr Slimen se dispute à propos du projet de Fadhila et coupe court à Sboui Sboui apprend « Baba » aux bébés et découvre la cachette de Janet au congélateur Slimen débat avec Fadhila du recrutement de son centre de bien-être Discussion matinale entre Sonia et Fifi avant les cours L'argent disparu du réfrigérateur de Janet
+
+## Scenes Index
+
+- **[00:00–02:27](https://youtu.be/VX1MikEuAh8?t=0)** — **Opening Credits & Theme Song** (Opening Credits; Unknown)
+  - The classic opening credits sequence and theme song of Choufli Hal ("شوفلي حل").
+- **[02:51–05:32](https://youtu.be/VX1MikEuAh8?t=171)** — **Late-Night Mint Tea, Oum Kalthoum, and Bedtime Banter** (Slimen's house (living room); Slimen, Fadhila, Fatma, Zina)
+  - Late at night in Slimen's living room, Slimen enjoys a glass of mint tea while listening to Oum Kalthoum's song "Al Oula Fil Gharam," prompting Fadhila to reminisce about Slimen's late father. Fatma asks Slimen for money and complains he always tells her to wait until morning, while Zina teases Slimen about calming his nerves with classical music before he sends everyone to bed quietly.
+- **[05:41–06:39](https://youtu.be/VX1MikEuAh8?t=341)** — **Janet Counts Her Cash and Plans a Surprise Visit to Ennasr** (Janet's house; Janet, Sboui, Azza)
+  - After everyone goes to sleep, Janet secretly counts her cash ("كرويتها") at home while Sboui teases her about keeping the TV off and guarding her savings from evil eyes. Azza offers to deposit the money at the bank the next morning, but Janet insists on going to the bank herself before surprising her sister Fadhila with a visit in Ennasr.
+- **[06:44–08:08](https://youtu.be/VX1MikEuAh8?t=404)** — **Slimen Argues About Fadhila's Project and Cuts Off Sboui's Call** (Slimen's house / Janet's house (phone call); Sboui, Slimen, Fadhila)
+  - Sboui notices a missed call from his brother Slimen and calls him back, interrupting Slimen's argument with Fadhila over investing her money in a mixte wellness center with Foufa instead of helping Slimen pay for his clinic's fonds de commerce and rent. Annoyed by the late-night phone interruption while trying to listen to the radio, Slimen cuts the call with Sboui short.
+- **[08:11–09:47](https://youtu.be/VX1MikEuAh8?t=491)** — **Sboui Teaches the Babies to Say Baba and Learns of Janet's Freezer Stash** (Janet's house; Sboui, Azza)
+  - Sboui tries to teach his twin babies to say "بابا" while Azza laughs and reveals that her mother Janet ("نانا") tries every day to make them say "أمي جنات" instead. Azza confides that Janet waits until everyone is asleep and hides sachets of cash inside the refrigerator and freezer before taking them to the bank, prompting Sboui to recall finding five million millimes when reaching for liver in the freezer.
+- **[09:54–11:28](https://youtu.be/VX1MikEuAh8?t=594)** — **Slimen Debates Fadhila Over Staffing Her Discreet Wellness Center** (Slimen's house; Slimen, Fadhila)
+  - Slimen expresses pessimism about Fadhila's new "centre de mise en forme" located in a side alley, but Fadhila insists a discreet spot helps shy male clients feel comfortable coming in for treatments. Slimen demands a say in hiring her staff—reminding her how she helped pick Dalenda for his clinic—and stays awake late worrying about how household expenses will be paid.
+- **[12:16–13:29](https://youtu.be/VX1MikEuAh8?t=736)** — **Morning Banter Between Sonia and Fifi Before University Class** (Guest apartment; Guest)
+  - In the morning, two young women, Sonia and her sister Fifi, chat as Sonia gets ready to attend her morning university lecture ("cours"). Fifi jokes about sleeping in and urges Sonia to put on makeup instead of saving it only for weddings, while Sonia refuses and hurries out to class.
+- **[13:37–13:54](https://youtu.be/VX1MikEuAh8?t=817)** — **Missing Cash from Janet's Refrigerator** (Janet's house; Sboui, Azza)
+  - At Janet's house in the morning, Sboui and Azza notice that the cash hidden in the refrigerator has been moved and taken out early in the morning.
+- **[13:59–15:03](https://youtu.be/VX1MikEuAh8?t=839)** — **Early-Morning Patient with a Cane Visits Slimen's Clinic** (Slimen's clinic; Patient, Slimen, Sboui)
+  - A patient using a cane arrives early at Slimen's clinic, greets Sboui, and apologizes for showing up ahead of his appointment before entering Slimen's office. Inside, the patient describes alarming red visions and fears, prompting Slimen to comfort him ("اللطف عليك") while discussing troubling family conflict.
+- **[15:08–16:37](https://youtu.be/VX1MikEuAh8?t=908)** — **Fadhila, Zina, Foufa, and Kalthoum Plan the Center Project Over Breakfast** (Slimen's house (kitchen and living room); Zina, Fadhila, Guest, Kalthoum)
+  - In the morning at Slimen's house, Zina asks Fadhila what breakfast to prepare for Foufa, and Fadhila requests something light like tomatoes and olives. Foufa arrives early—mentioning that her husband Taifour already rushed out—and joins Zina, Fadhila, and Kalthoum to browse through magazines and plan their new wellness center project after staying up all night reading.
+- **[16:38–17:03](https://youtu.be/VX1MikEuAh8?t=998)** — **Sleepless Night and Morning Shakshuka at Home** (Slimen's house; Slimen, Zina, Kalthoum)
+  - Slimen and Zina talk at home about having had a restless night and debate whether it came from dinner or from Zina's business project plans. Kalthoum asks Zina if she can just reheat shakshuka instead of cooking a full breakfast.
+- **[17:07–19:42](https://youtu.be/VX1MikEuAh8?t=1027)** — **Slimen Ignores a Depressed Patient to Greet VIP Si Taieb** (Slimen's clinic; Slimen, Patient, Dalenda)
+  - A depressed civil servant tells Slimen that everyone ignores him—his wife complains about chores and kids, and his office coworkers dismiss his ideas for handling citizens' dossiers. Proving his point, Slimen steps out to warmly welcome wealthy VIP Si Taieb and ask Dalenda for coffee, then returns and asks the patient to remind him what his problem was.
+- **[19:48–20:37](https://youtu.be/VX1MikEuAh8?t=1188)** — **Zina and Foufa Argue Over Naming Their Beauty Center** (Zina and Foufa's meeting; Zina, Guest)
+  - Zina and her partner Foufa discuss their planned hammam and beauty center project. Foufa rejects naming the salon "Zinouba" as old-fashioned and insists on "Chez Foufa," reminding Zina that she is investing 50 million dinars compared to Zina's 25 million.
+- **[20:39–21:44](https://youtu.be/VX1MikEuAh8?t=1239)** — **Waiting Room Child Prodigy Jokes and Arabic Coffee for Si Taieb** (Slimen's clinic waiting room; Patient, Dalenda, Slimen)
+  - In the waiting room, patients brag about their toddlers' intelligence, confusing Mozart with chocolate and joking about Beethoven. Dalenda serves Arabic coffee to Si Taieb and jokes about Sboui's coffee-reading background through his fortune-teller mother-in-law Janet, before Slimen wraps up with the previous patient for 35 dinars and calls Si Taieb into his office.
+- **[21:52–23:00](https://youtu.be/VX1MikEuAh8?t=1312)** — **Slimen Confronts Si Taieb Over Funding Foufa's 50 Million Share** (Slimen's clinic; Slimen, Patient)
+  - Si Taieb teases Slimen for charging 35 dinars instead of 40 like other specialists, then Slimen confronts him about giving Foufa 50 million dinars to partner with Zina. Si Taieb blames the global economic crisis for limiting him to "only" 50 million and complains that rising raw-material costs reduced his annual profit to a mere four or five billion.
+- **[23:03–24:55](https://youtu.be/VX1MikEuAh8?t=1383)** — **Salon Costs, Family Lunch, and Luring Khawla Over** (Slimen's house; Zina, Fadhila, Sboui, Kalthoum)
+  - Zina and Fadhila discuss buying beauty, massage, epilation, and relaxation equipment and paying the fonds de commerce in two installments without a loan. Sboui asks Kalthoum to serve Fadhila's slata mechouia, spinach tajine, and lamb nwasser in the kitchen, while Zina tells Kalthoum to lure Khawla over for lunch via her maid Zohour—though Kalthoum already told Zohour that Foufa was invited.
+- **[25:03–25:50](https://youtu.be/VX1MikEuAh8?t=1503)** — **Slimen Calls Maître Mohamed Ali After Hearing About the Mixed Hammam** (Slimen's clinic; Patient, Slimen)
+  - Si Taieb tells Slimen that the women even considered opening a mixed men-and-women hammam, which he firmly refused. Inspired, Slimen says he has found a legal solution to stop the project and tells Dalenda to call Maître Mohamed Ali and put him through.
+- **[25:52–26:42](https://youtu.be/VX1MikEuAh8?t=1552)** — **Kalthoum Reveals Janet Is Visiting Khawla** (Slimen's house; Zina, Kalthoum, Fadhila)
+  - Kalthoum returns from Zohour and reports that Khawla declined lunch because she has a guest, though she will come by afterward for coffee. Kalthoum reveals the guest is Janet, prompting Zina and Fadhila to suspect Janet is eavesdropping and plotting behind their backs.
+- **[26:46–27:54](https://youtu.be/VX1MikEuAh8?t=1606)** — **Slimen Scolds Sboui and Nadia's Friends Blast Car Stereo Outside** (Slimen's clinic; Slimen, Sboui, Guest)
+  - Slimen scolds Sboui for leaving the clinic during Friday afternoon work hours and causing trouble. Nadia arrives and greets Sboui, and Slimen tells her to ask her friends waiting in the car outside to turn down their loud stereo (sono).
+- **[28:08–29:55](https://youtu.be/VX1MikEuAh8?t=1688)** — **Zina and Janet's Bidding War Over Khawla's Beauty Center** (Slimen's house; Fadhila, Janet, Zina, Guest)
+  - Janet visits Fadhila and Zina alongside Khawla, whose husband Si Mondher is a bailiff (عدل منفذ). A bidding war erupts over Khawla's beauty center: Zina offers 55 million cash, Janet pushes the bids past 70 and 75 million up to 100 million cash, causing Zina to back out—whereupon Janet admits she cannot pay 100 million and drops her offer right back to 50 million.
+- **[29:58–30:26](https://youtu.be/VX1MikEuAh8?t=1798)** — **Heated Bidding Dispute at the 100-Million Auction** (Auction / Meeting venue; Guest, Unknown)
+  - During a heated bidding dispute, a participant backs out at 75.5 million dinars and sarcastically congratulates Foufa on winning the sale for 100 million dinars. The winner retorts that people without capital should not enter the auction and drive up the price. An older woman steps in as a maternal mediator, offering to suggest a solution so everyone leaves happy.
+- **[30:37–32:32](https://youtu.be/VX1MikEuAh8?t=1837)** — **Slimen and Zina Discuss the Aesthetic Center Project and Third Partner** (Slimen and Zina's bedroom at Slimen's house; Slimen, Zina, Fatma)
+  - While organizing his nightly expenses and unpaid rents in bed, Slimen asks Zina about the status of her "project of the century," pausing to send their daughter Fatma off to sleep with goodnight wishes. Zina explains that she reached an agreement with Madame Khaoula, though the costs of the agencement, center setup, and staff wages turned out huge, forcing them to bring in a third partner. Slimen guesses Mamie Douja and is shocked to learn it is Janet, before teasing Zina about whether her center will offer hair treatments (soins capillaires).
+- **[32:50–33:56](https://youtu.be/VX1MikEuAh8?t=1970)** — **Choufli Hal Closing Credits Theme Song** (Outro / Credits; Unknown)
+  - The episode concludes with the signature "Choufli Hal" closing theme song repeating the chorus "Chouf li hal" over the end credits.
+
+## Full Verified Transcript (Tunisian Dialect + French)
+
+- `[00:00]` شوف شوف شوف شوفلي حل، شوفلي حل، شوف شوف
+- `[00:05]` شوف شوفلي حل، شوفلي حل، شوف شوف شوف شوف
+- `[00:10]` لي حل، شوفلي حل، شوف شوف شوف شوفلي حل
+- `[00:34]` شوف شوف حل، شوف حل، شوف شوف حل، شوفلي حل
+- `[00:42]` شوف شوف حل، شوفلي حل، شوف شوفلي حل
+- `[01:07]` شوف شوف شوف شوفلي حل، شوفلي حل، شوف شوف
+- `[01:12]` شوف شوفلي حل، شوفلي حل، شوف شوف شوف
+- `[01:17]` شوفلي حل، شوفلي حل، شوف شوف شوف شوفلي حل
+- `[01:32]` شوف شوف شوفلي، شوفلي
+- `[01:35]` حل، شوف شوف شوفلي، شوفلي
+- `[01:39]` حل، شوف شوف شوف، شوفلي
+- `[01:44]` حل، شوف شوف شوف شوف
+- `[01:56]` حل، شوف شوف شوف
+- `[01:59]` شوف شوف شوفلي، شوف شوف شوفلي، شوفلي
+- `[02:05]` شوف شوف شوفلي، شوف شوف شوفلي، شوف شوف
+- `[02:10]` شوفلي، شوفلي
+- `[02:13]` شوف شوف شوفلي، شوف شوف شوفلي، شوف شوف
+- `[02:19]` شوفلي، شوفلي
+- `[02:21]` شوف شوف شوفلي، شوف شوف شوفلي، شوف شوف
+- `[02:27]` شوفلي، شوفلي حل
+- `[02:51]` **Fatma**: سلومة، ها يا بابا كويس تاي نعناع كيما تحبو، إي
+- `[02:56]` **Slimen**: رشفة تاي توة مع أنغام أم كلثوم
+- `[03:00]` **Fadhila**: شكون يقول، إن شاء الله بطول العمر، تفكرني في
+- `[03:04]` **Fadhila**: بوك الله يرحمو كان كل جمعة يحب يسمع
+- `[03:08]` **Fadhila**: حفلة أم كلثوم، يا حسرة يا حسرة والله
+- `[03:11]` **Slimen**: بزهري أنا طحت بالغناء، نحب... ما زلت
+- `[03:15]` **Fadhila**: مغروم؟ لا
+- `[03:17]` **Slimen**: يا أمي الأولة في الغرام
+- `[03:20]` **Slimen**: اللي نسمع فيها يا أمي، وسامحني ما خليتكش تسمع
+- `[03:25]` **Fadhila**: تصبح على خير
+- `[03:29]` **Slimen**: يا فاطمة سكر
+- `[03:40]` **Fatma**: التلفزة! بابا ياخي وين
+- `[03:44]` **Slimen**: الفلوس؟ ياخي ما تنجمش تستنى لغدوة الصباح؟ كان
+- `[03:48]` **Fatma**: جيتك غدوة الصباح تقولي تجبدلي على
+- `[03:50]` **Fatma**: الفلوس على الصباح؟ ما عادش تجبدلي على الفلوس
+- `[03:53]` **Fatma**: لا في الصباح ولا في الليل، وأش نعمل غدوة
+- `[03:56]` **Slimen**: في الشهر بطوله؟ فلوسو يا بنتي الصباح رباح
+- `[04:01]` **Slimen**: برا تصبح على خير وخليني نكمل نسمع
+- `[04:09]` **Slimen**: أغنيتي
+- `[04:11]` **Zina**: شكون حبيبنا؟ لا لا ما زلت ما قتلكش نجيبكم يسمع
+- `[04:16]` **Zina**: أغنية
+- `[04:17]` **Zina**: اسمع، غدوة الفطور
+- `[04:21]` **Zina**: بحذانا نزيد نكمل نحكي
+- `[04:26]` **Slimen**: سليمان، آش تسمع؟ حتى توة ما زلت ما سمعت حتى
+- `[04:32]` **Slimen**: المقطع الأول، هذي عادة معروفة، الأولة في
+- `[04:36]` **Zina**: الغرام، صحيح bravo والجواب صحيح، وتوة نجم
+- `[04:40]` **Zina**: نخلط على الثانية من غير
+- `[04:44]` **Zina**: ميعادك؟ على أعصابك، نعرف الـ musique تهدي
+- `[04:53]` **Zina**: الأعصاب يا سي المنظر، وإحنا ما عناش الحق نسمعوا
+- `[04:57]` **Zina**: شوية فن راقي؟ أنا يا سليمان الفن عندو قدر يا
+- `[05:03]` **Zina**: بابا عندو أنتم...
+- `[05:05]` **Slimen**: اسكت يا بنتي سيبني، آش بيك خايفة منو؟ يا سيدي
+- `[05:09]` **Slimen**: أنا حر نعمل اللي نحب في
+- `[05:18]` **Slimen**: داري وهكا...
+- `[05:23]` **Slimen**: باهي، اتعداو هكا بشوية ما يسالش، نسمعكم الصباح
+- `[05:32]` **Zina**: تصبح على خير، آش بيك؟
+- `[05:41]` **Sboui**: توة ما تـ... خالتي جنات، ما شاء الله عليك ما
+- `[05:45]` **Janet**: تخافش على بيزاتك؟ لا لا مانيش خايفة أما
+- `[05:48]` **Janet**: مش باهيلهم العينين، الحمد لله
+- `[05:51]` **Sboui**: رقدوا. آش بي التلفزة طافية؟ أمك قاعدة تحسب في
+- `[05:56]` **Sboui**: كرويتها، خاف طفيت التلفزة لا تقولك هاك السيد
+- `[05:59]` **Sboui**: اللي عندي في الأخبار
+- `[06:00]` **Janet**: ما تضربش فلوسي بعينك، نحي عينك
+- `[06:03]` **Janet**: والعشرة زيد من في الأحرف
+- `[06:06]` **Azza**: متاعك نانا، كملوا
+- `[06:09]` **Azza**: الكرويتة؟ تحبش غدوة الصباح نهز نصبهم لك في
+- `[06:13]` **Janet**: البنكة؟ لا لا الله لا يشقيك، كالعادة نتعدى
+- `[06:17]` **Janet**: أنا للبنكة، وزيد ناوية نمشي للنصر توحشت
+- `[06:21]` **Azza**: أختي فضيلة نحب نطل عليها. توحشت أمي
+- `[06:25]` **Azza**: فضيلة؟ قول توة السبوعي يكلمها تجي في كرهبة عظمى
+- `[06:30]` **Janet**: الناس الكل! لا لا لا ما تكلمهاش نحب نعمل
+- `[06:33]` **Janet**: لها مفاجأة، وهوكا أنا وياها نعملوا دويشة في
+- `[06:38]` **Janet**: حي النصر
+- `[06:39]` **Azza**: على كيفك
+- `[06:44]` **Sboui**: بصح شكون؟ آه سيدي خويا طلبني ما فقتش بيه
+- `[06:50]` **Slimen**: هكا في عوض تعطيني فلوس الـ fonds de commerce
+- `[06:54]` **Slimen**: نخلص بيهم شطر كرياتي، ماشية عاملة بيهم
+- `[06:57]` **Fadhila**: مشروع شوف خاسر شوف رابح؟ ربي، علاش تتفائل لي بالـ
+- `[07:01]` **Fadhila**: خسارة يا ولدي؟ والـ mise فمة ما بين مليح...
+- `[07:06]` **Slimen**: الامات راسك، الفلوس فلوسك أنت حرة فيهم
+- `[07:10]` **Fadhila**: أما هذا تعملي centre ولا صالون مخلط؟ لا مش
+- `[07:14]` **Slimen**: مخلط mixte، فرق كبير بيناتهم! لا الحاج موسى،
+- `[07:19]` **Fadhila**: موسى الحاج. مانيش وحدي، معايا فوفة
+- `[07:23]` **Slimen**: شريكة! أمي من قبيلي ينقز ما خلانيش نسمع
+- `[07:26]` **Slimen**: الراديو في بيتي، إن شاء الله خير. السبوعي؟
+- `[07:30]` **Sboui**: آلو سيدي خويا...
+- `[07:32]` **Sboui**: حب...
+- `[07:35]` **Slimen**: السبوعي، طلبتك العشية جيت نوصيك على حاجة ومن بعد
+- `[07:39]` **Slimen**: ندمت
+- `[07:40]` **Sboui**: يسلمك، يسلم عليك
+- `[07:45]` **Slimen**: السبوعي وزينة زادة...
+- `[07:49]` **Slimen**: يبلغولها وفاطمة. يا ودي سكر التليفون!
+- `[07:53]` **Slimen**: التلبيق!
+- `[07:57]` **Slimen**: وقتي وكي ما نتفكرش، نسيت باش تدخل فوفة
+- `[08:02]` **Slimen**: شريكة معاها، وربي
+- `[08:08]` **Slimen**: يستر من باقي...
+- `[08:11]` **Sboui**: بابا، أمر بابا!
+- `[08:14]` **Sboui**: بابا، بابا، شنوة بابا؟ توا مش حابين يقولوا بابا!
+- `[08:21]` **Sboui**: عزوزتي عليه بالوري استنى نكلمو
+- `[08:26]` **Sboui**: بالعربي، آ يا باي قول بابا، قول، آ يا
+- `[08:32]` **Azza**: عمر نينو قول بابا، شبيك عزوزتي؟ والله
+- `[08:37]` **Azza**: تضحكوني أنت ونانا، هي زادة كل يوم تشدهم
+- `[08:40]` **Azza**: وتبدأ: قولوا أمي جنات، قولوا أمي جنات!
+- `[08:44]` **Sboui**: الحق يجاوبوها أم كبوشة ولا ما يقولولهاش؟
+- `[08:48]` **Sboui**: قاتلهم بابا بالشر، ما هو باش تكدسهم في
+- `[08:53]` **Sboui**: البنكة، خلي، ياخي الفلوس الكل في البنكة؟
+- `[08:56]` **Azza**: الكل الكل تحطهم في البنكة؟ تعرف حاجة هي...
+- `[09:00]` **Sboui**: تطلّع في الدار وين تخبي فلوسها قبل ما
+- `[09:02]` **Sboui**: تهزهم للبنكة؟ تحت الشراشف؟
+- `[09:04]` **Azza**: تستناني أنا حتى نرقد وبعد تاخذ
+- `[09:08]` **Azza**: sachet تحط فيه الفلوس الكل
+- `[09:12]` **Azza**: وتخبيه مرة في الـ congélateur مرة في الـ frigidaire
+- `[09:19]` **Sboui**: أووه!
+- `[09:22]` **Sboui**: مرة غادي بروحي عندي شوية كبدة في الـ
+- `[09:25]` **Sboui**: congélateur، يا بابا واستر ربي يا ولدي، شعلت...
+- `[09:30]` **Sboui**: كيف تجي بـ 5 ملاين، 5 ملاين!
+- `[09:34]` **Sboui**: هاك كروات البلاصة، ما لا آش تحسبي بنتي، نانا
+- `[09:38]` **Sboui**: راهي مليونيرة!
+- `[09:47]` **Sboui**: آ عزوزي، استلّي الـ collant، علاش نحكيلك...
+- `[09:54]` **Fadhila**: بعد يا سي سليمان...
+- `[09:57]` **Slimen**: سي... ما عندكش نظيف عليه؟ آش بيه هذاكا مش نظيف، نظيف!
+- `[10:04]` **Fadhila**: ما تكون خاصل كان صابرة.
+- `[10:07]` **Slimen**: تحب نقولك الحقيقة؟ أنا متشائم ياسر،
+- `[10:12]` **Slimen**: هذا centre de mise en forme جاي في زنقة، ما ظهرليش
+- `[10:15]` **Fadhila**: كان أمورو باش تمشي. يا ولدي بالعكس، وقت
+- `[10:19]` **Fadhila**: اللي يبدأ متركن خير، خاطر فمة برشا زبونات
+- `[10:21]` **Fadhila**: وخاصة منهم رجالة يحشموا هكا يدخلوا يعملوا des soins!
+- `[10:25]` **Slimen**: توة هكا باقي جادة في حكاية الرجال و mixte؟
+- `[10:28]` **Fadhila**: كل شيء ولى mixte، من الرياضة للحمام!
+- `[10:32]` **Slimen**: ما لا نحب نعرف شكون باش يعمل les soins للـ clients
+- `[10:35]` **Fadhila**: بصفة عامة وللرجال بصفة خاصة؟ ما زلت ما خممتش في الـ détails، أما أكيد باش نختار هكا باهية و...
+- `[10:39]` **Slimen**: و... يعاونوني... ما أنت دخلتلي في الـ cabinet متاعي، تذكر وقت عملتلي لجنة باش اخترت دلندة؟ أنا زادة يلزم عندي كلمتي في اختيار الـ personnel متاعك!
+- `[10:42]` **Fadhila**: ما زلت ما خممتش في الـ détails، أما أكيد باش نختار هكا باهية و...
+- `[10:47]` **Slimen**: و... يعاونوني... ما أنت دخلتلي في الـ cabinet متاعي، تذكر وقت عملتلي لجنة باش اخترت دلندة؟
+- `[10:53]` **Slimen**: تذكر وقت عملتلي لجنة باش اخترت دلندة؟ أنا زادة يلزم عندي كلمتي في اختيار الـ personnel متاعك!
+- `[10:57]` **Slimen**: أنا زادة يلزم عندي كلمتي في اختيار الـ personnel متاعك!
+- `[11:01]` **Fadhila**: على عيني يا عزيزي، تختار معايا، تحب...
+- `[11:03]` **Fadhila**: على عيني يا عزيزي، تختار معايا، تحب...
+- `[11:09]` **Slimen**: آش باش يقول المريض قدام...
+- `[11:15]` **Slimen**: ريقتك؟
+- `[11:17]` **Slimen**: وانتهر... لا لا أنا ما زلت ساهر، نحب نحسب النجوم اللي في السماء ولا...
+- `[11:22]` **Slimen**: النجوم اللي في السماء ولا... الدار تخلص؟
+- `[11:24]` **Slimen**: الدار تخلص...
+- `[11:28]` **Slimen**: تخلص...
+- `[12:16]` **Guest**: نوو...
+- `[12:37]` **Guest**: سونيا، يا سونيا!
+- `[12:43]` **Guest**: سونيا، شوفي آش بيك، لا باس؟ كان تقرا الصباح راهو ما عادش بكري عليك.
+- `[12:48]` **Guest**: الصباح عندي...
+- `[12:50]` **Guest**: الصباح عندي... يظهرلي باهي كان تحضر على الـ cours متاعك تشد الدروس خير.
+- `[12:55]` **Guest**: يظهرلي باهي كان تحضر على الـ cours متاعك تشد الدروس خير.
+- `[12:59]` **Guest**: أنا أختك فيفي، نعدي الوقت نرقد أمس والشطر الآخر نضحك على... باهي على كيفك فيفي!
+- `[13:03]` **Guest**: باهي على كيفك فيفي، اجي هوني الساعة، ما تقوليش ما فيكش...
+- `[13:08]` **Guest**: هكا علاه مش عندي، justement ما عندكش ياخي ما...
+- `[13:13]` **Guest**: justement ما عندكش ياخي ما تمكّجش؟ سامحني أنا ما نمكّجش، نمشي نقرا!
+- `[13:17]` **Guest**: سامحني أنا ما نمكّجش، نمشي نقرا! آه من وقتاش تمكّج من العرس للعرس؟ شوف اسمع كلامي،
+- `[13:22]` **Guest**: من وقتاش تمكّج من العرس للعرس؟ شوف اسمع كلامي، تجرب مرة تحصل...
+- `[13:25]` **Guest**: تجرب مرة تحصل... إن شاء الله المرة الجاية، مزروبة.
+- `[13:29]` **Guest**: إن شاء الله المرة الجاية، مزروبة.
+- `[13:37]` **Azza**: البيت... الفلوس!
+- `[13:43]` **Sboui**: وين...
+- `[13:45]` **Sboui**: بالرسمي وين خبيتهم الفلوس أنت؟ من الـ frigidaire حطيتهم في...
+- `[13:49]` **Azza**: الـ frigidaire حطتهم في... الصباح بكري وجابهم!
+- `[13:54]` **Azza**: الصباح بكري وجابهم!
+- `[13:59]` **Patient**: صباح الخير، صباح الخير
+- `[14:03]` **Patient**: تفضل، docteur فين؟ سامحني جيت بكري شوية، هي العلاج...
+- `[14:10]` **Patient**: شوية، العلاج... بحكي الـ docteur، صباح الخير، يا طول عمره، صباح الخير.
+- `[14:14]` **Sboui**: بحكي الـ docteur، صباح الخير.
+- `[14:18]` **Patient**: يا طول عمره، صباح الخير.
+- `[14:23]` **Slimen**: صباح الخير، تتكّى على عكّاز؟
+- `[14:26]` **Patient**: نموت على العكّاز! وأنت ما تعرفش تموت بالـ...
+- `[14:31]` **Patient**: فر...
+- `[14:34]` **Patient**: ما تعرفهاش خير! سامحني سيدي على...
+- `[14:39]` **Slimen**: تفضل... الكرسي متاعي، تفضل ادخل، تفضل تفضل.
+- `[14:42]` **Patient**: merci docteur، كلمت سي الطيب في قضية أكيدة، بدون ما يدخل كلمني، حاضر.
+- `[14:47]` **Slimen**: بدون ما يدخل كلمني، حاضر.
+- `[14:53]` **Patient**: docteur، ريتني حمرة، فرز ولا شنوة؟ لا، سقوط الفسد معناها اللطف عليك، اللطف عليك، وقت اللي أخوه يقتل خوه!
+- `[14:59]` **Slimen**: لا، سقوط الفسد معناها اللطف عليك، اللطف عليك، وقت اللي أخوه يقتل خوه!
+- `[15:03]` **Slimen**: اللطف عليك، وقت اللي أخوه يقتل خوه!
+- `[15:08]` **Zina**: أمي فضيلة!
+- `[15:12]` **Zina**: نعم؟ أمي فضيلة، آش نعمل فطور لفوفة؟ تحب حاجة خفيفة؟
+- `[15:17]` **Fadhila**: حاجة خفيفة! وفوفة خصها كعيبة طماطم على شطري، وخص كان ما شبعتش زيدها زيتون!
+- `[15:20]` **Fadhila**: وفوفة خصها كعيبة طماطم على شطري، وخص كان ما شبعتش زيدها زيتون!
+- `[15:26]` **Fadhila**: ما شبعتش زيدها زيتون!
+- `[15:32]` **Zina**: مرحبا، مرحبا بـ madame فوفة!
+- `[15:37]` **Zina**: مرحبا! آش بيها صاحبتك جاية على الصباح تسري؟ شمت ريحة الفلوس فين هي تجري؟
+- `[15:40]` **Zina**: شمت ريحة الخس فين هي تجري...
+- `[15:45]` **Zina**: تجري...
+- `[15:46]` **Guest**: صباح الخير!
+- `[15:50]` **Fadhila**: توة فما... إن شاء الله...
+- `[15:59]` **Zina**: صباح الخير، صباح الخير!
+- `[16:02]` **Kalthoum**: صباح الخير!
+- `[16:05]` **Guest**: لاباس؟
+- `[16:07]` **Guest**: الحمد لله، جيت بكري، طيفور الصباح خرج يجري، قلت خليني نجي بكري نعاونكم.
+- `[16:14]` **Guest**: على هكا خليني نجي بكري نعاونكم.
+- `[16:18]` **Fadhila**: وين...
+- `[16:20]` **Fadhila**: فقت بكري حتى أنت يا كلثوم؟ مولى الدار ما ناضش خلي صاحبتها...
+- `[16:24]` **Fadhila**: مولى الدار ما ناضش خلي صاحبتها...
+- `[16:30]` **Guest**: زينوبة، ما تقوليش بديت تكبس المشروع؟ وأنت ما تقوليش فليتهم المجلات الكل، تعرف ساهرة الليل كامل!
+- `[16:34]` **Guest**: وأنت ما تقوليش فليتهم المجلات الكل، تعرف ساهرة الليل كامل!
+- `[16:37]` **Guest**: الليل كامل!
+- `[16:38]` **Slimen**: عليهم، الطيّب مرقدش مليح؟ تعرف زينوبة ماهوش...
+- `[16:43]` **Zina**: فكرة نعمل مشروع معاك... والله حتى أنا يا سليمان
+- `[16:47]` **Zina**: مرقدتش ليلة كاملة، أما أنا قلت ما تكون كان...
+- `[16:51]` **Slimen**: مش من الماكلة اللي تعشّيتها البارح ما هضمتش مليح؟ لا،
+- `[16:55]` **Zina**: ظاهرلي حكاية أخرى، ماهوش منها.
+- `[16:59]` **Kalthoum**: تعيش madame زينب وعلاش ما نسخّنش الشكشوكة عوض ما نقعد
+- `[17:03]` **Kalthoum**: نطيّب في الفطور؟
+- `[17:07]` **Patient**: ياخي ما فهمتش عاد يا docteur، نحس في الناس الكل
+- `[17:11]` **Patient**: مطفّييني وحاقريني! في الدار مرتي نهار وطول
+- `[17:15]` **Patient**: تتشكى وتبكي من القضية ومن الصغار ومن هزّانهم
+- `[17:18]` **Patient**: للمكتب، وأنا كل ما نجي نحكيلها على مشاكلي
+- `[17:21]` **Patient**: تقوللي اسمع أنا راني مانيش
+- `[17:26]` **Patient**: ناقصتك! Docteur، قاعد...
+- `[17:30]` **Slimen**: قاعد نسمع فيك، نعمل في
+- `[17:32]` **Slimen**: خدمتي! قتلي إنت مرتك تتشكى...
+- `[17:37]` **Slimen**: خاصّة إذا هي تتشكى من القضية، هذا شيء طبيعي،
+- `[17:42]` **Slimen**: الناس الكل تتشكى من القضية، حتى في النهج يتشكاو من القضية! نحب نعرف
+- `[17:48]` **Slimen**: إنت، إنت آش...
+- `[17:50]` **Patient**: نتشكى من الخدمة، حتى في الـ bureau الخدّامة كل
+- `[17:55]` **Patient**: ما نقلّهم على خدمة يعملوها يطفّيوا ويحقروا، يعملوا
+- `[17:59]` **Patient**: روحهم ما سمعوش.
+- `[18:00]` **Patient**: أكثر شيء لقيت فكرة باش نربح الوقت في
+- `[18:04]` **Patient**: دراسة dossiers المواطنين، تعرف آش عملوا ليها؟
+- `[18:08]` **Patient**: طفّاوك، أو plutôt طفّوا الفكرة
+- `[18:11]` **Patient**: متاعك حفاظاً على سمعة الإدارة
+- `[18:16]` **Patient**: متاعنا! أيا عاد يا docteur رجعتلي حالة الاكتئاب
+- `[18:20]` **Patient**: وقررت باش نرجعلك ما ثماش حد
+- `[18:24]` **Slimen**: يسمعني. سامحني... دلندة؟ آه جاء؟ باهي أنا خارج. سامحني
+- `[18:31]` **Slimen**: دقيقة برك، عندي شكون جاني باش نخرج ونسلّم
+- `[18:33]` **Slimen**: عليه ونقولّو
+- `[18:37]` **Slimen**: يستنّاني. وأهلاً سي الـ...
+- `[18:40]` **Slimen**: طيّب! Merci اللي جيت، في التليفون تقوللي
+- `[18:43]` **Slimen**: حاجة...
+- `[18:47]` **Slimen**: Environ هاو قريب نكمّل مع المريض ونحكيو. دلندة،
+- `[18:52]` **Dalenda**: من فضلك لسي الطيب! حاضر docteur، تفضل سي الطيب.
+- `[19:00]` **Patient**: سامحني مرة أخرى. لا مش مشكلة docteur، المفيد
+- `[19:03]` **Patient**: خذيت فكرة على مشكلتي
+- `[19:06]` **Patient**: وفهمتني، لو كان تسمح... لو كان تسمح تنجّم
+- `[19:09]` **Slimen**: تذكّرني في
+- `[19:11]` **Patient**: مشكلتك؟ مشكلتي؟ اللي حتى حد ما يذكر مشكلتي!
+- `[19:14]` **Slimen**: آه صار عندك مشكلة أخرى بخلاف مشاكلك مع
+- `[19:17]` **Patient**: الخدمة والدار؟ لا docteur، أنا مشاكلي الكل
+- `[19:21]` **Patient**: تصبّ في
+- `[19:22]` **Patient**: بعضها. نعاود
+- `[19:25]` **Patient**: نحكيلك، أمان يا docteur المرة هذي ركّز معايا برّك، c'est bon؟
+- `[19:39]` **Patient**: اسمع، ما قلتلك يا docteur مشكلتي الأساسية في
+- `[19:42]` **Patient**: الدار وفي الخدمة.
+- `[19:48]` **Zina**: Bien sûr إيه، ما تنساش
+- `[19:51]` **Zina**: الحمّام، حتى نسيّبوا الكيّس والتدليك الخفيف وكل شيء،
+- `[19:56]` **Guest**: حمّام، تعرف زينوبة...
+- `[20:00]` **Guest**: مشروعنا، حتى أنا زادة ما تتصوّرش قدّاش منشرحة عليه. حق إيه، نسمّيوه... نسمّيوها Chez Foufa؟ Chez Foufa؟
+- `[20:03]` **Zina**: وعلاش مش
+- `[20:09]` **Guest**: زينوبة؟ علاش؟ على خاطر primo، زينوبة ça sonne هكا شوية antique، en plus ثقيل في النطق! وما تنساش،
+- `[20:12]` **Guest**: زينوبة، أنا الدافعة 50 مليون وإنت 25 برك، اللي عندو بزايد يحب يسمّي كيما يحب! أنا قلت شركة حتى في الاسم! أوه زينوبة، آش بيك تكبّش في حاجة ما عندهاش معنى؟ تحب نسمّيوها حتى أمّي الهدّة؟ هذا اسم يطلع على restaurant متاع ماكلة عربي مش متاع...
+- `[20:16]` **Guest**: هكّا شوية
+- `[20:17]` **Guest**: antique، en plus ثقيل في النطق، وما تنساش
+- `[20:21]` **Zina**: زينوبة، أنا الدافعة 50 مليون وإنت 25 برك، اللي عندو بزايد يحب يسمّي كيما يحب! أنا قلت شركة حتى في الاسم!
+- `[20:25]` **Zina**: عنده بزايد يحب يسمّي كيما يحب! أنا قلت شركة حتى في الاسم!
+- `[20:29]` **Guest**: حتى في الاسم! أوه زينوبة، آش بيك تكبّش في حاجة ما عندهاش معنى؟
+- `[20:32]` **Guest**: ليها معنى؟ تحب نسمّيوها حتى أمّي الهدّة؟ هذا اسم يطلع على restaurant متاع ماكلة عربي مش متاع...
+- `[20:37]` **Guest**: اسم يطلع على restaurant متاع ماكلة عربي مش متاع...
+- `[20:39]` **Patient**: centre de beauté! لا يوسّخلك... عمر ولدي تبارك الله عليه، طلع كي...
+- `[20:44]` **Patient**: عليه، طلع كي...
+- `[20:47]` **Patient**: منين يفرهد ويبدا يضحك! حتى أنا بنتي كنزة كيف كيف، وإنت راني تفرح ما عندكش فكرة! أنا بنتي صغيرة غير تقولي بابا، ثلاثة شهور تكلّمت! هذي هي نابغة طالعة أقوى من Mozart، عرفته؟ إيه، بالشكلاطة جابتلنا منه بنين! لا يا راجل، هذا موسيقار عمل symphonie قبل ما يخلق بسبع سنين! جورج وسوف؟ بيتهوفن على بكري!
+- `[20:52]` **Patient**: كيف، وإنت راني تفرح ما عندكش فكرة! أنا بنتي صغيرة غير تقولي بابا، ثلاثة شهور تكلّمت! هذي هي نابغة طالعة أقوى من Mozart، عرفته؟
+- `[20:55]` **Patient**: صغيرة غير تقولي بابا، ثلاثة شهور تكلّمت! هذي هي نابغة طالعة أقوى من Mozart، عرفته؟
+- `[20:59]` **Patient**: نابغة طالعة أقوى من Mozart، عرفته؟
+- `[21:03]` **Patient**: إيه، بالشكلاطة جابتلنا منه بنين! لا يا راجل، هذا موسيقار عمل symphonie قبل ما يخلق بسبع سنين!
+- `[21:07]` **Patient**: راجل، هذا موسيقار عمل symphonie قبل ما يخلق بسبع سنين!
+- `[21:10]` **Patient**: بسبع سنين! جورج وسوف؟ Beethoven على بكري!
+- `[21:14]` **Dalenda**: بكري! تفضل سي الطيب. Merci دلندة، قهوة عربي على كيف كيفك! حتى أنا عندي مدّة على القهوة العربي.
+- `[21:19]` **Patient**: كيف كيفك، حتى أنا عندي مدّة على القهوة العربي.
+- `[21:24]` **Dalenda**: علاش؟ السبوعي رآه معاك بالقهوة العربي...
+- `[21:28]` **Dalenda**: السبوعي دبّرها أكثر مع مرته، ما هي عندها expérience طويلة وعريضة مع القهوة العربي! آه، حق نسيت إنو ناسب عرّافة! عنده الحق في الـ passion متاعها ماش تخدم. تفضل سيدي، موعدنا الجمعة الجاية والـ secrétaire تحدّدلك الوقت، 35 دينار. إن شاء الله لاباس خويا. تفضل سي الطيب!
+- `[21:31]` **Dalenda**: expérience طويلة وعريضة مع القهوة العربي! آه، حق نسيت إنو ناسب عرّافة!
+- `[21:33]` **Patient**: حق نسيت إنو ناسب عرّافة! عذره قد الـ passion متاعها ماش تخدم. تفضل سيدي، موعدنا الجمعة الجاية والـ secrétaire تحدّدلك الوقت، 35 دينار. إن شاء الله لاباس خويا. تفضل سي الطيب!
+- `[21:36]` **Slimen**: الـ passion متاعها ماش تخدم. تفضل سيدي، موعدنا الجمعة الجاية والـ secrétaire تحدّدلك الوقت، 35 دينار. إن شاء الله لاباس خويا. تفضل سي الطيب!
+- `[21:40]` **Slimen**: الجمعة الجاية والـ secrétaire تحدّدلك الوقت، 35 دينار. إن شاء الله لاباس خويا. تفضل سي الطيب!
+- `[21:44]` **Slimen**: دينار، إن شاء الله لاباس خويا. تفضل سي الطيب!
+- `[21:52]` **Patient**: تفضل. قلّي آش بيه الـ visite متاعك بـ 35 مش بـ 40 كيما الـ spécialistes الكل؟ آه تقول إنت نعاود نضربلها وحيدة من Rolls-Royce المرة الأخرى! لا أما المرة الأخرى... زملاؤك الكل بـ 40 دينار، راك ما عندكش فيها... علاش تستنى في غدوة؟ اعملها بـ 40! سي الطيب، خلّينا في الحكاية هذي! شوف أنا راني ناديتلك باش نلوم عليك، آش اللي عملتو؟ Ah oui، تو بربي سي الطيب، فاش قام تعطي 50 مليون لفوفة تدخل شريكة مع زينب؟ راهي هبلت ورسّتلي أنا على الدحداح! الله غالب أخوك ما نعمل حتى شيء، ما نجمش... حتى شيء زايد، الحاجة الوحيدة اللي نجمتها قلتلها نجم نعطيك كان 50 برك، وحكيتلها شوية على الـ conjoncture mondiale ما تبشّرش بالخير، donc 50 برك؟ C'est vrai، situation صعيبة! وإنت يا سي الطيب كيفاش عامل؟ أنا ça va، لا تشكر لا تذم. هو صحيح ملّي طلعت الأسوام متاع المواد الخام المربوح نقص شوية، كالسنة نكمّل الـ exercice بأربعة خمسة مليارات مربوح، يسمّى سلكتها. آه صار... صحّة عليك، أعطاك الوقت!
+- `[21:56]` **Patient**: الـ spécialistes الكل؟ آه تقول إنت نعاود نضربلها وحيدة من Rolls-Royce المرة الأخرى! لا أما المرة الأخرى... زملاؤك الكل بـ 40 دينار، راك ما عندكش فيها... علاش تستنى في غدوة؟ اعملها بـ 40! سي الطيب، خلّينا في الحكاية هذي! شوف أنا راني ناديتلك باش نلوم عليك، آش اللي عملتو؟ Ah oui، تو بربي سي الطيب، فاش قام تعطي 50 مليون لفوفة تدخل شريكة مع زينب؟ راهي هبلت ورسّتلي أنا على الدحداح! الله غالب أخوك ما نعمل حتى شيء، ما نجمش... حتى شيء زايد، الحاجة الوحيدة اللي نجمتها قلتلها نجم نعطيك كان 50 برك، وحكيتلها شوية على الـ conjoncture mondiale ما تبشّرش بالخير، donc 50 برك؟ C'est vrai، situation صعيبة! وإنت يا سي الطيب كيفاش عامل؟ أنا ça va، لا تشكر لا تذم. هو صحيح ملّي طلعت الأسوام متاع المواد الخام المربوح نقص شوية، كالسنة نكمّل الـ exercice بأربعة خمسة مليارات مربوح، يسمّى سلكتها. آه صار... صحّة عليك، أعطاك الوقت!
+- `[21:59]` **Patient**: وحيدة من Rolls-Royce المرة الأخرى! لا أما المرة الأخرى... زملاؤك الكل بـ 40 دينار، راك ما عندكش فيها... علاش تستنى في غدوة؟ اعملها بـ 40! سي الطيب، خلّينا في الحكاية هذي! شوف أنا راني ناديتلك باش نلوم عليك، آش اللي عملتو؟ Ah oui، تو بربي سي الطيب، فاش قام تعطي 50 مليون لفوفة تدخل شريكة مع زينب؟ راهي هبلت ورسّتلي أنا على الدحداح! الله غالب أخوك ما نعمل حتى شيء، ما نجمش... حتى شيء زايد، الحاجة الوحيدة اللي نجمتها قلتلها نجم نعطيك كان 50 برك، وحكيتلها شوية على الـ conjoncture mondiale ما تبشّرش بالخير، donc 50 برك؟ C'est vrai، situation صعيبة! وإنت يا سي الطيب كيفاش عامل؟ أنا ça va، لا تشكر لا تذم. هو صحيح ملّي طلعت الأسوام متاع المواد الخام المربوح نقص شوية، كالسنة نكمّل الـ exercice بأربعة خمسة مليارات مربوح، يسمّى سلكتها. آه صار... صحّة عليك، أعطاك الوقت!
+- `[22:02]` **Patient**: الأخرى... زملاؤك الكل بـ 40 دينار، راك ما عندكش فيها... علاش تستنى في غدوة؟ اعملها بـ 40! سي الطيب، خلّينا في الحكاية هذي! شوف أنا راني ناديتلك باش نلوم عليك، آش اللي عملتو؟ Ah oui، تو بربي سي الطيب، فاش قام تعطي 50 مليون لفوفة تدخل شريكة مع زينب؟ راهي هبلت ورسّتلي أنا على الدحداح! الله غالب أخوك ما نعمل حتى شيء، ما نجمش... حتى شيء زايد، الحاجة الوحيدة اللي نجمتها قلتلها نجم نعطيك كان 50 برك، وحكيتلها شوية على الـ conjoncture mondiale ما تبشّرش بالخير، donc 50 برك؟ C'est vrai، situation صعيبة! وإنت يا سي الطيب كيفاش عامل؟ أنا ça va، لا تشكر لا تذم. هو صحيح ملّي طلعت الأسوام متاع المواد الخام المربوح نقص شوية، كالسنة نكمّل الـ exercice بأربعة خمسة مليارات مربوح، يسمّى سلكتها. آه صار... صحّة عليك، أعطاك الوقت!
+- `[22:03]` **Patient**: زملاؤك الكل بـ 40 دينار، راك ما عندكش زهر فيه... علاش تستنى في غدوة؟ اعملها بـ 40! سي الطيب، خلّينا في الحكاية هذي! شوف أنا راني ناديتلك باش نلوم عليك، آش اللي عملتو؟ Ah oui، تو بربي سي الطيب، فاش قام تعطي 50 مليون لفوفة تدخل شريكة مع زينب؟ راهي هبلت ورسّتلي أنا على الدحداح! الله غالب أخوك ما نعمل حتى شيء، ما نجمش... حتى شيء زايد، الحاجة الوحيدة اللي نجمتها قلتلها نجم نعطيك كان 50 برك، وحكيتلها شوية على الـ conjoncture mondiale ما تبشّرش بالخير، donc 50 برك؟ C'est vrai، situation صعيبة! وإنت يا سي الطيب كيفاش عامل؟ أنا ça va، لا تشكر لا تذم. هو صحيح ملّي طلعت الأسوام متاع المواد الخام المربوح نقص شوية، كالسنة نكمّل الـ exercice بأربعة خمسة مليارات مربوح، يسمّى سلكتها. آه صار... صحّة عليك، أعطاك الوقت!
+- `[22:08]` **Patient**: علاش تستنى في غدوة؟ اعملها بـ 40! سي الطيب، خلّينا في الحكاية هذي! شوف أنا راني ناديتلك باش نلوم عليك، آش اللي عملتو؟ Ah oui، تو بربي سي الطيب، فاش قام تعطي 50 مليون لفوفة تدخل شريكة مع زينب؟ راهي هبلت ورسّتلي أنا على الدحداح! الله غالب أخوك ما نعمل حتى شيء، ما نجمش... حتى شيء زايد، الحاجة الوحيدة اللي نجمتها قلتلها نجم نعطيك كان 50 برك، وحكيتلها شوية على الـ conjoncture mondiale ما تبشّرش بالخير، donc 50 برك؟ C'est vrai، situation صعيبة! وإنت يا سي الطيب كيفاش عامل؟ أنا ça va، لا تشكر لا تذم. هو صحيح ملّي طلعت الأسوام متاع المواد الخام المربوح نقص شوية، كالسنة نكمّل الـ exercice بأربعة خمسة مليارات مربوح، يسمّى سلكتها. آه صار... صحّة عليك، أعطاك الوقت!
+- `[22:12]` **Slimen**: الحكاية هذي! شوف أنا راني ناديتلك باش نلوم عليك، آش اللي عملتو؟ Ah oui، تو بربي سي الطيب، فاش قام تعطي 50 مليون لفوفة تدخل شريكة مع زينب؟ راهي هبلت ورسّتلي أنا على الدحداح! الله غالب أخوك ما نعمل حتى شيء، ما نجمش... حتى شيء زايد، الحاجة الوحيدة اللي نجمتها قلتلها نجم نعطيك كان 50 برك، وحكيتلها شوية على الـ conjoncture mondiale ما تبشّرش بالخير، donc 50 برك؟ C'est vrai، situation صعيبة! وإنت يا سي الطيب كيفاش عامل؟ أنا ça va، لا تشكر لا تذم. هو صحيح ملّي طلعت الأسوام متاع المواد الخام المربوح نقص شوية، كالسنة نكمّل الـ exercice بأربعة خمسة مليارات مربوح، يسمّى سلكتها. آه صار... صحّة عليك، أعطاك الوقت!
+- `[22:15]` **Slimen**: عليك، آش اللي عملتو؟ Ah oui، تو بربي سي الطيب، فاش قام تعطي 50 مليون لفوفة تدخل شريكة مع زينب؟ راهي هبلت ورسّتلي أنا على الدحداح! الله غالب أخوك ما نعمل حتى شيء، ما نجمش... حتى شيء زايد، الحاجة الوحيدة اللي نجمتها قلتلها نجم نعطيك كان 50 برك، وحكيتلها شوية على الـ conjoncture mondiale ما تبشّرش بالخير، donc 50 برك؟ C'est vrai، situation صعيبة! وإنت يا سي الطيب كيفاش عامل؟ أنا ça va، لا تشكر لا تذم. هو صحيح ملّي طلعت الأسوام متاع المواد الخام المربوح نقص شوية، كالسنة نكمّل الـ exercice بأربعة خمسة مليارات مربوح، يسمّى سلكتها. آه صار... صحّة عليك، أعطاك الوقت!
+- `[22:19]` **Slimen**: الطيب، فاش قام تعطي 50 مليون لفوفة تدخل شريكة مع زينب؟ راهي هبلت ورسّتلي أنا على الدحداح! الله غالب أخوك ما نعمل حتى شيء، ما نجمش... حتى شيء زايد، الحاجة الوحيدة اللي نجمتها قلتلها نجم نعطيك كان 50 برك، وحكيتلها شوية على الـ conjoncture mondiale ما تبشّرش بالخير، donc 50 برك؟ C'est vrai، situation صعيبة! وإنت يا سي الطيب كيفاش عامل؟ أنا ça va، لا تشكر لا تذم. هو صحيح ملّي طلعت الأسوام متاع المواد الخام المربوح نقص شوية، كالسنة نكمّل الـ exercice بأربعة خمسة مليارات مربوح، يسمّى سلكتها. آه صار... صحّة عليك، أعطاك الوقت!
+- `[22:22]` **Slimen**: شريكة مع زينب؟ راهي هبلت ورسّتلي أنا على الدحداح! الله غالب أخوك ما نعمل حتى شيء، ما نجمش... حتى شيء زايد، الحاجة الوحيدة اللي نجمتها قلتلها نجم نعطيك كان 50 برك، وحكيتلها شوية على الـ conjoncture mondiale ما تبشّرش بالخير، donc 50 برك؟ C'est vrai، situation صعيبة! وإنت يا سي الطيب كيفاش عامل؟ أنا ça va، لا تشكر لا تذم. هو صحيح ملّي طلعت الأسوام متاع المواد الخام المربوح نقص شوية، كالسنة نكمّل الـ exercice بأربعة خمسة مليارات مربوح، يسمّى سلكتها. آه صار... صحّة عليك، أعطاك الوقت!
+- `[22:26]` **Patient**: الدحداح! الله غالب أخوك ما نعمل حتى شيء، ما نجمش... حتى شيء زايد، الحاجة الوحيدة اللي نجمتها قلتلها نجم نعطيك كان 50 برك، وحكيتلها شوية على الـ conjoncture mondiale ما تبشّرش بالخير، donc 50 برك؟ C'est vrai، situation صعيبة! وإنت يا سي الطيب كيفاش عامل؟ أنا ça va، لا تشكر لا تذم. هو صحيح ملّي طلعت الأسوام متاع المواد الخام المربوح نقص شوية، كالسنة نكمّل الـ exercice بأربعة خمسة مليارات مربوح، يسمّى سلكتها. آه صار... صحّة عليك، أعطاك الوقت!
+- `[22:29]` **Patient**: حتى شيء زايد، الحاجة الوحيدة اللي نجمتها قلتلها نجم نعطيك كان 50 برك، وحكيتلها شوية على الـ conjoncture mondiale ما تبشّرش بالخير، donc 50 برك؟ C'est vrai، situation صعيبة! وإنت يا سي الطيب كيفاش عامل؟ أنا ça va، لا تشكر لا تذم. هو صحيح ملّي طلعت الأسوام متاع المواد الخام المربوح نقص شوية، كالسنة نكمّل الـ exercice بأربعة خمسة مليارات مربوح، يسمّى سلكتها. آه صار... صحّة عليك، أعطاك الوقت!
+- `[22:33]` **Patient**: نجم نعطيك كان 50 برك، وحكيتلها شوية على الـ conjoncture mondiale ما تبشّرش بالخير، donc 50 برك؟ C'est vrai، situation صعيبة! وإنت يا سي الطيب كيفاش عامل؟ أنا ça va، لا تشكر لا تذم. هو صحيح ملّي طلعت الأسوام متاع المواد الخام المربوح نقص شوية، كالسنة نكمّل الـ exercice بأربعة خمسة مليارات مربوح، يسمّى سلكتها. آه صار... صحّة عليك، أعطاك الوقت!
+- `[22:35]` **Patient**: الـ conjoncture mondiale ما تبشّرش بالخير، donc 50 برك؟ C'est vrai، situation صعيبة! وإنت يا سي الطيب كيفاش عامل؟ أنا ça va، لا تشكر لا تذم. هو صحيح ملّي طلعت الأسوام متاع المواد الخام المربوح نقص شوية، كالسنة نكمّل الـ exercice بأربعة خمسة مليارات مربوح، يسمّى سلكتها. آه صار... صحّة عليك، أعطاك الوقت!
+- `[22:40]` **Slimen**: برك؟ C'est vrai، situation صعيبة! وإنت يا سي الطيب كيفاش عامل؟ أنا ça va، لا تشكر لا تذم. هو صحيح ملّي طلعت الأسوام متاع المواد الخام المربوح نقص شوية، كالسنة نكمّل الـ exercice بأربعة خمسة مليارات مربوح، يسمّى سلكتها. آه صار... صحّة عليك، أعطاك الوقت!
+- `[22:45]` **Patient**: أنا ça va، لا تشكر لا تذم. هو صحيح ملّي طلعت الأسوام متاع المواد الخام المربوح نقص شوية، كالسنة نكمّل الـ exercice بأربعة خمسة مليارات مربوح، يسمّى سلكتها. آه صار... صحّة عليك، أعطاك الوقت!
+- `[22:50]` **Patient**: الأسوام متاع المواد الخام المربوح نقص شوية، كالسنة نكمّل الـ exercice بأربعة خمسة مليارات مربوح، يسمّى سلكتها. آه صار... صحّة عليك، أعطاك الوقت!
+- `[22:52]` **Patient**: شوية، كالسنة نكمّل الـ exercice بأربعة خمسة مليارات مربوح، يسمّى سلكتها. آه صار... صحّة عليك، أعطاك الوقت!
+- `[22:56]` **Patient**: مربوح، يسمّى سلكتها. آه صار... صحّة عليك، أعطاك الوقت!
+- `[23:00]` **Slimen**: صحّة عليك، أعطاك الوقت!
+- `[23:03]` **Zina**: والـ contrat زعما ترضى ندفعولها الـ fonds de commerce على مرتين؟ إن شاء الله، زينوبة تعرف الماكينات متاع الـ beauté، متاع الـ massage، الـ épilation، الـ relaxation هذي كلّفنا... تقول إنت ناخذوا crédit؟ لا يا بنتي، الـ crédit يبطّى! نقول نعملوا على رواحنا ونصبّروا... إحنا نقلّلوا من الهبوط وندفعوا مع المرأة. أمي فضيلة، درج برك ويحضر، آه وين تحبوا نسرّبي ليكم؟ اسمع، احسبوني أنا مولى الدار، سرّبينا في الكوجينة أحسن بقعة! تحب يا أمي فضيلة، إيش حضرتلنا، غير الطمطومة المقصوصة والخسّة؟ حضرتلكم يا لالة سلاطة مشوية وطاجين سبناخ ونواصر بالعلوش! يعطيك الصحّة! تعرف جتني فكرة، علاش ما نستدعوش خولة تفطر معانا؟ تقول نعملوا un déjeuner d'affaires! ما تعرفكش نسمع سي الطيب... يا كلثوم! كلثوم، اسمع امشي لزهور، قلها تقولك عرفتي راو madame زينب مستدعيتها للفطور. madame زينب، هكا تو مستدعية في نهار يقعد في دارها؟ والله عندها الحق الأخرى، غلّفلها الحكاية شوية! بالحق، شو قول لها، راو فوفة تعدّت على غفلة تلقى أمي فضيلة عاملة نواصر برفيس بالعلوش! شن هو البروفيس هذا عاد؟ قلنا علاش ما تجيش تفطر معانا بلاش ودّات، وآش أختي موالفين تاكلوا في الـ coin، تو امشي قبل ما الفطور يبرد! madame زينب، شنو زاد يعطيني... ما نجمش نقوللها راو madame فوفة جات على غفلة! علاش؟ ما هي زهور الصباح جتني حبّت نمشي معاها للمارشي، قلتلها أختي خطّيني راني محشية في الكوجينة، حاجة madame زينب مستدعية صاحبتها فوفة للفطور! سلّومة راسك ما كان...
+- `[23:06]` **Zina**: مرتين؟ إن شاء الله. زينوبة تعرف الماكينات متاع الـ beauté، متاع الـ massage، الـ épilation، الـ relaxation هذي كلّفنا... تقول إنت ناخذوا crédit؟ لا يا بنتي، الـ crédit يبطّى! نقول نعملوا على رواحنا ونصبّروا... إحنا نقلّلوا من الهبوط وندفعوا مع المرأة. أمي فضيلة، درج برك ويحضر، آه وين تحبوا نسرّبي ليكم؟ اسمع، احسبوني أنا مولى الدار، سرّبينا في الكوجينة أحسن بقعة! تحب يا أمي فضيلة، إيش حضرتلنا، غير الطمطومة المقصوصة والخسّة؟ حضرتلكم يا لالة سلاطة مشوية وطاجين سبناخ ونواصر بالعلوش! يعطيك الصحّة! تعرف جتني فكرة، علاش ما نستدعوش خولة تفطر معانا؟ تقول نعملوا un déjeuner d'affaires! ما تعرفكش نسمع سي الطيب... يا كلثوم! كلثوم، اسمع امشي لزهور، قلها تقولك عرفتي راو madame زينب مستدعيتها للفطور. madame زينب، هكا تو مستدعية في نهار يقعد في دارها؟ والله عندها الحق الأخرى، غلّفلها الحكاية شوية! بالحق، شو قول لها، راو فوفة تعدّت على غفلة تلقى أمي فضيلة عاملة نواصر برفيس بالعلوش! شن هو البروفيس هذا عاد؟ قلنا علاش ما تجيش تفطر معانا بلاش ودّات، وآش أختي موالفين تاكلوا في الـ coin، تو امشي قبل ما الفطور يبرد! madame زينب، شنو زاد يعطيني... ما نجمش نقوللها راو madame فوفة جات على غفلة! علاش؟ ما هي زهور الصباح جتني حبّت نمشي معاها للمارشي، قلتلها أختي خطّيني راني محشية في الكوجينة، حاجة madame زينب مستدعية صاحبتها فوفة للفطور! سلّومة راسك ما كان...
+- `[23:10]` **Zina**: beauté، متاع الـ massage، الـ épilation، الـ relaxation هذي كلّفنا... تقول إنت ناخذوا crédit؟ لا يا بنتي، الـ crédit يبطّى! نقول نعملوا على رواحنا ونصبّروا... إحنا نقلّلوا من الهبوط وندفعوا مع المرأة. أمي فضيلة، درج برك ويحضر، آه وين تحبوا نسرّبي ليكم؟ اسمع، احسبوني أنا مولى الدار، سرّبينا في الكوجينة أحسن بقعة! تحب يا أمي فضيلة، إيش حضرتلنا، غير الطمطومة المقصوصة والخسّة؟ حضرتلكم يا لالة سلاطة مشوية وطاجين سبناخ ونواصر بالعلوش! يعطيك الصحّة! تعرف جتني فكرة، علاش ما نستدعوش خولة تفطر معانا؟ تقول نعملوا un déjeuner d'affaires! ما تعرفكش نسمع سي الطيب... يا كلثوم! كلثوم، اسمع امشي لزهور، قلها تقولك عرفتي راو madame زينب مستدعيتها للفطور. madame زينب، هكا تو مستدعية في نهار يقعد في دارها؟ والله عندها الحق الأخرى، غلّفلها الحكاية شوية! بالحق، شو قول لها، راو فوفة تعدّت على غفلة تلقى أمي فضيلة عاملة نواصر برفيس بالعلوش! شن هو البروفيس هذا عاد؟ قلنا علاش ما تجيش تفطر معانا بلاش ودّات، وآش أختي موالفين تاكلوا في الـ coin، تو امشي قبل ما الفطور يبرد! madame زينب، شنو زاد يعطيني... ما نجمش نقوللها راو madame فوفة جات على غفلة! علاش؟ ما هي زهور الصباح جتني حبّت نمشي معاها للمارشي، قلتلها أختي خطّيني راني محشية في الكوجينة، حاجة madame زينب مستدعية صاحبتها فوفة للفطور! سلّومة راسك ما كان...
+- `[23:15]` **Zina**: كلّفنا... تقول إنت ناخذوا crédit؟ لا يا بنتي، الـ crédit يبطّى! نقول نعملوا على رواحنا ونصبّروا... إحنا نقلّلوا من الهبوط وندفعوا مع المرأة. أمي فضيلة، درج برك ويحضر، آه وين تحبوا نسرّبي ليكم؟ اسمع، احسبوني أنا مولى الدار، سرّبينا في الكوجينة أحسن بقعة! تحب يا أمي فضيلة، إيش حضرتلنا، غير الطمطومة المقصوصة والخسّة؟ حضرتلكم يا لالة سلاطة مشوية وطاجين سبناخ ونواصر بالعلوش! يعطيك الصحّة! تعرف جتني فكرة، علاش ما نستدعوش خولة تفطر معانا؟ تقول نعملوا un déjeuner d'affaires! ما تعرفكش نسمع سي الطيب... يا كلثوم! كلثوم، اسمع امشي لزهور، قلها تقولك عرفتي راو madame زينب مستدعيتها للفطور. madame زينب، هكا تو مستدعية في نهار يقعد في دارها؟ والله عندها الحق الأخرى، غلّفلها الحكاية شوية! بالحق، شو قول لها، راو فوفة تعدّت على غفلة تلقى أمي فضيلة عاملة نواصر برفيس بالعلوش! شن هو البروفيس هذا عاد؟ قلنا علاش ما تجيش تفطر معانا بلاش ودّات، وآش أختي موالفين تاكلوا في الـ coin، تو امشي قبل ما الفطور يبرد! madame زينب، شنو زاد يعطيني... ما نجمش نقوللها راو madame فوفة جات على غفلة! علاش؟ ما هي زهور الصباح جتني حبّت نمشي معاها للمارشي، قلتلها أختي خطّيني راني محشية في الكوجينة، حاجة madame زينب مستدعية صاحبتها فوفة للفطور! سلّومة راسك ما كان...
+- `[23:19]` **Fadhila**: الـ crédit يبطّى! نقول نعملوا على رواحنا ونصبّروا... إحنا نقلّلوا من الهبوط وندفعوا مع المرأة. أمي فضيلة، درج برك ويحضر، آه وين تحبوا نسرّبي ليكم؟ اسمع، احسبوني أنا مولى الدار، سرّبينا في الكوجينة أحسن بقعة! تحب يا أمي فضيلة، إيش حضرتلنا، غير الطمطومة المقصوصة والخسّة؟ حضرتلكم يا لالة سلاطة مشوية وطاجين سبناخ ونواصر بالعلوش! يعطيك الصحّة! تعرف جتني فكرة، علاش ما نستدعوش خولة تفطر معانا؟ تقول نعملوا un déjeuner d'affaires! ما تعرفكش نسمع سي الطيب... يا كلثوم! كلثوم، اسمع امشي لزهور، قلها تقولك عرفتي راو madame زينب مستدعيتها للفطور. madame زينب، هكا تو مستدعية في نهار يقعد في دارها؟ والله عندها الحق الأخرى، غلّفلها الحكاية شوية! بالحق، شو قول لها، راو فوفة تعدّت على غفلة تلقى أمي فضيلة عاملة نواصر برفيس بالعلوش! شن هو البروفيس هذا عاد؟ قلنا علاش ما تجيش تفطر معانا بلاش ودّات، وآش أختي موالفين تاكلوا في الـ coin، تو امشي قبل ما الفطور يبرد! madame زينب، شنو زاد يعطيني... ما نجمش نقوللها راو madame فوفة جات على غفلة! علاش؟ ما هي زهور الصباح جتني حبّت نمشي معاها للمارشي، قلتلها أختي خطّيني راني محشية في الكوجينة، حاجة madame زينب مستدعية صاحبتها فوفة للفطور! سلّومة راسك ما كان...
+- `[23:22]` **Fadhila**: ونصبّروا، إحنا نقلّلوا من الهبوط وندفعوا مع المرأة. أمي فضيلة، درج برك ويحضر، آه وين تحبوا نسرّبي ليكم؟ اسمع، احسبوني أنا مولى الدار، سرّبينا في الكوجينة أحسن بقعة! تحب يا أمي فضيلة، إيش حضرتلنا، غير الطمطومة المقصوصة والخسّة؟ حضرتلكم يا لالة سلاطة مشوية وطاجين سبناخ ونواصر بالعلوش! يعطيك الصحّة! تعرف جتني فكرة، علاش ما نستدعوش خولة تفطر معانا؟ تقول نعملوا un déjeuner d'affaires! ما تعرفكش نسمع سي الطيب... يا كلثوم! كلثوم، اسمع امشي لزهور، قلها تقولك عرفتي راو madame زينب مستدعيتها للفطور. madame زينب، هكا تو مستدعية في نهار يقعد في دارها؟ والله عندها الحق الأخرى، غلّفلها الحكاية شوية! بالحق، شو قول لها، راو فوفة تعدّت على غفلة تلقى أمي فضيلة عاملة نواصر برفيس بالعلوش! شن هو البروفيس هذا عاد؟ قلنا علاش ما تجيش تفطر معانا بلاش ودّات، وآش أختي موالفين تاكلوا في الـ coin، تو امشي قبل ما الفطور يبرد! madame زينب، شنو زاد يعطيني... ما نجمش نقوللها راو madame فوفة جات على غفلة! علاش؟ ما هي زهور الصباح جتني حبّت نمشي معاها للمارشي، قلتلها أختي خطّيني راني محشية في الكوجينة، حاجة madame زينب مستدعية صاحبتها فوفة للفطور! سلّومة راسك ما كان...
+- `[23:27]` **Kalthoum**: فضيلة، درج برك ويحضر، آه وين تحبوا نسرّبي ليكم؟ اسمع، احسبوني أنا مولى الدار، سرّبينا في الكوجينة أحسن بقعة! تحب يا أمي فضيلة، إيش حضرتلنا، غير الطمطومة المقصوصة والخسّة؟ حضرتلكم يا لالة سلاطة مشوية وطاجين سبناخ ونواصر بالعلوش! يعطيك الصحّة! تعرف جتني فكرة، علاش ما نستدعوش خولة تفطر معانا؟ تقول نعملوا un déjeuner d'affaires! ما تعرفكش نسمع سي الطيب... يا كلثوم! كلثوم، اسمع امشي لزهور، قلها تقولك عرفتي راو madame زينب مستدعيتها للفطور. madame زينب، هكا تو مستدعية في نهار يقعد في دارها؟ والله عندها الحق الأخرى، غلّفلها الحكاية شوية! بالحق، شو قول لها، راو فوفة تعدّت على غفلة تلقى أمي فضيلة عاملة نواصر برفيس بالعلوش! شن هو البروفيس هذا عاد؟ قلنا علاش ما تجيش تفطر معانا بلاش ودّات، وآش أختي موالفين تاكلوا في الـ coin، تو امشي قبل ما الفطور يبرد! madame زينب، شنو زاد يعطيني... ما نجمش نقوللها راو madame فوفة جات على غفلة! علاش؟ ما هي زهور الصباح جتني حبّت نمشي معاها للمارشي، قلتلها أختي خطّيني راني محشية في الكوجينة، حاجة madame زينب مستدعية صاحبتها فوفة للفطور! سلّومة راسك ما كان...
+- `[23:32]` **Sboui**: ليكم؟ اسمع، احسبوني أنا مولى الدار، سرّبينا في الكوجينة أحسن بقعة! تحب يا أمي فضيلة، إيش حضرتلنا، غير الطمطومة المقصوصة والخسّة؟ حضرتلكم يا لالة سلاطة مشوية وطاجين سبناخ ونواصر بالعلوش! يعطيك الصحّة! تعرف جتني فكرة، علاش ما نستدعوش خولة تفطر معانا؟ تقول نعملوا un déjeuner d'affaires! ما تعرفكش نسمع سي الطيب... يا كلثوم! كلثوم، اسمع امشي لزهور، قلها تقولك عرفتي راو madame زينب مستدعيتها للفطور. madame زينب، هكا تو مستدعية في نهار يقعد في دارها؟ والله عندها الحق الأخرى، غلّفلها الحكاية شوية! بالحق، شو قول لها، راو فوفة تعدّت على غفلة تلقى أمي فضيلة عاملة نواصر برفيس بالعلوش! شن هو البروفيس هذا عاد؟ قلنا علاش ما تجيش تفطر معانا بلاش ودّات، وآش أختي موالفين تاكلوا في الـ coin، تو امشي قبل ما الفطور يبرد! madame زينب، شنو زاد يعطيني... ما نجمش نقوللها راو madame فوفة جات على غفلة! علاش؟ ما هي زهور الصباح جتني حبّت نمشي معاها للمارشي، قلتلها أختي خطّيني راني محشية في الكوجينة، حاجة madame زينب مستدعية صاحبتها فوفة للفطور! سلّومة راسك ما كان...
+- `[23:36]` **Sboui**: الكوجينة أحسن بقعة! تحب يا أمي فضيلة، إيش حضرتلنا، غير الطمطومة المقصوصة والخسّة؟ حضرتلكم يا لالة سلاطة مشوية وطاجين سبناخ ونواصر بالعلوش! يعطيك الصحّة! تعرف جتني فكرة، علاش ما نستدعوش خولة تفطر معانا؟ تقول نعملوا un déjeuner d'affaires! ما تعرفكش نسمع سي الطيب... يا كلثوم! كلثوم، اسمع امشي لزهور، قلها تقولك عرفتي راو madame زينب مستدعيتها للفطور. madame زينب، هكا تو مستدعية في نهار يقعد في دارها؟ والله عندها الحق الأخرى، غلّفلها الحكاية شوية! بالحق، شو قول لها، راو فوفة تعدّت على غفلة تلقى أمي فضيلة عاملة نواصر برفيس بالعلوش! شن هو البروفيس هذا عاد؟ قلنا علاش ما تجيش تفطر معانا بلاش ودّات، وآش أختي موالفين تاكلوا في الـ coin، تو امشي قبل ما الفطور يبرد! madame زينب، شنو زاد يعطيني... ما نجمش نقوللها راو madame فوفة جات على غفلة! علاش؟ ما هي زهور الصباح جتني حبّت نمشي معاها للمارشي، قلتلها أختي خطّيني راني محشية في الكوجينة، حاجة madame زينب مستدعية صاحبتها فوفة للفطور! سلّومة راسك ما كان...
+- `[23:40]` **Sboui**: حضرتلنا، غير الطمطومة المقصوصة والخسّة؟ حضرتلكم يا لالة سلاطة مشوية وطاجين سبناخ ونواصر بالعلوش! يعطيك الصحّة! تعرف جتني فكرة، علاش ما نستدعوش خولة تفطر معانا؟ تقول نعملوا un déjeuner d'affaires! ما تعرفكش نسمع سي الطيب... يا كلثوم! كلثوم، اسمع امشي لزهور، قلها تقولك عرفتي راو madame زينب مستدعيتها للفطور. madame زينب، هكا تو مستدعية في نهار يقعد في دارها؟ والله عندها الحق الأخرى، غلّفلها الحكاية شوية! بالحق، شو قول لها، راو فوفة تعدّت على غفلة تلقى أمي فضيلة عاملة نواصر برفيس بالعلوش! شن هو البروفيس هذا عاد؟ قلنا علاش ما تجيش تفطر معانا بلاش ودّات، وآش أختي موالفين تاكلوا في الـ coin، تو امشي قبل ما الفطور يبرد! madame زينب، شنو زاد يعطيني... ما نجمش نقوللها راو madame فوفة جات على غفلة! علاش؟ ما هي زهور الصباح جتني حبّت نمشي معاها للمارشي، قلتلها أختي خطّيني راني محشية في الكوجينة، حاجة madame زينب مستدعية صاحبتها فوفة للفطور! سلّومة راسك ما كان...
+- `[23:43]` **Fadhila**: حضرتلكم يا لالة سلاطة مشوية وطاجين سبناخ ونواصر بالعلوش! يعطيك الصحّة! تعرف جتني فكرة، علاش ما نستدعوش خولة تفطر معانا؟ تقول نعملوا un déjeuner d'affaires! ما تعرفكش نسمع سي الطيب... يا كلثوم! كلثوم، اسمع امشي لزهور، قلها تقولك عرفتي راو madame زينب مستدعيتها للفطور. madame زينب، هكا تو مستدعية في نهار يقعد في دارها؟ والله عندها الحق الأخرى، غلّفلها الحكاية شوية! بالحق، شو قول لها، راو فوفة تعدّت على غفلة تلقى أمي فضيلة عاملة نواصر برفيس بالعلوش! شن هو البروفيس هذا عاد؟ قلنا علاش ما تجيش تفطر معانا بلاش ودّات، وآش أختي موالفين تاكلوا في الـ coin، تو امشي قبل ما الفطور يبرد! madame زينب، شنو زاد يعطيني... ما نجمش نقوللها راو madame فوفة جات على غفلة! علاش؟ ما هي زهور الصباح جتني حبّت نمشي معاها للمارشي، قلتلها أختي خطّيني راني محشية في الكوجينة، حاجة madame زينب مستدعية صاحبتها فوفة للفطور! سلّومة راسك ما كان...
+- `[23:48]` **Fadhila**: ونواصر بالعلوش! يعطيك الصحّة! تعرف جتني فكرة، علاش ما نستدعوش خولة تفطر معانا؟ تقول نعملوا un déjeuner d'affaires! ما تعرفكش نسمع سي الطيب... يا كلثوم! كلثوم، اسمع امشي لزهور، قلها تقولك عرفتي راو madame زينب مستدعيتها للفطور. madame زينب، هكا تو مستدعية في نهار يقعد في دارها؟ والله عندها الحق الأخرى، غلّفلها الحكاية شوية! بالحق، شو قول لها، راو فوفة تعدّت على غفلة تلقى أمي فضيلة عاملة نواصر برفيس بالعلوش! شن هو البروفيس هذا عاد؟ قلنا علاش ما تجيش تفطر معانا بلاش ودّات، وآش أختي موالفين تاكلوا في الـ coin، تو امشي قبل ما الفطور يبرد! madame زينب، شنو زاد يعطيني... ما نجمش نقوللها راو madame فوفة جات على غفلة! علاش؟ ما هي زهور الصباح جتني حبّت نمشي معاها للمارشي، قلتلها أختي خطّيني راني محشية في الكوجينة، حاجة madame زينب مستدعية صاحبتها فوفة للفطور! سلّومة راسك ما كان...
+- `[23:52]` **Zina**: علاش ما نستدعوش خولة تفطر معانا يا وحدها؟ تقول نعملوا un déjeuner d'affaires! ما تعرفكش نسمع سي الطيب... يا كلثوم! كلثوم، اسمع امشي لزهور، قلها تقولك عرفتي راو madame زينب مستدعيتها للفطور. madame زينب، هكا تو مستدعية في نهار يقعد في دارها؟ والله عندها الحق الأخرى، غلّفلها الحكاية شوية! بالحق، شو قول لها، راو فوفة تعدّت على غفلة تلقى أمي فضيلة عاملة نواصر برفيس بالعلوش! شن هو البروفيس هذا عاد؟ قلنا علاش ما تجيش تفطر معانا بلاش ودّات، وآش أختي موالفين تاكلوا في الـ coin، تو امشي قبل ما الفطور يبرد! madame زينب، شنو زاد يعطيني... ما نجمش نقوللها راو madame فوفة جات على غفلة! علاش؟ ما هي زهور الصباح جتني حبّت نمشي معاها للمارشي، قلتلها أختي خطّيني راني محشية في الكوجينة، حاجة madame زينب مستدعية صاحبتها فوفة للفطور! سلّومة راسك ما كان...
+- `[23:57]` **Zina**: تقول نعملوا un déjeuner d'affaires! ما تعرفكش نسمع سي الطيب... يا كلثوم! كلثوم، اسمع امشي لزهور، قلها تقولك عرفتي راو madame زينب مستدعيتها للفطور. madame زينب، هكا تو مستدعية في نهار يقعد في دارها؟ والله عندها الحق الأخرى، غلّفلها الحكاية شوية! بالحق، شو قول لها، راو فوفة تعدّت على غفلة تلقى أمي فضيلة عاملة نواصر برفيس بالعلوش! شن هو البروفيس هذا عاد؟ قلنا علاش ما تجيش تفطر معانا بلاش ودّات، وآش أختي موالفين تاكلوا في الـ coin، تو امشي قبل ما الفطور يبرد! madame زينب، شنو زاد يعطيني... ما نجمش نقوللها راو madame فوفة جات على غفلة! علاش؟ ما هي زهور الصباح جتني حبّت نمشي معاها للمارشي، قلتلها أختي خطّيني راني محشية في الكوجينة، حاجة madame زينب مستدعية صاحبتها فوفة للفطور! سلّومة راسك ما كان...
+- `[24:01]` **Zina**: الماكلة تفكّك بالغراء، يا كلثوم! كلثوم، اسمع امشي لزهور، قلها تقولك عرفتي راو madame زينب مستدعيتها للفطور. madame زينب، هكا تو مستدعية في نهار يقعد في دارها؟ والله عندها الحق الأخرى، غلّفلها الحكاية شوية! بالحق، شو قول لها، راو فوفة تعدّت على غفلة تلقى أمي فضيلة عاملة نواصر برفيس بالعلوش! شن هو البروفيس هذا عاد؟ قلنا علاش ما تجيش تفطر معانا بلاش ودّات، وآش أختي موالفين تاكلوا في الـ coin، تو امشي قبل ما الفطور يبرد! madame زينب، شنو زاد يعطيني... ما نجمش نقوللها راو madame فوفة جات على غفلة! علاش؟ ما هي زهور الصباح جتني حبّت نمشي معاها للمارشي، قلتلها أختي خطّيني راني محشية في الكوجينة، حاجة madame زينب مستدعية صاحبتها فوفة للفطور! سلّومة راسك ما كان...
+- `[24:05]` **Zina**: كلثوم، اسمع امشي لزهور، قلها تقولك عرفتي راو madame زينب مستدعيتها للفطور. madame زينب، هكا تو مستدعية في نهار يقعد في دارها؟ والله عندها الحق الأخرى، غلّفلها الحكاية شوية! بالحق، شو قول لها، راو فوفة تعدّت على غفلة تلقى أمي فضيلة عاملة نواصر برفيس بالعلوش! شن هو البروفيس هذا عاد؟ قلنا علاش ما تجيش تفطر معانا بلاش ودّات، وآش أختي موالفين تاكلوا في الـ coin، تو امشي قبل ما الفطور يبرد! madame زينب، شنو زاد يعطيني... ما نجمش نقوللها راو madame فوفة جات على غفلة! علاش؟ ما هي زهور الصباح جتني حبّت نمشي معاها للمارشي، قلتلها أختي خطّيني راني محشية في الكوجينة، حاجة madame زينب مستدعية صاحبتها فوفة للفطور! سلّومة راسك ما كان...
+- `[24:09]` **Kalthoum**: راو madame زينب مستدعيتها للفطور. madame زينب، هكا تو مستدعية في نهار يقعد في دارها؟ والله عندها الحق الأخرى، غلّفلها الحكاية شوية! بالحق، شو قول لها، راو فوفة تعدّت على غفلة تلقى أمي فضيلة عاملة نواصر برفيس بالعلوش! شن هو البروفيس هذا عاد؟ قلنا علاش ما تجيش تفطر معانا بلاش ودّات، وآش أختي موالفين تاكلوا في الـ coin، تو امشي قبل ما الفطور يبرد! madame زينب، شنو زاد يعطيني... ما نجمش نقوللها راو madame فوفة جات على غفلة! علاش؟ ما هي زهور الصباح جتني حبّت نمشي معاها للمارشي، قلتلها أختي خطّيني راني محشية في الكوجينة، حاجة madame زينب مستدعية صاحبتها فوفة للفطور! سلّومة راسك ما كان...
+- `[24:12]` **Kalthoum**: هكا تو مستدعية في نهار يقعد في دارها؟ والله عندها الحق الأخرى، غلّفلها الحكاية شوية! بالحق، شو قول لها، راو فوفة تعدّت على غفلة تلقى أمي فضيلة عاملة نواصر برفيس بالعلوش! شن هو البروفيس هذا عاد؟ قلنا علاش ما تجيش تفطر معانا بلاش ودّات، وآش أختي موالفين تاكلوا في الـ coin، تو امشي قبل ما الفطور يبرد! madame زينب، شنو زاد يعطيني... ما نجمش نقوللها راو madame فوفة جات على غفلة! علاش؟ ما هي زهور الصباح جتني حبّت نمشي معاها للمارشي، قلتلها أختي خطّيني راني محشية في الكوجينة، حاجة madame زينب مستدعية صاحبتها فوفة للفطور! سلّومة راسك ما كان...
+- `[24:15]` **Kalthoum**: عندها الحق الأخرى، غلّفلها الحكاية شوية! بالحق، شو قول لها، راو فوفة تعدّت على غفلة تلقى أمي فضيلة عاملة نواصر برفيس بالعلوش! شن هو البروفيس هذا عاد؟ قلنا علاش ما تجيش تفطر معانا بلاش ودّات، وآش أختي موالفين تاكلوا في الـ coin، تو امشي قبل ما الفطور يبرد! madame زينب، شنو زاد يعطيني... ما نجمش نقوللها راو madame فوفة جات على غفلة! علاش؟ ما هي زهور الصباح جتني حبّت نمشي معاها للمارشي، قلتلها أختي خطّيني راني محشية في الكوجينة، حاجة madame زينب مستدعية صاحبتها فوفة للفطور! سلّومة راسك ما كان...
+- `[24:18]` **Zina**: بالحق، شو قول لها، راو فوفة تعدّت على غفلة تلقى أمي فضيلة عاملة نواصر برفيس بالعلوش! شن هو البروفيس هذا عاد؟ قلنا علاش ما تجيش تفطر معانا بلاش ودّات، وآش أختي موالفين تاكلوا في الـ coin، تو امشي قبل ما الفطور يبرد! madame زينب، شنو زاد يعطيني... ما نجمش نقوللها راو madame فوفة جات على غفلة! علاش؟ ما هي زهور الصباح جتني حبّت نمشي معاها للمارشي، قلتلها أختي خطّيني راني محشية في الكوجينة، حاجة madame زينب مستدعية صاحبتها فوفة للفطور! سلّومة راسك ما كان...
+- `[24:22]` **Zina**: تلقى أمي فضيلة عاملة نواصر برفيس بالعلوش! شن هو البروفيس هذا عاد؟ قلنا علاش ما تجيش تفطر معانا بلاش ودّات، وآش أختي موالفين تاكلوا في الـ coin، تو امشي قبل ما الفطور يبرد! madame زينب، شنو زاد يعطيني... ما نجمش نقوللها راو madame فوفة جات على غفلة! علاش؟ ما هي زهور الصباح جتني حبّت نمشي معاها للمارشي، قلتلها أختي خطّيني راني محشية في الكوجينة، حاجة madame زينب مستدعية صاحبتها فوفة للفطور! سلّومة راسك ما كان...
+- `[24:24]` **Kalthoum**: بالعلوش! شن هو البروفيس هذا عاد؟ قلنا علاش ما تجيش تفطر معانا بلاش ودّات، وآش أختي موالفين تاكلوا في الـ coin، تو امشي قبل ما الفطور يبرد! madame زينب، شنو زاد يعطيني... ما نجمش نقوللها راو madame فوفة جات على غفلة! علاش؟ ما هي زهور الصباح جتني حبّت نمشي معاها للمارشي، قلتلها أختي خطّيني راني محشية في الكوجينة، حاجة madame زينب مستدعية صاحبتها فوفة للفطور! سلّومة راسك ما كان...
+- `[24:27]` **Zina**: ما تجيش تفطر معانا بلاش ودّات، وآش أختي موالفين تاكلوا في الـ coin، تو امشي قبل ما الفطور يبرد! madame زينب، شنو زاد يعطيني... ما نجمش نقوللها راو madame فوفة جات على غفلة! علاش؟ ما هي زهور الصباح جتني حبّت نمشي معاها للمارشي، قلتلها أختي خطّيني راني محشية في الكوجينة، حاجة madame زينب مستدعية صاحبتها فوفة للفطور! سلّومة راسك ما كان...
+- `[24:31]` **Zina**: موالفين تاكلوا في الـ coin، تو امشي قبل ما الفطور يبرد! madame زينب، شنو زاد يعطيني... ما نجمش نقوللها راو madame فوفة جات على غفلة! علاش؟ ما هي زهور الصباح جتني حبّت نمشي معاها للمارشي، قلتلها أختي خطّيني راني محشية في الكوجينة، حاجة madame زينب مستدعية صاحبتها فوفة للفطور! سلّومة راسك ما كان...
+- `[24:34]` **Zina**: امشي قبل ما الفطور يبرد! madame زينب، شنو زاد يعطيني... ما نجمش نقوللها راو madame فوفة جات على غفلة! علاش؟ ما هي زهور الصباح جتني حبّت نمشي معاها للمارشي، قلتلها أختي خطّيني راني محشية في الكوجينة، حاجة madame زينب مستدعية صاحبتها فوفة للفطور! سلّومة راسك ما كان...
+- `[24:38]` **Kalthoum**: يبرد! madame زينب، شنو زاد يعطيني بخت... ما نجمش نقوللها راو madame فوفة جات على غفلة! علاش؟ ما هي زهور الصباح جتني حبّت نمشي معاها للمارشي، قلتلها أختي خطّيني راني محشية في الكوجينة، حاجة madame زينب مستدعية صاحبتها فوفة للفطور! سلّومة راسك ما كان...
+- `[24:42]` **Kalthoum**: نجمش نقوللها راو madame فوفة جات على غفلة! علاش؟ ما هي زهور الصباح جتني حبّت نمشي معاها للمارشي، قلتلها أختي خطّيني راني محشية في الكوجينة، حاجة madame زينب مستدعية صاحبتها فوفة للفطور! سلّومة راسك ما كان...
+- `[24:45]` **Kalthoum**: علاش؟ ما هي زهور الصباح جتني حبّت نمشي معاها للمارشي، قلتلها أختي خطّيني راني محشية في الكوجينة، حاجة madame زينب مستدعية صاحبتها فوفة للفطور! سلّومة راسك ما كان...
+- `[24:49]` **Kalthoum**: للمارشي، قلتلها أختي خطّيني راني محشية في الكوجينة، حاجة madame زينب مستدعية صاحبتها فوفة للفطور! سلّومة راسك ما كان...
+- `[24:52]` **Kalthoum**: محشية في الكوجينة، حاجة madame زينب مستدعية صاحبتها فوفة للفطور! سلّومة راسك ما كان...
+- `[24:55]` **Kalthoum**: صاحبتها فوفة للفطور! سلّومة راسك ما كان...
+- `[25:03]` **Patient**: حاصله، ما أعظم من همّك كان همّي! قالك يحبّوا يعملوها نساء ورجال، حمّام مخلّطة! وشدّيت صحيح وقلتلهم نختار...
+- `[25:06]` **Patient**: همّي! قالك يحبّوا يعملوها نساء ورجال، حمّام مخلّطة! وشدّيت صحيح وقلتلهم نختار...
+- `[25:18]` **Patient**: مخلّطة! وشدّيت صحيح وقلتلهم نختار...
+- `[25:30]` **Slimen**: سي الطيب، جبتلي فكرة! لقيت الحلّ اللي باش يهنّينا ويريّحنا، ما تقوليش أنا وياك مش نتعاركوا على الـ caisse، لا عندي ما خير! دلندة، اطلبلي Maître محمد علي وعدّيهولي!
+- `[25:35]` **Slimen**: يهنّينا ويريّحنا، ما تقوليش أنا وياك مش نتعاركوا على الـ caisse، لا عندي ما خير! دلندة، اطلبلي Maître محمد علي وعدّيهولي!
+- `[25:39]` **Slimen**: نتعاركوا على الـ caisse، لا عندي ما خير! دلندة، اطلبلي Maître محمد علي وعدّيهولي!
+- `[25:44]` **Slimen**: ما خير! دلندة، اطلبلي Maître محمد علي وعدّيهولي!
+- `[25:45]` **Slimen**: دلندة، اطلبلي Maître محمد علي وعدّيهولي!
+- `[25:50]` **Slimen**: وعدّيهولي!
+- `[25:52]` **Zina**: عجّلت! آه كلثوم، آش عملت؟ إيه، قالتلك... قلتلها كيف ما تفاهمنا، وجدّت عليها، لكن قالتلك désolée، على خاطر بحذاها ضيفة باش تفطر معاها. يا لطيف، بالسّاعة كانت فرصة باش نجبدلها على الـ affaire، شفت؟ لا لا تهنّوا تهنّوا، جاتلكم دوب ما تفطر ماش تجي تشرب بحذاكم كويّس. آه باهي، مالا هيا نقوموا نفطروا فيسع. استنّوا استنّوا، ما تطلعوش الضيفة اللي بحذاها من هي؟ نعرفها؟ تعرفوها الكل! قديدة كمّوشة وتقربلكم في الدم، وهي ما... تقوليش جنات؟ هذيك هي! وآش تعمل عند خولة يا أخي؟ ما فهمتش إنت؟ هذيك جاية تعمل في قصّ عربي! زينوبة، ما تقوليش قاعدة تكمّل من ورانا! مالا فاش قاعدة تعمل؟ ياخي نسيت نهار العشوية كيفاش مادّة وذنها للكسكاس؟ Bon، هيا نقوموا نفطروا ومن بعد شوية نفهموا.
+- `[25:56]` **Kalthoum**: ما تفاهمنا، وجدّت عليها، لكن قالتلك désolée، على خاطر بحذاها ضيفة باش تفطر معاها. يا لطيف، بالسّاعة كانت فرصة باش نجبدلها على الـ affaire، شفت؟ لا لا تهنّوا تهنّوا، جاتلكم دوب ما تفطر ماش تجي تشرب بحذاكم كويّس. آه باهي، مالا هيا نقوموا نفطروا فيسع. استنّوا استنّوا، ما تطلعوش الضيفة اللي بحذاها من هي؟ نعرفها؟ تعرفوها الكل! قديدة كمّوشة وتقربلكم في الدم، وهي ما... تقوليش جنات؟ هذيك هي! وآش تعمل عند خولة يا أخي؟ ما فهمتش إنت؟ هذيك جاية تعمل في قصّ عربي! زينوبة، ما تقوليش قاعدة تكمّل من ورانا! مالا فاش قاعدة تعمل؟ ياخي نسيت نهار العشوية كيفاش مادّة وذنها للكسكاس؟ Bon، هيا نقوموا نفطروا ومن بعد شوية نفهموا.
+- `[26:00]` **Kalthoum**: على خاطر بحذاها ضيفة باش تفطر معاها. يا لطيف، بالسّاعة كانت فرصة باش نجبدلها على الـ affaire، شفت؟ لا لا تهنّوا تهنّوا، جاتلكم دوب ما تفطر ماش تجي تشرب بحذاكم كويّس. آه باهي، مالا هيا نقوموا نفطروا فيسع. استنّوا استنّوا، ما تطلعوش الضيفة اللي بحذاها من هي؟ نعرفها؟ تعرفوها الكل! قديدة كمّوشة وتقربلكم في الدم، وهي ما... تقوليش جنات؟ هذيك هي! وآش تعمل عند خولة يا أخي؟ ما فهمتش إنت؟ هذيك جاية تعمل في قصّ عربي! زينوبة، ما تقوليش قاعدة تكمّل من ورانا! مالا فاش قاعدة تعمل؟ ياخي نسيت نهار العشوية كيفاش مادّة وذنها للكسكاس؟ Bon، هيا نقوموا نفطروا ومن بعد شوية نفهموا.
+- `[26:03]` **Zina**: كانت فرصة باش نجبدلها على الـ affaire، شفت؟ لا لا تهنّوا تهنّوا، جاتلكم دوب ما تفطر ماش تجي تشرب بحذاكم كويّس. آه باهي، مالا هيا نقوموا نفطروا فيسع. استنّوا استنّوا، ما تطلعوش الضيفة اللي بحذاها من هي؟ نعرفها؟ تعرفوها الكل! قديدة كمّوشة وتقربلكم في الدم، وهي ما... تقوليش جنات؟ هذيك هي! وآش تعمل عند خولة يا أخي؟ ما فهمتش إنت؟ هذيك جاية تعمل في قصّ عربي! زينوبة، ما تقوليش قاعدة تكمّل من ورانا! مالا فاش قاعدة تعمل؟ ياخي نسيت نهار العشوية كيفاش مادّة وذنها للكسكاس؟ Bon، هيا نقوموا نفطروا ومن بعد شوية نفهموا.
+- `[26:06]` **Kalthoum**: لا لا تهنّوا تهنّوا، جاتلكم دوب ما تفطر ماش تجي تشرب بحذاكم كويّس. آه باهي، مالا هيا نقوموا نفطروا فيسع. استنّوا استنّوا، ما تطلعوش الضيفة اللي بحذاها من هي؟ نعرفها؟ تعرفوها الكل! قديدة كمّوشة وتقربلكم في الدم، وهي ما... تقوليش جنات؟ هذيك هي! وآش تعمل عند خولة يا أخي؟ ما فهمتش إنت؟ هذيك جاية تعمل في قصّ عربي! زينوبة، ما تقوليش قاعدة تكمّل من ورانا! مالا فاش قاعدة تعمل؟ ياخي نسيت نهار العشوية كيفاش مادّة وذنها للكسكاس؟ Bon، هيا نقوموا نفطروا ومن بعد شوية نفهموا.
+- `[26:08]` **Kalthoum**: ماش تجي تشرب بحذاكم كويّس. آه باهي، مالا هيا نقوموا نفطروا فيسع. استنّوا استنّوا، ما تطلعوش الضيفة اللي بحذاها من هي؟ نعرفها؟ تعرفوها الكل! قديدة كمّوشة وتقربلكم في الدم، وهي ما... تقوليش جنات؟ هذيك هي! وآش تعمل عند خولة يا أخي؟ ما فهمتش إنت؟ هذيك جاية تعمل في قصّ عربي! زينوبة، ما تقوليش قاعدة تكمّل من ورانا! مالا فاش قاعدة تعمل؟ ياخي نسيت نهار العشوية كيفاش مادّة وذنها للكسكاس؟ Bon، هيا نقوموا نفطروا ومن بعد شوية نفهموا.
+- `[26:12]` **Zina**: نفطروا فيسع. استنّوا استنّوا، ما تطلعوش الضيفة اللي بحذاها من هي؟ نعرفها؟ تعرفوها الكل! قديدة كمّوشة وتقربلكم في الدم، وهي ما... تقوليش جنات؟ هذيك هي! وآش تعمل عند خولة يا أخي؟ ما فهمتش إنت؟ هذيك جاية تعمل في قصّ عربي! زينوبة، ما تقوليش قاعدة تكمّل من ورانا! مالا فاش قاعدة تعمل؟ ياخي نسيت نهار العشوية كيفاش مادّة وذنها للكسكاس؟ Bon، هيا نقوموا نفطروا ومن بعد شوية نفهموا.
+- `[26:17]` **Kalthoum**: الضيفة اللي بحذاها من هي؟ نعرفها؟ تعرفوها الكل! قديدة كمّوشة وتقربلكم في الدم، وهي ما... تقوليش جنات؟ هذيك هي! وآش تعمل عند خولة يا أخي؟ ما فهمتش إنت؟ هذيك جاية تعمل في قصّ عربي! زينوبة، ما تقوليش قاعدة تكمّل من ورانا! مالا فاش قاعدة تعمل؟ ياخي نسيت نهار العشوية كيفاش مادّة وذنها للكسكاس؟ Bon، هيا نقوموا نفطروا ومن بعد شوية نفهموا.
+- `[26:21]` **Kalthoum**: الكل! قديدة كمّوشة وتقربلكم في الدم، وهي ما... تقوليش جنات؟ هذيك هي! وآش تعمل عند خولة يا أخي؟ ما فهمتش إنت؟ هذيك جاية تعمل في قصّ عربي! زينوبة، ما تقوليش قاعدة تكمّل من ورانا! مالا فاش قاعدة تعمل؟ ياخي نسيت نهار العشوية كيفاش مادّة وذنها للكسكاس؟ Bon، هيا نقوموا نفطروا ومن بعد شوية نفهموا.
+- `[26:25]` **Fadhila**: تقوليش جنات؟ هذيك هي! وآش تعمل عند خولة يا أخي؟ ما فهمتش إنت؟ هذيك جاية تعمل في قصّ عربي! زينوبة، ما تقوليش قاعدة تكمّل من ورانا! مالا فاش قاعدة تعمل؟ ياخي نسيت نهار العشوية كيفاش مادّة وذنها للكسكاس؟ Bon، هيا نقوموا نفطروا ومن بعد شوية نفهموا.
+- `[26:30]` **Zina**: أخي، ما فهمتش إنت؟ هذيك جاية تعمل في قصّ عربي! زينوبة، ما تقوليش قاعدة تكمّل من ورانا! مالا فاش قاعدة تعمل؟ ياخي نسيت نهار العشوية كيفاش مادّة وذنها للكسكاس؟ Bon، هيا نقوموا نفطروا ومن بعد شوية نفهموا.
+- `[26:33]` **Fadhila**: زينوبة، ما تقوليش قاعدة تكمّل من ورانا! مالا فاش قاعدة تعمل؟ ياخي نسيت نهار العشوية كيفاش مادّة وذنها للكسكاس؟ Bon، هيا نقوموا نفطروا ومن بعد شوية نفهموا.
+- `[26:36]` **Zina**: فاش قاعدة تعمل؟ ياخي نسيت نهار العشوية كيفاش مادّة وذنها للكسكاس؟ Bon، هيا نقوموا نفطروا ومن بعد شوية نفهموا.
+- `[26:39]` **Zina**: كيفاش مادّة وذنها للكسكاس؟ Bon، هيا نقوموا نفطروا ومن بعد شوية نفهموا.
+- `[26:42]` **Fadhila**: نقوموا نفطروا ومن بعد شوية نفهموا.
+- `[26:46]` **Slimen**: هكّا تخدم نهار الجمعة
+- `[26:50]` **Slimen**: العشية؟ السبوعي، مش نبّهت عليك قداش من مرة وقلتلك
+- `[26:53]` **Sboui**: تفضّي شغلك بعد وقت العمل؟ لا بالعكس، تفضيلك في وقت العمل!
+- `[26:57]` **Slimen**: هذاكا عندك إنت! بابا تعدّي أوقات العمل متاعك
+- `[27:00]` **Slimen**: تجمل في المشاكل لخوك؟ أنا متاع مشاكل؟ تي اسكت...
+- `[27:05]` **Slimen**: بالحق،
+- `[27:06]` **Slimen**: باش تتبدّل يا السبوعي؟ ما
+- `[27:10]` **Slimen**: تقوليش صحيح...
+- `[27:20]` **Slimen**: Sinon،
+- `[27:21]` **Slimen**: فيك الداهية...
+- `[27:24]` **Sboui**: أهلاً للا نادية، نادية!
+- `[27:28]` **Guest**: أهلاً سيدي... كيفاش السبوعي، آش تعمل هوني؟ هوني من
+- `[27:33]` **Sboui**: بكري! كنت غادي وبعدين طلعت لفوق، يعطي... مدام
+- `[27:37]` **Slimen**: للا نادية، برّا نبّه على الجماعة متاعك جبتهم
+- `[27:40]` **Slimen**: معاك بالكرهبة وقلهم ينقّصوا في الـ sono، أخرجهم
+- `[27:43]` **Slimen**: إنت وقلّهم...
+- `[27:45]` **Slimen**: ندبّروا رخصة متاع... وهوما يدبّروا المحل!
+- `[27:50]` **Guest**: Salut! أهلاً السبوعي، ça va؟ كيف ماك، سلكت؟
+- `[27:54]` **Sboui**: مازال بكري الكل. Salut!
+- `[28:08]` **Fadhila**: تفضّلي madame جنات! يعيشك يا كلثوم، يعيشك.
+- `[28:11]` **Fadhila**: وآش، رجلك طوالوا حتى لحومتنا؟ كان ما لقيناش
+- `[28:14]` **Fadhila**: بيك عند madame خولة راك ترسّبت من غادي لغادي!
+- `[28:18]` **Janet**: آش هالكلام هذا؟ والله لعندكم... علاش تحلفوني؟ كنت
+- `[28:22]` **Janet**: ناوية... آه ما تتصوّرش قدّاش توحّشت
+- `[28:26]` **Janet**: أختي فضيلة، يا لطيف شبيك، لقيت الفرّ طار؟!
+- `[28:30]` **Janet**: الوحش! الله غالب، كلّنا نجريوا ورا الخبزة. من
+- `[28:34]` **Zina**: ناحية تجري تجري، تبارك الله عليك آ خالتي
+- `[28:37]` **Zina**: جنات، إنت وسيدي داود تحطّوا اليد في اليد
+- `[28:39]` **Zina**: والله لا مدّينتوا العجب!
+- `[28:43]` **Zina**: كلثوم، شنو الحال؟ madame خولة، ما قلتلناش
+- `[28:47]` **Zina**: قدّاش طالبة فيه الـ fonds de commerce
+- `[28:50]` **Guest**: متاعك؟ الحق الحق كلّكم حشمتوني، أما إن شاء الله
+- `[28:54]` **Guest**: يرضى سي المنذر
+- `[28:56]` **Zina**: راجلي. هذا كلام؟ أولاً إنت تبارك الله عليك
+- `[28:59]` **Zina**: يغلبك سي المنذر ولا
+- `[29:03]` **Guest**: غيرو؟ لا لا، جنات أعطت
+- `[29:06]` **Guest**: 50! 50 ضربة واحدة، مش بالـ facilité، هذاكا كان...
+- `[29:12]` **Guest**: المفروض، ولو كان سي المنذر راجلي يسمع لا
+- `[29:15]` **Guest**: ما يصير فيه! ياخي إنت نسيت راجلي عدل
+- `[29:19]` **Zina**: منفّذ؟ باهي، نحنا نعطيوه 55 و cash! وزعما مش 70
+- `[29:25]` **Janet**: خير؟ 75، مش برشا! 75 و 500 دينار! 100
+- `[29:34]` **Janet**: مليون cash! 100 مليون؟! اسمع، بطّلنا، مبروك
+- `[29:40]` **Zina**: عليك يا جنات! زينوبة، ما زلت ما قلت كلمتي
+- `[29:44]` **Janet**: الأخيرة! منين نجيبهم 100 مليون؟ ناس تزايد على...
+- `[29:51]` **Janet**: الـ centre! كي رجعت لي البيعة نرجع للـ 50
+- `[29:55]` **Guest**: مليون! لا عاد madame، يعيشك، إنت آخر سوم...
+- `[29:58]` **Guest**: قلتو 75 مليون و500 دينار؟ لا لا، ياسر عليّ.
+- `[30:04]` **Guest**: ياسر عليّ. مبروك عليك 100 مليون متاع الـ...
+- `[30:07]` **Guest**: فوفة، مبروك، بعد ما فزت عليّ في البيعة. مش
+- `[30:11]` **Guest**: مشكلتي، إذا هما ما عندهمش راس المال فاش قام
+- `[30:15]` **Guest**: يدخل في البتة ويغلي عليّ البيعة! اسمعوني،
+- `[30:18]` يسمع الكل، أنا أكبر منكم ومحسوبة أمكم،
+- `[30:23]` ما تحبوش ندبر عليكم دبارة وتخرجوا كلكم
+- `[30:26]` فرحانين؟
+- `[30:37]` **Slimen**: الله غالب.
+- `[30:38]` **Slimen**: ياي، كل ليلة نقعد ننظم حساباتي: آش طيحت، آش
+- `[30:43]` **Slimen**: صرفت، آش مازال باش نخلص كرايات! ربي
+- `[30:49]` **Slimen**: معاك. زينب، وين وصل مشروع القرن؟
+- `[30:53]` **Zina**: هاكم مازلتوا ما رقدتوش؟
+- `[30:58]` **Slimen**: آش تقولي زادة، إن شاء الله خير! فاطمة، قومي
+- `[31:01]` **Slimen**: ارقدي، قومي ما عادش
+- `[31:02]` **Slimen**: بكري! نقوموا نرقدوا فرد وقت، قومي!
+- `[31:07]` **Fatma**: يمّا، تصبحي على
+- `[31:09]` **Fatma**: خير. تصبح على
+- `[31:13]` **Slimen**: خير. هاو نسمع فيك زينب، احكيلي. اسمع، ابدالي من
+- `[31:19]` **Slimen**: الآخر، من غير مقدمات ومن غير تحضيرات
+- `[31:23]` **Slimen**: نفسانية، على خاطر ما عادش ينفعوا
+- `[31:26]` **Zina**: فيّ! يا راجل ما ثمّ شي، كل شي تعدّى لاباس! سيي
+- `[31:30]` **Zina**: تفاهمنا على المشروع ولقينا حل مع madame خولة.
+- `[31:33]` **Slimen**: قبل؟! شنو؟ شنو؟ madame خولة وراجلها سي منذر
+- `[31:39]` **Zina**: موافق؟ أنا نقولك مرتو موافقة وأنت تقولي
+- `[31:43]` **Zina**: راجلها؟! المفيد، بالهبوط والـ agencement وهزّان
+- `[31:47]` **Zina**: الـ centre وخلّص الخدّامة، من الأول طلعت حسبة
+- `[31:51]` **Zina**: ما تتحصاش! ومازال مازال! هاو علاه باش ندخّلوا
+- `[31:58]` **Zina**: شريكة ثالثة باش نجموا نـ lancer-يو
+- `[32:01]` **Slimen**: المشروع. شريكة ثالثة؟ شكون؟ خديجة؟ ما
+- `[32:06]` **Slimen**: تقوليش mamie دوجة؟ قتلتيني أنت، لازم تعبت...
+- `[32:09]` **Zina**: قولي نسيبتنا جنات! شنو، تعبتي؟
+- `[32:14]` **Slimen**: جنات؟! قولي زينب، أنتما في الـ centre متاعكم
+- `[32:18]` **Slimen**: ناويين تعملوا des soins
+- `[32:20]` **Zina**: capillaires؟ آش تقصد، زرعان الشعر مثلاً؟ لا، لا، لا،
+- `[32:24]` **Slimen**: لا، خسارة عليه، على خاطر
+- `[32:28]` **Slimen**: نكون خاسر في لعبة
+- `[32:32]` **Slimen**: واحدة، شوف...
+- `[32:50]` الحل
+- `[32:52]` شوف، شوفلي
+- `[32:54]` حل
+- `[32:56]` شوف، شوف، شوف
+- `[32:58]` حل، شوف، شوفلي
+- `[33:03]` حل، شوف، شوف
+- `[33:11]` حل، شوف، شوف، شوف، شوف، شوف، شوف، شوفلي حل، شوف
+- `[33:17]` شوف، شوفلي حل، شوف، شوف، شوف، شوف، شوف، شوف
+- `[33:24]` شوفلي حل، شوف، شوف، شوفلي حل
+- `[33:29]` شوف، شوف
+- `[33:32]` حل
+- `[33:33]` شوف، شوف
+- `[33:36]` حل
+- `[33:37]` شوف، شوف
+- `[33:43]` حل، شوف
+- `[33:56]` الحل

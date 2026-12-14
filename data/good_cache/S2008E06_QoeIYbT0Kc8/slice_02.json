@@ -1,0 +1,734 @@
+{
+  "lines": [
+    {
+      "clean_text": "حنا نرجعو ليه ونعملو ليه c'est bon",
+      "id": 414,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "نحنا ها...",
+      "id": 415,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "هكاكا هو، عاود أطلبو قلّو قلّو d'accord ok",
+      "id": 416,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "قدّاش؟ استنّى استنّى، أمّا كلثوم تعملنا قهاوي",
+      "id": 417,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "يعيشك، مش كنتو تشربو في... حتّى تقول لـ...",
+      "id": 418,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "بسلامة ونمشي نروّح",
+      "id": 419,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "خلاص. ألو، oui مجدي، ألو عجبتك الـ boutique يا...",
+      "id": 420,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "باهي باهي، ملّا قول لي إنت على سومك شورتها",
+      "id": 421,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "واش قالك 40 مليون؟ 40",
+      "id": 422,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "مليون تصبر عليّ...",
+      "id": 423,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "حتّى...",
+      "id": 424,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "ألو مجدي، صايي نقولّك مبروك",
+      "id": 425,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "الحانوت",
+      "id": 426,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "شورتها متفاهمين، الله",
+      "id": 427,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "يبارك فيك. اسمع، نحبّ الحكاية تقعد بيناتنا وما نحبّش",
+      "id": 428,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "سليمان يسمع بيها",
+      "id": 429,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "يا وخيي حتّى هما 40",
+      "id": 430,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "مليون، أمّي ربي يفضّلك ليّ على...",
+      "id": 431,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "أغنية لطيفة صبّيتها",
+      "id": 432,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "تحبّلو الغناء ولّا صبّ... مازلت تحبّ الغناء تهبّط",
+      "id": 433,
+      "speaker": "Azza"
+    },
+    {
+      "clean_text": "كليبات! قالت لي ددو ثمّة تليفونات تنجّم تهبّط",
+      "id": 434,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "بيهم الشينات كي التلفزة! اسمعي صبّيت لك خلّي...",
+      "id": 435,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "ددو متاعك بركة! وعلّمتك كيفاش تستعمل شو اسمو",
+      "id": 436,
+      "speaker": "Azza"
+    },
+    {
+      "clean_text": "الـ favoris متاع النوامر؟ شنوّ هو هذا؟ يخليك",
+      "id": 437,
+      "speaker": "Azza"
+    },
+    {
+      "clean_text": "هكّا، تجيب التليفون تحطّ فيها نوامر بركة",
+      "id": 438,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "اللي تعزّهم، يا أمّي حطّيت نوامر الناس الكلّ، مازلت نمرة",
+      "id": 439,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "حطّيت متاع ددو",
+      "id": 440,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "شنوّ يا أخي تليفونك ولّا تليفون ددو",
+      "id": 441,
+      "speaker": "Azza"
+    },
+    {
+      "clean_text": "متاعك عزوزتي، كان باش نستعملو هكّا، السبوعي...",
+      "id": 442,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "لو كان تحبّ ميمتك بالمجدّ راك أوّل اسم حطّيتو",
+      "id": 443,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "في الـ favoris متاعك اسمي",
+      "id": 444,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "أنا، إذا كان تحطّ اسمي بلا نمرة، المهمّ نكون",
+      "id": 445,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "موجودة أنا، وليدي تنجّم تحطّ نومرو داري، نمرة",
+      "id": 446,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "الثاني بعد دلندة ما يسالش را...",
+      "id": 447,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "تصبح على خير يا باجي! سليمان، سليمان اسمح لي",
+      "id": 448,
+      "speaker": "Beji"
+    },
+    {
+      "clean_text": "دقيقة، لا لا",
+      "id": 449,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "مساء الخير السبوعي. قلت علاش ما تعمّلّيش إنت prise en charge",
+      "id": 450,
+      "speaker": "Beji"
+    },
+    {
+      "clean_text": "ملّا، ولّا في واحد",
+      "id": 451,
+      "speaker": "Beji"
+    },
+    {
+      "clean_text": "برك، حكاية كلينيك وقانون",
+      "id": 452,
+      "speaker": "Beji"
+    },
+    {
+      "clean_text": "Prise en charge شنوّ باجي؟ نبعثك لواحد زميلي في الـ service",
+      "id": 453,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "في سبيتار الرازي زعما؟ إيه، مش هكاكا وقت",
+      "id": 454,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "تمدّلهم الـ prise en charge يقبضوا عليك طول في",
+      "id": 455,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "وسط الإدارة متاعها! لا كنّا هكّا سليمان...",
+      "id": 456,
+      "speaker": "Beji"
+    },
+    {
+      "clean_text": "بروحك إنت تلعب بحكاية الـ assurance هذي ولّا قلّي",
+      "id": 457,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "قبل ما تقيّد، ناوي كان تخدّم مخّك وتخمّم على",
+      "id": 458,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "ترجيع الدوايات الخيالية، بربّي يزّيني!",
+      "id": 459,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "الواحد ما يدبّر راسو في أمور كيف هذي كيفاش",
+      "id": 460,
+      "speaker": "Beji"
+    },
+    {
+      "clean_text": "تحبّ يعيش، بربّي؟ قلّي يا باجي، توّا إنت تدبّر في",
+      "id": 461,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "راسك في الخدمة، تدبّر في راسك مع l'assurance،",
+      "id": 462,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "تدبّر في راسك مع القباضة، مع البلدية، وفي",
+      "id": 463,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "الدار آش عامل؟ آش عامل؟ نستحي وندبّر في",
+      "id": 464,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "راسي مع الـ madame!",
+      "id": 465,
+      "speaker": "Beji"
+    },
+    {
+      "clean_text": "يا ربّي إن شاء الله خير، زعما ما صارتلها",
+      "id": 469,
+      "speaker": "Zina"
+    },
+    {
+      "clean_text": "حاجة؟ لا مش...",
+      "id": 470,
+      "speaker": "Zina"
+    },
+    {
+      "clean_text": "ماما. ألو، شكون معايا؟",
+      "id": 471,
+      "speaker": "Zina"
+    },
+    {
+      "clean_text": "Madame",
+      "id": 472,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "زينب، مراة الـ docteur",
+      "id": 473,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "سليمان؟",
+      "id": 474,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "إيه، شكون؟",
+      "id": 475,
+      "speaker": "Zina"
+    },
+    {
+      "clean_text": "شكون؟ مش مهمّ يا madame، حبّيت",
+      "id": 476,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "نقولّك، تعرفيني",
+      "id": 477,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "مليح! إنت الحمّاص اللي باش تشري من عندي الـ fonds",
+      "id": 478,
+      "speaker": "Zina"
+    },
+    {
+      "clean_text": "de commerce، تطلب فيّ ما تقولّيش تفهّمني",
+      "id": 479,
+      "speaker": "Zina"
+    },
+    {
+      "clean_text": "أنا حمّاص؟ مانيش حمّاص! ثبّت مليح يا",
+      "id": 480,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "زينوبة!",
+      "id": 481,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "زينوبة؟! اسمع إنت يظهر لي فيك واحد قليل",
+      "id": 482,
+      "speaker": "Zina"
+    },
+    {
+      "clean_text": "حياء ولازمك تتربّى، نومروك عندي حتّى تشوف غدوة",
+      "id": 483,
+      "speaker": "Zina"
+    },
+    {
+      "clean_text": "عند",
+      "id": 484,
+      "speaker": "Zina"
+    },
+    {
+      "clean_text": "البوليسية، يعيشك!",
+      "id": 485,
+      "speaker": "Zina"
+    },
+    {
+      "clean_text": "أختي، حبّيت نقولّك شريت portable وطلبتك باش تسجّل",
+      "id": 486,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "عندك في الـ portable",
+      "id": 487,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "يعطيك سخطة يا السبوعي! طيّحت لي قلبي! ألو؟",
+      "id": 488,
+      "speaker": "Zina"
+    },
+    {
+      "clean_text": "ألو؟ إيه كان نعرف شكون هدّاك الـ portable أنا...",
+      "id": 489,
+      "speaker": "Zina"
+    },
+    {
+      "clean_text": "منبّل!",
+      "id": 490,
+      "speaker": "Zina"
+    },
+    {
+      "clean_text": "ساعة...",
+      "id": 491,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "السبوعي، اشبيك وين",
+      "id": 492,
+      "speaker": "Azza"
+    },
+    {
+      "clean_text": "كنت عزوزتي...",
+      "id": 493,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "شكون اللي يطلب فيك عقاب الليل ها؟ كان",
+      "id": 495,
+      "speaker": "Azza"
+    },
+    {
+      "clean_text": "تطلع ددو متاعك نورّيك",
+      "id": 496,
+      "speaker": "Azza"
+    },
+    {
+      "clean_text": "فيها bonus، في 50 بلاش!",
+      "id": 497,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "تفيّق",
+      "id": 498,
+      "speaker": "Azza"
+    },
+    {
+      "clean_text": "ولادك كيفاش",
+      "id": 499,
+      "speaker": "Azza"
+    },
+    {
+      "clean_text": "تعمل، باش نشكرهم على الـ bonus",
+      "id": 500,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "يا ربّي يا ربّي! سي السبوعي، نحّي الـ portable من",
+      "id": 501,
+      "speaker": "Azza"
+    },
+    {
+      "clean_text": "يدك وخلّيني نرقد خير لك!",
+      "id": 502,
+      "speaker": "Azza"
+    },
+    {
+      "clean_text": "آش خير؟ شكون؟ السبوعي؟ لاباس؟ أمّي بيها حاجة؟",
+      "id": 504,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "لاباس،",
+      "id": 505,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "فجّعتك سيدي خويا؟ طلبتك نقولّك merci beaucoup على",
+      "id": 506,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "التليفون، والله وحدك سيدي خويا! وتصوّر قدّاش...",
+      "id": 507,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "شوفلي حل",
+      "id": 509,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "شوف شوف لي",
+      "id": 510,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "حل",
+      "id": 511,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "شوف شوف لي",
+      "id": 512,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "حل، شوف شوف لي",
+      "id": 513,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "حل",
+      "id": 514,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "شوف شوف لي حل",
+      "id": 515,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "شوف شوف شوف شوف شوف شوف شوف لي حل، شوف",
+      "id": 517,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "شوف شوف لي حل، شوف شوف شوف شوف شوف شوف",
+      "id": 518,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "شوف لي حل، شوف شوف شوف لي حل",
+      "id": 519,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "شوف شوف",
+      "id": 520,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "حل",
+      "id": 521,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "شوف شوف",
+      "id": 522,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "حل",
+      "id": 523,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "شوف شوف لي حل",
+      "id": 524,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "شوف",
+      "id": 526,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "شوفلي حل، شوفلي حل",
+      "id": 527,
+      "speaker": "Unknown"
+    }
+  ],
+  "scenes": [
+    {
+      "characters": [
+        "Sboui",
+        "Fadhila",
+        "Unknown"
+      ],
+      "end_sec": 1836,
+      "location": "Fadhila's house / Living room",
+      "start_sec": 1764,
+      "summary_en": "While Kalthoum is asked to prepare coffee for a departing visitor, Sboui calls Majdi on the phone to finalize buying a boutique (حانوت) for 40 million. Sboui insists that the deal remain a secret so Slimen does not find out, and thanks his mother Fadhila for her support.",
+      "summary_fr": "Alors qu'on demande à Kalthoum de préparer du café pour un visiteur qui s'en va, Sboui appelle Majdi pour conclure l'achat d'une boutique à 40 millions. Sboui insiste pour garder l'affaire secrète afin que Slimen ne l'apprenne pas, et remercie sa mère Fadhila de son aide.",
+      "tags": [
+        "boutique",
+        "shop deal",
+        "40 million",
+        "secret purchase",
+        "Sboui",
+        "Fadhila",
+        "حانوت",
+        "مبروك الحانوت",
+        "سليمان ما يسمعش",
+        "أربعين مليون",
+        "hanout",
+        "sboui",
+        "fadhila",
+        "boutique 40 melyoun"
+      ],
+      "title_en": "Sboui Secretly Closes a 40-Million Boutique Deal with Majdi",
+      "title_fr": "Sboui conclut en secret l'achat d'une boutique à 40 millions avec Majdi"
+    },
+    {
+      "characters": [
+        "Sboui",
+        "Azza",
+        "Fadhila"
+      ],
+      "end_sec": 1909,
+      "location": "Fadhila's house / Living room",
+      "start_sec": 1847,
+      "summary_en": "Sboui excitedly shows off his new mobile phone, boasting about downloading Latifa songs and video clips that Dalenda showed him how to get. Azza gets jealous when she learns Dalenda is saved in his favoris, and Fadhila guilt-trips Sboui into putting her home phone number second right after Dalenda's.",
+      "summary_fr": "Sboui exhibe fièrement son nouveau téléphone portable, se vantant de télécharger des chansons de Latifa et des clips grâce aux conseils de Dalenda. Azza devient jalouse en apprenant que Dalenda est dans ses favoris, et Fadhila demande à Sboui de mettre son numéro juste après celui de Dalenda.",
+      "tags": [
+        "new phone",
+        "favoris",
+        "jealousy",
+        "Dalenda",
+        "Latifa song",
+        "بورتابل جديد",
+        "أغنية لطيفة",
+        "ددو",
+        "ميمتك",
+        "تليفون السبوعي",
+        "portable sboui",
+        "dadou",
+        "azza jalousie",
+        "favoris phone"
+      ],
+      "title_en": "Sboui Shows Off His New Mobile Phone and Favoris List",
+      "title_fr": "Sboui montre son nouveau portable et sa liste de favoris"
+    },
+    {
+      "characters": [
+        "Beji",
+        "Slimen"
+      ],
+      "end_sec": 1986,
+      "location": "Slimen's house / Hallway or Living room",
+      "start_sec": 1918,
+      "summary_en": "As people say goodnight, Beji stops Slimen to ask for an insurance prise en charge so he can claim reimbursement for fake medications. Slimen sarcastically offers to refer him to a colleague at Razi psychiatric hospital and teases Beji about hustling everywhere—at work, with insurance, the tax office, the municipality, and even with his wife at home.",
+      "summary_fr": "Au moment de se souhaiter bonne nuit, Beji arrête Slimen pour lui demander une prise en charge afin de se faire rembourser des médicaments fictifs. Slimen lui propose ironiquement un collègue à l'hôpital psychiatrique Razi et se moque de sa débrouillardise au travail, avec l'assurance, la recette, la municipalité et même avec sa femme.",
+      "tags": [
+        "Beji",
+        "Slimen",
+        "insurance scam",
+        "prise en charge",
+        "Razi hospital",
+        "fake medicine",
+        "سبيتار الرازي",
+        "بريزون شارج",
+        "ترجيع الدوايات",
+        "تدبير الراس",
+        "beji matrix",
+        "assurance",
+        "hopital razi",
+        "slimen beji"
+      ],
+      "title_en": "Beji Asks Slimen for a Fake Insurance Prise en Charge",
+      "title_fr": "Beji demande à Slimen une fausse prise en charge d'assurance"
+    },
+    {
+      "characters": [
+        "Zina",
+        "Sboui"
+      ],
+      "end_sec": 2107,
+      "location": "Slimen and Zina's bedroom (and Sboui on the phone)",
+      "start_sec": 2025,
+      "summary_en": "Late at night, Zina answers a ringing phone expecting her mother, only for Sboui to disguise his voice and call her \"Madame Zineb, wife of Docteur Slimen.\" Zina mistakes the unknown caller for the grocer trying to buy her fonds de commerce and threatens to report his number to the police before Sboui reveals himself and explains he just wanted her to save his new mobile number.",
+      "summary_fr": "Tard dans la nuit, Zina répond au téléphone en pensant à sa mère, mais Sboui déguise sa voix et l'appelle « Madame Zineb, femme du docteur Slimen ». Zina le prend pour l'épicier intéressé par son fonds de commerce et menace de prévenir la police avant que Sboui n'avoue qu'il voulait juste lui donner son nouveau numéro.",
+      "tags": [
+        "prank call",
+        "Zina",
+        "Sboui",
+        "fonds de commerce",
+        "police threat",
+        "new mobile number",
+        "مقلب السبوعي",
+        "الحماص",
+        "فون دو كوميرس",
+        "البوليسية",
+        "zina sboui",
+        "appel masque",
+        "portable jdid",
+        "hammaas"
+      ],
+      "title_en": "Sboui Prank-Calls Zina Late at Night from His New Phone",
+      "title_fr": "Sboui fait un canular téléphonique à Zina tard le soir"
+    },
+    {
+      "characters": [
+        "Azza",
+        "Sboui"
+      ],
+      "end_sec": 2176,
+      "location": "Sboui and Azza's bedroom",
+      "start_sec": 2119,
+      "summary_en": "Azza confronts Sboui for staying up late on his phone, suspecting he is talking to Dalenda. Sboui proudly brags about having a 50-unit free bonus to use until an exhausted Azza orders him to put the portable down and let her sleep.",
+      "summary_fr": "Azza reproche à Sboui de rester éveillé tard au téléphone, soupçonnant qu'il parle à Dalenda. Sboui se vante fièrement de son bonus gratuit jusqu'à ce qu'Azza, excédée, lui ordonne de poser le portable et de la laisser dormir.",
+      "tags": [
+        "Azza",
+        "Sboui",
+        "bedroom argument",
+        "phone bonus",
+        "Dalenda suspicion",
+        "عقاب الليل",
+        "بونيس 50 بلاش",
+        "خليني نرقد",
+        "ددو",
+        "sboui azza",
+        "bonus portable",
+        "khallini norqod",
+        "dadou"
+      ],
+      "title_en": "Azza Scolds Sboui for Playing with His Phone Bonus in Bed",
+      "title_fr": "Azza réprimande Sboui qui profite de son bonus portable au lit"
+    },
+    {
+      "characters": [
+        "Slimen",
+        "Sboui"
+      ],
+      "end_sec": 2221,
+      "location": "Slimen's bedroom (and Sboui on the phone)",
+      "start_sec": 2209,
+      "summary_en": "Sboui wakes a startled Slimen in the middle of the night with a phone call, making Slimen worry something happened to their mother Fadhila. Sboui cheerfully says everything is fine and that he only called to say \"merci beaucoup\" for gifting him the new mobile phone.",
+      "summary_fr": "Sboui réveille Slimen en sursaut au milieu de la nuit par un appel téléphonique, lui faisant craindre qu'il ne soit arrivé quelque chose à leur mère Fadhila. Sboui le rassure et lui explique qu'il a simplement appelé pour lui dire « merci beaucoup » pour le nouveau téléphone.",
+      "tags": [
+        "wake up call",
+        "Slimen",
+        "Sboui",
+        "merci beaucoup",
+        "phone gift",
+        "midnight call",
+        "فجعتك سيدي خويا",
+        "ميرسي بوكو",
+        "تليفون جديد",
+        "أمّي لاباس",
+        "sidi khouya",
+        "slimen sboui",
+        "cadeau portable",
+        "fajaatek"
+      ],
+      "title_en": "Sboui Wakes Slimen at Night Just to Thank Him for the Phone",
+      "title_fr": "Sboui réveille Slimen la nuit juste pour le remercier du téléphone"
+    },
+    {
+      "characters": [
+        "Unknown"
+      ],
+      "end_sec": 2320,
+      "location": "Closing credits",
+      "start_sec": 2237,
+      "summary_en": "The episode concludes with the closing credits rolling over the iconic \"Choufli Hal\" theme song repeating the chorus \"Choufli hal.\"",
+      "summary_fr": "L'épisode se termine avec le générique de fin accompagné de la célèbre chanson thème « Choufli Hal ».",
+      "tags": [
+        "closing credits",
+        "theme song",
+        "outro",
+        "Choufli Hal",
+        "شوفلي حل",
+        "جينيريك النهاية",
+        "أغنية شوفلي حل",
+        "generique fin",
+        "choufli hal song"
+      ],
+      "title_en": "Closing Credits and Choufli Hal Theme Song",
+      "title_fr": "Générique de fin et chanson thème Choufli Hal"
+    }
+  ]
+}

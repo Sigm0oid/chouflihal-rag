@@ -21,7 +21,7 @@ source of truth.
    ```
    - Queries work in English, French, Tunisian Arabic, or Arabizi
      (e.g. `"baji is fixing lighting in Slimen house"`, `"الباجي يصلح الضو"`, `"psychiatre"`).
-   - Filters: `--season 2005|2006|2007|2009`, `--character Beji|Slimen|Sboui|Fadhila|Azza|Dalenda|Janet|...`.
+   - Filters: `--season 2005|2006|2007|2008|2009|0` (0 = specials), `--character Beji|Slimen|Sboui|Fadhila|Azza|Dalenda|Janet|...`.
    - `--mode lines` to locate an exact quote; `--json` for machine-readable output.
    - If results are weak, retry with Tunisian/Arabic keywords and character names
      (see `scripts/choufli_hal_domain.py` for aliases and concept expansions).

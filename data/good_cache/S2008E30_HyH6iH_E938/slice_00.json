@@ -1,0 +1,1202 @@
+{
+  "lines": [
+    {
+      "clean_text": "شوف شوف شوف شوفلي حل، شوفلي حل، شوف شوف",
+      "id": 1,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "شوف شوفلي حل، شوفلي حل، شوف شوف شوف شوف",
+      "id": 2,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "لي حل، شوفلي حل، شوف شوف شوف شوفلي حل",
+      "id": 3,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "شوفلي حل، شوفلي حل، شوفلي حل، شوفلي حل",
+      "id": 5,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "شوفلي حل، شوفلي حل، شوفلي حل",
+      "id": 6,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "شوف شوف شوف شوفلي حل، شوفلي حل، شوف شوف شوف",
+      "id": 8,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "شوفلي حل، شوفلي حل، شوف شوف شوف شوفلي حل، شوف",
+      "id": 9,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "حل، شوف شوف شوف شوفلي حل",
+      "id": 10,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "شوف شوف شوفلي، شوفلي",
+      "id": 12,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "حل، شوف شوف شوفلي، شوفلي",
+      "id": 13,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "حل، شوف شوف شوف شوفلي",
+      "id": 14,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "حل، شوف شوف شوف شوفني",
+      "id": 15,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "حل، شوف شوف",
+      "id": 17,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "شوف شوف شوف شوفلي، شوف شوف شوفلي، شوفلي",
+      "id": 18,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "حل، شوف شوف شوفلي، شوف شوف شوفلي، شوف شوف",
+      "id": 19,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "شوفلي، شوفلي",
+      "id": 20,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "حل، شوف شوف شوفلي، شوف شوف شوفلي، شوف شوف",
+      "id": 21,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "شوفلي، شوفلي",
+      "id": 22,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "حل، شوف شوف شوفلي، شوف شوف شوفلي، شوف شوف",
+      "id": 23,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "شوفلي، شوفلي حل",
+      "id": 24,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "آخ يا ميدو، فسّدت الـ maquillage الكل، أمّي، أمّي...",
+      "id": 25,
+      "speaker": "Janet"
+    },
+    {
+      "clean_text": "داخت وهي تحكي على الـ maquillage! جنات، قومي، لباس؟",
+      "id": 26,
+      "speaker": "Guest"
+    },
+    {
+      "clean_text": "لا لباس، لباس، هاو فاقت، هاو فاقت جنات!",
+      "id": 27,
+      "speaker": "Guest"
+    },
+    {
+      "clean_text": "لباس صار؟ ما كنتش نحلم؟ يعطيك الصحّة، قلتيلي...",
+      "id": 28,
+      "speaker": "Janet"
+    },
+    {
+      "clean_text": "من الضربة الأولى، الضربة الأولى...",
+      "id": 29,
+      "speaker": "Janet"
+    },
+    {
+      "clean_text": "وكهو، وإنت...",
+      "id": 30,
+      "speaker": "Janet"
+    },
+    {
+      "clean_text": "تتنسّك، ولّيت مهمّم، حتى الشيبات والـ...",
+      "id": 31,
+      "speaker": "Janet"
+    },
+    {
+      "clean_text": "أما إنت ما تبدّل منك شي! وقتاش شرفت؟ جيت...",
+      "id": 32,
+      "speaker": "Guest"
+    },
+    {
+      "clean_text": "البارح على ثلاث أيام، عندي أوراق لازمني dossiers...",
+      "id": 33,
+      "speaker": "Guest"
+    },
+    {
+      "clean_text": "متاعي، أما من الصباح وأنا نفركس...",
+      "id": 34,
+      "speaker": "Guest"
+    },
+    {
+      "clean_text": "عليك. آيجا معايا للـ bureau نحكيو.",
+      "id": 35,
+      "speaker": "Janet"
+    },
+    {
+      "clean_text": "ميدو، قدّامك الـ caisse. حاضر.",
+      "id": 36,
+      "speaker": "Janet"
+    },
+    {
+      "clean_text": "عرفتيه؟ لوز! احكيلنا على السيد هذاكا...",
+      "id": 37,
+      "speaker": "Guest"
+    },
+    {
+      "clean_text": "شكون؟ طويلة وعريضة، حكاية طويلة وعريضة، احكي وإحنا...",
+      "id": 38,
+      "speaker": "Guest"
+    },
+    {
+      "clean_text": "احكيلنا، احكيلنا!",
+      "id": 39,
+      "speaker": "Guest"
+    },
+    {
+      "clean_text": "شكون عنـ...",
+      "id": 40,
+      "speaker": "Guest"
+    },
+    {
+      "clean_text": "آش عمللها؟",
+      "id": 41,
+      "speaker": "Guest"
+    },
+    {
+      "clean_text": "تذكّره يا سيدي...",
+      "id": 42,
+      "speaker": "Guest"
+    },
+    {
+      "clean_text": "السيد هذا كان قبل déjà... كان دجاجة؟ أمي...",
+      "id": 43,
+      "speaker": "Guest"
+    },
+    {
+      "clean_text": "تستنّى في الدجاجة للفطور، لازمي...",
+      "id": 44,
+      "speaker": "Guest"
+    },
+    {
+      "clean_text": "ننسى، توا فهمت علاش دخلت تلعب... sinon شكون باش...",
+      "id": 45,
+      "speaker": "Guest"
+    },
+    {
+      "clean_text": "يفهمه؟ افهمني يا جنات، راني جيت نكلمك وأنا...",
+      "id": 46,
+      "speaker": "Guest"
+    },
+    {
+      "clean_text": "بعثتلك جواب، إنت تعرف طبيعتي، وزيد أنا حاشم...",
+      "id": 47,
+      "speaker": "Guest"
+    },
+    {
+      "clean_text": "من العملة اللي عملتها معاك، وكيف ما قلتلك...",
+      "id": 48,
+      "speaker": "Guest"
+    },
+    {
+      "clean_text": "تعدّيت بظروف صعيبة في الأعوام الأولى، لا...",
+      "id": 49,
+      "speaker": "Guest"
+    },
+    {
+      "clean_text": "أوراق ولا خدمة قارّة، الحديث هذا الكل زايد توا.",
+      "id": 50,
+      "speaker": "Guest"
+    },
+    {
+      "clean_text": "أنا أيّست منك ومن...",
+      "id": 51,
+      "speaker": "Janet"
+    },
+    {
+      "clean_text": "فلوسي! كانك على...",
+      "id": 52,
+      "speaker": "Janet"
+    },
+    {
+      "clean_text": "فلوسك...",
+      "id": 53,
+      "speaker": "Guest"
+    },
+    {
+      "clean_text": "آه؟",
+      "id": 54,
+      "speaker": "Janet"
+    },
+    {
+      "clean_text": "وبالزايد هذاكا علاش أنا نفركس عليك من...",
+      "id": 55,
+      "speaker": "Guest"
+    },
+    {
+      "clean_text": "الصباح. أما أيّست...",
+      "id": 56,
+      "speaker": "Janet"
+    },
+    {
+      "clean_text": "منّي؟ عندك الحق، نعطيك ألف حق. أنا مش أيّست...",
+      "id": 57,
+      "speaker": "Guest"
+    },
+    {
+      "clean_text": "منك إنت...",
+      "id": 58,
+      "speaker": "Janet"
+    },
+    {
+      "clean_text": "برك، من الرجال الكل!",
+      "id": 59,
+      "speaker": "Janet"
+    },
+    {
+      "clean_text": "زادا خاينين!",
+      "id": 60,
+      "speaker": "Janet"
+    },
+    {
+      "clean_text": "وقعدت بلا عرس؟",
+      "id": 61,
+      "speaker": "Guest"
+    },
+    {
+      "clean_text": "مطلّقة. وراس معزتك عندي، قتلك الألف هذه...",
+      "id": 62,
+      "speaker": "Janet"
+    },
+    {
+      "clean_text": "ما عرّستش، ما زلت العزّة عليك، و bien sûr تعرف...",
+      "id": 63,
+      "speaker": "Guest"
+    },
+    {
+      "clean_text": "الأعوام اللي تعدّيتها الكل عمري ما نسيت...",
+      "id": 64,
+      "speaker": "Guest"
+    },
+    {
+      "clean_text": "فضلك...",
+      "id": 65,
+      "speaker": "Guest"
+    },
+    {
+      "clean_text": "عليّا. إي، إي عاد احكيلي، احكيلي، احكيلي آش...",
+      "id": 66,
+      "speaker": "Janet"
+    },
+    {
+      "clean_text": "عامل توا؟ إي ما هو كيف ما قلتلك باش نخرج...",
+      "id": 67,
+      "speaker": "Guest"
+    },
+    {
+      "clean_text": "retraite.",
+      "id": 68,
+      "speaker": "Guest"
+    },
+    {
+      "clean_text": "أما إنت احكيلي على البلاصة وعلى المشاريع...",
+      "id": 69,
+      "speaker": "Guest"
+    },
+    {
+      "clean_text": "هذه وعلى الخير الكل اللي عندك. الحمد لله،",
+      "id": 70,
+      "speaker": "Janet"
+    },
+    {
+      "clean_text": "الحمد لله يا ربي، ربي ينوّب عليا، الحمد لله.",
+      "id": 71,
+      "speaker": "Janet"
+    },
+    {
+      "clean_text": "وخاصة إنّك... البنية عزة؟ نحبّها بنتي...",
+      "id": 72,
+      "speaker": "Guest"
+    },
+    {
+      "clean_text": "وأكثر.",
+      "id": 73,
+      "speaker": "Guest"
+    },
+    {
+      "clean_text": "وإنت عرّست؟ عرّست؟ ما عرّستش، أما يا وخيتي حتى...",
+      "id": 74,
+      "speaker": "Janet"
+    },
+    {
+      "clean_text": "إنت حلفت على النساء بعدي؟ لا لا، مش هذاكا، غادي...",
+      "id": 75,
+      "speaker": "Janet"
+    },
+    {
+      "clean_text": "ما هوش كيف هوني، النساء حاجة والعرس حاجة أخرى.",
+      "id": 76,
+      "speaker": "Guest"
+    },
+    {
+      "clean_text": "ما نحب نعرف حتى...",
+      "id": 77,
+      "speaker": "Janet"
+    },
+    {
+      "clean_text": "شي، اللي مشى فات...",
+      "id": 78,
+      "speaker": "Janet"
+    },
+    {
+      "clean_text": "ومات! يعطيني ما... ما جبتلكش حاجة تشربها، تحب قهوة؟",
+      "id": 79,
+      "speaker": "Janet"
+    },
+    {
+      "clean_text": "عصير؟ لا لا، merci beaucoup، merci beaucoup، ما نحبش...",
+      "id": 80,
+      "speaker": "Guest"
+    },
+    {
+      "clean_text": "نفسّد فطوري. Au fait، إنت فطرت؟ لا، لا. آش...",
+      "id": 81,
+      "speaker": "Guest"
+    },
+    {
+      "clean_text": "قولك نستدعاك للفطور يا جيجي؟",
+      "id": 82,
+      "speaker": "Guest"
+    },
+    {
+      "clean_text": "\"جيجي\"! مزلت تتفكّرها \"جيجي\"؟ بس... إنت هذا...",
+      "id": 83,
+      "speaker": "Janet"
+    },
+    {
+      "clean_text": "كلثوم! آش بيه المصلي ريحته كأنّها مقرونة...",
+      "id": 84,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "بالصلصة؟ ما هو هذا الكل جراير... إنت...",
+      "id": 85,
+      "speaker": "Kalthoum"
+    },
+    {
+      "clean_text": "بالدجاج، رساتلنا طيّبنا مقرونة وقدّاش...",
+      "id": 86,
+      "speaker": "Kalthoum"
+    },
+    {
+      "clean_text": "المصلي! باهي بركة، حضرتش المقرونة؟ قريب تحطها؟",
+      "id": 87,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "فضيلة، هاني ماشية للـ supérette نشري في الخبز.",
+      "id": 88,
+      "speaker": "Kalthoum"
+    },
+    {
+      "clean_text": "باهي، باهي. سامحنا يا فوفة، يظهرلي اليوم الفطور...",
+      "id": 89,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "باش يحضر مخر شوي. ما يسالش أمي فضيلة، أنا على...",
+      "id": 90,
+      "speaker": "Zina"
+    },
+    {
+      "clean_text": "خاطر ماكلتك البنينة نصبر ونزيد نصبر. عندك...",
+      "id": 91,
+      "speaker": "Zina"
+    },
+    {
+      "clean_text": "الحق، شوف أنا عندي 20 سنة وأنا صابرة على...",
+      "id": 92,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "ماكلتك! Bien sûr أمي فضيلة! حكيتلكم يا جماعة...",
+      "id": 93,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "على سي عمران آش قاللي؟ يا ما شاء الله، ما...",
+      "id": 94,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "شاء الله، عمران ولّى يتكلّم! بربّي صار؟ آش...",
+      "id": 95,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "قالتلي... لا أختي زينب، مش عمران هذاكا، عمران اللي كان خطيب خالتي جنات، وما هو جاء معي في التاكسي،",
+      "id": 96,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "وصلته حتى لباب الـ centre ماشي يقابلها.",
+      "id": 98,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "يا غلبة! عمران القهوجي يرجعلها ونانا...",
+      "id": 99,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "شافته نانا؟",
+      "id": 100,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "داخت يا المغبونة! عندها الحق! أمشي... برا،",
+      "id": 102,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "برا...",
+      "id": 103,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "تفقّدها زينوبة! سي عمران حكاية طويلة...",
+      "id": 104,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "نحكيلك عليها... يا ماما آش بيها الصلصة؟ ما هو شوي...",
+      "id": 105,
+      "speaker": "Zina"
+    },
+    {
+      "clean_text": "وعلى سعدي الفطور شاط! سامحني أمي فضيلة، يا...",
+      "id": 106,
+      "speaker": "Zina"
+    },
+    {
+      "clean_text": "أنا خذيتك بالنفس، c'est pas grave فوفا، كان...",
+      "id": 107,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "الـ sauce تحرقت توا أنا نعمللكم مقرونة ما...",
+      "id": 108,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "أبّن؟ ضرك أختي زينب، حتى محروقة...",
+      "id": 109,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "مقرونتك... واسمه عمران، وكان خاطب نانا، آه ذكريت!",
+      "id": 110,
+      "speaker": "Zina"
+    },
+    {
+      "clean_text": "ما قلتلكش ما يطلع كان الـ ex متاع مدام جنات؟",
+      "id": 111,
+      "speaker": "Zina"
+    },
+    {
+      "clean_text": "تبارك الله عليك أختي، منين هالعبقرية؟ فمّا واحد في...",
+      "id": 112,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "الدنيا هاذي ما عندوش...",
+      "id": 113,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "ex؟ لباس؟ ماو سمعت بيك دخت؟ إي، لباس لباس،",
+      "id": 114,
+      "speaker": "Azza"
+    },
+    {
+      "clean_text": "جابك ربي! نقدّملك سي عمران.",
+      "id": 115,
+      "speaker": "Janet"
+    },
+    {
+      "clean_text": "على السلامة! عزة، تبارك الله، تبارك الله...",
+      "id": 116,
+      "speaker": "Guest"
+    },
+    {
+      "clean_text": "يا جنات! نتشرّف سي عمران، ولو إنّه فعلك...",
+      "id": 117,
+      "speaker": "Azza"
+    },
+    {
+      "clean_text": "سابقك. لا، ما هو ديما نحكيلها عليك.",
+      "id": 118,
+      "speaker": "Azza"
+    },
+    {
+      "clean_text": "مريم، آيجا عيش بنتي اعمليلي retouche...",
+      "id": 119,
+      "speaker": "Janet"
+    },
+    {
+      "clean_text": "للـ maquillage متاعي. مدام جنات، تمشيش نخرج نلقاك عاودت...",
+      "id": 120,
+      "speaker": "Guest"
+    },
+    {
+      "clean_text": "تطيح؟",
+      "id": 121,
+      "speaker": "Guest"
+    },
+    {
+      "clean_text": "فرحان، أنا وجنات ماشيين للـ restaurant. إنت ومدام...",
+      "id": 123,
+      "speaker": "Guest"
+    },
+    {
+      "clean_text": "جنات ماشيين للـ restaurant؟ Oui. مثبّتة؟ إي علاش مشات...",
+      "id": 124,
+      "speaker": "Azza"
+    },
+    {
+      "clean_text": "تعمل في retouche للـ maquillage متاعها؟ آه لا، على...",
+      "id": 125,
+      "speaker": "Azza"
+    },
+    {
+      "clean_text": "خاطر مدام جنات عمرها ما كلات البرا، تخاف من...",
+      "id": 126,
+      "speaker": "Guest"
+    },
+    {
+      "clean_text": "ماكلة الشارع. إي هاني حضرت. صحّة، صحّة، صحّة!",
+      "id": 127,
+      "speaker": "Guest"
+    },
+    {
+      "clean_text": "يعيشك. إي نمشيو؟",
+      "id": 128,
+      "speaker": "Janet"
+    },
+    {
+      "clean_text": "نمشيو. عزة، رد بالك على...",
+      "id": 129,
+      "speaker": "Janet"
+    },
+    {
+      "clean_text": "الـ caisse.",
+      "id": 130,
+      "speaker": "Janet"
+    },
+    {
+      "clean_text": "بسلامة. تعرفوا يا جماعة أنا قلبي ما قايلي...",
+      "id": 131,
+      "speaker": "Azza"
+    },
+    {
+      "clean_text": "خير. خالتي جنات، على السلامة، الله يعينك.",
+      "id": 132,
+      "speaker": "Guest"
+    },
+    {
+      "clean_text": "نقدّملك فوشيك، الـ concierge متاع بلاصتي. سي فوشيك كان...",
+      "id": 133,
+      "speaker": "Janet"
+    },
+    {
+      "clean_text": "أول واحد نعتني عليك.",
+      "id": 134,
+      "speaker": "Guest"
+    },
+    {
+      "clean_text": "صار الآخر التنسنيس، وصّل الحاجة؟ أنا في بالي...",
+      "id": 136,
+      "speaker": "Guest"
+    },
+    {
+      "clean_text": "يشدّ عليك ياخي أكثر من client... راك تقولو...",
+      "id": 137,
+      "speaker": "Guest"
+    },
+    {
+      "clean_text": "client؟ هذاكا...",
+      "id": 138,
+      "speaker": "Janet"
+    },
+    {
+      "clean_text": "خطيبي! قبل كنا مخطوبين لبعضنا، أما الظروف...",
+      "id": 139,
+      "speaker": "Janet"
+    },
+    {
+      "clean_text": "بعدت ما بيناتنا، وتوا الحمد لله رجعلي، مش هكا...",
+      "id": 140,
+      "speaker": "Janet"
+    },
+    {
+      "clean_text": "عميران؟",
+      "id": 141,
+      "speaker": "Janet"
+    },
+    {
+      "clean_text": "هيا فيسع نحب نحط الوردة متاعي في الماء...",
+      "id": 142,
+      "speaker": "Janet"
+    },
+    {
+      "clean_text": "قبل ما تذبال.",
+      "id": 143,
+      "speaker": "Janet"
+    },
+    {
+      "clean_text": "ما ما...",
+      "id": 145,
+      "speaker": "Guest"
+    },
+    {
+      "clean_text": "نفرحلك كان يتكسب هبال، وما تنساش زادة مشروعي...",
+      "id": 146,
+      "speaker": "Guest"
+    },
+    {
+      "clean_text": "متاع النص. إن شاء الله مبروك، ربي يكمّل.",
+      "id": 147,
+      "speaker": "Guest"
+    },
+    {
+      "clean_text": "يعيشك. هو طبيب بحكم... إي، سي سليمان نسيبي.",
+      "id": 148,
+      "speaker": "Janet"
+    },
+    {
+      "clean_text": "نسيبك؟ كيفاش نسيبك؟ ما هو خو السبوعي راجل...",
+      "id": 149,
+      "speaker": "Guest"
+    },
+    {
+      "clean_text": "بنتي عزة. آه c'est un psy، يلزمني نقابله، تعرف...",
+      "id": 150,
+      "speaker": "Janet"
+    },
+    {
+      "clean_text": "اللي أنا مغروم برشا بالـ psy، إحنا غادي...",
+      "id": 151,
+      "speaker": "Guest"
+    },
+    {
+      "clean_text": "اللي يوجعه راسه يمشي...",
+      "id": 152,
+      "speaker": "Guest"
+    },
+    {
+      "clean_text": "للـ psy!",
+      "id": 153,
+      "speaker": "Guest"
+    },
+    {
+      "clean_text": "الباجي جاي يطلب الصدقة... آيجا آيجا، ما يسالش ما يسالش.",
+      "id": 154,
+      "speaker": "Guest"
+    },
+    {
+      "clean_text": "آش... على السلامة! سي عمران، خطيبي، كان في...",
+      "id": 155,
+      "speaker": "Beji"
+    },
+    {
+      "clean_text": "الخارج. تشرّفنا. سي الباجي! وبكم، كنت...",
+      "id": 156,
+      "speaker": "Janet"
+    },
+    {
+      "clean_text": "وإلا مزلت؟ لا، هو رجع، واش نزيد نرجع للخارج؟",
+      "id": 157,
+      "speaker": "Beji"
+    },
+    {
+      "clean_text": "نرجع نرجع يا عزيزي، نرجع يا سيدي، إن شاء...",
+      "id": 158,
+      "speaker": "Beji"
+    },
+    {
+      "clean_text": "الله، معرفة طيبة، وفي أمان الله سيدي.",
+      "id": 159,
+      "speaker": "Beji"
+    },
+    {
+      "clean_text": "إي، آيجا نورّيك دارنا...",
+      "id": 160,
+      "speaker": "Janet"
+    },
+    {
+      "clean_text": "سامحني، نرجع للـ hôtel، عندي واحد صاحبي يستنّى...",
+      "id": 161,
+      "speaker": "Guest"
+    },
+    {
+      "clean_text": "فيا، عندو سنين ما ريتوش. هكا هكا عميران؟ ما زلت...",
+      "id": 162,
+      "speaker": "Guest"
+    },
+    {
+      "clean_text": "ما شبعتش بيك!",
+      "id": 163,
+      "speaker": "Janet"
+    },
+    {
+      "clean_text": "راني م الوقت اللي مشيت خليتني...",
+      "id": 164,
+      "speaker": "Janet"
+    },
+    {
+      "clean_text": "قنّة، كيف رجعت...",
+      "id": 165,
+      "speaker": "Janet"
+    },
+    {
+      "clean_text": "رجعت فيّ...",
+      "id": 166,
+      "speaker": "Janet"
+    },
+    {
+      "clean_text": "الروح. إيه، وهو شكون قاللكم اللي جاء على...",
+      "id": 167,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "خاطرها بالحق؟ بكش جاء يسلم عليها وكهو، أنا...",
+      "id": 168,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "يظهرلي رجعلها ولا ما رجعلهاش، بعد...",
+      "id": 169,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "هالأعوام اللي خلاها غادي، ما يلزمهاش تعطيه...",
+      "id": 170,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "الجنب وخيّاني! وكان جيت أنا راهو ما هرزتها...",
+      "id": 171,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "ونمكن نكركره لراس النهج وبعد ثاني نشدّ...",
+      "id": 172,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "الفشقة ونزيد نحرش فيه سيدي داود!",
+      "id": 173,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "أيه، يدّك! أنا قابلته في التاكسي، يظهرلي كيف اللي ندم...",
+      "id": 174,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "شوية على عملته.",
+      "id": 175,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "نادم؟ وحق سيدي عبد القادر يا لو كان يشعل...",
+      "id": 176,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "صوابعه شمع! تي مالاّت هالهدرة، بكش ندم...",
+      "id": 177,
+      "speaker": "Amani"
+    },
+    {
+      "clean_text": "كيف ما قال طونطون، رجعلها باش تسامحه، إي باش...",
+      "id": 178,
+      "speaker": "Amani"
+    },
+    {
+      "clean_text": "يهزّها معاه لفرنسا ينسّيها في السنين اللي...",
+      "id": 179,
+      "speaker": "Amani"
+    },
+    {
+      "clean_text": "فاتوا، صح؟ خالتي جنات باش تبدأ حياة جديدة...",
+      "id": 180,
+      "speaker": "Amani"
+    },
+    {
+      "clean_text": "مع واحد تحبّه...",
+      "id": 181,
+      "speaker": "Amani"
+    },
+    {
+      "clean_text": "ويحبّها. شنية هالرومانتيكية هاذي؟ تعرف أنا...",
+      "id": 182,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "يظهرلي باش نحرّم عليكم المسلسل هذاكا متاع مهند...",
+      "id": 183,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "ونور اللي حكاياتهم أفرغ من فارغة! السلام،",
+      "id": 184,
+      "speaker": "Azza"
+    },
+    {
+      "clean_text": "السلام! السبوعي، هيا معايا نهزّ الـ bébés...",
+      "id": 185,
+      "speaker": "Azza"
+    },
+    {
+      "clean_text": "ونروحوا، كلمتني نانا في التليفون تحبني...",
+      "id": 186,
+      "speaker": "Azza"
+    },
+    {
+      "clean_text": "بحذاها غادي. لباس؟ والله ما نعرف أمي فضيلة،",
+      "id": 187,
+      "speaker": "Azza"
+    },
+    {
+      "clean_text": "أما ظهرتلي في حالة شيخة...",
+      "id": 188,
+      "speaker": "Azza"
+    },
+    {
+      "clean_text": "وفرهدة! \"يقبرني الحب شو بيجنن يا قلبي!\" شفت...",
+      "id": 189,
+      "speaker": "Azza"
+    },
+    {
+      "clean_text": "يا أمي، شفت؟ حافظة حتى كلامهم! أنا لازمني...",
+      "id": 190,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "نرجع، راهي وحدها. عزة، خلي الـ bébés هوني...",
+      "id": 191,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "نلها بيهم أنا، خيّر من الماشي والجاي يتمرجوا.",
+      "id": 192,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "يعيشك أمي فضيلة، حتى أنا قعدت مخشّبة على...",
+      "id": 193,
+      "speaker": "Azza"
+    },
+    {
+      "clean_text": "نانا، هات نبدّلهم ونمشي. استنّى عزة هاني جاية...",
+      "id": 194,
+      "speaker": "Zina"
+    },
+    {
+      "clean_text": "معاك. وين؟",
+      "id": 195,
+      "speaker": "Azza"
+    },
+    {
+      "clean_text": "زادة أنا حبيته، أنا...",
+      "id": 196,
+      "speaker": "Janet"
+    },
+    {
+      "clean_text": "حبيته من ثاني مرة اللي...",
+      "id": 197,
+      "speaker": "Janet"
+    },
+    {
+      "clean_text": "ريته، ما عادش نسكّره، الله الله ما عادش...",
+      "id": 198,
+      "speaker": "Janet"
+    },
+    {
+      "clean_text": "نسكّره! عزوزتي، تبعوني إنت ووليداتي، خلّينا...",
+      "id": 199,
+      "speaker": "Janet"
+    },
+    {
+      "clean_text": "بعضنا؟ أمي، يا لطيف، ساعة توحّشتهم ونحب نشبع...",
+      "id": 200,
+      "speaker": "Azza"
+    },
+    {
+      "clean_text": "بيهم! علاش، الفطور مع سي عمران ما شبّعكش؟",
+      "id": 201,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "بالعكس! عمللي فطور قمقوم، عمري ما كليت...",
+      "id": 202,
+      "speaker": "Janet"
+    },
+    {
+      "clean_text": "كيفه! قاللي المرة الجاية يهزّني لحلق الواد نضرب...",
+      "id": 203,
+      "speaker": "Janet"
+    },
+    {
+      "clean_text": "حوتة! شنو هو خالتي جنات، إنت دوّرتها restaurants؟ يا...",
+      "id": 204,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "ياخي مش كنت تقول ماكلة الشارع مش باهية؟ نانا،",
+      "id": 205,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "آش حكيتوا إنت وسي عمران؟ الراجل عيا...",
+      "id": 206,
+      "speaker": "Janet"
+    },
+    {
+      "clean_text": "يحاول باش نسامحه، تعرف حتى فلوسي اللي...",
+      "id": 207,
+      "speaker": "Janet"
+    },
+    {
+      "clean_text": "هزّها معاه عامتها رجّعهملي وبدا...",
+      "id": 208,
+      "speaker": "Janet"
+    }
+  ],
+  "scenes": [
+    {
+      "characters": [
+        "Unknown"
+      ],
+      "end_sec": 147,
+      "location": "Opening Credits / Theme Song",
+      "start_sec": 0,
+      "summary_en": "The classic Choufli Hal opening credits and theme song (\"Chouflihal\") play at the start of episode 30 of the 2008 season.",
+      "summary_fr": "Le générique d'ouverture classique de Choufli Hal et sa chanson thème (« Choufli Hal ») lancent l'épisode 30 de la saison 2008.",
+      "tags": [
+        "Choufli Hal",
+        "opening theme",
+        "générique",
+        "شوفلي حل",
+        "موسيقى البداية",
+        "S2008E30",
+        "sitcom tunisienne",
+        "choufli hal generique"
+      ],
+      "title_en": "Opening Credits & Theme Song",
+      "title_fr": "Générique d'ouverture"
+    },
+    {
+      "characters": [
+        "Janet",
+        "Guest"
+      ],
+      "end_sec": 385,
+      "location": "Janet's Center / Bureau",
+      "start_sec": 158,
+      "summary_en": "Janet faints upon seeing her former fiancé Omran (Si Omran) again at her center, ruining her makeup while Mido tends to her and gossip swirls among the staff about a \"déjà\" vs. \"djaja\" (chicken) wordplay joke. Inside her bureau, Omran apologizes for abandoning her years ago and taking her money while struggling abroad without papers or a steady job. Now retired and wanting to make amends, Omran compliments Janet—calling her \"Gigi\"—and invites her out to lunch.",
+      "summary_fr": "Janet s'évanouit en revoyant son ancien fiancé Omran dans son centre, gâchant son maquillage tandis que Mido l'aide et que les employés plaisantent sur un jeu de mots entre « déjà » et « djaja » (poulet). Dans son bureau, Omran s'excuse de l'avoir abandonnée des années plus tôt et d'être parti avec son argent alors qu'il galérait à l'étranger sans papiers ni emploi stable. Désormais retraité, il la complimente en l'appelant « Gigi » et l'invite à déjeuner.",
+      "tags": [
+        "Janet",
+        "Omran",
+        "fainting",
+        "maquillage",
+        "reunion",
+        "ex-fiancé",
+        "جنات",
+        "عمران",
+        "داخت",
+        "مكياج",
+        "خطيبها القديم",
+        "janet dakhit",
+        "omran rega3",
+        "centre janet"
+      ],
+      "title_en": "Janet Faints Seeing Ex-Fiancé Omran and Talks With Him in Her Bureau",
+      "title_fr": "Janet s'évanouit en revoyant son ex-fiancé Omran et discute avec lui dans son bureau"
+    },
+    {
+      "characters": [
+        "Fadhila",
+        "Kalthoum",
+        "Zina",
+        "Sboui"
+      ],
+      "end_sec": 503,
+      "location": "Slimen's House (Kitchen & Living Room)",
+      "start_sec": 395,
+      "summary_en": "At Slimen's house, Fadhila and Kalthoum argue over lunch turning from grilled meat (mosli) into pasta with sauce before Kalthoum heads out to the supérette for bread. Sboui arrives with big news about seeing Omran in a taxi heading to Janet's center, causing Fadhila to worry about Janet fainting while Zina gets distracted and accidentally burns the pasta sauce. After Sboui jokes about making better pasta, Zina deduces that Omran is Janet's old ex-fiancé.",
+      "summary_fr": "À la maison de Slimen, Fadhila et Kalthoum discutent du déjeuner qui passe du mosli aux pâtes en sauce avant que Kalthoum ne sorte acheter du pain à la supérette. Sboui arrive en racontant avoir croisé Omran dans un taxi en route vers le centre de Janet, ce qui distrait Zina qui laisse brûler la sauce des pâtes. Sboui plaisante en proposant de cuisiner à sa place tandis que Zina comprend qu'Omran est l'ex-fiancé de Janet.",
+      "tags": [
+        "Fadhila",
+        "Kalthoum",
+        "Zina",
+        "Sboui",
+        "burnt pasta sauce",
+        "supérette",
+        "taxi",
+        "فضيلة",
+        "كلثوم",
+        "زينب",
+        "السبوعي",
+        "مقرونة تحرقت",
+        "makrouna chatet",
+        "ommi fadhila"
+      ],
+      "title_en": "Lunch Chaos & Burnt Sauce as Sboui Reveals Omran's Return",
+      "title_fr": "Déjeuner mouvementé et sauce brûlée quand Sboui révèle le retour d'Omran"
+    },
+    {
+      "characters": [
+        "Janet",
+        "Azza",
+        "Guest"
+      ],
+      "end_sec": 596,
+      "location": "Janet's Center",
+      "start_sec": 503,
+      "summary_en": "Azza arrives at the center after hearing Janet fainted and is introduced to Si Omran, who remarks how much she has grown since he last saw her. Janet asks her assistant Miryam to touch up her makeup before going out to eat, prompting the staff to tease that Janet usually fears street food and never eats out. Leaving Azza in charge of the cash register, Janet departs with Omran while Azza admits she has a bad feeling about the whole situation.",
+      "summary_fr": "Azza arrive au centre après avoir appris l'évanouissement de Janet et rencontre Si Omran, qui s'étonne de la voir si grande. Janet demande à son employée Miryam une retouche maquillage avant de sortir déjeuner, ce qui amuse l'équipe car Janet craint d'habitude la nourriture de rue. En laissant la caisse à Azza, Janet part avec Omran tandis qu'Azza confie avoir un mauvais pressentiment.",
+      "tags": [
+        "Janet",
+        "Azza",
+        "Omran",
+        "retouche maquillage",
+        "caisse",
+        "restaurant",
+        "عزة",
+        "جنات",
+        "ماكلة الشارع",
+        "قلبي ما قايلي خير",
+        "azza caisse",
+        "maklet chera3"
+      ],
+      "title_en": "Azza Meets Omran as Janet Gets Ready for Lunch",
+      "title_fr": "Azza rencontre Omran tandis que Janet se prépare pour le déjeuner"
+    },
+    {
+      "characters": [
+        "Janet",
+        "Beji",
+        "Guest"
+      ],
+      "end_sec": 750,
+      "location": "Outside Janet's Center / Street",
+      "start_sec": 606,
+      "summary_en": "Outside her center, Janet introduces Omran to Fouchik, the local concierge who guided Omran to her and jokingly demands a cut (\"commission\") for the tip. Janet proudly calls Omran her fiancé and hurries to put the flower he gave her in water before it wilts, while Omran expresses interest in meeting Janet's son-in-law Slimen because he admires psychiatrists (\"psy\"). Beji stops by to greet them and asks if Omran is staying permanently, before Omran heads back to his hotel to meet an old friend, leaving Janet deeply moved.",
+      "summary_fr": "À l'extérieur du centre, Janet présente Omran à Fouchik, le concierge du quartier qui lui a indiqué l'adresse et réclame en plaisantant sa part. Janet présente fièrement Omran comme son fiancé et se dépêche de mettre sa fleur dans l'eau, tandis qu'Omran souhaite rencontrer Slimen par intérêt pour les psychologues. Beji passe les saluer avant qu'Omran ne rentre à son hôtel retrouver un ami, laissant Janet bouleversée.",
+      "tags": [
+        "Janet",
+        "Beji",
+        "Fouchik",
+        "Omran",
+        "concierge",
+        "flower",
+        "psychiatrist",
+        "الباجي",
+        "فوشيك",
+        "جنات",
+        "وردة",
+        "beji matrix",
+        "slimane psy",
+        "hotel"
+      ],
+      "title_en": "Fouchik and Beji Meet Omran Outside Janet's Center",
+      "title_fr": "Fouchik et Beji rencontrent Omran devant le centre de Janet"
+    },
+    {
+      "characters": [
+        "Fadhila",
+        "Sboui",
+        "Amani",
+        "Azza",
+        "Zina"
+      ],
+      "end_sec": 847,
+      "location": "Slimen's House (Living Room)",
+      "start_sec": 752,
+      "summary_en": "Back at Slimen's house, Fadhila insists Janet should never forgive Omran after years of abandonment, threatening to chase him down the street, while Sboui claims Omran seemed genuinely remorseful in the taxi. Amani romantically imagines Omran taking Janet to France like a soap opera, prompting Fadhila to threaten banning the Turkish series \"Mohannad and Noor.\" Azza comes in to pick up her babies after Janet called her sounding overly euphoric, and Fadhila offers to watch the babies while Zina tags along with Azza to check on Janet.",
+      "summary_fr": "De retour chez Slimen, Fadhila soutient que Janet ne doit pas pardonner à Omran après tant d'années d'absence, tandis que Sboui pense qu'il avait l'air sincèrement repentant dans le taxi. Amani imagine une histoire d'amour digne d'un feuilleton vers la France, ce qui pousse Fadhila à menacer d'interdire la série turque « Mohannad et Noor ». Azza passe récupérer ses bébés après un appel euphorique de Janet, et Fadhila propose de les garder pendant que Zina accompagne Azza.",
+      "tags": [
+        "Fadhila",
+        "Sboui",
+        "Amani",
+        "Azza",
+        "Zina",
+        "Mohannad and Noor",
+        "babies",
+        "مهند ونور",
+        "فضيلة",
+        "أماني",
+        "عزة",
+        "السبوعي",
+        "mouhanad w nour",
+        "bebes"
+      ],
+      "title_en": "Family Debate Over Omran and \"Mohannad and Noor\" Romance",
+      "title_fr": "Débat familial sur Omran et la romance façon « Mohannad et Noor »"
+    },
+    {
+      "characters": [
+        "Janet",
+        "Azza",
+        "Sboui"
+      ],
+      "end_sec": 902,
+      "location": "Janet's House / Center",
+      "start_sec": 850,
+      "summary_en": "Janet gushes over falling in love with Omran all over again and praises the lavish lunch he treated her to, mentioning he even promised to take her to La Goulette (Halq El Oued) for fish next time. Sboui teases Janet about suddenly eating out despite always criticizing restaurant food. When Azza asks what they talked about, Janet reveals that Omran begged for her forgiveness and actually paid back all the money he had taken from her years ago.",
+      "summary_fr": "Janet s'enthousiasme d'être retombée amoureuse d'Omran et vante le repas somptueux qu'il lui a offert, ajoutant qu'il a promis de l'emmener manger du poisson à La Goulette. Sboui la taquine sur son revirement vis-à-vis des restaurants. Quand Azza lui demande ce qu'ils se sont dit, Janet révèle qu'Omran l'a suppliée de lui pardonner et lui a même rendu tout l'argent qu'il lui avait pris autrefois.",
+      "tags": [
+        "Janet",
+        "Azza",
+        "Sboui",
+        "La Goulette",
+        "fish lunch",
+        "money returned",
+        "حلق الواد",
+        "حوتة",
+        "فطور قمقوم",
+        "فلوسي رجعهملي",
+        "halk el oued",
+        "janet omran",
+        "flousi"
+      ],
+      "title_en": "Janet Brags About Her Lavish Lunch and Getting Her Money Back",
+      "title_fr": "Janet se vante de son somptueux déjeuner et d'avoir récupéré son argent"
+    }
+  ]
+}

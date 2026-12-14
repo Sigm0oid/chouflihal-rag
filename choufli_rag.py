@@ -616,7 +616,7 @@ def main() -> None:
     ps = sub.add_parser("search", help="Search scenes, short clip windows, or exact dialogue lines")
     ps.add_argument("query", help="Search query in English, French, Tunisian Arabic, or Arabizi")
     ps.add_argument("--top", type=int, default=6, help="Number of results (default 6)")
-    ps.add_argument("--season", type=int, help="Filter by season (2005, 2006, 2007, 2009; 0 = specials)")
+    ps.add_argument("--season", type=int, help="Filter by season (2005, 2006, 2007, 2008, 2009; 0 = specials)")
     ps.add_argument("--character", help="Filter by character name (e.g. Beji, Slimen, Sboui)")
     ps.add_argument("--mode", choices=["scenes", "lines"], default="scenes", help="Search mode")
     ps.add_argument("--compact", action="store_true", help="Hide dialogue excerpts")

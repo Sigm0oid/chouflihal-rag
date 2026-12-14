@@ -1,0 +1,480 @@
+# S2008E24 — مسلسل شوفلي حل - الموسم 2008 - الحلقة الرابعة والعشرون
+
+- **YouTube**: https://www.youtube.com/watch?v=erCQDQmyCLs
+- **Season**: 2008 | **Episode**: 24 | **Duration**: 33:20
+- **Transcript Source**: `youtube_captions_verified`
+- **Characters**: Fadhila, Zina, Sboui, Client, Beji, Dalenda, Slimen, Patient, Janet, Guest
+
+**Summary (EN)**: Opening Credits and Theme Song Fadhila's Old Dress and Sboui Losing the Phone Bill Money Client Pays Sboui for Janet's Fortune-Telling Address Sboui Asks Beji for a Loan Fadhila and Dalenda Argue at the Clinic Reception Therapy Session Interrupted by Si Hammadi's Ex-Wife Phone Call 90-Dinar Phone Bill and Sboui's Loan Dilemma Sboui Pitches a Fake "Chief Fortune Teller" to the Client
+
+**Résumé (FR)**: Générique d'ouverture La vieille robe de Fadhila et l'argent perdu par Sboui Une cliente paie Sboui pour l'adresse de Janet Sboui demande un prêt à Beji Dispute entre Fadhila et Dalenda à la réception du cabinet Consultation interrompue par l'appel de l'ex-femme de Si Hammadi La facture de 90 dinars et les soucis d'argent de Sboui Sboui propose à la cliente un rendez-vous avec un « grand voyant »
+
+## Scenes Index
+
+- **[00:00–02:27](https://youtu.be/erCQDQmyCLs?t=0)** — **Opening Credits and Theme Song** (Opening Credits; Unknown)
+  - The opening title sequence of the episode plays with the iconic "Choufli Hal" theme song chorus repeating over the cast and crew credits.
+- **[02:50–04:11](https://youtu.be/erCQDQmyCLs?t=170)** — **Fadhila's Old Dress and Sboui Losing the Phone Bill Money** (Slimen's house; Fadhila, Zina, Sboui)
+  - Fadhila models a dress she has not worn in five years for Zina, bragging that exercising in Zina's gym shrank her belly, while Zina complains that business at the gym is slow and students stopped coming. Sboui bursts in calling for Fadhila in panic because he lost both the telephone bill and the cash Slimen gave him to pay it, after Slimen refused to give him a cheque following the lost electricity bill cheque.
+- **[04:15–05:51](https://youtu.be/erCQDQmyCLs?t=255)** — **Client Pays Sboui for Janet's Fortune-Telling Address** (Slimen's house; Client, Zina, Sboui, Fadhila)
+  - A female client arrives asking for the fortune teller Janet ("خالتي جنات") and learns that Janet moved her project to Ennasr. Fadhila leaves to run an errand while Zina tells Sboui to go upstairs to Slimen's clinic to get Janet's Ennasr address and check the phone bill total with Dalenda, and the client pays Sboui 10 dinars (10,000 millimes) as a fee to get the address.
+- **[05:53–06:21](https://youtu.be/erCQDQmyCLs?t=353)** — **Sboui Asks Beji for a Loan** (Courtyard outside Slimen's house; Beji, Sboui)
+  - Outside, Sboui runs into Beji and tries to borrow money from him to cover the lost phone bill. Beji complains that he has not had a single customer in over two days, mentioning a poor man who wanted to sell his VCR (vidéo) just to buy clothes.
+- **[06:31–07:28](https://youtu.be/erCQDQmyCLs?t=391)** — **Fadhila and Dalenda Argue at the Clinic Reception** (Slimen's clinic reception; Dalenda, Fadhila, Sboui)
+  - In the clinic waiting area, Dalenda complains to Fadhila that Sboui refuses to tell her what is wrong, sparking an argument where Fadhila accuses Dalenda of gossiping and Dalenda reminds Fadhila that Slimen opened a patient file for her. When Fadhila asks Sboui to back her up, he agrees with Dalenda instead and asks Dalenda how much the phone bill came to.
+- **[07:28–08:54](https://youtu.be/erCQDQmyCLs?t=448)** — **Therapy Session Interrupted by Si Hammadi's Ex-Wife Phone Call** (Slimen's clinic office; Slimen, Patient)
+  - Slimen welcomes a married couple referred by Madame Khawla who immediately bicker over who is the real patient. The husband, Si Hammadi, insists his wife is excessively jealous and always thinks negatively—until his phone rings mid-session and he affectionately calls the caller "أعزيزتي" and sends a kiss ("bisou"), admitting to his furious wife that he was speaking to his ex-wife.
+- **[08:54–10:43](https://youtu.be/erCQDQmyCLs?t=534)** — **90-Dinar Phone Bill and Sboui's Loan Dilemma** (Slimen's clinic; Sboui, Slimen)
+  - Sboui is stunned that the phone bill is 90 dinars, while Slimen jokes that it is surprisingly under 100 dinars. Sboui explains he tricked Fadhila into giving him Janet's Ennasr address by pretending he missed his mother-in-law, though Fadhila only offered to lend him 20 dinars; Sboui refuses to borrow from Azza out of pride, and Slimen sarcastically mocks Janet's new Ennasr venture before starting to pitch a wild idea.
+- **[10:43–11:45](https://youtu.be/erCQDQmyCLs?t=643)** — **Sboui Pitches a Fake "Chief Fortune Teller" to the Client** (Slimen's clinic reception; Client, Sboui)
+  - The female client returns to get Janet's address, and Sboui tells her that Janet quit fortune-telling altogether. Seeing an opportunity, Sboui offers to book her an appointment right nearby near the city center with a world-famous "chief fortune teller" (باش عرّاف) whose clients come from France and Europe, and the eager client pays him to call her back quickly.
+- **[11:47–12:20](https://youtu.be/erCQDQmyCLs?t=707)** — **Beji Proposes a Get-Rich Project to Sboui** (Slimen's clinic reception; Sboui, Beji)
+  - Sboui mentions splitting 10 dinars each without needing change, and Beji urges Sboui to forget small 10-dinar errands and 5-dinar spare parts ("بياسات بـ 5"). Beji proposes a lucrative joint project that will solve both their problems and bring in money "like dirt" ("فلوس كي التراب").
+- **[12:20–13:25](https://youtu.be/erCQDQmyCLs?t=740)** — **Slimen Advises Si Hammadi to Keep Distance from His Ex-Wife** (Slimen's clinic office; Slimen, Patient)
+  - Back in the therapy office, Slimen warns Si Hammadi that he must always keep a "safety distance" from his ex-wife. Si Hammadi argues that there is nothing wrong with staying friends via SMS, mobile phone, internet, lunches, and coffee, while his wife protests; Slimen tells him he is giving his ex-wife far too much attention and that his current wife comes first.
+- **[13:29–14:25](https://youtu.be/erCQDQmyCLs?t=809)** — **Slimen wraps up therapy session on marriage balance** (Slimen's clinic (cabinet); Slimen, Patient, Dalenda)
+  - Slimen concludes a psychotherapy session with a married man who has two wives, advising him to restore balance in his marriage while the patient jokes that marriage feels like a prison. As he leaves, the patient tells Dalenda and Slimen he will pay after two days because he has business debts, employees, and salaries to cover.
+- **[14:33–15:56](https://youtu.be/erCQDQmyCLs?t=873)** — **Slimen brags about romance expertise and weight loss to Dalenda** (Slimen's clinic (cabinet); Slimen, Dalenda)
+  - Slimen boasts to Dalenda that he has a talent for solving romantic problems, though Dalenda teasingly notes he only excels in theory and asks about his marriage with Zina. Slimen asks where Sboui is and learns he went to pay a bill at the SONEDE, then proudly claims he lost weight and fits back into his tight pants, only for Dalenda to playfully brush it off.
+- **[16:16–17:10](https://youtu.be/erCQDQmyCLs?t=976)** — **Janet and Sboui set up a secret fortune-telling room** (Fadhila's house (makeshift fortune-telling room); Janet, Sboui, Client)
+  - Janet and Sboui secretly prepare a makeshift fortune-telling room using sand, stones, fabric, and beads for the decor. Janet reassures a nervous Sboui that Slimen is away and tells him she gave his number to her French friend Jeanne for an appointment just as their first client arrives.
+- **[17:33–21:50](https://youtu.be/erCQDQmyCLs?t=1053)** — **Sboui and Janet scam Najla with fake seer Sidi Arjoun Boukarch** (Fadhila's house (makeshift fortune-telling room); Sboui, Janet, Guest, Client)
+  - Sboui and Janet run a fake fortune-telling scam with an accomplice posing as the silent, gibberish-speaking seer 'Sidi Arjoun Boukarch' for a client named Najla. Sboui translates the seer's nonsensical mumbling into a prophecy that Najla will soon meet a wealthy young man living in Ennasr with cars and houses, even after she protests she is already married; Najla pays 60 dinars and Janet arranges for Jeanne to come next.
+- **[21:59–23:23](https://youtu.be/erCQDQmyCLs?t=1319)** — **Sboui wants to pay the bill while Janet insists on waiting for Jeanne** (Fadhila's house (makeshift fortune-telling room); Sboui, Janet, Guest)
+  - After Najla leaves, Sboui celebrates the 60 dinars and begs Janet to let him use the money to pay the overdue utility bill because he is terrified of Slimen's anger. Janet refuses to give up easy money before her French friend Jeanne arrives, while the accomplice flatters Sboui on his smooth fortune-telling improvisation.
+- **[23:38–28:16](https://youtu.be/erCQDQmyCLs?t=1418)** — **Jeanne visits Sidi Arjoun Boukarch for a love consultation** (Fadhila's house (makeshift fortune-telling room); Sboui, Janet, Guest, Client)
+  - Jeanne, the French client, arrives for a consultation with 'Sidi Arjoun Boukarch' and struggles to understand the seer's loud gibberish and chanting. Janet and Sboui awkwardly translate her concerns about heartache and love, reassuring her not to worry as the fake seer continues muttering nonsense.
+- **[28:51–29:17](https://youtu.be/erCQDQmyCLs?t=1731)** — **Slimen urgently pulls Beji away to check on the house** (Slimen's clinic / Outside; Slimen, Beji)
+  - Slimen urgently interrupts Beji, telling him there is a serious and dangerous emergency at the house. He orders Beji to drop whatever he is holding in his hands and follow him outside right away.
+- **[29:36–31:05](https://youtu.be/erCQDQmyCLs?t=1776)** — **Slimen and Beji bust Sboui's fortune-telling scam** (Fadhila's house (makeshift fortune-telling room); Slimen, Beji, Sboui, Client)
+  - Slimen and Beji burst into the incense-filled room full of jaoui and catch Sboui and his mumbling accomplice running the fortune-telling scam with Jeanne. Beji is stunned to see Sboui acting as a seer, while an infuriated Slimen demands Sboui explain what the gibberish-speaking man is saying and asks how many women they have already swindled.
+- **[31:08–31:50](https://youtu.be/erCQDQmyCLs?t=1868)** — **Slimen Catches Sboui Playing Fake Fortune Teller** (Slimen's clinic; Slimen, Sboui)
+  - Slimen confronts Sboui over posing as a fake fortune teller and taking money from a woman, demanding he immediately go find her and refund her cash or else he will report him. Sboui pleads with Slimen as his little brother and invokes sand divination (ضرب الرمل) and "Sidi Boukerch," while Slimen complains he barely recovered from the emergency room and the first fortune teller before getting stuck with a bogus clairvoyant, ending in Slimen threatening and chasing Sboui.
+- **[31:51–33:15](https://youtu.be/erCQDQmyCLs?t=1911)** — **Closing Theme Song and Credits** (End credits; )
+  - The Choufli Hal closing theme song plays over the end credits, repeating the signature refrain "Choufli Hal" ("Find me a solution") as the episode wraps up.
+
+## Full Verified Transcript (Tunisian Dialect + French)
+
+- `[00:00]` شوف شوف شوف شوفلي حل شوفلي حل شوف شوف
+- `[00:05]` شوف شوفلي حل شوفلي حل شوف شوف شوف شوف
+- `[00:10]` لي حل شوفلي حل شوف شوف شوف شوفلي حل
+- `[00:34]` شوف شوفلي حل شوفلي حل شوف شوف حل شوفلي حل
+- `[00:42]` شوف شوف حل شوفلي حل
+- `[00:46]` شوف شوفلي حل
+- `[01:07]` شوف شوف شوف شوف حل شوف حل شوف شوف شوف
+- `[01:12]` شوف حل شوف حل شوف شوف شوف شوفلي حل شوفلي
+- `[01:18]` حل شوف شوف شوف شوفلي حل
+- `[01:32]` شوف شوف شوفلي شوفلي
+- `[01:35]` حل شوف شوف شوفلي شوف
+- `[01:39]` حل شوف شوف شوف شوف
+- `[01:44]` حل شوف شوف شوف شوفلي
+- `[01:56]` حل شوف شوف شوف
+- `[01:59]` شوف شوف شوفلي شوف شوف شوفلي شوفلي
+- `[02:05]` حل شوف شوف شوفلي شوف شوف شوفلي شوف شوف
+- `[02:10]` شوفلي شوفلي
+- `[02:13]` حل شوف شوف شوفلي شوف شوف شوفلي شوف شوف
+- `[02:19]` شوفلي شوفلي
+- `[02:21]` حل شوف شوف شوفلي شوف شوف شوفلي شوف شوف
+- `[02:27]` شوفلي شوفلي حل
+- `[02:50]` **Fadhila**: زينب، زينب، تعقل عليها الكسوة هذي؟ عندي خمس
+- `[02:54]` **Fadhila**: سنين ما لبستهاش، شفت ياك رجعت تجي قدّي، قاعدة
+- `[02:58]` **Zina**: نشوف، أما كبّك الكريشة ما لابساها تنطر و...
+- `[03:03]` **Fadhila**: تتحلّ؟ بالعكس كرشي شربت من الـ sport نلعب فيه في
+- `[03:07]` **Fadhila**: الـ salle متاعك، ولاّ ماشية وين على السّنين؟
+- `[03:14]` **Zina**: مريومة؟
+- `[03:16]` **Zina**: تنحّيلو شوية من مخّو وين؟
+- `[03:22]` **Zina**: ماشي يا حاجة، على ما ينصّ...
+- `[03:26]` **Zina**: مش فيك وحدك أمورك واقفة يا حاجة،
+- `[03:30]` **Zina**: أنا بيدي الـ salle مش قاعدة تخدم، حتى التلامذة
+- `[03:33]` **Zina**: ما صاب، باهي يا خويا باهي آخر الجمعة! آه يا
+- `[03:40]` **Sboui**: فضيلة!
+- `[03:43]` **Fadhila**: السبوعي، شبيك؟
+- `[03:46]` **Fadhila**: لاباس؟ وشبيك؟ مانيش ناقصتك يا السبوعي، إيش
+- `[03:50]` **Sboui**: بيك؟ سيدي خويا عطاني نخلّص فاتورة التليفون،
+- `[03:53]` **Sboui**: ياخي ضيّعت الفلوس! الله الله الله! ياخي مش
+- `[03:57]` **Fadhila**: مستانس يعطيك chèque باش تخلّص الفاتورات؟
+- `[04:00]` **Sboui**: بالله ضيّعت chèque فاتورة الضو، حلف ما عادش يعطيني
+- `[04:02]` **Sboui**: كان espèces! وقدّاش ضيّعت؟ ما نعرفش ما حسبتهمش في...
+- `[04:08]` **Fadhila**: السبوعي، الفاتورة، الفاتورة قدّاش
+- `[04:11]` **Sboui**: فيها؟ ضيّعتها مع الفلوس!
+- `[04:15]` **Client**: إي، على السلامة، على السلامة، بالله سامحوني،
+- `[04:19]` **Client**: قالولي فمّا عرّافة باهية في البلاصة هذي، فين
+- `[04:22]` **Sboui**: تلقاها يعيّشك؟ آه تحكي على خالتي جنات! لا ça y est،
+- `[04:25]` **Sboui**: عملت مشروع في النصر، يا لطيف! عندكم الـ adresse
+- `[04:28]` **Zina**: في النصر؟ والله يا أختي أنا النصر ما
+- `[04:31]` **Zina**: نعرفوش مليح، أما ها هو ذا نسيبها ينجّم
+- `[04:34]` **Zina**: يعطيك الـ adresse!
+- `[04:36]` **Sboui**: صحيحة؟ مانيش
+- `[04:39]` **Sboui**: حافظها آه...
+- `[04:42]` **Client**: باهي شنو رأيكم تدبّرولي
+- `[04:46]` **Zina**: الـ adresse؟ نحاول، ولاّ تعرفش كيفاش، ها هو السبوعي
+- `[04:49]` **Zina**: توا ينشد خوه ويجيبلنا الـ adresse صحيحة، إيه!
+- `[04:52]` **Sboui**: فكرة! أما خويا باهي؟ نمشي نسألو، على كلّ حال
+- `[04:56]` **Fadhila**: إفهموا في بعضكم، أنا توا نوصل نقضي قضيّة ومن بعد
+- `[04:59]` **Sboui**: نرجع، d'accord؟ فضيلة، فضيلة! هكّا يا السبوعي تسرّق
+- `[05:04]` **Sboui**: فيّا قدّام المرأة؟ ما قدّرتكش في بايك أنا؟ إيه،
+- `[05:08]` **Sboui**: يلزمني نلمّ فلوس حقّ الفاتورة ما كانش سيدي
+- `[05:11]` **Sboui**: خويا يعمل فيّا! والمرّة هذي عندو الحقّ حتى أنا
+- `[05:14]` **Sboui**: كثّرتـ...
+- `[05:17]` **Sboui**: ـلها! هاك ماك صاحبي، ما ينجّمش صاحبك يجري ماما
+- `[05:22]` **Sboui**: يقولوها، زار يسلّم في مراكز! آش باش نعمل أنا توا؟
+- `[05:24]` **Zina**: توا تطلع للـ bureau،
+- `[05:28]` **Zina**: تجيبلنا من عند خوك الـ adresse متاع النصر وتكمّل
+- `[05:31]` **Zina**: تشوف مع ددو وتعطيك الفاتورة قدّاش فيها، برّا
+- `[05:33]` **Zina**: وبعد ارجع، آه نشوفولها
+- `[05:38]` **Zina**: حلّ! آوا خاصّ كلّ واحد يجي يسأل على عرّافة
+- `[05:42]` **Zina**: يكحّ!
+- `[05:44]` **Client**: عشرة آلاف، تفضّل يا سيدي، كثّرهم
+- `[05:51]` **Sboui**: عليك!
+- `[05:53]` **Beji**: السبوعي، السبوعي!
+- `[05:57]` **Sboui**: لاباس؟ قلّي، إيه...
+- `[06:01]` **Sboui**: تعاونّي؟ سلّفني
+- `[06:03]` **Beji**: فلوس! فلوس؟ يجي عندي أكثر من نهارين ما جاني
+- `[06:08]` **Beji**: حتى سيّد! خرج بالـ vidéo توحّشك جا يطلّ عليك!
+- `[06:12]` **Beji**: السيّد هذاك مسكين راجل معوّز حبّ يبيع الـ vidéo باش يشري قشّ،
+- `[06:15]` **Beji**: و...
+- `[06:19]` **Beji**: هاك شفت المشكلة وعلاش حلّفني!
+- `[06:21]` **Sboui**: المشكلة وعلاش حلّفني...
+- `[06:31]` **Dalenda**: السبوعي!
+- `[06:32]` **Dalenda**: لاباس؟ مالا إيش
+- `[06:34]` **Dalenda**: بيك؟ من قبيلة نسأل فيه ما حبّش يقولّي على حتى شي!
+- `[06:38]` **Fadhila**: علاش تحبّو يقولّك؟ باش الحكاية تفوح في الـ place
+- `[06:40]` **Dalenda**: وحتى في الخليج والشرق الأوسط؟ نعم؟ نعم؟ نعم؟
+- `[06:43]` **Fadhila**: اسمع إنت يا mademoiselle، وسّعي بالك أختي، إحنا في
+- `[06:46]` **Fadhila**: سبرنا ما نخبّيو على بعضنا حتى شي، خاصّة اللي يلعب تحت
+- `[06:49]` **Dalenda**: الساقين! أيوا صحيح، ماك عسّاسة الأخبار الغالطة
+- `[06:54]` **Dalenda**: وتشعل في النار وتعمّر في ولد أختك هذاك،
+- `[06:56]` **Dalenda**: علاش تحبّو يولّي...
+- `[06:58]` **Fadhila**: حتى نصّ، مصلحة العائلة فوق كلّ اعتبار يا
+- `[07:01]` **Dalenda**: لالّا! لالّا، كلّ مرّة ما تنساش، والصبّ باقي عاد فيك،
+- `[07:03]` **Dalenda**: وأنا نسيت اللي الـ docteur عملّك fiche عندنا؟ نعم؟
+- `[07:06]` **Fadhila**: نعم؟ تسمع فيها سي السبوعي؟ شاهد آش قاعدة
+- `[07:09]` **Sboui**: تقول عليّا! آه يا أمّي شاهد، واللي قالتو
+- `[07:12]` **Sboui**: كلّه صحيح، هذي الناس... ومشان درت على الكلّ
+- `[07:16]` **Fadhila**: معاه؟!
+- `[07:18]` **Sboui**: باهي ربّي يعمل دليل، إيش، احكيـ
+- `[07:25]` **Sboui**: ـلي، مش باش تقوليلي فاتورة التليفون قدّاش جا فيها
+- `[07:28]` **Sboui**: فلوس؟ علاه ش عملت زيادة؟ إي، مرحبا بكم،
+- `[07:32]` **Slimen**: وبالله بلّغولي تحيّتي لـ madame خولة اللي
+- `[07:34]` **Patient**: بعثتكم لي. بعثتنا هي، أما أنا خطيني راني، أنا
+- `[07:38]` **Patient**: normal، هي ديما تهلوس! أنا مش normal
+- `[07:41]` **Slimen**: وهلوسة؟ يا جماعة، يا جماعة من فضلكم، شنو من
+- `[07:44]` **Slimen**: المرّة هذي بدينا نناقشوا؟ من فضلكم خلّينا نفهموا
+- `[07:47]` **Slimen**: الحكاية من الأوّل! Madame، قلّي الـ monsieur هو
+- `[07:50]` **Patient**: الـ patient؟ Patient؟ اسكت يا docteur، الله يرحم
+- `[07:54]` **Patient**: أمّ كلثوم مش قالت للصبر حدود؟ شوف، ضربني وبكى،
+- `[07:58]` **Patient**: سبقني وشكى!
+- `[07:59]` **Patient**: يضرب فيك؟ يضرب؟ هذاكا اللي مزال! شنو هو docteur،
+- `[08:03]` **Patient**: رجّعتني مهبول ونضرب وتحبّني مريض زادة؟ من
+- `[08:05]` **Slimen**: فضلك، من فضلك يعيّشك! إي، من هكّا حتى حدّ ما
+- `[08:09]` **Slimen**: عاد يجاوب في بلاصة غيرو! يا madame، قلّي
+- `[08:14]` **Patient**: علاش جبت الـ monsieur لهنا؟ على خاطرو ولّى يتّهم
+- `[08:17]` **Patient**: فيّا اللي أنا مغيارة برشا! هي مغيارة برشا
+- `[08:19]` **Slimen**: docteur، برشا مغيارة! من فضلك! وإنت علاش تتّهم
+- `[08:22]` **Patient**: فيها اللي هي مغيارة برشا؟ على خاطر مخّها ديما
+- `[08:25]` **Patient**: يمشي لبعيد، إيه docteur، ديما ديما des visions هكّا،
+- `[08:28]` **Patient**: ديما ديما تفكّر كان في الـ négatif، وخاصّة
+- `[08:31]` **Patient**: كيف... بربّي سامحني
+- `[08:34]` **Slimen**: docteur. Oui.
+- `[08:36]` **Patient**: إي لا لا تهنّى، هاني بحذا الطبيب. باهي باهي، لا ça va،
+- `[08:41]` **Patient**: ça va، ça va، مانيش منرفز، ça va، باهي كي نخرج
+- `[08:45]` **Patient**: نكلّمك، okay يا عزيزتي، okay okay، bisou! اسمع،
+- `[08:49]` **Patient**: في شكون كان يكلّم؟ تفهم كلّ شي! في شكون كنت
+- `[08:52]` **Patient**: تتكلّم يا سيّد؟ في مرتي الأولى، وين المشكلة؟
+- `[08:54]` **Sboui**: شنو مرتك الأولى؟! إيه، شنو فاتورة بـ 90 دينار؟!
+- `[09:00]` **Sboui**: ريت ما فاش شيك، والمشكل كيفاش باش ننجّم نلمّها؟
+- `[09:06]` **Slimen**: غريبة كيفاش تجيب فاتورة متاع تليفون أقلّ
+- `[09:08]` **Slimen**: من 100 دينار! ما تزيدش يا خويا، متربّص على
+- `[09:11]` **Slimen**: التليفون؟ باهي المفيد إيش عملت في الـ adresse متاع
+- `[09:15]` **Slimen**: النصر؟
+- `[09:16]` **Sboui**: شدّ كيفاش دبّرت! قلت لأمّي توحّشت عزوزتي و
+- `[09:23]` **Sboui**: حبّينا نبعثولها جواب!
+- `[09:26]` **Slimen**: صدّقتك وعطاتك الـ adresse؟ باهي، قلتلها على
+- `[09:31]` **Sboui**: الفاتورة، الفاتورة قلتلها نبعثها مع فرج يخلّصها،
+- `[09:34]` **Sboui**: ويريّح الفلوس! أمان السبوعي هي هي وحّلتها في
+- `[09:38]` **Sboui**: راسي!
+- `[09:39]` **Sboui**: ما صدّقتني، وقالتلي ما ننجّم نسلّفك كان 20
+- `[09:43]` **Slimen**: دينار هذيكا الكسيبة! معناتها يقعدلك باش تكمّل
+- `[09:47]` **Slimen**: 70 دينار! لا، 65، نسيت! باهي، قلتلي ماك تقدّمني
+- `[09:51]` **Slimen**: فيهم؟ آه تحكي على الجعالة اللي عطاتنا
+- `[09:55]` **Slimen**: المرأة قبيلة؟ يا خويا توا نصرف ونعطيك بايك!
+- `[09:59]` **Slimen**: وإنت علاش ما تعطينيش الكلّ؟ ما أنا قلتلك
+- `[10:02]` **Sboui**: والله ما عندي، إيش باش نعمل؟ أمّي السلّفة من
+- `[10:07]` **Sboui**: عندها خايبة، من عينها، وزاد ذبّت عليّا ملّي ضيّعت
+- `[10:12]` **Slimen**: الـ chèque المرّة اللي فاتت! ش نقولّك أنا؟ خوذ
+- `[10:15]` **Sboui**: من عند عزّة! نعم؟ نسلّف من عند مرتي؟ رجولتي
+- `[10:19]` **Slimen**: ما تسمحليش برّا! باهي يا خويا تسلّف من عند
+- `[10:23]` **Slimen**: نسيبتك خالتك جنات! عندك الحقّ ما تعفّش، هذيكا
+- `[10:27]` **Slimen**: بطّلت خدمة العرافة ولات تشكي، يا خويا
+- `[10:30]` **Slimen**: تستاهل، كانت لهنا تصوّر في الفلوس كي التراب ولّات
+- `[10:34]` **Slimen**: مشات عملتلي مشروع في النصر!
+- `[10:38]` **Slimen**: سبوعي، عندي فكرة
+- `[10:41]` **Slimen**: هبال، اللي هي...
+- `[10:43]` **Client**: السلام عليكم، آه دبّرت الـ adresse؟ إي عندي!
+- `[10:47]` **Sboui**: تفضّلي! أو يعيّشك، هات! إي أمّا حبّيت نقولّك
+- `[10:51]` **Sboui**: حاجة قبل، قلّي، الـ adresse يا أختي ما عادش تصلحـ
+- `[10:53]` **Sboui**: ـلك، خاطر قالولنا نسابنا اللي madame جنات
+- `[10:56]` **Client**: بدّلت الـ plan وما عادش عرّافة! يا لطيف، برّا عاد
+- `[11:00]` **Sboui**: منين نلقى عرّافة باهية توا؟ أمان، كانك مزروبة ننجّم
+- `[11:05]` **Sboui**: ناخذلك موعد مع باش عرّاف، معروف من أقصى
+- `[11:09]` **Sboui**: المغرب لأقصى الشرق، أعرف عرّاف، يجوه من فرنسا
+- `[11:13]` **Client**: ومن أوروبا زادة! يا بالحقّ؟ اسمع، خوذ خوذ، كان
+- `[11:17]` **Sboui**: تعمل مزيّة في أقرب وقت وأنا ما ننساكش! حاضر
+- `[11:22]` **Sboui**: أختي، خلّيني ناخو نومرو التليفون متاعك ونقيّد
+- `[11:25]` **Client**: ونكلّمك! أكيد! نستنّى التليفون متاعك آه، يا...
+- `[11:29]` **Client**: في لامان، أما تهنّى! سامحني يا خويا، أنا ماذا بيّا
+- `[11:33]` **Client**: لو كان ما تبعدش على الـ centre-ville، خاطر ننجّم
+- `[11:36]` **Sboui**: نرڨل أموري ونكمّل موعد بعد شويّة! لا تهنّى،
+- `[11:39]` **Sboui**: هنا هوني في الدويرة! في لامان! ما تنسانيش
+- `[11:45]` **Client**: أمان!
+- `[11:47]` **Sboui**: شبيك ما يستحقّش تصرف، إنت تاخذ عشرة وأنا عشرة!
+- `[11:52]` **Beji**: سبوعي خويا، إنسى الكوارط بـ 10 والـ pièces
+- `[11:55]` **Beji**: بـ خمسة، عندي ليك مشروع باش يدخّلّي أنا ويّاك
+- `[12:00]` **Beji**: فلوس كي التراب! شنو المشروع؟ مشروع يا خويا باش
+- `[12:04]` **Beji**: يحلّي مشاكلي ويحلّك مشاكلك، طلعتش فصّ بعظمة زادة!
+- `[12:09]` **Beji**: ها السبوعي، علاه اللي قاعدين يعملوا في
+- `[12:13]` **Beji**: المشاريع خير مننا؟ أذكى
+- `[12:20]` **Slimen**: منّا؟ شوف، تلقاها راكحة عليها... شوف خويا، توا حلّلي
+- `[12:26]` **Slimen**: وذنيك واسمعني مليح، توا فهمتني سي حمادي؟
+- `[12:28]` **Patient**: فهمت!
+- `[12:30]` **Slimen**: يلزمك ديما تخلّي أكل المسافة بينك وبين
+- `[12:33]` **Patient**: زوجتك الأوّلانية! ريت يا docteur؟ قلّه بربّي!
+- `[12:36]` **Patient**: وهما كلّ يوم هام بالـ SMS، بالـ portable،
+- `[12:38]` **Patient**: بالـ internet، لا وهذا خطّ، rendez-vous، ها فطور، ها
+- `[12:42]` **Patient**: قهوة! ياخي جريمة باش الواحد يربط علاقة
+- `[12:44]` **Patient**: صداقة مع طليقتو يا
+- `[12:46]` **Slimen**: docteur؟ علاش؟ وإيّاك ما نطلّقوا، أصدقاء إنت وطليقتك؟!
+- `[12:51]` **Slimen**: ردّ بالك حمادي! تبقى طليقتك! وأنا ش قلتلك؟
+- `[12:55]` **Slimen**: قلتلك يلزمك ديما تخلّي المسافة متاع الأمان
+- `[12:59]` **Patient**: بينك وبين طليقتك! يا docteur، إحنا أصدقاء، علاقة
+- `[13:01]` **Slimen**: صداقة، صداقة، تعرف ش معناها صداقة؟! اسمع،
+- `[13:04]` **Slimen**: إنت يظهرلي فيك سرحت لبعيد! كيف هي؟ آه من
+- `[13:06]` **Patient**: فضلك يعيّشك ما تكلّمنيش هكّا! وأنا راني مانيش
+- `[13:11]` **Slimen**: شاكك في صحبتكم، ماهوش دوري، en plus آش شنو
+- `[13:15]` **Slimen**: أكثر من الطلاق يمسّط العرس؟ معناها تحبّ
+- `[13:19]` **Slimen**: ترجّعني أنا غالط معاها توا؟ لا يا ولدي ماكش
+- `[13:21]` **Slimen**: غالط، أما شنو يظهرلي إنت بايح بلفتة
+- `[13:25]` **Slimen**: أكثر من لازم ومرتك هذي يظهرلي أولى!
+- `[13:29]` **Slimen**: بالصداقة...
+- `[13:31]` **Slimen**: الفياضة اللي عندك نحو مرتك الأولانية نقص
+- `[13:35]` **Slimen**: منها شوية وتفضّ المشاكل
+- `[13:39]` **Slimen**: الكل. فهمت؟ فهمت، التوازن هو مفتاح السعادة
+- `[13:44]` **Patient**: الزوجية. قولّي مفتاح الكوبة متاع القفص
+- `[13:47]` **Patient**: الزوجي يا docteur، docteur باقي يحسب العرس
+- `[13:49]` **Slimen**: حبس! Bon يا جماعة اسمع شوف كيفاش، la séance متاع
+- `[13:53]` **Slimen**: اليوم انتهت، أتو المرة الجاية نحكيو أنا
+- `[13:56]` **Slimen**: وياك في المفهوم اللي عندك على العرس.
+- `[14:01]` **Patient**: Docteur، إن شاء الله، إن شاء الله بعد
+- `[14:08]` **Dalenda**: نهارين، قدّاش؟
+- `[14:10]` **Patient**: أختي،
+- `[14:12]` **Patient**: عليّ دين، لا عاد جابهم بالصفّ، خلّصنا موظّفين
+- `[14:18]` **Patient**: وعنّا شهريات، وزيد ما تقلّقش
+- `[14:25]` **Patient**: برك docteur.
+- `[14:33]` **Slimen**: Docteur! ريت يا دلندة ريت، ريت العرس كي يوصل مش
+- `[14:38]` **Dalenda**: مبني على أسس صحيحة كيف... كيفك أنت ومدام
+- `[14:42]` **Slimen**: زينب؟ Oui, oui، بلحق تقول، أما اليوم اكتشفت
+- `[14:47]` **Slimen**: اللي أنا عندي موهبة وكفاءة في حلّ المشاكل
+- `[14:50]` **Dalenda**: العاطفية. هذا الشيء ما نشكّش فيه docteur، تعرفش
+- `[14:53]` **Dalenda**: علاش؟ على خاطر العاطفة كلّها
+- `[14:55]` **Slimen**: psychologie! هذا تحليلك تقصد madame؟ أنا
+- `[14:59]` **Slimen**: professeur في علم النفس، ما دامني مختصّ في حلّ
+- `[15:01]` **Dalenda**: المشاكل العاطفية. إي docteur، خاصة في... أنت
+- `[15:05]` **Dalenda**: متمكّن منها مليح مليح... في
+- `[15:08]` **Slimen**: النظري! يا ربي وين هذا؟ وين، وين سي الشباب؟
+- `[15:12]` **Dalenda**: من صباح ربي خرج يخلّص فاتورة، ماك تعرف
+- `[15:16]` **Dalenda**: docteur، الـ SONEDE يمشي على واحد يخدم وزوز guichets
+- `[15:20]` **Dalenda**: الآخرين في congé، congé و café وفصعة!
+- `[15:24]` **Slimen**: كي يجي بالله وقت يجي ابعثيه، قولّو جيبلي الفاتورة
+- `[15:28]` **Dalenda**: وباقي الفلوس. حاضر.
+- `[15:31]` **Slimen**: Docteur! حقّا دلندة، يا...
+- `[15:34]` **Dalenda**: ...خي ما لاحظتي عليّ حتى شيء؟ لا docteur.
+- `[15:40]` **Slimen**: ما ظهرلكش كيف اللي هكّا ضعفت والـ style متاعي
+- `[15:44]` **Dalenda**: يرجع على أيامات الـ jeunesse؟ لا لا، أنا بطبيعتي
+- `[15:48]` **Dalenda**: jeunesse في مخّي، ما نحكيش على بدني!
+- `[15:50]` **Slimen**: بدني... السروال يا أخي، موش هذا السروال الضيّق
+- `[15:56]` **Slimen**: رجّعته؟ Bon، اعتبرني شيء ما قلتوش.
+- `[16:16]` **Janet**: خالتي ما شافك حدّ؟ السبوعي، ما شافني حدّ، شدّ هذا:
+- `[16:20]` **Janet**: شوية رمل وحجر متاع اللي ورانا، وهاذم شوية
+- `[16:23]` **Janet**: قماش وعقيق لازم للديكور، أنت حاضر؟ قريب،
+- `[16:27]` **Janet**: قريب! زربلي روحك، كلّمتها، تو تجي. OK؟
+- `[16:32]` **Sboui**: OK، كان أنا فسّدت عليها حتى هي زادة
+- `[16:35]` **Sboui**: ماهيش ناقصة، ما لازمش نعود ندخّل خشمي في حتى
+- `[16:38]` **Janet**: حكاية. ماني قلتلك ما تخافش راهو مش موجود في
+- `[16:41]` **Janet**: البلاد جملة! تعرف لو كان يعطيني البشارة...
+- `[16:44]` **Sboui**: والله، والله، والله إلّا ما نعطيك بشارة هايلة
+- `[16:46]` **Janet**: يا للّا! إن شاء الله بشارتي وبشارتك المكتوب
+- `[16:50]` **Janet**: ليك، تهنّى.
+- `[16:52]` **Janet**: يعيّشك. تعرف أعطيت نومروك لوحدة حبيبتي
+- `[16:56]` **Janet**: فرنساوية اسمها Jeanne، لازم بش تطلبك بش
+- `[16:59]` **Sboui**: تاخذ rendez-vous. مرحبا بك وبأحبابك وبـ Jeanne زادة!
+- `[17:02]` **Sboui**: ادخل...
+- `[17:04]` **Client**: مساء الخير.
+- `[17:10]` **Sboui**: تفضّلي، اقعدي، تشعلي في الأخرى...
+- `[17:33]` **Client**: واه يا وخيي، اش بيه ملّي دخلت وهو قاعد ساكت هذاكا؟
+- `[17:37]` **Sboui**: قاعد يحكي مع جماعته، يسأل فيهم عليك. بسم
+- `[17:40]` **Client**: الله العظيم الرحمن الرحيم، إن شاء الله
+- `[17:42]` **Client**: خيرهم قريب وشرّهم بعيد! يا أخي نحسّ في ريحة قمرة شكشوك؟
+- `[17:47]` **Sboui**: ما تخافش...
+- `[17:52]` **Sboui**: بيك يا...
+- `[17:56]` **Sboui**: سيدي عرجون بوكرش، هذي المرا اللي
+- `[18:00]` **Sboui**: قلتلك
+- `[18:03]` **Sboui**: عليها.
+- `[18:06]` **Guest**: نعم...
+- `[18:10]` **Client**: أهلاً، مرحبا بك. وبيك سيدي،
+- `[18:14]` **Client**: يعيّشك.
+- `[18:22]` **Sboui**: تشوفلها؟ اش قال؟ قالّك: اش
+- `[18:26]` **Client**: اسمك؟ اسمي نجلاء، أنا نجلاء.
+- `[18:30]` **Client**: غريبة، يا أخي موش غريبة على حدّ...
+- `[18:36]` **Guest**: ترف نزح...
+- `[18:39]` **Guest**: فونا نزح...
+- `[18:44]` **Guest**: فونا...
+- `[18:48]` **Guest**: أفونا...
+- `[18:52]` **Guest**: كناف...
+- `[18:54]` **Guest**: نفنا خ...
+- `[18:59]` **Sboui**: اش قال؟ قالّك أمورك في الجبن! يا أخي
+- `[19:04]` **Client**: أنا جبّانة وفلوس...
+- `[19:07]` **Client**: تقريباً...
+- `[19:10]` **Sboui**: سامحها يا سيدي برّبي سامحها! هكّا يا madame...
+- `[19:14]` **Sboui**: قلّك نقولّك أمورك باهية، أمورك باهية ما تقصّيش
+- `[19:17]` **Sboui**: عليه! باهي باهي، d'accord...
+- `[19:29]` **Guest**: عفعفعف...
+- `[19:32]` **Guest**: أوه...
+- `[19:34]` **Guest**: نعفو مات...
+- `[19:39]` **Guest**: ح...
+- `[19:41]` **Guest**: ع...
+- `[19:43]` **Sboui**: اش قال؟ قالّك مبروك، المكتوب جايك، وجايك
+- `[19:48]` **Client**: راجل عسلة! يا أخي راني معرّسة!
+- `[19:59]` **Sboui**: علاه يا مدام هكّا علاه؟ تحبّه يرجع يرقد؟ يا
+- `[20:01]` **Sboui**: سيدي برّبي كمّل لها كمّل لها! نعم...
+- `[20:06]` **Guest**: ن...
+- `[20:09]` **Guest**: عنين ليه مش...
+- `[20:15]` **Guest**: كبير عن...
+- `[20:20]` **Guest**: ف...
+- `[20:22]` **Guest**: عن... عنده...
+- `[20:26]` **Guest**: بناب... عنده في...
+- `[20:30]` **Guest**: فنات... عنده دود... بنا نص...
+- `[20:37]` **Guest**: تح...
+- `[20:39]` **Sboui**: تعرف اش قاعد يقول؟ اش قال؟ قالّك اللي
+- `[20:43]` **Sboui**: جايك راجل آخر جديد، شباب وقوي، عنده ديار
+- `[20:48]` **Sboui**: وكرهبة وبلاصة في
+- `[20:50]` **Guest**: النصر! ما عنده خوات،
+- `[20:53]` **Sboui**: وحده! قالّك زادة راهو ما عندوش خوات، يعيش
+- `[20:56]` **Sboui**: وحده، بش تعيشي راسك راسه!
+- `[20:59]` **Client**: بالحقّ زعمة؟
+- `[21:02]` **Client**: خسارة... يا أخي شبحه ما جاش؟
+- `[21:08]` **Sboui**: هاو طلبته على الـ portable متاعه، قال... قال
+- `[21:11]` **Sboui**: القاصد طويل وعريض، هو جاي، الحمد لله عليه،
+- `[21:14]` **Sboui**: ماك تعرف ما تهنى بـ... هذاك عنده المصيبة في
+- `[21:17]` **Sboui**: قفاه.
+- `[21:21]` **Client**: تفضّل، ويعطيك ألف صحة يا للّا!
+- `[21:26]` **Client**: يكثّرهم عليك، تعرف لو كان الكلام اللي قاله
+- `[21:29]` **Client**: يطلع صحيح إلّا ما نرجعلك بالذمّة ونعطيك
+- `[21:32]` **Janet**: قهوة اللي هي باهية! سيدي بوكرش عمره ما
+- `[21:35]` **Janet**: يغلط! وشوف إن شاء الله يا ربي إن شاء الله.
+- `[21:39]` **Janet**: اسمعني، صاحبتي الفرنساوية اللي قلتلك
+- `[21:41]` **Janet**: عليها Jeanne، بالله استهل فيها! يا بنتي قول
+- `[21:44]` **Sboui**: لها تجي بكري، على خاطر إذا القيلولة ما يقومش...
+- `[21:46]` **Janet**: كق هذا؟ لا لا، نلفنلها ونقولها تجيك فيسع
+- `[21:50]` **Sboui**: فيسع. في أمان الله، بالسلامة، خويا نستنى فيها.
+- `[21:59]` **Sboui**: يا معلّم، شفت الفلوس؟ ريت أخوك يقولّك اسمع
+- `[22:02]` **Sboui**: كلامي راك تربح، قدّاش حطّتلك؟ 60 دينار، 60...
+- `[22:08]` **Janet**: اقعد غادي ولدي وين ماشي؟ أول حاجة
+- `[22:11]` **Janet**: هاذوما ما عندك منهم كان 30 دينار، وثاني
+- `[22:14]` **Janet**: حاجة حتى تجيلك الـ client القاورية، نطّر منها
+- `[22:17]` **Sboui**: جرّة باهية! بصراحة في شك، أنا ما نجمّش، خايف من
+- `[22:21]` **Sboui**: سيدي خويا! إحنا الليلة هو قالب عليّ الدنيا، فـ...
+- `[22:24]` **Sboui**: اش بك، كان تعطيني 60 دينار مع اللي عنّا
+- `[22:28]` **Janet**: نخلّص الفاتورة. نعم نعم؟ بابا مهبول ولّا
+- `[22:32]` **Janet**: بعقلك؟ هكّا لقمة باردة نقوموا نضيّعوها بين
+- `[22:35]` **Janet**: يدينا؟ خلّيها على الأقلّ بعد ما تجي الـ client
+- `[22:37]` **Janet**: القاورية وبعد...
+- `[22:39]` **Guest**: أنا خطّي أخوك
+- `[22:42]` **Guest**: السبوعي! يا معلّم، يا صاحبي، يا بطل، شفت قبيلة
+- `[22:47]` **Guest**: والمرا قاعدة لنا وأنت عامل فيها عرّاف،
+- `[22:50]` **Guest**: تعرف ما تقولش عليك بالك عرّاف معلّم السبوعي!
+- `[22:53]` **Guest**: تعرف اللي أنت
+- `[22:56]` **Guest**: أذكى... برشا...
+- `[23:15]` **Sboui**: معاك...
+- `[23:17]` **Janet**: شكون يا أخي تتكلّم هكّا يا ولدي، وين قالب عليك
+- `[23:23]` **Janet**: الدنيا؟ باهي عندي نكذب؟
+- `[23:38]` **Client**: Consultation...
+- `[24:25]` **Client**: Docteur, bonjour...
+- `[24:28]` **Client**: Mais...
+- `[24:59]` **Sboui**: اسكت يا... يا...
+- `[25:17]` **Guest**: بتط...
+- `[25:18]` **Guest**: ب بنطح...
+- `[25:33]` **Sboui**: لديها عندك...
+- `[25:35]` **Client**: تخاف... je ne comprends pas, mais...
+- `[25:46]` **Janet**: قالتلك لاباس، عندها مشكلة في القلب.
+- `[25:58]` **Guest**: عم دي ب ب...
+- `[26:02]` **Guest**: ب هنا...
+- `[26:10]` **Sboui**: عندي عليه عليه...
+- `[26:13]` **Guest**: نبيب...
+- `[26:17]` **Sboui**: خير...
+- `[26:23]` **Sboui**: اصبر...
+- `[26:25]` **Sboui**: يا ربي...
+- `[26:27]` **Sboui**: يا هذا...
+- `[26:43]` **Sboui**: كيفاش...
+- `[26:46]` **Sboui**: تعمل إيه، تعمل إيه...
+- `[26:58]` **Client**: Qu'est-ce que c'est?
+- `[27:06]` **Sboui**: تعمل لي... نشوفلك...
+- `[27:11]` **Guest**: يخرق...
+- `[27:14]` **Guest**: يا عين ذا الـ...
+- `[27:20]` **Guest**: الـ...
+- `[27:24]` **Guest**: القلب...
+- `[27:26]` **Guest**: ك دفدف...
+- `[27:29]` **Guest**: ل...
+- `[27:34]` **Guest**: ام...
+- `[27:38]` **Guest**: نعم، حبّ...
+- `[27:59]` **Client**: ...amour...
+- `[28:01]` **Client**: Ah, dans quel...
+- `[28:05]` **Janet**: ...va، تحبّ تعرف زعمة الحكاية تطوّل ولّا لا؟ ما
+- `[28:09]` **Sboui**: تخافش...
+- `[28:13]` **Sboui**: قالّك يا بنتي...
+- `[28:16]` **Sboui**: يا حنّ أمّك، قدّيت مدّهنة قدّام عندهم اثنين...
+- `[28:51]` **Slimen**: Mariage...
+- `[28:54]` **Slimen**: الباجي، عندي شوية
+- `[28:57]` **Beji**: خدمة. إي...
+- `[29:00]` **Slimen**: شنوّة؟ حكاية مستعجلة وخطيرة! اش ثمّ
+- `[29:05]` **Beji**: زادة؟
+- `[29:07]` **Beji**: شنوّة، شنوّة، شنوّة بالله؟
+- `[29:11]` **Slimen**: بالله خراب ومرار على الدار! اسمع سيّب اللي في
+- `[29:15]` **Slimen**: إيديك واخرج
+- `[29:17]` **Slimen**: لبرّا، تبعني ها، تبعني!
+- `[29:36]` **Beji**: شنوّة
+- `[29:37]` **Beji**: هذا؟ وجاوي وبخور و... يا ودّي قاعدين...
+- `[29:52]` **Slimen**: تعملوا؟ اش قاعد يحكي هذا بلسانه؟ فسّرلي اش
+- `[29:56]` **Slimen**: قاعد يحكي أخويا!
+- `[30:10]` **Beji**: مشينا... السبوعي ولّى
+- `[30:16]` **Beji**: فيها عرّاف! عرّاف... يا فرحتي...
+- `[30:28]` **Client**: ...des malades...
+- `[30:31]` **Client**: ...en...
+- `[30:35]` **Client**: ...après...
+- `[30:37]` **Client**: Je disais que... je...
+- `[30:42]` **Client**: D'où je viens...
+- `[31:00]` **Slimen**: يا...
+- `[31:00]` **Slimen**: الباجي، توا قعدت business-يات! قولولي، قولولي
+- `[31:05]` **Slimen**: توا زوز، قدّاش من مرا هكّا عدّيتها عليها؟ زوز؟!
+- `[31:08]` **Slimen**: زوز، زوز... أيوا، توة توة، c'est fou شيء هكا! تمشي تلوج
+- `[31:13]` **Slimen**: على المرا الأولانية وترجعلها فلوسها،
+- `[31:15]` **Slimen**: ماكانش راني نعلّم عليك! — وانت أمان سيدي خويا،
+- `[31:20]` **Sboui**: باش تعلّم عليّ؟ راني خوك الصغير! — أنا باش نعلّم
+- `[31:24]` **Slimen**: عليك! الاستعجالي ما كفانيش، مازلت ما ارتحتش من
+- `[31:28]` **Slimen**: العرافة الأولى، يطلعلي عرّاف فالصو! — سيدي
+- `[31:32]` **Sboui**: خويا عيشك، ضرب الرمل وكل شيء لسيدي بوكرش! — ما
+- `[31:36]` **Slimen**: كانش، والله، والله نورّي فيك! استنى حتى أنا نطيّح
+- `[31:41]` **Slimen**: لك!
+- `[31:45]` **Sboui**: مازالك خويا!
+- `[31:51]` آه، شوفلي حل
+- `[32:11]` شو، شوفلي
+- `[32:13]` حل، شوف، شوفلي
+- `[32:17]` حل، شوف، شوفلي
+- `[32:21]` حل
+- `[32:23]` شوف، شوفلي حل
+- `[32:31]` شوف، شوف، شوف، شوف، شوف، شوف، شوفلي حل، شوف، شوف
+- `[32:37]` شوفلي حل، شوف، شوف، شوف، شوف، شوف، شوف، شوفلي
+- `[32:44]` حل، شوف، شوف، شوفلي حل، شوف، شوفلي
+- `[32:51]` حل، شوف، شوف...
+- `[32:55]` حل، شوف
+- `[32:58]` شوف
+- `[33:02]` حل، شوف
+- `[33:15]` حل، شوفلي حل

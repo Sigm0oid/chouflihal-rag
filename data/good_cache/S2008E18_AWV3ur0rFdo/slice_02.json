@@ -1,0 +1,628 @@
+{
+  "lines": [
+    {
+      "clean_text": "أرواح، تفضل.",
+      "id": 413,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "تفضلوا يا جماعة، يظهرلي باش تستناوني شوية، الله",
+      "id": 414,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "غالب، هاكا مقدر على ربي. سليمان، وما عادش بكري!",
+      "id": 415,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "زينة توصي وتعاود، نشوف الوقت، اش نعمل يا سي",
+      "id": 416,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "الطيب؟ تعرف كيفاش، تفضل مع الـ docteur سليمان، وانت يا",
+      "id": 417,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "سي الطيب، اسبق مع السبوعي ومـ...",
+      "id": 418,
+      "speaker": "Dalenda"
+    },
+    {
+      "clean_text": "والبيبيات؟ أنا ظاهرلي الحل كون ددو تسبق",
+      "id": 419,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "للتدشين، وأنا وسيدي خويا في الـ taxi يا...",
+      "id": 420,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "هذا هو الكلام",
+      "id": 421,
+      "speaker": "Patient"
+    },
+    {
+      "clean_text": "المعقول!",
+      "id": 422,
+      "speaker": "Patient"
+    },
+    {
+      "clean_text": "عندك الحق!",
+      "id": 423,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "واسمع، انت تسكر فمك وتمشي تتلهى بصغارك!",
+      "id": 424,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "ما كانش، بالله",
+      "id": 425,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "العظيم، سيدي خويا!",
+      "id": 426,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "هاو اللي قعد يستنى!",
+      "id": 427,
+      "speaker": "Zina"
+    },
+    {
+      "clean_text": "ما هو شبيك لتوا ما جا حد، هاك تشوف كان تكون...",
+      "id": 428,
+      "speaker": "Zina"
+    },
+    {
+      "clean_text": "ناموسة ما",
+      "id": 429,
+      "speaker": "Guest"
+    },
+    {
+      "clean_text": "دخلتش! آه، هاو ناموسة شرفت التدشين! Oups!",
+      "id": 430,
+      "speaker": "Guest"
+    },
+    {
+      "clean_text": "خسارة قتلتها! ميدو، موش وقت فدلكة راو توا!",
+      "id": 431,
+      "speaker": "Zina"
+    },
+    {
+      "clean_text": "ماما، إيا صاحباتك وينهم؟ عزيزتي، تعرفهم",
+      "id": 432,
+      "speaker": "Zina"
+    },
+    {
+      "clean_text": "صاحباتي، كي تسخن عليهم الدنيا يركشوا في",
+      "id": 433,
+      "speaker": "Zina"
+    },
+    {
+      "clean_text": "ديارهم، يخافوا من الكيّ، أما يظهرلي طلع...",
+      "id": 434,
+      "speaker": "Zina"
+    },
+    {
+      "clean_text": "صحبات فوفة يخافوا من السخانة! حقا يا خي",
+      "id": 435,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "موش كلهم!",
+      "id": 436,
+      "speaker": "Zina"
+    },
+    {
+      "clean_text": "أما يزّي، صاحبتي...",
+      "id": 437,
+      "speaker": "Zina"
+    },
+    {
+      "clean_text": "المهم فيكم، المهبولة تخلي",
+      "id": 438,
+      "speaker": "Zina"
+    },
+    {
+      "clean_text": "الناس في حي النصر، حتى",
+      "id": 439,
+      "speaker": "Zina"
+    },
+    {
+      "clean_text": "نقول المغبونة فرحت...",
+      "id": 440,
+      "speaker": "Zina"
+    },
+    {
+      "clean_text": "ما عيّطش، ولا جا حد، كمل الحكاية على...",
+      "id": 441,
+      "speaker": "Guest"
+    },
+    {
+      "clean_text": "ديبول في ساقيها. بربي سامحني، تنجم تقولي",
+      "id": 442,
+      "speaker": "Guest"
+    },
+    {
+      "clean_text": "les ongles قداش من شمعة فيهم؟ يعطيك الصحة يا ميدو!",
+      "id": 443,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "معناها تبلّت؟ خسارة كان جبتها نعمل لها massage",
+      "id": 444,
+      "speaker": "Guest"
+    },
+    {
+      "clean_text": "و pédicure! الـ massage فهمناه، والـ pédicure؟",
+      "id": 445,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "شيعمل؟ تشلل ساقيك من غير ما تنشّفهم وتخليهم",
+      "id": 446,
+      "speaker": "Guest"
+    },
+    {
+      "clean_text": "في الـ bain، وبعد تخلي الماء يلعب تحت",
+      "id": 447,
+      "speaker": "Guest"
+    },
+    {
+      "clean_text": "ساقيك، معناها ومعناها تلقاه يعمل pédicure!",
+      "id": 448,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "يا سي السبوعي؟ آلو! آلو، وينو؟ انت وينك يا",
+      "id": 449,
+      "speaker": "Zina"
+    },
+    {
+      "clean_text": "خي؟ عندك ساعة ملي قلتلي خارج من",
+      "id": 450,
+      "speaker": "Zina"
+    },
+    {
+      "clean_text": "الـ bureau بروحك!",
+      "id": 451,
+      "speaker": "Zina"
+    },
+    {
+      "clean_text": "OK، الراجل عنده درجين ملي خرج من الـ place!",
+      "id": 452,
+      "speaker": "Dalenda"
+    },
+    {
+      "clean_text": "دلندة؟ أي درجين؟ دلندة، عندنا ساعة! أمي فضيلة، يا",
+      "id": 453,
+      "speaker": "Zina"
+    },
+    {
+      "clean_text": "خي، نسيبتك وكنّتك وين؟ عزة موش توصل فيها؟",
+      "id": 454,
+      "speaker": "Zina"
+    },
+    {
+      "clean_text": "وأختي جنات قالت شوية في بيتي وتجي، صحة",
+      "id": 455,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "عليها، والله، في hôtel تحت parasol على حرف الـ",
+      "id": 456,
+      "speaker": "Zina"
+    },
+    {
+      "clean_text": "piscine! ماما، موش... يا زينوب نحكي على نهار",
+      "id": 457,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "آخر! ماما، يا خي ما رقبتش، وكونش يرقد فيها",
+      "id": 458,
+      "speaker": "Zina"
+    },
+    {
+      "clean_text": "السخانة هاكي! علاش ما خدمتش الـ climatiseur ولا",
+      "id": 459,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "الأخرى؟ حليت الشباك، راو دار شوية هواء.",
+      "id": 460,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "الـ climatiseur ما عادش يخدم، والشباك ما حبيتش",
+      "id": 461,
+      "speaker": "Zina"
+    },
+    {
+      "clean_text": "نحله على الحس. يا بنتي راك في حي النصر، موش",
+      "id": 462,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "في وسط البلاد! الحومة رايضة تشرح، لا فما حس",
+      "id": 463,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "ولا فما شيء. والله قلتي الحق، قداش عجبتني",
+      "id": 464,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "الحومة! موش خسارة كان جاب الـ place هوني، ما يسالش،",
+      "id": 465,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "ماو ترصيلو كل عام تبييض وتصليح! يا خي ماك",
+      "id": 466,
+      "speaker": "Zina"
+    },
+    {
+      "clean_text": "تعرف الـ places هوني كيفاش؟ عندك الحق، خليه",
+      "id": 467,
+      "speaker": "Zina"
+    },
+    {
+      "clean_text": "غادي في وسط البلاد، بعيد على العينين خير!",
+      "id": 468,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "يا خي، وما زلت ما وصلتش؟ أي، لازم منه",
+      "id": 469,
+      "speaker": "Zina"
+    },
+    {
+      "clean_text": "الـ patient شفت معاه. ديما خدمتك أجلّ مني أنا!",
+      "id": 470,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "Bye-bye! لا، ما زال ما جا حد، حتى من صحاب",
+      "id": 471,
+      "speaker": "Zina"
+    },
+    {
+      "clean_text": "فوفة جبدوا بها! قلي، صاحبك هو ما زال ما خلطش،",
+      "id": 472,
+      "speaker": "Zina"
+    },
+    {
+      "clean_text": "والكاتبة متاعك زادة علاش",
+      "id": 473,
+      "speaker": "Zina"
+    },
+    {
+      "clean_text": "بطّات؟ آلو؟ آلو؟ شوف علق عليا!",
+      "id": 474,
+      "speaker": "Zina"
+    },
+    {
+      "clean_text": "اش عملت؟",
+      "id": 475,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "تليفوني رنّ...",
+      "id": 476,
+      "speaker": "Zina"
+    },
+    {
+      "clean_text": "ما فما حد، المهم...",
+      "id": 477,
+      "speaker": "Zina"
+    },
+    {
+      "clean_text": "يا بابا، بسم الله على ولدي!",
+      "id": 478,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "يا بابا عليك يا سليمان!",
+      "id": 479,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "هام الله، بسم الله على... شوف هالحال! تفرج، سورية...",
+      "id": 480,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "يا هاكا، عمر هاكا، سورية عمو... حتى أنا صابرة!",
+      "id": 481,
+      "speaker": "Zina"
+    },
+    {
+      "clean_text": "مسختلي سوريتي! توا شني نعمل لهم، صغار تاخذهم",
+      "id": 482,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "في الـ taxi! قلتلك، قلتلك ما تركبهمش معانا، مازالوا",
+      "id": 483,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "صغار، قلتلك خطينا! قلتله، أما ماك تعرف خوك",
+      "id": 484,
+      "speaker": "Zina"
+    },
+    {
+      "clean_text": "يصحح راسه! نبدل سوريتي قبل",
+      "id": 485,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "التدشين، ما عنديش سورية...",
+      "id": 486,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "أخرى، يظهرلي نمشي نفركس في خزينة أمك. بسم",
+      "id": 487,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "الله، بسم الله، بنيّتي توحشت يا ربي، بسم",
+      "id": 488,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "الله، اش...",
+      "id": 489,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "عليك، شكون...",
+      "id": 491,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "اش هذا؟",
+      "id": 492,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "شنوة هذا؟",
+      "id": 493,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "تعب، شوف...",
+      "id": 494,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "شوفلي حل، شوفلي",
+      "id": 495,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "حل، شوفلي",
+      "id": 496,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "حل",
+      "id": 497,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "شوفلي",
+      "id": 498,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "حل",
+      "id": 499,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "شوفلي حل، شوفلي حل، شوفلي حل، شوف",
+      "id": 500,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "حل، شوفلي حل، شوفلي حل، شوفلي حل، شوف",
+      "id": 502,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "شوفلي حل، شوفلي حل، شوفلي حل، شوف",
+      "id": 503,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "شوفلي حل، شوفلي حل، شوفلي حل، شوف",
+      "id": 504,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "حل",
+      "id": 505,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "شوفلي حل",
+      "id": 506,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "حل",
+      "id": 507,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "شوفلي حل",
+      "id": 508,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "حل، شوفلي حل",
+      "id": 509,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "شوفلي حل",
+      "id": 510,
+      "speaker": "Unknown"
+    }
+  ],
+  "scenes": [
+    {
+      "characters": [
+        "Slimen",
+        "Sboui",
+        "Dalenda",
+        "Patient"
+      ],
+      "end_sec": 1670,
+      "location": "Slimen's Clinic (Cabinet)",
+      "start_sec": 1619,
+      "summary_en": "At the clinic, Slimen is delayed by waiting patients including Si Taieb while Zina keeps reminding him about the inauguration timing. Sboui proposes a plan for Dalenda to head over first to the inauguration while he and Slimen take a taxi together, prompting Slimen to snap at Sboui to shut up and look after the kids.",
+      "summary_fr": "Au cabinet, Slimen est retardé par les patients dont Si Taïeb alors que Zina ne cesse de lui rappeler l'heure de l'inauguration. Sboui propose que Dalenda parte la première et qu'il prenne un taxi avec Slimen, ce qui pousse Slimen à lui ordonner de se taire et de s'occuper des enfants.",
+      "tags": [
+        "Slimen",
+        "Sboui",
+        "Dalenda",
+        "clinic",
+        "taxi",
+        "inauguration",
+        "سليمان",
+        "السبوعي",
+        "دلندة",
+        "التدشين",
+        "cabinet",
+        "Sbou3i",
+        "tadchin"
+      ],
+      "title_en": "Clinic Delay and Taxi Plan Before the Inauguration",
+      "title_fr": "Retard au cabinet et plan de taxi avant l'inauguration"
+    },
+    {
+      "characters": [
+        "Zina",
+        "Fadhila",
+        "Guest"
+      ],
+      "end_sec": 1762,
+      "location": "Zina's Beauty Center in Ennasr",
+      "start_sec": 1678,
+      "summary_en": "At Zina's new beauty center in Ennasr, nobody has shown up yet for the inauguration, and Mido jokes after swatting a mosquito that a mosquito honored the event. Zina and Fadhila complain that their friends and Foufa's friends are hiding at home from the summer heat, while Fadhila asks Mido funny questions about how massage and pedicure foot baths work.",
+      "summary_fr": "Au nouveau centre de beauté de Zina à Ennasr, personne n'est encore arrivé pour l'inauguration et Mido plaisante après avoir tué un moustique. Zina et Fadhila se plaignent que leurs amies fuient la chaleur à la maison, tandis que Fadhila questionne Mido sur le fonctionnement du massage et du bain de pédicure.",
+      "tags": [
+        "Zina",
+        "Fadhila",
+        "Ennasr",
+        "beauty center",
+        "inauguration",
+        "pedicure",
+        "massage",
+        "mosquito",
+        "زينة",
+        "فضيلة",
+        "حي النصر",
+        "التدشين",
+        "بيديكير",
+        "Hay Ennasr"
+      ],
+      "title_en": "Empty Inauguration and Pedicure Talk at Zina's Center",
+      "title_fr": "Inauguration vide et discussion pédicure chez Zina"
+    },
+    {
+      "characters": [
+        "Zina",
+        "Fadhila",
+        "Dalenda",
+        "Slimen"
+      ],
+      "end_sec": 1906,
+      "location": "Zina's Beauty Center in Ennasr",
+      "start_sec": 1769,
+      "summary_en": "Zina calls the clinic looking for Slimen, and Dalenda tells her he left ten minutes earlier, frustrating Zina as she also asks Fadhila about Janet and Azza while joking Janet is lounging by a hotel pool under a parasol. They discuss the broken air conditioner, the quietness of Ennasr compared to downtown, and why keeping Slimen's clinic downtown is better given high rents, before Zina calls Slimen again and he hangs up on her.",
+      "summary_fr": "Zina appelle le cabinet pour joindre Slimen et Dalenda lui répond qu'il est parti depuis dix minutes, puis elle interroge Fadhila sur Janet et Azza. Elles parlent du climatiseur en panne, du calme d'Ennasr par rapport au centre-ville et du loyer des locaux, avant que Slimen ne raccroche au nez de Zina lors d'un nouvel appel.",
+      "tags": [
+        "Zina",
+        "Fadhila",
+        "Dalenda",
+        "Slimen",
+        "phone call",
+        "air conditioner",
+        "Ennasr",
+        "downtown",
+        "زينة",
+        "فضيلة",
+        "حي النصر",
+        "وسط البلاد",
+        "climatiseur",
+        "kaltik janet"
+      ],
+      "title_en": "Phone Calls, Broken AC, and Comparing Ennasr to Downtown",
+      "title_fr": "Appels téléphoniques, climatiseur en panne et calme d'Ennasr"
+    },
+    {
+      "characters": [
+        "Slimen",
+        "Fadhila",
+        "Zina"
+      ],
+      "end_sec": 1988,
+      "location": "Zina's Beauty Center in Ennasr",
+      "start_sec": 1918,
+      "summary_en": "Slimen finally arrives with his shirt ruined after Sboui insisted on bringing the young kids along in the taxi. Fadhila gasps at the mess while Slimen and Zina blame Sboui's stubbornness, and Slimen goes to search Fadhila's closet for a clean shirt before the inauguration starts.",
+      "summary_fr": "Slimen arrive enfin avec sa chemise salie après que Sboui a insisté pour prendre les jeunes enfants dans le taxi. Fadhila s'alarme en voyant son état tandis que Slimen et Zina blâment l'entêtement de Sboui, et Slimen part fouiller l'armoire de sa mère pour trouver une autre chemise avant l'inauguration.",
+      "tags": [
+        "Slimen",
+        "Fadhila",
+        "Zina",
+        "Sboui",
+        "dirty shirt",
+        "taxi",
+        "kids",
+        "سليمان",
+        "فضيلة",
+        "زينة",
+        "سورية",
+        "تاكسي",
+        "Choufli Hal"
+      ],
+      "title_en": "Slimen's Ruined Shirt After the Chaotic Taxi Ride",
+      "title_fr": "La chemise salie de Slimen après le trajet en taxi"
+    },
+    {
+      "characters": [
+        "Unknown"
+      ],
+      "end_sec": 2076,
+      "location": "Closing Credits",
+      "start_sec": 2006,
+      "summary_en": "The episode closes with the Choufli Hal ending credits and recurring theme song repeating the title phrase.",
+      "summary_fr": "L'épisode se termine avec le générique de fin et la chanson thème répétant le titre Choufli Hal.",
+      "tags": [
+        "Choufli Hal",
+        "outro",
+        "theme song",
+        "closing credits",
+        "شوفلي حل",
+        "جينيريك",
+        "générique",
+        "choufli hal"
+      ],
+      "title_en": "Closing Credits and Theme Song",
+      "title_fr": "Générique de fin et chanson thème"
+    }
+  ]
+}

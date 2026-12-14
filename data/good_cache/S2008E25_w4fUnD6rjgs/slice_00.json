@@ -1,0 +1,1322 @@
+{
+  "lines": [
+    {
+      "clean_text": "شوف شوف شوف، شوف لي حل، شوف لي حل، شوف شوف",
+      "id": 2,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "شوف شوف لي حل، شوف لي حل، شوف شوف، شوف شوف",
+      "id": 3,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "لي حل، شوفلي حل، شوف شوف شوف، شوف لي حل",
+      "id": 4,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "شوف، شوف لي حل، شوف حل، شوف، شوف حل، شوفلي حل",
+      "id": 6,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "شوف، شوف حل، شوفلي حل، شوف، شوفلي حل",
+      "id": 7,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "شوف شوف شوف، شوف لي حل، شوف لي حل، شوف شوف",
+      "id": 9,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "شوف شوف لي حل، شوف لي حل، شوف شوف شوف",
+      "id": 10,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "شوفلي حل، شوف لي حل، شوف شوف شوف، شوفلي حل",
+      "id": 11,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "شوف شوف شوف، شوف لي",
+      "id": 13,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "حل، شوف شوف شوف، شوف لي",
+      "id": 14,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "حل، شوف شوف شوف، شوف لي",
+      "id": 15,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "حل، شوف شوف شوف، شوف",
+      "id": 16,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "حل، شوف شوف شوف",
+      "id": 18,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "شوف شوف شوف لي، شوف شوف شوف لي، شوف لي",
+      "id": 19,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "حل، شوف شوف شوف لي، شوف شوف شوف لي، شوف شوف",
+      "id": 20,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "شوف لي، شوف لي",
+      "id": 21,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "حل، شوف شوف شوف لي، شوف شوف شوف لي، شوف شوف",
+      "id": 22,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "شوف لي، شوف لي",
+      "id": 23,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "حل، شوف شوف شوف لي، شوف شوف شوف لي، شوف شوف",
+      "id": 24,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "شوف لي، شوف لي حل",
+      "id": 25,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "سليمان!",
+      "id": 26,
+      "speaker": "Zina"
+    },
+    {
+      "clean_text": "سليمان! واش فمّا لاباس؟ ها آش بيك زينب؟",
+      "id": 27,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "هكّا، فقتني على الفجاري! راني قاعدة نسمع في",
+      "id": 28,
+      "speaker": "Zina"
+    },
+    {
+      "clean_text": "حسّ، ظاهر لي هكّا كأنّه صوت حلوف!",
+      "id": 29,
+      "speaker": "Zina"
+    },
+    {
+      "clean_text": "حلوف في حيّ النصر؟ علاش لا؟ خا المرّة الأخرى",
+      "id": 30,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "تحكي لي قدّاش كانوا الحلالف يهبطوا من جبل",
+      "id": 31,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "النحلي! يفرّوا... بربي يا زينب، بربي ما تبدّليش",
+      "id": 32,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "على الجيران، وخاصة مرّة...",
+      "id": 33,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "المنظر...",
+      "id": 34,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "يفيّقين...",
+      "id": 35,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "عندك الحقّ، حلوف كبير! قلت لك! ما قلت لكش؟ وهذا مش",
+      "id": 36,
+      "speaker": "Zina"
+    },
+    {
+      "clean_text": "هابط م الجبل، هذا طالع من الـ centre-ville!",
+      "id": 37,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "شوف شوف، تنجّم ما تخافش...",
+      "id": 38,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "أنا معاك.",
+      "id": 39,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "السبوعي! يعجبك هكّا؟ هاو عيلتك وعرشك موزّعين على",
+      "id": 40,
+      "speaker": "Zina"
+    },
+    {
+      "clean_text": "البيوت الكلّ، ما سيّبت حدّ، وزيد خوك راقد لي عند",
+      "id": 41,
+      "speaker": "Zina"
+    },
+    {
+      "clean_text": "راسي، يا سي السبوعي!",
+      "id": 42,
+      "speaker": "Zina"
+    },
+    {
+      "clean_text": "عند راسي! يا سي السبوعي!",
+      "id": 43,
+      "speaker": "Zina"
+    },
+    {
+      "clean_text": "السبوعي!",
+      "id": 44,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "خويا، الدنيا الكلّ ما عجبك كان ترقد عند راس...",
+      "id": 45,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "عند راسي؟",
+      "id": 46,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "أنا خارج على الدار، سخانة! بالله بالله تعرفش",
+      "id": 47,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "كيفاش تخلّي لي نسمة؟ راضي، واعمل فيّ بقعة أخرى...",
+      "id": 48,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "يلاو...",
+      "id": 49,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "زينب...",
+      "id": 50,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "ما تشدّش، سبحان الله، ماو أمّي متوحّشة وليدها ووليداتو،",
+      "id": 51,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "وإن شاء الله السبوعي يبني دارو وترتاح م الشخير",
+      "id": 52,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "عند راسك! أي، وقتها عاد يولّي الشخير فوق راسي!",
+      "id": 53,
+      "speaker": "Zina"
+    },
+    {
+      "clean_text": "حلوة ياسر هاذي يا زينب! تحسّي وحدك كي يبدا",
+      "id": 54,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "الضمار هابط من فمّك، علاش لا؟",
+      "id": 55,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "فقت... شنوّة زينب، باقي...",
+      "id": 56,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "فاش تلوّج؟ آش لازمني نعمل؟",
+      "id": 57,
+      "speaker": "Zina"
+    },
+    {
+      "clean_text": "ردّ بالك، كان لقيت باب الآخر ندقّ على الجماعة ونفيّق...",
+      "id": 58,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "آ، صباح الخير بابا! صباح الخير يا أمّي. تبارك",
+      "id": 59,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "الله على ولدي، طلعت لك تقوم بكري! عجبتك",
+      "id": 60,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "الرقدة على ضيّ القمرة؟ إيه أمّي، ياخي قبل ما",
+      "id": 61,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "نعرس كنت تشيّح لي ريقي، البارح لا، ما تلقاش",
+      "id": 62,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "سبّة! حتى كان حزّت، هي اللي ردّتك للثنيّة!",
+      "id": 63,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "ما يسالش، أنا ولّا هي كيف كيف، مش هكّا؟ عندك",
+      "id": 64,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "الحقّ. السبوعي بابا، مادامك فقت، اخطف روحك",
+      "id": 65,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "للكوشة، جيب لنا أربع baguettes، عنّا تبارك الله",
+      "id": 66,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "برشا ضياف اليوم! آش لازم توّة، وحدك بيهم؟",
+      "id": 67,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "في وين؟ كوشة وين؟ هي مش كوشة كيما الكوشة",
+      "id": 68,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "متاعنا، يقولوا لها pâtisserie وتبيع الخبز. كي تخرج",
+      "id": 69,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "من الدار، الدورة الثانية على اليمين. حاضر!",
+      "id": 70,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "السبوعي! خارج هكّا بالشبشب؟",
+      "id": 71,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "نلبس حوايجي. اسمع عايش ولدي، ما تعملش حسّ باش ما",
+      "id": 72,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "تفيّقش عزّة والتوأم، بسلامتهم باتوا فايقين وما",
+      "id": 73,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "خلاوهاش ترقد. حاضر أمّي.",
+      "id": 74,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "هكّا بربي ياخي متشمّت فيّ ع الصباح؟ صباح",
+      "id": 75,
+      "speaker": "Azza"
+    },
+    {
+      "clean_text": "الخير عزّوزة! والله بلعاني حتى أنا، نكّرّك...",
+      "id": 76,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "بلعاني؟ سكّت!",
+      "id": 77,
+      "speaker": "Azza"
+    },
+    {
+      "clean_text": "توّة...",
+      "id": 78,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "يا عمّور...",
+      "id": 79,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "بابا! بابا! أخرج أخرج عليّ، إنت سكّتهم وحدك! خاتر...",
+      "id": 80,
+      "speaker": "Azza"
+    },
+    {
+      "clean_text": "عليّ، يا ربي يا...",
+      "id": 81,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "ربي! عمّور اسكت عايش ولدي، اسكت باهي،",
+      "id": 82,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "صابرة عايش بنتي، عايش بنتي،",
+      "id": 83,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "اسكت، لا لا لا لا لا...",
+      "id": 84,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "سليمان! سليمان! أه، قوم قوم! شنوّة؟ ما تقوليش",
+      "id": 86,
+      "speaker": "Zina"
+    },
+    {
+      "clean_text": "سمعت حلوف آخر؟ لا، قاعدة نسمع في الحسّ متاعهم...",
+      "id": 87,
+      "speaker": "Zina"
+    },
+    {
+      "clean_text": "الـ bébés! قعدة يا زينب! سبحان الله، ما تستانسش",
+      "id": 88,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "بحسّهم وبكاهم؟ لا، أما مازلت ما استانستش",
+      "id": 89,
+      "speaker": "Zina"
+    },
+    {
+      "clean_text": "بالعياط في داري! ولا سامحني، في داري ودارك،",
+      "id": 90,
+      "speaker": "Zina"
+    },
+    {
+      "clean_text": "ودار أمّك وخوك ومرتو، ولّا جارتي ونسيبتكم",
+      "id": 91,
+      "speaker": "Zina"
+    },
+    {
+      "clean_text": "زادة! هاو سكتوا، وحقّ ربي يا زينب نقّص م الغشّ",
+      "id": 92,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "وحاول أرقد بربي. باهي، تو نحاول نرقد كان...",
+      "id": 93,
+      "speaker": "Zina"
+    },
+    {
+      "clean_text": "خلّيوني! صباح الخير لالة فضيلة. صباح الخير",
+      "id": 94,
+      "speaker": "Janet"
+    },
+    {
+      "clean_text": "جنات! ما تقوليش أنا فيّقتك بالحسّ؟ لا لا،",
+      "id": 95,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "أختي، طاش عليّ النوم ملي زرقت الشمس، أكيكة،",
+      "id": 96,
+      "speaker": "Janet"
+    },
+    {
+      "clean_text": "كي نبعد على فرشي ما نرقدش مليح. مش مشكل، تو",
+      "id": 97,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "بعد جمعتين ولّا ثلاثة بحذانا تستانس",
+      "id": 98,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "بالرقاد في صالتنا! أنا قلت المرّة الجاية",
+      "id": 99,
+      "speaker": "Janet"
+    },
+    {
+      "clean_text": "نجيب مخدّتي معايا. فكرة! ولّا إنت علاش ما تعملش",
+      "id": 100,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "زوز مخدّات: مخدّة تجيبها لهوني ومخدّة تخليها",
+      "id": 101,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "في دارك؟ زوز مخدّات؟ فاش قام التبذير خيتي؟ خلّي",
+      "id": 102,
+      "speaker": "Janet"
+    },
+    {
+      "clean_text": "نمشي نغسل وجهي وتوة نجي نعاونك. آه ياخي،",
+      "id": 103,
+      "speaker": "Janet"
+    },
+    {
+      "clean_text": "شبيه باب الدار متاعكم ما يتسكّرش مليح؟ علاش؟",
+      "id": 104,
+      "speaker": "Janet"
+    },
+    {
+      "clean_text": "خاطر قمت البارح في الليل لقيته محلول، خفت،",
+      "id": 105,
+      "speaker": "Janet"
+    },
+    {
+      "clean_text": "سكّرته، عاودت لقيته مشقّق! هذاكة تلقاه السبوعي",
+      "id": 106,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "ينساه محلول كي يمشي يشري في الخبز، ماك تعرفه يبدا",
+      "id": 107,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "مازال كي فاق ما يعدّل شي. إيه...",
+      "id": 108,
+      "speaker": "Janet"
+    },
+    {
+      "clean_text": "آه...",
+      "id": 110,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "ياخي مش سمعتك الحسّة وإنتي هاك فقتي؟",
+      "id": 113,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "ما رقدتش؟ لا، رقدت وحلمت زادة اللي السبوعي",
+      "id": 114,
+      "speaker": "Zina"
+    },
+    {
+      "clean_text": "خوك شاقق بيتنا وفي يده أربع baguettes! آه يعيشك",
+      "id": 115,
+      "speaker": "Zina"
+    },
+    {
+      "clean_text": "يا زينب، راك ها المدّة الكلّ عاملة fixation على",
+      "id": 116,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "عايلتي! نقّص من الأحلام متاعك شوية وحاول أرقد.",
+      "id": 117,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "بربي بربي فكّرني الـ week-end الجاي نعمل يوم",
+      "id": 118,
+      "speaker": "Zina"
+    },
+    {
+      "clean_text": "في hôtel على",
+      "id": 119,
+      "speaker": "Zina"
+    },
+    {
+      "clean_text": "شطّ البحر، على شرطي!",
+      "id": 120,
+      "speaker": "Zina"
+    },
+    {
+      "clean_text": "معاك... كسبتك يا مرا، ما بيدك تقوم بكري!",
+      "id": 121,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "بالعكس أختي فضيلة، أنا نهار الأحد نقوم",
+      "id": 122,
+      "speaker": "Kalthoum"
+    },
+    {
+      "clean_text": "ديما بكري. هكّا؟ ياخي تمشي تقضي من سوق",
+      "id": 123,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "الأحد؟ لا، نخلّيه...",
+      "id": 124,
+      "speaker": "Kalthoum"
+    },
+    {
+      "clean_text": "هكّا، فيها كلّ شي،",
+      "id": 125,
+      "speaker": "Kalthoum"
+    },
+    {
+      "clean_text": "وزيد ولّاش ونمشي للسوق؟ Ça va pas! قول لي",
+      "id": 126,
+      "speaker": "Kalthoum"
+    },
+    {
+      "clean_text": "الساعة، فطرت الصباح ولّا مازلت؟ آه أختي",
+      "id": 127,
+      "speaker": "Kalthoum"
+    },
+    {
+      "clean_text": "فضيلة، ناوية نعمل brunch في hôtel، هذاك علاش",
+      "id": 128,
+      "speaker": "Kalthoum"
+    },
+    {
+      "clean_text": "قلت عاد نتعدّى لزينوتي،...",
+      "id": 129,
+      "speaker": "Kalthoum"
+    },
+    {
+      "clean_text": "زينوتي في طريقي... فكّ عليك من brunch الـ hôtel وأقعد",
+      "id": 130,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "افطر معنا خير لك! يعيشك أختي فضيلة، ça y est عملت",
+      "id": 131,
+      "speaker": "Kalthoum"
+    },
+    {
+      "clean_text": "réservation للـ brunch! Brunch مش بريوش، هذا معناه",
+      "id": 132,
+      "speaker": "Kalthoum"
+    },
+    {
+      "clean_text": "فطور الصباح مع فطور نصّ النهار. تقول لي",
+      "id": 133,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "مقطوع ظهر وقت نفهمك شنوّة",
+      "id": 134,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "هذا! اسمع، شو يا زينب، اللي ينقّز عليك الصباح",
+      "id": 135,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "ويقيّمك، إلّا ما نورّيه أنا! أنا الحقيقة نخمّم",
+      "id": 136,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "في راحة...",
+      "id": 137,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "مريتي! يا أرتاح، أرتاح... ماما! صباح الخير!",
+      "id": 138,
+      "speaker": "Zina"
+    },
+    {
+      "clean_text": "نسيبتي! نسيبتي في داري! يا مرحبا، يا مرحبا،",
+      "id": 139,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "يا مرحبا!",
+      "id": 140,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "سلّومة! هاو تقول لك زينب، أنا ديما نفرح بعايلة",
+      "id": 141,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "مرتي، يجيو يعدّيو بحذايا جمعة كاملة على فرد",
+      "id": 142,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "جنب، أحلى على قلبي من العسل، وعسل حرّ مش",
+      "id": 143,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "مغشوش! مش هكّا يا أمّي؟ تفضّل ولدي، يا بابا تعرف...",
+      "id": 144,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "زينوتي، vraiment bravo، عرفت تختار! Ah oui، كيما",
+      "id": 145,
+      "speaker": "Kalthoum"
+    },
+    {
+      "clean_text": "يقولوها، ربي يحبّنا اللي خير منّا. يعيشك.",
+      "id": 146,
+      "speaker": "Kalthoum"
+    },
+    {
+      "clean_text": "ماما، نعرف سليمان خير منّي في التعبير على",
+      "id": 147,
+      "speaker": "Zina"
+    },
+    {
+      "clean_text": "مشاعره",
+      "id": 148,
+      "speaker": "Zina"
+    },
+    {
+      "clean_text": "الصادقة. Bon، سامحوني تويكة ماشي نغسل وجهي.",
+      "id": 149,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "سلّومة، سلّومة، خالتك جنات مازالت في الـ",
+      "id": 150,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "بانو! إيه، ما يسالش، تو نغسل وجهي في الكوجينة.",
+      "id": 151,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "شفت؟ ماك ما تسمعش كلامي، قلت لك أعمل ثلاثة",
+      "id": 152,
+      "speaker": "Zina"
+    },
+    {
+      "clean_text": "ولّا أربعة salles de bain: وحدة للسبوعي، وحدة",
+      "id": 153,
+      "speaker": "Zina"
+    },
+    {
+      "clean_text": "لخالتو جنات، ووحدة لأمّي فضيلة، bien sûr",
+      "id": 154,
+      "speaker": "Zina"
+    },
+    {
+      "clean_text": "ووحيدة لينا إحنا! وفاش قام ها المصاريف",
+      "id": 155,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "الزايدة؟ ياخي ربي ما عطاكمش صبر؟ أحسن ما",
+      "id": 156,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "عملت بابا! هكّا ياخي؟ برافو عليك يا أمّي! قوم،",
+      "id": 157,
+      "speaker": "Zina"
+    },
+    {
+      "clean_text": "قوم نفطّرك! أمّك مش ناوية تفطر، قالت لك باش",
+      "id": 158,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "تعمل لك فطور الصباح في القايلة! فطور نصف",
+      "id": 159,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "النهار في الصباح... brunch، brunch، يقولوا له brunch",
+      "id": 160,
+      "speaker": "Kalthoum"
+    },
+    {
+      "clean_text": "أختي فضيلة! يا ماما، عندك brunch؟ صحّة عليك!",
+      "id": 161,
+      "speaker": "Zina"
+    },
+    {
+      "clean_text": "تهزّني معاك؟ زينوتي، اليوم بالذات لا، على",
+      "id": 162,
+      "speaker": "Kalthoum"
+    },
+    {
+      "clean_text": "خاطر مانيش وحدي. شنوّة ماما، brunch ولّا...",
+      "id": 163,
+      "speaker": "Zina"
+    },
+    {
+      "clean_text": "brunch",
+      "id": 164,
+      "speaker": "Zina"
+    },
+    {
+      "clean_text": "جديد؟ زينو...",
+      "id": 165,
+      "speaker": "Kalthoum"
+    },
+    {
+      "clean_text": "آش مرشّحك يا سبوعي؟ شنوّة حتى ريق تحلب...",
+      "id": 166,
+      "speaker": "Azza"
+    },
+    {
+      "clean_text": "بشويّة، أنا سار... إنت مربي، اتكلّم بشويّة نرّاهوم...",
+      "id": 167,
+      "speaker": "Azza"
+    },
+    {
+      "clean_text": "بالسيف، هاو نلبس حوايجي وخارجة أنا، ما",
+      "id": 168,
+      "speaker": "Azza"
+    },
+    {
+      "clean_text": "أحلاها، ما أحلاها النومة في ها الدار،",
+      "id": 169,
+      "speaker": "Azza"
+    },
+    {
+      "clean_text": "رايضة! مش كيما في دارنا الحسّ صباح وليل.",
+      "id": 170,
+      "speaker": "Azza"
+    },
+    {
+      "clean_text": "الحقّ الحقّ، أنا شتّ عليها الحومة!",
+      "id": 171,
+      "speaker": "Azza"
+    },
+    {
+      "clean_text": "من حين كنّا فيلا هوني، الآخر نحّ...",
+      "id": 172,
+      "speaker": "Janet"
+    },
+    {
+      "clean_text": "المشي نعم... والبلاك خيّة...",
+      "id": 173,
+      "speaker": "Janet"
+    },
+    {
+      "clean_text": "آلاف... لو كان نسبّق شويّة فلوس",
+      "id": 175,
+      "speaker": "Janet"
+    },
+    {
+      "clean_text": "لسليمان...",
+      "id": 176,
+      "speaker": "Janet"
+    },
+    {
+      "clean_text": "إنتي تسبّق فلوس لـ...",
+      "id": 177,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "سليمان؟ من لا حدّو...",
+      "id": 178,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "ما تقوليش ناوية تسكني",
+      "id": 179,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "معانا؟ مش ناوية، نعمل ها دار...",
+      "id": 180,
+      "speaker": "Janet"
+    },
+    {
+      "clean_text": "بقعة قريبة في البلاصة، مادام راجلك يخدم غادي،",
+      "id": 181,
+      "speaker": "Janet"
+    },
+    {
+      "clean_text": "وإنتي...",
+      "id": 182,
+      "speaker": "Janet"
+    },
+    {
+      "clean_text": "هوني...",
+      "id": 183,
+      "speaker": "Janet"
+    },
+    {
+      "clean_text": "الفوق، شنوّة...",
+      "id": 184,
+      "speaker": "Janet"
+    },
+    {
+      "clean_text": "قول لي زينوبة، كملتيش عليها بكري؟ كملت حاجة بالله...",
+      "id": 185,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "حاجة تقلّقك؟",
+      "id": 186,
+      "speaker": "Zina"
+    },
+    {
+      "clean_text": "Merci تخمّم في ماما بالله!",
+      "id": 187,
+      "speaker": "Zina"
+    },
+    {
+      "clean_text": "بالله تقعد تستنّى فيك حتى تلبس وتمشط شعرك",
+      "id": 188,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "وتمكيج، يحبّ لها ساعة وهي على ريقها،",
+      "id": 189,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "مسكينة!",
+      "id": 190,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "شو عندي... قلت لها مش مشكل، سلّمك، على خاطر",
+      "id": 191,
+      "speaker": "Zina"
+    },
+    {
+      "clean_text": "ماشية",
+      "id": 192,
+      "speaker": "Zina"
+    },
+    {
+      "clean_text": "معايا. أمّي، رقد مغوّر هذا ولّا عند شكون لقيته",
+      "id": 193,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "راقد؟ مسيكين، لقيته راقد في السقيفة، نفرّش...",
+      "id": 194,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "أمّي، وتعرفش علاش ما لقيتهاش النسمة؟",
+      "id": 195,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "نقول لك، تسمع بيه Archimède؟ مع شكون يكوّر؟",
+      "id": 196,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "نقول لك يا سيدي، Archimède هو اللي اكتشف اللّي",
+      "id": 197,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "كي masse تدخل في الماء يدزّها ويخرجها للهواء...",
+      "id": 198,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "ومن بعد؟ ومن بعد، إنت كيف كيف، كلّ ما تدخل",
+      "id": 199,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "لبقعة تدزّ النسمة بكرشك وتهرّبها، وهاك فين...",
+      "id": 200,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "هذا يتسمّى la poussée de Sboui! بسم الله على",
+      "id": 201,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "ولدي، علاش تقول له",
+      "id": 202,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "هكّا؟",
+      "id": 203,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "Oui، مش قلت لك استنّى حتى نطلبك؟",
+      "id": 204,
+      "speaker": "Kalthoum"
+    },
+    {
+      "clean_text": "أنا؟ شو، نصّ ساعة، خوذ taxi وجيني لـ l'adresse",
+      "id": 205,
+      "speaker": "Kalthoum"
+    },
+    {
+      "clean_text": "اللي كتبتها",
+      "id": 206,
+      "speaker": "Kalthoum"
+    },
+    {
+      "clean_text": "لك.",
+      "id": 207,
+      "speaker": "Kalthoum"
+    },
+    {
+      "clean_text": "لا، ما تدخلش، استنّيني البرّا حتى نخرج لك،",
+      "id": 208,
+      "speaker": "Kalthoum"
+    },
+    {
+      "clean_text": "تفاهمنا؟ باهي باهي باهي. وين،",
+      "id": 209,
+      "speaker": "Kalthoum"
+    },
+    {
+      "clean_text": "زينوبة، ما قلت لكش، ما قلت لكش...",
+      "id": 210,
+      "speaker": "Kalthoum"
+    }
+  ],
+  "scenes": [
+    {
+      "characters": [],
+      "end_sec": 147,
+      "location": "Opening Credits",
+      "start_sec": 0,
+      "summary_en": "The Choufli Hal opening theme song plays over the episode introduction and credits.",
+      "summary_fr": "Le générique d'ouverture de Choufli Hal retentit au début de l'épisode.",
+      "tags": [
+        "choufli hal",
+        "opening theme",
+        "intro",
+        "générique",
+        "شوفلي حل",
+        "جينيريك",
+        "موسيقى البداية",
+        "choufli hal intro"
+      ],
+      "title_en": "Opening Theme Song",
+      "title_fr": "Générique d'ouverture"
+    },
+    {
+      "characters": [
+        "Zina",
+        "Slimen",
+        "Sboui"
+      ],
+      "end_sec": 345,
+      "location": "Slimen & Zina's Bedroom (Ennasr House)",
+      "start_sec": 164,
+      "summary_en": "Zina wakes Slimen at dawn thinking she hears a wild boar from Jebel Nahli, only for them to discover Sboui snoring right beside Slimen's head. Slimen jokes that Sboui came up from centre-ville rather than the mountain, while Zina complains about the whole family crowding every room and Sboui's snoring.",
+      "summary_fr": "Zina réveille Slimen à l'aube en pensant entendre un sanglier descendu du djebel Nahli, avant qu'ils ne découvrent que c'est Sboui qui ronfle près de la tête de Slimen. Slimen plaisante sur son frère tandis que Zina se plaint de l'envahissement de sa maison par toute la belle-famille.",
+      "tags": [
+        "wild boar",
+        "snoring",
+        "Ennasr",
+        "Jebel Nahli",
+        "sanglier",
+        "ronflement",
+        "حلوف",
+        "شخير",
+        "حي النصر",
+        "جبل النحلي",
+        "السبوعي",
+        "7allouf",
+        "chkhir"
+      ],
+      "title_en": "The Wild Boar Noise & Sboui Snoring",
+      "title_fr": "Le bruit de sanglier et les ronflements de Sboui"
+    },
+    {
+      "characters": [
+        "Fadhila",
+        "Sboui"
+      ],
+      "end_sec": 433,
+      "location": "Hallway / Entrance (Ennasr House)",
+      "start_sec": 375,
+      "summary_en": "Fadhila catches Sboui awake early and sends him to the nearby pâtisserie to buy four baguettes for all the houseguests. She tells him to put on proper clothes instead of going out in slippers and warns him not to wake Azza and the twins.",
+      "summary_fr": "Fadhila croise Sboui réveillé tôt et l'envoie à la pâtisserie du coin acheter quatre baguettes pour tous leurs invités. Elle lui demande de s'habiller correctement au lieu de sortir en pantoufles et lui recommande de ne pas réveiller Azza et les jumeaux.",
+      "tags": [
+        "baguettes",
+        "pâtisserie",
+        "bakery",
+        "errand",
+        "slippers",
+        "كوشة",
+        "خبز",
+        "باقات",
+        "فضيلة",
+        "السبوعي",
+        "patisserie",
+        "koucha"
+      ],
+      "title_en": "Fadhila Sends Sboui for Baguettes",
+      "title_fr": "Fadhila envoie Sboui chercher des baguettes"
+    },
+    {
+      "characters": [
+        "Azza",
+        "Sboui"
+      ],
+      "end_sec": 495,
+      "location": "Guest Bedroom (Ennasr House)",
+      "start_sec": 460,
+      "summary_en": "Sboui slips into the guest room and wakes Azza and the twins Amrou and Sabra. An exhausted Azza snaps at him to quiet the crying babies himself as Sboui frantically tries to soothe both Amrou and Sabra.",
+      "summary_fr": "Sboui entre dans la chambre et réveille Azza ainsi que les jumeaux Amrou et Sabra. Épuisée, Azza lui ordonne de calmer les bébés lui-même pendant que Sboui essaie désespérément d'apaiser les pleurs des deux enfants.",
+      "tags": [
+        "twins",
+        "crying babies",
+        "Amrou and Sabra",
+        "jumeaux",
+        "bébés",
+        "توأم",
+        "عمور وصابرة",
+        "عزة",
+        "بكاء",
+        "azzoza",
+        "twem"
+      ],
+      "title_en": "Sboui Wakes Azza and the Crying Twins",
+      "title_fr": "Sboui réveille Azza et les jumeaux en pleurs"
+    },
+    {
+      "characters": [
+        "Zina",
+        "Slimen"
+      ],
+      "end_sec": 536,
+      "location": "Slimen & Zina's Bedroom (Ennasr House)",
+      "start_sec": 506,
+      "summary_en": "The twins' loud crying wakes Zina and Slimen again, prompting Zina to vent that she still hasn't gotten used to sharing her house with Slimen's mother, brother, sister-in-law, babies, and her own mother. Slimen urges her to calm down and try to go back to sleep.",
+      "summary_fr": "Les pleurs des jumeaux réveillent de nouveau Zina et Slimen. Zina se plaint de ne toujours pas être habituée à tout ce vacarme dans sa maison pleine de monde, tandis que Slimen lui demande de se calmer et d'essayer de dormir.",
+      "tags": [
+        "noise",
+        "crying babies",
+        "sleeplessness",
+        "crowded house",
+        "bruit",
+        "insomnie",
+        "حسّ",
+        "عياط",
+        "رقاد",
+        "زينة وسليمان",
+        "7ess"
+      ],
+      "title_en": "Zina & Slimen Awoken by the Twins",
+      "title_fr": "Zina et Slimen réveillés par les jumeaux"
+    },
+    {
+      "characters": [
+        "Janet",
+        "Fadhila"
+      ],
+      "end_sec": 637,
+      "location": "Living Room (Ennasr House)",
+      "start_sec": 553,
+      "summary_en": "Janet greets Fadhila in the morning after sleeping poorly on the living room sofa and jokes about bringing her own pillow next time. Janet also mentions finding the front door unlocked during the night, which Fadhila blames on Sboui leaving it open when heading out for bread.",
+      "summary_fr": "Janet salue Fadhila le matin après avoir mal dormi sur le canapé du salon et plaisante sur l'idée d'apporter son oreiller la prochaine fois. Elle mentionne aussi avoir trouvé la porte d'entrée ouverte pendant la nuit, ce que Fadhila attribue à la distraction de Sboui parti chercher du pain.",
+      "tags": [
+        "pillow",
+        "front door",
+        "unlocked door",
+        "sofa",
+        "oreiller",
+        "porte ouverte",
+        "جنات",
+        "فضيلة",
+        "مخدة",
+        "باب الدار",
+        "khalti janet"
+      ],
+      "title_en": "Janet's Pillow Joke & the Open Front Door",
+      "title_fr": "L'oreiller de Janet et la porte restée ouverte"
+    },
+    {
+      "characters": [
+        "Slimen",
+        "Zina"
+      ],
+      "end_sec": 697,
+      "location": "Slimen & Zina's Bedroom (Ennasr House)",
+      "start_sec": 661,
+      "summary_en": "Zina tells Slimen she dreamt that Sboui burst into their bedroom holding four baguettes, and Slimen teases her for having a fixation on his family. Zina then asks him to remind her to book a weekend stay at a seaside hotel next week.",
+      "summary_fr": "Zina raconte à Slimen qu'elle a rêvé que Sboui entrait dans leur chambre avec quatre baguettes, et Slimen la taquine sur sa fixation envers sa famille. Zina lui demande ensuite de lui rappeler de réserver un week-end dans un hôtel au bord de la mer.",
+      "tags": [
+        "dream",
+        "baguettes",
+        "fixation",
+        "seaside hotel",
+        "weekend",
+        "rêve",
+        "hôtel",
+        "حلم",
+        "باقات",
+        "أوتيل",
+        "week-end",
+        "7elm"
+      ],
+      "title_en": "Zina's Baguette Dream & Hotel Getaway Plan",
+      "title_fr": "Le rêve des baguettes et le week-end à l'hôtel"
+    },
+    {
+      "characters": [
+        "Fadhila",
+        "Kalthoum"
+      ],
+      "end_sec": 748,
+      "location": "Living Room (Ennasr House)",
+      "start_sec": 698,
+      "summary_en": "Kalthoum refuses the idea of shopping at the Sunday market and announces she already made a reservation for a hotel brunch. When Fadhila urges her to eat breakfast at home instead, Kalthoum explains that brunch combines breakfast and lunch—not brioche.",
+      "summary_fr": "Kalthoum rejette l'idée d'aller au marché du dimanche et annonce qu'elle a déjà réservé un brunch à l'hôtel. Comme Fadhila lui propose de déjeuner à la maison, Kalthoum lui explique ce qu'est un brunch, entre petit-déjeuner et déjeuner.",
+      "tags": [
+        "brunch",
+        "Sunday market",
+        "hotel reservation",
+        "brioche",
+        "marché du dimanche",
+        "سوق الأحد",
+        "كلثوم",
+        "برانش",
+        "فطور الصباح",
+        "kalthoum"
+      ],
+      "title_en": "Kalthoum Plans a Hotel Brunch",
+      "title_fr": "Kalthoum prévoit un brunch à l'hôtel"
+    },
+    {
+      "characters": [
+        "Slimen",
+        "Zina",
+        "Kalthoum",
+        "Fadhila"
+      ],
+      "end_sec": 858,
+      "location": "Living Room / Kitchen (Ennasr House)",
+      "start_sec": 751,
+      "summary_en": "Slimen greets his mother-in-law Kalthoum with exaggerated warmth, claiming her family is sweeter than pure honey. When Fadhila tells him Janet is still occupying the bathroom so he must wash in the kitchen, Zina reminds him she warned him to build three or four bathrooms, while Kalthoum turns down Zina's request to join her private brunch.",
+      "summary_fr": "Slimen accueille sa belle-mère Kalthoum avec un enthousiasme exagéré. Apprenant que Janet occupe la salle de bain, il doit se laver à la cuisine, ce qui pousse Zina à lui rappeler qu'elle voulait plusieurs salles de bain, tandis que Kalthoum refuse d'emmener Zina à son brunch.",
+      "tags": [
+        "mother-in-law",
+        "bathroom shortage",
+        "kitchen sink",
+        "brunch",
+        "belle-mère",
+        "salle de bain",
+        "نسيبتي",
+        "كوجينة",
+        "بانو",
+        "عسل حر",
+        "nsibti"
+      ],
+      "title_en": "Slimen Welcomes Kalthoum & Bathroom Shortage",
+      "title_fr": "Accueil chaleureux de Slimen et manque de salles de bain"
+    },
+    {
+      "characters": [
+        "Azza",
+        "Janet",
+        "Sboui"
+      ],
+      "end_sec": 949,
+      "location": "Living Room (Ennasr House)",
+      "start_sec": 870,
+      "summary_en": "Azza admires how peaceful and quiet Slimen's Ennasr villa and neighborhood are compared to their noisy home. Janet floats the idea of advancing money to Slimen or finding a place nearby or upstairs close to where Sboui works, prompting Sboui to worry she plans to move in with them.",
+      "summary_fr": "Azza admire le calme de la villa et du quartier d'Ennasr comparé au vacarme de leur ancienne maison. Janet évoque l'idée d'avancer de l'argent à Slimen ou de s'installer à proximité près du travail de Sboui, ce qui inquiète ce dernier.",
+      "tags": [
+        "quiet neighborhood",
+        "Ennasr villa",
+        "moving nearby",
+        "loan",
+        "quartier calme",
+        "فيلا",
+        "الحومة",
+        "دار رايضة",
+        "فلوس",
+        "عزة وجنات",
+        "7ouma"
+      ],
+      "title_en": "Praising the Quiet Villa & Moving Nearby",
+      "title_fr": "Éloge du quartier calme et projet d'emménagement"
+    },
+    {
+      "characters": [
+        "Slimen",
+        "Zina",
+        "Fadhila",
+        "Sboui"
+      ],
+      "end_sec": 1029,
+      "location": "Living Room / Entryway (Ennasr House)",
+      "start_sec": 949,
+      "summary_en": "Slimen teases Zina for taking an hour to get dressed and put on makeup while her mother waits hungry. After Fadhila reveals Sboui slept in the entryway and Sboui complains he couldn't find a breeze, Slimen mocks Sboui's belly using Archimedes' principle—whom Sboui thinks is a soccer player—coining 'la poussée de Sboui.'",
+      "summary_fr": "Slimen taquine Zina sur le temps qu'elle met à se maquiller pendant que sa mère attend à jeun. Quand Fadhila explique que Sboui a dormi dans l'entrée faute de courant d'air, Slimen se moque de son ventre en invoquant Archimède—que Sboui prend pour un footballeur—et invente « la poussée de Sboui ».",
+      "tags": [
+        "Archimedes",
+        "la poussée de Sboui",
+        "soccer joke",
+        "makeup",
+        "entryway",
+        "Archimède",
+        "السقيفة",
+        "أرخميدس",
+        "نسمة",
+        "كرش السبوعي",
+        "archimede"
+      ],
+      "title_en": "Archimedes Joke & 'La Poussée de Sboui'",
+      "title_fr": "Blague d'Archimède et « la poussée de Sboui »"
+    },
+    {
+      "characters": [
+        "Kalthoum",
+        "Zina"
+      ],
+      "end_sec": 1052,
+      "location": "Living Room (Ennasr House)",
+      "start_sec": 1032,
+      "summary_en": "Kalthoum secretly speaks on the phone, telling someone to take a taxi in half an hour to the address she wrote down and wait outside instead of coming inside. Just as she hangs up, she turns to Zina to tell her something.",
+      "summary_fr": "Kalthoum passe un appel discret en demandant à son interlocuteur de prendre un taxi dans une demi-heure jusqu'à son adresse et de l'attendre dehors sans entrer. En raccrochant, elle s'adresse à Zina.",
+      "tags": [
+        "secret phone call",
+        "taxi",
+        "address",
+        "secret date",
+        "appel secret",
+        "adresse",
+        "تليفون",
+        "تاكسي",
+        "كلثوم",
+        "زينوبة",
+        "kalthoum taxi"
+      ],
+      "title_en": "Kalthoum's Secret Phone Call",
+      "title_fr": "L'appel secret de Kalthoum"
+    }
+  ],
+  "summary": "Verified and corrected slice 1/3 (00:00-17:36) of Choufli Hal S2008E25 with 200 lines and 12 scenes."
+}
