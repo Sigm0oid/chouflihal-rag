@@ -1,0 +1,543 @@
+{
+  "lines": [
+    {
+      "end_sec": 7,
+      "speaker": "Slimen",
+      "start_sec": 0,
+      "text": "Oui دلندة؟ هاه؟ Professeur بن عمر؟ قلتلوا أنا هوني؟ باهي، عدّيهولي."
+    },
+    {
+      "end_sec": 11,
+      "speaker": "Dalenda",
+      "start_sec": 8,
+      "text": "أهو معاك. تفضل."
+    },
+    {
+      "end_sec": 22,
+      "speaker": "Client",
+      "start_sec": 11,
+      "text": "Merci. اسمع mademoiselle، أنا نحب ديما ناخو الـ rendez-vous متاعي آخر وقت، خاطر منعرش كل يوم programmeـي شنوة، وزيد منحبش نستنى."
+    },
+    {
+      "end_sec": 25,
+      "speaker": "Dalenda",
+      "start_sec": 22,
+      "text": "الله يبارك لالة."
+    },
+    {
+      "end_sec": 26,
+      "speaker": "Client",
+      "start_sec": 25,
+      "text": "هاذوما ليك إنتِ."
+    },
+    {
+      "end_sec": 29,
+      "speaker": "Dalenda",
+      "start_sec": 26,
+      "text": "آه لا، هاذوما ما يلزمونيش."
+    },
+    {
+      "end_sec": 38,
+      "speaker": "Client",
+      "start_sec": 29,
+      "text": "أوه، سامحني! ما قصدتش، c'était juste un petit cadeau. Bon، حتّى أو نكلّمك للـ rendez-vous، باهي؟ بالسلامة!"
+    },
+    {
+      "end_sec": 43,
+      "speaker": "Slimen",
+      "start_sec": 39,
+      "text": "ياخي عطاتك قهوتك وإنتِ قلت لا؟"
+    },
+    {
+      "end_sec": 46,
+      "speaker": "Dalenda",
+      "start_sec": 43,
+      "text": "أنا الفازات هاذم ما نحبّهمش."
+    },
+    {
+      "end_sec": 50,
+      "speaker": "Slimen",
+      "start_sec": 46,
+      "text": "أيهيه... قولّي ياخي قدّاش عطاتك juste بش نعرفو كهو؟"
+    },
+    {
+      "end_sec": 52,
+      "speaker": "Dalenda",
+      "start_sec": 50,
+      "text": "عشرة لاف."
+    },
+    {
+      "end_sec": 65,
+      "speaker": "Slimen",
+      "start_sec": 53,
+      "text": "عشرة لاف وما خذيتهمش؟ إيه، bravo، هكّاك نحبّك! حتى أنا زادة وقت اللّي قلتولي... معناتها في بلاصتك، ما هزّيت حتى ملّيم أزرق من عند patient."
+    },
+    {
+      "end_sec": 68,
+      "speaker": "Dalenda",
+      "start_sec": 65,
+      "text": "Bien sûr، هذاك اللّي يلزم."
+    },
+    {
+      "end_sec": 70,
+      "speaker": "Slimen",
+      "start_sec": 68,
+      "text": "إيه وتعرف علاش؟"
+    },
+    {
+      "end_sec": 71,
+      "speaker": "Dalenda",
+      "start_sec": 70,
+      "text": "علاش؟"
+    },
+    {
+      "end_sec": 77,
+      "speaker": "Slimen",
+      "start_sec": 71,
+      "text": "خاطر حتى patient ما عطاني قهوتي! كي يكون... رشوة لا!"
+    },
+    {
+      "end_sec": 79,
+      "speaker": "Slimen",
+      "start_sec": 77,
+      "text": "دلندة!"
+    },
+    {
+      "end_sec": 80,
+      "speaker": "Dalenda",
+      "start_sec": 79,
+      "text": "Oui docteur."
+    },
+    {
+      "end_sec": 85,
+      "speaker": "Slimen",
+      "start_sec": 80,
+      "text": "هاني ماشي للدار، عندي urgence وراجع."
+    },
+    {
+      "end_sec": 88,
+      "speaker": "Dalenda",
+      "start_sec": 85,
+      "text": "باهي."
+    },
+    {
+      "end_sec": 92,
+      "speaker": "Slimen",
+      "start_sec": 89,
+      "text": "قالّك تقرمش في الفحم!"
+    },
+    {
+      "end_sec": 96,
+      "speaker": "Fadhila",
+      "start_sec": 92,
+      "text": "لا خلّيت صابون لا dentifrice، وإنتِ باقي جيعانة وتتشهّى؟"
+    },
+    {
+      "end_sec": 104,
+      "speaker": "Slimen",
+      "start_sec": 96,
+      "text": "هاه، شنوّة؟ هاك اللّي مازال تو عاد! تو بربي قولّي، راجلك طبيب وإنتِ مازلت تّبّع في الخرافات تاع ناس بكري؟"
+    },
+    {
+      "end_sec": 109,
+      "speaker": "Zina",
+      "start_sec": 104,
+      "text": "بربي يزّيني، مادام ما جرّبتش الوحم شتفهم منّو إنتِ!"
+    },
+    {
+      "end_sec": 113,
+      "speaker": "Slimen",
+      "start_sec": 109,
+      "text": "بربي قولّي يمّي، الوحم هذايا جاك صعيب إنتِ زادة؟"
+    },
+    {
+      "end_sec": 122,
+      "speaker": "Fadhila",
+      "start_sec": 113,
+      "text": "وليدي وحم بكري مش كيما وحم توّة، قلّو دليع! أنا في أسبوعي ما حسّيتوش، تحلّتلي الشهية للماكلة."
+    },
+    {
+      "end_sec": 126,
+      "speaker": "Fadhila",
+      "start_sec": 122,
+      "text": "أمّا إنتِ يا وليدي لا خلّيت فيّا لا جهد ولا جواهجي."
+    },
+    {
+      "end_sec": 131,
+      "speaker": "Zina",
+      "start_sec": 126,
+      "text": "بربي قولّي سلومة، ياخي على قد ما تبدّل حوايج، باقي ريحتك هكّا ما تنطاقش؟"
+    },
+    {
+      "end_sec": 140,
+      "speaker": "Slimen",
+      "start_sec": 132,
+      "text": "إيه، تشفّش كيما خلّيتني! توة جاي نجري ومخلّي الـ cabinet متاعي وحدو، بش سيادتك إنتِ تتزغّب منّي؟"
+    },
+    {
+      "end_sec": 144,
+      "speaker": "Zina",
+      "start_sec": 140,
+      "text": "وه، أمّا بجلت راه! أم أولادك ولّا الـ clientـات متاعك؟"
+    },
+    {
+      "end_sec": 153,
+      "speaker": "Slimen",
+      "start_sec": 144,
+      "text": "أم أولادي bien sûr! بربي ما تنساش بش تقول للطبيب، يا ندرى ها الوحم هذايا بالصابون والفحم مازال موضة ولّا لا؟"
+    },
+    {
+      "end_sec": 160,
+      "speaker": "Fadhila",
+      "start_sec": 155,
+      "text": "أوووه، نسّيتني في الفطور على الـ gaz!"
+    },
+    {
+      "end_sec": 165,
+      "speaker": "Zina",
+      "start_sec": 160,
+      "text": "Allô؟ عالسلامة docteur، مدام الابيض معاك."
+    },
+    {
+      "end_sec": 169,
+      "speaker": "Zina",
+      "start_sec": 165,
+      "text": "À bon؟ Grossesse nerveuse؟"
+    },
+    {
+      "end_sec": 174,
+      "speaker": "Zina",
+      "start_sec": 169,
+      "text": "ياخي مش قلتلي... مؤشرات حبالة كهو؟ فهمت، فهمت."
+    },
+    {
+      "end_sec": 179,
+      "speaker": "Zina",
+      "start_sec": 174,
+      "text": "C'est pas grave, c'est pas grave. بالسلامة."
+    },
+    {
+      "end_sec": 182,
+      "speaker": "Fadhila",
+      "start_sec": 179,
+      "text": "هاه، شقالك الطبيب؟"
+    },
+    {
+      "end_sec": 188,
+      "speaker": "Zina",
+      "start_sec": 182,
+      "text": "آآ... لاباس لاباس، قالّي ارتاح، ويدّك لراسك ما تهزّهاش."
+    },
+    {
+      "end_sec": 195,
+      "speaker": "Fadhila",
+      "start_sec": 188,
+      "text": "أنا رايي بدّلو ها الطبيب، على خاطر تقول عليه يتشمّت فيّا."
+    },
+    {
+      "end_sec": 208,
+      "speaker": "Azza",
+      "start_sec": 205,
+      "text": "تفضّل، إش تحب؟"
+    },
+    {
+      "end_sec": 211,
+      "speaker": "Sboui",
+      "start_sec": 208,
+      "text": "نحبّك إنتِ!"
+    },
+    {
+      "end_sec": 216,
+      "speaker": "Azza",
+      "start_sec": 211,
+      "text": "À bon؟ وشبيني ما في علميش؟ مثبّت اللّي إنتِ ماكش قاعد تحلم؟"
+    },
+    {
+      "end_sec": 221,
+      "speaker": "Sboui",
+      "start_sec": 216,
+      "text": "أووه، عزّوزتي إش بيك شدّيتي فيا الحكاية كيف ما فقتش عاد؟"
+    },
+    {
+      "end_sec": 227,
+      "speaker": "Azza",
+      "start_sec": 221,
+      "text": "على خاطر بكري حسّيت روحي كي الشحّاف في وسطكم إنتِ ودلندة متاعك."
+    },
+    {
+      "end_sec": 235,
+      "speaker": "Sboui",
+      "start_sec": 227,
+      "text": "والله لا، والله لا كنّا نضحكوا عليك. بالعربية، كنت نحكيلها كيفاش حلمت بروحي عندي برشا صغار نربّي فيهم."
+    },
+    {
+      "end_sec": 242,
+      "speaker": "Azza",
+      "start_sec": 235,
+      "text": "تحب نقولك حاجة؟ ظاهرلي بش ترسّيلك تربّي في كانالو إنتِ."
+    },
+    {
+      "end_sec": 246,
+      "speaker": "Sboui",
+      "start_sec": 242,
+      "text": "أوووه عزّوزتي عيشك ما تسكّرش، راني نموت عالصغار!"
+    },
+    {
+      "end_sec": 256,
+      "speaker": "Azza",
+      "start_sec": 246,
+      "text": "وأنا ما عنديش وسع بال للصغار اللّي كيفك، وتوة سامحني عندي مسلسل يستنّى فيّا. كي ما عنديش خطيب يهنّي، عالأقلّ نحلم بيه في المسلسل."
+    },
+    {
+      "end_sec": 262,
+      "speaker": "Sboui",
+      "start_sec": 256,
+      "text": "آه يا ربي قدّاش نحبّو، تلعب بالرّيجة قبل..."
+    },
+    {
+      "end_sec": 269,
+      "speaker": "Sboui",
+      "start_sec": 262,
+      "text": "...ومن بعد، حتى الصغار بالمرج!"
+    },
+    {
+      "end_sec": 274,
+      "speaker": "Slimen",
+      "start_sec": 269,
+      "text": "هيا زينب، اشرب هذا، تو بقدرة ربي تتفرهد."
+    },
+    {
+      "end_sec": 285,
+      "speaker": "Zina",
+      "start_sec": 274,
+      "text": "أووه، بربي يزّيني م الزهر والسكر. جيبلي كاس jus، وشوف تلقاليش حاجة حلوة، نحسّ في روحي ياسر فاشلة."
+    },
+    {
+      "end_sec": 291,
+      "speaker": "Sboui",
+      "start_sec": 285,
+      "text": "لطف عليك أختي زينب، اسألني أنا نقولك، الواحد ش يحسّ كي يبدا جيعان..."
+    },
+    {
+      "end_sec": 294,
+      "speaker": "Slimen",
+      "start_sec": 291,
+      "text": "اسكت، اسكت!"
+    },
+    {
+      "end_sec": 301,
+      "speaker": "Slimen",
+      "start_sec": 294,
+      "text": "آيا زينب، علاش تحبّ إنتِ تفسّد العشاء متاعك؟ هاو أمّي بش تسخّنلنا الـ rôti متاع البارح."
+    },
+    {
+      "end_sec": 306,
+      "speaker": "Zina",
+      "start_sec": 301,
+      "text": "بربي يزّيني مالبايت."
+    },
+    {
+      "end_sec": 314,
+      "speaker": "Zina",
+      "start_sec": 306,
+      "text": "سلومة، أمان، اخطف روحك للمنار، جيبلي pizza ولّا lasagne. عرفت من عند شكون؟"
+    },
+    {
+      "end_sec": 316,
+      "speaker": "Slimen",
+      "start_sec": 314,
+      "text": "لا ما عرفتش."
+    },
+    {
+      "end_sec": 320,
+      "speaker": "Sboui",
+      "start_sec": 316,
+      "text": "إيه، أنا نعرف! أعطيني نشري معاك سيدي خويا، حتى أنا تشهّيت الـ lasagne."
+    },
+    {
+      "end_sec": 328,
+      "speaker": "Slimen",
+      "start_sec": 321,
+      "text": "بربي شنوّة توّة؟ شوّة سيدي، إنتِ زادة تتوحّم؟ أيا مانيش ناقصك راهو! بربي قولّي، إنتِ ش تعمل هنا الساعة ش تعمل؟ ما مشيتش للـ studio متاعك؟"
+    },
+    {
+      "end_sec": 337,
+      "speaker": "Sboui",
+      "start_sec": 329,
+      "text": "شنوّة ش نعمل؟ جيت بش ناخو عشاي! وبش نقولك حاجة زادة، سايّر حاجة... نسيت. نساها هكّ نساها. توا كي نتذكّر نقولّك."
+    },
+    {
+      "end_sec": 339,
+      "speaker": "Fadhila",
+      "start_sec": 337,
+      "text": "زينوبة، شوف!"
+    },
+    {
+      "end_sec": 344,
+      "speaker": "Fadhila",
+      "start_sec": 339,
+      "text": "بش تعرفو شنوّة ها اللّي تتفرّجوا فيه، تسكّر عليّا يا ولدي، ما توحّمناش على قرد زادة!"
+    },
+    {
+      "end_sec": 346,
+      "speaker": "Slimen",
+      "start_sec": 344,
+      "text": "عندك الحق يمّي، والله نسيت."
+    },
+    {
+      "end_sec": 348,
+      "speaker": "Fadhila",
+      "start_sec": 346,
+      "text": "شوف شلقيت!"
+    },
+    {
+      "end_sec": 353,
+      "speaker": "Zina",
+      "start_sec": 349,
+      "text": "يا أمّي فضيلة! ريتك مازلت مخبّيتهم عندك؟ ما أحلاهم، يقتلوا يقتلوا يقتلوا!"
+    },
+    {
+      "end_sec": 356,
+      "speaker": "Zina",
+      "start_sec": 353,
+      "text": "أمّا خسارة الكلّهم تاع بنات، فاطمة وأماني، إن شاء الله ما نحتاجولهمش ونشريو الجديد."
+    },
+    {
+      "end_sec": 358,
+      "speaker": "Slimen",
+      "start_sec": 356,
+      "text": "علاش يا أمّي علاش ها المصروف الزايد؟"
+    },
+    {
+      "end_sec": 360,
+      "speaker": "Fadhila",
+      "start_sec": 358,
+      "text": "يا وليدي إن شاء الله يجينا ولد ونشريولو حوايج أولاد!"
+    }
+  ],
+  "scenes": [
+    {
+      "characters": [
+        "Slimen",
+        "Dalenda",
+        "Client"
+      ],
+      "end_sec": 88,
+      "location": "Slimen's Clinic (Cabinet & Reception)",
+      "start_sec": 0,
+      "summary_en": "Slimen answers a call from Dalenda putting Professeur Ben Amor through, while at reception a demanding female client asks to always book last-minute appointments and tries to slip Dalenda a 10-dinar tip (\"kahwa\"). Dalenda refuses the gift on principle, earning praise from Slimen—who hypocritically jokes that he never took a bribe only because no patient ever offered him his coffee money—before hurrying home for a family emergency.",
+      "summary_fr": "Slimen prend un appel du professeur Ben Amor transféré par Dalenda, tandis qu'à l'accueil une patiente exigeante demande des rendez-vous de dernière minute et tente de donner un pourboire de 10 dinars à Dalenda. Dalenda refuse par principe, ce qui lui vaut les félicitations de Slimen — qui plaisante hypocritement en disant qu'il n'a jamais accepté de pot-de-vin simplement parce qu'aucun patient ne lui a jamais offert de café — avant de partir en urgence chez lui.",
+      "tags": [
+        "Slimen",
+        "Dalenda",
+        "clinic",
+        "cabinet",
+        "rendez-vous",
+        "tip",
+        "bribe",
+        "kahwa",
+        "رشوة",
+        "قهوة",
+        "عشرة لاف",
+        "دلندة",
+        "سليمان",
+        "rachwa",
+        "qahwa"
+      ],
+      "title_en": "Dalenda Refuses a Client's Tip at the Clinic",
+      "title_fr": "Dalenda refuse le pourboire d'une cliente au cabinet"
+    },
+    {
+      "characters": [
+        "Slimen",
+        "Fadhila",
+        "Zina"
+      ],
+      "end_sec": 195,
+      "location": "Slimen's House (Living Room)",
+      "start_sec": 89,
+      "summary_en": "Slimen rushes home to find Zina having bizarre pregnancy-like cravings—crunching charcoal and eating soap and toothpaste—while complaining that Slimen smells unbearable despite changing clothes. When Fadhila hurries to check the food on the gas stove, Zina answers a phone call from her doctor who informs her it is a phantom pregnancy (grossesse nerveuse), a diagnosis Zina hides from Fadhila by pretending the doctor simply told her to rest.",
+      "summary_fr": "Slimen rentre précipitamment chez lui et découvre que Zina a d'étranges envies de grossesse — croquer du charbon, du savon et du dentifrice — tout en se plaignant de l'odeur de Slimen malgré ses vêtements propres. Pendant que Fadhila court vérifier le repas sur le gaz, Zina reçoit un appel de son médecin lui annonçant une grossesse nerveuse, vérité qu'elle cache à Fadhila en prétendant qu'on lui a juste conseillé du repos.",
+      "tags": [
+        "Zina",
+        "Slimen",
+        "Fadhila",
+        "grossesse nerveuse",
+        "phantom pregnancy",
+        "cravings",
+        "charcoal",
+        "soap",
+        "الوحم",
+        "فحم",
+        "صابون",
+        "زينة",
+        "فضيلة",
+        "w7am",
+        "fa7m"
+      ],
+      "title_en": "Zina's Strange Cravings and Secret Phantom Pregnancy Call",
+      "title_fr": "Les envies étranges de Zina et l'appel secret sur sa grossesse nerveuse"
+    },
+    {
+      "characters": [
+        "Sboui",
+        "Azza"
+      ],
+      "end_sec": 269,
+      "location": "Janet's / Azza's House (Living Room)",
+      "start_sec": 200,
+      "summary_en": "With upbeat music playing, Sboui visits Azza to confess his love and apologize after she felt ignored like an outsider between him and Dalenda earlier. He explains he was only telling Dalenda about his dream of raising many children, but an irritated Azza mocks him, says he will end up raising a pet instead, and dismisses him to go watch her TV series, leaving Sboui dramatically lamenting.",
+      "summary_fr": "Sur fond de musique, Sboui rend visite à Azza pour lui déclarer son amour et s'excuser après qu'elle s'est sentie mise à l'écart entre lui et Dalenda. Il explique qu'il parlait simplement à Dalenda de son rêve d'élever beaucoup d'enfants, mais Azza, agacée, se moque de lui et l'éconduit pour aller regarder son feuilleton, laissant Sboui se lamenter.",
+      "tags": [
+        "Sboui",
+        "Azza",
+        "love",
+        "jealousy",
+        "children",
+        "TV series",
+        "السبوعي",
+        "عزة",
+        "صغار",
+        "مسلسل",
+        "دلندة",
+        "sboui",
+        "azza",
+        "sghar"
+      ],
+      "title_en": "Sboui Tries to Make Up with a Jealous Azza",
+      "title_fr": "Sboui tente de se réconcilier avec Azza jalouse"
+    },
+    {
+      "characters": [
+        "Slimen",
+        "Zina",
+        "Sboui",
+        "Fadhila"
+      ],
+      "end_sec": 360,
+      "location": "Slimen's House (Living / Dining Room)",
+      "start_sec": 269,
+      "summary_en": "Slimen offers Zina orange blossom water with sugar to revive her, but she rejects yesterday's leftover roast and begs him to drive to El Menzah for pizza or lasagne, prompting a hungry Sboui to chime in with his own lasagne craving while forgetting what he came to tell Slimen. Fadhila warns them not to watch monkeys on TV during pregnancy cravings, then brings out baby clothes she saved from Amani and Fatma while excitedly hoping for a baby boy.",
+      "summary_fr": "Slimen propose de l'eau de fleur d'oranger sucrée à Zina qui se sent faible, mais elle refuse le rôti de la veille et lui demande d'aller chercher une pizza ou des lasagnes au Manar, tandis que Sboui réclame aussi des lasagnes et oublie ce qu'il voulait dire à Slimen. Fadhila les met en garde contre ce qu'ils regardent à la télé pendant les envies de grossesse, puis sort d'anciens vêtements de bébé gardés d'Amani et Fatma en espérant un garçon.",
+      "tags": [
+        "Slimen",
+        "Zina",
+        "Sboui",
+        "Fadhila",
+        "lasagne",
+        "pizza",
+        "rôti",
+        "baby clothes",
+        "Amani",
+        "Fatma",
+        "الزهر والسكر",
+        "حوايج صغار",
+        "فاطمة وأماني",
+        "المنار",
+        "el manar"
+      ],
+      "title_en": "Zina Craves Lasagne and Fadhila Brings Out Old Baby Clothes",
+      "title_fr": "Zina a envie de lasagnes et Fadhila sort de vieux vêtements de bébé"
+    }
+  ]
+}

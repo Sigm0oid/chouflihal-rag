@@ -1,8 +1,8 @@
 {
-  "parsed_episodes": 102,
+  "parsed_episodes": 106,
   "missing_episodes": [],
-  "total_lines": 26850,
-  "total_words": 109156,
+  "total_lines": 27689,
+  "total_words": 110367,
   "low_coverage": [
     {
       "episode_code": "S2005E04",
@@ -633,6 +633,24 @@
       "speech_line_count": 104,
       "word_count": 249,
       "coverage_pct": 100.0
+    },
+    {
+      "episode_code": "S2005E10",
+      "video_id": "avDfRV9DqPg",
+      "duration_sec": 1900,
+      "line_count": 102,
+      "speech_line_count": 63,
+      "word_count": 184,
+      "coverage_pct": 99.9
+    },
+    {
+      "episode_code": "S2005E25",
+      "video_id": "83eeVvokCEY",
+      "duration_sec": 2387,
+      "line_count": 118,
+      "speech_line_count": 79,
+      "word_count": 174,
+      "coverage_pct": 99.9
     }
   ],
   "episodes": [
@@ -1552,6 +1570,42 @@
       "line_count": 204,
       "speech_line_count": 104,
       "word_count": 249,
+      "coverage_pct": 100.0
+    },
+    {
+      "episode_code": "S2005E10",
+      "video_id": "avDfRV9DqPg",
+      "duration_sec": 1900,
+      "line_count": 102,
+      "speech_line_count": 63,
+      "word_count": 184,
+      "coverage_pct": 99.9
+    },
+    {
+      "episode_code": "S2005E25",
+      "video_id": "83eeVvokCEY",
+      "duration_sec": 2387,
+      "line_count": 118,
+      "speech_line_count": 79,
+      "word_count": 174,
+      "coverage_pct": 99.9
+    },
+    {
+      "episode_code": "S2007E01",
+      "video_id": "jlk3QLKB-Qk",
+      "duration_sec": 2314,
+      "line_count": 213,
+      "speech_line_count": 171,
+      "word_count": 478,
+      "coverage_pct": 100.0
+    },
+    {
+      "episode_code": "SP01",
+      "video_id": "V139ksZwcCA",
+      "duration_sec": 6611,
+      "line_count": 406,
+      "speech_line_count": 171,
+      "word_count": 375,
       "coverage_pct": 100.0
     }
   ]
