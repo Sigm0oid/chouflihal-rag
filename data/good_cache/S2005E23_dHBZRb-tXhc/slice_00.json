@@ -1,0 +1,1203 @@
+{
+  "lines": [
+    {
+      "clean_text": "شوف شوف شوف شوفلي حل، شوفلي حل، شوف شوف",
+      "id": 1,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "شوف شوفلي حل، شوفلي حل، شوف شوف شوف شوفلي",
+      "id": 2,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "حل، شوفلي حل، شوف شوف شوف شوفلي",
+      "id": 3,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "حل",
+      "id": 4,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "شوف شوفلي حل، شوفلي حل، شوف شوفلي حل",
+      "id": 6,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "شوفلي حل، شوف شوفلي حل، شوفلي حل",
+      "id": 7,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "شوف شوفلي",
+      "id": 8,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "حل، شوف شوف شوف شوفلي حل، شوفلي حل، شوف",
+      "id": 10,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "شوف شوف شوفلي حل، شوفلي حل، شوف شوف شوف",
+      "id": 11,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "شوفلي حل، شوفلي حل، شوف شوف شوف شوفلي",
+      "id": 12,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "حل",
+      "id": 13,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "شوف شوفلي حل، شوفلي حل",
+      "id": 15,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "شوف شوفلي حل، شوفلي حل",
+      "id": 16,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "شوف شوفلي حل، شوفلي",
+      "id": 17,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "حل، شوفلي",
+      "id": 18,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "حل",
+      "id": 19,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "هوك تشوف",
+      "id": 20,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "إيه مالا آه",
+      "id": 21,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "علاها، ويني عزّة؟ آه جاية، يعيشك، سلامتها حقّا.",
+      "id": 22,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "ريتوا البلاد كيفاش تعبّات بـ les moutons؟ شنوّة...",
+      "id": 23,
+      "speaker": "Zina"
+    },
+    {
+      "clean_text": "les moutons هاذم؟ واه علاش ياختي فضيلة واه؟",
+      "id": 24,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "العيد الكبير قرّب ياختي، نسيت أعيادنا",
+      "id": 25,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "وعاداتنا؟ يا بنتي ما نسيتش أعيادنا",
+      "id": 26,
+      "speaker": "Zina"
+    },
+    {
+      "clean_text": "وعاداتنا ونعرف العيد الكبير قرّب، أنا نحكي",
+      "id": 27,
+      "speaker": "Zina"
+    },
+    {
+      "clean_text": "على التبعبيع، في الـ système متاعي ما عادش نجم نرقد أنا،",
+      "id": 28,
+      "speaker": "Zina"
+    },
+    {
+      "clean_text": "كل balcon يبعبع، voilà، حتى دوجة تسكن في",
+      "id": 29,
+      "speaker": "Zina"
+    },
+    {
+      "clean_text": "cité راقية، الناس يشريو علالش نهار العيد و",
+      "id": 30,
+      "speaker": "Zina"
+    },
+    {
+      "clean_text": "مذبوحين زادة! أنا الحق فدّيت من حوسة العيد. هي...",
+      "id": 31,
+      "speaker": "Zina"
+    },
+    {
+      "clean_text": "الحوسة اللي تحكي عليها زينة تاع القومة تاع الـ",
+      "id": 32,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "11، اللي تقوم تلقى الدوارة مغسولة",
+      "id": 33,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "والقلاية على الكاز! مانيش نحكي على الحوسة،",
+      "id": 34,
+      "speaker": "Zina"
+    },
+    {
+      "clean_text": "نحكي على العلوش فين باش نحطّوه! ياخي",
+      "id": 35,
+      "speaker": "Zina"
+    },
+    {
+      "clean_text": "نسيتوا عام ناول؟ نسيتوا كشعير رمى روحو من",
+      "id": 36,
+      "speaker": "Zina"
+    },
+    {
+      "clean_text": "الـ balcon؟ اسمع كان تحبّوا تحطّوا العلوش",
+      "id": 37,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "بحذايا في الـ studio متاعي أنا راني ما نقلقش. يا",
+      "id": 38,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "السبوعي إنت تستحمل ريحة العلوش؟ لا قول",
+      "id": 39,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "العلوش كيفاش باش يبات يشم ريحة كلاصتك",
+      "id": 40,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "وصباطك! آه يا سليمان يزّي من الفذلكة إنت",
+      "id": 41,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "وأخوك، هه أخوك! اسمعوا راهو ما تنساوش علوش",
+      "id": 42,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "السنا فيه موسم زيادة لعزّة. شنوّة ها؟ ملّا",
+      "id": 43,
+      "speaker": "Zina"
+    },
+    {
+      "clean_text": "موسم! ياخي هما مخطوبين باش نعملولهم موسم؟",
+      "id": 44,
+      "speaker": "Zina"
+    },
+    {
+      "clean_text": "لا لا أعطينا كلمتنا، كإنّا خطبنا، على أقلّ",
+      "id": 45,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "بالباب الواطي يلزمنا نحيو فخذ نخلّيوه لعزّة.",
+      "id": 46,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "كيفاش يا أمي؟ العلوش أنا يتكلّف لي",
+      "id": 47,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "بك الحسبة، نعطي شطرُه لجنّات؟ سيدي خويا،",
+      "id": 48,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "أمي قالتلك مش لخالتك جنّات، لعزّة! وكان كدّك تخلّص",
+      "id": 49,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "هذاكا... هاك خوذ، هات 100 دينار وخوذ الفخذ",
+      "id": 50,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "بالكرومة!",
+      "id": 51,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "بيعه عليك!",
+      "id": 52,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "سلامتها عزوزتي!",
+      "id": 53,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "مسيكم بالخير، سامحوني كان وخّرت شوية كنت",
+      "id": 54,
+      "speaker": "Azza"
+    },
+    {
+      "clean_text": "نغسل في",
+      "id": 55,
+      "speaker": "Azza"
+    },
+    {
+      "clean_text": "الماعون. يا ميمة مرحبا بيك في كل وقت، راك",
+      "id": 56,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "مولات الدار. يعيّشك يامّي... كنّا نحكيو عليك",
+      "id": 57,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "وعلوش متاع العيد وعصبانه، اسمع ما نزيدش",
+      "id": 58,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "نفكّرك ونوصّيك نهار العيد الحوسة بحذايا. تهنّى",
+      "id": 59,
+      "speaker": "Azza"
+    },
+    {
+      "clean_text": "أمي فضيلة، من السبعة تاع الصباح نبدا بحذاك،",
+      "id": 60,
+      "speaker": "Azza"
+    },
+    {
+      "clean_text": "نحضّر قضيّة العصبان ونمضّي السكاكين ونبّعش...",
+      "id": 61,
+      "speaker": "Azza"
+    },
+    {
+      "clean_text": "عطيني الكرشة والدوارة نورّيك فيها! ردّ بالك",
+      "id": 62,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "عزّة، ماك تعرف الكرشة والدوارة أكبر",
+      "id": 63,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "امتحان تعملو الحماة للكنّة! خسارة هذا",
+      "id": 64,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "امتحان زينوبة ما توفّقتش فيه، دخلت",
+      "id": 65,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "بالكتف!",
+      "id": 66,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "Bravo!",
+      "id": 67,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "على عزّة جابت البيت مفرّش في التلفزة سهرة...",
+      "id": 68,
+      "speaker": "Zina"
+    },
+    {
+      "clean_text": "ياخي باش تقعدي معاهم بحذانا ولا أنا وائل",
+      "id": 69,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "الكفوري؟",
+      "id": 70,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "يتفرّج!",
+      "id": 71,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "أكاديمي، OK، وإنت...",
+      "id": 72,
+      "speaker": "Zina"
+    },
+    {
+      "clean_text": "تي لا، تمشي للحمّاص تجيبلنا شوية قلوب!",
+      "id": 73,
+      "speaker": "Zina"
+    },
+    {
+      "clean_text": "باش نمشي، بعد نجي أنا في الـ studio نستنّاك",
+      "id": 74,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "باش نفرّغ تركينة",
+      "id": 75,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "للعلوش. امشي مالا السبوعي.",
+      "id": 77,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "يمشي... خوذ بالك شوية يا باجي، بشوية لا تخنقو!",
+      "id": 78,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "شنوّة سي سليمان؟ مقيّمني على الصباح باش معاك",
+      "id": 79,
+      "speaker": "Beji"
+    },
+    {
+      "clean_text": "للرحبة باش نشريلك العلوش، وأنا مسلّم في",
+      "id": 80,
+      "speaker": "Beji"
+    },
+    {
+      "clean_text": "قضيّة ولادي ومسلّم في المسيد، وإنت يدّك في",
+      "id": 81,
+      "speaker": "Beji"
+    },
+    {
+      "clean_text": "راسك ما هزّيتش، وفوق هذا الكل تتكبّر عينيك",
+      "id": 82,
+      "speaker": "Beji"
+    },
+    {
+      "clean_text": "وتتكلّم؟ امشي يا السبوعي! باهي باهي، زعمه تشكّي",
+      "id": 83,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "بروحك وإنت من الرحبة وتقول إيش بيه جاك",
+      "id": 84,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "شوية؟ السبوعي ينجّم يهزّك إنت والعلوش فوق",
+      "id": 85,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "كتافو! أمان صحّة عليك، على خاطر وصلت لباب",
+      "id": 86,
+      "speaker": "Beji"
+    },
+    {
+      "clean_text": "الدار. لا لا لا أنا لباب الدار، هيا جيبو باش",
+      "id": 87,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "نبيّتو في الـ studio! باش تبيّتو بحذا السبوعي؟ وكان",
+      "id": 88,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "يجوع في الليل ويدورلك على العلوش",
+      "id": 89,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "وياكلو؟ قول إن شاء الله العلوش ما يهجّش من",
+      "id": 90,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "شخيره!",
+      "id": 91,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "على الله مبروك، ادخل",
+      "id": 92,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "ادخل! حصيله بارك الله فيك يا باجي يا",
+      "id": 93,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "قمقوم! ديما أنا ديما، وإنت توا أمان، بعد توا باش",
+      "id": 94,
+      "speaker": "Beji"
+    },
+    {
+      "clean_text": "تمشي معايا للمسيد؟ أنا مسيد متاعك يا راجل؟ والله",
+      "id": 95,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "ما نجم عندي برشا خدمة في الـ cabinet متاعي!",
+      "id": 96,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "والله خلّي خلّي، خلّيه مرّة أخرى، في أمان الله،",
+      "id": 97,
+      "speaker": "Beji"
+    },
+    {
+      "clean_text": "خلّي مرّة",
+      "id": 98,
+      "speaker": "Beji"
+    },
+    {
+      "clean_text": "أخرى. صحّة عليك، مرحبا بيك في حوشنا، حوشنا...",
+      "id": 99,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "هو الـ studio متاعي ضيّق شوية أما مش مشكلة، فهمتني؟",
+      "id": 100,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "أنا نوعدك كل يوم نخرجك نسقيك...",
+      "id": 101,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "فهمتني؟ سبحان ربي سيدي...",
+      "id": 102,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "الكلام...",
+      "id": 103,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "أهبل استنّى!",
+      "id": 104,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "صباحك... تعرف إنت دخلت لقلبي بالنظرة الأولى، كان",
+      "id": 107,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "تقعد عاقل أقدّملك خطيبتي عزّة! قلتلك عزّة، سيب...",
+      "id": 108,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "مش هكّا إنت زادة، وفقني!",
+      "id": 109,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "يا واه يا شو...",
+      "id": 110,
+      "speaker": "Janet"
+    },
+    {
+      "clean_text": "عزّة!",
+      "id": 111,
+      "speaker": "Janet"
+    },
+    {
+      "clean_text": "نعم نانا، نزيدك قهوة؟ تزيد من الصبح تلحّي؟",
+      "id": 113,
+      "speaker": "Azza"
+    },
+    {
+      "clean_text": "ماك سمعتش بكري؟ ياخي جابوه! شكون اللي",
+      "id": 115,
+      "speaker": "Azza"
+    },
+    {
+      "clean_text": "جابوه؟ علوش العيد، محطوط في studio السبوعي! هاو",
+      "id": 116,
+      "speaker": "Azza"
+    },
+    {
+      "clean_text": "باش يقعد يبعبع عند راسي، مش ملبّاه على الـ cour",
+      "id": 117,
+      "speaker": "Azza"
+    },
+    {
+      "clean_text": "يحطّ عليهم في الـ baraque! لا يا نانا، العلوش هذا",
+      "id": 118,
+      "speaker": "Azza"
+    },
+    {
+      "clean_text": "spécial! علاش لاه spécial؟ متربّي في صالون؟",
+      "id": 119,
+      "speaker": "Janet"
+    },
+    {
+      "clean_text": "لا، يعطيونا منّو في فخذ",
+      "id": 120,
+      "speaker": "Azza"
+    },
+    {
+      "clean_text": "كامل! كامل؟ وقتاش؟ واه مش حتى يذبح؟ ياخي أنا",
+      "id": 121,
+      "speaker": "Janet"
+    },
+    {
+      "clean_text": "قلتلك قصّلو فخذ وهو حي؟ نقصد وقتاش يعني في",
+      "id": 122,
+      "speaker": "Janet"
+    },
+    {
+      "clean_text": "العيد بعد نهارين، مش كان نعرف روحي نشري",
+      "id": 123,
+      "speaker": "Janet"
+    },
+    {
+      "clean_text": "لحم ولا لا! نانا، من وقتاش نشريو اللحم احنا؟",
+      "id": 124,
+      "speaker": "Azza"
+    },
+    {
+      "clean_text": "أمان نسيت عيد عام ناول كيف عملنا مشوي؟ لا",
+      "id": 125,
+      "speaker": "Azza"
+    },
+    {
+      "clean_text": "هوني عندك الحق، وهو هذاك نهار يتنسى إنت؟",
+      "id": 126,
+      "speaker": "Janet"
+    },
+    {
+      "clean_text": "حتى من ناس الحومة يشمّوا في الريحة وماهمش",
+      "id": 127,
+      "speaker": "Janet"
+    },
+    {
+      "clean_text": "مصدّقين، دخل البيت",
+      "id": 128,
+      "speaker": "Janet"
+    },
+    {
+      "clean_text": "بمبخّر",
+      "id": 129,
+      "speaker": "Janet"
+    },
+    {
+      "clean_text": "وفخّار!",
+      "id": 130,
+      "speaker": "Janet"
+    },
+    {
+      "clean_text": "يا تبارك الله، تبارك الله، تبارك الله، هكّا",
+      "id": 132,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "رضيتك كرهبة العروسة بالرهبة والزينة! علوش",
+      "id": 133,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "علوش الحومة، تعملّو طرف حنّة يا عاد، مش",
+      "id": 134,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "الحنّة، القرّاب...",
+      "id": 135,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "يا أمي فضيلة إنت هوني من قبيلة وأنا نفركس",
+      "id": 136,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "عليك! شو ما زينو تبارك الله، ما أحلاه تبارك الله!",
+      "id": 137,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "معي... خرّجو واسرح بيه اللوطة خير...",
+      "id": 138,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "يشوف... قم بالله نحبّك...",
+      "id": 139,
+      "speaker": "Zina"
+    },
+    {
+      "clean_text": "تشوف عزّة ما عوجينش... توا... حضرت",
+      "id": 140,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "الفطور؟",
+      "id": 141,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "أخويا عمل...",
+      "id": 142,
+      "speaker": "Zina"
+    },
+    {
+      "clean_text": "تدويرة... سحور وفيسع...",
+      "id": 143,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "توا تلعبوا بالـ portable متاع أمّكم؟ يا",
+      "id": 144,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "بابا مانيش نلعب بيه، قاعدة نبعث في des",
+      "id": 145,
+      "speaker": "Amani"
+    },
+    {
+      "clean_text": "messages لصاحباتي باش نعيّد عليهم من توا!",
+      "id": 146,
+      "speaker": "Amani"
+    },
+    {
+      "clean_text": "العيد مازال نهارين ما في بالكش؟ هات لهنا،",
+      "id": 147,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "هات عيش بنتي، هات لهنا، كسّرتلي راسي وإنت...",
+      "id": 148,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "بالقبيلة أماني يا م... شوف عيش أختي الـ SMS",
+      "id": 149,
+      "speaker": "Fatma"
+    },
+    {
+      "clean_text": "صحيحة؟",
+      "id": 150,
+      "speaker": "Fatma"
+    },
+    {
+      "clean_text": "قلّي سلومة، عربنت على",
+      "id": 152,
+      "speaker": "Zina"
+    },
+    {
+      "clean_text": "الذبّاح؟ ذبّاح من؟",
+      "id": 153,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "ذبّاح! كثّر ربي كان",
+      "id": 154,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "الذبّاحة! ربي... قلّي علاش ما تذبحش إنت السنا علوشنا؟",
+      "id": 155,
+      "speaker": "Zina"
+    },
+    {
+      "clean_text": "ياخي تعرف الحكايات هاذم، علاش لاه؟ عاد",
+      "id": 156,
+      "speaker": "Zina"
+    },
+    {
+      "clean_text": "الضحيّة متسميّة عليك، وزيد إنت طبيب مش باش يصعب",
+      "id": 157,
+      "speaker": "Zina"
+    },
+    {
+      "clean_text": "عليك ذبيحة علوش! هيّا عاد بابا خلّي عندك",
+      "id": 158,
+      "speaker": "Zina"
+    },
+    {
+      "clean_text": "قليّب! قليّب؟ مش باش نلعب في الكورة أنا!",
+      "id": 159,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "إيش تقصد؟ مشني أنا ذبّاح علوش! زعما بابا تنجّم",
+      "id": 160,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "تذبحو؟ أنا ننجّم نذبحو",
+      "id": 161,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "ونسلخو ونقدّدو!",
+      "id": 162,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "زادة! أمي",
+      "id": 163,
+      "speaker": "Zina"
+    },
+    {
+      "clean_text": "فضيلة، أمي فضيلة، اجري اجري اجري عندي لك خبر!",
+      "id": 164,
+      "speaker": "Zina"
+    },
+    {
+      "clean_text": "هاو شنوّة: ولدك سليمان قرّر هو باش يذبح العلوش",
+      "id": 165,
+      "speaker": "Zina"
+    },
+    {
+      "clean_text": "السنا، ماخذ في خاطر",
+      "id": 166,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "البنات! وقتها نقول ولدي بالفم والملا!",
+      "id": 167,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "يا أمي يا أمي تسمع في كلامها؟ أنا ما قلتش هكّاكا!",
+      "id": 168,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "إيه قلت ننجّم، ننجّم،",
+      "id": 169,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "ما نحبّش! شنوّة بالسيف؟ مرّة قلتلك لا،",
+      "id": 170,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "ما نحملش، ما نحبّش! أمي ياخي علاش بابا ما يحملش",
+      "id": 171,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "الذباحة؟ صغير كان بوه الله يرحمو يشدّو",
+      "id": 172,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "بالسيف يحضر على الضحيّة، وهو عمرو ما حمل",
+      "id": 173,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "الدم! أمي وقتها",
+      "id": 174,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "هذاكا... ولا يعجبك كلام أمي، كنّا وقت الذبيحة",
+      "id": 175,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "نشدّوه بيناتنا وهو يبدا يخلّج كي فرخ",
+      "id": 176,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "الحمام! وقعد ما يحضرش على الضحيّة، الحكايات",
+      "id": 177,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "هاذوما...",
+      "id": 178,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "علوش...",
+      "id": 179,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "ادخل ادخل يا جبان، ادخل ادخل ادخل، وراس",
+      "id": 180,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "كطّه وعينك في",
+      "id": 181,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "القاعة! هكّا يا عنتر وأنا مدلّل فيك؟ هكّا خويا",
+      "id": 182,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "تخلّيه يمرغك هكّا وتحشّمني قدّام ولاد",
+      "id": 183,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "الحومة؟ تعرف يا عنتر كان ما رمّاش روحو في وسقك",
+      "id": 184,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "والله أرك... نفشخك",
+      "id": 185,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "بقرونك! وأنا مسمّيك عنتر، ما تستاهلوش!",
+      "id": 186,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "نسخ شم ده...",
+      "id": 187,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "مزندة بطرش باش تغسلو حالتو... باهي قلّي تحبّش",
+      "id": 188,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "طرف",
+      "id": 189,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "سكّر؟ باهي باهي نجيبلك، ça va؟ ابعد",
+      "id": 190,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "عليّا!",
+      "id": 191,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "ابعد غالط، زيد ثبّت، مانيش باش نقولّك على",
+      "id": 192,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "الغلطة",
+      "id": 193,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "متاعك يا",
+      "id": 194,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "ربي! أمي!",
+      "id": 195,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "ها شنوّة أحوال صحيبك؟ لاباس لاباس عليه؟ ها شنوّة؟",
+      "id": 196,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "أمي نحبّك تعطيني شوية طابع سكّر ودبّوزة الـ shampoing!",
+      "id": 197,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "استنّى استنّى ساعة، إيش تعمل بيه السكّر؟",
+      "id": 198,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "ما تقوليش باش تعطيه للعلوش! ردّ بالك راك",
+      "id": 199,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "تقضي عليه، والسكّر مش باهي للعينين! لا مش",
+      "id": 200,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "ليه هو، لـ... آه صحيبو! والـ shampoing باش نغسل",
+      "id": 201,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "بيه...",
+      "id": 202,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "صلعتك؟",
+      "id": 203,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "الـ shampoing... ماني خرجت العلوش نسرح بيه شوية",
+      "id": 204,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "ياخي عرق! شفت يا أمي، شفت ها...",
+      "id": 205,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "في نص ساعة عمل مصيبة للعلوش زاد عرّقو",
+      "id": 206,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "زبط! تعرف إنت حتى سارح ما تجيش! سليمان...",
+      "id": 207,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "أخوك صغير وعفّر عليه! نعرف واحد يعمل حـ...",
+      "id": 208,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "راس...",
+      "id": 209,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "ما...",
+      "id": 211,
+      "speaker": "Fadhila"
+    }
+  ],
+  "scenes": [
+    {
+      "characters": [
+        "Unknown"
+      ],
+      "end_sec": 131,
+      "location": "Opening Credits",
+      "start_sec": 8,
+      "summary_en": "Opening title sequence and theme song of Choufli Hal (\"شوفلي حل\").",
+      "summary_fr": "Générique d'ouverture et chanson thème de la série Choufli Hal.",
+      "tags": [
+        "Choufli Hal",
+        "شوفلي حل",
+        "générique",
+        "theme song",
+        "intro",
+        "Tunisian sitcom",
+        "musique générique",
+        "chanson choufli hal"
+      ],
+      "title_en": "Choufli Hal Opening Theme Song",
+      "title_fr": "Générique d'ouverture de Choufli Hal"
+    },
+    {
+      "characters": [
+        "Slimen",
+        "Sboui",
+        "Zina",
+        "Fadhila",
+        "Azza"
+      ],
+      "end_sec": 339,
+      "location": "Slimen's House - Living Room",
+      "start_sec": 134,
+      "summary_en": "In Slimen's living room ahead of Eid Al-Adha, Zina complains about sheep bleating on every balcony—even in upscale neighborhoods—and reminds everyone how last year's sheep Kech'ir jumped off their balcony. Sboui offers to keep the sheep in his studio while Slimen teases him about his smelly socks, and Fadhila insists on gifting a sheep leg (موسم) to Azza. When Azza arrives, she promises Fadhila to come at 7 AM on Eid morning to prepare osban and pass the traditional mother-in-law tripe-cleaning test (الكرشة والدوارة) that Zina failed.",
+      "summary_fr": "Dans le salon de Slimen avant l'Aïd el-Kébir, Zina se plaint des moutons qui bêlent sur tous les balcons et rappelle que leur mouton de l'an dernier a sauté du balcon. Sboui propose d'héberger le mouton dans son studio tandis que Slimen se moque de ses chaussettes, et Fadhila exige d'offrir un gigot (موسم) à Azza. À son arrivée, Azza promet d'être là à 7h le matin de l'Aïd pour préparer le osban et réussir l'épreuve des tripes que Zina avait ratée.",
+      "tags": [
+        "Eid Al-Adha",
+        "Aïd el-Kébir",
+        "عيد الكبير",
+        "علوش العيد",
+        "balcon",
+        "studio Sboui",
+        "موسم عزة",
+        "الكرشة والدوارة",
+        "العصبان",
+        "les moutons",
+        "3allouch el 3id",
+        "osban",
+        "Zina",
+        "Fadhila",
+        "Azza"
+      ],
+      "title_en": "Eid Sheep Debate & Azza's Tripe-Cleaning Promise",
+      "title_fr": "Débat sur le mouton de l'Aïd et la promesse d'Azza"
+    },
+    {
+      "characters": [
+        "Beji",
+        "Slimen",
+        "Sboui",
+        "Fadhila"
+      ],
+      "end_sec": 446,
+      "location": "Slimen's House - Courtyard & Sboui's Studio",
+      "start_sec": 342,
+      "summary_en": "Beji arrives from the livestock market (الرحبة) with the Eid sheep, grumbling that Slimen woke him up early, pulled him away from his errands, and didn't lift a finger while Sboui brags he could carry both Beji and the sheep. Slimen jokes that Sboui might eat the sheep overnight in his studio, and declines Beji's invitation to go with him due to work at his cabinet. Left alone, Sboui sweet-talks the sheep into his studio, promises to walk and water him daily, and introduces him to his fiancée Azza.",
+      "summary_fr": "Beji revient du marché aux bestiaux (الرحبة) avec le mouton de l'Aïd en reprochant à Slimen de l'avoir réveillé tôt sans l'aider, tandis que Sboui se vante de pouvoir porter Beji et le mouton ensemble. Slimen plaisante sur le fait que Sboui risque de manger le mouton la nuit dans son studio et refuse d'accompagner Beji par manque de temps à cause de son cabinet. Seul avec le mouton, Sboui lui parle tendrement dans son studio et lui présente sa fiancée Azza.",
+      "tags": [
+        "Beji",
+        "الباجي",
+        "الرحبة",
+        "3allouch el 3id",
+        "mouton de l'Aïd",
+        "Sboui studio",
+        "cabinet Slimen",
+        "Sboui talking to sheep",
+        "السبوعي والعلوش",
+        "ra7ba",
+        "Eid sheep delivery"
+      ],
+      "title_en": "Beji Delivers the Eid Sheep & Sboui Welcomes Him to His Studio",
+      "title_fr": "Beji livre le mouton de l'Aïd et Sboui l'installe dans son studio"
+    },
+    {
+      "characters": [
+        "Janet",
+        "Azza"
+      ],
+      "end_sec": 543,
+      "location": "Janet's House",
+      "start_sec": 460,
+      "summary_en": "At Janet's house, Azza informs her mother that Slimen's family brought the Eid sheep and placed it in Sboui's studio, complaining it will bleat near her and make a mess in the courtyard, though they promised her a whole leg (فخذ كامل). Janet asks when they will get it so she knows whether to buy meat, before the two fondly reminisce about last year's Eid barbecue (مشوي) whose aroma and incense filled the entire neighborhood.",
+      "summary_fr": "Chez Janet, Azza raconte à sa mère que la famille de Slimen a amené le mouton de l'Aïd dans le studio de Sboui et qu'on lui a promis un gigot entier. Janet demande quand elles le recevront pour savoir si elle doit acheter de la viande, puis mère et fille se remémorent avec nostalgie le barbecue de l'Aïd de l'an dernier dont l'odeur et l'encens avaient embaumé tout le quartier.",
+      "tags": [
+        "Janet",
+        "خالتي جنات",
+        "Azza",
+        "عزة",
+        "فخذ العلوش",
+        "مشوي العيد",
+        "barbecue Aïd",
+        "مبخّر",
+        "fakhdh",
+        "mechwiy",
+        "Sboui studio"
+      ],
+      "title_en": "Janet and Azza Discuss the Eid Sheep & Last Year's Barbecue",
+      "title_fr": "Janet et Azza parlent du mouton et du barbecue de l'an dernier"
+    },
+    {
+      "characters": [
+        "Fadhila",
+        "Slimen",
+        "Zina",
+        "Amani",
+        "Fatma"
+      ],
+      "end_sec": 628,
+      "location": "Slimen's House - Courtyard & Living Room",
+      "start_sec": 547,
+      "summary_en": "Fadhila admires the new Eid sheep like a bride's decorated car and talks about putting henna on it, while Slimen joins her in praising it before Fadhila tells them to take it out to graze. Inside, Slimen catches Amani using Zina's mobile phone (portable) to send Eid greeting messages (SMS) to her friends two days early and confiscates it, while Fatma asks Amani to check her message spelling.",
+      "summary_fr": "Fadhila admire le mouton comme une voiture de mariée et parle de lui mettre du henné, rejointe par Slimen qui lui trouve fière allure avant que Fadhila ne conseille de le sortir brouter. À l'intérieur, Slimen surprend Amani en train d'envoyer des SMS de vœux de l'Aïd à ses amies deux jours à l'avance avec le portable de Zina et le confisque, pendant que Fatma demande à sa sœur de vérifier son SMS.",
+      "tags": [
+        "Fadhila",
+        "حنّة العلوش",
+        "henné mouton",
+        "Slimen",
+        "Amani",
+        "Fatma",
+        "portable",
+        "SMS",
+        "des messages",
+        "Eid greetings",
+        "تلفون زينة",
+        "henna"
+      ],
+      "title_en": "Admiring the Sheep & Confiscating Amani's Phone Messages",
+      "title_fr": "Admiration du mouton et confiscation du téléphone par Slimen"
+    },
+    {
+      "characters": [
+        "Zina",
+        "Slimen",
+        "Amani",
+        "Fadhila",
+        "Sboui"
+      ],
+      "end_sec": 744,
+      "location": "Slimen's House - Living Room",
+      "start_sec": 637,
+      "summary_en": "Zina asks Slimen if he booked a butcher (الذبّاح) and teases him into slaughtering the sheep himself since he is a doctor, egged on by Amani. Slimen boasts he can slaughter, skin, and slice it—prompting Zina to call Fadhila in excitement—until Slimen quickly backtracks and admits he cannot stand it. Fadhila and Sboui reveal Slimen's childhood trauma: his late father forced him to watch the sacrifice, he has always feared blood, and Sboui jokes that they used to hold Slimen down while he flailed like a baby pigeon.",
+      "summary_fr": "Zina demande à Slimen s'il a réservé un boucher et le met au défi d'égorger lui-même le mouton puisqu'il est médecin, encouragée par Amani. Slimen se vante d'en être capable, poussant Zina à appeler Fadhila avec enthousiasme, avant qu'il ne se rétracte aussitôt. Fadhila et Sboui révèlent alors son traumatisme d'enfance : son père le forçait à assister au sacrifice malgré sa phobie du sang, et Sboui raconte en riant comment ils le retenaient pendant qu'il se débattait comme un pigeonneau.",
+      "tags": [
+        "الذبّاح",
+        "الضحيّة",
+        "sacrifice Aïd",
+        "phobie du sang",
+        "Slimen peur du sang",
+        "الدم",
+        "dhabba7",
+        "slaughter sheep",
+        "childhood trauma",
+        "فرخ الحمام",
+        "Sboui teasing Slimen",
+        "طبيب"
+      ],
+      "title_en": "Slimen Refuses to Slaughter the Sheep & Childhood Blood Trauma",
+      "title_fr": "Slimen refuse d'égorger le mouton et son traumatisme d'enfance"
+    },
+    {
+      "characters": [
+        "Sboui",
+        "Fadhila",
+        "Slimen"
+      ],
+      "end_sec": 867,
+      "location": "Slimen's House - Courtyard & Living Room",
+      "start_sec": 747,
+      "summary_en": "Sboui drags the sheep—named Antar (عنتر)—back inside, scolding him for getting dirty and embarrassing him in front of the neighborhood kids before trying to calm him down with sugar. Sboui then asks Fadhila for sugar cubes and a bottle of shampoo, alarming her that sugar will ruin the sheep's eyes. When Sboui explains the shampoo is to wash the sheep because he sweated while grazing, Slimen mocks his bald head and tells him he cannot even manage being a shepherd.",
+      "summary_fr": "Sboui ramène le mouton baptisé Antar (عنتر) en le grondant de s'être sali devant les jeunes du quartier, puis tente de l'amadouer avec du sucre. Il demande ensuite à Fadhila du sucre et du shampoing, l'inquiétant à l'idée qu'il donne du sucre au mouton ce qui abîmerait ses yeux. Lorsque Sboui explique que le shampoing sert à laver le mouton qui a transpiré pendant la promenade, Slimen se moque de sa calvitie et lui lance qu'il ne ferait même pas un bon berger.",
+      "tags": [
+        "عنتر",
+        "Antar sheep",
+        "Sboui",
+        "السبوعي",
+        "shampoing",
+        "طابع سكر",
+        "سارح بالعلوش",
+        "صلعتك",
+        "calvitie Slimen Sboui",
+        "sheep grazing",
+        "3antar",
+        "shampoo sheep"
+      ],
+      "title_en": "Sboui Scolds Dirty Antar & Asks Fadhila for Sugar and Shampoo",
+      "title_fr": "Sboui gronde Antar sali et demande du sucre et du shampoing"
+    }
+  ]
+}

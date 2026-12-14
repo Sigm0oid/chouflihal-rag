@@ -1,0 +1,1212 @@
+{
+  "lines": [
+    {
+      "clean_text": "هذا يفسّد؟",
+      "id": 201,
+      "speaker": "Janet"
+    },
+    {
+      "clean_text": "فسّد إيش ما فسّدش؟ أنا إيش بيك راني فسّدت ثلاث",
+      "id": 202,
+      "speaker": "Client"
+    },
+    {
+      "clean_text": "مرّات وما لقيتش اللي تساعدني وتهنّيني!",
+      "id": 203,
+      "speaker": "Client"
+    },
+    {
+      "clean_text": "جنات، وين توا خطيبته؟ خلّي نحكي معاك!",
+      "id": 204,
+      "speaker": "Client"
+    },
+    {
+      "clean_text": "وينكم؟",
+      "id": 205,
+      "speaker": "Azza"
+    },
+    {
+      "clean_text": "ولّيتوا تتخيّلوا!",
+      "id": 206,
+      "speaker": "Janet"
+    },
+    {
+      "clean_text": "لا، ماهيش هوني، نزلت في الدويرية. — دويرية إيش؟",
+      "id": 207,
+      "speaker": "Client"
+    },
+    {
+      "clean_text": "لهنا ما فمّاش دويرية!",
+      "id": 208,
+      "speaker": "Janet"
+    },
+    {
+      "clean_text": "توا ما فهمتش، الراجل قلت لك ماهوش normal!",
+      "id": 209,
+      "speaker": "Azza"
+    },
+    {
+      "clean_text": "علاش عيّطتلي؟ — لا، قلت تقعد بحذايا deux minutes.",
+      "id": 210,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "ياخي تحب على الفلوس؟ ما عنديش! — بابا، مادامك",
+      "id": 211,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "متفاضي، حبيتك تفسّرلي درس متاع sciences naturelles.",
+      "id": 212,
+      "speaker": "Amani"
+    },
+    {
+      "clean_text": "Sciences naturelles؟ أوه هو هو!",
+      "id": 213,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "سيدي خويا! سيدي خويا! واحد معاهم قال لي",
+      "id": 214,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "واحدة معاهم وهي موش معاهم! — شنو هو؟ شنو هو؟",
+      "id": 215,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "سيدي خويا، نقول لك بالحق ما زدت عليك حتى شي! — شكون؟",
+      "id": 216,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "وهالواحد هذايا واحد؟ — إيه، أنا قلت لك زوز؟",
+      "id": 217,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "نعرف اللي واحد، شكونو؟ — خطيبة... خطيبته!",
+      "id": 218,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "وهي شكوني؟ — هي خطيبته! — باهي يا سيدي، وين",
+      "id": 219,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "المشكلة؟",
+      "id": 220,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "الدويرية! — دويرية؟!",
+      "id": 221,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "أما ماهيش في الدويرية! هو يشوف فيها وما",
+      "id": 222,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "شافوهاش! كي قبيلة جا في الصالة قال لها:",
+      "id": 223,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "«تفضّل اقعد»، وأنا ما شفتش، أما بعد سيدي خويا",
+      "id": 224,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "تقطّع الكرسي، حسّيت بيها! — شبيك يا إنسان؟ شن هي",
+      "id": 225,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "الحكاية؟ تحكي بجدّك إنت؟",
+      "id": 226,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "نلعب أنا؟! — ما تقولّيش جابها معاه هوني وإنت ما",
+      "id": 227,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "قلتليش! — قلت لك قبيلة ما صدّقتنيش! — باهي يا سيدي،",
+      "id": 228,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "كي قدّر ربّي، توا نشوف الحكاية بيدي! ما تتحرّكش",
+      "id": 229,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "من هنا! كان جا شي patient وهاني راجع!",
+      "id": 230,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "يا باجي، الله يعينك! — أهلا بالـ docteur، شنو هو؟",
+      "id": 231,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "فصّعت من الخدمة وجاي تعمل بحذايا قهوة؟ إيه...",
+      "id": 232,
+      "speaker": "Beji"
+    },
+    {
+      "clean_text": "نعملّكش... — لا لا عيشك عيشك، لا juste حبيتك تجي",
+      "id": 233,
+      "speaker": "Beji"
+    },
+    {
+      "clean_text": "معايا لـ madame جنات، قال لك فمّة واحد عامل لها",
+      "id": 234,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "مشكلة ولا شنو! — تستاهل! حتى هي عاملة فينا",
+      "id": 235,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "الشرّ! خلّي تذوق شوية من اللي شقينا فيه الكلّ!",
+      "id": 236,
+      "speaker": "Beji"
+    },
+    {
+      "clean_text": "الشرّ يا راجل؟ ألعن الشيطان! إلا",
+      "id": 237,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "جارتنا! قول أنا نستحمل فيها في عظمي واسكت!",
+      "id": 238,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "على خاطرك!",
+      "id": 239,
+      "speaker": "Beji"
+    },
+    {
+      "clean_text": "سليمان! تفضّل، تفضّل!",
+      "id": 240,
+      "speaker": "Janet"
+    },
+    {
+      "clean_text": "شنو؟ لا باس؟ شنو جايبك؟ فاش قمت تعّبت روحك؟",
+      "id": 241,
+      "speaker": "Janet"
+    },
+    {
+      "clean_text": "صار ما ثمّاش مشكلة؟",
+      "id": 242,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "نرجع للـ cabinet متاعي!",
+      "id": 243,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "سي سليمان، سامحني دقيقة!",
+      "id": 244,
+      "speaker": "Janet"
+    },
+    {
+      "clean_text": "نقدّم لك زميلي... شنو؟ شوف، هو spécialiste في",
+      "id": 245,
+      "speaker": "Janet"
+    },
+    {
+      "clean_text": "المشاكل كيف المشكلة متاعك!",
+      "id": 246,
+      "speaker": "Janet"
+    },
+    {
+      "clean_text": "شبيك من بكري تجيبيلي فيهم الواحد بعد",
+      "id": 247,
+      "speaker": "Client"
+    },
+    {
+      "clean_text": "الواحد؟ عندك مشكلة معايا؟ — لا لا يا سيدي، أنا",
+      "id": 248,
+      "speaker": "Client"
+    },
+    {
+      "clean_text": "وإياه هذي ما بيناتناش مشاكل، شركاء في كل شي،",
+      "id": 249,
+      "speaker": "Janet"
+    },
+    {
+      "clean_text": "ابدا من الصالة!",
+      "id": 250,
+      "speaker": "Janet"
+    },
+    {
+      "clean_text": "سي سليمان، دقيقة!",
+      "id": 251,
+      "speaker": "Client"
+    },
+    {
+      "clean_text": "Oui.",
+      "id": 252,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "آه، très bien, très bien! باهي يا سيدي مالا",
+      "id": 253,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "تعرفش كيفاش؟ الناس الكل برّا، سامحونا، نقعدوا",
+      "id": 254,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "إحنا الثلاثة برك، يا madame، إحنا الثلاثة برك!",
+      "id": 255,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "قلت نقصد أنا والسيد وخطيبته!",
+      "id": 256,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "تفضّل، سامحني، سكّر الباب وراك يا madame! — باهي،",
+      "id": 257,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "هاني خرجت!",
+      "id": 258,
+      "speaker": "Janet"
+    },
+    {
+      "clean_text": "إيا إيا! هاهو الرجال وإلا لوّح! هذاك المنطق",
+      "id": 259,
+      "speaker": "Client"
+    },
+    {
+      "clean_text": "اللي ينفع معاهم! — سامحني، ما فهمتكش؟",
+      "id": 260,
+      "speaker": "Client"
+    },
+    {
+      "clean_text": "نقصد يلزم الواحد يعرف كيفاش يحكي مع",
+      "id": 261,
+      "speaker": "Client"
+    },
+    {
+      "clean_text": "النساء، sinon ياخذوا عليه الهفّة! — أيوا!",
+      "id": 262,
+      "speaker": "Client"
+    },
+    {
+      "clean_text": "وإنت خذاو عليك الهفّة؟ — كي نحسّهم خذاو عليّ",
+      "id": 263,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "الهفّة، نبطّل ونعطي على ساقيّ!",
+      "id": 264,
+      "speaker": "Client"
+    },
+    {
+      "clean_text": "مالا علاش ما أعطيتش على ساقيك مع خطيبتك هذي؟",
+      "id": 265,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "ما نعرفش، المرّة هذي كبّشت، حبّلتني وعذّبتني",
+      "id": 266,
+      "speaker": "Client"
+    },
+    {
+      "clean_text": "وكرهتني في روحي، حرت ما عرفتش شنو نعمل!",
+      "id": 267,
+      "speaker": "Client"
+    },
+    {
+      "clean_text": "سي الباجي، تنجّم تمشي، خلّيت حانوتك وحده بالله!",
+      "id": 268,
+      "speaker": "Janet"
+    },
+    {
+      "clean_text": "هذاك هو، مفجوع عليك وجاي حامي عليك، تستاهل",
+      "id": 269,
+      "speaker": "Beji"
+    },
+    {
+      "clean_text": "يا باجي تستاهل! وإلا ريتني نخاف أنا؟ أنا",
+      "id": 270,
+      "speaker": "Beji"
+    },
+    {
+      "clean_text": "الـ clientes اللي تعدّاو عليّ قدّ شعر الراس!",
+      "id": 271,
+      "speaker": "Beji"
+    },
+    {
+      "clean_text": "أيوا، موش قال شنو، قال درى شكون في الدويرية",
+      "id": 272,
+      "speaker": "Beji"
+    },
+    {
+      "clean_text": "باش يحرّك لي شعرة!",
+      "id": 273,
+      "speaker": "Beji"
+    },
+    {
+      "clean_text": "يا عزّة، تخسير الماء؟ ماني قلت لك موش كل مرّة",
+      "id": 274,
+      "speaker": "Janet"
+    },
+    {
+      "clean_text": "نقعدوا نجبدوا الـ chasse!",
+      "id": 275,
+      "speaker": "Janet"
+    },
+    {
+      "clean_text": "بربّي خلّينا، chasse تحكي يا نانا؟ أنا كنت في",
+      "id": 276,
+      "speaker": "Azza"
+    },
+    {
+      "clean_text": "الكوجينة راو! — آه؟! إيا...",
+      "id": 277,
+      "speaker": "Azza"
+    },
+    {
+      "clean_text": "مالا... في الأمان سي الباجي، ما تتغشّش عاد! — ليه ليه، إيه موش",
+      "id": 278,
+      "speaker": "Janet"
+    },
+    {
+      "clean_text": "متغشّش، أما الحانوت وحده!",
+      "id": 279,
+      "speaker": "Beji"
+    },
+    {
+      "clean_text": "تي شبيك؟ تحب...",
+      "id": 280,
+      "speaker": "Janet"
+    },
+    {
+      "clean_text": "ياخي شعملت معاها؟ مازالت في الدويرية؟ — شكون؟",
+      "id": 281,
+      "speaker": "Janet"
+    },
+    {
+      "clean_text": "الجنّية! — لا، جبدت الـ chasse وخرجت!",
+      "id": 282,
+      "speaker": "Janet"
+    },
+    {
+      "clean_text": "الإذاعة الوطنية؟ سامحني، أوه إيش فيه مالا...",
+      "id": 283,
+      "speaker": "Client"
+    },
+    {
+      "clean_text": "يا خويا، الخطيبة اللي تحكي عليها هذيا",
+      "id": 284,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "ما هي موجودة إلا في المخيلة متاعك!",
+      "id": 285,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "إنت تخيّلتها وحدك وحدك بعد ما صارت لك",
+      "id": 286,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "خيبة أمل مع خطيبتك الأولى. إيه إنت هكّا",
+      "id": 287,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "تخيّلت خطيبة مثالية وبعد بشوية بشوية",
+      "id": 288,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "بديت تكتشف اللي هي زادة ماهياش كيما",
+      "id": 289,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "تتمنّاها.",
+      "id": 290,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "ولهذا رجّع ثقتك في النساء، لربّما يجي نهار",
+      "id": 291,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "تتحوّس في الشارع وتعرضك المرا اللي تعجبك،",
+      "id": 292,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "تنجّم تسعدك وتهنّيك.",
+      "id": 293,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "تعرف خويا؟ كان دلّوني على عرّافة، قالوا لي",
+      "id": 294,
+      "speaker": "Client"
+    },
+    {
+      "clean_text": "راهي ضربة ضربة، في الأصل يحكيو عليك إنت!",
+      "id": 295,
+      "speaker": "Client"
+    },
+    {
+      "clean_text": "شنو؟ يحكيو عليّ أنا؟ — إيه، هي ممكن معروفة، إنت",
+      "id": 296,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "العرّاف الصحيح! — أنا عرّاف؟! أجلّك...",
+      "id": 297,
+      "speaker": "Client"
+    },
+    {
+      "clean_text": "أنا ظهرت spécialiste في الدهميك وتدخيل",
+      "id": 298,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "خشمي في أمور ما تهمّنيش! — الحصيلة، يعطيك",
+      "id": 299,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "الصحّة! توا نحسّ كأنّه حاجة رزينة تنحّات من فوق",
+      "id": 300,
+      "speaker": "Client"
+    },
+    {
+      "clean_text": "كتافي! بالله... — مالا قلّي، الخطيبة متاعك هذيا",
+      "id": 301,
+      "speaker": "Client"
+    },
+    {
+      "clean_text": "مشات على روحها؟ — إيه، مشات من بكري، تبعت",
+      "id": 302,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "السيد السمين اللي كان قاعد في الصالة، ظهر لي",
+      "id": 303,
+      "speaker": "Client"
+    },
+    {
+      "clean_text": "عجبها! مسيكين ربّي معاه! خويا، قدّاش يلزمك؟ — لا لا،",
+      "id": 304,
+      "speaker": "Client"
+    },
+    {
+      "clean_text": "حتى شي يا راجل، يزّي م اللعب متاعك! — لا، يلزمني",
+      "id": 305,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "نخلّصك!",
+      "id": 306,
+      "speaker": "Client"
+    },
+    {
+      "clean_text": "Après tout، نعمل consultation...",
+      "id": 307,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "30 دينار!",
+      "id": 308,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "حتّى جيت...",
+      "id": 309,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "عزوزتي!",
+      "id": 310,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "يا عزوزتي يا بنينة!",
+      "id": 311,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "وحدك وحدك يا عزوزتي!",
+      "id": 312,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "هسّ! هسّ!",
+      "id": 313,
+      "speaker": "Azza"
+    },
+    {
+      "clean_text": "كنت بحذا أمي، إيه جبت من عندها شوية زهر.",
+      "id": 314,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "نانا باقي متقلّقة من الفجعة متاع الراجل. إنت...",
+      "id": 315,
+      "speaker": "Azza"
+    },
+    {
+      "clean_text": "حتى إنت تجوز عليك حكاية كيما هذي؟",
+      "id": 316,
+      "speaker": "Azza"
+    },
+    {
+      "clean_text": "كيف اللي إنت ما جازتش عليك الحكاية! إيش خلاّك أعطيت على ساقيك وخليتنا وحدنا؟ — عفوك",
+      "id": 317,
+      "speaker": "Azza"
+    },
+    {
+      "clean_text": "علينا من حكاية أمي السيسي!",
+      "id": 318,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "علينا من حكاية أمي السيسي!",
+      "id": 319,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "أنا حبّيت نقول لك merci على الـ CD،",
+      "id": 320,
+      "speaker": "Azza"
+    },
+    {
+      "clean_text": "والوردة راني لقيتها!",
+      "id": 321,
+      "speaker": "Azza"
+    },
+    {
+      "clean_text": "بزايد معاك عزوزتي، ربّي يفضّلك وربّي يطيح بيك",
+      "id": 322,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "من يهنّيك!",
+      "id": 323,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "الحمد لله!",
+      "id": 324,
+      "speaker": "Azza"
+    },
+    {
+      "clean_text": "على الفضل!",
+      "id": 325,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "هسّ...",
+      "id": 326,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "نستنّى في الـ merci متاعك!",
+      "id": 327,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "أنا مسكّر عينيا!",
+      "id": 328,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "نانا، هاو جبت لك الزهر، اشرب شوية تتفرهد! — ما",
+      "id": 329,
+      "speaker": "Azza"
+    },
+    {
+      "clean_text": "عينيش! — إنت علاش ما تقوليش؟ الحكاية مازالت",
+      "id": 330,
+      "speaker": "Janet"
+    },
+    {
+      "clean_text": "مقلّقتك؟ — قلّقتني وسكت؟!",
+      "id": 331,
+      "speaker": "Azza"
+    },
+    {
+      "clean_text": "شنو معناها؟ شنو معناها سليمان ياخذ لي",
+      "id": 332,
+      "speaker": "Janet"
+    },
+    {
+      "clean_text": "الـ clients متاعي ويزيد يخلّص من الفوق؟! — لا عاد نانا،",
+      "id": 333,
+      "speaker": "Janet"
+    },
+    {
+      "clean_text": "الراجل ما فكّنا حد، إحنا اللي عيّطنا له،",
+      "id": 334,
+      "speaker": "Azza"
+    },
+    {
+      "clean_text": "وبعد هذا ودونه، ما قصّرش، داوى الراجل ورجّع له",
+      "id": 335,
+      "speaker": "Azza"
+    },
+    {
+      "clean_text": "شاهد العقل! — نعم؟ لا لا، داواه هذاك؟ وكان موش",
+      "id": 336,
+      "speaker": "Azza"
+    },
+    {
+      "clean_text": "أنا، راهو الراجل توا يدور ويدادي بهاك",
+      "id": 337,
+      "speaker": "Janet"
+    },
+    {
+      "clean_text": "الخطيبة متاعو!",
+      "id": 338,
+      "speaker": "Janet"
+    },
+    {
+      "clean_text": "أما خطيبة يا نانا؟ موش عم سليمان قال اللي",
+      "id": 339,
+      "speaker": "Azza"
+    },
+    {
+      "clean_text": "الحكاية ما فمّاش منها واللي الراجل كان",
+      "id": 340,
+      "speaker": "Azza"
+    },
+    {
+      "clean_text": "يستخايل!",
+      "id": 341,
+      "speaker": "Azza"
+    },
+    {
+      "clean_text": "يستخايل؟!",
+      "id": 342,
+      "speaker": "Janet"
+    },
+    {
+      "clean_text": "يظهرلك؟ والـ chasse شكون جبدها؟ سي سليمان ما تصدّقوش!",
+      "id": 343,
+      "speaker": "Janet"
+    },
+    {
+      "clean_text": "ما تقوليش الحكاية فمّة منها، الخطيبة مازالت",
+      "id": 344,
+      "speaker": "Azza"
+    },
+    {
+      "clean_text": "معانا يا نانا؟! — اسكتي واركحي إنت، يزّي!",
+      "id": 345,
+      "speaker": "Azza"
+    },
+    {
+      "clean_text": "الليلة ما فمّاش نوم، باش نبيّت عينيا",
+      "id": 346,
+      "speaker": "Janet"
+    },
+    {
+      "clean_text": "محلولين هكّا!",
+      "id": 347,
+      "speaker": "Janet"
+    },
+    {
+      "clean_text": "والضو يلزم يقعد يشعل للصباح! وأنا ما نرقد",
+      "id": 348,
+      "speaker": "Janet"
+    },
+    {
+      "clean_text": "وما نطمان إلا ما نردّ الـ visite لـ سليمان!",
+      "id": 349,
+      "speaker": "Janet"
+    },
+    {
+      "clean_text": "ما زال بقى له يلقى حل للـ clients متاعي!",
+      "id": 350,
+      "speaker": "Janet"
+    },
+    {
+      "clean_text": "إنت وينك إنت بربّي قلّي وين مشيت؟ موش قلت لك",
+      "id": 351,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "ما تخرجش عالعشاء؟",
+      "id": 352,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "آه بابا، هبطت دقيقة عند سلوى بنت جيراننا",
+      "id": 353,
+      "speaker": "Amani"
+    },
+    {
+      "clean_text": "متاع الـ rez-de-chaussée!",
+      "id": 354,
+      "speaker": "Amani"
+    },
+    {
+      "clean_text": "Salut!",
+      "id": 355,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "مرحبا!",
+      "id": 356,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "شنو عشانا؟ راني باش نموت بالشرّ!",
+      "id": 357,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "هكّا؟ ما استنّيتونيش؟",
+      "id": 358,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "والله كان شفت إحنا قدّاش باش نموتوا بالشرّ!",
+      "id": 359,
+      "speaker": "Zina"
+    },
+    {
+      "clean_text": "وإنت كان روّحت بكري موش خير؟ — إنت منين نروّح",
+      "id": 360,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "بكري؟ مازلنا كي كمّلنا الدرس!",
+      "id": 361,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "شنو؟ قل لي، مكاتب يقعدوا محلولين لعقابات",
+      "id": 362,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "الليالي؟!",
+      "id": 363,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "واسمهم des cours du soir!",
+      "id": 364,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "شنو اسمهم؟ — Cours du soir، أمي، معناها دروس مسائية",
+      "id": 365,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "للكبار! — آه هذي نسمعوا بها حتى ريناها: بعد ما شاب",
+      "id": 366,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "داوه للكتّاب!",
+      "id": 367,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "حقّ سيدي خويا، أما كلّمني واحد على rendez-vous،",
+      "id": 368,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "لقيت خويا ما عندنا حتى حد، ولّيت أعطيته الصباح.",
+      "id": 369,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "شكونو السيد؟",
+      "id": 370,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "اللي جا اليوم الصباح، وقبيلة قال لي باش نجي",
+      "id": 371,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "ونقول للـ docteur حاجة! — يا ربّي، قال حاجة؟",
+      "id": 372,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "يقول لك حقيقتك في وجهك!",
+      "id": 373,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "هذا إيش قال لك؟",
+      "id": 374,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "باش يجي غدوة الصباح! — صرّفو من غادي لغادي! ما",
+      "id": 375,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "نحبّش نشوفو توا! أعطيه rendez-vous الجمعة",
+      "id": 376,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "الجاية!",
+      "id": 377,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "أنا والله مانيش فاهمتك، من شيرة تتشكّى من",
+      "id": 378,
+      "speaker": "Zina"
+    },
+    {
+      "clean_text": "قلّة الـ clients ومن شيرة أخرى ما تحبّش",
+      "id": 379,
+      "speaker": "Zina"
+    },
+    {
+      "clean_text": "تقبلهم! Au revoir!",
+      "id": 380,
+      "speaker": "Zina"
+    },
+    {
+      "clean_text": "إيش قالت؟",
+      "id": 381,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "لا حتى شي، ما قالت rien!",
+      "id": 382,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "على خير!",
+      "id": 383,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "باهي...",
+      "id": 384,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "باهي، قطّعتوا شهيّة الماكلة على بوكم!",
+      "id": 385,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "قلت بوكم؟!",
+      "id": 386,
+      "speaker": "Amani"
+    },
+    {
+      "clean_text": "تقصد ماما؟ قل راجلكم!",
+      "id": 387,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "خوك...؟",
+      "id": 388,
+      "speaker": "Janet"
+    },
+    {
+      "clean_text": "خالتي جنات! لا، مازال ما جاش، واليوم موش جاي،",
+      "id": 389,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "عنده séminaire. — أحسن!",
+      "id": 390,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "حاجة...",
+      "id": 391,
+      "speaker": "Janet"
+    },
+    {
+      "clean_text": "أنا مستنّية يجيش client! — يا متقلّق إنت! — لا،",
+      "id": 392,
+      "speaker": "Janet"
+    },
+    {
+      "clean_text": "أنا وراه، وربّي معاه...",
+      "id": 393,
+      "speaker": "Janet"
+    },
+    {
+      "clean_text": "خالتي جنات، على شكون تحكي إنت؟",
+      "id": 394,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "الـ docteur جا؟",
+      "id": 395,
+      "speaker": "Patient"
+    },
+    {
+      "clean_text": "الـ docteur؟ لا، مازال ما جاش، أما راهو اليوم",
+      "id": 396,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "عنده séminaire، ما ظهرلي كان يجي.",
+      "id": 397,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "خويا...",
+      "id": 398,
+      "speaker": "Patient"
+    },
+    {
+      "clean_text": "الـ docteur... الـ docteur وصّاني باش نقول لك حويجة!",
+      "id": 399,
+      "speaker": "Janet"
+    },
+    {
+      "clean_text": "شكونك إنت؟ — أنا... أنا محسوب زميلته، كي يغيب هو...",
+      "id": 400,
+      "speaker": "Patient"
+    }
+  ],
+  "scenes": [
+    {
+      "characters": [
+        "Janet",
+        "Client",
+        "Azza"
+      ],
+      "end_sec": 854,
+      "location": "Janet's house / fortune-telling room (دار جنات)",
+      "start_sec": 822,
+      "summary_en": "A distressed male client who has broken off three engagements argues with Janet about his invisible fiancée, claiming she went into the bathroom (\"douiriya\"). Janet and Azza are bewildered because there is no bathroom there, and Azza insists the man is not normal.",
+      "summary_fr": "Un client bouleversé, qui a rompu trois fiançailles, se dispute avec Janet au sujet de sa fiancée imaginaire, affirmant qu'elle est entrée aux toilettes (« douiriya »). Janet et Azza sont perplexes car il n'y a pas de toilettes à cet endroit, et Azza soutient que l'homme n'est pas normal.",
+      "tags": [
+        "Choufli Hal",
+        "شوفلي حل",
+        "Janet",
+        "جنات",
+        "Azza",
+        "عزة",
+        "imaginary fiancée",
+        "fiancée imaginaire",
+        "خطيبة متخيلة",
+        "الدويرية",
+        "douiriya",
+        "fortune teller",
+        "عرافة"
+      ],
+      "title_en": "The Client's Imaginary Fiancée at Janet's House",
+      "title_fr": "La fiancée imaginaire du client chez Janet"
+    },
+    {
+      "characters": [
+        "Slimen",
+        "Amani",
+        "Sboui"
+      ],
+      "end_sec": 931,
+      "location": "Slimen's clinic (عيادة الدكتور سليمان)",
+      "start_sec": 857,
+      "summary_en": "At Slimen's clinic, Amani asks Slimen to explain a sciences naturelles lesson while he assumes she wants money. Sboui bursts in frantically to report the client at Janet's talking to an invisible fiancée who supposedly sat on a chair and went to the bathroom, prompting Slimen to go investigate.",
+      "summary_fr": "À la clinique de Slimen, Amani lui demande d'expliquer une leçon de sciences naturelles alors qu'il croit qu'elle veut de l'argent. Sboui arrive affolé pour raconter l'histoire du client chez Janet qui parle à une fiancée invisible, poussant Slimen à aller voir sur place.",
+      "tags": [
+        "Choufli Hal",
+        "شوفلي حل",
+        "Slimen",
+        "سليمان",
+        "Sboui",
+        "السبوعي",
+        "Amani",
+        "أماني",
+        "sciences naturelles",
+        "clinic",
+        "عيادة",
+        "hallucination",
+        "khayel"
+      ],
+      "title_en": "Sboui Alerts Slimen About the Haunted Client",
+      "title_fr": "Sboui alerte Slimen au sujet du client hanté"
+    },
+    {
+      "characters": [
+        "Slimen",
+        "Beji"
+      ],
+      "end_sec": 970,
+      "location": "Beji's shop (حانوت الباجي)",
+      "start_sec": 943,
+      "summary_en": "Slimen stops by Beji's shop, where Beji offers him coffee thinking he slipped away from work, and asks Beji to come with him to Janet's house regarding a troublesome visitor. Beji initially refuses, saying Janet deserves the trouble for all the grief she has caused them, before agreeing for Slimen's sake.",
+      "summary_fr": "Slimen passe à la boutique de Beji, qui lui propose un café en pensant qu'il a quitté le travail, et lui demande de l'accompagner chez Janet. Beji refuse d'abord en disant que Janet mérite ses ennuis, avant d'accepter finalement pour faire plaisir à Slimen.",
+      "tags": [
+        "Choufli Hal",
+        "شوفلي حل",
+        "Slimen",
+        "سليمان",
+        "Beji",
+        "الباجي",
+        "coffee",
+        "قهوة",
+        "neighborhood",
+        "حومة",
+        "Janet",
+        "جنات"
+      ],
+      "title_en": "Slimen Recruits a Reluctant Beji to Visit Janet",
+      "title_fr": "Slimen convainc un Beji réticent d'aller chez Janet"
+    },
+    {
+      "characters": [
+        "Slimen",
+        "Janet",
+        "Client",
+        "Beji",
+        "Azza"
+      ],
+      "end_sec": 1228,
+      "location": "Janet's house (دار جنات)",
+      "start_sec": 972,
+      "summary_en": "Janet introduces Slimen to the client as her colleague, and Slimen plays along by asking everyone else to step out so only \"the three of them\" stay. Outside, a sudden toilet flush (\"chasse\") frightens Janet, Azza, and Beji, sending Beji hurrying back to his shop; meanwhile, Slimen diagnoses the client's fiancée as a projection of past heartbreak and charges him 30 dinars for the consultation.",
+      "summary_fr": "Janet présente Slimen au client comme son collègue, et Slimen joue le jeu en demandant aux autres de sortir pour rester « à trois ». Dehors, une chasse d'eau tirée mystérieusement effraie Janet, Azza et Beji qui retourne vite à sa boutique ; pendant ce temps, Slimen explique au client que sa fiancée est le fruit de son imagination après une déception amoureuse et lui facture 30 dinars la consultation.",
+      "tags": [
+        "Choufli Hal",
+        "شوفلي حل",
+        "Slimen",
+        "سليمان",
+        "Janet",
+        "جنات",
+        "Beji",
+        "الباجي",
+        "Azza",
+        "عزة",
+        "consultation",
+        "30 dinars",
+        "chasse d'eau",
+        "الشاس"
+      ],
+      "title_en": "Slimen Diagnoses the Client While a Toilet Flush Scares Beji",
+      "title_fr": "Slimen soigne le client pendant qu'une chasse d'eau effraie Beji"
+    },
+    {
+      "characters": [
+        "Sboui",
+        "Azza",
+        "Janet"
+      ],
+      "end_sec": 1406,
+      "location": "Janet's house (دار جنات)",
+      "start_sec": 1241,
+      "summary_en": "Sboui sneaks in serenading Azza with orange blossom water (\"zhar\") from his mother, and Azza thanks him for a CD and a rose while teasing him for running away earlier and dodging his closed-eyes kiss attempt. Azza tries to calm Janet down, but Janet is furious that Slimen took her client and collected a fee, vowing to stay awake with the lights on and pay Slimen back with a \"visite\".",
+      "summary_fr": "Sboui arrive en chantant pour Azza avec de l'eau de fleur d'oranger (« zhar ») de sa mère, et Azza le remercie pour un CD et une rose tout en se moquant de sa fuite et en esquivant son baiser. Azza tente de calmer Janet, mais celle-ci est furieuse que Slimen lui ait pris son client et se soit fait payer, jurant de rester éveillée lumière allumée et de lui rendre la pareille.",
+      "tags": [
+        "Choufli Hal",
+        "شوفلي حل",
+        "Sboui",
+        "السبوعي",
+        "Azza",
+        "عزة",
+        "Janet",
+        "جنات",
+        "زهر",
+        "zhar",
+        "romance",
+        "CD and rose",
+        "revenge"
+      ],
+      "title_en": "Sboui Flirts with Azza and Janet Vows Revenge on Slimen",
+      "title_fr": "Sboui flirte avec Azza et Janet jure de se venger de Slimen"
+    },
+    {
+      "characters": [
+        "Slimen",
+        "Amani",
+        "Sboui",
+        "Fadhila",
+        "Zina"
+      ],
+      "end_sec": 1524,
+      "location": "Slimen's house / dining room (دار سليمان)",
+      "start_sec": 1413,
+      "summary_en": "At dinner, Slimen scolds Amani for going down to neighbor Salwa's apartment, before Sboui arrives late and hungry, boasting about his adult \"cours du soir\" to Fadhila's amusement (\"after growing gray they sent him to kouttab\"). Sboui mentions an angry visitor scheduled for tomorrow morning who wants to tell Slimen \"the truth to his face\"; Slimen reschedules him to next week, making Zina walk out saying \"au revoir\" and ruining Slimen's appetite.",
+      "summary_fr": "Au dîner, Slimen gronde Amani d'être descendue chez la voisine Salwa, puis Sboui arrive en retard affamé en se vantant de ses « cours du soir » pour adultes, sous les moqueries de Fadhila. Sboui évoque un visiteur fâché prévu le lendemain matin qui veut dire ses vérités à Slimen ; celui-ci le reporte à la semaine suivante, poussant Zina à quitter la table et gâchant l'appétit de Slimen.",
+      "tags": [
+        "Choufli Hal",
+        "شوفلي حل",
+        "Slimen",
+        "سليمان",
+        "Sboui",
+        "السبوعي",
+        "Fadhila",
+        "فضيلة",
+        "Zina",
+        "زينة",
+        "Amani",
+        "cours du soir",
+        "dinner table",
+        "عشاء"
+      ],
+      "title_en": "Late Dinner, Sboui's Night Classes, and Zina's Frustration",
+      "title_fr": "Dîner tardif, cours du soir de Sboui et agacement de Zina"
+    },
+    {
+      "characters": [
+        "Janet",
+        "Sboui",
+        "Patient"
+      ],
+      "end_sec": 1587,
+      "location": "Slimen's clinic (عيادة الدكتور سليمان)",
+      "start_sec": 1538,
+      "summary_en": "The next morning, Janet arrives at Slimen's clinic and is delighted when Sboui tells her Slimen is away at a seminar (\"séminaire\"). She lingers in the waiting area hoping to poach a client, and when a patient arrives asking for the doctor, Janet intercepts him claiming to be Slimen's colleague covering during his absence.",
+      "summary_fr": "Le lendemain matin, Janet se rend à la clinique de Slimen et se réjouit quand Sboui lui apprend que le docteur est absent pour un séminaire. Elle patiente dans l'attente d'un client et, lorsqu'un patient arrive pour voir le docteur, Janet l'intercepte en se présentant comme la collègue de Slimen qui le remplace.",
+      "tags": [
+        "Choufli Hal",
+        "شوفلي حل",
+        "Janet",
+        "جنات",
+        "Sboui",
+        "السبوعي",
+        "Patient",
+        "clinic",
+        "عيادة",
+        "séminaire",
+        "poaching clients",
+        "collegue"
+      ],
+      "title_en": "Janet Intercepts a Patient During Slimen's Seminar",
+      "title_fr": "Janet intercepte un patient pendant le séminaire de Slimen"
+    }
+  ]
+}

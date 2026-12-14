@@ -1,0 +1,386 @@
+# S2006E13 — مسلسل شوفلي حل - الموسم 2006 - الحلقة الثالثة عشر
+
+- **YouTube**: https://www.youtube.com/watch?v=kUaDeVB6Kc0
+- **Season**: 2006 | **Episode**: 13 | **Duration**: 32:04
+- **Transcript Source**: `audio_transcribed`
+- **Characters**: Slimen, Sboui, Dalenda, Amani, Zina, Fadhila, Fraj, Patient, Azza, Client, Janet, Guest, Beji, Fatma
+
+**Summary (EN)**: Opening Credits and Theme Song The Disconnected Clinic Phone and Unpaid Bill Zina Questions Amani Over a Whispered Phone Call Amani asks Fadhila about her two late husbands Zina scolds Amani over exams and the cut phone line Si Fraj falls asleep in the clinic waiting room Si Fraj explains his strange sleeping disorder to Slimen Slimen Calls Professeur Ben Amor About a Narcoleptic Patient
+
+**Résumé (FR)**: Générique d'ouverture de Choufli Hal Le téléphone coupé et la facture impayée au cabinet Zina interroge Amani sur son appel téléphonique discret Amani interroge Fadhila sur ses deux défunts maris Zina gronde Amani au sujet des examens et du téléphone coupé Si Fraj s'endort dans la salle d'attente du cabinet Si Fraj explique son étrange trouble du sommeil à Slimen Slimen appelle le professeur Ben Amor au sujet d'un patient narcoleptique
+
+## Scenes Index
+
+- **[00:00–02:12](https://youtu.be/kUaDeVB6Kc0?t=0)** — **Opening Credits and Theme Song** (Opening Credits / Intro; )
+  - The opening theme song and credit sequence of Choufli Hal plays at the start of Season 2006 Episode 13, featuring the recurring upbeat Tunisian instrumental and vocal chorus singing "Chouf li hal".
+- **[02:12–05:20](https://youtu.be/kUaDeVB6Kc0?t=132)** — **The Disconnected Clinic Phone and Unpaid Bill** (Slimen's Clinic; Slimen, Sboui, Dalenda)
+  - Slimen arrives at his psychotherapy clinic, where Dalenda informs him about an appointment with a new patient named Fraj and reveals that the clinic's landline telephone is disconnected. Sboui loudly complains about the phone company cutting the line despite paying, until he searches his drawer, pulls out the bill, and admits in tears that he forgot to pay it for two weeks. Just as Slimen scolds him, the landline rings and Dalenda learns that a trax at a nearby construction site actually cut the telephone cable—relieving Sboui, though Slimen still orders him to go pay the overdue bill immediately.
+- **[05:20–06:00](https://youtu.be/kUaDeVB6Kc0?t=320)** — **Zina Questions Amani Over a Whispered Phone Call** (Slimen's House; Amani, Zina)
+  - At Slimen's house, Amani finishes a quiet, troubled call on her mobile phone, sighing heavily afterward. Her mother Zina notices her worried demeanor and asks why she looks burdened, questioning Amani's excuse about next week's exam because she overheard her whispering into her portable phone and suspects someone is bothering her.
+- **[06:00–07:31](https://youtu.be/kUaDeVB6Kc0?t=360)** — **Amani asks Fadhila about her two late husbands** (Slimen's house - living room; Amani, Fadhila)
+  - Amani finishes a phone call with her friend about upcoming high school exams and heavy coursework, then asks her grandmother Fadhila which of her two late husbands she loved more: Slimen's father or Sboui's father. Fadhila diplomatically replies that both were honorable husbands—Slimen's father was 30 years older and practically raised her, while Sboui's father kindly accepted her as a widow with a young child. When Fadhila asks why she is curious, Amani admits she has been feeling full of teenage curiosity and confusion lately, and Fadhila fondly remarks it reminds her of her own youth.
+- **[07:41–09:51](https://youtu.be/kUaDeVB6Kc0?t=461)** — **Zina scolds Amani over exams and the cut phone line** (Slimen's house - living room; Zina, Fadhila, Amani)
+  - Zina calls Fadhila to watch the rerun of yesterday's missed TV series episode, and scolds Amani for joining them instead of studying for next week's exams. Amani mentions the phone line and internet are cut off—even though Zina gave Sboui the bill to pay—and snaps back sarcastically when ordered to her room ("if you're sick of seeing us, why did you have us?"). Shocked, Zina complains to Fadhila, who advises her to befriend Amani during this sensitive teenage phase because she has seemed distracted and pensive lately, before joking that raising Slimen was easy compared to putting up with his wife Zina.
+- **[09:57–10:49](https://youtu.be/kUaDeVB6Kc0?t=597)** — **Si Fraj falls asleep in the clinic waiting room** (Slimen's clinic - reception; Fraj, Dalenda)
+  - A new patient, Si Fraj, arrives at Slimen's clinic reception and checks in with secretary Dalenda, confirming he called to book the appointment the day before. After Dalenda phones Slimen to announce his arrival, she turns around and is startled to find Fraj fast asleep sitting in his waiting room chair. She shakes and calls out to wake him up so he can go into the doctor's office.
+- **[10:50–12:00](https://youtu.be/kUaDeVB6Kc0?t=650)** — **Si Fraj explains his strange sleeping disorder to Slimen** (Slimen's clinic - consultation office; Slimen, Fraj)
+  - Si Fraj enters Slimen's consultation office and gets straight to the point about his unusual symptom: whenever he stops talking or nobody speaks to him for two minutes, he instantly falls asleep—even while standing up. He explains this has been happening for about a year and that after visiting multiple hospitals and neurologists without success, the last specialist advised him to consult a psychiatrist, leading him to look up Slimen in the phone directory.
+- **[12:00–13:34](https://youtu.be/kUaDeVB6Kc0?t=720)** — **Slimen Calls Professeur Ben Amor About a Narcoleptic Patient** (Slimen's Clinic (Consultation Room); Slimen, Patient)
+  - A patient suffering from sudden sleep attacks visits Slimen's clinic because it is the closest one to his house. When Dalenda transfers a phone call from Professeur Ben Amor, Slimen secretly asks his former professor about the unfamiliar symptom and learns it is narcolepsy ("la narcolepsie"), laughing off a jab about skipping lectures. While Slimen wraps up the call, the patient falls asleep in his chair, giving Slimen a chance to pull out a medical textbook to look up the condition.
+- **[13:34–15:12](https://youtu.be/kUaDeVB6Kc0?t=814)** — **Sboui Interrupts with the Phone Bill While Slimen Memorizes "La Narcolepsie"** (Slimen's Clinic (Consultation Room); Slimen, Sboui, Patient)
+  - Sboui barges into the consultation room announcing he paid the phone bill and boasting that the phone company never cuts off doctors' lines, accidentally waking the patient who agrees before nodding right back off. Furious at Sboui's intrusion and bluntness, Slimen orders him out while repeatedly whispering "la narcolepsie" to memorize the diagnosis. Sboui lingers to insist Slimen inspect the invoice and give it to Dalenda for the archive, earning a sharp insult about having a rag stuffed with stupidity instead of a brain before the patient wakes up and asks for his diagnosis.
+- **[15:12–18:00](https://youtu.be/kUaDeVB6Kc0?t=912)** — **Zina Tricks Amani Into Confessing a Made-Up Ennasr Café Story** (Slimen's House (Living Room); Zina, Amani)
+  - At home, Amani complains that the phone and internet are still disconnected due to an apparent outage, forcing her to use books for her school research instead of the web. Zina shifts the conversation to pry into Amani's personal life, promising to listen like a best friend and keep everything strictly between them. Amani then spins a dramatic story about going to a salon de thé in Ennasr with her classmate Aziz and receiving a business card and mobile number from a stylish 35-year-old man in an Italian suit, causing Zina to blow her cover, rage at the man, and threaten to tell Slimen before Amani starts admitting the whole story is made up.
+- **[18:00–20:05](https://youtu.be/kUaDeVB6Kc0?t=1080)** — **Sboui Complains About Slimen and Argues With an Impatient Client** (Slimen's clinic reception; Sboui, Dalenda, Azza, Client)
+  - Sboui vents to Dalenda and Azza at Slimen's clinic reception after Slimen scolds him for supposedly forgetting to pay the phone bill, insisting he never misses a payment deadline. Azza defends Sboui's punctuality with bills while Dalenda jokes about calming him down and greets a waiting client looking for Janet. When the impatient client interrupts to ask about seeing the fortune teller, Sboui snaps at him not to meddle in family matters.
+- **[20:05–22:07](https://youtu.be/kUaDeVB6Kc0?t=1205)** — **Fadhila Arrives and Sboui Realizes He Lost the Phone Bill** (Slimen's clinic reception; Fadhila, Sboui, Dalenda, Azza)
+  - Fadhila arrives at the clinic, greets Dalenda warmly while reminiscing about cooking Djerbian rice, and tells Sboui to go to the post office because the house phone is disconnected. Sboui panics over the confusion with Slimen's clinic phone, then realizes he misplaced the paid phone bill after searching his pockets. Azza bursts out laughing and calls Sboui hilarious and likable, prompting a sharp joke from Dalenda.
+- **[22:07–23:30](https://youtu.be/kUaDeVB6Kc0?t=1327)** — **Janet Argues With a Tenant Over Rent and a Bathroom Ceiling Leak** (Building hallway near Janet's apartment; Janet, Azza, Guest)
+  - Janet calls Azza away from chatting with Sboui and Fadhila, only to be confronted by a frustrated female tenant complaining about steep rent and heavy dampness on the walls. When the tenant brings up a two-week-old water leak in her bathroom ceiling and fears the ceiling will collapse onto her bathtub, Janet tells her to air out the rooms and take the leak issue up directly with her upstairs neighbor. The argument ends with the tenant warning Janet that they will settle the matter later.
+- **[23:30–24:00](https://youtu.be/kUaDeVB6Kc0?t=1410)** — **Sboui Interrupts Beji's Repair Work and Forgets Beji's Bill** (Beji's workshop / house; Sboui, Beji)
+  - Sboui repeatedly calls out to Beji to pour him coffee, interrupting Beji while he is deeply focused on repairing a mechanical part or device. Exhausted from running back and forth to Télécom over utility bills, Sboui vents his stress, which prompts Beji to realize Sboui never returned his own paid bill either. Sboui admits he probably left Beji's bill in his office and starts to leave as Beji yells for him to wait.
+- **[24:00–26:11](https://youtu.be/kUaDeVB6Kc0?t=1440)** — **Beji and Azza Catch Sboui Over Unpaid Phone Bills and a Lost Cheque** (Janet's House / Fortune-Telling Salon; Beji, Sboui, Azza)
+  - Beji confronts Sboui after his phone line stays cut off despite Sboui claiming a street excavator severed the neighborhood cable during roadworks. Inside Janet's waiting room, Sboui accidentally pulls out Azza's unpaid phone bill along with the cash, exposing that he forgot to pay both Azza and Janet's bill and Beji's bill too. When Sboui tries to hand Beji an unstamped receipt and admits he misplaced Beji's cheque, Beji panics over identity theft and his bank account, while Azza orders Sboui to pay immediately before Janet finds out.
+- **[26:11–28:08](https://youtu.be/kUaDeVB6Kc0?t=1571)** — **Janet Argues With Tenant Si Sadeq Over a Bathroom Water Leak** (Janet's House; Janet, Sboui, Unknown)
+  - Janet's tenant, Si Sadeq, visits to complain about a persistent bathroom water leak dripping from the upstairs apartment for two weeks. Janet explains that the upstairs neighbor left to work abroad with his apartment locked and jokes about being a landlord, refusing to break in and suggesting they shut off the outside water valve instead. Fed up with the leaking ceiling, Si Sadeq declares he will move out to find another apartment, while Janet yells after him to repaint the walls and restore the house as he found it.
+- **[28:08–30:00](https://youtu.be/kUaDeVB6Kc0?t=1688)** — **Slimen Comes Home to Tutoring Fee Requests and Sboui's Phone Bill Disaster** (Slimen's House; Slimen, Fadhila, Zina, Fatma, Amani)
+  - Slimen arrives home exhausted before lunch and brushes off Zina's cheerful greeting as Fatma sweet-talks him with nicknames before asking for money for her private tutoring lessons. Zina scolds Fatma for asking before lunch, prompting Fatma to storm off to her room. Amani then tells Slimen the home phone has been cut off all morning, and Slimen reveals that Sboui forgot to pay the clinic, Beji, and Aunt Janet's phone bills, causing all of their lines to be disconnected.
+- **[30:00–30:23](https://youtu.be/kUaDeVB6Kc0?t=1800)** — **Family Argues Over Sboui Being Called Étourdi** (Slimen's House - Living Room; Zina, Fadhila, Slimen)
+  - Zina remarks that Sboui is always absent-minded ("étourdi"), which immediately offends Fadhila, who mishears the French word as "bétourdi" and defends her son. Slimen steps in to explain that "étourdi" simply means someone whose head is not quite in the right place, prompting Fadhila to indignantly ask whether they are calling Sboui crazy ("مهبول").
+- **[30:23–31:06](https://youtu.be/kUaDeVB6Kc0?t=1823)** — **Power Cut After Sboui Forgets to Pay the Utility Bills** (Slimen's House; Sboui, Slimen, Zina, Fadhila, Fatma)
+  - Slimen catches Sboui testing the light switch, and Sboui asks Zina if the water tap is still running before casually admitting he forgot to pay the electricity and water bills ("فاتورة الضو والماء"), claiming he will pay them after lunch since service hasn't been cut yet. Seconds later, the power suddenly goes out across the house as Fatma cries out asking who cut the electricity; an angry Slimen storms off telling them to bring his meal to the studio while Fadhila begs him to be the wiser brother toward absent-minded Sboui.
+- **[31:06–32:04](https://youtu.be/kUaDeVB6Kc0?t=1866)** — **Choufli Hal Closing Credits and Theme Song** (Closing Credits; Unknown)
+  - The episode concludes with the signature upbeat "Choufli Hal" closing theme song ("شوف شوف شوف، شوفلي حل") featuring lively Tunisian percussion and synthesizer melodies as the end credits roll.
+
+## Full Verified Transcript (Tunisian Dialect + French)
+
+- `[02:16]` **Slimen**: صباح الخير دلندة.
+- `[02:18]` **Dalenda**: صباح الخير docteur.
+- `[02:19]` **Sboui**: نهارك مبروك سيدي خويا.
+- `[02:22]` **Slimen**: قولي اش عندنا اليوم؟
+- `[02:24]` **Dalenda**: بعد شوية عندك rendez-vous مع سي فرج، هذايا patient أول مرة يجينا، وأني حضرتلك fiche جديدة ليه.
+- `[02:31]` **Slimen**: باهي، ربي يفرج عليه وعلينا.
+- `[02:34]` **Slimen**: قولي دلندة، اطلبلي docteur رضا وعديهولي في الـ bureau عاد.
+- `[02:38]` **Dalenda**: آ docteur... التليفون مقصوص.
+- `[02:40]` **Dalenda**: توا مبعد نثبت مع جماعة التليفون بالـ portable ونشوف شنيا الحكاية.
+- `[02:48]` **Slimen**: مقصوص؟ ياخي موش عندنا جمعة ملي خلصناه؟
+- `[02:53]` **Sboui**: ما يعجبكشي! شنيا الحكاية هاذي؟ إنتي كيفاش تقص علينا التليفون وإحنا خالصين؟
+- `[02:59]` **Sboui**: سيدي خويا راهم مش نورمال الحكاية هاذية، إنتي راك طبيب والتليفون لازمك! اسمع سيدي خويا ما تسكتش عليهم هاه!
+- `[03:05]` **Slimen**: والله غريبة هاذي، والله غريبة! شنوة الواحد توا كي يخلص فاتورة، يلزمو يهز معاها عدل إشهاد، وجواب مسوڨر، وزوز شهود؟
+- `[03:15]` **Slimen**: بالله يا دلندة يعيشك، خوذ الـ référence متاع الفاتورة وكلمهم.
+- `[03:21]` **Dalenda**: مش عندي الفاتورة.
+- `[03:23]` **Sboui**: آ سيدي خويا شمدخلها هي في الفاتورات؟ هاذوما تابعينني أنا راو الفاتورات، عندي تلقاهم ما يعجبكش في القجر متاعي!
+- `[03:30]` **Sboui**: وين عاد تو نمشي... الله، ما ثماش هنا... وين لميتهم...
+- `[03:36]` **Sboui**: هاي، ها هي الفاتورة هاه! هايكه...
+- `[03:43]` **Slimen**: شنوة؟ هاذيكه فاتورة؟
+- `[03:48]` **Slimen**: شنيا، شنيا؟ ثرى ما خلصتهاش إنتي الفاتورة؟
+- `[03:53]` **Sboui**: سامحني سيدي خويا، مشات من بالي.
+- `[03:57]` **Slimen**: وأنا بالي مشات؟ آه؟ شي طبيعي يقصوه التليفون!
+- `[04:01]` **Sboui**: ياخي هما يقصوه في جمعة retard؟ موش يصير يبعثو عليه تنبيه هذاكه؟ اسمع سيدي خويا ما تسكتش عليهم هاه، يلزمك...
+- `[04:09]` **Slimen**: اسكت، اسكت، اسكت! إنتي، إنتي بالذات يلزمك تسكت! خاطر نعلمك يا سي السبوعي اللي في الفاتورات الجدد، القصان هو في حد ذاتو تنبيه!
+- `[04:19]` **Slimen**: وثانيا، إحنا الجمعة اللي فاتت déjà عندنا جمعتين retard! وثالثا...
+- `[04:27]` **Dalenda**: Allô? إيه... آه؟
+- `[04:34]` **Dalenda**: OK, OK. بالسلامة.
+- `[04:39]` **Dalenda**: جماعة التليفون طلبو بش يثبتو اللي التليفون رجع.
+- `[04:43]` **Sboui**: يييه! ما تقوليش اللي رجع!
+- `[04:47]` **Sboui**: لا، كلمتهم من الخيط متاع الضوء، والله توا...
+- `[04:51]` **Dalenda**: آ docteur، قالولي اللي فما chantier مش بعيد على الـ palace، عاد trax قطع الـ câble متاع التليفون.
+- `[04:57]` **Sboui**: إيييه! الحمد لله، الحمد لله كي طلعت القصة موش مني! ييي كلكم طحتو عليا! راس لميمة عايشة!
+- `[05:07]` **Slimen**: برا خلص الفاتورة برا! ها، برا، برا امشي خلص الفاتورة! هاهو، برا امشي امشي! برا خلص الفاتورة، برا!
+- `[05:22]` **Amani**: الله غالب، هذاكا زهري اش عطاني.
+- `[05:27]` **Amani**: توا نشوف، توا نشوف. توا نكلمك من بعد. هيا ciao.
+- `[05:39]` **Zina**: أماني، ما تقوليش شبيك تخمم كانك هازة هموم الدنيا على كتافك؟
+- `[05:45]` **Amani**: لا لا، نخمم في الامتحان متاع الجمعة الجاية.
+- `[05:49]` **Zina**: زعمة؟ خاطر ظهرتلي مخك سارح في حاجة أخرى.
+- `[05:50]` **Slimen**: وقتاش بداتك هالحالة؟
+- `[05:52]` **Fraj**: والله تقريب توا، كي صدّقني ربي، عام! إنعم، ثمّا عام.
+- `[05:54]` **Amani**: لا يا أمي، يا أمي، وين تحبو يسرح؟
+- `[05:56]` **Slimen**: وما شفتش طبّا قبلي؟
+- `[05:57]` **Zina**: شفتك توشوش في الـ portable. زعمة ثما شكون يقلق فيك في التليفون؟
+- `[05:57]` **Fraj**: درت السبيطارات الكل يا docteur، من طبيب أعصاب لطبيب أعصاب! حتى لين اللخراني نصحني قالّي ماذا بيك تمشي تعدّي عند طبيب نفساني. يا هذاكا هو، حلّيت الـ annuaire متاعي...
+- `[06:00]` **Amani**: لا لا كنت نكلّم في صاحبتي على الامتحانات قربت، وعلى الـ programme متاع الـ lycée اللي ماشي ويطوال، وعلى الصلاعات اللي كثرت، وعلى...
+- `[06:07]` **Fadhila**: باهي باهي باهي! الفائدة كي لاباس وما ثمّاش شي مقلّقك.
+- `[06:14]` **Amani**: أمي يامي... نحب نسألك، شكون حبيتي أكثر؟ بو papa ولّا بو tonton؟
+- `[06:25]` **Fadhila**: وه! كل واحد منهم كان مولى بيتي، ما خيّرتش واحد على الآخر.
+- `[06:31]` **Amani**: أما sûr ثمّا شكون كان يعجبك أكثر من الآخر، هكّا ولّا لا؟
+- `[06:37]` **Fadhila**: آش باش نقولّك بنيتي، الفائدة في العشرة والقدر. الاثنين باهين الله يرحمهم.
+- `[06:46]` **Fadhila**: بو سليمان كان يزيد عليّا بثلاثين سنة، تنجّم تقول هو اللي ربّاني.
+- `[06:54]` **Fadhila**: وبو السبوعي رضى بيّا هجّالة وبصغيّر، كان قلبه طيّب برشا وعيّاش، الله يرحمه.
+- `[07:03]` **Fadhila**: وإنت شبيك تسأل على هالحكايات الكل؟
+- `[07:12]` **Amani**: لا أمي يامي، هالايامات كيف ما يقولوا كثر عندي التنسنيس. برشا حاجات مانيش فاهمتهم، ومخي احتار.
+- `[07:22]` **Fadhila**: نسنس بنتي نسنس، أنا كي نراك هكّا نشوف صغري. ربي يعطيك الوقت الطيّب.
+- `[07:41]` **Zina**: أمي فضيلة!
+- `[07:44]` **Zina**: إي تجي تتفرّج معايا؟ بعد شوية باش يعدّيوا الحلقة متاع المسلسل متاع البارح، تي الحلقة اللي فلتناها!
+- `[07:50]` **Fadhila**: بالبجدّ؟
+- `[07:51]` **Zina**: إي إيجا إيجا، إيجا اقعد.
+- `[07:55]` **Amani**: حتى أنا فاتتني الحلقة!
+- `[07:58]` **Zina**: أوه، ياخي ما تقراش؟ وراي عندها امتحانات الجمعة الجاية!
+- `[08:02]` **Amani**: عطاونا ثلاثايام عطلة، هاو مازال الوقت تو نراجع.
+- `[08:07]` **Fadhila**: مكثر صلاعتكم! أنا في بقعتك نمشي نثبّت مع المكتب.
+- `[08:13]` **Amani**: الـ lycée يا أمي يامي، lycée!
+- `[08:15]` **Zina**: برّا امشي شدّ بيتك، راجع ولّا طالع ولّا... هاك عندك الـ internet، ما تقوليش زادة طارت منه النفحة!
+- `[08:23]` **Amani**: لا، حلّيته الصباح ونلقى الـ téléphone مقصوص.
+- `[08:27]` **Zina**: كيفاش مقصوص؟ فاتورة بيدي عطيتها للسبوعي باش يخلّصها! ها تو نثبّت معاه من بعد.
+- `[08:35]` **Zina**: المفيد، مقصوص ولّا مش مقصوص، برّا امشي شدّ بيتك.
+- `[08:40]` **Amani**: باهي، ها تو نشدّ بيتي. أما بربّي كي إنتوما فادّين من وجوهنا، فاش قام تجيبوا فينا؟
+- `[08:48]` **Zina**: وه وه وه! سمعتها؟ سمعتها كيفاش تكلّم فيّا؟ يا عجبك تو هكّا؟
+- `[08:55]` **Fadhila**: وسّع بالك، بنتك دخلت في عمر صعيب، يلزمك تعاونها وتجبدها ليك.
+- `[09:02]` **Zina**: نجبدها ليّا؟
+- `[09:04]` **Fadhila**: إي، صاحبها، احكي معاها على مشاكلها، شكون عندها غير ميمتها تفرّغلها قلبها؟
+- `[09:09]` **Zina**: ساعة أنا قدّاش من مرّة نحاول نتقرّب لها، أما هي اللي ما تحبّش.
+- `[09:15]` **Fadhila**: خلّيها على راحتها. نقولّك حاجة، راهي حالتها ماهيش عاجبتني هالايامات، كثرت عليها السرحة والتخمام.
+- `[09:22]` **Zina**: زعما؟
+- `[09:24]` **Fadhila**: أيوا زعما! اسأل ميمتك راني مجرّبة.
+- `[09:27]` **Zina**: عاد إنت مربّية زوز ذكورة!
+- `[09:29]` **Fadhila**: أي ما تعرفش اللي تربية الذكورة أصعب من تربية البنات؟
+- `[09:34]` **Zina**: تي قولوا قولوا! أمي فضيلة، بربّي سليمان تعّبك برشا في تربيته؟
+- `[09:40]` **Fadhila**: هو؟ لا... أما مرته، الشفيع عليك يا سيّد الخلق!
+- `[09:46]` **Zina**: هاي تفرّج تفرّج، هاو باش يبدا!
+- `[09:57]` **Fraj**: صباح الخير.
+- `[09:59]` **Dalenda**: نهارك زين.
+- `[10:01]` **Fraj**: سي الطبيب موجود؟
+- `[10:03]` **Dalenda**: موجود، تفضّل ارتاح.
+- `[10:05]` **Fraj**: بارك الله فيك.
+- `[10:10]` **Dalenda**: سي فرج هكّا ولّا لا؟
+- `[10:12]` **Fraj**: هكّا، سي فرج. قلّي، موش إنت اللي كلّمتك بالـ téléphone البارح؟
+- `[10:20]` **Dalenda**: أنا هي، قوي سعدك. دقيقة نعلمه.
+- `[10:23]` **Fraj**: تفضّلي.
+- `[10:27]` **Dalenda**: Docteur، سي فرج وصل. باهي، الله يبارك.
+- `[10:41]` **Dalenda**: أوه! سي فرج؟ سي فرج! سي فرج، الـ docteur يستنّى فيك!
+- `[10:50]` **Slimen**: أهلا سي فرج!
+- `[10:52]` **Fraj**: أهلا وسهلا.
+- `[10:53]` **Slimen**: مرحبا بيك، تفضّل اقعد اقعد.
+- `[10:54]` **Fraj**: يعيشك، بارك الله فيك يا سيدي.
+- `[10:57]` **Slimen**: ها قلّي سيدي، شنوّة اللي مقلّقك؟
+- `[11:01]` **Fraj**: تقول إنت ندخلوا direct في الموضوع، ها؟
+- `[11:05]` **Slimen**: أنا ماذا بيّا.
+- `[11:06]` **Fraj**: هذا أحسن، أحسن.
+- `[11:09]` **Fraj**: شوف docteur، أنا عندي مشكلة مقلقتني.
+- `[11:13]` **Slimen**: Oui، وثمّا مشكلة هي ما تقلّقش؟
+- `[11:17]` **Fraj**: إي لكن مشكلتي أنا راهي خاصّة شوية. شوف، إذا نقعد دقيقتين ما نتكلّمش ولّا ما يتحدّثوش معايا...
+- `[11:25]` **Slimen**: Ah bon? شنيا هاذي "فش"؟
+- `[11:29]` **Fraj**: يهزّني النوم!
+- `[11:32]` **Slimen**: معنتها حسب ما نفهم من كلامك، كل ما تسكت تدخل في غيبوبة؟
+- `[11:37]` **Fraj**: لا ما ندخلشي، أما نرقد على وذنيا الاثنين!
+- `[11:41]` **Slimen**: آه، قلّي وين ووقتاش تجيك الحالة هاذي؟
+- `[11:44]` **Fraj**: في أي بلاصة، في أي وقت، حتى إذا كان نبدا واقف! إذا ما نتكلّمش، بسط، يهزّني النوم.
+- `[12:00]` **Patient**: لقيت الـ cabinet متاعك هي أقرب وحدة للدار، وليت جيتك.
+- `[12:05]` **Slimen**: Ah bon! وخسارة ما نعتوكش عليّ؟
+- `[12:08]` **Patient**: والله بالزهر... بالزهر.
+- `[12:11]` **Slimen**: Très très bien. Bon، إن شاء الله نلقاو حل لمشكلتك في أقرب وقت ممكن.
+- `[12:16]` **Patient**: إن شاء الله، إن شاء الله.
+- `[12:19]` **Slimen**: سامحني دقيقة بركة.
+- `[12:21]` **Patient**: تفضل، تفضل، خوذ راحتك.
+- `[12:24]` **Slimen**: Oui Dalenda? Professeur Ben Amor؟ أيا باهي باهي، بعثو ربي. إيه.
+- `[12:31]` **Slimen**: آ أهلا أستاذ، لاباس؟ Oui.
+- `[12:36]` **Slimen**: باهي باهي، اليوم العشية يكون عندك. D'accord.
+- `[12:40]` **Slimen**: اسمع قلي أستاذ، بالله سامحني، عندي مريض قدامي توا الحالة متاعو ما تعرضتلاش قبل الحقيقة، إيه.
+- `[12:50]` **Slimen**: قالك عالغفلة يرقد. La narcolepsie!
+- `[12:56]` **Slimen**: إيه، حتى أنا قلت هكا زادة.
+- `[13:00]` **Slimen**: نعم؟ كان قريت عندك étude راني طلعتها! الله يسامحك يا أستاذ، الله يسامحك.
+- `[13:08]` **Slimen**: باهي باهي d'accord، العشية العشية. Merci.
+- `[13:14]` **Slimen**: اسمع سيدي الـ...
+- `[13:20]` **Slimen**: أيا خير، خير! باش هكاكا نحل عليه الكتاب.
+- `[13:34]` **Sboui**: سيدي خويا، هاوكا خلصت الفاتورة! وتعرفهم جماعة التليفون شقالولي؟ قالولي حتى وكان مش خالصة ما نقصوش عليك التليفون خاطرك طبيب، تعرفها هاذي ولاّ؟
+- `[13:41]` **Patient**: إيه صحيح، الطبة ما يقصوش عليهم التليفونات بالكل!
+- `[13:44]` **Sboui**: سمعت؟ هاوكا مريض ومقربع ويعرفها! ههه euh شنوة؟
+- `[13:48]` **Slimen**: هكا؟ هكا؟ ما يزيش داخل عليّ عالغفلة من غير ما تشاور، وزيد شاعل فيّ وتسمّع في الكلام للراجل؟
+- `[13:51]` **Sboui**: سيدي خويا حبيت نقلك...
+- `[13:52]` **Slimen**: لا تقلي لا نقلك! فيسع، كبّ عليه واطلب منو السماح! فيسع!
+- `[13:56]` **Sboui**: يا سيدي... هو رقد، باهي تو نفيقو، سيدي خويا...
+- `[14:01]` **Slimen**: ما تفيقوش! خلّيه، خلّيه راقد! أخرج، أخرج، تو نتفاهمو من بعد آه!
+- `[14:05]` **Slimen**: La narcolepsie, la narcolepsie, la narcolepsie, la narcolepsie... N, N, N, N, N...
+- `[14:13]` **Slimen**: آيا، إن شاء الله ما يفيقش برك! La narcolepsie, la narcolepsie...
+- `[14:25]` **Slimen**: شنوة؟ شنوة؟
+- `[14:27]` **Sboui**: شد هاي الفاتورة، ثبت فيها، ما عندكش فيها ثيقة، شد!
+- `[14:32]` **Slimen**: سيّب!
+- `[14:34]` **Slimen**: بربي قلي، ش عندك في قبّك؟ مخ ولاّ شيفونة منفخة بالبهامة؟
+- `[14:39]` **Sboui**: أنا بهيم؟
+- `[14:41]` **Slimen**: إيه بهيم، ومسطّك زادة!
+- `[14:43]` **Sboui**: إيه نعم.
+- `[14:45]` **Slimen**: شد، برّا أعطيها لدلندة تحطها في الـ archive. Au moins هي مهنيتني وما عندهاش النسوة كيفك. سيّب!
+- `[14:59]` **Patient**: شقلتلي الحالة متاعي اش اسمها؟
+- `[15:03]` **Slimen**: اسمها... اسمها... la narcolepsie!
+- `[15:15]` **Zina**: ياخي أختك لتوا ما روحت من بحذا صاحبتها؟
+- `[15:18]` **Amani**: لتوا.
+- `[15:20]` **Zina**: والـ Internet مازال مقصوص؟
+- `[15:23]` **Amani**: مازال. ماني قتلك التليفون مازال مقصوص عاد!
+- `[15:28]` **Zina**: Ça y est خالص!
+- `[15:30]` **Amani**: تلقاهم عندهم panne.
+- `[15:33]` **Amani**: هذاكا بزهري أنا! عندي بحوث باش نعملها. برّا عاد توا، باش ترسيلي نقعد نقرا في الكتب!
+- `[15:40]` **Zina**: وهي ثمّة حاجة أحسن من الكتب؟
+- `[15:43]` **Amani**: ثمّة يا ماما، الـ Internet تعوّض مكتبات العالم الكل!
+- `[15:48]` **Zina**: تي خلينا توا من الكتب والـ Internet.
+- `[15:52]` **Zina**: قلي، شقولك كان تحكيلي على جوّك؟
+- `[15:57]` **Amani**: جوّي؟ شبيه جوّي؟
+- `[16:01]` **Zina**: تي معناها ش عاملة في دنيتك؟ فماش حاجات هكا تحب تعرفهم وما لقيتش شكون تسأل؟
+- `[16:08]` **Amani**: ما فهمتكش.
+- `[16:10]` **Zina**: يعني حاجاتك الشخصية هكا. احسبني صاحبتك وما تخبي عليّ حتى شي.
+- `[16:18]` **Amani**: كي نقلك، تقعد الحكاية ما بيناتنا؟
+- `[16:22]` **Zina**: وهذا كلام؟ Mais bien sûr!
+- `[16:26]` **Amani**: باهي. هاك النهار مشيت لـ salon de thé مع البنات في النصر.
+- `[16:31]` **Zina**: أينا نهار؟ ياخي إنت تمشي للنصر؟
+- `[16:34]` **Amani**: ما هو عزيز، تي ولد كلاسي، ديما يحوس بالكرهبة متاع أمو ويجي بيها للـ lycée. هكا بعد القراية هزّنا نشربو حاجة في النصر.
+- `[16:42]` **Zina**: إيه إيه، كمّل.
+- `[16:44]` **Amani**: حتى قتلك، أنا قاعدة مع البنات ودخل واحد...
+- `[16:49]` **Amani**: يا ماما، يقتل، يقتل، يقتل!
+- `[16:52]` **Zina**: وليّد؟
+- `[16:54]` **Amani**: شنوّة وليّد؟ محسوب راجل!
+- `[16:57]` **Amani**: يعمل عمرو يدوب خمسة وتلاتين سنة.
+- `[17:01]` **Amani**: لابس كسوة طاليان وعامل لروحو genre ياسر مواتيه.
+- `[17:08]` **Amani**: اللحية مسيّفة، والشعر بالـ gomina...
+- `[17:13]` **Zina**: إيه إيه إيه، كمّلي إيه!
+- `[17:16]` **Amani**: كي فاق بيّ نغزرلو، قرّبلي ومدّلي carte visite وكتبلي نومرو الـ portable متاعو فوق الكارطة.
+- `[17:23]` **Zina**: إيه وش صار؟
+- `[17:25]` **Amani**: Justement، قعدت حايرة، نكلمو ولا لا؟
+- `[17:28]` **Zina**: تكلمو؟ كان حبلك ربي تكلمو، وتوا تعطيني النومرو، خليني أنا نكلمو ونوريك فيه كيفاش قاعد يقلق في بنات الناس!
+- `[17:39]` **Amani**: Oh maman، شبيك فحت فيّ؟ هذا احسبني صاحبتك، احكيلي، أعطيني ثيقتك هاه؟
+- `[17:46]` **Zina**: إيه أنا للّة خايفة عليك، وهالسيد آه اللي يتبع في بنية صغيرة مازالت تقرا في الـ lycée، ها تو نمشيلو ونوريك فيه! تراه مد النومرو، مد النومرو ولا نمشي نقول لبوك!
+- `[17:56]` **Amani**: أمّالا نعلمك ماما، إني الحكاية لا عندها لا ساس لا...
+- `[18:08]` **Sboui**: هو bon زيد ما خلصتش الفاتورة، يقوم يعمل لي عبارة؟
+- `[18:13]` **Sboui**: تي عمري، عمري ما نسيت ما خلصت فاتورة، وخاصة فاتورة التليفون، خاطر هاذوكم نعرفهم راهو تفوت درج على الأجل يقصوه.
+- `[18:23]` **Dalenda**: أكهو برك أسبوعي، تي ماك خلصتها الفاتورة والتليفون رجع، الحكاية وفات.
+- `[18:30]` **Sboui**: لا وألف لا، أنا ما نبرد ونريث إلا ما يطلب مني السماح.
+- `[18:35]` **Dalenda**: آه عاد، تو شي سلكنا. خويا، إنتي جيت من عنا جنات؟
+- `[18:40]` **Client**: إي نعم.
+- `[18:42]` **Dalenda**: واه سبوعي، نحب نسألك بربي، الـ fiancée متاعك من قبل ما تقولش صباح الخير؟
+- `[18:49]` **Azza**: لا، نقول صباح الخير، أما كي شفتك غاطسة في الخدمة ما حبيتش نقلقك.
+- `[18:56]` **Dalenda**: آه لا، مش عليّ أنا، كانك عليّ أنا نعرفك تحبني وتعزني، واللي في القلب في القلب، أما على السبوعي لخر هديه شوية.
+- `[19:08]` **Azza**: نهديه؟ ياخي شبيه؟
+- `[19:11]` **Sboui**: سيدي خويا باقي يسطق لي! وعلاش؟ على خاطر نسيت ما خلصتش التليفون! بربي عزة مسانس ننسى؟
+- `[19:21]` **Azza**: لا الحق الحق، ملي تخطبنا... بالكلمة، كل ما نعطيه فتورات يخلصهم في وقتهم.
+- `[19:31]` **Sboui**: سمعتها؟ هاك شاهدة! هذا أنا تو مع ها الطفلة لا نعرفها لا تعرفني!
+- `[19:37]` **Azza**: تي قصدي ما...
+- `[19:39]` **Sboui**: ما وصيتهاش!
+- `[19:41]` **Client**: أختي، امشي لها شي للعرافة، راني مزروب وما عادش وقت!
+- `[19:46]` **Azza**: واه، شبيك يا بابا؟ ياخي ماكش ترا فينا قاعدين نحكيو؟
+- `[19:50]` **Sboui**: باهي، إيهي، وسع بالك برك، وفاتش ها الحكايات. من قبيلة والسيد عامل لي عبارة ماشي جاي وعيط، وتو...
+- `[19:58]` **Sboui**: أسمع، أسمع يا سيدي، حدك عندك مسوكي؟ وينك هكا، ناقص كان إنتي راهو باش تعمل لي صدغة زادة! يعني شبش؟ أمور عائلية، شو مدخلك بيناتنا؟
+- `[20:05]` **Azza**: أمي فضيلة، مرحبا!
+- `[20:07]` **Fadhila**: و بيك!
+- `[20:09]` **Dalenda**: أمي فضيلة، على السلامة! كان تعرف قديش توحشتك.
+- `[20:14]` **Fadhila**: خدمت؟ أش خلاك نهارين ما جيتنيش؟ تعرف، البارح طيبت روز جربي ورسمي تفكرتك.
+- `[20:22]` **Dalenda**: حتى أنا تفكرتك، وكليت معايا وبايك! يعيشك أمي فضيلة.
+- `[20:27]` **Fadhila**: سبوعي، بابا خطف روحك للبوسطة، قول لهم تليفون الدار مقصوص.
+- `[20:32]` **Sboui**: زادة؟! أوه يا ربي، شباش نعمل أنا في نهار اليوم؟!
+- `[20:38]` **Fadhila**: شبيه الطفل؟
+- `[20:40]` **Azza**: لا يا أمي فضيلة، ما هو الدكتور سليمان الصباح لقى التليفون مقصوص، ياخي مشى في بالو اللي السبوعي ما خلصش الفاتورة.
+- `[20:48]` **Sboui**: يا أخي لا يزي التليفون طلع مش مقصوص، زيد البوسطة طلعت ما تقصش التليفون متاع الطبيب، يقوم هو يعمل لي شوهة بلاش سبب!
+- `[20:59]` **Fadhila**: ما يسالش بابا، خوك أكبر منك، ما على أعصابو مسيكين، ليلو من الدار ليلو من البيرو. أيا برا عيش ولدي، هز الفاتورة معاك باش يعرفونا خالصين.
+- `[21:12]` **Sboui**: باهي أمي، باهي... أعطيني الفاتورة.
+- `[21:16]` **Fadhila**: ما هي عندك!
+- `[21:18]` **Sboui**: شنوة؟ عندي ما رجعتها لك؟
+- `[21:20]` **Fadhila**: لا!
+- `[21:32]` **Fadhila**: شنوة اللي يضحك فيك؟ عمرك ما نسيت؟
+- `[21:37]` **Azza**: بربي سامحني أمي فضيلة، والله ما نقصد.
+- `[21:42]` **Sboui**: أكاكا تضحك على خطيبي قدام عيني يا...؟
+- `[21:47]` **Azza**: راني قلت لها سامحني... أنا شذنبي أنا، كان إنتي خطيبك ياسر sympathique ويقتل بالضحك!
+- `[21:58]` **Dalenda**: مالا يا لالة، خطيبتو تقتل... أما بالمنجد!
+- `[22:04]` **Azza**: ياخي شحنتي؟ قلت لكم أنا... واه!
+- `[22:07]` **Janet**: عزة! يا عزة! يا عزة! لتو محلقة مع سي السبوعي خطيبك؟
+- `[22:15]` **Azza**: يا أمي، فضيلة شدتني بالحكايات! بالله ما راهو...
+- `[22:24]` **Guest**: شنوة هذا تو لالة جنات؟ لا يزي الكراء يشحط، وزيد نداه برشا على شحايش!
+- `[22:31]` **Janet**: ياااه، شو مدخل الـ monsieur في الحكاية؟
+- `[22:36]` **Guest**: نعم؟ أش تقصد؟
+- `[22:39]` **Janet**: أسمع عيش بنتي! كانك على الكراء، أنا ما قبلتكش في الشارع وشديتك من وذنك وكركرتك وقلت لك إيجى اسكن حدايا! وكانك على الندى، ما عليك كان تهوي لالة وتحل الشبابك!
+- `[22:53]` **Guest**: هكا؟
+- `[22:56]` **Janet**: إيه!
+- `[22:57]` **Guest**: ولينا في تسميع الكلام؟ مش جيتك عندي جمعتين وقلت لك اللي فما fuite في سقف بيت الحمام متاعي؟
+- `[23:02]` **Janet**: إيه! وش تحبني نعمل لك لالة؟
+- `[23:04]` **Guest**: بالله؟ نخلي السقف حتى يولي خايخ، ونهار نبدا في baignoire ويطيح على راسي؟
+- `[23:09]` **Janet**: إيه، دبر راسك مع سي جارك الفوقاني! أمشي لو لالة وصفر وجهك هكا عليه كيما هكا توا، وفركسوا على الـ fuite مع بعضكم! وتوا يعيشك خليني نخدم على روحي يلا! أخبط على الراجل امشي فيسع فيسع!
+- `[23:23]` **Guest**: لالة جنات! معناها ما فماش معاك حل؟ تو نتفاهموا!
+- `[23:28]` **Janet**: تو نتفاهموا، محسوب!
+- `[23:33]` **Sboui**: باجي! صب لي قهوة! قلت لك صب لي قهوة! باجي! باجي! يا باجي! نكلم فيك يا باجي!
+- `[23:40]` **Beji**: وااااه! باش تضيع لي الـ concentration متاعي! تعرفني كي نبدا نصلح في قطعة ما نحبش نقص عليها!
+- `[23:45]` **Sboui**: شبيك يا باجي؟ راني من صباح ربي ماشي جاي على التليكوم، باش نخلص فتورات، زعما نسيت ما خلصتهمش، إيه أكهو، أعصابي توترت!
+- `[23:50]` **Beji**: عجب! عاودوا جاو الفاتورات؟ تي ما زلنا كيف خلصنا التليفون! وأنا مو أنا عطيتك باش تخلص لي فتورات؟ خاه خاه! ما رجعتها ليش الفاتورة راهو!
+- `[23:56]` **Sboui**: آه... يظهر لي خليتها في بيرويا، تو نمشي نثبت... قصدي نمشي نجيبها لك.
+- `[23:59]` **Beji**: استنى، استنى، استنى ساعة استنى!
+- `[24:00]` **Beji**: تيليفوني هاو مقصوص! ما تقوليش...
+- `[24:03]` **Sboui**: لا لا لا يا الباجي! هذاكا م اليوم الصباح الـ câble نتاع البلاصة تقص، ومن بعد رجعوه، التيليفونات الكل رجعوا يخدموا.
+- `[24:09]` **Beji**: إيه، هاو تيليفوني ما رجعش!
+- `[24:12]` **Sboui**: لا لا... بالحق قلتلي ما رجعش؟ إيه، اش تحبني نعملو أنا مالا؟
+- `[24:20]` **Beji**: سبوعي! يا سبوعي!
+- `[24:23]` **Azza**: موش قالتلك نانا حط شوية جرايد للـ clients بش ما يقلقوش؟
+- `[24:26]` **Sboui**: نعم يا للا، هذاكا اللي مزال!
+- `[24:28]` **Beji**: فاتورتي! توا نحب نرى فاتورتي خالصة!
+- `[24:31]` **Sboui**: ولاهي يا عزيزي، باهي أسمع... هاو نمشي نلوج عليها، نلوج.
+- `[24:36]` **Sboui**: آه ها هيا! آه لا لا، هذي فاتورة عزة بالفلوس!
+- `[24:40]` **Azza**: فتوتي! ما تقوليش زادة نسيت الفاتورة نتاعنا ما خلصتهاش؟ وأنا من بكري نشكر فيك! يا فضيحتي، تما يطلعوا قصوا التيليفون!
+- `[24:48]` **Sboui**: توا هذا... تقص ورجع، موهم عاملين chantier ع الـ câble نتاع البلاصة، تاع الـ trax تقصو.
+- `[24:54]` **Beji**: إنتي عندك الـ câble مقصوص أما من عند ربي، موش م الـ trax! عزة أنا قبلك، شد الصف ورايا عيشك! أعطيني فاتورتي، فاتورتي، فيسع!
+- `[25:01]` **Sboui**: شوية تلقاها... ها هي، ها هي وم غير شك! بعدا خلصتها ونسيت، ça va؟
+- `[25:08]` **Beji**: ما عجبكش هذاكا؟ شنوة هذا؟ هاهي مش خالصة ومش مطبوعة! أعطيني الـ chèque، أعطيني السّمّ نتاعك، أنا المهبول اللي عملت عليك إنت، هات!
+- `[25:16]` **Sboui**: أو يا ربي، نعمل عليهم مزية ونندم!
+- `[25:20]` **Beji**: ما حاجتي بمزية! كما ضيعتلي الـ chèque وباسيت!
+- `[25:25]` **Sboui**: لا سي عاقبت... هات، ها هو سي الـ chèque نتاعك هاهو! هاو وبرا زعمة محسوب مو عندك الـ numéro؟
+- `[25:33]` **Beji**: وكي يدلسوه ويفرغولي الـ compte نتاعي، شكون يعوضلي الملايني؟
+- `[25:38]` **Azza**: آه! صار إنتي milliardaire سي الباجي؟
+- `[25:41]` **Beji**: يا كبيدة، الشحة منتونة!
+- `[25:44]` **Azza**: هاتي! فاش تستنى بش تقوم؟ قوم برا امشي خلص الفاتورة! نانا خدمتها الكل بالتيليفون، كان ما يخلصش تقتلني بالمرج!
+- `[25:52]` **Sboui**: لا لا ما تخافش راهو، الجماعة هاذوكم راهم ما يقصوش ع الطبة... على كل حال خلي جنات... تتفاهم...
+- `[26:11]` **Janet**: ها الطفلة هبلتني، على الغفلة تتصرف كي حذا سي خطيبها!
+- `[26:19]` **Janet**: كي الصبة سي الصادق بش تخلص كراك على بكري؟
+- `[26:23]` ياخي وين تراني نتفكر الكراء؟ أنا جيتك على خاطر توا كنت بحذا الجارة اللي تسكن تحت.
+- `[26:29]` **Janet**: إيه حتى أنا كنت بحذاها هاك الشوهة!
+- `[26:33]` هاك قلتها بفمك، madame شوهة! شكتني ع الـ fuite نتاع بيت الحمام، ماني علمتك عليها توا مدة جمعتين، تتفكر ولا لا؟
+- `[26:41]` **Janet**: ما نتفكرش! المهم، تفاهمتوا بش تصلحوها؟
+- `[26:45]` كيفاش نصلحوها؟ موش قلتلك وقتها اللي الماء يقطر من عند الجار الفوقاني؟
+- `[26:50]` **Janet**: تي ماني قلتلك نسيت عاد!
+- `[26:53]` باهي، موش هاذي المشكلة! أنا نقصد، لو كان تمشيلو وتشوف بعينيك، كان هاكا يصلح الـ fuite ونرتاحو الناس الكل.
+- `[27:01]` **Janet**: تي ما هو جاني، والـ fuite طلعت من عند جارو الفوقاني! المشكلة اللي السيد مسكر برطمانو وعندو مديدة صغيرة محسوب جمعتين، مشا يخدم في الخارج، خلى كراه يمشي والبرطمان مسكر!
+- `[27:13]` ما لا تلقاها مية في المية ما سكرش سبالة البانو مليح، وتلقاه البانو مسدود وكي تعبى فاض علينا!
+- `[27:22]` **Janet**: اشنوة سي الصادق؟ كنت تسكن في آخر طاق ونقلتك م البرطمان قال اشنوة السقف يقطر، وتوا عامل مشكلة قال اشنوة جارك الفوقاني الماء نتاعو فايض؟ تي اش تحبني نعملك سي الصادق؟ نسكنك شي بحذايا أنا زادة؟
+- `[27:34]` **Janet**: جيت لهنا، شكنت تعمل؟
+- `[27:37]` **Sboui**: كنت نستنى يجي شي client.
+- `[27:40]` **Janet**: Client؟ باهي، المفاهمة مبعد!
+- `[27:43]` ها اش عملنا توا يا لالة جنات؟
+- `[27:45]` **Janet**: اش تحبني نعمل؟ نخلع دار الناس؟ اصبروا شوية حتى يرجع الجار م السفر، ولا امشيو قصوا موقات الماء من برا!
+- `[27:55]` لكن هذي موش خدمتي، هذي مسؤولية الملاك!
+- `[27:58]` **Janet**: يا لطيف، أنا ملاكة موش ملاك!
+- `[28:01]` وليت تجبد عليا بالمتاع يا لالة جنات! تعرفش كيفاش؟ أنا بش نمشي نفركس برطمان آخر، اللي يجي، وباللي يكون ما ينجمش يكون أتعس م اللي أنا ساكن فيه توا!
+- `[28:03]` **Janet**: وما تنساش بش تعاود تبيض الحيوط وتقرقش الدار، نحب الدار كيما لقيتها! سمعتني؟!
+- `[28:09]` **Slimen**: على السلامة يا أمي!
+- `[28:11]` **Fadhila**: الله يعينك بابا.
+- `[28:14]` **Zina**: أهلا سلومة! Ça va، non؟
+- `[28:18]` **Slimen**: همم، ça va، non... ça va، non... اش من ça va، non يا زينب! لو كان نحكيلك...
+- `[28:26]` **Zina**: إن شاء الله خير، اش صار زادة؟
+- `[28:30]` **Slimen**: بالله خليني ساكت بربي! ماك تعرف وقت الفطور ما نحبش ندرح أخلاقي.
+- `[28:37]` **Fatma**: أبوتي! هاك جيت! توحشناك يا راجل!
+- `[28:42]` **Slimen**: هات هات م اللخر هات، شنو اللي حاجتك؟
+- `[28:45]` **Fatma**: حتّى شي بابونات، نسأل عليك وبرا.
+- `[28:48]` **Slimen**: يا للا ينشد عليك الخير.
+- `[28:51]` **Fatma**: آ... اسمع بابا... المعلمة تحب على فلوس الـ étude.
+- `[28:56]` **Zina**: وقتو توا تطلب الفلوس من عند بوك؟ تي لخرة بعد الفطور!
+- `[29:00]` **Fatma**: بون بون بون بون بون! سامحونا ع الازعاج! هاني في بيتي، وقتها يحضر الفطور عيطولي، وقتها يكمل خلصوني! Allez!
+- `[29:08]` **Amani**: باباتي! جيت؟
+- `[29:11]` **Slimen**: إي جيت، ويظهرلي بديت نندم شوية!
+- `[29:15]` **Amani**: شبيك بابوشكا؟ تعبتك الخدمة؟
+- `[29:18]` **Slimen**: بجاه ربي، بجاه ربي! هذية بابوشكا وباباتو وبابيتي، خطاوني منها! شنوة اللي تحب إنت زادة؟
+- `[29:26]` **Amani**: شي! حبيت نقولك اللي التيليفون مقصوص الصباح كامل.
+- `[29:31]` **Slimen**: ما هو الـ câble قصوه! برا ثبت ثبت، ثبت هاوكا راهم يرجعوه توا التيليفون.
+- `[29:37]` **Amani**: تي توا برا كنت نثبت، شي! تلقاه السبوعي ما خلصش الفاتورة، ياخي قصوه!
+- `[29:42]` **Fadhila**: الله لا يقطع سبابة من الدار الأبيض.
+- `[29:46]` **Slimen**: تحب نحكيلك شعمل خويا الصغير اليوم؟ نسى فاتورة الـ bureau، نسى فاتورة الباجي ما خلصهاش هاوكا قصّولو التيليفون، وتوا دلندة قالتلي اللي هو نسى زادة فاتورة خالتك جنات، هاوكا قصّولهم التيليفون زادة!
+- `[29:56]` **Fadhila**: زادة؟ الله لا يقطع سبابة من بيرو الأبيض.
+- `[30:00]` **Zina**: ياخي ما تعرفش السبوعي؟ ديما étourdi.
+- `[30:04]` **Fadhila**: شنية يعيش بنتي هاذي بيتوردي؟ اسمع راهو ولدي عمرو ما جبدك آ!
+- `[30:09]` **Slimen**: يا أمي حكاية فارغة، حكاية فارغة! étourdi معناتها واحد مخو مش فوقو، أكهو.
+- `[30:15]` **Fadhila**: ش تقصدو؟ ولدي مهبول آ؟
+- `[30:18]` **Slimen**: يا أمي توا أحنا قلنا مهبول آ؟
+- `[30:26]` **Sboui**: عليك صباح...
+- `[30:28]` **Slimen**: ش تعمل؟
+- `[30:29]` **Sboui**: لا لا شي، نجرب في الضو يمشي ولا لا... قلي، السبالة تمشي؟
+- `[30:33]` **Zina**: لاباس عليها، علاش؟
+- `[30:35]` **Sboui**: إي باهي! ماني نسيت زادة ما خلصتش فاتورة الضو والماء، أما موش مشكل راهو، مادام مازال ما تقصش تو نخلصو بعد الفطور.
+- `[30:44]` **Fatma**: بابا! شكون قص الضو؟
+- `[30:47]` **Fatma**: وزيد تطفى فرد ضربة!
+- `[30:50]` **Sboui**: أمي!
+- `[30:55]` **Slimen**: خلطلي فطوري للاستوديو!
+- `[30:58]` **Zina**: أيجا هنا يعيشك!
+- `[30:59]` **Slimen**: أيجا هوني!
+- `[31:01]` **Fadhila**: يعيش ولدي، كون العقل منك، ماك تعرفو خيك بيتوردي!
+- `[31:08]` شوف شوف شوف، شوفلي حل، شوفلي حل، شوف شوف شوف، شوفلي حل، شوفلي حل.
+- `[31:19]` شوف شوف شوف، شوفلي حل، شوفلي حل، شوف شوف شوف، شوفلي حل.
+- `[31:50]` شوف، شوفلي حل، شوفلي حل، شوف، شوفلي حل، شوفلي حل.

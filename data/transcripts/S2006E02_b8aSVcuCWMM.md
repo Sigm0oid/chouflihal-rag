@@ -1,0 +1,461 @@
+# S2006E02 — مسلسل شوفلي حل - الموسم 2006 - الحلقة الثانية
+
+- **YouTube**: https://www.youtube.com/watch?v=b8aSVcuCWMM
+- **Season**: 2006 | **Episode**: 2 | **Duration**: 33:20
+- **Transcript Source**: `audio_transcribed`
+- **Characters**: Sboui, Dalenda, Patient, Slimen, Fadhila, Amani, Beji, Zina, Guest, Azza, Janet
+
+**Summary (EN)**: Choufli Hal Opening Theme Song Sboui's Toothache and Confrontation at Reception Slimen Examines Sboui's Tooth and Gives Home Remedies Sboui Gargles Salt Water at Home with Fadhila Amani and Sboui at the Fridge & Checking the Mailbox Slimen's Therapy Session with the Involuntary-Talking Patient Beji Mocks Sboui Over the Clove Flower Mistake Slimen Diagnoses Sboui's Abscess, Argues with Beji, and Scares Sboui with Pliers
+
+**Résumé (FR)**: Générique d'ouverture de Choufli Hal Le mal de dents de Sboui et l'altercation à la réception Slimen examine la dent de Sboui et lui donne des remèdes maison Sboui se gargarise à l'eau salée chez Fadhila Amani et Sboui devant le réfrigérateur et la boîte aux lettres Séance de thérapie avec le patient qui parle involontairement Béji se moque de Sboui après son erreur avec le clou de girofle Slimen diagnostique l'abcès de Sboui, se dispute avec Béji et effraie Sboui avec une pince
+
+## Scenes Index
+
+- **[00:00–01:35](https://youtu.be/b8aSVcuCWMM?t=0)** — **Choufli Hal Opening Theme Song** (Opening Credits; )
+  - The opening credits sequence of the Tunisian sitcom Choufli Hal plays with the iconic theme song "Choufli Hal".
+- **[01:35–02:48](https://youtu.be/b8aSVcuCWMM?t=95)** — **Sboui's Toothache and Confrontation at Reception** (Slimen's Clinic Reception; Sboui, Dalenda, Patient)
+  - Sboui sits at Slimen's clinic reception groaning in severe toothache and refusing Dalenda's suggestion to visit a dentist because he is terrified of dentists. A patient arrives for his appointment with Slimen, and Sboui suddenly gets agitated, claiming the patient muttered something about biting a bald head/gourd ("nekdem el-qar'a") and snapping back at him.
+- **[02:48–05:22](https://youtu.be/b8aSVcuCWMM?t=168)** — **Slimen Examines Sboui's Tooth and Gives Home Remedies** (Slimen's Clinic Reception; Slimen, Sboui, Dalenda, Patient)
+  - Slimen arrives at the clinic, greets Dalenda and the waiting patient, and notices Sboui writhing in pain from his toothache. Slimen mocks Sboui's lifelong fear of the dentist—especially the forceps, injections, burning smell, and the buzzing dental drill ("el-vinn")—while Dalenda admits she fears the drill too. When Slimen forces Sboui to open his mouth, he recoils from the bad breath and prescribes mint candy or chewing gum, gargling salt water, and a clove on the tooth, prompting sarcastic proverbs from the amused patient about the Berlin Wall and doing things the roundabout way.
+- **[05:22–06:00](https://youtu.be/b8aSVcuCWMM?t=322)** — **Sboui Gargles Salt Water at Home with Fadhila** (Fadhila and Slimen's House; Sboui, Fadhila)
+  - Sboui returns home groaning in pain and calls out for his mother Fadhila, who jokingly answers that she is not home and went out shopping. Following Slimen's remedy, Sboui asks where the salt is, has a glass of water poured for him, and loudly gargles salt water while still whimpering from his toothache.
+- **[06:00–07:09](https://youtu.be/b8aSVcuCWMM?t=360)** — **Amani and Sboui at the Fridge & Checking the Mailbox** (Slimen's house (kitchen / living room); Amani, Sboui)
+  - In the morning at Slimen's house, Sboui tries to soothe his aching tooth with cold from the refrigerator while Amani reaches in for cold water and gets scolded by him. Amani then answers a phone call from her friend Aicha, and afterward offers to go downstairs to check the mailbox (boîte aux lettres) so Sboui does not have to go out with his toothache, though he insists on going down himself despite his pain and bad breath.
+- **[07:10–09:25](https://youtu.be/b8aSVcuCWMM?t=430)** — **Slimen's Therapy Session with the Involuntary-Talking Patient** (Slimen's clinic office; Slimen, Patient)
+  - Dr. Slimen conducts a psychotherapy session with a male patient whose medical dossier notes mild episodes of delirium and involuntary talking over the past year. The patient explains that he suddenly zones out, shakes ("نهز وننفض"), and recites old slogans, poetry verses, and Tunisian proverbs without remembering any of it afterward, while Slimen humorously reassures him that plenty of people talk nonsense anyway and nobody will notice.
+- **[09:25–10:04](https://youtu.be/b8aSVcuCWMM?t=565)** — **Beji Mocks Sboui Over the Clove Flower Mistake** (Slimen's clinic reception; Sboui, Beji)
+  - In the clinic waiting room, Sboui groans in pain from his swollen tooth after stuffing an entire flower into his mouth instead of a clove bud (عود قرنفل) as Beji had advised. Beji laughs and tells him to take the flower out before it causes an "inflation" making him look like a Holstein cow, and mocks Sboui's bad breath with a Tunisian proverb about miswak.
+- **[10:05–12:00](https://youtu.be/b8aSVcuCWMM?t=605)** — **Slimen Diagnoses Sboui's Abscess, Argues with Beji, and Scares Sboui with Pliers** (Slimen's clinic reception; Slimen, Sboui, Beji)
+  - Slimen steps out of his office into the reception area, notices Sboui's foul breath and swollen cheek, diagnoses a dental abscess (abcès), and tells him to see a dentist immediately. Beji insists Sboui has an "inflation" rather than an "inflammation", sparking a comic argument with Slimen about medical authority, before Slimen pretends he will pull Sboui's tooth with pliers without anesthesia to scare Sboui into fleeing to the dentist.
+- **[12:00–12:21](https://youtu.be/b8aSVcuCWMM?t=720)** — **Slimen and Beji Joke About Sboui's Toothache and Fear of Azza** (Slimen's Clinic; Beji, Slimen)
+  - Beji and Slimen share a laugh as they tease Sboui for running off to hide behind his mother. Slimen jokes that only Azza can keep Sboui in line, while Beji adds that Sboui's big appetite and his aching molar make three weaknesses, prompting Slimen to plot a playful prank on his brother.
+- **[12:22–13:10](https://youtu.be/b8aSVcuCWMM?t=742)** — **Fadhila Gives Sboui a Clove Remedy for His Toothache** (Slimen's House (Kitchen / Living Room); Fadhila, Sboui)
+  - Sboui complains to his mother Fadhila about his severe toothache from the previous night and asks for a clove remedy recommended by Beji. He recounts how Slimen scared him by threatening to pull the tooth out with pliers without anesthesia, refuses to visit a dentist, and asks Fadhila for spicy walnut bark (siwak) to numb the pain.
+- **[13:15–14:43](https://youtu.be/b8aSVcuCWMM?t=795)** — **Aicha Arrives to Visit Amani as Fadhila Voices Distrust** (Slimen's House (Living Room); Zina, Amani, Guest, Fadhila, Sboui)
+  - Zina notices Amani acting anxious before her school report card (bulletin) arrives, just as Amani's friend Aicha shows up and jokes about arriving on the slow TGM train instead of the TGV. Sboui greets Aicha warmly until Zina scolds him and he covers up by asking about office mail in the mailbox, after which Fadhila privately warns Zina that she has a bad feeling about Aicha.
+- **[14:44–15:30](https://youtu.be/b8aSVcuCWMM?t=884)** — **Amani and Aicha Forge Amani's School Report Card** (Amani's Bedroom (Slimen's House); Amani, Guest)
+  - Inside Amani's bedroom, Aicha finishes tampering with Amani's school report card (bulletin) by erasing absences and changing bad grades while Amani worries her parents will catch on. Aicha instructs her to reseal the steamed-open envelope with glue and quickly heads out, revealing she only used studying at Amani's house as an excuse to avoid going straight home.
+- **[15:42–17:33](https://youtu.be/b8aSVcuCWMM?t=942)** — **Azza Confronts Sboui Over His Swollen Cheek at the Clinic** (Slimen's Clinic (Reception); Dalenda, Sboui, Azza, Guest)
+  - At the clinic reception, Dalenda leans in to inspect Sboui's swollen cheek and reacts to the smell of cloves and siwak, prompting Azza to walk in and mistake the moment for flirting before teasing Sboui about fearing the dentist. Aicha briefly stops by to hand Dalenda the tampered school letter she claims to have pulled out of the mailbox, and afterward Sboui begs Azza for a kiss on his swollen cheek while Azza and Dalenda joke that his head looks like a rugby ball or basketball.
+- **[17:37–18:00](https://youtu.be/b8aSVcuCWMM?t=1057)** — **Beji Checks on Sboui's Toothache After the Clove Remedy** (Slimen's Clinic / Outside; Beji, Sboui)
+  - Beji calls Sboui over urgently and asks whether his toothache has improved since using the home remedy. Sboui bitterly replies that his condition has only gotten worse since the morning and begins complaining about Beji's clove advice.
+- **[18:00–19:52](https://youtu.be/b8aSVcuCWMM?t=1080)** — **Beji and Sboui: Traditional Remedies and the Halqoum Temptation** (Slimen's Clinic Reception; Beji, Sboui)
+  - At the clinic reception, Beji boasts to Sboui that he never relies on doctors or modern pharmaceuticals, preferring traditional herbal remedies from Souk El Hchich, while Sboui complains that Slimen tried to pull his aching tooth with pliers and no anesthesia. Beji pulls out some halqoum (Turkish delight) he bought from Souika, prompting a dramatic Sboui to beg for a piece like someone craving it intensely. Beji reluctantly shares a piece after warning Sboui not to eat it immediately because of his bad tooth, which Sboui promises to save for later.
+- **[19:52–21:08](https://youtu.be/b8aSVcuCWMM?t=1192)** — **Sboui's Toothache Scream and Fadhila Scolding Beji** (Slimen's Clinic Entrance and Reception; Amani, Fadhila, Sboui, Beji)
+  - Fadhila and Amani arrive at the clinic to check on Sboui, with Fadhila admitting she did not want to enter alone because of Slimen's secretary Dalenda. Suddenly, Sboui screams in agony after immediately stuffing the halqoum into his mouth and worsening his toothache, prompting Fadhila to burst in and accuse Beji when Sboui lies that Beji force-fed him the sweets. Fadhila furiously scolds Beji for wasting time on foolish pranks and sends Amani to tell Slimen to come home immediately to deal with Sboui.
+- **[21:08–22:38](https://youtu.be/b8aSVcuCWMM?t=1268)** — **Dalenda Confronts Amani Over the Tampered Letter** (Slimen's Clinic Reception; Slimen, Amani, Dalenda)
+  - Slimen steps out to inform Dalenda he is heading home, and Amani tells him she will follow shortly before questioning Dalenda about whether her father read all the mail. Dalenda reveals she held back one letter because it clearly smells of correction fluid (Blanco) and shows signs of being steamed open, warning Amani of the dire consequences if Slimen finds out. Amani confesses implicitly and gratefully accepts Dalenda's offer to cover for her if she rushes to steam the envelope open again using the boiling kettle.
+- **[22:38–24:00](https://youtu.be/b8aSVcuCWMM?t=1358)** — **Slimen Books a Dentist Appointment for a Terrified Sboui** (Slimen's House; Slimen, Sboui, Zina, Fadhila)
+  - At Slimen's house, Slimen finishes a phone call booking a dentist appointment in an hour with Dr. Rim and tells everyone to get ready while he warms up the car. Sboui panics and refuses to see a dentist, prompting Slimen to reassure him that Dr. Rim is very gentle, which immediately makes Zina jealously question how Slimen knows a female dentist colleague. Slimen heads downstairs to start his old car while Fadhila scolds Sboui for complaining about how long Slimen's clunker takes to warm up.
+- **[24:00–24:34](https://youtu.be/b8aSVcuCWMM?t=1440)** — **Sboui's toothache and Amani slipping out to the clinic** (Slimen's house (living room / hallway); Slimen, Fadhila, Amani, Sboui, Zina)
+  - Slimen jokes about pulling Sboui's aching molar himself to spare him the dentist, while Fadhila tells Slimen to go downstairs and promises they will follow shortly. As Sboui groans in tooth pain, Amani sneaks out under the pretext of asking Dalenda for help on the computer at Slimen's clinic.
+- **[24:41–24:54](https://youtu.be/b8aSVcuCWMM?t=1481)** — **Amani and Dalenda finishing the report card cover-up** (Slimen's clinic reception (Dalenda's desk); Amani, Dalenda)
+  - Amani meets Dalenda at the clinic reception desk after finishing tampering with her school report card envelope. Both hope Dr. Slimen will not suspect or notice anything wrong with the opened envelope.
+- **[24:55–26:35](https://youtu.be/b8aSVcuCWMM?t=1495)** — **Car trouble, the halqoum argument with Beji, and calling a mechanic** (Courtyard / entrance outside Slimen's building; Slimen, Beji, Zina, Fadhila, Sboui)
+  - Slimen discovers his car refuses to start and gets into a comical argument with Beji over who gave Sboui the Turkish delight (halqoum) that triggered his toothache, as Beji claims Fadhila scolded him for nothing because Sboui snatched it himself. Slimen forbids Beji from touching the engine and asks him to call a mechanic named Samir Soupape, then tells Fadhila, Zina, and an angry Sboui to go back upstairs while he waits for the mechanic.
+- **[26:36–28:40](https://youtu.be/b8aSVcuCWMM?t=1596)** — **Zina catches Dalenda and Amani forging the report card** (Slimen's clinic reception; Amani, Dalenda, Zina, Slimen)
+  - Zina catches Amani and Dalenda red-handed falsifying Amani's school report card (`bulletin`) to hide her failing grades from Slimen. Drawn in by Zina's shouting, Slimen inspects the report card—discovering 4 in math, 6 in Arabic, and 10 days of absences—scolds Amani despite Dalenda claiming it was a misunderstanding, and heads back outside to check on the mechanic.
+- **[28:42–30:00](https://youtu.be/b8aSVcuCWMM?t=1722)** — **Sboui returns from the dentist and gets teased by Azza** (Slimen's house (living room); Sboui, Fadhila, Azza)
+  - Returning from the dentist with a numb mouth, Sboui smells Fadhila's `qlaya` cooking while Fadhila recites protective blessings and tells Azza to make sure he rinses with his prescribed mouthwash. Sboui comically thanks Azza for giving him "courage" with a swollen-mouth lisp, prompting Azza to tease him about clinging to the dentist's coat and crying at the sound of the dental drill before refusing his kiss until he rinses.
+- **[30:00–30:03](https://youtu.be/b8aSVcuCWMM?t=1800)** — **Closing Laughter and Scene Transition** (House / Living area; Unknown)
+  - Brief closing moments of the previous scene featuring lighthearted laughter and a playful closing remark before transitioning to Beji's conversation.
+- **[30:04–30:15](https://youtu.be/b8aSVcuCWMM?t=1804)** — **Beji Lends a New Film to Janet and Sboui** (Slimen's clinic / Waiting room; Beji, Sboui, Janet)
+  - Beji hands over a new movie for the evening, promising it will be great entertainment, and receives a thank-you. Before they leave, Beji reminds Janet to make sure she returns the film the next morning, and bids them farewell.
+- **[30:17–32:00](https://youtu.be/b8aSVcuCWMM?t=1817)** — **Slimen and Beji Argue Over Mechanic Samir Soupape** (Slimen's clinic / Office; Beji, Slimen)
+  - Beji asks Slimen what he thinks of the mechanic Samir Soupape, triggering an angry tirade from Slimen who jokes that calling Samir a mechanic could count as defamation. Slimen complains that Samir removed his car's thermostat and filters claiming they were unnecessary extra parts, forcing him to take a taxi to the doctor, while Beji fires back that Slimen's car is a wreck. After Slimen defends his beloved car as running like clockwork and blames Beji for calling Samir, Slimen sarcastically asks Beji to recommend a good carpenter so he won't get stuck next time.
+- **[32:01–32:31](https://youtu.be/b8aSVcuCWMM?t=1921)** — **Sboui Enjoys Fadhila's Qlaya and Requests Tuna and Nougat** (Fadhila's house / Dining room; Sboui, Fadhila)
+  - Sboui enthusiastically praises his mother Fadhila's delicious homemade qlaya dish while eating at the table. Already thinking about tomorrow's menu, he eagerly asks her to cook tuna steak and laughs joyfully as he begs for nougat for dessert, amusing Fadhila.
+- **[32:31–33:20](https://youtu.be/b8aSVcuCWMM?t=1951)** — **Episode Ending Credits and Theme Song** (Ending credits; Unknown)
+  - The episode concludes with the upbeat instrumental bridge and iconic closing chorus of the Choufli Hal theme song playing over the end credits.
+
+## Full Verified Transcript (Tunisian Dialect + French)
+
+- `[01:40]` **Dalenda**: سبوعي، لاباس؟ ضرستك؟
+- `[01:44]` **Dalenda**: آه توجع؟ أوه، من وقتاش؟
+- `[01:51]` **Dalenda**: ما خذيتش دواء؟ إي وش بيك ساكت؟
+- `[01:57]` **Sboui**: ضرستي توجع فيا برشا!
+- `[02:00]` **Dalenda**: نقصد شبيك ساكت عالوجيعة؟ يلزمك تمشي لطبيب السنين.
+- `[02:05]` **Dalenda**: واه! شبيك ترعبت؟ ما تقوليش تخاف مـ dentiste!
+- `[02:12]` **Patient**: السلام عليكم.
+- `[02:13]` **Dalenda**: صباح الخير.
+- `[02:15]` **Patient**: آه سامحني، صباح الخير. نقعد؟
+- `[02:18]` **Dalenda**: تفضل. نقصد عندك rendez-vous مع الطبيب؟
+- `[02:22]` **Patient**: إي c'est ça، عندي oui.
+- `[02:24]` **Dalenda**: آي، تفضل ارتاح، هاو قريب يجي.
+- `[02:27]` **Patient**: بارك الله فيك.
+- `[02:31]` **Patient**: نكدم قرعة.
+- `[02:34]` **Patient**: شقلت أنايا؟
+- `[02:36]` **Dalenda**: سبوعي شبيك؟
+- `[02:38]` **Sboui**: شنو شبيني؟ ياخي ما سمعتوش قال لي أنا نكدم القرعة؟
+- `[02:44]` **Patient**: نعم؟ خويا تحكي معايا؟
+- `[02:46]` **Sboui**: إي يا بني تحكي معايا!
+- `[02:48]` **Slimen**: صباح الخير.
+- `[02:50]` **Dalenda**: صباح الخير docteur. هذايا الـ dossier اللي قلت لك عليه البارح.
+- `[02:54]` **Slimen**: Très très bien.
+- `[02:55]` **Dalenda**: والـ monsieur هذا عنده rendez-vous.
+- `[02:56]` **Slimen**: مرحبا، عالسلامة سيدي. آي، تفضل، تفضل، حاضر، تفضل.
+- `[03:00]` **Slimen**: العقل السليم في الجسم السليم.
+- `[03:07]` **Slimen**: إش بيك إنت تتلوى؟ ضرستك توجع؟
+- `[03:12]` **Slimen**: هذاك خاطر ما تسمعش الكلام.
+- `[03:16]` **Slimen**: تراه أقرب، أقرب، أقرب نشوف، حل فمك.
+- `[03:21]` **Slimen**: شوف... شنو هذا؟ ياخي مربي حلالة في فمك؟
+- `[03:26]` **Slimen**: اسمع، اسمع، إنت يلزمك تشوف dentiste، هاه.
+- `[03:30]` **Dalenda**: قلت له يا docteur ما حبش.
+- `[03:32]` **Slimen**: ياخي ما حكالكش اللي هو يخاف مالـ dentiste ملي هو صغير؟
+- `[03:38]` **Slimen**: يخاف مالكلاب، ومالزريقة في اللغم، وماكل ريحة الشياط... et surtout، et surtout، مالـ فينننن!
+- `[03:51]` **Dalenda**: أوه، والله عنده الحق يا docteur. حتى أنا نخاف منها الفين.
+- `[03:56]` **Dalenda**: لحمي يتزغب منها، نولي نرعش بكلي، بعض ساعات تلعب علي الدوخة.
+- `[04:04]` **Slimen**: لطف عليك بالفين.
+- `[04:15]` **Slimen**: يا ولدي حل فمك، خلّي نشوف أنا هي الضرسة اللي توجع فيك.
+- `[04:21]` **Slimen**: ياو هكا تحب تتنحالك الوجيعة ولا لا؟ يي حل فمك!
+- `[04:26]` **Slimen**: يا ولدي حل فمك خلّي نداويك! يي حل ما تخافش، حل، حل إيه، حل، حل!
+- `[04:33]` **Slimen**: با با با با با با با با با! شني ها الريحة؟
+- `[04:38]` **Slimen**: ساعة قبل ما نداويك، يلزمك تنحي الريحة اللي في فمك! تمشي تاخذ كعبة حلوى هكايا فليو، ولا لبّانة، ولا chewing-gum...
+- `[04:47]` **Slimen**: آه، تعرفش كيفاش؟ تو تمشي للدار، وتاخذ كاس ماء، وتحط فيه مغرفتين ملح، وتقعد تمضمض، تمضمض، تمضمض، تمضمض، حتى تتنحى الريحة!
+- `[04:58]` **Sboui**: إي دبر لي في الوجيعة، الوجيعة!
+- `[05:01]` **Slimen**: آه، بالنسبة للوجيعة، تاخذ عود قرنفل وتحطه على الضرسة اللي توجع فيك. كان ما تنحاتش الوجيعة، عاود ارجع لي تو نبدلك الدواء.
+- `[05:11]` **Patient**: طيحوا حيط برلين وبناو كافيشانطة.
+- `[05:15]` **Slimen**: شنوة؟
+- `[05:16]` **Patient**: لا، حتى شيء docteur، حتى شيء. كمل اقرأ الـ dossier، قال له ويني وذنك، تو تفهم علاش.
+- `[05:26]` **Sboui**: أمي! أمي!
+- `[05:29]` **Fadhila**: موش هوني، خرجت تقضي.
+- `[05:36]` **Sboui**: آه، أمي الملح وينو؟
+- `[05:40]` **Fadhila**: شوفه الفوق.
+- `[05:42]` **Sboui**: آه، صب لي، صب لي كاس ماء.
+- `[05:45]` **Slimen**: ملاّ طروحة مناهولو، لا مشات عليه الحكاية!
+- `[05:51]` **Slimen**: تعرف باجي، من قبيلا وأنت تحكيلي وأنا جاتني الفكرة: قلت برا نفجعو فماش ما يركح ويمشي للطبيب!
+- `[06:00]` **Amani**: ش تعمل tonton؟
+- `[06:02]` **Sboui**: ضرستي توجع باش نكمّدها...
+- `[06:07]` **Sboui**: يا حليلي! تو تضربني بالـ glace!
+- `[06:11]` **Amani**: ما تعرفني أنا tonton، صيف ولا شتاء ما نشرب كان الماء البارد مالـ frigidaire.
+- `[06:19]` **Amani**: Allô؟ أهلا عيشة، ça va أنت؟ قمت توا؟ حتى أنا.
+- `[06:24]` **Amani**: نعم؟ لا لا، ما تقوليش! اليوم الصباح؟
+- `[06:31]` **Amani**: باهي باهي، اسمع، ما تبطاش أما.
+- `[06:46]` **Amani**: قولي tonton، جاو جوابات اليوم الصباح؟
+- `[06:50]` **Sboui**: ما زلت ما شفتش، هاني هابط توا نتفقد.
+- `[06:52]` **Amani**: خلي عليك أنت ضرستك توجع فيك، تو نهبط أنا نتفقد الـ boîte aux lettres.
+- `[06:55]` **Sboui**: لا لا لا ما يسالش، أنا ماشي بطبيعتي نحبكم منوّر النوار...
+- `[07:00]` **Amani**: آه مالا تو نهبط معاك!
+- `[07:02]` **Sboui**: باهي باهي، استنى ماني جاي... مالا... طلعت عندي ريحة... آآآه!
+- `[07:06]` **Amani**: علاش هكا tonton، أنت كيف فطرت الصباح؟
+- `[07:10]` **Slimen**: Très bien. حسب التقرير اللي عملو زميلي، أنت يجيوك حالات خفيفة متاع هذيان.
+- `[07:19]` **Patient**: نعرف docteur نعرف، عجوز هزها الواد وهي تقول عام صابة، وحالتي ماشية وتتعقد docteur.
+- `[07:26]` **Slimen**: Bon، لو كان نحاولو نستحضرو كيفاش ووقتاش بداتك الحالة هاذيا، على خاطر حسب الـ dossier اللي قدامي، عندك تقريب عام ملي فقت بروحك.
+- `[07:38]` **Patient**: إي صحيح docteur من عام ناول، كان فاتك الحديث كل سمعت، يقولولي صحابي نبدا قاعد في راحة من بالي في راحة من عقلي، ونقوم نبدا نتكلم.
+- `[07:48]` **Patient**: ساعة على ساعة، والحاجات ماهيش في بقعتها، حديث الليل مدهون بالزبدة. عاد docteur نولي نهز وننفض.
+- `[07:54]` **Slimen**: Effectivement, effectivement. يهز ويصبط.
+- `[07:58]` **Patient**: لا docteur يعيشك j'insiste. نقول ننفض.
+- `[08:01]` **Slimen**: أنت تنفض ولا تصبط خويا، شو هو الفرق ياخي؟ هاه؟
+- `[08:05]` **Slimen**: Bon، قولي، تتفكرش الكلام اللي تقولو من غير ما تفيق؟
+- `[08:10]` **Patient**: جملة كي تعشيت. كل حاجة نقولها من راسي ننساها.
+- `[08:14]` **Slimen**: باهي، وزملائك يذكروكش بالكلام اللي تقولو من غير ما تشعر؟
+- `[08:19]` **Patient**: إي، إذا تصدقني بربي، يقولولي ساعات نبدا نسرسط في شعارات قديمة، ساعات أبيات شعر، ساعات أمثلة شعبية، كل مرة وكيفاش.
+- `[08:31]` **Slimen**: زعما علاش جاتك الحالة هاذيا؟ هاه؟ زعما ما يكونش عندك حالة من حالات الكبت؟
+- `[08:38]` **Patient**: لا لا لا docteur اللهم عافينا، فولة مسوسة طاح بها غراب أعور.
+- `[08:43]` **Slimen**: اسم الله عليك.
+- `[08:45]` **Patient**: أنا يا docteur قاعد نتكلم على روحي، حتى حد ما هو واقفلك الشوكة في حلقي.
+- `[08:49]` **Slimen**: إي خويا مالا وينو القلق آه؟
+- `[08:51]` **Patient**: القلق يا docteur تحكولك مد على طولو.
+- `[08:55]` **Patient**: أنو نخاف ساعة على ساعة نقول كلمة هكا ولا هكا وأنا مانيش في كامل وعيي، وقتها يا docteur نولي بالحق ناخو ونعطي وأنا ما في باليش.
+- `[09:03]` **Slimen**: اسمع شوف، خويا من ناحية تاخو وتعطي، ماهوش مشكلة. على خاطر شطر العباد كي يبداو يحكيو، يبداو يهزو وينفضو، لاك أول واحد ولاك آخر واحد.
+- `[09:16]` **Slimen**: وكانك خايف من الكلام اللي تقولو وأنت ماكش واعي، اتكلم على روحك، ماهوش مشكلة زادة، على خاطر ما يفيق بيك حد، لا والله يزيدو يصفقولك، كيما يقول المثل: شافي بالك جد عليك.
+- `[09:25]` **Sboui**: يا باجي... شي شي ما نجمتش يا باجي!
+- `[09:32]` **Beji**: شنوا هذا؟ أنا قلتلك حط عود قرنفل، آك العود الصغير اللي قد المسمار، وتحطو على ضرستك اللي توجع فيك تو تهدى الوجيعة. نحا عليا هالنوارة من فمك، لا تعملك inflation وأنت كانك بقرة شتاين!
+- `[09:44]` **Sboui**: شو بيتي شنيا هذي inflation هذي؟ وجيعة أخرى؟
+- `[09:48]` **Beji**: لا، بالعربي معناها تزيد تتنفخلك وتتعبا لك!
+- `[09:52]` **Sboui**: يا ربي، اش معناها؟ تو هذي هي؟ يا باجي! مش لازم تتكلم، حتى نمشي لأمي نقولها تعطيني مسمار قرنفل!
+- `[09:58]` **Beji**: يا ولدي عود قرنفل! عود! عود!
+- `[10:00]` **Beji**: دواء الفم الأبخر كان السواك الحار.
+- `[10:05]` **Sboui**: أبعد عليّ، تعيدو ع الكلاب! يا عرسك ضرستي توجع وإلا والله نوريك!
+- `[10:13]` **Slimen**: شبيك السبوعي؟ ش عملك؟
+- `[10:15]` **Sboui**: سيدي خويا... هذايا آه...
+- `[10:17]` **Slimen**: لقيتها من الجنة والناس عاد آه؟ قال شنوا تدادي بضرستك، وأنت فاصع مالخدمة آه؟
+- `[10:23]` **Sboui**: والله يا سيدي خويا ما زلت توجع وشوف منين نفخت.
+- `[10:27]` **Slimen**: باهي باهي أقعد غادي، أقعد أقعد، الريحة واصلة حتى لهوني.
+- `[10:29]` **Slimen**: يا ولدي اسمع كلامي برا للـ dentiste.
+- `[10:33]` **Sboui**: لوين dentiste؟ ياخو باش يعملو فيّ... شنوا؟
+- `[10:36]` **Beji**: هي أنا نصحتو باش تبرى.
+- `[10:38]` **Slimen**: يزي يا باجي قالو عود قرنفل! يا ولدي عندك abcès يا ولدي، تعرف اش معنتها abcès؟ لا يفيد فيها لا عود قرنفل ولا calmant، هاذيكا ما يفيد فيها كان فزّ...
+- `[10:46]` **Beji**: لا لا لا لا يا سليمان، يظهرلي عندو inflation، موش الحكاية اللي كنت تحكي عليها تو أنت هاذيكا.
+- `[10:51]` **Slimen**: والله يهلكك يا باجي! شيء قلتلك الله يهلكك!
+- `[10:55]` **Slimen**: Inflation؟ وأنت يظهرلي عندك inflation متاع كلام بالسوري.
+- `[10:59]` **Slimen**: شوف باجي، نقولو: inflammation!
+- `[11:02]` **Beji**: أنا من أول الدنيا نعرفها inflation!
+- `[11:05]` **Slimen**: يا باجي يا ولد ماتريكس، راني طبيب!
+- `[11:09]` **Beji**: يا عاد ش بيه الطبيب؟ معصوم من الخطأ؟
+- `[11:12]` **Slimen**: Peut-être، أما أنت معصوم من الفهم! ش تحب تقول؟
+- `[11:16]` **Slimen**: نحب نقول اللي لا يزي تقول فيها غالطة، لا يزي شاد فيها صحيح!
+- `[11:20]` **Beji**: غالطة؟ أنا غالطة ولا أنت يا سي الطبيب ما تنجمش تداوي جرد ضرصة؟
+- `[11:25]` **Slimen**: نعم نعم؟ إيه، نعم نعم! أنا ما ننجمش نداوي جرد ضرصة؟ أمالا هات هات!
+- `[11:31]` **Slimen**: هات كلاب ولا pince تو نقلك، تو نقلك فيها ضرصة السبوعي، إذا ما نقلعهاش أنا بعروقها، ما نتسماش Docteur سليمان الأبيض! هات برا!
+- `[11:38]` **Beji**: مشات معاك، أما على شرط، تقلعها من غير بنج!
+- `[11:42]` **Sboui**: بالطبيعة بالطبيعة أمالا... آآآه! لا لا لا!
+- `[12:00]` **Beji**: وين يركح هو عطاها على ساقيه مشى يتخبى في شال أمو.
+- `[12:06]` **Slimen**: تعرف باجي، حاجة بركة تغلب السبوعي... عزّة!
+- `[12:09]` **Beji**: آه! مالا ولاو حاجتين: عزّة وكريشتو! وزَرْسو ولاّو ثلاثة!
+- `[12:15]` **Slimen**: باجي باجي، تعرف شْنَعْمْلُولُو؟ إيجا خوك...
+- `[12:22]` **Fadhila**: توا هكا يا وليدي، مالبارح تتوجع وما تجيش تقولي؟
+- `[12:26]` **Sboui**: إيه تقول لي ما قلتيليش، أمّي المفيد أعطيني عود قرنفل إن شاء الله يطلع كيف ما قال الباجي ينحيلي الوجيعة.
+- `[12:35]` **Fadhila**: كي السبّة جاب فيها دبارتو الباجي المرّة هاذي!
+- `[12:39]` **Sboui**: وأمّي تعرف سيدي خويا شْقَالّي؟ قال لي باش يقلع لي زرسي بالكلاب ومغير بنج زادة!
+- `[12:46]` **Fadhila**: لا حقلك، يفدلك معاك! وأنت بابا كان توجع فيك برشا، علاش ما تمشيش لطبيب السنين؟
+- `[12:52]` **Sboui**: أوّمّي ما تعرفني، كل شي إلاّ طبيب السنين!
+- `[12:57]` **Fadhila**: هاو، حط على زرستك أيا!
+- `[13:01]` **Sboui**: يا ريحة حارة، أمّي ما خرج عندكش سواك حار؟
+- `[13:06]` **Fadhila**: سواك حار؟
+- `[13:15]` **Zina**: وه! ياخي شبيك من بكري وأنت تحربط؟
+- `[13:18]` **Amani**: لا لا حتى شي، نستنى في عيشة قالت باش تجي تراجع بحذايا.
+- `[13:21]` **Zina**: هاه! كي السبّة! ما تقوليش كبست روحك على خاطر العام قريب يوفى، وأنت أعدادك ça va pas!
+- `[13:25]` **Amani**: أعدادي؟ شبيهم؟ لاباس عليهم!
+- `[13:28]` **Zina**: إن شاء الله! هاو توا تجي الـ bulletin ونشوفو.
+- `[13:34]` **Zina**: شبيك بطيت؟
+- `[13:38]` **Guest**: كهو عاد، جيت في الـ TGM راهو، موش في الـ TGV! على السلامة طاطا!
+- `[13:43]` **Zina**: على السلامة عيشة، داركم لاباس؟
+- `[13:45]` **Guest**: لاباس يعيشك. على السلامة خالتي فضيلة!
+- `[13:48]` **Fadhila**: على السلامة.
+- `[13:50]` **Sboui**: على السلامة عيشة!
+- `[13:52]` **Zina**: ما تزيدش مالتسليم، قدّاشك تموت على التحليب!
+- `[13:55]` **Sboui**: زينة، ما هزيتيش جوابات البيرو؟
+- `[13:58]` **Zina**: جوابات؟ إي، راهم عند دلندة.
+- `[14:01]` **Amani**: أما جوابات؟
+- `[14:03]` **Zina**: لا لا حتى شي، نحكي على جوابات متاع بابا لقيتهم في الـ boîte à lettres.
+- `[14:07]` **Zina**: أيا تو نجي نتفقدك في البيت.
+- `[14:11]` **Amani**: باهي.
+- `[14:17]` **Fadhila**: زينوبة! نحب نقلك حاجة... البنية عيشة هاذيا مانيش مرتاحتلها بالكل.
+- `[14:24]` **Zina**: علاش؟ الساعة البنية عاقلة ومتربية، أنا متهنية على أماني معاها، على الأقل تتعلم منها حاجات باهية.
+- `[14:36]` **Fadhila**: إن شاء الله... إن شاء الله يطلع رايك أصح من رايي.
+- `[14:44]` **Amani**: ها، وين وصلت؟
+- `[14:46]` **Guest**: ما عادش!
+- `[14:48]` **Guest**: Parfait! هكا نحيتلك الغيابات، وبدلتلك شوية notes خايبين. شقولك عاد؟
+- `[14:53]` **Amani**: والله خايفة يا عيشة، زعمة دارنا ما يفيقوش بيا؟
+- `[14:59]` **Guest**: لا لا! اسمع، حليت كيما قلتلك الجواب بالبخار؟
+- `[15:01]` **Amani**: إي!
+- `[15:02]` **Guest**: باهي، رجع الـ bulletin منا في الجواب، وعملها شوية colle وربي معاك!
+- `[15:06]` **Amani**: واه! ياخي موش قاعدة بحذايا للفطور؟
+- `[15:08]` **Guest**: لا لا لا، خليني نمشي. اسمع بالرجولية يا أماني، قلت لدارنا جاية باش نراجع بحذاك، أما...
+- `[15:15]` **Amani**: أما شنوة؟
+- `[15:17]` **Guest**: حتى داركم ما تشدّش عليهم راهو. ياخي شكون قالك أنا باش نروح طول لدارنا؟
+- `[15:21]` **Amani**: آاااه! صار هكا يا وحيدة؟ مالا تو نشيعك لباب البالاص.
+- `[15:26]` **Guest**: الله يبارك، بالسلامة!
+- `[15:42]` **Dalenda**: ما تزيدش مالسواك، قريب تاكلو الكل!
+- `[15:46]` **Sboui**: زعمة تنحات الريحة؟
+- `[15:48]` **Dalenda**: الوجيعة ما تنحاتلكش؟
+- `[15:50]` **Sboui**: لا لا، الوجيعة قلّت، أما النفاخ ما ظاهرلي.
+- `[15:53]` **Dalenda**: أه شوف... يا ريحة!
+- `[15:58]` **Azza**: آه! ربي يطيح بسعدكم في زوز! لا عاد لا حشمة لا جعرة!
+- `[16:04]` **Dalenda**: صلّي عالنبي وخيتي، شبي مخك مشى لبعيد؟
+- `[16:09]` **Azza**: إذا كان مخي مشى لبعيد، عينيا مازالو يراو من قريب يا لالّة!
+- `[16:13]` **Sboui**: عزة عزة استنى، نفسرلك افهم! زرستي توجع فيا، وددو قاعدة تشوفلي في النفاخ، شوف بعينيك هاه!
+- `[16:20]` **Azza**: آوه! يا ميمتي! شنوة هذا؟ صدقت توا؟ وفاش تستنى باش تمشي للطبيب؟
+- `[16:28]` **Dalenda**: ما فيبالكش إلّي خطيبك يخاف مـالـ dentiste؟
+- `[16:31]` **Guest**: أهلا عزة، ça va؟
+- `[16:33]` **Azza**: لاباس، هاه، شعاملة؟ توا جيت مالمكتبة؟
+- `[16:37]` **Guest**: لا لا، اليوم congé.
+- `[16:41]` **Guest**: دلندة، لقيت الجواب هذايا في الـ boîte à lettres وأنا طالعة.
+- `[16:45]` **Sboui**: ياخي موش بكري شفناه مع بعضنا؟
+- `[16:49]` **Guest**: إي، أما ظاهرلي البوسطاجي عاود تعدّى.
+- `[16:52]` **Dalenda**: آه bon؟ ياخي الـ boîte à lettres موش مسكرة بمفتاحها؟ فاش نجمت تجبدو؟
+- `[16:58]` **Guest**: إي، ماني دخلت صوابعي وجبدت الجواب. Bon نخليكم عندي قراية. Ciao!
+- `[17:02]` **Azza**: Bye bye!
+- `[17:04]` **Sboui**: عزوزتي، تعرف عزوزتي كان تبوسني من خدي... تو الوجيعة تتنحالي والنفاخ والكل!
+- `[17:16]` **Azza**: من شكون ترى في خدك؟ أهووو؟ أنت راسك منفخ ولا كي كورة الـ rugby!
+- `[17:24]` **Sboui**: بربي ددو توا راسي كي كورة الـ rugby؟
+- `[17:28]` **Dalenda**: لا لا لا، موش كي كورة الـ rugby، أما كي كورة الـ basket!
+- `[17:37]` **Beji**: سبوعي! سبوعي! إيجا إيجا، حاجتي بيك في دقيقة، أخلط عليا!
+- `[17:49]` **Sboui**: باجي، شبيك مو لاباس؟ أشبيك؟
+- `[17:52]` **Beji**: لا لاباس، أما حبيت نسألك على زرستك، خير شوية؟
+- `[17:56]` **Sboui**: شمن خير يا باجي؟ شمن خير وين كنا ووين صبحنا! تعرف باجي، هذايا عود قرنفل متاعك...
+- `[18:00]` **Beji**: آ وي؟ ضربة ضربة للوجيعة، شوف شوف شوف، ما زال شوية، ما زال يتنحّاو، قول والدي سمّيك طبيب، صقّلّي!
+- `[18:09]` **Beji**: نلعبوا إحنا؟ خوك ها الطبة وها الدوايات عمري ما نقول بيهم! مريرة في الشهر نخطف روحي لسوق الحشيش، نضرب لها عوطي متاع الـ boîte pharmacie!
+- `[18:18]` **Sboui**: آ وي؟ حتى أنا كيفك راهو يا باجي! الطبة الكل ما نقولش بيهم! أبدى منك يا سيدي خويا زادة اللي حب ينحيلي ضرستي بالكلاب ومن غير بنج!
+- `[18:28]` **Beji**: يا ودي أنساها الحكاية، خوك يفذلك معاك.
+- `[18:31]` **Sboui**: باجي! يهديك ربي آش تاكل؟ حلقوم! إي حلقوم!
+- `[18:39]` **Beji**: هاه، والله شتيت شوية، خطفت روحي للسويقة، خذيت رطل، متاع تحلية وبرّا.
+- `[18:46]` **Sboui**: توب سعدك يا باجي! توب سعدك يا باجي! تاكل قدامي في الحلقوم وتعرفني نحبّه!
+- `[18:54]` **Beji**: علاه يا خويا، إنت مرا حبلة كرشك على حلقك تتوحّم؟ باس منك ناكل قدامك؟ يا سيدي كان شاهي الحلقوم، هات نقسموهم!
+- `[19:03]` **Sboui**: نقسموهم، نقسموهم... هات!
+- `[19:08]` **Beji**: واحد، اثنين، ثلاثة... voilà!
+- `[19:11]` **Beji**: آ حقا، شنهو؟ إنت ضرستك مريضة! ما يلزمش نعطيك الحلقوم، يا خويا نخاف عليك!
+- `[19:19]` **Sboui**: يا باجي أهنا ما عادش توجع فيّا، شوف! ناكل شوية في عقلي ومن بعد تتنحّى هي!
+- `[19:27]` **Beji**: ولو، كي ترجع لك الوجيعة يا خويا نولي أنا في مشكلة؟ يا خويا خطّاني، خطّاني عيش خويا!
+- `[19:35]` **Sboui**: يا باجي ça va، ça va يا خويا، أعطيني شوية بكوية!
+- `[19:39]` **Beji**: شنو يشبّيني فيك؟ راك صاحبي، ما نحبّلكش المضرة راهو!
+- `[19:43]` **Sboui**: أووه يا باجي! حتى ناكله من بعد باهي؟
+- `[19:47]` **Beji**: وصوقك ما تاكلهمش توا!
+- `[19:52]` **Amani**: ماني قلت لك لا باس عليه، ياخي موش صدّقتني؟
+- `[19:56]` **Fadhila**: نصدّقتك أما يلزمني نتفقّده!
+- `[20:00]` **Amani**: باهي وأنا آش هازني معاك توا؟
+- `[20:02]` **Fadhila**: يا بنتي ما نحبش ندخل وحدي والكاتبة متاع بوك غادي!
+- `[20:06]` **Sboui**: آي! آي! ضرستي يا باجي! ضرستي يا باجي! آه ضرستي! يا مّي! يا مّي!
+- `[20:13]` **Beji**: اسكت، اسكت، اسكت يا سيدي فضحتني! اسكت!
+- `[20:17]` **Fadhila**: يا ربي يا ربي! السبوعي! اش بيه؟ تسمّى الله على ولدي!
+- `[20:22]` **Beji**: لا باس، لا باس! شي ما صار، شي ما صار!
+- `[20:26]` **Fadhila**: شنوّة شي ما صار؟! شبيك سبوعي؟
+- `[20:29]` **Sboui**: آه يا مّي، الباجي وكّلني الحلقوم بالسيف!
+- `[20:31]` **Beji**: لا عاد! لا، هذي قتلة مسكتو!
+- `[20:33]` **Fadhila**: سي الباجي، كان إنت فاضي شغل، لوّج حاجة أخرى ضيّع فيها وقتك!
+- `[20:39]` **Beji**: يا أمي فضيلة استناني نفسر لك راهي حكاية فارغة راهي!
+- `[20:43]` **Fadhila**: كيفاش حكاية فارغة؟! لو كان جيت أمك ما تعملش هكا مع ولدي!
+- `[20:47]` **Beji**: يا خالتي فضيلة! يا خالتي فضيلة!
+- `[20:49]` **Fadhila**: أماني، قول لبوك يخلط عليا للدار فيسع! سيّس روحك، اصبر عيش ولدي عيش ولدي.
+- `[20:54]` **Amani**: أمي فضيلة، آش فما؟
+- `[20:56]` **Fadhila**: بنيتي السبوعي تحيّرت عليه ضرسته مرة أخرى!
+- `[20:59]` **Amani**: أووه؟ توا بركة خليته لا باس!
+- `[21:01]` **Fadhila**: كان يا حسرة، قبل ما يلعبوا معاه لعب البهايم مع الخرشف! امشي بابا امشي.
+- `[21:05]` **Beji**: الله يهدي ما خلق!
+- `[21:08]` **Slimen**: دلندة، هاني في الدار آه!
+- `[21:10]` **Amani**: باهي... بابا؟
+- `[21:11]` **Slimen**: Oui؟
+- `[21:12]` **Amani**: هاني خالطة عليك.
+- `[21:13]` **Slimen**: OK.
+- `[21:14]` **Amani**: قولّي دلندة، بابا قرا الجوابات الكل؟
+- `[21:18]` **Dalenda**: إي قراهم الكل.
+- `[21:20]` **Amani**: الكل الكل؟
+- `[21:21]` **Dalenda**: الكل الكل، إلا الجواب هذا.
+- `[21:24]` **Amani**: وعلاش؟
+- `[21:26]` **Dalenda**: آه، تحب تعرف علاش؟ اقعد.
+- `[21:29]` **Dalenda**: باهي... أولاً، ظاهر لي اللي الجواب هذا محلول بالوبيخ.
+- `[21:36]` **Dalenda**: ثانياً، فما ريحة كيما ريحة الـ Blanco، عرفته الـ Blanco أماني؟ اللي يفسخوا بيه الكتيبة متاع الستيلويات.
+- `[21:44]` **Amani**: Ah bon؟ هكّا ظهر لك آه؟
+- `[21:48]` **Dalenda**: اسمع أماني، الحكايات هاذم عملتهم أنا قبلك، ونعرف بالضبط كيفاش، وإنت طفلة باهية وعاقلة وما يطلعش عليك الشي هذا.
+- `[21:58]` **Amani**: أنا شي؟ ما عندي ما عملت!
+- `[22:03]` **Dalenda**: آه، كي ما عندك ما عملت، ما لا عاد آتو نعطي الجواب هذا لـ docteur سليمان، وكان هو يفيق بحاجة، وأكيد باش يفيق بحاجة، وقتها عاد العواقب ماك تعرف كيفاش يقولوها باش تكون...
+- `[22:14]` **Amani**: وخيمة؟
+- `[22:16]` **Dalenda**: C'est ça، وخيمة! وإنت ليلك ملك.
+- `[22:19]` **Amani**: باهي، ونفرضوا اللي أنا عملت غلطة، كيفاش نجم نصلّحها؟
+- `[22:22]` **Dalenda**: هكيك نحبك أماني! شوف، تمشي تعاود تحل الجواب هذا بالوبيخ وترجعه لي، وأنا تو نتصرف.
+- `[22:27]` **Amani**: أما إنت وحيدة! عندها الحق ماما كيف تحكي عليك بالباهي!
+- `[22:32]` **Dalenda**: Ah bon؟
+- `[22:34]` **Amani**: خليني نمشي فيسع نخلط عالوبيخ متاع القلاية ما دامها قاعدة تسيّب!
+- `[22:38]` **Slimen**: يعيشك للا، بارك الله فيك، OK.
+- `[22:44]` **Slimen**: هيا سي الشباب، هاو خذيت لك rendez-vous بعد ساعة، حضّروا رواحكم وهاني اللوطة نسخن في الكرهبة.
+- `[22:51]` **Sboui**: ما نحبش نمشي لطبيب السنين أنا!
+- `[22:55]` **Slimen**: يا تبارك الله، يا تبارك الله! خايف من الـ dentiste؟ راجل راك راجل!
+- `[23:00]` **Zina**: إي شنوّة السبوعي؟ ينحّي الخوف عاد!
+- `[23:03]` **Fadhila**: ما تخافش بابا، راس ولدي نمشي معاك أنا!
+- `[23:06]` **Slimen**: تشجّع تشجّع تشجّع شوية! En plus الـ dentiste مرا، اسمها الدكتورة ريم، عندها يديّات خفاف وسايسة، حتى الـ...
+- `[23:13]` **Sboui**: آي! آي!
+- `[23:15]` **Slimen**: ...متاعها حنينة!
+- `[23:17]` **Zina**: ها! منين ليك زملاء؟ إنت psy وهي dentiste!
+- `[23:23]` **Slimen**: Très très simple! وقت اللي يمشي لها واحد ضرسته مهبّلته، تبعثه لي ليّا أنا!
+- `[23:33]` **Sboui**: بابا، توا مش وقت حديث... أنا ما نمشي للطبيب أنا، بلاش...
+- `[23:39]` **Slimen**: علاه بابا خويا، هاه؟ قافلة تسير هي! ماشين للطبيب، موش ماشين للـ...
+- `[23:45]` **Zina**: هكا توا السبوعي هكا؟ تحب تحشّم خوك قدام زميلته الحنينة؟
+- `[23:50]` **Slimen**: Bon، ما فيش فايدة. أمي، هاني اللوطة، أزربوا رواحكم.
+- `[23:53]` **Fadhila**: باهي، قدّاش هكاكة باش نعرف؟
+- `[23:55]` **Sboui**: أوي، يمشي يسخن كرهبته الغوردة، يقعد لنا ساعتين ولا ثلاثة!
+- `[23:58]` **Fadhila**: شومرك وشومرك! ما يزّيش ربي سبحانه هادك وزدت تذومر هاه؟ آيش قولك لو كان...
+- `[24:00]` **Slimen**: تو نه... زرصتك نحيها لك أنا، وهكاك رتحك من الـ dentiste.
+- `[24:04]` **Fadhila**: صلي عالنبي يا وليدي وخيك مريض. باهي اهبط تو نخلطو عليك.
+- `[24:09]` **Amani**: نمشي أنا نشاور نانا ونجي.
+- `[24:11]` **Sboui**: أييي... أممم...
+- `[24:18]` **Zina**: اسمع انتي، وين على خير؟
+- `[24:20]` **Amani**: أنا؟ أني فيسع ماشية لـ bureau بابا وأني جاية.
+- `[24:25]` **Zina**: علاش؟
+- `[24:26]` **Amani**: لا لا حتى شي... حاجتي بدلندة باش تفهمني حاجة عالـ ordinateur.
+- `[24:31]` **Zina**: هاي باهي.
+- `[24:41]` **Amani**: دلندة، هاو الجواب ça y est؟
+- `[24:44]` **Dalenda**: أي ça y est.
+- `[24:47]` **Amani**: إن شاء الله docteur سليمان ما يفيقش.
+- `[24:51]` **Dalenda**: إن شاء الله.
+- `[24:55]` **Slimen**: وقت اللي حاجتي بيك يا وجهي خبشتك القطاطس!
+- `[24:59]` **Beji**: آه سليمان، ننبه عليك، خليني رايض على روحي، ما عادش تدخلني في حكاياتكم!
+- `[25:04]` **Beji**: تعرف أمك سخسختني على حكاية الحلقوم؟ كليتها في عضامي وسكت، وقت اللي هي دبارتك!
+- `[25:10]` **Slimen**: اسمع يا باجي، يا باجي، عيش خويا من فضلك.
+- `[25:13]` **Beji**: نعم.
+- `[25:14]` **Slimen**: أولاً الساعة أنا نحكي على كرهبتي. هبطت باش نخدمها، قالت ألف وأعوذ بالله لا نخدمها!
+- `[25:19]` **Slimen**: ثانياً أنا قلتلك شاي السبوعي في الحلقوم فماش ما يركح ويمشي للـ dentiste، ما قلتلكش وكلو منها وحيرلو جايعو من غادي!
+- `[25:27]` **Beji**: مالا نعلمك يا سيدي، اللي سي خوك هو اللي خطفلي الحلقوم من يدي! ياخي ما تعرفوش كي يحرن على كرشو؟
+- `[25:35]` **Slimen**: اسمع اسمع يا باجي، عيش خويا، آش عملنا في حكاية الكرهبة الساعة توا؟
+- `[25:40]` **Beji**: تحبش نهبط توا نبربشها فماش ما تخدم؟
+- `[25:43]` **Slimen**: لا لا لا عيشك، surtout pas ça! بارك الله فيك ويرحم والديك، شوفلي عيشك mécanicien يدبانيني، ما عادش بكري مازالو ساعة غير ربع عالموعد متاع الطبيبة.
+- `[25:51]` **Beji**: باهي يا سيدي، تو نكلم الوليد سمير soupape.
+- `[25:54]` **Slimen**: إيه، شنوا اسمو؟ أيوا، هذا ظاهر من اسمو ياسر professionnel!
+- `[26:01]` **Zina**: سامحوني كان بطينا عليكم.
+- `[26:04]` **Fadhila**: ما يسالش بنتي ما يسالش.
+- `[26:06]` **Fadhila**: أي هاو سليمان جا.
+- `[26:08]` **Slimen**: سامحني يا أمي، الله غالب. هبطت في بالي باش نخدم الكرهبة، ياخي ما حبتش تتحرك، عندها مدة وهي كاركة c'est normal الله غالب.
+- `[26:16]` **Sboui**: عرفت أنا! عرفت المشكل في الخردة اللي عندو!
+- `[26:20]` **Slimen**: خردة؟ والله تو... Bon يا سيدي، ارجعو للدار ارجعو للدار، حتى يجي mécanicien ويخدمها.
+- `[26:26]` **Fadhila**: يا عيش ولدي ما تبطاش، خوك ما عادش ينجم.
+- `[26:29]` **Slimen**: حتى أنا ما عادش نجم يا أمي راو.
+- `[26:31]` **Fadhila**: أي باهي، باهي... بسم الله عليك، نطلعو ولدي.
+- `[26:36]` **Amani**: أيا باهي، يظهرلي هكا docteur سليمان موش يفيق بحتى شي.
+- `[26:42]` **Amani**: تعرف وحدك يا دلندة، شب ربي دبرت عليا، ولا راني باصيت.
+- `[26:47]` **Zina**: صحيتك صحيتك يا لالة دلندة! هذا فاش قاعدة تعلم في البنات الصغار؟ كيفاش يدلسو الـ bulletins؟
+- `[26:55]` **Dalenda**: لا يا madame راك فاهمة بالغلط!
+- `[26:58]` **Zina**: كيفاش ترا فاهمة بالغلط؟ تي شفتك بعينيا!
+- `[27:02]` **Dalenda**: يا madame فما سوء تفاهم، أنا غلطت حليت الجواب بالغلط نحسبو جواب متاع خدمة.
+- `[27:08]` **Zina**: هاه! ياخي عيطت للالة أماني ودبرت عليها باش تدلس الـ bulletin، هكاكا بوها ما يفيقش بالأعداد الخايبة!
+- `[27:14]` **Zina**: مفهومة يا لالة الـ technique هاذي راهي!
+- `[27:18]` **Amani**: والله لا يا ماما راك فهمتني بالغلط!
+- `[27:21]` **Zina**: انتي تسكت كلمة لا! واستنى يجي بوك أتو نشوفو المفاهمة!
+- `[27:26]` **Slimen**: شنوا؟ شنوا؟ اشبيه صياحك قبل وصل حتى لبيرو الباجي؟
+- `[27:31]` **Zina**: تفرج يا سيدي، شوف الكاتبة متاعك فاش قاعدة تعمل، تعلم في بنتك في تدليس الـ bulletin!
+- `[27:39]` **Slimen**: شنوا شنوا؟ تدلس في الـ bulletin؟ وفاش قام؟
+- `[27:44]` **Zina**: هاه، باش تبدللها النوتات الخايبين متاعها.
+- `[27:49]` **Slimen**: Ah bon؟
+- `[27:51]` **Slimen**: هكا؟! أربعة في الـ maths؟ ستة في العربية؟ وعشرة أيام غيابات؟
+- `[27:58]` **Slimen**: هاه! معناتها باش جبت المعدل كان في الغيابات؟!
+- `[28:03]` **Amani**: قلتلكشي ما فما حتى شي يا ماما...
+- `[28:07]` **Zina**: تراه!
+- `[28:08]` **Zina**: ملا انتي فاش كنت تعمل من قبيلة؟
+- `[28:11]` **Dalenda**: ماني قلتلك سوء تفاهم يا madame، حليت الجواب بالغلط، عيطت لأماني حبيت نفسرلها.
+- `[28:18]` **Dalenda**: خفت لا docteur سليمان يشك فيها مسكينة هي اللي حلتو. والله يا docteur كنت باش نقولك ذوب ما تجي.
+- `[28:24]` **Slimen**: Bon، مالا شي ما صار، أكاهاو. باهي، وانتي عندي معاك حديث كبير ياسر من بعد.
+- `[28:30]` **Amani**: سامحني يا بابا، والله نوعدك المرة الجاية نحسن أعدادي.
+- `[28:35]` **Slimen**: سايبه هنايا، خليني نمشي نشوف الـ mécanicien جا وإلا لا.
+- `[28:42]` **Sboui**: بربي قولولي... موش فيهاك ريحة القلاية هكا ولا كيفاه؟ أييي!
+- `[28:51]` **Fadhila**: بسم الله على ولدي بسم الله. بسم الله عليك يا بابا بسم الله، بسم الله، بسم الله على ولدي بسم الله.
+- `[28:59]` **Fadhila**: عزة عيش بنتي، هنيني، يلزمو يمضمض بالدواء اللي عطاتهولو الطبيبة. وأنا خليني نزرب عالفطور، بالرب تقصيت عالقلاية.
+- `[29:08]` **Azza**: تهنى أمي فضيلة، تهنى.
+- `[29:11]` **Sboui**: عزوزتي، حبيت نقولك merci عليك اللي مشيت معايا للطبيبة ووقفت معايا... وعطيتني السجاعة!
+- `[29:22]` **Azza**: سجاعة؟ وقتاش جاتك الشجاعة؟
+- `[29:26]` **Azza**: وقت اللي كبست في blouse الطبيبة وقعدت تتلحوح بيها؟ ولا وقت اللي قمت تبكي على خاطر حطتلك هكا الواحدة في فمك؟
+- `[29:35]` **Sboui**: أنا وحدة؟
+- `[29:37]` **Azza**: هذيكا اللي تعمل زززز!
+- `[29:40]` **Sboui**: يا عيشك عزوزتي ما تفكرنيش فيها! تي حسها مازال في وذني! المفيد عزوزتي...
+- `[29:48]` **Sboui**: إيجا خليني نعطيك بوسة بنينة على كيف كيفك.
+- `[29:52]` **Azza**: مضمض!
+- `[29:53]` **Sboui**: علاش عزوزتي؟
+- `[29:55]` **Azza**: يلزمك تمضمض بالدواء!
+- `[29:57]` **Sboui**: آه، والبوسة؟
+- `[29:59]` **Azza**: آه، البوسة... باهي، بعد ما تمضمض.
+- `[30:00]` يا ودي... زيد مظمض!
+- `[30:04]` **Beji**: آه، هذايا فيلم جديد، الليلة عاد باش تعمل عليه جو، اتفضل.
+- `[30:08]` **Sboui**: Merci.
+- `[30:10]` **Beji**: أي جنات، يلزمك الصباح ترجعوا، سمعت؟
+- `[30:12]` **Janet**: إيه نعم يا الباجي.
+- `[30:13]` **Beji**: هاي، في الأمان.
+- `[30:17]` **Beji**: آه سي سليمان، ما قلتليش! شنو هو رايك في الوليد سمير سوباب؟
+- `[30:23]` **Slimen**: شكون؟
+- `[30:24]` **Beji**: عجب، mécanicien!
+- `[30:26]` **Slimen**: Mécanicien؟! Oh رد بالك يا باجي تعيطلو mécanicien! تعرف ينجم يقدم بيك هذاكا قضية في الثلب؟
+- `[30:36]` **Beji**: شمعناه؟
+- `[30:37]` **Slimen**: معناه سي الـ mécanicien متاعك هذايا، طلع ما يفهم والو في الـ mécanique!
+- `[30:44]` **Beji**: أمم.
+- `[30:45]` **Slimen**: رصتلنا خذينا taxi باش مشينا للطبيبة.
+- `[30:49]` **Beji**: يا خويا ما هي كرهبتك خردة! أنت زادة يلزمك mécanicien attitré!
+- `[30:55]` **Slimen**: أو باجي يعيش خويا، يعيش خويا من فضلك، حدك حد المسقي! ما تقولش على كرهبتي خردة!
+- `[31:00]` **Slimen**: على خاطرني نحبها وديما لاهي بيها، وتمشي كي المنقالة! ما تقولش عليها مازالت كي خرجت من الدار.
+- `[31:06]` **Beji**: هذاكا علاش حار فيها الـ mécanicien!
+- `[31:09]` **Slimen**: شوف، باقي نادي لو mécanicien! باقي... الراجل دوب ما خلطلو مالمال...
+- `[31:15]` **Beji**: أمم.
+- `[31:16]` **Slimen**: مالمال نحالي الـ thermostat والـ filtres-وات، قال شنو هو: زايدين!
+- `[31:20]` **Slimen**: تصور أنت des ingénieurs يعديو سنين الله، وما يستنبطوا ويفكروا في الـ mécanique، باش يجي هذايا سوباب متاعك ها، ويقرر اللي شطر القطايع متاع الـ moteur زايدين!
+- `[31:29]` **Beji**: إيه، أنت مش عاجبك؟ علاش عيطتلو؟
+- `[31:32]` **Slimen**: أو! أنا عيطتلو؟! أنا عيطتلو يا باجي؟! مش أنت تلفنتلو؟!
+- `[31:36]` **Beji**: إيه، إيه، أنا نستاهل، نستاهل على خاطر dépannit-ك!
+- `[31:41]` **Slimen**: بربي شعلينا، بربي شعلينا يا باجي، باش نقعدوا نتعاركوا تو؟ هاه؟ أيا اقلب علينا هالصحن!
+- `[31:47]` **Slimen**: قلي باجي، تعرفش نجار باهي؟
+- `[31:50]` **Beji**: نجار، نجار... نعم، علاش؟
+- `[31:52]` **Slimen**: باش نهارت اللي نستحق النجار، ما نحصلش ونعيطلو!
+- `[31:56]` **Beji**: يا سي سليمان، يسالك حق الحلقوم راهو!
+- `[32:01]` **Sboui**: ملا بنة يا أمي، ملا بنة!
+- `[32:03]` **Sboui**: هالقلية اللي قديتها هذيا، خمسة وخميس!
+- `[32:09]` **Sboui**: أمي، أمي... تعرفش شاهي أنا غدوة تعمللنا... أمم... تعمللنا اللحمة متاع التن! آه؟ آه؟
+- `[32:18]` **Sboui**: والـ dessert... الـ dessert هاك النوقة... عرفت أمي النوقة؟ هههه... كي النوقة!
+- `[32:25]` **Fadhila**: شقال السبوعي!
+- `[32:42]` شوف شوف شوف، شوف لي حل، شوف لي حل. شوف شوف شوف، شوف لي حل، شوف لي حل.
+- `[32:49]` شوف شوف شوف، شوف لي حل، شوف لي حل. شوف شوف شوف، شوف لي حل.
+- `[33:08]` شوف، شوف لي حل، شوف لي حل. شوف، شوف لي حل، شوف لي حل. شوف، شوف لي حل، شوف لي حل. شوف، شوف لي حل.

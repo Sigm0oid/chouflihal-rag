@@ -1,0 +1,529 @@
+{
+  "lines": [
+    {
+      "end_sec": 4,
+      "speaker": "Unknown",
+      "start_sec": 2,
+      "text": "سبعول! صباح الخير!"
+    },
+    {
+      "end_sec": 6,
+      "speaker": "Sboui",
+      "start_sec": 4,
+      "text": "أهلا بوجهك، صباح الخير!"
+    },
+    {
+      "end_sec": 11,
+      "speaker": "Unknown",
+      "start_sec": 6,
+      "text": "شنوّة أسبوعي؟ مازال بكري راهو على casse-croûte العشرة!"
+    },
+    {
+      "end_sec": 17,
+      "speaker": "Sboui",
+      "start_sec": 11,
+      "text": "مش casse-croûte العشرة هذا، فطور تاع الصباح. ما هي عزوزتي طردتني باش اليوم باش تنظّفوا."
+    },
+    {
+      "end_sec": 21,
+      "speaker": "Unknown",
+      "start_sec": 17,
+      "text": "تقول إنت بدات بالوسخة الكبيرة رمتها في الـ couloir!"
+    },
+    {
+      "end_sec": 25,
+      "speaker": "Sboui",
+      "start_sec": 21,
+      "text": "أنا وسخة كبيرة؟ مالّا إنتِ تو شفتِك صغيرة؟"
+    },
+    {
+      "end_sec": 32,
+      "speaker": "Unknown",
+      "start_sec": 25,
+      "text": "وتتقبّع زادة! هذاكا هو، ما لقيتك زعيم كان فيّ أنا، أمّا قدّام مرتك تبدا كنس كنس مع الحيط!"
+    },
+    {
+      "end_sec": 38,
+      "speaker": "Sboui",
+      "start_sec": 32,
+      "text": "يا عزّ بابا! يظهرلك! ما تعنينيش أنا كي تحمّر عينيا هكّايا!"
+    },
+    {
+      "end_sec": 41,
+      "speaker": "Unknown",
+      "start_sec": 38,
+      "text": "يا، ظاهر عليك شنوة!"
+    },
+    {
+      "end_sec": 46,
+      "speaker": "Unknown",
+      "start_sec": 41,
+      "text": "Waouh! شكون هالـ star اللّي متعدّية بطفيتنا وما تحبّش تكلّمنا؟"
+    },
+    {
+      "end_sec": 49,
+      "speaker": "Unknown",
+      "start_sec": 46,
+      "text": "تي شبيك بيه؟ معقّدين ليك يا دندو؟"
+    },
+    {
+      "end_sec": 54,
+      "speaker": "Sboui",
+      "start_sec": 49,
+      "text": "برّبي، هو يعطيك الصحّة طلّعتها!"
+    },
+    {
+      "end_sec": 58,
+      "speaker": "Sboui",
+      "start_sec": 54,
+      "text": "شنوة؟ شبيك دندو، لاباس؟"
+    },
+    {
+      "end_sec": 66,
+      "speaker": "Dalenda",
+      "start_sec": 59,
+      "text": "يا ربّي! حتّى هذا ما عادش يجي قدّي! وو عليّ وو!"
+    },
+    {
+      "end_sec": 71,
+      "speaker": "Dalenda",
+      "start_sec": 66,
+      "text": "سعدك يا أسبوعي! كلّو مايلك!"
+    },
+    {
+      "end_sec": 76,
+      "speaker": "Sboui",
+      "start_sec": 71,
+      "text": "ملّا سي شكيب هذايا، وش طلع منّو!"
+    },
+    {
+      "end_sec": 90,
+      "speaker": "Unknown",
+      "start_sec": 77,
+      "text": "اسمع دندو، ولا يهمّك! برجولية وعلى خاطرك معرفة، إذا وفاو عليك الخطّاب، هاني بحذاك، بداري، بخدمتي، بشهايدي، وزيد أنا من برج العذراء!"
+    },
+    {
+      "end_sec": 92,
+      "speaker": "Sboui",
+      "start_sec": 90,
+      "text": "إيه شو مدخّل هذا في هذا؟"
+    },
+    {
+      "end_sec": 98,
+      "speaker": "Unknown",
+      "start_sec": 92,
+      "text": "وهي من برج السدرية! معناتها نتفاهموا!"
+    },
+    {
+      "end_sec": 104,
+      "speaker": "Slimen",
+      "start_sec": 101,
+      "text": "ها؟ شنوة؟ شتمّ؟ مو لاباس؟"
+    },
+    {
+      "end_sec": 109,
+      "speaker": "Sboui",
+      "start_sec": 104,
+      "text": "شدّت شكيب خطيبها بالكمشة مع مرا أخرى!"
+    },
+    {
+      "end_sec": 112,
+      "speaker": "Slimen",
+      "start_sec": 109,
+      "text": "Ah bon? صار الحكاية طلعت صحيحة؟"
+    },
+    {
+      "end_sec": 118,
+      "speaker": "Dalenda",
+      "start_sec": 112,
+      "text": "إنتِ أنا نقولّك شدّيتو بالكمشة وإنتِ باقي تسأل فيّ على الحكاية صحيحة ولا موش صحيحة؟ خلّيني نطوّل!"
+    },
+    {
+      "end_sec": 125,
+      "speaker": "Slimen",
+      "start_sec": 118,
+      "text": "تراس اقعد تراس، تراس اقعد! وإنتِ توّرور، ما تدخلش عليك حاجة؟ دلندة، دلندة، إيجا معايا للـ bureau نحكيو على راحتنا إيجا."
+    },
+    {
+      "end_sec": 127,
+      "speaker": "Dalenda",
+      "start_sec": 125,
+      "text": "خير، خير."
+    },
+    {
+      "end_sec": 140,
+      "speaker": "Slimen",
+      "start_sec": 134,
+      "text": "آه لا لا لا لا لا، oh non, oh non, oh non! دلندة دلندة دلندة عيشك، راني ما نحبّش نشوفك هكّا بالكلّ راهو!"
+    },
+    {
+      "end_sec": 145,
+      "speaker": "Slimen",
+      "start_sec": 140,
+      "text": "قولّي دلندة، علاش ما تروّحش لداركم ترتاح شوية؟"
+    },
+    {
+      "end_sec": 151,
+      "speaker": "Dalenda",
+      "start_sec": 145,
+      "text": "سامحني docteur، حاجة أقوى منّي. ماذا بيّا نقعد هوني خير، تو بالخدمة ننسى."
+    },
+    {
+      "end_sec": 154,
+      "speaker": "Slimen",
+      "start_sec": 151,
+      "text": "Très bien, très bien."
+    },
+    {
+      "end_sec": 162,
+      "speaker": "Slimen",
+      "start_sec": 154,
+      "text": "شكون كان يصدّق اللّي الوليد شكيب، زعمة زعمة العاقل والدافي، يخرج منّو هذا كلّو!"
+    },
+    {
+      "end_sec": 165,
+      "speaker": "Dalenda",
+      "start_sec": 162,
+      "text": "ريت ماو docteur!"
+    },
+    {
+      "end_sec": 173,
+      "speaker": "Slimen",
+      "start_sec": 165,
+      "text": "شوف دلندة، أنا راهو توّا باش نحكي معاك كصديق و confident."
+    },
+    {
+      "end_sec": 177,
+      "speaker": "Slimen",
+      "start_sec": 173,
+      "text": "الصغر يعمل، الصغر!"
+    },
+    {
+      "end_sec": 179,
+      "speaker": "Dalenda",
+      "start_sec": 177,
+      "text": "شكيب مش صغير."
+    },
+    {
+      "end_sec": 188,
+      "speaker": "Slimen",
+      "start_sec": 179,
+      "text": "يا بنتي مش نحكي على الصغر نتاع العمر أنا، نحكي على المخّ، المخّ، المخّ!"
+    },
+    {
+      "end_sec": 195,
+      "speaker": "Slimen",
+      "start_sec": 188,
+      "text": "سي شكيب متاعك هذايا ناقص نضج، نعبّروا عليه بالفرنساوية la maturité."
+    },
+    {
+      "end_sec": 204,
+      "speaker": "Slimen",
+      "start_sec": 195,
+      "text": "تو فمّا واحد في العالم، فمّا واحد في العالم، آه، بمخّو وبعقلو، يعمل صاحب على خطيبة كيفك إنتِ؟"
+    },
+    {
+      "end_sec": 206,
+      "speaker": "Dalenda",
+      "start_sec": 204,
+      "text": "Merci docteur."
+    },
+    {
+      "end_sec": 215,
+      "speaker": "Slimen",
+      "start_sec": 206,
+      "text": "دلندة كلامي هذا قلتو لك مش خاطر في وجهك راهو، أنا مقتنع بيه، ونزيدك أكثر."
+    },
+    {
+      "end_sec": 220,
+      "speaker": "Slimen",
+      "start_sec": 215,
+      "text": "سي شكيب متاعك هذايا ما يعرفش قيمتك."
+    },
+    {
+      "end_sec": 225,
+      "speaker": "Slimen",
+      "start_sec": 220,
+      "text": "ربّي إن شاء الله يطيّح بيك راجل رزين، مخّو فوقو."
+    },
+    {
+      "end_sec": 228,
+      "speaker": "Dalenda",
+      "start_sec": 225,
+      "text": "وينهم الرجال اللّي تحكي عليهم؟"
+    },
+    {
+      "end_sec": 232,
+      "speaker": "Slimen",
+      "start_sec": 228,
+      "text": "موجودين! موجودين دلندة! غير إنتِ بركا ثبّت."
+    },
+    {
+      "end_sec": 242,
+      "speaker": "Slimen",
+      "start_sec": 232,
+      "text": "ساعات إنتِ تبدا تلوّج على حاجة، تفركس تفركس تفركس، ما تلقاهاش، وهي قدّامك! حاجة تسعدك وتهنّيك، il suffit تمدّ يدك هكّا، hop، تاخوها."
+    },
+    {
+      "end_sec": 248,
+      "speaker": "Dalenda",
+      "start_sec": 242,
+      "text": "تعرف docteur، أنا توّا تأكّدت من حاجة، وبالملموس."
+    },
+    {
+      "end_sec": 250,
+      "speaker": "Slimen",
+      "start_sec": 248,
+      "text": "تأكّدت من شنوّة دلندة؟"
+    },
+    {
+      "end_sec": 260,
+      "speaker": "Dalenda",
+      "start_sec": 250,
+      "text": "اللّي إنتِ docteur، ولّا plutôt أستاذ كبير في الطبّ النفسي! ما تتصوّرش قدّاش كلامك رتّحني نفسيّا. Merci docteur."
+    },
+    {
+      "end_sec": 265,
+      "speaker": "Fadhila",
+      "start_sec": 262,
+      "text": "تتجسّس على خوك؟"
+    },
+    {
+      "end_sec": 269,
+      "speaker": "Sboui",
+      "start_sec": 265,
+      "text": "أنا؟ هو قاعد نستنّى فيه، هاو نجيب قضيّة..."
+    },
+    {
+      "end_sec": 274,
+      "speaker": "Fadhila",
+      "start_sec": 269,
+      "text": "هاكا أسبوعي؟ هاكا ربّيتك أنا؟ هيّا ما عادش تعاود صنعتك!"
+    },
+    {
+      "end_sec": 279,
+      "speaker": "Fadhila",
+      "start_sec": 274,
+      "text": "هاوكا خلّيتلك فلوس casse-croûtes ليك ولعزّة، في الكوشة نتاع الـ gaz."
+    },
+    {
+      "end_sec": 282,
+      "speaker": "Fadhila",
+      "start_sec": 279,
+      "text": "قولّي، ياخي دلندة ويني؟ ما جاتش؟"
+    },
+    {
+      "end_sec": 292,
+      "speaker": "Sboui",
+      "start_sec": 282,
+      "text": "علاه؟ جات جات، أمّا مسكينة جات مش قدّ بعضها، ياخي سيدي خويا دخّلها للـ bureau باش يرضّيها."
+    },
+    {
+      "end_sec": 294,
+      "speaker": "Fadhila",
+      "start_sec": 292,
+      "text": "باللّه شوفي تو!"
+    },
+    {
+      "end_sec": 296,
+      "speaker": "Slimen",
+      "start_sec": 294,
+      "text": "زينب؟ شبيك، مو لاباس؟"
+    },
+    {
+      "end_sec": 304,
+      "speaker": "Zina",
+      "start_sec": 296,
+      "text": "سامحوني، juste حبّيت نقولك اللّي أنا وأمّي فضيلة حاضرين، هانا نستنّاو فيك البرّا، في عقلكم آه."
+    },
+    {
+      "end_sec": 308,
+      "speaker": "Slimen",
+      "start_sec": 304,
+      "text": "لا لا لا لا، هاني خالط عليكم، هاني خالط عليكم."
+    },
+    {
+      "end_sec": 313,
+      "speaker": "Slimen",
+      "start_sec": 309,
+      "text": "سامحني دلندة، سامحني."
+    },
+    {
+      "end_sec": 321,
+      "speaker": "Slimen",
+      "start_sec": 313,
+      "text": "دلندة، تو كي نرجع نزيدوا نحكيو بالكدا بالكدا آه؟ وما تخمّمش ما تخمّمش، هاني بحذاك آه؟"
+    },
+    {
+      "end_sec": 331,
+      "speaker": "Sboui",
+      "start_sec": 327,
+      "text": "دندو، حتّى أنا هاني بحذاك."
+    },
+    {
+      "end_sec": 335,
+      "speaker": "Dalenda",
+      "start_sec": 331,
+      "text": "يعيشك أسبوعي، يعيشك."
+    },
+    {
+      "end_sec": 342,
+      "speaker": "Azza",
+      "start_sec": 337,
+      "text": "أماني... أماني! فيق!"
+    },
+    {
+      "end_sec": 345,
+      "speaker": "Amani",
+      "start_sec": 342,
+      "text": "عزّة؟ شتعمل هوني؟"
+    },
+    {
+      "end_sec": 352,
+      "speaker": "Azza",
+      "start_sec": 345,
+      "text": "ماو أمّي فضيلة وصّاتني باش نقيّمك، قالت لي عندك étude ولّا هي مراجعة."
+    },
+    {
+      "end_sec": 354,
+      "speaker": "Amani",
+      "start_sec": 352,
+      "text": "إيه إيه، قدّاش الوقت توّا؟"
+    },
+    {
+      "end_sec": 357,
+      "speaker": "Azza",
+      "start_sec": 354,
+      "text": "توّا بالضبط الإحداش غير درج."
+    },
+    {
+      "end_sec": 360,
+      "speaker": "Amani",
+      "start_sec": 357,
+      "text": "غير درج؟! مش قلت لكم قيّموني الإحداش بالضبط، يا ربّي علاش توّا هكّا..."
+    }
+  ],
+  "scenes": [
+    {
+      "characters": [
+        "Sboui",
+        "Dalenda",
+        "Slimen",
+        "Unknown"
+      ],
+      "end_sec": 127,
+      "location": "Slimen's Clinic Reception",
+      "start_sec": 0,
+      "summary_en": "A woman at Slimen's clinic reception teases Sboui for eating his morning sandwich (casse-croûte) early after being kicked out of the house for cleaning, mocking him for acting tough with her while fearing his wife Azza. Dalenda enters distraught and sobbing after catching her fiancé Chakib red-handed with another woman, prompting the woman to crack a zodiac pun comparing Virgo (برج العذراء) and Borj Cedria (برج السدرية) before Slimen arrives and takes Dalenda into his office to talk privately.",
+      "summary_fr": "À la réception du cabinet de Slimen, une femme taquine Sboui qui mange son casse-croûte matinal après avoir été mis dehors pour le ménage, se moquant de sa soumission devant sa femme Azza. Dalenda arrive en pleurs après avoir surpris son fiancé Chakib en flagrant délit avec une autre femme ; la femme lance alors une plaisanterie sur les signes astrologiques entre la Vierge et Borj Cedria, avant que Slimen n'arrive et n'emmène Dalenda dans son bureau.",
+      "tags": [
+        "Choufli Hal",
+        "Sboui",
+        "Dalenda",
+        "Slimen",
+        "Chakib cheating",
+        "clinic reception",
+        "casse-croûte",
+        "Borj Cedria joke",
+        "شوفلي حل",
+        "السبوعي",
+        "دلندة",
+        "شكيب",
+        "sboui",
+        "daddou",
+        "choufli hal 2007"
+      ],
+      "title_en": "Clinic Reception: Morning Banter & Dalenda's Heartbreak Over Chakib",
+      "title_fr": "Réception du cabinet : Taquineries matinales et chagrin de Dalenda à propos de Chakib"
+    },
+    {
+      "characters": [
+        "Slimen",
+        "Dalenda"
+      ],
+      "end_sec": 261,
+      "location": "Slimen's Clinic Office",
+      "start_sec": 127,
+      "summary_en": "Inside his office, Slimen comforts a weeping Dalenda and advises her as a friend and confidant, arguing that Chakib lacks maturity (la maturité) and does not appreciate her worth. Slimen encourages her to look closer because a good, level-headed man is right in front of her, leaving Dalenda deeply relieved and praising him as a great professor of psychiatry.",
+      "summary_fr": "Dans son bureau, Slimen réconforte Dalenda en larmes et lui parle en ami et confident, lui expliquant que Chakib manque de maturité et ne connaît pas sa valeur. Il lui conseille d'ouvrir les yeux car le bonheur est juste devant elle, ce qui apaise profondément Dalenda qui le remercie comme un grand professeur en psychiatrie.",
+      "tags": [
+        "Slimen",
+        "Dalenda",
+        "psychotherapy",
+        "counseling",
+        "maturité",
+        "heartbreak",
+        "Chakib",
+        "docteur",
+        "سليمان",
+        "دلندة",
+        "الطب النفسي",
+        "ددو",
+        "slimen labiedh",
+        "daddou"
+      ],
+      "title_en": "Slimen's Office: Counseling Dalenda About Chakib's Immaturity",
+      "title_fr": "Bureau de Slimen : Conseils à Dalenda sur l'immaturité de Chakib"
+    },
+    {
+      "characters": [
+        "Fadhila",
+        "Sboui",
+        "Slimen",
+        "Zina",
+        "Dalenda"
+      ],
+      "end_sec": 336,
+      "location": "Slimen's Clinic Reception / Outside Office Door",
+      "start_sec": 261,
+      "summary_en": "Fadhila catches Sboui eavesdropping at Slimen's office door, scolds him, and mentions she left sandwich money for him and Azza inside the gas oven (كوشة الـ gaz) while asking about Dalenda. Zina arrives to inform Slimen that she and Fadhila are waiting outside for him, so Slimen rushes out after promising Dalenda they will talk again later, and Sboui gently offers Dalenda his support.",
+      "summary_fr": "Fadhila surprend Sboui en train d'écouter à la porte du bureau de Slimen, le réprimande et lui indique qu'elle a laissé de l'argent pour leurs casse-croûtes à lui et Azza dans le four à gaz avant de demander des nouvelles de Dalenda. Zina vient prévenir Slimen qu'elle et Fadhila l'attendent dehors ; Slimen sort en promettant à Dalenda de reprendre la discussion plus tard, puis Sboui réconforte doucement Dalenda.",
+      "tags": [
+        "Fadhila",
+        "Sboui",
+        "Zina",
+        "Slimen",
+        "Dalenda",
+        "eavesdropping",
+        "gas oven money",
+        "كوشة الغاز",
+        "فضيلة",
+        "زينة",
+        "السبوعي",
+        "تتجسس على خوك",
+        "fadhila",
+        "zina"
+      ],
+      "title_en": "Clinic Hallway: Fadhila Catches Sboui Eavesdropping & Zina Calls Slimen",
+      "title_fr": "Couloir du cabinet : Fadhila surprend Sboui à écouter aux portes et Zina appelle Slimen"
+    },
+    {
+      "characters": [
+        "Azza",
+        "Amani"
+      ],
+      "end_sec": 360,
+      "location": "Slimen's House - Amani's Bedroom",
+      "start_sec": 337,
+      "summary_en": "At the family home, Azza wakes Amani up in her bedroom on Fadhila's instructions so she does not miss her study and review session (étude). When Azza tells her it is exactly five minutes to eleven (10:55), Amani panics and complains that she asked to be woken up at eleven o'clock sharp.",
+      "summary_fr": "À la maison familiale, Azza réveille Amani dans sa chambre à la demande de Fadhila pour sa séance d'étude et de révision. Apprenant qu'il est exactement onze heures moins cinq, Amani s'affole et proteste qu'elle avait demandé qu'on la réveille à onze heures pile.",
+      "tags": [
+        "Azza",
+        "Amani",
+        "Slimen house",
+        "waking up",
+        "étude",
+        "eleven o'clock",
+        "عزة",
+        "أماني",
+        "مراجعة",
+        "الإحداش غير درج",
+        "azza",
+        "amani",
+        "s2007e07"
+      ],
+      "title_en": "Slimen's House: Azza Waking Amani Early for Her Study Session",
+      "title_fr": "Maison de Slimen : Azza réveille Amani pour sa séance d'étude"
+    }
+  ]
+}

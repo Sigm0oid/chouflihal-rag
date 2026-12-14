@@ -1,0 +1,63 @@
+{
+  "lines": [
+    {
+      "end_sec": 2,
+      "speaker": "Unknown",
+      "start_sec": 0,
+      "text": "شوف لي حل، شوف لي حل"
+    },
+    {
+      "end_sec": 6,
+      "speaker": "Unknown",
+      "start_sec": 2,
+      "text": "شوف شوف شوف، شوف لي حل، شوف لي حل"
+    },
+    {
+      "end_sec": 11,
+      "speaker": "Unknown",
+      "start_sec": 6,
+      "text": "شوف شوف شوف، شوف لي حل، شوف شوف شوف، شوف لي حل"
+    },
+    {
+      "end_sec": 41,
+      "speaker": "Unknown",
+      "start_sec": 36,
+      "text": "شوف، شوف لي حل، شوف لي حل"
+    },
+    {
+      "end_sec": 47,
+      "speaker": "Unknown",
+      "start_sec": 41,
+      "text": "شوف، شوف لي حل، شوف لي حل، شوف"
+    }
+  ],
+  "scenes": [
+    {
+      "characters": [
+        "Unknown"
+      ],
+      "end_sec": 49,
+      "location": "Closing Credits / Theme Song",
+      "start_sec": 0,
+      "summary_en": "The episode concludes with the signature Choufli Hal closing theme song and credits sequence. Vocalists repeat the title refrain \"Choufli Hal\" over an upbeat rhythmic instrumental interlude from 11 to 36 seconds before returning to the chorus as the music fades out at the end of the episode.",
+      "summary_fr": "L'épisode se termine avec le générique de fin et la chanson thème emblématique de Choufli Hal. Les chanteurs répètent le refrain « Choufli Hal » avant un interlude instrumental rythmé de 11 à 36 secondes, puis reprennent le refrain jusqu'à la fin de la musique.",
+      "tags": [
+        "Choufli Hal",
+        "closing credits",
+        "theme song",
+        "outro music",
+        "générique de fin",
+        "chanson thème",
+        "musique de fin",
+        "شوفلي حل",
+        "جينيريك النهاية",
+        "أغنية المسلسل",
+        "تتر النهاية",
+        "choufli hal generique",
+        "S2005E30"
+      ],
+      "title_en": "Choufli Hal Closing Theme Song and Credits",
+      "title_fr": "Générique de fin de Choufli Hal"
+    }
+  ]
+}

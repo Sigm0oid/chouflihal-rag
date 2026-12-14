@@ -1,0 +1,1176 @@
+{
+  "lines": [
+    {
+      "clean_text": "شوف، شوف، شوف، شوفلي حل، شوفلي حل، شوف، شوف...",
+      "id": 2,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "شوف، شوفلي حل، شوفلي حل، شوف، شوف، شوف، شوفلي...",
+      "id": 3,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "حل، شوفلي حل، شوف، شوف، شوف، شوفلي...",
+      "id": 4,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "حل.",
+      "id": 6,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "شوف، شوفلي حل، شوفلي حل، شوف، شوفلي حل.",
+      "id": 8,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "شوفلي حل.",
+      "id": 9,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "شوف، شوفلي حل، شوفلي حل.",
+      "id": 10,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "شوفلي...",
+      "id": 11,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "حل، شوف، شوف، شوف، شوفلي حل، شوفلي حل، شوف...",
+      "id": 13,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "شوف، شوف، شوف، شوفلي حل، شوفلي حل، شوف، شوف، شوف...",
+      "id": 14,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "شوفلي حل، شوفلي حل، شوف، شوف، شوف، شوفلي...",
+      "id": 15,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "حل.",
+      "id": 16,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "شوف، شوفلي حل، شوفلي حل، شوف، شوفلي حل.",
+      "id": 18,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "شوفلي حل.",
+      "id": 19,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "شوف، شوفلي حل، شوفلي حل، شوف، شوفلي...",
+      "id": 20,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "حل. أمّي، يا أمّي، ما تقوليش زادة السبوعي ماشي",
+      "id": 21,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "للحمام؟ إيه، ماشي معاك، علاش يقلّقك السبوعي؟",
+      "id": 22,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "السبوعي، شدّ ولدي، هذا الكلّ في اثنين، وهذا",
+      "id": 23,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "اللي عملته لكم بالعطرشية",
+      "id": 24,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "والورد. بربي يا أمّي، بجاه ربي علاش تحبّ تنغّص",
+      "id": 25,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "عليّ حمامي؟ لا، يا فضيحتك! وخيّك صغير ما",
+      "id": 26,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "نتهنّى عليه إلّا معاك أنت، ما تعرفش اللي يدوخ؟",
+      "id": 27,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "يدوخ؟ هذاكا يدوخ؟",
+      "id": 28,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "إيه يدوخ. هاو الساك، merci، بارك الله",
+      "id": 29,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "فيك. حطّيتلو مناشف؟ إيه، ومريول الخلعة حطّيت،",
+      "id": 30,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "والـ caleçon. عاد يا أمّي فضّيتها!",
+      "id": 31,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "أنت حافظة حوايج الكلّ، حضّرتلو الساك متاعو، وعلاش",
+      "id": 32,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "تقيّم فيّ أنا على الصباح؟",
+      "id": 33,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "يا ناس حتى قايم على الصباح، النهار اللي نرتاح فيه",
+      "id": 34,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "تزيدوني؟",
+      "id": 35,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "باش تقوم مخر؟ اسمعني، في صاك حوايج خوك فمّا",
+      "id": 36,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "قطعتين، بردان مسكين.",
+      "id": 37,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "حطّيتهم مالا؟ إن شاء الله ما نسيتش شقالة",
+      "id": 38,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "الحلال، متحرّشة في بيت",
+      "id": 39,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "السخون.",
+      "id": 40,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "عيب عليك قدّام أمّك! نمشي للحمام، كل حدّ",
+      "id": 41,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "وطيّابه، وكل حدّ وكاسته، وكل حدّ وصابونه.",
+      "id": 42,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "باهي، باهي. اسمع، نحرّي عليكم، شوف كي تخرج يعيش",
+      "id": 43,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "ولدي، لفّ على قراجم خوك وتلفّ أنت بالقدا، هاه؟",
+      "id": 44,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "نحرّي عليكم، يلا لفّ على قراجمك!",
+      "id": 45,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "عاد!",
+      "id": 46,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "أميّا! تبارك الله على وليداتي ماشيين مع",
+      "id": 47,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "بعضهم منوّرين!",
+      "id": 48,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "استنّى، استنّى، هاك هكا الكتف، voilà. واسمع، أ...",
+      "id": 49,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "ننبّه عليك! في الشارع تبعني من بعيد، هاه!",
+      "id": 50,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "لا يقولوا هالكراكوز اللي ماشي",
+      "id": 51,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "معاه! صباح الخير خويا سليمان. صباح الخير.",
+      "id": 52,
+      "speaker": "Azza"
+    },
+    {
+      "clean_text": "آه، ماشي للحمام؟ إيه. آه، صحّة، صحّة بالمسبق.",
+      "id": 53,
+      "speaker": "Azza"
+    },
+    {
+      "clean_text": "يعطيك الصحّة، يعيّش",
+      "id": 54,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "بنتي عزوزتي، تو كي نرجع تو تاخو بوسة الحمام.",
+      "id": 55,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "تعيّش خويا.",
+      "id": 56,
+      "speaker": "Azza"
+    },
+    {
+      "clean_text": "وتو نقول لماما زادة ونقعد",
+      "id": 57,
+      "speaker": "Azza"
+    },
+    {
+      "clean_text": "نستنّاك. شكون، خالتي جنات بطّلت؟ موش أنت ها الصباح",
+      "id": 58,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "عندك نشرة صابون؟",
+      "id": 59,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "فيها! قوليلي، وقّيتي حساب",
+      "id": 60,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "كي نرجع من الحمام نسخّن في الـ micro-ondes متاعكم؟",
+      "id": 61,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "بالشفاء!",
+      "id": 62,
+      "speaker": "Azza"
+    },
+    {
+      "clean_text": "ربّي يعينك، يبعّدك... السبوعي، قلتلك",
+      "id": 63,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "تبعني من بعيد، ما قلتلكش",
+      "id": 64,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "تكركرني! باي يا عزوزة.",
+      "id": 65,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "صباح الخير أمّي! صباح",
+      "id": 66,
+      "speaker": "Zina"
+    },
+    {
+      "clean_text": "الخير، لاباس عليكم؟ الحمد لله. صباح الخير",
+      "id": 67,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "أختي زينب، آه، صحّة صحّة، هاني جبتلكم الفطير.",
+      "id": 68,
+      "speaker": "Azza"
+    },
+    {
+      "clean_text": "يزّي يا خي عاد عزّة! موش تقعد كل نهار أحد تقوم",
+      "id": 69,
+      "speaker": "Zina"
+    },
+    {
+      "clean_text": "الصباح بكري تجيب الفطير، على الأقل اعمل",
+      "id": 70,
+      "speaker": "Zina"
+    },
+    {
+      "clean_text": "بالطريق وزيّنه الأحد. لا، يا أمّي فضيلة، أنا",
+      "id": 71,
+      "speaker": "Azza"
+    },
+    {
+      "clean_text": "نودّكم بالـ croissant والـ chocolat. إيه، الفايدة في الزهو، آش",
+      "id": 72,
+      "speaker": "Azza"
+    },
+    {
+      "clean_text": "تقول أمّك؟ عزّة، أجي معايا نكمّل نخمّل بيتي ونجي",
+      "id": 73,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "ونفطروا. نحطّهم في الكوشة يزيّروا باش يقعدوا...",
+      "id": 74,
+      "speaker": "Zina"
+    },
+    {
+      "clean_text": "يقعدوا سخونين.",
+      "id": 75,
+      "speaker": "Zina"
+    },
+    {
+      "clean_text": "علاش قلتلي يا أمّ فضيلة، راني حطّيتهم أنا،",
+      "id": 76,
+      "speaker": "Azza"
+    },
+    {
+      "clean_text": "وزيد ماك تعرفني، الفطاير ما نحبّهمش. إيه عاد",
+      "id": 77,
+      "speaker": "Zina"
+    },
+    {
+      "clean_text": "أختي زينب، فطير من فطير، وأنا نعرف منين",
+      "id": 78,
+      "speaker": "Azza"
+    },
+    {
+      "clean_text": "نشري.",
+      "id": 79,
+      "speaker": "Azza"
+    },
+    {
+      "clean_text": "عزّة! ياه، قدّاش تصاور!",
+      "id": 80,
+      "speaker": "Zina"
+    },
+    {
+      "clean_text": "شكون هذاكا؟ سليمان والسبوعي كانوا صغار، وبقيّة",
+      "id": 81,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "العائلة.",
+      "id": 82,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "شوف السبوعي كان صغير يتـ...",
+      "id": 83,
+      "speaker": "Azza"
+    },
+    {
+      "clean_text": "يتكعبر! وهذا اللي بحذاه شعره",
+      "id": 84,
+      "speaker": "Azza"
+    },
+    {
+      "clean_text": "مشعشع، هكا؟ طلّعته وحدك! ريت من الصغرة يحلّرلو...",
+      "id": 85,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "خي، إن شاء الله ديما زاهيين، ضحّكونا معاكم! أمّي",
+      "id": 87,
+      "speaker": "Zina"
+    },
+    {
+      "clean_text": "فضيلة، ورّينا في تصاوركم",
+      "id": 88,
+      "speaker": "Zina"
+    },
+    {
+      "clean_text": "القدم. يا أختي زينب، ما أحلاك كنت صغيرة!",
+      "id": 89,
+      "speaker": "Azza"
+    },
+    {
+      "clean_text": "علاه، آش بيني توّا؟ ريتني",
+      "id": 90,
+      "speaker": "Zina"
+    },
+    {
+      "clean_text": "مشوّهة؟ إيه، ما قصدت، في التصويرة هذي تبارك الله",
+      "id": 91,
+      "speaker": "Azza"
+    },
+    {
+      "clean_text": "عليك، هكا شايخة ومعنّقة خويا سليمان، قدّاه...",
+      "id": 92,
+      "speaker": "Azza"
+    },
+    {
+      "clean_text": "تشوف؟ آه يا شومي، هذي مليكة بنت",
+      "id": 93,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "أختي! هذيكا كانت القدّ سروي، العينين موج بحر،",
+      "id": 94,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "والشعر سبيب قطّانية، كانوا راسين في شاشيّة هي",
+      "id": 95,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "وسليمان، يا",
+      "id": 96,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "حسرة! تبارك الله عليها، ما أحلاها!",
+      "id": 97,
+      "speaker": "Azza"
+    },
+    {
+      "clean_text": "والله بالحق؟ ظاهر فيهم راسين في شاشيّة! شوف",
+      "id": 98,
+      "speaker": "Zina"
+    },
+    {
+      "clean_text": "راسها هي! مكتوب ربّي بنيّتي، مكتوب، هذيكا كانت",
+      "id": 99,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "متسمّية على سليمان، أمّا ولدي ما يقولش بهالـ...",
+      "id": 100,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "الحكايات. حبر ما كمّل قرايته، عرف زينوبة وفي",
+      "id": 101,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "دقيقة عرّست بيه. مسكينة مليكة عرّست الأخرى؟",
+      "id": 102,
+      "speaker": "Azza"
+    },
+    {
+      "clean_text": "لا، بنت أختي مسكينة والله لا عرّست، يا حسرة!",
+      "id": 103,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "يا أمّ فضيلة، تتحسّر خاطر ولدك عرّس بيّا؟ تزيدني",
+      "id": 104,
+      "speaker": "Zina"
+    },
+    {
+      "clean_text": "من الهبال؟ يا بنتي، أنا نتفكّر في أيّامات",
+      "id": 105,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "العزّ.",
+      "id": 106,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "راني نمشي نثبّت مع سليمان، مازال يتذكّرهم",
+      "id": 107,
+      "speaker": "Zina"
+    },
+    {
+      "clean_text": "أيّامات العزّ ولّا",
+      "id": 108,
+      "speaker": "Zina"
+    },
+    {
+      "clean_text": "لا! زعما تشعّلت؟ يا بنتي ما تنجّم تفهمها وقتاش",
+      "id": 109,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "تتغشّش ووقتاش تزها. عندك",
+      "id": 110,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "فيها، أقولك نهديلك نهار الفاتحة ولّا لا؟",
+      "id": 111,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "قولي يا أمّي، قولي!",
+      "id": 112,
+      "speaker": "Azza"
+    },
+    {
+      "clean_text": "إيه يا لالّة، نهديلك مصحف ذهب مرصّع بالشيشة. يا",
+      "id": 113,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "أمّي فضيلة، ربّي يفضّلك، ربّي يخلّيك، أنت بالحق",
+      "id": 114,
+      "speaker": "Azza"
+    },
+    {
+      "clean_text": "ميمتي! آش بيك، راني عندي كنّة وحدة.",
+      "id": 115,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "أمّا زايد، ما فمّاش ما أبنّ من الفطاير في فطور الصباح، خفاف",
+      "id": 116,
+      "speaker": "Azza"
+    },
+    {
+      "clean_text": "ويشبّعوا.",
+      "id": 117,
+      "speaker": "Azza"
+    },
+    {
+      "clean_text": "يا ماما، طلّع أمّي فضيلة نهار خطبتي شـ تهديلي؟",
+      "id": 118,
+      "speaker": "Azza"
+    },
+    {
+      "clean_text": "شنو؟ عروسة جديدة؟ لا يا ماما،",
+      "id": 119,
+      "speaker": "Janet"
+    },
+    {
+      "clean_text": "كتاب ذهب مرصّع بالشيشة! كتاب ذهب مرصّع",
+      "id": 120,
+      "speaker": "Azza"
+    },
+    {
+      "clean_text": "بالشيشة، إيه؟",
+      "id": 121,
+      "speaker": "Janet"
+    },
+    {
+      "clean_text": "واه يا ماما، آش بيك يا أخي حرام فيّ؟",
+      "id": 122,
+      "speaker": "Azza"
+    },
+    {
+      "clean_text": "لا، لا، لا، نقصد... وا، وا، وا! يا أخي أنت",
+      "id": 123,
+      "speaker": "Janet"
+    },
+    {
+      "clean_text": "تتشيّخ ولّا تريّف؟",
+      "id": 124,
+      "speaker": "Janet"
+    },
+    {
+      "clean_text": "المهم، إن شاء الله ها الخطبة",
+      "id": 125,
+      "speaker": "Janet"
+    },
+    {
+      "clean_text": "تتمّ. يعجبك هكا؟ يعجبك مروّح للدار سقاط؟",
+      "id": 126,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "والله العظيم ريتك واقف بالظهر متاعك الصباح،",
+      "id": 127,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "عرفت...",
+      "id": 128,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "بالله جربوعتي؟",
+      "id": 129,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "على بالي تقبّح! استنّى نرتاح ونورّيك! آي ظهري!",
+      "id": 130,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "آي، آي ظهري!",
+      "id": 131,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "آي! يا زينب! يا زينب!",
+      "id": 132,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "جيت؟ باهي، عملت طيّاب ولّا",
+      "id": 133,
+      "speaker": "Zina"
+    },
+    {
+      "clean_text": "طرحوك؟ دوّر علينا وجهك آه، تطفّينا وفي الضّمار!",
+      "id": 134,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "أنت في ضمار؟ اسم الله على ولدي، آش بيكم",
+      "id": 135,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "يا أخي، تلكّو؟ سليمان، هذا اللي نوصّي فيك على",
+      "id": 136,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "خوك؟ يا ليت، يا ليت، آشنوّا الآخر، فمّا",
+      "id": 137,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "واحد فينا صحيح؟ أمّا استنّى برك تو نحكيلكم.",
+      "id": 138,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "استنّى، استنّى، من غير ما تحكيلنا، ها قوم،",
+      "id": 139,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "قوم، قوم، ارتاح في",
+      "id": 140,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "بيتك. قومي يا زينب، هزّي أنت بشويّة، آه سيّس",
+      "id": 141,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "عليه. هاني نسيّس فيه. ظهري يا أمّي!",
+      "id": 142,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "السبوعي، برّا اسبقني لبيتك، البس ومدّ، سمعتني؟",
+      "id": 143,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "قوم، تعرف تعمل kiné",
+      "id": 144,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "وحدك؟ آي لالّة، يا أخي تشوف فيّ موجوع؟ اسم الله",
+      "id": 145,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "عليك، تقولش عليك ماكش حاسّة؟ آي، آي، ظهري يوجع!",
+      "id": 146,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "بالعكس يا عزيزي، ما تتصوّر قدّاش حاسّة بيك!",
+      "id": 147,
+      "speaker": "Zina"
+    },
+    {
+      "clean_text": "هذاكا الشيطان طاح فيك. شيطان؟",
+      "id": 148,
+      "speaker": "Zina"
+    },
+    {
+      "clean_text": "ومنين عرفني مشحّط؟",
+      "id": 149,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "في هاذي، ها! شكون هذا؟ شكون؟",
+      "id": 150,
+      "speaker": "Zina"
+    },
+    {
+      "clean_text": "شكون وين؟ في الشيطان؟",
+      "id": 151,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "هوني! يا حسرة، يا حسرة، هذاكا وقت كنت في...",
+      "id": 152,
+      "speaker": "Zina"
+    },
+    {
+      "clean_text": "التصويرة هذي من عمر أماني ولّا أكثر؟ لا،",
+      "id": 153,
+      "speaker": "Zina"
+    },
+    {
+      "clean_text": "كان حبّيت عاد، أقلّ من عمر أماني. قلّي يا أخي،",
+      "id": 154,
+      "speaker": "Zina"
+    },
+    {
+      "clean_text": "وآش تعمل بيها التصويرة هذي، ميمتك محفّظة عليها؟",
+      "id": 155,
+      "speaker": "Zina"
+    },
+    {
+      "clean_text": "وما تعرفش علاش؟ علاش؟ علاش تو أمّي محفّظة على",
+      "id": 156,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "تصويرة ولدها زعما؟",
+      "id": 157,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "على الشختورة اللي معنّقتك، باقي تثبّت؟ علاش؟",
+      "id": 158,
+      "speaker": "Zina"
+    },
+    {
+      "clean_text": "شختورة؟",
+      "id": 159,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "بفف، الوجه هذا الحقيقة ما نتذكّروش. زيد ثبّت!",
+      "id": 160,
+      "speaker": "Zina"
+    },
+    {
+      "clean_text": "كيفاش تحبّني نثبّت وظهري يوجع؟ علاش؟ علاش هاه؟",
+      "id": 161,
+      "speaker": "Zina"
+    },
+    {
+      "clean_text": "باش تثبّت",
+      "id": 162,
+      "speaker": "Zina"
+    },
+    {
+      "clean_text": "بظهرك؟ هكّا يا سلّومة، هكّا تنسى الحب الأوّل؟ مليكة،",
+      "id": 163,
+      "speaker": "Zina"
+    },
+    {
+      "clean_text": "خطيبتك! يا زينب، يا زينب، راك تعوّرتي بالغيرة، يا...",
+      "id": 164,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "هذيكا مليكة؟ مليكة خطيبتي الأولانيّة،",
+      "id": 165,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "سمّيتها ملّي كنت أنت في",
+      "id": 166,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "الروضة؟ هاك مازلت تذكّر اسمها! كيفاش تحبّني",
+      "id": 167,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "ننسى اسم بنت خالتي؟ كل وحدة نعرفها قبل",
+      "id": 168,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "العرس يلزمني ندخّلها في الـ bottin؟ أمّي، آي،",
+      "id": 169,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "ظهري، ظهري، آي! تعرف أنا اللي غاضني شنوّا؟ شنوّا، اللي",
+      "id": 170,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "حبّيت قبلك؟ لا، إيه، لا، لا، اللي يغيضني إنّو",
+      "id": 171,
+      "speaker": "Zina"
+    },
+    {
+      "clean_text": "الحكاية ما سمعتهاش منّك أنت، وسمعتها من",
+      "id": 172,
+      "speaker": "Zina"
+    },
+    {
+      "clean_text": "عند الغير!",
+      "id": 173,
+      "speaker": "Zina"
+    },
+    {
+      "clean_text": "الغير؟ إيوا، التصويرة هذي، الله يهديك يا أمّي،",
+      "id": 174,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "الله يهديك، عندها أكثر من 20 سنة. ثانياً،",
+      "id": 175,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "كان نحكيلك على النساء اللي عرفتهم قبل",
+      "id": 176,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "العرس، نقعدوا سهريات وليالي كاملين واحنا",
+      "id": 177,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "نهدروا. نعم؟ نعم؟ نعم؟ نعم؟ صار فمّا برشا؟ إي نعم،",
+      "id": 178,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "برشا، برشا! الـ liste طويلة وعريضة، تعدّ تغلط،",
+      "id": 179,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "وأنت ما عندكش الحق تحاسبني على قبل",
+      "id": 180,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "العرس! ظهري! هيا عاد يا لحباب، ربّي يحفظك، صباح...",
+      "id": 181,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "وكل طيّاب قربلة، يقوللك: اسمع، أنا عندي دزينة",
+      "id": 182,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "قبلكم، عندي طرحتين كبار وزوج صغار وتشليلة. آه،",
+      "id": 183,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "يا أخي حمام رجال هكا؟ أختي، راني جيت بكري",
+      "id": 184,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "يا خالتي جنات، خاطرني مزروب، بالعربيّة عندي ما",
+      "id": 185,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "نعمل. بشويّة وخيّ، يا أخي ربّي ما عطاكش",
+      "id": 186,
+      "speaker": "Janet"
+    },
+    {
+      "clean_text": "الصبر؟ كمّلنا الحكاية، من حكاية الطيّاب... سيدي",
+      "id": 187,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "خويا بدا يضربو القلق، وأنا بدات تلعب عليّ",
+      "id": 188,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "الدوخة، ماني ما فطرتش مليح. يا أمّي على",
+      "id": 189,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "خويا! هذاكا اللي قالك ما فطرش مليح، ضرب نصّ",
+      "id": 190,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "خبزة زبدة ومعجون، ومسح بفطيرة في",
+      "id": 191,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "الآخر! عا، يا أخي نسيت الصاك والسرّ اللي هزّيتهم",
+      "id": 192,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "وحدي يا خويا؟ فيها بينا بيك، لعبت عليك الدوخة؟",
+      "id": 193,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "كمّل حكايتك، خلّي يمشي الواحد يشوف أموره الصباح.",
+      "id": 194,
+      "speaker": "Janet"
+    },
+    {
+      "clean_text": "الحاصلو، قاللي سيدي خويا: اسمع السبوعي، احنا",
+      "id": 195,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "جينا جينا، برّا نعملوا تشليلة ونروّحوا. قلتلو: سيدي",
+      "id": 196,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "خويا، نعملك تكسيلة؟ ياخي قسّمت الراجل في",
+      "id": 197,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "اثنين؟ أنت لا تنطر من ورايا كسور! قاللي:",
+      "id": 198,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "اسمع، أنت بالذات لا تكسّلني لا تفصّلني، اعملي",
+      "id": 199,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "طرف صابون في ظهري. مشيتلك نقوم حطّيت، قاللي:",
+      "id": 200,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "صابون أخضر، عندو الحق، ما ينحّي الوسخ كان",
+      "id": 201,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "الصابون",
+      "id": 202,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "الأخضر. لعبت عليّ الدوخة، فلت الصابون من إيدي،",
+      "id": 203,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "جا تحت ساقيه،",
+      "id": 204,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "تشلقّط على شقّو، على سيدي",
+      "id": 205,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "خويا!",
+      "id": 206,
+      "speaker": "Sboui"
+    }
+  ],
+  "scenes": [
+    {
+      "characters": [
+        "Unknown"
+      ],
+      "end_sec": 121,
+      "location": "Intro / Title Sequence",
+      "start_sec": 5,
+      "summary_en": "The opening credit sequence and theme song of Choufli Hal (\"Choufli Hal\") play at the start of Episode 29.",
+      "summary_fr": "Le générique d'ouverture et la chanson thème de Choufli Hal retentissent au début de l'épisode 29.",
+      "tags": [
+        "Choufli Hal",
+        "intro",
+        "theme song",
+        "générique",
+        "شوفلي حل",
+        "جينيريك",
+        "أغنية البداية",
+        "choufli hal generique"
+      ],
+      "title_en": "Opening Theme Song",
+      "title_fr": "Générique d'ouverture"
+    },
+    {
+      "characters": [
+        "Slimen",
+        "Sboui",
+        "Fadhila",
+        "Azza"
+      ],
+      "end_sec": 306,
+      "location": "Slimen's House (Hallway / Entrance)",
+      "start_sec": 134,
+      "summary_en": "Fadhila prepares doubled bags of hammam supplies—including towels, geranium water, rosewater, undershirts, and caleçons—insisting Slimen accompany Sboui because Sboui gets dizzy in the hot bath. Slimen grumbles about being woken up early on his day off and warns Sboui to walk behind him in the street so they don't look ridiculous. At the door, they meet Azza, who wishes them a good bath while Sboui asks if she can save him a share to reheat in her microwave later.",
+      "summary_fr": "Fadhila prépare en double les affaires pour le hammam — serviettes, eau de géranium, eau de rose, maillots de corps et caleçons — en insistant pour que Slimen accompagne Sboui, qui a des vertiges au bain maure. Slimen râle d'être réveillé tôt son jour de repos et ordonne à Sboui de marcher à distance dans la rue. En sortant, ils croisent Azza, à qui Sboui demande s'il pourra réchauffer son repas dans leur micro-ondes au retour.",
+      "tags": [
+        "hammam",
+        "bathhouse",
+        "geranium water",
+        "caleçon",
+        "microwave",
+        "Fadhila",
+        "Slimen",
+        "Sboui",
+        "Azza",
+        "الحمام",
+        "عطرشية",
+        "حمام عربي",
+        "micro-ondes",
+        "sboui hammam",
+        "slimen sboui"
+      ],
+      "title_en": "Preparing for the Hammam and Greeting Azza",
+      "title_fr": "Préparatifs pour le hammam et rencontre avec Azza"
+    },
+    {
+      "characters": [
+        "Fadhila",
+        "Zina",
+        "Azza"
+      ],
+      "end_sec": 527,
+      "location": "Slimen's House (Living Room)",
+      "start_sec": 321,
+      "summary_en": "Azza drops by with fresh Sunday ftayer pastries while Zina and Fadhila look through an old family photo album. Azza mistakes a girl hugging young Slimen in a photo for Zina, prompting Fadhila to reveal it is her niece Malika, who was once promised to Slimen before he chose Zina. Furious and jealous, Zina storms off to confront Slimen, while Fadhila cheers Azza up by promising to gift her a gold Quran on her engagement day.",
+      "summary_fr": "Azza passe apporter des ftayers du dimanche pendant que Zina et Fadhila feuillettent un vieil album de photos de famille. Azza prend la jeune fille qui enlace le jeune Slimen sur un cliché pour Zina, poussant Fadhila à révéler qu'il s'agit de sa nièce Malika, autrefois promise à Slimen avant qu'il n'épouse Zina. Furieuse et jalouse, Zina part confronter Slimen, tandis que Fadhila promet à Azza un Coran en or pour le jour de ses fiançailles.",
+      "tags": [
+        "ftayer",
+        "photo album",
+        "Malika",
+        "jealousy",
+        "engagement gift",
+        "gold Quran",
+        "album photo",
+        "jalousie",
+        "فطير",
+        "تصاور قدم",
+        "مليكة",
+        "غيرة زينب",
+        "مصحف ذهب",
+        "zina jalouse",
+        "ftayer dimanche"
+      ],
+      "title_en": "Sunday Ftayer and the Discovery of Malika's Old Photo",
+      "title_fr": "Ftayers du dimanche et découverte de la photo de Malika"
+    },
+    {
+      "characters": [
+        "Azza",
+        "Janet"
+      ],
+      "end_sec": 564,
+      "location": "Janet's House / Courtyard",
+      "start_sec": 531,
+      "summary_en": "Azza excitedly tells her mother Janet that Fadhila promised to gift her a gold-ornamented Quran for her engagement day. Janet teases Azza about whether she is bragging or daydreaming, while sincerely wishing that the engagement goes through.",
+      "summary_fr": "Azza raconte avec enthousiasme à sa mère Janet que Fadhila lui a promis un Coran en or pour le jour de ses fiançailles. Janet la taquine en lui demandant si elle se vante ou si elle rêve, tout en lui souhaitant sincèrement que les fiançailles se concrétisent.",
+      "tags": [
+        "engagement",
+        "gold Quran",
+        "Azza",
+        "Janet",
+        "fiançailles",
+        "taquinerie",
+        "خطبة عزة",
+        "خالتي جنات",
+        "مصحف ذهب",
+        "azza janet",
+        "khatba"
+      ],
+      "title_en": "Azza Tells Janet About Fadhila's Engagement Gift",
+      "title_fr": "Azza parle à Janet du cadeau de fiançailles de Fadhila"
+    },
+    {
+      "characters": [
+        "Slimen",
+        "Sboui",
+        "Fadhila",
+        "Zina"
+      ],
+      "end_sec": 780,
+      "location": "Slimen's House (Hallway and Bedroom)",
+      "start_sec": 564,
+      "summary_en": "Slimen limps home in severe back pain after slipping at the hammam, blaming Sboui as Fadhila and Zina help him into his bedroom. Inside, a sarcastic Zina confronts Slimen with the old photograph of Malika, accusing him of hiding his first love. Slimen protests that he barely recognizes the 20-year-old photo and provocatively boasts about his long list of past romances before marriage while groaning in pain.",
+      "summary_fr": "Slimen rentre chez lui en boitant, souffrant d'un violent mal de dos après une chute au hammam, et accuse Sboui tandis que Fadhila et Zina l'aident à gagner sa chambre. Une fois installé, Zina, sarcastique, le confronte avec la vieille photo de Malika en lui reprochant de lui avoir caché son premier amour. Slimen affirme reconnaître à peine ce cliché vieux de vingt ans et se vante de sa longue liste d'anciennes conquêtes avant le mariage, tout en gémissant de douleur.",
+      "tags": [
+        "back pain",
+        "hammam accident",
+        "Malika photo",
+        "Zina jealousy",
+        "Slimen boasting",
+        "mal de dos",
+        "jalousie",
+        "ظهري يوجع",
+        "تصويرة مليكة",
+        "غيرة زينة",
+        "سليمان وزينة",
+        "slimen zina dispute",
+        "malika photo"
+      ],
+      "title_en": "Slimen's Injured Back and Zina's Confrontation Over Malika",
+      "title_fr": "Le mal de dos de Slimen et la confrontation au sujet de Malika"
+    },
+    {
+      "characters": [
+        "Sboui",
+        "Fadhila",
+        "Janet"
+      ],
+      "end_sec": 867,
+      "location": "Slimen's House (Living Room)",
+      "start_sec": 780,
+      "summary_en": "Sboui recounts the chaotic hammam trip to Fadhila and Janet, complaining about the busy bath attendants and claiming he got dizzy from not eating enough breakfast—prompting Fadhila to remind him he devoured half a loaf of bread with butter, jam, and a ftira. Sboui then explains that after Slimen refused a rough massage and asked for green soap on his back, dizziness made Sboui drop the slippery green soap under Slimen's feet, sending him crashing to the floor.",
+      "summary_fr": "Sboui raconte à Fadhila et Janet la mésaventure chaotique du hammam, se plaignant des masseurs débordés et affirmant avoir eu un vertige faute d'avoir bien déjeuné — ce à quoi Fadhila rétorque qu'il a englouti une demi-baguette beurre-confiture et un ftira. Sboui explique ensuite que Slimen ayant refusé un massage et demandé du savon noir sur le dos, son vertige lui a fait lâcher le savon vert sous les pieds de son frère, provoquant sa chute.",
+      "tags": [
+        "green soap",
+        "savon noir",
+        "hammam slip",
+        "dizziness",
+        "breakfast",
+        "Sboui story",
+        "صابون أخضر",
+        "زحلقة الحمام",
+        "دوخة السبوعي",
+        "تكسيلة",
+        "طياب الحمام",
+        "saboun akhdhar",
+        "sboui hamam story"
+      ],
+      "title_en": "Sboui Explains the Green Soap Mishap at the Hammam",
+      "title_fr": "Sboui raconte la mésaventure du savon vert au hammam"
+    }
+  ]
+}

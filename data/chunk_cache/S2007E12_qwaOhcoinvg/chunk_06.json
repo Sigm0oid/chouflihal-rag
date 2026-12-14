@@ -1,0 +1,193 @@
+{
+  "lines": [
+    {
+      "end_sec": 4,
+      "speaker": "Dalenda",
+      "start_sec": 0,
+      "text": "...شي، أمان السبوعي اسأله باش يزيدنا في الشهرية، ولّي."
+    },
+    {
+      "end_sec": 6,
+      "speaker": "Dalenda",
+      "start_sec": 4,
+      "text": "صحة فطورك docteur."
+    },
+    {
+      "end_sec": 7,
+      "speaker": "Slimen",
+      "start_sec": 6,
+      "text": "يعطيك الصحة."
+    },
+    {
+      "end_sec": 11,
+      "speaker": "Dalenda",
+      "start_sec": 8,
+      "text": "هيّا السبوعي برّا قلّه."
+    },
+    {
+      "end_sec": 14,
+      "speaker": "Sboui",
+      "start_sec": 11,
+      "text": "ممم؟ علاه ما تقولوش انت؟"
+    },
+    {
+      "end_sec": 18,
+      "speaker": "Dalenda",
+      "start_sec": 14,
+      "text": "ما نجمش، نحشم! انت برّا أمان."
+    },
+    {
+      "end_sec": 20,
+      "speaker": "Dalenda",
+      "start_sec": 18,
+      "text": "ما تقوليش خايف منّه."
+    },
+    {
+      "end_sec": 24,
+      "speaker": "Sboui",
+      "start_sec": 20,
+      "text": "توا نخاف منّه؟ هاني مزيد محسوب!"
+    },
+    {
+      "end_sec": 28,
+      "speaker": "Slimen",
+      "start_sec": 25,
+      "text": "تفضل سيدي، ماو لاباس؟"
+    },
+    {
+      "end_sec": 30,
+      "speaker": "Sboui",
+      "start_sec": 28,
+      "text": "آآآ... سيدي خويا."
+    },
+    {
+      "end_sec": 31,
+      "speaker": "Slimen",
+      "start_sec": 30,
+      "text": "نعم، سيدي ذكري؟"
+    },
+    {
+      "end_sec": 36,
+      "speaker": "Sboui",
+      "start_sec": 31,
+      "text": "انت توّ... كي زدت في الفيزيتا..."
+    },
+    {
+      "end_sec": 39,
+      "speaker": "Slimen",
+      "start_sec": 36,
+      "text": "بسم الله العظيم المانع الستار!"
+    },
+    {
+      "end_sec": 42,
+      "speaker": "Sboui",
+      "start_sec": 39,
+      "text": "بتزيدنا في الشهرية أنا ودلندة؟"
+    },
+    {
+      "end_sec": 48,
+      "speaker": "Slimen",
+      "start_sec": 42,
+      "text": "نعم نعم! ومن وقتاش بابا انت رئيس متاع نقابة تتكلم على شهاري العباد؟"
+    },
+    {
+      "end_sec": 54,
+      "speaker": "Slimen",
+      "start_sec": 48,
+      "text": "هاو نبّه عليك: كل حد يتكلم على روحه! سمعتني، وإلا كليت ضربة على وذنك زادة!"
+    },
+    {
+      "end_sec": 59,
+      "speaker": "Sboui",
+      "start_sec": 54,
+      "text": "ممم باهي... بتزيدني في شهريتي؟"
+    },
+    {
+      "end_sec": 61,
+      "speaker": "Slimen",
+      "start_sec": 59,
+      "text": "شهريتك انت؟"
+    },
+    {
+      "end_sec": 62,
+      "speaker": "Sboui",
+      "start_sec": 61,
+      "text": "oui."
+    },
+    {
+      "end_sec": 65,
+      "speaker": "Slimen",
+      "start_sec": 62,
+      "text": "très très bien! أيا مالا شدّ عندك:"
+    },
+    {
+      "end_sec": 70,
+      "speaker": "Slimen",
+      "start_sec": 65,
+      "text": "لا! لأ! non, no, niet, nein!"
+    },
+    {
+      "end_sec": 75,
+      "speaker": "Slimen",
+      "start_sec": 70,
+      "text": "وعندي ما خير من أهاها متاعك: دويو!"
+    }
+  ],
+  "scenes": [
+    {
+      "characters": [
+        "Dalenda",
+        "Sboui",
+        "Slimen"
+      ],
+      "end_sec": 75,
+      "location": "Slimen's clinic (reception and consultation office)",
+      "start_sec": 0,
+      "summary_en": "At Slimen's clinic after lunch, Dalenda urges a hesitant Sboui to ask Slimen for a salary raise since Slimen recently increased his consultation fees. Putting on a brave face, Sboui enters Slimen's office and nervously asks for a raise on behalf of both himself and Dalenda. Slimen scolds Sboui for acting like a union leader, warns him to speak only for himself, and flatly refuses Sboui's own raise request with a comical multilingual string of \"no\"s.",
+      "summary_fr": "Au cabinet de Slimen après le déjeuner, Dalenda pousse un Sboui hésitant à demander une augmentation de salaire puisque Slimen a récemment augmenté le tarif des consultations. Faisant semblant d'être courageux, Sboui entre dans le bureau et demande timidement une augmentation pour lui et Dalenda. Slimen le réprimande de jouer au syndicaliste et lui refuse catégoriquement toute augmentation en disant non dans plusieurs langues.",
+      "tags": [
+        "salary raise",
+        "clinic",
+        "reception",
+        "consultation fee",
+        "multilingual no",
+        "augmentation de salaire",
+        "cabinet médical",
+        "زيادة في الشهرية",
+        "الفيزيتا",
+        "شوفلي حل",
+        "سليمان",
+        "السبوعي",
+        "دلندة",
+        "shahriya",
+        "ziyada"
+      ],
+      "title_en": "Sboui and Dalenda Ask Slimen for a Salary Raise",
+      "title_fr": "Sboui et Dalenda demandent une augmentation de salaire à Slimen"
+    },
+    {
+      "characters": [],
+      "end_sec": 168,
+      "location": "Closing credits",
+      "start_sec": 75,
+      "summary_en": "The episode concludes with the closing credits sequence accompanied by the upbeat signature \"Choufli Hal\" theme song. No further spoken dialogue takes place during the outro music.",
+      "summary_fr": "L'épisode se termine avec le générique de fin accompagné de la chanson emblématique de Choufli Hal. Aucun dialogue n'a lieu pendant ce générique musical.",
+      "tags": [
+        "closing credits",
+        "theme song",
+        "outro",
+        "ending",
+        "music",
+        "générique de fin",
+        "chanson thème",
+        "جينيريك",
+        "شوفلي حل",
+        "أغنية النهاية",
+        "choufli hal",
+        "musique"
+      ],
+      "title_en": "Closing Credits and Choufli Hal Theme Song",
+      "title_fr": "Générique de fin et chanson thème de Choufli Hal"
+    }
+  ]
+}

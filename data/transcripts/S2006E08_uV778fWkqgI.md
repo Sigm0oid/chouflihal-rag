@@ -1,0 +1,452 @@
+# S2006E08 — مسلسل شوفلي حل - الموسم 2006 - الحلقة الثامنة
+
+- **YouTube**: https://www.youtube.com/watch?v=uV778fWkqgI
+- **Season**: 2006 | **Episode**: 8 | **Duration**: 34:57
+- **Transcript Source**: `audio_transcribed`
+- **Characters**: Azza, Sboui, Amani, Guest, Janet, Slimen, Fadhila, Zina, Fatma, Beji, Dalenda, Client, Kalthoum
+
+**Summary (EN)**: Opening Theme Song & Credits Azza Returns Late from the Lac Sboui's Stairwell Light Bulb Burns Out Again Amani Plans a Piercing & Notices Dark Stairs Am Sadok Confronts Sboui Over Missing Bulbs Stolen Staircase Light Bulb and Janet's Order to Beji Amani Asks Slimen for Money for a Makeover Beji Refuses to Buy the Staircase Light Bulb and Sboui Suggests Calling Police
+
+**Résumé (FR)**: Générique d'ouverture Azza rentre tard du Lac L'ampoule de l'escalier grille encore pour Sboui Amani veut faire un piercing et remarque l'escalier sombre Am Sadok interpelle Sboui sur le vol d'ampoules Ampoule volée dans l'escalier et ordre de Janet à Béji Amani demande de l'argent à Slimen pour un relookage Béji refuse d'acheter l'ampoule et Sboui propose d'appeler la police
+
+## Scenes Index
+
+- **[00:00–01:11](https://youtu.be/uV778fWkqgI?t=0)** — **Opening Theme Song & Credits** (Opening Credits; Unknown)
+  - Opening title sequence and theme song of Choufli Hal Season 2006 Episode 8. The upbeat musical intro plays with the recurring chorus singing 'Chouflihal'.
+- **[01:12–02:01](https://youtu.be/uV778fWkqgI?t=72)** — **Azza Returns Late from the Lac** (Building stairwell / Sboui's studio entrance; Azza, Sboui)
+  - Azza comes home late humming a Tunisian tune and tells Sboui she went to the Lac to drink a cocktail and threw out the trash bag (poubelle) on the way. Sboui scolds her for going out late in the dark and warns her about the neighborhood guys, but Azza laughs it off saying all the guys in the neighborhood love her.
+- **[02:02–02:57](https://youtu.be/uV778fWkqgI?t=122)** — **Sboui's Stairwell Light Bulb Burns Out Again** (Building stairwell; Sboui)
+  - After Azza heads inside, the stairwell light bulb suddenly blows out again while Sboui is there. Frustrated at having to replace light bulbs every night, Sboui wonders if he has an electrical short circuit (masse) in his studio causing the bulbs to keep burning out.
+- **[02:58–04:28](https://youtu.be/uV778fWkqgI?t=178)** — **Amani Plans a Piercing & Notices Dark Stairs** (Building stairwell; Amani, Guest)
+  - Amani and her female classmate walk into the dark stairwell after a study session, where her friend talks about Anis calling and persistently pursuing her. Bored of her own look, Amani tells her friend she is thinking about getting a piercing, shocking her friend who asks how her parents would react. Before parting ways, they notice the building stairwell is completely dark and Amani suspects someone has been stealing the light bulbs.
+- **[04:29–06:00](https://youtu.be/uV778fWkqgI?t=269)** — **Am Sadok Confronts Sboui Over Missing Bulbs** (Building stairwell; Sboui, Unknown)
+  - Elderly neighbor Am Sadok stumbles up the pitch-black stairs cursing the building and the thief stealing the stairwell light bulbs. Sboui greets him and tries to blame the missing lights on an electrical short circuit (masse) burning out the bulbs, but Am Sadok sarcastically dismisses the excuse, noting that burnt bulbs don't unscrew themselves from the socket (douille) and vanish like salt in water, and curses the bulb thief.
+- **[06:00–07:13](https://youtu.be/uV778fWkqgI?t=360)** — **Stolen Staircase Light Bulb and Janet's Order to Beji** (Janet's apartment; Janet, Azza, Unknown)
+  - After someone knocks early in the morning, Janet asks Azza who was at the door. Azza explains that neighbor Am Sadok from the third floor complained the staircase light bulb was stolen and he tripped in the dark, losing three trays of eggs, a bottle of oil, and an apple. Refusing to pay for the replacement herself, Janet sends Azza to tell Beji the handyman to buy and install a new bulb, joking he should use his eyes to watch for thieves rather than eavesdropping.
+- **[07:19–10:15](https://youtu.be/uV778fWkqgI?t=439)** — **Amani Asks Slimen for Money for a Makeover** (Slimen's living room; Slimen, Amani, Fadhila, Zina, Fatma)
+  - During a family breakfast conversation, Amani announces she wants a makeover ("relookage") just like her high school friends who get manicures, pedicures, purple hair dye, skin treatments, nose piercings, and tattoos. Slimen, Zina, and Fadhila react with shock and humor, mocking tattoos and piercings while Fatma teases Amani. Amani tries to persuade Slimen by claiming men also visit beauty institutes and pay 70 dinars for silky Swedish-style hair straightening, causing Zina to tease Slimen before firmly refusing.
+- **[10:20–12:00](https://youtu.be/uV778fWkqgI?t=620)** — **Beji Refuses to Buy the Staircase Light Bulb and Sboui Suggests Calling Police** (Outside Beji's shop; Beji, Azza, Sboui)
+  - Azza visits Beji outside his shop to relay Janet's demand that he buy and replace the stolen staircase light bulb above the window. Beji protests loudly, arguing that Janet is the landlady who collects rent every month, the light illuminates the stairs and all tenants' doors, and he only works during the day anyway. When Sboui arrives and asks whether they should call the police over the theft, Azza snaps at him and Beji mocks Sboui's gullibility before Azza walks off leaving them to argue.
+- **[12:00–13:09](https://youtu.be/uV778fWkqgI?t=720)** — **Azza Forces Sboui to Buy a Light Bulb for the Dark Stairwell** (Fadhila & Janet's Apartment / Stairwell; Sboui, Azza)
+  - Azza is upset because the building's stairwell light bulb (ampoule) still has not been replaced and she fears she is the one suffering since she has to take the garbage (poubelle) down every night in the dark. She scares Sboui by imagining a masked man with a knife smelling of alcohol jumping out of the shadows, forcing Sboui to promise he will buy and install a light bulb for her today.
+- **[13:11–15:04](https://youtu.be/uV778fWkqgI?t=791)** — **Morning at the Clinic: Three Electricity Bills and the Secret Studio** (Slimen's Clinic Reception; Sboui, Dalenda, Slimen)
+  - Sboui arrives at the clinic complaining to Dalenda about Azza demanding a light bulb, and Dalenda jokes about whether he will buy it or turn off the light. Slimen walks in and Sboui immediately hands him three STEG electricity bills—for the house, the clinic office, and nervously for the studio—causing Slimen to complain about new larger bill formats packed with taxes, arrears, maintenance fees, and TVA before asking Dalenda to total them so he can write Sboui a check.
+- **[15:05–17:17](https://youtu.be/uV778fWkqgI?t=905)** — **Slimen Secretly Asks Dalenda About Relookage and Spa Institutes** (Slimen's Clinic Office; Slimen, Dalenda)
+  - Slimen cautiously calls Dalenda into his office with her agenda and, claiming it is just out of simple curiosity, asks her about "relookage" (remise en forme) institutes. When Dalenda explains they offer gommage with green soap, rinçage with hot water, and massage, Slimen jokes that it sounds like a Frenchified Tunisian hammam and gets offended when she calls his outlook "classique," though he still instructs her to gather information on treatments, addresses, and hours in a file while insisting it is not for him.
+- **[17:23–18:00](https://youtu.be/uV778fWkqgI?t=1043)** — **Welcoming a Guest and Discussing Beji's Light Bulb Repair at Fadhila's House** (Fadhila's House; Fadhila, Guest, Azza, Janet)
+  - Fadhila welcomes a female guest into the house and sends Azza to make coffee for them. In a hushed side exchange, Fadhila asks Janet what handyman Beji said about the broken light bulb, and Janet reveals that Beji agreed to come install a new light bulb tonight, bragging that going to him saved her from spending money on buying one herself before another arrival is greeted at the door.
+- **[18:00–18:23](https://youtu.be/uV778fWkqgI?t=1080)** — **Janet's Client Complains About Jealous Friends** (Janet's fortune-telling room; Janet, Client)
+  - A young female client confides in Janet about her jealous friends who refuse to leave her in peace. She complains that one friend is trying to steal her fiancé while another wants her job position and keeps setting traps against her.
+- **[18:33–20:14](https://youtu.be/uV778fWkqgI?t=1113)** — **Debating Amani's Relooking and Reminiscing About Slimen and Zina's Youth** (Slimen's living room; Fadhila, Kalthoum, Zina)
+  - In the living room, Zina asks her mother Kalthoum to stop encouraging Amani's makeover idea, while Fadhila insists Amani is still too young until she becomes an adult. When Zina claims she never dressed flamboyantly herself, Kalthoum calls her out on her old mini-skirts, high heels, and flashy evening outfits, then teases Fadhila about Slimen's youth with blow-dried shoulder-length hair and bell-bottom trousers. Kalthoum jokes that when Slimen and Zina were engaged, they looked like they stepped out of Irfan magazine.
+- **[20:14–21:35](https://youtu.be/uV778fWkqgI?t=1214)** — **Azza Scolds Sboui Over the Forgotten Light Bulb and STEG Joke** (Clinic hallway and courtyard; Azza, Client, Sboui)
+  - After bidding farewell to a departing woman, Azza catches Sboui sneaking around and discovers he paid the electricity bills but forgot to buy the light bulb she asked for. Sboui genuinely cannot understand what STEG and the electricity bill have to do with a light bulb until he suddenly deduces that the bulb runs on electricity, bursting into proud laughter. Azza sarcastically applauds him and warns him that he must install the light bulb tonight, sending Sboui rushing back to fetch it.
+- **[21:35–22:52](https://youtu.be/uV778fWkqgI?t=1295)** — **Sboui Tries to Borrow Five Dinars from Dalenda and Slimen** (Slimen's clinic reception and office; Sboui, Dalenda, Slimen)
+  - Needing money for the light bulb, Sboui asks Dalenda to lend him five dinars until payday, but she refuses, saying she spent her money on a metro ticket pass and relies on homemade sandwiches for lunch. Dalenda hands Sboui a file to pass on to Slimen, who confirms the bills are paid and sends him back to his desk. When Sboui asks Slimen for five dinars and Slimen is delighted to find he actually has the cash in his pocket, Sboui refuses out of pride and walks away.
+- **[22:52–24:00](https://youtu.be/uV778fWkqgI?t=1372)** — **Zina Confronts Slimen About Amani's Relooking and Teases His Own Look** (Slimen's clinic office; Slimen, Zina)
+  - Zina drops by Slimen's clinic after dropping her mother off near the Palace and confronts him with a list of beauty institutes for Amani's relooking, noting their daughter has been sulking in her room and skipping her studies. Slimen insists he only checked the prices, and when Zina asks for a spa cure instead, he flatters her as already perfect—prompting her to call him stingy for trying to sweet-talk his way out. Zina then turns the tables and suggests Slimen get a makeover himself, accusing him of having already tasked Dalenda with arranging it.
+- **[24:00–24:31](https://youtu.be/uV778fWkqgI?t=1440)** — **Slimen abandons his relooking to reassure Zina** (Slimen and Zina's bedroom at Slimen's house; Slimen, Zina)
+  - Zina expresses her shock at Slimen's sudden obsession with stylists and beauty institutes, saying she barely recognizes him anymore. Slimen removes his relooking hairpiece and returns to his normal look, promising that the whole idea is over. Zina approves and jokes that if his look became too flashy she would forbid him from seeing his female patients.
+- **[24:35–25:47](https://youtu.be/uV778fWkqgI?t=1475)** — **Sboui asks for bulb money and spills food on Slimen** (Kitchen and dining area at Slimen's house; Sboui, Fadhila, Slimen)
+  - Sboui asks Fadhila for five dinars while waiting for lunch, claiming he needs to buy a light bulb for the stairs after Fadhila suspects it is a gift for Azza. Fadhila refuses to lend him money and sends him to set the table with the dishes. Carrying the tray, Sboui trips and crashes to the floor, breaking Fadhila's serving dishes and spilling food all over Slimen, leading Slimen to lose his temper while Fadhila defends Sboui.
+- **[25:47–27:08](https://youtu.be/uV778fWkqgI?t=1547)** — **Slimen lectures Amani on piercings, tattoos, and freedom** (Living room at Slimen's house; Slimen, Amani)
+  - Slimen confronts his daughter Amani for skipping school out of sulking over not getting a relooking and new clothes. When Amani mentions wanting a piercing, a tattoo, and moving out to live alone, Slimen strictly forbids it, threatening to put her in traditional fouta and blouza or send her to Dar Joued while lecturing her on true freedom and morals. After Amani backs down, Slimen curiously asks her how long her hair treatment lasts.
+- **[27:12–28:50](https://youtu.be/uV778fWkqgI?t=1632)** — **Beji catches Sboui with a chair and refuses to fix his studio wiring** (Stairwell and hallway outside Sboui's studio; Beji, Sboui)
+  - Beji catches Sboui sneaking down from the roof holding a chair and acting suspiciously, mocking Sboui's excuse about checking on pigeons and resting on every floor. Sboui asks Beji, the handyman, to diagnose an electrical short (masse) in his studio between the wiring and the electric meter. Beji brushes him off, joking it might be the water meter and telling him to call STEG so maintenance fees are put to good use.
+- **[28:55–30:00](https://youtu.be/uV778fWkqgI?t=1735)** — **Sboui installs light bulbs in the stairwell for Azza** (Stairwell and Azza's apartment; Sboui, Azza)
+  - Sboui knocks on Azza's door and proceeds to screw light bulbs into the sockets on her floor and the floor below, turning the lights back on. He proudly boasts to Azza about his handiwork so she can move around comfortably in full light. Azza looks surprised and asks if he really put the light bulbs back.
+- **[30:00–30:56](https://youtu.be/uV778fWkqgI?t=1800)** — **Azza Whispers in Sboui's Ear** (Clinic reception / hallway; Azza, Sboui)
+  - Azza praises Sboui and flirts playfully with him, reminding him of something she whispered in his ear earlier that morning. When Sboui acts flustered and asks what she meant, Azza whispers it in his ear again, making him burst into giggles before she leaves and he calls after her playfully.
+- **[30:56–31:56](https://youtu.be/uV778fWkqgI?t=1856)** — **Slimen Caught Sneaking by Neighbor Am Sadeq** (Apartment building stairwell / hallway at night; Slimen, Guest)
+  - Slimen tiptoes and whistles nervously through the dark building hallway until his neighbor Am Sadeq startles him and asks what he is doing. Caught off guard, Slimen claims he is keeping watch over the stairwell light bulbs and swore to catch the thief, after which Am Sadeq says he has taken his own precautions and they wish each other good night.
+- **[31:56–33:44](https://youtu.be/uV778fWkqgI?t=1916)** — **Fake Nose Piercing Prank and Power Outage at Home** (Slimen's living room; Slimen, Zina, Fatma, Amani)
+  - Slimen and Zina watch a suspense thriller on TV while Slimen excitedly narrates a knife scene until Zina tells him to be quiet. Fatma interrupts to ask for 2,000 millimes for kraft paper for school, and Zina notices fake nose piercings that older sister Amani put on Fatma to test Slimen's shock reaction before getting a piercing herself; just as Slimen sends the girls to their room, the electricity trips, leaving the living room in darkness as Zina bumps her head.
+- **[33:44–34:57](https://youtu.be/uV778fWkqgI?t=2024)** — **Am Sadeq Accuses Slimen of Stealing Light Bulbs** (Apartment building stairwell / hallway at the electrical meter box; Slimen, Guest)
+  - Slimen steps out into the pitch-black stairwell to check whether the outage is building-wide or if the electrical meter tripped, and stumbles over a chair left near the meter box. Neighbor Am Sadeq immediately catches him in the act and accuses Slimen of being the one stealing the building's light bulbs, scolding him for disgracing his profession as a doctor before the episode closes with the Choufli Hal theme song.
+
+## Full Verified Transcript (Tunisian Dialect + French)
+
+- `[00:00]` شوف شوف شوف، شوف لي حل، شوف لي حل.
+- `[00:32]` شوف، شوف لي حل، شوف لي حل.
+- `[00:46]` شوف شوف شوف، شوف لي حل، شوف لي حل.
+- `[00:59]` شوف، شوف لي حل، شوف لي حل.
+- `[01:12]` **Azza**: يا اللايمي يا عزيزي، ما نصبرش عليك، يا اللايمي عزيزي.
+- `[01:21]` **Sboui**: عزوزي، وين كنت؟
+- `[01:23]` **Azza**: كنت في الـ Lac، نشرب في cocktail، وفرد المرة فرغت الـ poubelle في البحيرة.
+- `[01:31]` **Sboui**: والله ما فهمتش، ياخي لازم تخرج الـ poubelle مخر؟ ما تخافش م الظليمة؟
+- `[01:38]` **Azza**: إيه نخاف من شوية ظليمة؟ وزيد باش نخاف من شكون؟ من ولاد الحومة؟
+- `[01:45]` **Sboui**: إيه خاصة ولاد... تي متاع الحومة هاذوكم رد بالك منهم!
+- `[01:51]` **Azza**: أنا ولاد الحومة الكلهم أصحابي، يحبوني ويموتوا عليا.
+- `[01:58]` **Sboui**: شنوة؟
+- `[02:10]` **Sboui**: شنوة هذا؟ ما تقوليش باش تزيد تتحرق مرة أخرى!
+- `[02:15]` **Sboui**: والله عملتها! باهي...
+- `[02:29]` **Sboui**: لا، بربي لا، برسمك لا، لا عاد، لا عاد! والله تحرقت!
+- `[02:36]` **Sboui**: شنوة عاد، باش ترصيلي أنا كل ليلة نبدل لمبوبات؟
+- `[02:42]` **Sboui**: ما يطلعش زادة عندي masse في الـ studio!
+- `[02:47]` **Sboui**: إيه اكاهو عاد، لازم لازم... اش تبيني نعمل أنا ياخي؟
+- `[02:58]` **Guest**: أما اليوم عملنا جو في المراجعة مش normal، وخاصة كي كلمني أنيس.
+- `[03:06]` **Amani**: صحتك يا وحيدة، خليتني ساعة ونستنى في الهذري متاعكم يوفى.
+- `[03:12]` **Guest**: ياخي مني أنا بربي؟ تي هاو هو يحاول فيا ويعاود.
+- `[03:17]` **Amani**: عاد أنت يا وحيدة، كانك عليا فديت، الروح متاعي طلعت، الحكاية طولت راهو.
+- `[03:24]` **Amani**: أنت فديت من أنيس متاعك، وأنا فديت م الـ look متاعي، ويظهرلي ناوية نعمل تخربيقة.
+- `[03:32]` **Guest**: تخربيقة؟ اش ناوية تعمل زادة؟ باش تبدل لون شعرك ولا باش تعمل مشطة جديدة؟
+- `[03:38]` **Amani**: أنا نقولك تخربيقة وأنت تقولي مشطة ومشطة! اش بيك ياخي، قلتلك باش نعرس؟
+- `[03:43]` **Amani**: اسمع، نخمم باش نعمل piercing، اش قولك؟
+- `[03:46]` **Guest**: ويعطيك! تعمل piercing وداركم يخليوك؟ ياخي فينا عصر أنت عايشة؟
+- `[03:54]` **Amani**: ياخي أنا باش نعمل piercing ولا دارنا؟ et en plus موش هاو وجهي!
+- `[04:03]` **Guest**: إي عندك الحق، حتى أنا بابا المرة الفاتت قالي ما تروحش مخر، ياخي روحت مخر.
+- `[04:11]` **Amani**: هيا هيا حتى أنا مخر عليا.
+- `[04:13]` **Guest**: اسمع، اش بيه دروجكم هكا ظلام؟
+- `[04:16]` **Amani**: ريته؟ عنده يامات وهو هكاكا، يظهرلي فما شكون قاعد يحفّ في اللمبوبات.
+- `[04:22]` **Guest**: هيا bonsoir!
+- `[04:25]` **Amani**: هيا ciao!
+- `[04:53]` ما يزيش ومضرّ على قده، يزيد الضو البهيم! القسم على الله، القسم على الله من هالـ palace، وها السكنة، وها الملاكة!
+- `[05:04]` **Sboui**: مسيك عم صادق.
+- `[05:05]` أهلاً بالسبوعي.
+- `[05:07]` **Sboui**: ماك لاباس عم صادق؟
+- `[05:09]` ترا فيا طالع ندهدس! هذا الكله من هاك اللي يسرق في لمبوبات الدروج.
+- `[05:16]` **Sboui**: زعما قاعدين يسرقوا فيهم؟ أنا يظهرلي عندنا masse راهو في الدروج، هذاكا علاش قاعدين هكا يتحرقوا.
+- `[05:26]` هكاكا، كل ampoule تتحرق تسلت روحها م الـ douille؟ ياخي ما ريتش اللمبوبات اللي يذوبوا كيف فص الملح؟
+- `[05:35]` **Sboui**: إي صحيح، أنت كبير وتعرف عم صادق.
+- `[05:39]` برة لا تربحو اللي قاعد يسرق في اللمبوبات.
+- `[05:45]` **Sboui**: علاش؟ على... خو ربي يعطيه على قد قلبه.
+- `[05:47]` **Sboui**: إيه، وعلاش إنت بالذات؟
+- `[05:49]` **Beji**: voilà، voilà! هاو السبوعي اللي فهمو على قدّو! حبّيت تقول إنت حقوقي، انطق من جنابو انطق!
+- `[05:50]` يا الله، امشي وصل!
+- `[05:54]` **Azza**: باهي، أنا توّ نمشي نقوللها، وأنتما دبّرو روسكم!
+- `[05:58]` **Sboui**: يهديك يا الباجي...
+- `[06:00]` والله يهديك الكل... تفضل...
+- `[06:06]` اقعد غادي، تفضل خويا...
+- `[06:11]` **Janet**: يا عزة! يا عزة!
+- `[06:15]` **Janet**: يا عزة، شكون اللي كان يدق ع الصباح؟
+- `[06:19]` **Azza**: عم الصادق متاع الـ troisième، قالك أمبوبة الدروج نحاوها، يحبك تركب وحدة جديدة.
+- `[06:26]` **Azza**: ماو البارح عثر في درجة، ترزّي في ثلاثة حياير عظم، ودبوزة زيت، وكعبة تفاح كاملة!
+- `[06:35]` **Janet**: نعم نعم للّة! هوما ينحّيو الأمبوبات، وأنا نبدّل آه؟ أنا مانيش مسؤولة على سرقة الأمبوبات للّة!
+- `[06:45]` **Janet**: ما عليهم كان يتشاركو ويشريو أمبوبة جديدة.
+- `[06:49]` **Azza**: عاد يا نانا، أمبوبات الدروج على مولا البلاص!
+- `[06:52]` **Janet**: تي شبيك إنت، واحلة كي الشوكة في حلقي؟ avocate إنت عليهم آه؟
+- `[06:55]` **Janet**: يا للّة، أناهي أقرب دار للأمبوبة اللي تسرقت البارح؟
+- `[06:59]` **Azza**: حانوت عم الباجي.
+- `[07:01]` **Janet**: مالا بنيتي كمل فطورك، وبرّا لعمك الباجي، وقولو نحبك تبدل أمبوبة جديدة.
+- `[07:07]` **Janet**: وزيد قولو اللي حالل بيه وذنيه ع التسنيس، وكان حلّيت بيه عينيك ع السرقة خير!
+- `[07:19]` **Amani**: حقّا...
+- `[07:20]` **Slimen**: يا فتاح يا رزاق.
+- `[07:22]` **Amani**: إن شاء الله خير. ما قتلكمش أنا ششاهية؟
+- `[07:26]` **Slimen**: لا، ما قلتلناش. وكان تحب ما تقوللناش زادة ما يسالش، خوذ راحتك.
+- `[07:31]` **Amani**: شاهية نبدّل الـ look متاعي.
+- `[07:33]` **Slimen**: شنيا؟ كيفاه؟
+- `[07:35]` **Fadhila**: شنوّة اللي تبدّل؟
+- `[07:37]` **Slimen**: الـ look يا أمي الـ look، المنظر العام متاعها! ماو قبل كان كل منظر راضي بمنظرو،
+- `[07:44]` **Slimen**: وتوّا كثرت المناظر وكل منظر يحب يصبّح المنظر.
+- `[07:48]` **Amani**: تريت papa؟ عمركم ما تاخذو حكاياتي بالجد!
+- `[07:52]` **Slimen**: بجاه ربي قلي عايش بنتي، هانا قاعدين الكل، فسّرلنا علاش تحب تبدّل المنظر متاعك.
+- `[07:59]` **Fatma**: آه، عاملة عاملة في الـ lycée وتحب تتلّف!
+- `[08:02]` **Amani**: يزّيتشي إنت، مكش فاهمة حتى طرف.
+- `[08:06]` **Amani**: تعرف papa، صاحباتي الكل من relookage لـ relookage!
+- `[08:11]` **Slimen**: يبعد عليهم صاحباتك الكلّهم فصايل!
+- `[08:14]` **Amani**: مثلا فريال، كل جمعة أمها تهزّها لـ l'esthéticienne، يعملو حمام ومشطة، و pédicure و manucure.
+- `[08:20]` **Fadhila**: للّة يا للّة! إنت هاو حافظة الكلام الكل!
+- `[08:24]` **Slimen**: آه! مالا أش تحساب يحكيو إنت في الـ récréation؟ يحكيو ع القراية؟
+- `[08:31]` **Amani**: ودرة، صاحبتي الأخرى، عملت شعرها violet، ياسر original!
+- `[08:37]` **Amani**: وبوها خلّصلها traitement باش تفتّح قشرتها.
+- `[08:43]` **Zina**: هاذي البدوع وإلا بلاش عاد!
+- `[08:47]` **Slimen**: وعايشة صاحبتك زادة هي عملت traitement باش تخرج من قشرتها؟
+- `[08:52]` **Amani**: لا، عايشة باش تعمل piercing في خشمها و tatouage في...
+- `[09:00]` **Slimen**: أسمع أسمع بنتي عايشك، وخليني نقلك بنتي خير من اللي يدور بيا الدجاج الأكحل.
+- `[09:07]` **Slimen**: ما تقوليش نحب نصبغ شعري كباري ولا شنوّة،
+- `[09:11]` **Slimen**: وتعملي piercing في دقنونتك،
+- `[09:15]` **Slimen**: et surtout، surtout، surtout الـ tatouage هذايا!
+- `[09:19]` **Fadhila**: شنوّة هذا زادة؟
+- `[09:21]` **Zina**: أماني تحب توشّم يا أمي فضيلة.
+- `[09:25]` **Fadhila**: آه غلبة! ما زال لبشي؟
+- `[09:28]` **Amani**: ياخي هوما رجعولو الوشام ماو؟
+- `[09:31]` **Slimen**: رجعولو مالّا، رجعولو، وبالألوان زادة!
+- `[09:34]` **Amani**: خلينا في الصاندي والصحيح، بالرجولية، مشّيلي تفتوفة خليني نبرقش أموري.
+- `[09:40]` **Zina**: وشنوّة أماني؟ ياخي لا عاد حشمة لا جعرة من بوكم ولا شنوّة؟
+- `[09:44]` **Slimen**: وهو اللي ناوي يسلّ مني فرنك، ما زال يحشم آه؟
+- `[09:48]` **Amani**: أش بكم يا جماعة؟ وأنا قلش عليا قتلت روح!
+- `[09:51]` **Amani**: تي حتى الرجال توّا ولاو يمشيو لـ les instituts de beauté، ويعملو relookage باش يصغارو، ويرطبو شعوراتهم زادة!
+- `[09:58]` **Amani**: سبعين ألف، يخرج شعرك أرطب مسبسب، قلش عليك suédois.
+- `[10:04]` **Zina**: اشنوّة سي سليمان؟ ما تقوليش مخك سرح بيك حتى للـ Suède!
+- `[10:10]` **Slimen**: آه؟ أش قلت بابا؟
+- `[10:12]` **Zina**: لا، معناها لا!
+- `[10:20]` **Azza**: صباح الخير عم الباجي. آه، نانا بعثتني...
+- `[10:24]` **Beji**: صباح الخير يا عزة. يا فتاح يا رزاق، يا فتاح يا رزاق!
+- `[10:27]` **Azza**: قاتلك يلزمك تبدّل الأمبوبة اللي في الدروج.
+- `[10:32]` **Beji**: نعم؟ أما أمبوبة؟
+- `[10:34]` **Azza**: هذيكا اللي فوق الشباك.
+- `[10:37]` **Beji**: إي، باهي، كي جات في تبديل الأمبوبة، موش مشكل، ويني الأمبوبة؟
+- `[10:42]` **Azza**: إي ماو قاتلك يلزمك إنت اللي تشري الأمبوبة.
+- `[10:46]` **Beji**: نعم نعم؟ علاش يلزمني أنا بالذات نشري الأمبوبة؟ موش هي مولاة البلاص؟
+- `[10:52]` **Beji**: وإلا ما تولّي مولاة البلاص كان كي تجي تقبض الكراوات متاع راس الشهر؟
+- `[10:57]` **Azza**: بربي عم الباجي أنا اش مدخّلني؟ هي اللي قاتلي الأمبوبة تضوّي قدّام حانوتو.
+- `[11:03]` **Beji**: باهي يالا، نقولو تضوّي على حانوتي، أنا ما تضوّيش عليا أنا برك! تضوّي زادة ع اللي طالعين في الدروج،
+- `[11:09]` **Beji**: وتضوّي زادة على السكّان اللي يسكنو هنا في الطاق معايا، وحتى لالة جنّات تضوّي عليها!
+- `[11:15]` **Beji**: فوق هذا الكل يا للّة، أنا ما نخدم كان بالنهار، الضوّ ما نستعملوش!
+- `[11:20]` **Sboui**: مو لاباس؟
+- `[11:22]` **Beji**: إيجاني يا سي السبوعي! أسمع خطيبتك، هي وطلعاتها، إن شاء الله كانك تبّع مصيبتك!
+- `[11:27]` **Sboui**: ما فهمت شيء، قلي شفمّة؟
+- `[11:29]` **Azza**: تي حتى شيء، كنا نحكيو ع الأمبوبة اللي تسرقت.
+- `[11:32]` **Sboui**: نجيبو البوليسية؟
+- `[11:34]` **Azza**: تي بربي فك عليا إنت! باش نجيبو بوليسية على جرد أمبوبة؟ ياخي هذا حد مخك آه؟
+- `[11:38]` **Sboui**: آه خير، طمنتني، وفك علينا من الفضايح!
+- `[11:41]` **Beji**: يا سيدي هاي جايتك الفضايح!
+- `[11:44]` **Beji**: قالك يلزمني أنا نشري الأمبوبة ونبدّلها.
+- `[12:00]` **Sboui**: توا هيّ! عزوز... عزوزتي، استنّى!
+- `[12:05]` **Sboui**: شبيك عزوزتي تغشّشت على جرّة أمبوبة؟
+- `[12:08]` **Azza**: بيدي خايفة لا ما يتفاهموش، والأمبوبة تقعد ما تتبدّلش. شكون اللي خاسر في الحكاية؟
+- `[12:15]` **Sboui**: الـ STEG!
+- `[12:17]` **Azza**: الـ STEG؟ ليه! أنا اللي خاسرة في الحكاية، على خاطر أنا اللي كل ليلة نهبّط الـ poubelle.
+- `[12:23]` **Sboui**: آه، هذاكا اللي بيك عزوزتي؟ مو قل لي نهبّطوها مع بعضنا، كي نبدأوا نتحسّسوا في الظلام!
+- `[12:31]` **Azza**: وكي يخرج لنا من الظلام واحد ملثّم، وفي يدّه سكّينة، وريحته تعتعت بالـ alcool!
+- `[12:38]` **Sboui**: بيّي! يزّي برك، هبطت لي قوايمي! عزوزتي كان ما ركّبوش أمبوبة تو ندبّر لك واحدة.
+- `[12:46]` **Azza**: نعم؟ منين باش تدبّرها؟
+- `[12:50]` **Sboui**: ندبّر... تو نشري واحدة.
+- `[12:55]` **Azza**: باهي، مالا اليوم تشري لي أمبوبة وتركّبها، باش هكاكا في الليل نهبّط الـ poubelle في الضوء.
+- `[13:06]` **Sboui**: مرضتوني... يا ربي، يا شرّو، يا سيدي...
+- `[13:11]` **Sboui**: صباح الخير ددّو!
+- `[13:13]` **Dalenda**: صباح الخير سبّوعي! ياخي ما تقول ليش شبيكم خايضين عالصباح؟
+- `[13:17]` **Sboui**: إنتي ليه مش خايضين، هذيكا عزوزتي تعمّل نشري لها أمبوبة.
+- `[13:22]` **Dalenda**: أمبوبة؟ هذا cadeau هايل! وشنوّ قرّرت؟ باش تشريها لها ولّا باش تطفّي الضوء؟
+- `[13:30]` **Sboui**: لا هو ذا يرى الضوّ ولا أمبوبة! شنوّ هذا!
+- `[13:37]` **Sboui**: صباح الخير سيدي خويا.
+- `[13:39]` **Slimen**: آه دلندة، ça va؟
+- `[13:41]` **Dalenda**: Ça va دكتور.
+- `[13:43]` **Sboui**: سيدي خويا...
+- `[13:45]` **Slimen**: نعم؟
+- `[13:48]` **Sboui**: الـ... الفاتورات متاع الضوء جاو ولازمنا نخلّصوهم.
+- `[13:53]` **Slimen**: فاتورات متاع الضوء؟ هذي صباح الخير متاعك؟ هات أرا هات!
+- `[13:59]` **Slimen**: وشبيهم ثلاثة؟
+- `[14:02]` **Sboui**: شنو هو؟ إي ثلاثة! واحدة متاع الدار، وواحدة متاع البيرو، والأخرى... متاع...
+- `[14:10]` **Slimen**: شنوة؟
+- `[14:14]` **Sboui**: آه... الأخرى متاع الـ studio... متاع الـ studio... متاع الـ studio!
+- `[14:22]` **Slimen**: إي، وعاملين فاتورات جدد زادة!
+- `[14:26]` **Sboui**: يا ريت برك سيدي خويا، وأكبر من القدم زادة!
+- `[14:31]` **Slimen**: هذاكا على ما يقصّوا أداءات ومتخلّدات وصيانة وتاكسوات و TVA!
+- `[14:38]` **Slimen**: تعرف؟ لمّا يجي نهار ويعملوا لنا كرارس نومرو 24 متاع الفاتورات!
+- `[14:45]` **Sboui**: يعطيه لي يا ربي...
+- `[14:49]` **Slimen**: دلندة، من فضلك يعيشك، اعملي لي المجموع.
+- `[14:52]` **Dalenda**: حاضر دكتور.
+- `[14:54]` **Slimen**: تفضّلي، très très bien. وانتي، إيجاني بعد للبيرو نعمل لك chèque وبرّا امشي خلّصهم.
+- `[15:05]` **Slimen**: آه دلندة، باللّي سامحني يعيشك باش نسألك.
+- `[15:10]` **Slimen**: ياخي بالرسمي ثمّا هاك اللي يسمّيوهم... بسم الله الرحمن الرحيم، بسم الله الرحمن... تعرف هاذم هكّا...
+- `[15:18]` **Slimen**: بالله يا دلندة يعيشك جيب لي الـ agenda واخلط عليّ للبيرو!
+- `[15:24]` **Dalenda**: حاضر دكتور.
+- `[15:26]` **Slimen**: ادخل... منوّك؟ هكّا.
+- `[15:32]` **Slimen**: تفضّل دلندة تفضّل. سامحني دلندة، حبيت نسألك بربّي...
+- `[15:40]` **Slimen**: ثمّا هاذوكم هاك الـ... les instituts... تيك اللي يعملوا الـ...
+- `[15:48]` **Dalenda**: الـ sondages والـ statistiques؟
+- `[15:51]` **Slimen**: لا لا لا لا، مش هاذوكم! Simple curiosité وبرّا راهو آه!
+- `[15:57]` **Slimen**: Juste حبيت نسأل، خاطر الحكاية تجبدت قدامي، واللّه أعلم. يقولوا لي ثمّا des instituts متاع... relookage!
+- `[16:06]` **Dalenda**: آه، تحكي على les centres de remise en forme؟
+- `[16:10]` **Slimen**: هاذوكم هوما، يعطيك الصحّة! عاد حبيت نعرف... شيعملوا بالضبط؟
+- `[16:18]` **Dalenda**: يعملوا gommage، يعملوا rinçage، ويعملوا حتى massage!
+- `[16:27]` **Slimen**: تعرف دلندة؟ كل حاجة توفى بالـ -age أنا نموت عليها! وقل لي، شنوّ هاالـ gommage هذايا؟ معناها ينحّيو لي بوسات الخال من وجهي؟
+- `[16:35]` **Dalenda**: لا لا! الـ gommage معناها يفركوا لك جلدتك بالصابون الأخضر، والـ rinçage معناها تشليلة بالماء السخون، والـ massage...
+- `[16:42]` **Slimen**: عاد سامحني، هذايا ما عادش centre، هذا ولّى حمّام عربي مفرنسينه!
+- `[16:45]` **Dalenda**: Bon، من وجهة نظر classique، oui.
+- `[16:48]` **Slimen**: شمعناها؟ معناها أنا classique؟
+- `[16:51]` **Dalenda**: حاشاك دكتور، والله ما نقصد! أمّا bon نجموا نقولوا اللي هو حمّام moderne، و en plus هو اللي يحب يعمل relookage كيفك يتسمّى classique.
+- `[16:59]` **Slimen**: لا لا لا لا لا! الـ relookage هذايا راهو مش ليا أنا راهو! أنا نسأل وبرّا!
+- `[17:03]` **Dalenda**: باهي، على شنوّ تحبّني نسأل لك ياخي؟ على les soins؟ على الـ adresses؟ على أوقات العمل؟
+- `[17:08]` **Slimen**: اسأل لي على هاذوما الكل، واعمل لي fiche.
+- `[17:11]` **Dalenda**: حاضر دكتور.
+- `[17:13]` **Slimen**: عجب! ياخي أنا نظهر classique؟
+- `[17:23]` **Fadhila**: أي تفضّل أختي، مرحبى مرحبى.
+- `[17:25]` **Guest**: عسّلامة.
+- `[17:27]` **Fadhila**: تفضّل ارتاح. عزّة، برّا اعمل لنا قهيّوة برّا.
+- `[17:33]` **Azza**: باهي.
+- `[17:34]` **Fadhila**: حقّا، ما قلت ليش شقال لك الباجي على الأنبوبة؟
+- `[17:38]` **Janet**: حتّى شيء، إيجا هوني!
+- `[17:41]` **Fadhila**: شمعناها حتّى شيء؟
+- `[17:43]` **Janet**: قال الليلة يركّب أنبوبة أخرى كهو! شفت؟ موش خير كي مشيت له، ولّا راني تكوّيت في أمبوبة!
+- `[17:53]` **Janet**: ايّا، سكّر الباب!
+- `[17:56]` **Fadhila**: ها الخطى السعيد للّه، مرحبى بك!
+- `[18:00]` **Janet**: هاه، لا باس؟
+- `[18:03]` **Client**: كان خلّاوني صاحباتي اللي غايرين منّي.
+- `[18:05]` **Janet**: صاحباتك؟ احكي لي، احكي لي شعملوا لك؟
+- `[18:08]` **Client**: إيه للّا جنّات، باش تحبّ نبدأ لك؟
+- `[18:13]` **Client**: اللي ناوية تفكّ لي خطيبي، ولاّ اللي معاملة على بقعتي في الخدمة، تعمل لي في المينات مع ما تعرفي.
+- `[18:34]` **Fadhila**: تي مو الله يهديكم!
+- `[18:37]` **Zina**: بربّي ماما يعيشك، ما تزيدش تحلّ لها عينيها.
+- `[18:40]` **Kalthoum**: أنا مانيش فاهمة علاش سليمان ما يخلّيهاش!
+- `[18:45]` **Kalthoum**: الطفلة ما زالت صغيرة والناس تحبّ روحها، خلّيوها تعمل كيف أندادها.
+- `[18:57]` **Fadhila**: آنا هما أندادها اللي تحبّها تعمل كيفهم؟ اللي تعاند فيهم إنتي؟
+- `[19:00]` **Fadhila**: أنا نرى اللي ما زالت صغيرة على الحوايج هاذوما، تو وقت اللي تكبر وتولّي majeur تدبّر راسها.
+- `[19:07]` **Kalthoum**: أنا نرى حتى تعرّس تدبّر راسها، وقتها كان راجلها خلّاها، صحّة ليه.
+- `[19:16]` **Zina**: أمّي فضيلة، كانك تقصد فيّ أنا راك غالطة، أنا ما كنتش عاملة البتيت.
+- `[19:22]` **Zina**: هايكا ماما اسألها!
+- `[19:26]` **Kalthoum**: شُو زينوب! ياخي نسيتِ الـ mini، والشعر الـ flou، والـ talon بو شبر، والـ soirées المهدّعة؟
+- `[19:33]` **Zina**: إنا، ماما؟!
+- `[19:36]` **Kalthoum**: شنوّة؟ باش تكذّب أمّك زادة؟
+- `[19:40]` **Fadhila**: هذا إنتي اللي عاقدة فيك النوارة؟
+- `[19:44]` **Kalthoum**: سامحني عاد للّا فضيلة! آه، سليمان ولدك زادة ما كانش ناقص بدوة!
+- `[19:52]` **Kalthoum**: ياخي نسيت هاك شعره المسشور، وكان هاكا هابط على كتيفو، وهاك السروال pattes d'éléphant alors là...
+- `[20:00]` **Fadhila**: بسم الله على ولدي!
+- `[20:03]` **Kalthoum**: كي كانوا fiancés هو وزينب، وتشوفهم هاكا ماشيين في الشارع، تقولش عليهم هاربين من مجلّة عرفان!
+- `[20:14]` **Azza**: بالسلامة أختي، إن شاء الله قضيتك مقضية.
+- `[20:18]` **Client**: يعيّشك، إن شاء الله من فمّك لربّي، يفضّلك.
+- `[20:22]` **Azza**: سبوعي!
+- `[20:24]` **Sboui**: آي! شنوّة؟
+- `[20:26]` **Azza**: فاش قاعد تغطّس؟
+- `[20:29]` **Sboui**: ما عملت شيء.
+- `[20:31]` **Azza**: وين كنت؟
+- `[20:33]` **Sboui**: خلّصت الفاتورات وجيت.
+- `[20:35]` **Azza**: مالا شريت لي الأنبوبة؟
+- `[20:37]` **Sboui**: آه يوه، يوه عليّ، نسيتها!
+- `[20:41]` **Azza**: يا بليد، تمشي تخلّص فاتورة الضوء وتنسى الأنبوبة؟
+- `[20:45]` **Sboui**: عزّوزتي، شمدخّل الفاتورة في الأنبوبة ياخي؟
+- `[20:49]` **Azza**: يا ربّي سيدي! ضوء، فاتورة، أنبوبة، STEG... ما فمّاش حاجة هكّا تجمع بيناتهم؟
+- `[20:57]` **Sboui**: آه، قلت لي STEG وضوء وأنبوبة... STEG وضوء متفاهمين فيهم، والأنبوبة شمدخّلها هاي؟
+- `[21:06]` **Sboui**: طلعتها! الأنبوبة تخدم بالضوء!
+- `[21:13]` **Azza**: يعطيه الصحّة! والله طلّعها!
+- `[21:18]` **Azza**: شوف يا سيدي، اسمع يا سبوعي، هاو باش نزيد نذكّرك: الليلة نحبّك تركّب الأنبوبة، ما كانش...
+- `[21:26]` **Sboui**: عزّوزتي، نرجّع الفاتورات ونجي نجيب لك الأنبوبة!
+- `[21:36]` **Sboui**: آه... هيّ... يوه عليّ...
+- `[21:41]` **Sboui**: ددو، ما تلقاش عندك خمسة آلاف لراس الشهر؟
+- `[21:48]` **Dalenda**: خمسة آلاف؟ حتى إنتي في شكون تسأل! تي أنا وخيتك نافلة!
+- `[21:52]` **Dalenda**: تي بربّي شريت série متاع métro، وأمّي تعمل لي كل يوم sandwich للفطور، ما كانش والله لا نجم نكمّل الشهر.
+- `[22:00]` **Sboui**: يا ددو، زعمة سيدي خويا نلقى عنده صرف؟
+- `[22:03]` **Dalenda**: واه، وأنا وين نعرف عليه سيدك خوك؟ برّ اسأله!
+- `[22:09]` **Dalenda**: آه سبعون، بربّي اعطيه الـ fiche.
+- `[22:11]` **Sboui**: هذي هي، تبارك الله.
+- `[22:13]` **Slimen**: آه السي شباب، خلّصت الفاتورات؟
+- `[22:16]` **Sboui**: إيه سيّي، هاذي عطاتها لك دلندة.
+- `[22:19]` **Slimen**: باهي بارك الله فيك، برّ شدّ بيروك.
+- `[22:22]` **Sboui**: آه سيدي خويا، عندك خمسة آلاف؟
+- `[22:25]` **Slimen**: خمسة آلاف؟
+- `[22:27]` **Sboui**: إيه.
+- `[22:31]` **Slimen**: والله ما نعرف، تَرَ نشوف.
+- `[22:37]` **Slimen**: Oh, tiens! Effectivement عندي! والله عندي!
+- `[22:44]` **Sboui**: موش لازم، حتى ندبّر راسي أنا.
+- `[22:48]` **Slimen**: أوه، زايد معاه ها السيد!
+- `[22:52]` **Slimen**: بجاه ربّي زينب قلّي، بالله قلّي، توّ أنا قاعد نخدم ولاهي... إنتِ شنوّة جايبك؟
+- `[22:58]` **Zina**: تي لا، كنت نوصّل في ماما قدّام الـ Palace، قلت نتعدّى لك نحكيو على الطلعة متاع بنتك، راس راس.
+- `[23:05]` **Slimen**: يا بنتي سيّب، سيّب...
+- `[23:09]` **Zina**: Ah bon?! تي هاو الـ liste متاع les instituts! قلّي، هيّ هيّ وباش تبعثها تعمل الـ relooking متاعها؟
+- `[23:14]` **Zina**: حتى هي للّا، من الصباح وهي قاعدة متغشّشة في بيتها، حتى القراية ما مشات لهاش.
+- `[23:18]` **Slimen**: يا بنتي، يا بنتي حبّيت نعرف الأسوام وكهو!
+- `[23:23]` **Zina**: إيه عاد علاش ما تبعثنيش أنا نعمل cure؟ موش خير؟
+- `[23:27]` **Slimen**: إنتي؟ إنتي عزيزتي، إنتي ماكش في حاجة لا لـ relooking ولا لـ cure.
+- `[23:32]` **Slimen**: إنتي هكّا tu es parfaite! خمسة على خمسة، خمسة وخميس عليك.
+- `[23:35]` **Zina**: كولني كولني بالـ baratin! يا مشحاح!
+- `[23:39]` **Zina**: باهي... كي ما تحبّش تبعثني لا أنا لا أماني... علاش ما تمشيش إنتي؟
+- `[23:44]` **Slimen**: آه؟ أنا؟ علاه ياخي الـ look متاعي قديم؟
+- `[23:48]` **Zina**: لا لا، أما موش يقولوا تبديل الوجوه فيه راحة؟
+- `[23:52]` **Slimen**: Très très bien! كي جات من عندك إنتي... توّ نجرّب!
+- `[23:56]` **Zina**: إيجا للصحيح، قول لي اللي déjà الفكرة جاتك في مخّك، وكمّلت كلّفت كاتبتك العزيزة باش تعمل...
+- `[24:00]` **Zina**: ...ليستا في les instituts.
+- `[24:02]` **Slimen**: شنو؟ Alors là! Bravo ها! شوف مخه كيف مشى، مشى لبعيد ياسر ياسر! ترى نتاع هذا أنا؟
+- `[24:09]` **Zina**: ها الأيامات وليت نحس في روحي ماعادش عرفتك جملة.
+- `[24:13]` **Slimen**: باين، هايا ها! مش لازم خويا، ها هو ها الـ relooking هذايا، فكرة وتعدات، ما صار حتى شيء. ها، تفضل. ها تو نقعد كيما أنا!
+- `[24:21]` **Zina**: أحسن، خاطر بيناتنا نخاف لا يولي الـ look متاعك طيارة، هكاكا تراسيلي نحرم عليك حتى المرضى النساء متاعك.
+- `[24:35]` **Sboui**: أمي، الفطور حضر؟
+- `[24:37]` **Fadhila**: هاو قريب.
+- `[24:38]` **Sboui**: إيه باهي، أمي ما نلقاش عندك...
+- `[24:40]` **Fadhila**: ما تلقاش! حكاية تسلف وتلوق ماعادش تساعف.
+- `[24:44]` **Sboui**: تي خمسة آلاف برك راهو.
+- `[24:47]` **Fadhila**: ش تعمل بيه؟
+- `[24:48]` **Sboui**: حتى، لا، باش نشري حاجة لعزة.
+- `[24:52]` **Fadhila**: شنية الحاجة؟
+- `[24:54]` **Sboui**: تي وما عاد لازم تعرف كل شيء ياخي!
+- `[24:57]` **Fadhila**: ماني نخاف عليك، يلزمني نعرف كل شيء.
+- `[25:00]` **Sboui**: إيه، أمبوبة.
+- `[25:01]` **Fadhila**: شنو؟ أمبوبة؟ ياخي ش عندك في مخك، ناقص رقي عقل؟ ثم واحد يهدي أمبوبة؟
+- `[25:07]` **Sboui**: تي مش لي هي، للدروج!
+- `[25:11]` **Fadhila**: خيرة على خي! وإنتي ش دخلك في أمبوبة الدروج؟
+- `[25:16]` **Fadhila**: برا، برا هز الصحفة حطهم عالطاولة، وما تنساش تغسل يديك قبل الفطور.
+- `[25:21]` **Sboui**: باهي يا لالة باهي، ها تو نتفاهم أنا وياها. أوه! أوه! أوه! هاكا!
+- `[25:27]` **Fadhila**: هكا سربيسي ياه!
+- `[25:29]` **Slimen**: هكا تسربيس ها؟ وفلوسي؟ توا هكا سي السبوعي؟ وإنتي تسطر فيا موحل؟ وتزيد تشريهالي من فوق؟ ويني ياه!
+- `[25:36]` **Fadhila**: أخطى خوك! دفعت بلاء يا لالة، ياخي هو عمل بالعاني ياخ؟
+- `[25:41]` **Slimen**: شوف، شوف لو كان جيت ننجم نفش فيه غيظي... وبالعاني زادة!
+- `[25:47]` **Slimen**: آه لالة، هاني سمعت بيك غضبانة، وما مشيتش تقرا؟
+- `[25:52]` **Amani**: اليوم بالذات ما عينيش في القراية، مانيش في forme.
+- `[25:56]` **Slimen**: شنو شنو؟ ماكش في forme؟ بالله بالله!
+- `[26:00]` **Amani**: شبيك سخون بابا؟ يا سيدي تهنى، أنا بطبيعتي اليوم ما نقراش، هكاكا بالعاني على ماما قلتلها فاصا، خاطركم إنتوما عمركم ما تاخذوا بالخاطر.
+- `[26:09]` **Slimen**: ناخذوا بالخاطر في الأمور المعقولة، أما في الحكايات الفارغة لا.
+- `[26:14]` **Amani**: ياخي بربي ش طلبت أنا؟ t-shirt و relooking؟ أمالا كان قتلك نحب نعمل piercing ولا tatouage! يا ربي، يا ربي وقتاش نكبر ونخرج نسكن وحدي وناخذ حريتي، يا ربي يا ربي!
+- `[26:24]` **Slimen**: اسمع، اسمع، اسمع، اسمع إنتي! حكايات هالـ piercing هذايا والـ relooking والوشام غير أنساهم من توا! ما كانش باللازمة، باللازمة لما نرجعك للفوطة والبلوزة، وإذا لزم، نبعثك لدار جواد!
+- `[26:35]` **Amani**: ياخي أنا ش قتلك بابا؟
+- `[26:38]` **Slimen**: وكان ماشي في بالك اللي الحرية وقت اللي واحد يسكن وحده، راك غالطة ياسر! على خاطر الحر هو اللي يسمع كلام والديه، وينحي من مخه هالـ tendances اللي جايين من برا.
+- `[26:48]` **Amani**: تنوّر! أمالا ننسى حكاية الـ relooking ها؟
+- `[26:53]` **Slimen**: جملة واحدة! الفائدة في الشبوبية متاع الأخلاق والأفعال. تفاهمنا؟
+- `[26:59]` **Amani**: تفاهمنا.
+- `[27:01]` **Slimen**: Très très bien.
+- `[27:02]` **Slimen**: قولي، حبيت نسألك، الـ traitement متاع الشعر هذايا، قداش يشد؟
+- `[27:12]` **Beji**: سبوعي!
+- `[27:13]` **Sboui**: أه oui باجي؟
+- `[27:15]` **Beji**: ش بيك؟ ماو لاباس؟
+- `[27:16]` **Sboui**: أه لا لا لا لاباس.
+- `[27:18]` **Beji**: لي نشوف فيك تمشي كأنك سارق؟
+- `[27:20]` **Sboui**: سارق؟ وين ترى فيه باجي سارق؟
+- `[27:23]` **Beji**: يا ودي كلمة تقال! ياخي كنت الفوق في السطح؟
+- `[27:28]` **Sboui**: السطح؟ أه... إيه باجي، ماني كنت في السطح إيه، نطل على كالحمامات اللي معشين الفوق.
+- `[27:36]` **Beji**: حمام؟
+- `[27:38]` **Sboui**: إيه باجي، الحمام وما بيه يا باجي! طلعت حبيت نتهنى عليه.
+- `[27:44]` **Beji**: قولي...
+- `[27:46]` **Sboui**: أه شنو؟
+- `[27:47]` **Beji**: ياخي قاعد تسبلى فيا ولا شنو؟ وتزيد تقولي زادة هاز الكرسي معاك باش تخلط للعشوش؟
+- `[27:55]` **Sboui**: الكرسي؟ أه إيه باجي ياخي ما تعرفنيش أنا نتعب في الدروج، عاد قلت إيه، في كل طابق نعمل فيه ترتيحة.
+- `[28:07]` **Sboui**: بربي باجي باش نسألك، يظهرلي عندي masse أنا في الـ studio متاعي ما فهمتهاش منين، من الـ installation ولا من منقالة الضوء؟
+- `[28:16]` **Beji**: حسب رأيك إنتي، ما يطلعش من منقالة الماء؟
+- `[28:21]` **Sboui**: زعمة يا باجي؟
+- `[28:22]` **Beji**: إيه.
+- `[28:23]` **Sboui**: تيزينا عاد يا باجي، ش بيك هكايا؟ بربي باجي باش نسألك، إنتي ماك برباش هكا...
+- `[28:30]` **Sboui**: سامحني، إنتي ماك تصلح في الـ électronique ودرى شنو وتبارك الله عليك وكل شيء، عاد قلت ما يسالش شوفلي الحكاية مناش.
+- `[28:37]` **Beji**: لا يا خويا أنا عندي ما نعمل، وبرا إمشي للـ STEG تجي تشوفلك المنقالة، على الأقل فلوس الصيانة يصلحوا لحاجة.
+- `[28:44]` **Sboui**: إيه، باهي، بارك الله فيك يا باجي.
+- `[29:35]` **Sboui**: يا عزوزتي! ش قولك في الرجال؟
+- `[29:41]` **Azza**: فين ترى فيهم الرجال؟
+- `[29:44]` **Sboui**: في نقصد هكا رجعت ركبت الأمبوبات متاع الطابق هذا والطابق اللوطاني! ما تراش فيه ضاوي؟
+- `[29:52]` **Azza**: رجعت الأمبوبات؟
+- `[29:54]` **Sboui**: إيه إيه، ركبتهم الكل باش إنتي تبدى تدوخ على راحتك.
+- `[29:58]` **Azza**: إيه...
+- `[30:00]` **Azza**: الله يعطيك الصحة، هكا نحبك يا سبوعي.
+- `[30:04]` **Sboui**: يعدّك خويا...
+- `[30:06]` **Azza**: على شنوة تحكي؟
+- `[30:08]` **Sboui**: شنوة على شنوة نحكي؟ اللي وشوشتيهالي في وذني اليوم الصباح.
+- `[30:11]` **Azza**: شنوة وشوشتلك أنا اليوم الصباح؟
+- `[30:14]` **Azza**: آه، تفكرت! إيجا، شوف...
+- `[30:19]` **Sboui**: تي يزّي... تذكرتها!
+- `[30:24]` **Azza**: إي عاد هاني عاودت وشوشتلك في وذنك. اش مازلت تحب؟
+- `[30:30]` **Sboui**: شنو هو ولاّ...
+- `[30:47]` **Sboui**: آه، عاودتها! أنا مازلت بيك، حتى نورّيك هكايا! ريتو؟
+- `[31:12]` **Slimen**: اسم الله، على الله، يا ربّي...
+- `[31:28]` **Guest**: شكون؟
+- `[31:30]` **Guest**: آه؟ شتعمل؟
+- `[31:32]` **Slimen**: آه، عم صادق! خلّيتني قاعد... قاعد نعسّ على اللمبوبات، أيه! حالف يمين السارق لا ما نشدّو.
+- `[31:42]` **Guest**: صحيح، كان عليّا أنا خذيت احتياطاتي.
+- `[31:48]` **Slimen**: أيه، تصبح على خير يا عم صادق.
+- `[31:51]` **Guest**: على خير.
+- `[32:13]` **Slimen**: الله الله! شفت، شفت؟ يا ودّ هاوك يستنى فيك في الدورة، هاوك يستنى فيك... ريت مابهمو؟
+- `[32:20]` **Slimen**: هاو صايي جبدلو السكينة، ريت؟ والله suspense فيه! أنا عندي مدة ما تفرجتش في فيلم مشوق كيف هكايا.
+- `[32:27]` **Zina**: أووه سليمان، تي اسكت خلّي نتفرّج!
+- `[32:31]` **Slimen**: Très bien.
+- `[32:33]` **Fatma**: ماما، أعطيني ألفين، خاطر المعلمة قالت نهار الإثنين اللي ما جابش papier kraft ما نقبلوش.
+- `[32:40]` **Zina**: مي أنا ما فوقيش، شوف بوك.
+- `[32:43]` **Fatma**: با؟
+- `[32:44]` **Slimen**: غدوة الصباح، غدوة الصباح.
+- `[32:46]` **Fatma**: لا ما نحبش أنا غدوة الصباح، كان ننسى نحب توّا توّا!
+- `[32:49]` **Zina**: يا بنتي ما سمعتوش شـ... أووه! سليمان!
+- `[32:52]` **Slimen**: شو؟
+- `[32:53]` **Zina**: شوف بنتك آش عاملة!
+- `[32:56]` **Slimen**: شنوّ؟ شنوّ؟ شنوّ هذا اللي عملتو في خشمك؟ شنوّ؟
+- `[33:01]` **Fatma**: آه، هذا؟ des piercings عملتهوملي ميمي، بابا.
+- `[33:04]` **Slimen**: باللهي بالله؟ هي هي وعملتها معناتها! أماني! يا أماني!
+- `[33:08]` **Slimen**: شنوّ اللي عملتو في خشم أختك هذايا؟
+- `[33:11]` **Amani**: يا بابا ما تخافش، جرّبت عليك! juste حبيت نعرف مفعول الصدمة كي نعمل piercing وما نشاوركش.
+- `[33:18]` **Slimen**: مالّا تفدليك ماسط هذايا! آيا، شدّو بيتكم!
+- `[33:21]` **Zina**: ما قلتلك ما يستحقّوش تفدليك.
+- `[33:25]` **Slimen**: بسم الله العظيم الرحمن الرحيم! شبي؟
+- `[33:27]` **Slimen**: Calmez-vous, calmez-vous, calmez-vous! المونقالة سوتات!
+- `[33:30]` **Zina**: إي باهي برا امشي فيسع رجعلنا الضو قبل ما يوفى الفيلم!
+- `[33:34]` **Slimen**: الله يبارك!
+- `[33:36]` **Zina**: أووه عليّا! خبطت على راسي الكل!
+- `[33:55]` **Slimen**: يا هي الدنيا الكل ظلام تحيّس!
+- `[34:00]` **Slimen**: زعمة générale؟
+- `[34:03]` **Slimen**: ترى نشوف المونقالة.
+- `[34:12]` **Slimen**: شنوّ هذا؟ شيعمل الكرسي هوني؟
+- `[34:21]` **Guest**: الله الله الله الله! سرا إنتِ هو السي سليمان اللي قاعد تحوّف في اللمبوبات!
+- `[34:29]` **Guest**: عيب! والله عيب! طبيب راك، ما يغرش عليك!
+- `[34:35]` **Slimen**: نعم؟ أنا نحوف في اللمبوبات؟

@@ -1,0 +1,666 @@
+{
+  "lines": [
+    {
+      "end_sec": 7,
+      "speaker": "Slimen",
+      "start_sec": 0,
+      "text": "... ها فوشيك، الخدمة ماشية؟ ما سألش عليا حد؟"
+    },
+    {
+      "end_sec": 9,
+      "speaker": "Sboui",
+      "start_sec": 7,
+      "text": "حتى حد ما سأل عليك عرفي."
+    },
+    {
+      "end_sec": 13,
+      "speaker": "Slimen",
+      "start_sec": 9,
+      "text": "إش بيك تكلم فيا بالبحة؟ ما تقوليش صبّحت تشيّش؟"
+    },
+    {
+      "end_sec": 19,
+      "speaker": "Sboui",
+      "start_sec": 13,
+      "text": "واش من شيشة يا عرفي؟ ها لمجودر هذا سي شباب خنقني قريب يخرجني م الحوايج!"
+    },
+    {
+      "end_sec": 21,
+      "speaker": "Slimen",
+      "start_sec": 19,
+      "text": "صاه، أيا الحمد لله!"
+    },
+    {
+      "end_sec": 22,
+      "speaker": "Sboui",
+      "start_sec": 21,
+      "text": "الحمد لله على شنوة عرفي؟"
+    },
+    {
+      "end_sec": 29,
+      "speaker": "Slimen",
+      "start_sec": 22,
+      "text": "ماني تفجّعت، حسبتك رزّيتني في باكو المعسّل!"
+    },
+    {
+      "end_sec": 35,
+      "speaker": "Dalenda",
+      "start_sec": 30,
+      "text": "تعرف، أنا كي جا المرة الأولانية ما ريتوش، أما لازم حليلتو، يقتل يقتل يقتل!"
+    },
+    {
+      "end_sec": 39,
+      "speaker": "Azza",
+      "start_sec": 35,
+      "text": "صحة ليك، والله صحة ليك!"
+    },
+    {
+      "end_sec": 43,
+      "speaker": "Slimen",
+      "start_sec": 41,
+      "text": "إش بيكم سكتوا؟"
+    },
+    {
+      "end_sec": 45,
+      "speaker": "Azza",
+      "start_sec": 43,
+      "text": "كنا نحكيو في حكايات متاع بنات."
+    },
+    {
+      "end_sec": 48,
+      "speaker": "Slimen",
+      "start_sec": 45,
+      "text": "ما سألتكمش علاش تحكيو، سألتكم علاش سكتوا!"
+    },
+    {
+      "end_sec": 53,
+      "speaker": "Azza",
+      "start_sec": 48,
+      "text": "أنا نقلك، كنا نحكيو في حكايات بنات، معناها ما يتحكاوش قدام الأولاد."
+    },
+    {
+      "end_sec": 58,
+      "speaker": "Slimen",
+      "start_sec": 53,
+      "text": "على كل حال في بالي علاش تحكيو... مبروك لدلندة!"
+    },
+    {
+      "end_sec": 61,
+      "speaker": "Azza",
+      "start_sec": 58,
+      "text": "وإش بيك تقول فيها هكا كأنك مش فرحان؟"
+    },
+    {
+      "end_sec": 66,
+      "speaker": "Slimen",
+      "start_sec": 61,
+      "text": "علاه مش فرحان؟ أما حبيت نسمع الخبار من عندها هي، مش من عند سي فوشيكا!"
+    },
+    {
+      "end_sec": 67,
+      "speaker": "Azza",
+      "start_sec": 66,
+      "text": "آه!"
+    },
+    {
+      "end_sec": 71,
+      "speaker": "Client",
+      "start_sec": 67,
+      "text": "هيا عاد عيش أختي، نهار راح عليا ولتو ما ركبتش عشايا."
+    },
+    {
+      "end_sec": 72,
+      "speaker": "Azza",
+      "start_sec": 71,
+      "text": "دقيقة يا لالة، هانا ماشين!"
+    },
+    {
+      "end_sec": 73,
+      "speaker": "Slimen",
+      "start_sec": 72,
+      "text": "أي تفضل سيدي."
+    },
+    {
+      "end_sec": 76,
+      "speaker": "Client",
+      "start_sec": 73,
+      "text": "تعطي الأمان، ما قلتليش قداش أنت؟"
+    },
+    {
+      "end_sec": 78,
+      "speaker": "Slimen",
+      "start_sec": 76,
+      "text": "شوف مع هاذيكا! أنت سي شباب، إجا أنا حاجتي بيك إجا!"
+    },
+    {
+      "end_sec": 80,
+      "speaker": "Client",
+      "start_sec": 78,
+      "text": "قداش لازمك؟"
+    },
+    {
+      "end_sec": 88,
+      "speaker": "Azza",
+      "start_sec": 82,
+      "text": "ريتو كيفاش صبح يحكي معايا؟ متخشش عليا، ما نعرفش علاش!"
+    },
+    {
+      "end_sec": 93,
+      "speaker": "Dalenda",
+      "start_sec": 88,
+      "text": "تلقاه من برج العقرب، يقرص ويدّو تحتو!"
+    },
+    {
+      "end_sec": 96,
+      "speaker": "Client",
+      "start_sec": 93,
+      "text": "أختي، ما قلتليش قداش لازمك؟"
+    },
+    {
+      "end_sec": 98,
+      "speaker": "Client",
+      "start_sec": 96,
+      "text": "هيا بش تدخّلني للعرافة ولا خلّي نروّح؟"
+    },
+    {
+      "end_sec": 106,
+      "speaker": "Azza",
+      "start_sec": 98,
+      "text": "أوه! دلندة، تو نرجعلك نكمّلي الحكاية، آه؟ تفضل أختي، عيشك."
+    },
+    {
+      "end_sec": 110,
+      "speaker": "Client",
+      "start_sec": 106,
+      "text": "ربي يسامحني خويا، ثلاثين دينار! اللي صرفتو أنا القرض قبل ما ناخذو."
+    },
+    {
+      "end_sec": 114,
+      "speaker": "Client",
+      "start_sec": 111,
+      "text": "أختي، ياخي فما عرافة بحذاكم لهنا؟"
+    },
+    {
+      "end_sec": 116,
+      "speaker": "Dalenda",
+      "start_sec": 115,
+      "text": "إي، Madame Janet."
+    },
+    {
+      "end_sec": 120,
+      "speaker": "Client",
+      "start_sec": 117,
+      "text": "بربي قداش حق الـ visite متاعها هاذي؟"
+    },
+    {
+      "end_sec": 131,
+      "speaker": "Guest",
+      "start_sec": 128,
+      "text": "إش بيها الطفلة توا ما عيطتلي؟"
+    },
+    {
+      "end_sec": 135,
+      "speaker": "Patient",
+      "start_sec": 132,
+      "text": "تلقاه عنده patient! ياخي فما consultation تدوم ساعة ونص؟"
+    },
+    {
+      "end_sec": 139,
+      "speaker": "Guest",
+      "start_sec": 135,
+      "text": "وّاه! سبحان الله! بلاكشي تخلّو patient آخر؟"
+    },
+    {
+      "end_sec": 142,
+      "speaker": "Patient",
+      "start_sec": 139,
+      "text": "لا لا، يظهرلي نساتني."
+    },
+    {
+      "end_sec": 148,
+      "speaker": "Guest",
+      "start_sec": 142,
+      "text": "إجا نقلك، دلندة راهي sérieuse برشا في خدمتها، professionnelle على الآخر!"
+    },
+    {
+      "end_sec": 161,
+      "speaker": "Patient",
+      "start_sec": 148,
+      "text": "شوف كي ولت تحامي عليها ملّي سمعت بيها تخطبت! رد بالك، بالخفيف بالراجل، عينيك ديما محلولين يلزم!"
+    },
+    {
+      "end_sec": 167,
+      "speaker": "Guest",
+      "start_sec": 161,
+      "text": "إجا نقلك، سليمان راهو ما عندوش الحاجات هاذوما، زايد الغيرة عليه!"
+    },
+    {
+      "end_sec": 177,
+      "speaker": "Patient",
+      "start_sec": 168,
+      "text": "شوف كي ولت تدافع على أستاذها! ما نعرفكش أنت تموت بالغيرة؟"
+    },
+    {
+      "end_sec": 178,
+      "speaker": "Guest",
+      "start_sec": 177,
+      "text": "أنا؟"
+    },
+    {
+      "end_sec": 180,
+      "speaker": "Patient",
+      "start_sec": 178,
+      "text": "إي أنت!"
+    },
+    {
+      "end_sec": 189,
+      "speaker": "Guest",
+      "start_sec": 180,
+      "text": "إسمع إسمع، توا زايد، أحسن طريقة بش واحد ياخذ بيها rendez-vous، يستعمل المعارف!"
+    },
+    {
+      "end_sec": 193,
+      "speaker": "Guest",
+      "start_sec": 189,
+      "text": "شدّ نكلّم لسليمان، فيسع تتهنى معاه!"
+    },
+    {
+      "end_sec": 203,
+      "speaker": "Patient",
+      "start_sec": 193,
+      "text": "أكا هو عاد، كي ولات الحكاية sérieux، وليت قتلو يجيب دارهم ويجي يخطب. كل مرة يقولي الجمعة الجاية، الشهر الجاي، أنا الحق وقتها فدّيت!"
+    },
+    {
+      "end_sec": 213,
+      "speaker": "Patient",
+      "start_sec": 203,
+      "text": "باش تقولي ليا أنا، الكلهم كيف بعضها! في الأول يبداو نفحين، يفرفطو كيف الحوتة، ومن بعد يوليوا يماطلوا، تقولش باش يعملوا علينا مزية!"
+    },
+    {
+      "end_sec": 214,
+      "speaker": "Guest",
+      "start_sec": 213,
+      "text": "على شكون تحكي؟"
+    },
+    {
+      "end_sec": 216,
+      "speaker": "Patient",
+      "start_sec": 214,
+      "text": "مالا على شكون؟ على شكيب زادة!"
+    },
+    {
+      "end_sec": 218,
+      "speaker": "Guest",
+      "start_sec": 216,
+      "text": "أوه!"
+    },
+    {
+      "end_sec": 227,
+      "speaker": "Patient",
+      "start_sec": 218,
+      "text": "إيه، أما شكيب مش منو، خبّى عليا اللي أمه كانت معاملة تاخذلك بنت أختها! قال شنوة بنت دار، وشكيب ما يحبش نسا اللي تخدم!"
+    },
+    {
+      "end_sec": 229,
+      "speaker": "Guest",
+      "start_sec": 228,
+      "text": "سارة! هاه؟"
+    },
+    {
+      "end_sec": 232,
+      "speaker": "Guest",
+      "start_sec": 229,
+      "text": "مالا علاش خرجت من هنا الخدمة اللي قبل هاذي؟ تي ماهو ما برد على يديها لا ما بطلت، وباقي لالة أمه مش عاجبها؟"
+    },
+    {
+      "end_sec": 235,
+      "speaker": "Patient",
+      "start_sec": 232,
+      "text": "كي رجعنا لبعضنا، قالي اللي هو قرّب على الماكلة وحلف على العرس، للي أمه طيحت من خشمها وقالتلو: باهي، أتو ناخدهالك!"
+    },
+    {
+      "end_sec": 238,
+      "speaker": "Guest",
+      "start_sec": 235,
+      "text": "اممم، حكايتك كي المسلسلات! أما زايد راهو، المكتوب مكتوب!"
+    },
+    {
+      "end_sec": 245,
+      "speaker": "Patient",
+      "start_sec": 240,
+      "text": "أوف! خويا، سامحني نمشي نشوف الكنانة ونجي."
+    },
+    {
+      "end_sec": 250,
+      "speaker": "Guest",
+      "start_sec": 247,
+      "text": "قل لسليمان لي أنا جيت، يستنى فيا راهو."
+    },
+    {
+      "end_sec": 254,
+      "speaker": "Dalenda",
+      "start_sec": 252,
+      "text": "Docteur, Madame Fika."
+    },
+    {
+      "end_sec": 258,
+      "speaker": "Dalenda",
+      "start_sec": 255,
+      "text": "Allô? Allô?"
+    },
+    {
+      "end_sec": 259,
+      "speaker": "Guest",
+      "start_sec": 258,
+      "text": "إش قالك؟"
+    },
+    {
+      "end_sec": 263,
+      "speaker": "Dalenda",
+      "start_sec": 259,
+      "text": "ما قالي شي، علّق عليا! أما يظهرلي أو جايك."
+    },
+    {
+      "end_sec": 266,
+      "speaker": "Slimen",
+      "start_sec": 263,
+      "text": "عالسلامة Madame، أي تفضل تفضل! تفضل Madame!"
+    },
+    {
+      "end_sec": 268,
+      "speaker": "Sboui",
+      "start_sec": 267,
+      "text": "ها توتوت!"
+    },
+    {
+      "end_sec": 270,
+      "speaker": "Slimen",
+      "start_sec": 268,
+      "text": "ما وفيتش م الضّمار البايت متاعك أنت يا تيتيت؟!"
+    },
+    {
+      "end_sec": 276,
+      "speaker": "Slimen",
+      "start_sec": 273,
+      "text": "إسمع، جبت لي وصّيتك عليه؟"
+    },
+    {
+      "end_sec": 278,
+      "speaker": "Sboui",
+      "start_sec": 276,
+      "text": "آه، شنوة نسيت خويا؟ فكّرني ترا!"
+    },
+    {
+      "end_sec": 281,
+      "speaker": "Slimen",
+      "start_sec": 278,
+      "text": "بلاهي بلّاه؟ وقت اللي جيت للـ bureau، مش قتلك جيبلي الدواء؟"
+    },
+    {
+      "end_sec": 290,
+      "speaker": "Sboui",
+      "start_sec": 281,
+      "text": "أنت قلتلي إشريلي الدواء؟ وقتاش هذا؟ أيواه بديت عاد سيدي خويا، والله لا في بالي بيها الحكاية هاذي، كان توا توا!"
+    },
+    {
+      "end_sec": 292,
+      "speaker": "Slimen",
+      "start_sec": 290,
+      "text": "يا ولدي الدواء... الدواء، الدواء، الدواء!"
+    },
+    {
+      "end_sec": 294,
+      "speaker": "Sboui",
+      "start_sec": 292,
+      "text": "هاه، فهمتك فهمتك سيدي خويا، إي!"
+    },
+    {
+      "end_sec": 295,
+      "speaker": "Slimen",
+      "start_sec": 294,
+      "text": "أي الحمد لله عليك!"
+    },
+    {
+      "end_sec": 301,
+      "speaker": "Sboui",
+      "start_sec": 295,
+      "text": "مشيت راهو بكري، والفرماسيان قالي ارجع من بعد، باش يجيب الزلابية... الدواء، دواء باهي وفريشك من باجة!"
+    },
+    {
+      "end_sec": 303,
+      "speaker": "Slimen",
+      "start_sec": 301,
+      "text": "Très bien! من باجة!"
+    },
+    {
+      "end_sec": 307,
+      "speaker": "Dalenda",
+      "start_sec": 303,
+      "text": "إش تعمل أنت هوني؟ ياخي ما زلت حاجتك بحاجة؟"
+    },
+    {
+      "end_sec": 309,
+      "speaker": "Client",
+      "start_sec": 307,
+      "text": "نستنى في العرافة."
+    },
+    {
+      "end_sec": 310,
+      "speaker": "Dalenda",
+      "start_sec": 309,
+      "text": "شني هي شني هي؟"
+    },
+    {
+      "end_sec": 316,
+      "speaker": "Client",
+      "start_sec": 310,
+      "text": "مش من بكري كلمتك على الكريدي وقلت ماكش دقاز؟ ياخي أنا نحب نشوف الدقاز!"
+    },
+    {
+      "end_sec": 318,
+      "speaker": "Guest",
+      "start_sec": 316,
+      "text": "أيا شنوة Docteur Slimen، بش نقعد نحاصر فيك أنا اليوم؟"
+    },
+    {
+      "end_sec": 321,
+      "speaker": "Slimen",
+      "start_sec": 319,
+      "text": "Très très bien! تفضل، تفضل!"
+    },
+    {
+      "end_sec": 338,
+      "speaker": "Slimen",
+      "start_sec": 322,
+      "text": "نهار اللي ما يركبني النقرس من هالـ bureau، خاصة من هالدقازة متاع وذني هاذي اللي قتلتني فيها!"
+    },
+    {
+      "end_sec": 347,
+      "speaker": "Guest",
+      "start_sec": 341,
+      "text": "حتى أنت زادة يا سليمان، مادامك قاعد في الحفرة هاذي، ها مشيتلك ما هيش بش توفى راهي!"
+    },
+    {
+      "end_sec": 355,
+      "speaker": "Slimen",
+      "start_sec": 347,
+      "text": "بلاهي وأنت تحبني نمشي وين؟ وين؟ مجبور بش نقعد هوني! الكري رخيص والدار قريبة."
+    },
+    {
+      "end_sec": 360,
+      "speaker": "Guest",
+      "start_sec": 356,
+      "text": "إي، اقعد اقتصد فيك عمر الشمع..."
+    }
+  ],
+  "scenes": [
+    {
+      "characters": [
+        "Slimen",
+        "Sboui"
+      ],
+      "end_sec": 29,
+      "location": "Slimen's clinic reception",
+      "start_sec": 0,
+      "summary_en": "Slimen greets Sboui (Fouchik) at the clinic reception and asks if anyone came looking for him. Hearing Sboui speak in a hoarse, strained voice, Slimen teases him about spending the morning smoking shisha, while Sboui complains that the troublesome client Si Chebeb nearly choked him out of his clothes—leaving Slimen relieved that Sboui didn't cost him a pack of maassel tobacco.",
+      "summary_fr": "Slimen salue Sboui (Fouchik) à l'accueil du cabinet et demande si quelqu'un l'a réclamé. Entendant la voix enrouée de Sboui, Slimen le taquine en pensant qu'il a fumé la chicha le matin, tandis que Sboui se plaint que le client Si Chebeb l'a presque étranglé, soulageant Slimen qui craignait d'avoir perdu un paquet de maassel.",
+      "tags": [
+        "Slimen",
+        "Sboui",
+        "Fouchika",
+        "shisha",
+        "maassel",
+        "hoarse voice",
+        "Si Chebeb",
+        "clinic reception",
+        "شيشة",
+        "معسل",
+        "فوشيك",
+        "chicha"
+      ],
+      "title_en": "Slimen Teases Hoarse Sboui About Shisha and Si Chebeb",
+      "title_fr": "Slimen taquine Sboui enroué à propos de la chicha et de Si Chebeb"
+    },
+    {
+      "characters": [
+        "Dalenda",
+        "Azza",
+        "Slimen",
+        "Client"
+      ],
+      "end_sec": 79,
+      "location": "Slimen's clinic reception",
+      "start_sec": 30,
+      "summary_en": "Dalenda gossips excitedly with Azza about meeting a handsome man for the first time, but they fall silent when Slimen walks in and catches them. Azza tells him it is girls' talk not meant for boys, and Slimen congratulates Dalenda on her engagement while noting he wanted to hear it directly from her rather than Sboui, before an impatient female client urges Azza to let her in and Slimen summons Si Chebeb while another client asks about the fee.",
+      "summary_fr": "Dalenda confie avec enthousiasme à Azza sa première rencontre avec un bel homme, mais elles se taisent à l'arrivée de Slimen. Azza explique qu'il s'agit d'histoires de filles, Slimen félicite Dalenda pour ses fiançailles en précisant qu'il voulait l'apprendre d'elle et non de Sboui, puis une cliente impatiente presse Azza tandis que Slimen appelle Si Chebeb et qu'un autre client demande le tarif.",
+      "tags": [
+        "Dalenda",
+        "Azza",
+        "Slimen",
+        "engagement",
+        "girls talk",
+        "gossip",
+        "fiançailles",
+        "خطبة",
+        "حكايات بنات",
+        "مبروك لدلندة",
+        "khotba"
+      ],
+      "title_en": "Dalenda's Engagement Gossip and Reception Chaos",
+      "title_fr": "Confidences de Dalenda et agitation à la réception"
+    },
+    {
+      "characters": [
+        "Azza",
+        "Dalenda",
+        "Client"
+      ],
+      "end_sec": 123,
+      "location": "Slimen's clinic reception",
+      "start_sec": 80,
+      "summary_en": "Azza remarks to Dalenda that Slimen was unusually grumpy with her that morning, and Dalenda laughs that he must be a Scorpio who stings stealthily. Azza then pauses their chat to escort the impatient female client in to see Madame Janet the fortune teller, while the male client reacts with shock to a 30-dinar fee—claiming he already spent his loan—and asks Dalenda about Madame Janet's fortune-telling visit price.",
+      "summary_fr": "Azza fait remarquer à Dalenda l'humeur maussade de Slimen ce matin, et Dalenda plaisante en disant qu'il doit être Scorpion. Azza interrompt la conversation pour faire entrer la cliente impatiente chez Madame Janet la voyante, tandis qu'un client s'étonne d'un tarif de 30 dinars et demande à Dalenda le prix d'une visite chez la voyante.",
+      "tags": [
+        "Azza",
+        "Dalenda",
+        "Madame Janet",
+        "fortune teller",
+        "Scorpio",
+        "30 dinars",
+        "loan",
+        "عرافة",
+        "برج العقرب",
+        "ثلاثين دينار",
+        "voyante",
+        "3arafa"
+      ],
+      "title_en": "Scorpio Jokes and Client Asking About Janet's Fortune-Telling Fee",
+      "title_fr": "Blagues sur le Scorpion et tarif de voyance de Madame Janet"
+    },
+    {
+      "characters": [
+        "Guest",
+        "Patient"
+      ],
+      "end_sec": 245,
+      "location": "Slimen's clinic waiting room",
+      "start_sec": 128,
+      "summary_en": "Waiting together at the clinic, Madame Fika and Sara wonder why a single consultation is taking an hour and a half; Fika defends Dalenda's professionalism and Slimen's faithfulness while Sara teases her for defending her professor out of jealousy. Fika suggests using her connections with Slimen to bypass the wait, then listens as Sara tells the soap-opera story of her hesitant fiancé Chakib, whose mother wanted him to marry her niece and opposed working women until Chakib went on a hunger strike.",
+      "summary_fr": "Dans la salle d'attente, Madame Fika et Sara s'étonnent qu'une consultation dure une heure et demie ; Fika défend le sérieux de Dalenda et l'intégrité de Slimen tandis que Sara la taquine sur sa jalousie envers son professeur. Fika propose d'utiliser ses relations avec Slimen pour accélérer le rendez-vous, puis écoute Sara raconter ses déboires avec son fiancé Chakib et sa belle-mère.",
+      "tags": [
+        "Madame Fika",
+        "Sara",
+        "Chakib",
+        "waiting room",
+        "consultation",
+        "rendez-vous",
+        "jealousy",
+        "marriage",
+        "salle d'attente",
+        "غيرة",
+        "عرس",
+        "salle d'attente cabinet"
+      ],
+      "title_en": "Waiting Room Chat: Madame Fika and Sara's Engagement Drama",
+      "title_fr": "Salle d'attente : Madame Fika et les histoires de fiançailles de Sara"
+    },
+    {
+      "characters": [
+        "Guest",
+        "Dalenda",
+        "Slimen",
+        "Sboui"
+      ],
+      "end_sec": 303,
+      "location": "Slimen's clinic reception",
+      "start_sec": 247,
+      "summary_en": "Madame Fika tells Dalenda to inform Slimen she has arrived, and Dalenda calls him on the intercom, only for Slimen to hang up and come out to greet Fika personally. Sboui makes a cheeky horn noise (\"toot toot\"), earning a scolding from Slimen for his stale jokes, before Slimen urgently asks Sboui in secret code about the \"medicine\" he sent him to buy—until Sboui slips up and reveals the pharmacist is bringing fresh zalabia pastries from Béja.",
+      "summary_fr": "Madame Fika demande à Dalenda d'annoncer son arrivée à Slimen, qui raccroche l'interphone et vient l'accueillir lui-même. Sboui fait un bruit de klaxon moqueur (« toot toot »), se faisant réprimander par Slimen pour ses blagues éculées, puis Slimen lui demande en langage codé s'il a rapporté le « médicament » — poussant Sboui à gaffer en révélant qu'il s'agit de zalabia fraîche de Béja chez le pharmacien.",
+      "tags": [
+        "Madame Fika",
+        "Dalenda",
+        "Slimen",
+        "Sboui",
+        "zalabia",
+        "Beja",
+        "medicine code",
+        "pharmacist",
+        "زلابية",
+        "باجة",
+        "دواء",
+        "zalabia beja"
+      ],
+      "title_en": "Madame Fika Arrives and Slimen's Coded Zalabia Errand with Sboui",
+      "title_fr": "Arrivée de Madame Fika et mission codée de zalabia avec Sboui"
+    },
+    {
+      "characters": [
+        "Dalenda",
+        "Client",
+        "Guest",
+        "Slimen"
+      ],
+      "end_sec": 360,
+      "location": "Slimen's clinic reception and office",
+      "start_sec": 303,
+      "summary_en": "Dalenda asks the lingering male client why he is still waiting, and he insists on seeing the fortune teller after being told earlier they do not tell fortunes when he asked about his credit. Madame Fika impatiently asks Slimen if she has to besiege him all day, so he ushers her into his office while venting that the clinic and the fortune teller next door are driving him crazy, admitting he only stays because the rent is cheap and his house is nearby.",
+      "summary_fr": "Dalenda demande au client resté à l'accueil ce qu'il attend encore, et il insiste pour voir la voyante après qu'on lui a dit ne pas faire de voyance lorsqu'il parlait de crédit. Madame Fika demande impatiemment à Slimen si elle va devoir l'assiéger toute la journée ; il la fait entrer dans son bureau tout en se plaignant du cabinet et de la voyante voisine, avouant qu'il ne reste que pour le loyer bas et la proximité de sa maison.",
+      "tags": [
+        "Dalenda",
+        "Slimen",
+        "Madame Fika",
+        "fortune teller",
+        "credit",
+        "cheap rent",
+        "clinic office",
+        "دقازة",
+        "كريدي",
+        "الكري رخيص",
+        "voyante",
+        "loyer pas cher"
+      ],
+      "title_en": "Persistent Client Wants the Fortune Teller While Slimen Complains About His Office",
+      "title_fr": "Client insistant pour la voyante et plaintes de Slimen sur son cabinet"
+    }
+  ]
+}

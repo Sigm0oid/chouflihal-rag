@@ -1,0 +1,561 @@
+{
+  "lines": [
+    {
+      "end_sec": 2,
+      "speaker": "Client",
+      "start_sec": 0,
+      "text": "أغاني ما عجبوهمش؟"
+    },
+    {
+      "end_sec": 7,
+      "speaker": "Client",
+      "start_sec": 2,
+      "text": "دقة ولا في اللي ما يحبش الفن متاعي! أنا ياللا، غناياتي يقتلوا، هبال!"
+    },
+    {
+      "end_sec": 11,
+      "speaker": "Azza",
+      "start_sec": 7,
+      "text": "إيه، كي يقتلوا بالسيف لعباد يخافوا منهم."
+    },
+    {
+      "end_sec": 17,
+      "speaker": "Client",
+      "start_sec": 11,
+      "text": "تي لا، غناياتي هبال، ريتم جديد وموزيكا جديدة وكلمات، كلمات متاع وقتنا توا."
+    },
+    {
+      "end_sec": 21,
+      "speaker": "Azza",
+      "start_sec": 17,
+      "text": "ملا مية في المية يقتلوا زادة، طبيعة يقتلوا!"
+    },
+    {
+      "end_sec": 24,
+      "speaker": "Client",
+      "start_sec": 21,
+      "text": "هاني باش نسمّعك مثلا."
+    },
+    {
+      "end_sec": 27,
+      "speaker": "Azza",
+      "start_sec": 24,
+      "text": "باهي ياللا، سمّعني."
+    },
+    {
+      "end_sec": 41,
+      "speaker": "Client",
+      "start_sec": 27,
+      "text": "هاني باش نعطيك المطلع: حبك ترشق في قلبي كالفوشيكة، خلاني، خلاني نتقلى كالبريكة."
+    },
+    {
+      "end_sec": 46,
+      "speaker": "Azza",
+      "start_sec": 41,
+      "text": "الله الله الله! زيد زيد!"
+    },
+    {
+      "end_sec": 56,
+      "speaker": "Client",
+      "start_sec": 46,
+      "text": "هاو باش نغنيهالك، اسمع اسمع، اسمع بالقدا: حبك ترشق، حبك ترشق في قلبي كالفوشيكة، شيكة شيكة شيكة."
+    },
+    {
+      "end_sec": 63,
+      "speaker": "Client",
+      "start_sec": 56,
+      "text": "خلاني نتقلى، خلاني نتقلى، خلاني نتقلى كالبريكة، ريكة ريكة ريكة."
+    },
+    {
+      "end_sec": 76,
+      "speaker": "Client",
+      "start_sec": 63,
+      "text": "كي ريتك، كي ريتك خارج مالشريكة، خلاتني نشطح، خلاتني نشطح، خلاتني نشطح على مزوود، وسيكة سيكة سيكة سيكة."
+    },
+    {
+      "end_sec": 81,
+      "speaker": "Client",
+      "start_sec": 76,
+      "text": "ريتا؟ ريت ما أحلاها لغناية؟ حتى المخرج ما حب يعمللها clip."
+    },
+    {
+      "end_sec": 85,
+      "speaker": "Azza",
+      "start_sec": 81,
+      "text": "Clip؟ باش تعمل clip؟ أمان عيش أختي نمشي نمثل معاك، جيتك بجناب ربي، نمشي نمثل معاك!"
+    },
+    {
+      "end_sec": 92,
+      "speaker": "Janet",
+      "start_sec": 85,
+      "text": "عزة! حط القهوة، وبرا امشي تفقد جا شي حد في الصالة. حط. عزة!"
+    },
+    {
+      "end_sec": 95,
+      "speaker": "Azza",
+      "start_sec": 92,
+      "text": "أمم، ياللا."
+    },
+    {
+      "end_sec": 100,
+      "speaker": "Client",
+      "start_sec": 95,
+      "text": "ووه! ماعرفتش تعملها الطفلة. حاسيلو خالتي جنات، شوفلي شوفلي."
+    },
+    {
+      "end_sec": 102,
+      "speaker": "Janet",
+      "start_sec": 100,
+      "text": "واه! تي هاك شربت التنوة اللي في قاع الفنجان."
+    },
+    {
+      "end_sec": 105,
+      "speaker": "Client",
+      "start_sec": 102,
+      "text": "لا، أنا قهوتي ما تعملش التنوة."
+    },
+    {
+      "end_sec": 108,
+      "speaker": "Janet",
+      "start_sec": 105,
+      "text": "إي مالا الفنجان كيفاش يتقرا يا للّا؟"
+    },
+    {
+      "end_sec": 115,
+      "speaker": "Client",
+      "start_sec": 108,
+      "text": "ريت ماهو خالتي جنات، قلتلكشي، هداكا خاطر ورايا التابعة."
+    },
+    {
+      "end_sec": 118,
+      "speaker": "Azza",
+      "start_sec": 115,
+      "text": "يااا، خيت عليها! والله الله يهديها."
+    },
+    {
+      "end_sec": 119,
+      "speaker": "Sboui",
+      "start_sec": 118,
+      "text": "على شكون؟"
+    },
+    {
+      "end_sec": 121,
+      "speaker": "Azza",
+      "start_sec": 119,
+      "text": "تي ددو لندا!"
+    },
+    {
+      "end_sec": 123,
+      "speaker": "Sboui",
+      "start_sec": 121,
+      "text": "شعملتلك زادة؟"
+    },
+    {
+      "end_sec": 129,
+      "speaker": "Azza",
+      "start_sec": 123,
+      "text": "بربي كيفاش تخرج، وتخليك وحدك، ياخي ما تخافش عليك؟"
+    },
+    {
+      "end_sec": 133,
+      "speaker": "Sboui",
+      "start_sec": 129,
+      "text": "توا شنوة عزة؟ خي ما نسيتاش الحكاية؟"
+    },
+    {
+      "end_sec": 134,
+      "speaker": "Azza",
+      "start_sec": 133,
+      "text": "آنا حكاية؟"
+    },
+    {
+      "end_sec": 136,
+      "speaker": "Sboui",
+      "start_sec": 134,
+      "text": "الحكاية متاع بكري!"
+    },
+    {
+      "end_sec": 137,
+      "speaker": "Azza",
+      "start_sec": 136,
+      "text": "ما فهمتش؟"
+    },
+    {
+      "end_sec": 140,
+      "speaker": "Sboui",
+      "start_sec": 137,
+      "text": "لا، أمم، اسبوع، اسبوع، سربتي، سربتي..."
+    },
+    {
+      "end_sec": 146,
+      "speaker": "Azza",
+      "start_sec": 140,
+      "text": "آيا الحمد لله يا ربي، هاو الـ garde-corps متاعك جا، هكا نجم نمشي وأنا متهنية عليك."
+    },
+    {
+      "end_sec": 150,
+      "speaker": "Beji",
+      "start_sec": 146,
+      "text": "شبالها خطيبتك؟ واش تقصد؟"
+    },
+    {
+      "end_sec": 160,
+      "speaker": "Sboui",
+      "start_sec": 150,
+      "text": "بربي زيدني يا باجي، ماك الحكاية متاع صبيعي ويرح في عين... قال شنوة أنا خواف وما عنديش قليب."
+    },
+    {
+      "end_sec": 165,
+      "speaker": "Beji",
+      "start_sec": 160,
+      "text": "عجب! كي يبدأ الواحد مسالم، وحادد روحه، يولي خواف عندهم؟"
+    },
+    {
+      "end_sec": 175,
+      "speaker": "Sboui",
+      "start_sec": 165,
+      "text": "ريت ماهو، ريت يا باجي، على خاطرني داخل بابوشتي أنا! تعرف باجي، من هاكا يشتهيوني عرود أنا مسيّب، واللي متعدي في الـ couloir نشابك فيه!"
+    },
+    {
+      "end_sec": 186,
+      "speaker": "Beji",
+      "start_sec": 175,
+      "text": "لا، لا، لا يا صبوح، مش باهي. اسمع، عندي فكرة هايلة، هايلة برشا، باش تكبرك في عينين لالا عزة متاعك."
+    },
+    {
+      "end_sec": 190,
+      "speaker": "Sboui",
+      "start_sec": 186,
+      "text": "آه قلي باجي، احكيلي فيسع شنو هي الحكاية!"
+    },
+    {
+      "end_sec": 201,
+      "speaker": "Sboui",
+      "start_sec": 190,
+      "text": "آي يا باجي، كمّل الدبارة عيشك!"
+    },
+    {
+      "end_sec": 208,
+      "speaker": "Beji",
+      "start_sec": 201,
+      "text": "أخطى عليا الحانوت، تو نكملوا حكايتنا غادي، براحتنا، وما يتمقصص علينا حد."
+    },
+    {
+      "end_sec": 211,
+      "speaker": "Sboui",
+      "start_sec": 208,
+      "text": "إي، خير، خير."
+    },
+    {
+      "end_sec": 217,
+      "speaker": "Dalenda",
+      "start_sec": 211,
+      "text": "السبوعي! ما تحبش المرة هادي نعملك assurance؟"
+    },
+    {
+      "end_sec": 219,
+      "speaker": "Sboui",
+      "start_sec": 217,
+      "text": "Assurance لواش؟"
+    },
+    {
+      "end_sec": 223,
+      "speaker": "Dalenda",
+      "start_sec": 219,
+      "text": "واه، ياخي لتوا ما شعتش من دباير الباجي؟"
+    },
+    {
+      "end_sec": 231,
+      "speaker": "Sboui",
+      "start_sec": 223,
+      "text": "أصبر ددو! رد بالك هداكا راهو الباجي صاحبي، ما نحبش شكون يتدخل بيني أنا وياه! Ça va؟"
+    },
+    {
+      "end_sec": 236,
+      "speaker": "Zina",
+      "start_sec": 233,
+      "text": "صباح الخير أختي فضيلة."
+    },
+    {
+      "end_sec": 239,
+      "speaker": "Fadhila",
+      "start_sec": 236,
+      "text": "نهارك دقلة وحليب ولفتي."
+    },
+    {
+      "end_sec": 242,
+      "speaker": "Zina",
+      "start_sec": 239,
+      "text": "أمي فضيلة، أيا تمشي معانا للمعرض؟"
+    },
+    {
+      "end_sec": 250,
+      "speaker": "Janet",
+      "start_sec": 242,
+      "text": "آه، للّا فضيلة! المعرض هادا فيه يجي خمسين بلاد، والسلعة أشكال وألوان."
+    },
+    {
+      "end_sec": 254,
+      "speaker": "Fadhila",
+      "start_sec": 250,
+      "text": "إي يامّا أنا مازلت ما طيبتش الفطور."
+    },
+    {
+      "end_sec": 257,
+      "speaker": "Janet",
+      "start_sec": 254,
+      "text": "تي يا بنتي، أتو ناخدوا كاسكروتات."
+    },
+    {
+      "end_sec": 264,
+      "speaker": "Fadhila",
+      "start_sec": 257,
+      "text": "يا خي أنا نتكلم علينا إحنا؟ تي أنا على فطور سليمان والسبوعي وبنياتك زادة!"
+    },
+    {
+      "end_sec": 271,
+      "speaker": "Zina",
+      "start_sec": 264,
+      "text": "أتو يسخنوا البايت. وكانك عالبنات، عطيتهم باش يفطروا لبرا، مو عندهم semaine bloquée."
+    },
+    {
+      "end_sec": 277,
+      "speaker": "Fadhila",
+      "start_sec": 271,
+      "text": "تكلم بجدك؟ ما تعرفش اللي راجلك ما ياكلش البايت؟"
+    },
+    {
+      "end_sec": 283,
+      "speaker": "Janet",
+      "start_sec": 277,
+      "text": "ومنين تعرف هي أختي فضيلة؟ الله يهديك، في عمرها طيبتله المغبون؟"
+    },
+    {
+      "end_sec": 284,
+      "speaker": "Fadhila",
+      "start_sec": 283,
+      "text": "أمك!"
+    },
+    {
+      "end_sec": 285,
+      "speaker": "Zina",
+      "start_sec": 284,
+      "text": "ماما!"
+    },
+    {
+      "end_sec": 289,
+      "speaker": "Janet",
+      "start_sec": 285,
+      "text": "نفدلك عليك زينوبتي."
+    },
+    {
+      "end_sec": 299,
+      "speaker": "Janet",
+      "start_sec": 289,
+      "text": "وأنت زادة أختي فضيلة، بربي يزي عاد من التدليل. أنت ولادك راهم كبروا ولاو رجال، شنوة هادا؟ وبرا نهار تسخنوا البايت، c'est pas la fin du monde!"
+    },
+    {
+      "end_sec": 306,
+      "speaker": "Zina",
+      "start_sec": 299,
+      "text": "تي هايا عاد أمي فضيلة، تعرف، والله تنجم تلقى حاجات حلوين لجهاز عزة."
+    },
+    {
+      "end_sec": 308,
+      "speaker": "Fadhila",
+      "start_sec": 306,
+      "text": "زعمة؟"
+    },
+    {
+      "end_sec": 318,
+      "speaker": "Fadhila",
+      "start_sec": 308,
+      "text": "برا تفاهم أنت وراجلك الساعة عالفطور، وقلّه زادة اللي أنت وأمك لحيتوا عليا وكركرتوني بالسيف للمعرض."
+    },
+    {
+      "end_sec": 322,
+      "speaker": "Janet",
+      "start_sec": 318,
+      "text": "أوه، تي فاش قام هالـ scénario كله أختي فضيلة؟"
+    },
+    {
+      "end_sec": 331,
+      "speaker": "Zina",
+      "start_sec": 322,
+      "text": "تي لا عاد يا أمي، باش كان سليمان تغش عالفطور، يعرف على شكون يلوم! مش هكا يا أمي فضيلة؟"
+    },
+    {
+      "end_sec": 334,
+      "speaker": "Fadhila",
+      "start_sec": 331,
+      "text": "يزي زينوبة!"
+    },
+    {
+      "end_sec": 341,
+      "speaker": "Slimen",
+      "start_sec": 335,
+      "text": "Oui دلندة؟ زينب مرتي؟ عدّيهالي."
+    },
+    {
+      "end_sec": 344,
+      "speaker": "Slimen",
+      "start_sec": 341,
+      "text": "Oui زينب؟"
+    },
+    {
+      "end_sec": 346,
+      "speaker": "Slimen",
+      "start_sec": 344,
+      "text": "ماشية للمعرض؟"
+    },
+    {
+      "end_sec": 348,
+      "speaker": "Slimen",
+      "start_sec": 346,
+      "text": "برا، ما يسالش."
+    },
+    {
+      "end_sec": 351,
+      "speaker": "Slimen",
+      "start_sec": 348,
+      "text": "شنوة شنوة؟ نسخن البايت؟"
+    },
+    {
+      "end_sec": 354,
+      "speaker": "Slimen",
+      "start_sec": 351,
+      "text": "يا خي شبيها أمي ما حضرت حتى شي؟"
+    },
+    {
+      "end_sec": 357,
+      "speaker": "Slimen",
+      "start_sec": 354,
+      "text": "باهي باهي للّا باهي، d'accord."
+    },
+    {
+      "end_sec": 360,
+      "speaker": "Slimen",
+      "start_sec": 357,
+      "text": "كيفاش توا؟ باش ترسيلي أنا؟ ... علاش لا؟"
+    }
+  ],
+  "scenes": [
+    {
+      "characters": [
+        "Client",
+        "Azza",
+        "Janet"
+      ],
+      "end_sec": 115,
+      "location": "Janet's house",
+      "start_sec": 0,
+      "summary_en": "A female client visiting Janet's home for fortune-telling enthusiastically sings her original Tunisian pop song about love hitting like firecrackers (\"فوشيكة\") and dancing to mezoued, boasting that a director wants to film a music video clip. Azza excitedly begs to star in the clip before Janet scolds her to set down the coffee and check the waiting room. When the client asks Janet to read her coffee cup, Janet complains that she drank all the coffee grounds (\"التنوة\") at the bottom, which the client blames on bad luck (\"التابعة\").",
+      "summary_fr": "Une cliente venue consulter Janet chante avec enthousiasme sa chanson tunisienne originale comparant l'amour à des pétards et mentionne qu'un réalisateur veut lui tourner un clip, suscitant l'envie d'Azza qui demande à jouer dedans. Janet réprimande Azza et l'envoie servir le café et vérifier le salon d'attente. Lorsque la cliente demande à Janet de lire son avenir dans la tasse, Janet remarque qu'elle a bu tout le marc de café, ce que la cliente attribue au mauvais œil.",
+      "tags": [
+        "Choufli Hal",
+        "Janet",
+        "Azza",
+        "fortune telling",
+        "coffee cup reading",
+        "Tunisian song",
+        "music video clip",
+        "شوفلي حل",
+        "قراءة الفنجان",
+        "خالتي جنات",
+        "عزة",
+        "التنوة",
+        "فوشيكة",
+        "mezoued",
+        "choufli hal clip"
+      ],
+      "title_en": "Client Sings Her New Song and Asks Janet for a Coffee Cup Reading",
+      "title_fr": "Une cliente chante sa chanson et demande à Janet de lire sa tasse de café"
+    },
+    {
+      "characters": [
+        "Azza",
+        "Sboui",
+        "Beji",
+        "Dalenda"
+      ],
+      "end_sec": 231,
+      "location": "Slimen's clinic reception",
+      "start_sec": 115,
+      "summary_en": "At Slimen's clinic reception, Azza complains about Dalenda leaving Sboui alone and sarcastically mocks Sboui when Beji arrives, calling Beji his bodyguard (\"garde-corps\"). Sboui vents to Beji that Azza considers him a coward who avoids fights in the corridor, prompting Beji to whisper a scheme to make Sboui look heroic in Azza's eyes and invite him outside the clinic (\"الحانوت\") to plan in private. Dalenda jokes whether Sboui wants to buy insurance against Beji's schemes, and Sboui defends his friend Beji.",
+      "summary_fr": "À la réception du cabinet de Slimen, Azza reproche à Dalenda de laisser Sboui seul et taquine Sboui en qualifiant Beji de son garde-corps à son arrivée. Sboui se plaint à Beji qu'Azza le traite de lâche parce qu'il reste calme, et Beji lui souffle un plan pour le valoriser aux yeux d'Azza avant de l'emmener hors du cabinet pour discuter librement. Dalenda propose avec ironie à Sboui de prendre une assurance contre les plans de Beji, mais Sboui défend son ami.",
+      "tags": [
+        "Sboui",
+        "Beji",
+        "Azza",
+        "Dalenda",
+        "Slimen clinic",
+        "Beji scheme",
+        "garde-corps",
+        "assurance",
+        "السبوعي",
+        "الباجي",
+        "عزة",
+        "دلندة",
+        "دباير الباجي",
+        "choufli hal sboui beji"
+      ],
+      "title_en": "Beji Concocts a Plan to Prove Sboui's Bravery to Azza",
+      "title_fr": "Beji propose un plan pour prouver le courage de Sboui à Azza"
+    },
+    {
+      "characters": [
+        "Zina",
+        "Fadhila",
+        "Janet"
+      ],
+      "end_sec": 334,
+      "location": "Fadhila's house",
+      "start_sec": 233,
+      "summary_en": "Zina and Janet persuade Fadhila to join them at a large international fair featuring goods from 50 countries, noting she might find nice items for Azza's wedding trousseau (\"جهاز عزة\"). Fadhila worries about lunch for Slimen, Sboui, and the daughters, but Zina explains the girls are on \"semaine bloquée\" eating out and the men can heat up leftovers (\"البايت\"). Fadhila reluctantly agrees while teasingly instructing Zina to tell Slimen that she and Janet dragged her there by force so he knows whom to blame.",
+      "summary_fr": "Zina et Janet convainquent Fadhila de les accompagner à une grande foire regroupant cinquante pays, en évoquant la possibilité de trouver de belles pièces pour le trousseau de mariage d'Azza. Fadhila s'inquiète du déjeuner de Slimen, Sboui et des filles, mais Zina lui assure que les filles mangent dehors pendant leur semaine bloquée et que les hommes peuvent réchauffer les restes. Fadhila accepte finalement à condition que Zina explique à Slimen qu'elles l'ont entraînée de force.",
+      "tags": [
+        "Fadhila",
+        "Zina",
+        "Janet",
+        "international fair",
+        "trousseau",
+        "leftovers",
+        "semaine bloquée",
+        "فضيلة",
+        "زينة",
+        "جنات",
+        "المعرض",
+        "البايت",
+        "جهاز عزة",
+        "choufli hal maaredh"
+      ],
+      "title_en": "Zina and Janet Convince Fadhila to Visit the Fair and Leave Leftovers",
+      "title_fr": "Zina et Janet convainquent Fadhila d'aller à la foire et de laisser les restes"
+    },
+    {
+      "characters": [
+        "Slimen"
+      ],
+      "end_sec": 360,
+      "location": "Slimen's office",
+      "start_sec": 335,
+      "summary_en": "In his clinic office, Slimen asks Dalenda to put through a phone call from his wife Zina. Zina informs him she is heading to the fair and tells him to heat up leftovers for lunch, leaving Slimen surprised that his mother Fadhila did not cook anything. After hanging up with a reluctant \"d'accord\", Slimen wonders aloud if handling lunch has fallen on him and concludes \"why not\".",
+      "summary_fr": "Dans son bureau, Slimen demande à Dalenda de lui passer l'appel de sa femme Zina. Zina l'informe qu'elle part à la foire et lui demande de réchauffer les restes pour le déjeuner, ce qui étonne Slimen qui s'attendait à ce que sa mère Fadhila prépare le repas. Après avoir raccroché à contrecœur, il se demande s'il va devoir s'en charger lui-même et finit par se dire pourquoi pas.",
+      "tags": [
+        "Slimen",
+        "Zina phone call",
+        "lunch leftovers",
+        "clinic office",
+        "سليمان",
+        "زينب",
+        "البايت",
+        "المعرض",
+        "choufli hal slimen office",
+        "d'accord",
+        "تلفون زينة"
+      ],
+      "title_en": "Slimen Learns on the Phone That He Must Heat Up Leftovers for Lunch",
+      "title_fr": "Slimen apprend au téléphone qu'il devra réchauffer les restes pour le déjeuner"
+    }
+  ]
+}

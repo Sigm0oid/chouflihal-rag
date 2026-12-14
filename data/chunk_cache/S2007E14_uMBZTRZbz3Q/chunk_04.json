@@ -1,0 +1,535 @@
+{
+  "lines": [
+    {
+      "end_sec": 3,
+      "speaker": "Unknown",
+      "start_sec": 0,
+      "text": "... الموعد. سبوعي، فين ماشي؟"
+    },
+    {
+      "end_sec": 5,
+      "speaker": "Sboui",
+      "start_sec": 3,
+      "text": "توا نرجع، توا نرجع."
+    },
+    {
+      "end_sec": 9,
+      "speaker": "Slimen",
+      "start_sec": 5,
+      "text": "إش تحس في روحك توا بعد الـ séance الأولى والثانية، آه؟"
+    },
+    {
+      "end_sec": 15,
+      "speaker": "Patient",
+      "start_sec": 9,
+      "text": "لا الحمد لله، بارك الله، فمة فرق كبير برشا يا دكتور الأكحل."
+    },
+    {
+      "end_sec": 22,
+      "speaker": "Slimen",
+      "start_sec": 16,
+      "text": "أي باهي. مالا نبداو test جديد متاع الذاكرة."
+    },
+    {
+      "end_sec": 28,
+      "speaker": "Patient",
+      "start_sec": 22,
+      "text": "حاضر، حاضر يا دكتور الأصفر، voilà."
+    },
+    {
+      "end_sec": 33,
+      "speaker": "Slimen",
+      "start_sec": 29,
+      "text": "تتذكّرشي إش عملت نهار السبت؟"
+    },
+    {
+      "end_sec": 38,
+      "speaker": "Patient",
+      "start_sec": 33,
+      "text": "آه، مشيت للمسرح... آه؟ لا لا، مشيت للسينما."
+    },
+    {
+      "end_sec": 47,
+      "speaker": "Patient",
+      "start_sec": 39,
+      "text": "شفت فيلم متاع شسمو، النوري بوغدير، voilà."
+    },
+    {
+      "end_sec": 50,
+      "speaker": "Slimen",
+      "start_sec": 48,
+      "text": "وشسمو الفيلم؟"
+    },
+    {
+      "end_sec": 56,
+      "speaker": "Patient",
+      "start_sec": 50,
+      "text": "الفيلم إسمو عصفور من ذهب."
+    },
+    {
+      "end_sec": 59,
+      "speaker": "Slimen",
+      "start_sec": 57,
+      "text": "وشكون يمثّل فيه؟"
+    },
+    {
+      "end_sec": 67,
+      "speaker": "Patient",
+      "start_sec": 59,
+      "text": "إيهيه هههه، ظاهرلي رؤوف الجبالي، فاطمة نور الدين،"
+    },
+    {
+      "end_sec": 75,
+      "speaker": "Patient",
+      "start_sec": 67,
+      "text": "وكان صدّقني ربي، كان صدّقني ربي كمال الهداوي... voilà."
+    },
+    {
+      "end_sec": 79,
+      "speaker": "Slimen",
+      "start_sec": 76,
+      "text": "باهي سيدي، إش علينا في نهار السبت."
+    },
+    {
+      "end_sec": 83,
+      "speaker": "Patient",
+      "start_sec": 79,
+      "text": "أما سبت دكتور الأزرق؟"
+    },
+    {
+      "end_sec": 89,
+      "speaker": "Slimen",
+      "start_sec": 85,
+      "text": "تتذكّرشي إش فطرت نهار الأحد في دارك؟"
+    },
+    {
+      "end_sec": 95,
+      "speaker": "Patient",
+      "start_sec": 89,
+      "text": "يا طاجين جبن، يا طاجين معدنوس... لا لا، ملوخية."
+    },
+    {
+      "end_sec": 99,
+      "speaker": "Slimen",
+      "start_sec": 95,
+      "text": "باهي، ما تتذكّرش إسم الـ madame؟"
+    },
+    {
+      "end_sec": 101,
+      "speaker": "Patient",
+      "start_sec": 99,
+      "text": "أما madame؟"
+    },
+    {
+      "end_sec": 103,
+      "speaker": "Slimen",
+      "start_sec": 101,
+      "text": "Cher confrère."
+    },
+    {
+      "end_sec": 109,
+      "speaker": "Guest",
+      "start_sec": 104,
+      "text": "سامحني أختي العزيزة، ظاهرلي فيك طالعة لدار الديامونتا، مش هكا؟"
+    },
+    {
+      "end_sec": 113,
+      "speaker": "Client",
+      "start_sec": 109,
+      "text": "إيه، علاش؟ إش بيك؟ شنو فمة؟"
+    },
+    {
+      "end_sec": 122,
+      "speaker": "Guest",
+      "start_sec": 114,
+      "text": "شوف أختي العزيزة، أنا نخدم في الحانوت هاذي، ونعرف خالتك الديامونتا من قبل ما تجيب حتى بنتها."
+    },
+    {
+      "end_sec": 128,
+      "speaker": "Guest",
+      "start_sec": 122,
+      "text": "كان تسمع كلامي، فك عليك منها. أنت بنية باهية، ونخافك لا تحصل كيما حصل معاها خويا."
+    },
+    {
+      "end_sec": 132,
+      "speaker": "Client",
+      "start_sec": 128,
+      "text": "نحصل؟ علاش، إش فمة؟"
+    },
+    {
+      "end_sec": 137,
+      "speaker": "Guest",
+      "start_sec": 132,
+      "text": "تو استنى وتوا تشوف. سبوعي! يعيش خويا!"
+    },
+    {
+      "end_sec": 144,
+      "speaker": "Guest",
+      "start_sec": 138,
+      "text": "تضحك؟ ما تضحكش أختي، حتى تسمعو إش باش يحكيلك."
+    },
+    {
+      "end_sec": 147,
+      "speaker": "Client",
+      "start_sec": 144,
+      "text": "سامحني، ما قصدتش."
+    },
+    {
+      "end_sec": 153,
+      "speaker": "Guest",
+      "start_sec": 147,
+      "text": "سبوعي، اقعد خويا، واحكيلها إش عملت فيك خالتك الديامونتا. من هوني، من هوني، هايكا."
+    },
+    {
+      "end_sec": 164,
+      "speaker": "Sboui",
+      "start_sec": 154,
+      "text": "نهار صبحو عينيا حمر وياكلو فيا، قلت نمشي لخالتي الديامونتا، عرّافة عيلة أباً عن جد."
+    },
+    {
+      "end_sec": 169,
+      "speaker": "Guest",
+      "start_sec": 164,
+      "text": "سمعتو إش قالك؟ أباً عن جد، معناتها عِشرة. كمّل احكيلها يا سبوعي."
+    },
+    {
+      "end_sec": 174,
+      "speaker": "Sboui",
+      "start_sec": 169,
+      "text": "إيه، كي مشيتلها، direct قطّرتلي الزيت في عينيا."
+    },
+    {
+      "end_sec": 177,
+      "speaker": "Guest",
+      "start_sec": 174,
+      "text": "الزيت، على خاطر هي تداوي بالزيت."
+    },
+    {
+      "end_sec": 184,
+      "speaker": "Sboui",
+      "start_sec": 178,
+      "text": "في الأول الحق نفعني، أما من غدوة صبحت ما نراش بالكل."
+    },
+    {
+      "end_sec": 189,
+      "speaker": "Client",
+      "start_sec": 185,
+      "text": "يا لطيف! ساعة عويناتو زرق يشرّو."
+    },
+    {
+      "end_sec": 192,
+      "speaker": "Client",
+      "start_sec": 189,
+      "text": "إيه، ومن بعد؟"
+    },
+    {
+      "end_sec": 200,
+      "speaker": "Guest",
+      "start_sec": 192,
+      "text": "هذا هو، قعدنا شهرين نحوسو، حتى لين دلّونا على عرّافتنا الجديدة، خالتي جنات، الله يرحم والديها!"
+    },
+    {
+      "end_sec": 206,
+      "speaker": "Guest",
+      "start_sec": 200,
+      "text": "مـ الـ visite الأولى رجّعتلو نظرو. Bon، قعد شوية حول، ها قاتلنا اليوم باش تنحيهولو إن شاء الله يا ربي."
+    },
+    {
+      "end_sec": 211,
+      "speaker": "Sboui",
+      "start_sec": 207,
+      "text": "هيا نوضي نمشيو لخالتي جنات ماعادش بكري!"
+    },
+    {
+      "end_sec": 218,
+      "speaker": "Client",
+      "start_sec": 212,
+      "text": "اسمع خويا، أنت عملت مزية كي نصحتني، كمّلها وخليني ندخل لخالتي جنات قبل، وراس خويا مزروبة."
+    },
+    {
+      "end_sec": 222,
+      "speaker": "Guest",
+      "start_sec": 218,
+      "text": "أختي العزيزة، ماهو حتى هو يمرج فيا ومزروب، إش باش نقولك."
+    },
+    {
+      "end_sec": 227,
+      "speaker": "Client",
+      "start_sec": 222,
+      "text": "أمالا برّى ما تبطاش عليا. آخر برطمان على يدك اليمين؟ Merci عليك."
+    },
+    {
+      "end_sec": 231,
+      "speaker": "Guest",
+      "start_sec": 228,
+      "text": "سبوعي، حصلت في المنداف!"
+    },
+    {
+      "end_sec": 235,
+      "speaker": "Sboui",
+      "start_sec": 231,
+      "text": "وياك! ههه أعطيني شطر الـ 10 آلاف!"
+    },
+    {
+      "end_sec": 237,
+      "speaker": "Guest",
+      "start_sec": 235,
+      "text": "أما 10 آلاف؟"
+    },
+    {
+      "end_sec": 243,
+      "speaker": "Sboui",
+      "start_sec": 237,
+      "text": "وياك ما تنساش! راني أحول!"
+    },
+    {
+      "end_sec": 249,
+      "speaker": "Guest",
+      "start_sec": 244,
+      "text": "دقيقة هاني راجعتلك. حس! ما تمدّش بزايد قهوة، الوليدات بدات تهز الوقت..."
+    },
+    {
+      "end_sec": 252,
+      "speaker": "Unknown",
+      "start_sec": 249,
+      "text": "يا نانا! ساعة مش حرام علينا نفكّو قسم المرأة؟"
+    },
+    {
+      "end_sec": 256,
+      "speaker": "Guest",
+      "start_sec": 252,
+      "text": "شكون اللي يفك في قسم صاحبو؟ أنا ولا هي اللي جاية تحكحك فيا في بلاصتي؟ لف لف روحك لف!"
+    },
+    {
+      "end_sec": 261,
+      "speaker": "Guest",
+      "start_sec": 256,
+      "text": "إيه، تفضل ارتاح شوية في الصالة توا يجي شكون يلهى بيك."
+    },
+    {
+      "end_sec": 264,
+      "speaker": "Client",
+      "start_sec": 261,
+      "text": "بارك الله فيك يعيش خويا، ربي يفضلك."
+    },
+    {
+      "end_sec": 268,
+      "speaker": "Sboui",
+      "start_sec": 264,
+      "text": "OK يا ربي، الأمور بدات تتنظم، ههه..."
+    },
+    {
+      "end_sec": 272,
+      "speaker": "Guest",
+      "start_sec": 268,
+      "text": "يا عمّي، علاه باش نقلبك يانا؟ استنى، استنى."
+    },
+    {
+      "end_sec": 276,
+      "speaker": "Guest",
+      "start_sec": 272,
+      "text": "سبوعي! حضّر روحك فمة حفلة، ظاهرلي شكون طالع في الدروج!"
+    },
+    {
+      "end_sec": 281,
+      "speaker": "Sboui",
+      "start_sec": 276,
+      "text": "قلّي إش لازمنا نعملو، نعرف نمثّل ولا لا؟ في وقتو توا يا سبوعي!"
+    },
+    {
+      "end_sec": 289,
+      "speaker": "Sboui",
+      "start_sec": 281,
+      "text": "توا تشوف، تمثيل بالشخصية، كي نبدأ مدقدق هكاكا، وكل شي عليا بالعقل... آه عينيا توجع فيا وما نراش..."
+    },
+    {
+      "end_sec": 296,
+      "speaker": "Sboui",
+      "start_sec": 289,
+      "text": "شو هاذي؟ آييي! ويا عينيا آييي! ربي يهديك يا الديامونتا! صبّيتلي الزيت في عينيا!"
+    },
+    {
+      "end_sec": 300,
+      "speaker": "Slimen",
+      "start_sec": 296,
+      "text": "خويا؟ سبوعي؟ شكون صبّلك الزيت في عينيك، قلّي شكون؟"
+    },
+    {
+      "end_sec": 303,
+      "speaker": "Sboui",
+      "start_sec": 300,
+      "text": "آه... مش قاصدك عليا ههه!"
+    },
+    {
+      "end_sec": 308,
+      "speaker": "Slimen",
+      "start_sec": 303,
+      "text": "بربي قولولي إش قاعدين تعملو؟"
+    },
+    {
+      "end_sec": 311,
+      "speaker": "Guest",
+      "start_sec": 308,
+      "text": "لا حتى شي عرفي، سبوعي يفدلك ورا..."
+    },
+    {
+      "end_sec": 316,
+      "speaker": "Slimen",
+      "start_sec": 311,
+      "text": "يفدلك؟ هاذي تسمّى تفدليك؟ صحّيت يا سي الشباب، والله طيّحتلي قلبي!"
+    },
+    {
+      "end_sec": 321,
+      "speaker": "Slimen",
+      "start_sec": 316,
+      "text": "بربي قلّي، شكون دبّر عليك؟ ما تقوليش فوشيكة، آه؟"
+    },
+    {
+      "end_sec": 323,
+      "speaker": "Sboui",
+      "start_sec": 321,
+      "text": "آه... إيه هو."
+    },
+    {
+      "end_sec": 329,
+      "speaker": "Slimen",
+      "start_sec": 323,
+      "text": "كالعادة! مسيّب في الخدمة وقاعد تستنبط في العمايل! برا امشي لبيتك جيبلي الكردونة متاع l'état،"
+    },
+    {
+      "end_sec": 333,
+      "speaker": "Slimen",
+      "start_sec": 329,
+      "text": "فمة شكون شرقلك صاحبي متاع الحومة، عشية زرقاء متاع خدمة تستنّى فيا."
+    },
+    {
+      "end_sec": 339,
+      "speaker": "Guest",
+      "start_sec": 333,
+      "text": "إيه فزّي! اطلع بيهم، اطلع بيهم! صبّي العرفي، حرّمتنا من خبيزة باردة يا سبوعي!"
+    },
+    {
+      "end_sec": 346,
+      "speaker": "Sboui",
+      "start_sec": 339,
+      "text": "أمان أمان في وجهك! مالا هو عرفك باش يخدم العشية، وأنت برا لوّج أكاكا بش يديرلك دور الضحية الأعور، ههه! لا محسوب..."
+    },
+    {
+      "end_sec": 359,
+      "speaker": "Slimen",
+      "start_sec": 355,
+      "text": "الله يعينك يا الباجي!"
+    }
+  ],
+  "scenes": [
+    {
+      "characters": [
+        "Slimen",
+        "Sboui",
+        "Patient",
+        "Unknown"
+      ],
+      "end_sec": 103,
+      "location": "Slimen's clinic",
+      "start_sec": 0,
+      "summary_en": "After Sboui hurries out of the clinic reception, Slimen conducts a new memory test on a male patient following two therapy séances. The patient repeatedly confuses Slimen Labiadh's name with other colors (\"Dr. Lakhal\", \"Dr. Lasfar\", \"Dr. Lazrak\"), mixes up Tunisian film directors and titles (\"Nouri Boughdir\" and \"Asfour Men Dhab\"), recalls eating mloukhiya on Sunday, and completely forgets his wife's name, leaving Slimen exasperated.",
+      "summary_fr": "Après que Sboui s'est éclipsé de l'accueil du cabinet, Slimen fait passer un nouveau test de mémoire à un patient après deux séances. Le patient confond sans cesse le nom de Slimen Labiadh avec d'autres couleurs (« Dr Lakhal », « Dr Lasfar », « Dr Lazrak »), mélange des noms de cinéastes et de films tunisiens, se souvient d'avoir mangé de la mloukhiya dimanche, mais oublie totalement le prénom de sa femme.",
+      "tags": [
+        "Slimen",
+        "memory test",
+        "clinic",
+        "séance",
+        "patient",
+        "comedy",
+        "ملوخية",
+        "دكتور الأكحل",
+        "test de mémoire",
+        "test متاع الذاكرة",
+        "Choufli Hal",
+        "test dhkira"
+      ],
+      "title_en": "Memory test gone wrong at Slimen's clinic",
+      "title_fr": "Test de mémoire raté au cabinet de Slimen"
+    },
+    {
+      "characters": [
+        "Sboui",
+        "Guest",
+        "Client",
+        "Unknown"
+      ],
+      "end_sec": 264,
+      "location": "Building hallway and shop near Janet's",
+      "start_sec": 104,
+      "summary_en": "In the building hallway near the fortune tellers, a shopkeeper woman called Nana intercepts a female client heading up to Diamanta and warns her away. She calls over Sboui, who puts on a dramatic act claiming Diamanta poured olive oil in his eyes and blinded him until Khalti Janet restored his sight on the first visit. Convinced, the client heads to Janet's apartment instead, while Sboui demands half of the 10,000-millime kickback and Nana brushes off her helper's guilt about stealing Diamanta's livelihood.",
+      "summary_fr": "Dans le couloir près des voyantes, une commerçante appelée Nana intercepte une cliente qui monte chez Diamanta et la dissuade d'y aller. Avec la complicité de Sboui, qui prétend que Diamanta lui a mis de l'huile dans les yeux et que Khalti Janet l'a guéri dès la première visite, elles redirigent la cliente vers Janet. Sboui réclame ensuite sa part de la commission de 10 000 millimes.",
+      "tags": [
+        "Sboui",
+        "Janet",
+        "fortune teller",
+        "scam",
+        "olive oil",
+        "الديامونتا",
+        "خالتي جنات",
+        "الزيت في عينيا",
+        "عرافة",
+        "voyante",
+        "arnac",
+        "sboui a3war"
+      ],
+      "title_en": "Sboui and Nana steer a fortune-teller client to Janet",
+      "title_fr": "Sboui et Nana détournent une cliente vers Khalti Janet"
+    },
+    {
+      "characters": [
+        "Slimen",
+        "Sboui",
+        "Guest"
+      ],
+      "end_sec": 346,
+      "location": "Building hallway near Janet's",
+      "start_sec": 264,
+      "summary_en": "Hearing footsteps on the stairs, Nana alerts Sboui to put on his blind-victim act again for the next arrival. Sboui loudly cries out that Diamanta poured oil in his eyes, only to discover it is his brother Slimen standing right in front of him. Sboui awkwardly claims it was a joke, and Slimen scolds him for slacking off with Fouchika and sends him to fetch a box of files, leaving Nana complaining that Slimen ruined their easy money.",
+      "summary_fr": "En entendant quelqu'un monter les escaliers, Nana prévient Sboui de rejouer son numéro d'aveugle. Sboui crie que Diamanta lui a versé de l'huile dans les yeux avant de réaliser que le nouvel arrivant est son frère Slimen. Gêné, Sboui prétend plaisanter, mais Slimen le réprimande et l'envoie chercher un carton de dossiers, au grand dam de Nana.",
+      "tags": [
+        "Slimen",
+        "Sboui",
+        "Fouchika",
+        "prank busted",
+        "خبيزة باردة",
+        "فوشيكة",
+        "الديامونتا",
+        "تمثيل",
+        "dossier",
+        "carton l'état",
+        "sboui w slimen",
+        "fahma w zina"
+      ],
+      "title_en": "Slimen catches Sboui faking blindness on the stairs",
+      "title_fr": "Slimen surprend Sboui en train de simuler la cécité"
+    },
+    {
+      "characters": [
+        "Slimen",
+        "Beji"
+      ],
+      "end_sec": 359,
+      "location": "House entrance",
+      "start_sec": 355,
+      "summary_en": "At the very end of the audio chunk, Slimen greets Beji warmly, wishing him strength as he arrives to see him working.",
+      "summary_fr": "À la toute fin de l'extrait, Slimen salue chaleureusement Béji et lui souhaite bon courage.",
+      "tags": [
+        "Slimen",
+        "Beji",
+        "greeting",
+        "الباجي",
+        "الله يعينك يا الباجي",
+        "bonjour",
+        "beji matrix",
+        "choufli hal"
+      ],
+      "title_en": "Slimen greets Beji at the end of the chunk",
+      "title_fr": "Slimen salue Béji à la fin de l'extrait"
+    }
+  ]
+}

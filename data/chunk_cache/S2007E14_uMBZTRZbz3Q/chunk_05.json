@@ -1,0 +1,556 @@
+{
+  "lines": [
+    {
+      "end_sec": 2,
+      "speaker": "Guest",
+      "start_sec": 0,
+      "text": "الله يهنيك."
+    },
+    {
+      "end_sec": 5,
+      "speaker": "Unknown",
+      "start_sec": 2,
+      "text": "قلي، الحبق اللي في الدروج متاعك؟"
+    },
+    {
+      "end_sec": 8,
+      "speaker": "Guest",
+      "start_sec": 5,
+      "text": "إيه متاعي، اشبيها، زادة مقلقتك؟"
+    },
+    {
+      "end_sec": 14,
+      "speaker": "Unknown",
+      "start_sec": 8,
+      "text": "لا بالعكس، أنا نموت على الحبق! أما حبيت نعرف علاش خليتها غادي؟ اشبيها موش لداخل، كان يسرقوهالك!"
+    },
+    {
+      "end_sec": 19,
+      "speaker": "Guest",
+      "start_sec": 14,
+      "text": "موش مشكل، وكان تهزت مالا راحة، أنا ريحة الحبق تقلقني!"
+    },
+    {
+      "end_sec": 21,
+      "speaker": "Unknown",
+      "start_sec": 19,
+      "text": "تحكي بجدك؟"
+    },
+    {
+      "end_sec": 23,
+      "speaker": "Unknown",
+      "start_sec": 21,
+      "text": "إيه، معناها نجم ناخوها؟"
+    },
+    {
+      "end_sec": 25,
+      "speaker": "Guest",
+      "start_sec": 23,
+      "text": "تنجم، هات دينارين وهز!"
+    },
+    {
+      "end_sec": 31,
+      "speaker": "Unknown",
+      "start_sec": 25,
+      "text": "دينارين؟ لا يا خويا، كان تعطيهالي بلاش، d'accord، ماكانش مفلس!"
+    },
+    {
+      "end_sec": 35,
+      "speaker": "Guest",
+      "start_sec": 31,
+      "text": "باهي بركة أيا هزها، أما توا قبل ما نندم!"
+    },
+    {
+      "end_sec": 41,
+      "speaker": "Unknown",
+      "start_sec": 35,
+      "text": "D'accord، بارك الله فيك يا البيجو!"
+    },
+    {
+      "end_sec": 47,
+      "speaker": "Client",
+      "start_sec": 45,
+      "text": "الله يعينك بو شيخة!"
+    },
+    {
+      "end_sec": 51,
+      "speaker": "Guest",
+      "start_sec": 47,
+      "text": "الله يسلمك يا عم الصادق! أيا عرضي..."
+    },
+    {
+      "end_sec": 56,
+      "speaker": "Client",
+      "start_sec": 52,
+      "text": "أحح، يعطيك الصحة!"
+    },
+    {
+      "end_sec": 61,
+      "speaker": "Client",
+      "start_sec": 57,
+      "text": "بو شيخة، قلي أخي الحبقة وين هزيتها؟"
+    },
+    {
+      "end_sec": 63,
+      "speaker": "Guest",
+      "start_sec": 61,
+      "text": "ما قتلي خرجها لبرة علاه؟"
+    },
+    {
+      "end_sec": 68,
+      "speaker": "Client",
+      "start_sec": 63,
+      "text": "لا على خاطر طليت على الدروج، ما فماش، أعجب!"
+    },
+    {
+      "end_sec": 76,
+      "speaker": "Client",
+      "start_sec": 69,
+      "text": "يا، والله يسرقوهالي! يا رسول الله طمعوا حتى في حبقة! برّا اللي كانش ربي، راه معجون تاع..."
+    },
+    {
+      "end_sec": 82,
+      "speaker": "Guest",
+      "start_sec": 76,
+      "text": "Stop, stop! لا معجون ولا زبدة، واللي هزها بينو وبين مولاه، ما بيناتنا رتحنا منها!"
+    },
+    {
+      "end_sec": 91,
+      "speaker": "Slimen",
+      "start_sec": 88,
+      "text": "أهلا فطومة! شنوة جوطة؟"
+    },
+    {
+      "end_sec": 93,
+      "speaker": "Fatma",
+      "start_sec": 92,
+      "text": "Salut tonton!"
+    },
+    {
+      "end_sec": 94,
+      "speaker": "Slimen",
+      "start_sec": 93,
+      "text": "شنوة؟"
+    },
+    {
+      "end_sec": 96,
+      "speaker": "Amani",
+      "start_sec": 94,
+      "text": "أهلا طونطون!"
+    },
+    {
+      "end_sec": 98,
+      "speaker": "Fatma",
+      "start_sec": 96,
+      "text": "أوه، سامحني بابا!"
+    },
+    {
+      "end_sec": 107,
+      "speaker": "Slimen",
+      "start_sec": 99,
+      "text": "همم، شنوة البنات؟ ناقصين نظر وليتو؟ كان ناقصين نظر قولولي من توا، ما دام l'assurance ترجع المرايات!"
+    },
+    {
+      "end_sec": 110,
+      "speaker": "Fadhila",
+      "start_sec": 107,
+      "text": "الله يعينك سبوحي!"
+    },
+    {
+      "end_sec": 116,
+      "speaker": "Slimen",
+      "start_sec": 111,
+      "text": "سبوحي؟ شنوة أمي؟ كان صدفة ياسر هذي!"
+    },
+    {
+      "end_sec": 122,
+      "speaker": "Zina",
+      "start_sec": 117,
+      "text": "أهلا دالي! انت وينك من بكري واحنا نستناو فيك عالفطور!"
+    },
+    {
+      "end_sec": 134,
+      "speaker": "Slimen",
+      "start_sec": 123,
+      "text": "دالي؟ هاها... Alors là, bravo, hein! Bravo عليك! أما المرة هذي الزريقة متاعك كانت autre chose أه، مشات طول في العظم!"
+    },
+    {
+      "end_sec": 142,
+      "speaker": "Zina",
+      "start_sec": 137,
+      "text": "مالا شتحساب عزيزي، ما تعرفش النساء كي يتحدوا..."
+    },
+    {
+      "end_sec": 152,
+      "speaker": "Slimen",
+      "start_sec": 143,
+      "text": "يعطيكم الصحة، أما الكيد متاعكم طلع على ثلاثة أجيال... لا، زوج بركة، زوج!"
+    },
+    {
+      "end_sec": 166,
+      "speaker": "Client",
+      "start_sec": 153,
+      "text": "عييت عييت! آه... أوووه... كلو منك يا خالتي ديامونتا! حسبك ربي، حسبك ربي!"
+    },
+    {
+      "end_sec": 175,
+      "speaker": "Guest",
+      "start_sec": 167,
+      "text": "تستاهل! تستاهل على خاطرك ما سمعتش كلامي! أخطاك قلتلك من خالتك ديامونتا، برا لخالتك جنات العرافة، حطها عالجرح يبرى!"
+    },
+    {
+      "end_sec": 187,
+      "speaker": "Client",
+      "start_sec": 175,
+      "text": "عييت عييت! ولدي نقص مالحكان، جلدي تهرّات يا خي! ما نجمش نفوسيك يسيقوا مني! ربي يهديك يا خالتي ديامونتا!"
+    },
+    {
+      "end_sec": 191,
+      "speaker": "Unknown",
+      "start_sec": 187,
+      "text": "بربي سامحني... قلي، هالحكان مناش يا خي؟"
+    },
+    {
+      "end_sec": 201,
+      "speaker": "Guest",
+      "start_sec": 192,
+      "text": "مسكين، مشى لخالتك ديامونتا في بالو باش تعاونو روام، تماشي ما يروموه البنيات ويكسب نص دينو. ياخي عطاتو حرز، وقاتلو نفخو واشرب ماو."
+    },
+    {
+      "end_sec": 217,
+      "speaker": "Client",
+      "start_sec": 202,
+      "text": "ياخي شربتو، ونحكيلكش اللي صار عليا! أما حمدولنا على الدنيا على خاطر جنات! هذي عرافة أخرى إيه! تلقى يديّ جمعت الماء... إن شاء الله، إن شاء الله، اشفي على يديّ!"
+    },
+    {
+      "end_sec": 226,
+      "speaker": "Guest",
+      "start_sec": 218,
+      "text": "قتلك عليك بجنات العرافة! كان سمعت كلامي راك توا معرس وبوليداتك! علاش تسمع في كلام الغير حتى تحصل في يدين خالتك ديامونتا!"
+    },
+    {
+      "end_sec": 234,
+      "speaker": "Unknown",
+      "start_sec": 227,
+      "text": "يا غلابة! حتى أنا جاية باش نكمللها فلوسها! أعطتني حرز، وخيطتو في مخدة راجلي."
+    },
+    {
+      "end_sec": 236,
+      "speaker": "Guest",
+      "start_sec": 234,
+      "text": "ياخي كثر عليه الحكاك؟"
+    },
+    {
+      "end_sec": 237,
+      "speaker": "Unknown",
+      "start_sec": 236,
+      "text": "لا!"
+    },
+    {
+      "end_sec": 245,
+      "speaker": "Guest",
+      "start_sec": 237,
+      "text": "مالة رد بالك! راك توا تمشي باش تكمللها فليساتها، باش يزيلك أنت وراجلك كيما صار لخالتي وراجلها!"
+    },
+    {
+      "end_sec": 249,
+      "speaker": "Unknown",
+      "start_sec": 245,
+      "text": "هي زادة خذات حرز من عند ديامونتا؟ يا وخيي أش صارلهم؟"
+    },
+    {
+      "end_sec": 255,
+      "speaker": "Guest",
+      "start_sec": 249,
+      "text": "بصراحة بصراحة ما نحبش نقلك خاطر نخاف لا نقلك تدخل فيك غولة."
+    },
+    {
+      "end_sec": 258,
+      "speaker": "Unknown",
+      "start_sec": 256,
+      "text": "اوووه يا خيي، ما قتلي خير!"
+    },
+    {
+      "end_sec": 267,
+      "speaker": "Guest",
+      "start_sec": 259,
+      "text": "أنا ننصحك لله في سبيل الله! أخطاك من حروزات ديامونتا، وعليك بخالتك جنات! ضربة ضربة! شوف، هاوكا دارها، الباب الخيراني على يدك اليمين."
+    },
+    {
+      "end_sec": 269,
+      "speaker": "Unknown",
+      "start_sec": 268,
+      "text": "زعمة؟"
+    },
+    {
+      "end_sec": 275,
+      "speaker": "Guest",
+      "start_sec": 269,
+      "text": "شنوة زعمة؟ يا بنتي سمي بسم الله وتوكل على الله، وادخل بساقك اليمين، وقول عالضالين آمين!"
+    },
+    {
+      "end_sec": 277,
+      "speaker": "Client",
+      "start_sec": 275,
+      "text": "يعيش خي..."
+    },
+    {
+      "end_sec": 279,
+      "speaker": "Unknown",
+      "start_sec": 277,
+      "text": "سامحني، موش السيد قبيلة..."
+    },
+    {
+      "end_sec": 284,
+      "speaker": "Guest",
+      "start_sec": 279,
+      "text": "إيه، هاك تشوف فيه! قبل ما يدخللها، تحسنت أمورو!"
+    },
+    {
+      "end_sec": 291,
+      "speaker": "Client",
+      "start_sec": 284,
+      "text": "يعيش خي... براك... أوووه، ويي!"
+    },
+    {
+      "end_sec": 297,
+      "speaker": "Slimen",
+      "start_sec": 291,
+      "text": "زينب! يا زينب! زينب!"
+    },
+    {
+      "end_sec": 301,
+      "speaker": "Zina",
+      "start_sec": 298,
+      "text": "شنوة زينب زينب زينب؟ شفما؟"
+    },
+    {
+      "end_sec": 310,
+      "speaker": "Slimen",
+      "start_sec": 301,
+      "text": "يعيشك يا زينب، أمان زينب، ما دامك واقفة تنجم تزيدني كويس تاي آخر، يا زينب يا تحفونة؟"
+    },
+    {
+      "end_sec": 316,
+      "speaker": "Zina",
+      "start_sec": 310,
+      "text": "ما يزيدتش توا من زينب زينب زينب؟ ماو تفاهمنا عاد! معاش تغلط في نمراي!"
+    },
+    {
+      "end_sec": 320,
+      "speaker": "Slimen",
+      "start_sec": 317,
+      "text": "OK، يا زينب!"
+    },
+    {
+      "end_sec": 322,
+      "speaker": "Amani",
+      "start_sec": 321,
+      "text": "بابا!"
+    },
+    {
+      "end_sec": 327,
+      "speaker": "Slimen",
+      "start_sec": 322,
+      "text": "Oui، بنت زينب! اشكي، أو plutôt اطلب اش تحب!"
+    },
+    {
+      "end_sec": 329,
+      "speaker": "Amani",
+      "start_sec": 327,
+      "text": "شوف بابا، هذيا الـ liste متاع..."
+    },
+    {
+      "end_sec": 334,
+      "speaker": "Slimen",
+      "start_sec": 329,
+      "text": "ما تقوليليش زادوكم أدوات مدرسية جديدة للـ troisième trimestre!"
+    },
+    {
+      "end_sec": 341,
+      "speaker": "Amani",
+      "start_sec": 334,
+      "text": "تي لا بابا! ماني تعديت للـ centre culturel français، خذيت الـ liste متاع الكليات متاع فرنسا."
+    },
+    {
+      "end_sec": 344,
+      "speaker": "Slimen",
+      "start_sec": 341,
+      "text": "Ah bon? واش تعمل بيها؟"
+    },
+    {
+      "end_sec": 348,
+      "speaker": "Zina",
+      "start_sec": 344,
+      "text": "أيا سيدي، هاو كويس التاي لحضرة جنابك!"
+    },
+    {
+      "end_sec": 349,
+      "speaker": "Slimen",
+      "start_sec": 348,
+      "text": "Merci، زينب!"
+    },
+    {
+      "end_sec": 351,
+      "speaker": "Zina",
+      "start_sec": 350,
+      "text": "قلي، شنوة هذيكا؟"
+    },
+    {
+      "end_sec": 357,
+      "speaker": "Amani",
+      "start_sec": 351,
+      "text": "ماما، هذيكا الـ liste متاع الكليات متاع فرنسا! اسمعوني، نحب نعمل pré-inscription باش نكمل قرايتي لبرة."
+    },
+    {
+      "end_sec": 358,
+      "speaker": "Zina",
+      "start_sec": 357,
+      "text": "Oui، علاش لا؟"
+    },
+    {
+      "end_sec": 359,
+      "speaker": "Slimen",
+      "start_sec": 358,
+      "text": "Mais bien sûr! مالا؟"
+    },
+    {
+      "end_sec": 360,
+      "speaker": "Amani",
+      "start_sec": 359,
+      "text": "يا بالحق بابا؟"
+    },
+    {
+      "end_sec": 360,
+      "speaker": "Slimen",
+      "start_sec": 360,
+      "text": "مالا! أتاو في الدار الجديدة نقرالك حسابك، نعملك virement..."
+    }
+  ],
+  "scenes": [
+    {
+      "characters": [
+        "Guest",
+        "Unknown",
+        "Client"
+      ],
+      "end_sec": 82,
+      "location": "Apartment building stairwell / entrance",
+      "start_sec": 0,
+      "summary_en": "A passerby asks Bouchikha about the basil plant left in the stairwell, claiming to love basil while Bouchikha complains that its smell bothers him. After refusing to pay two dinars, the passerby convinces Bouchikha to give him the basil plant for free. Moments later, Amm Sadok arrives carrying groceries, discovers the basil plant is missing from the stairs, and gets furious thinking it was stolen, while Bouchikha casually tells him they are better off without it.",
+      "summary_fr": "Un passant interroge Bouchikha à propos du pot de basilic laissé dans l'escalier et finit par le convaincre de le lui donner gratuitement, Bouchikha prétendant que son odeur le dérange. Peu après, Amm Sadok arrive, découvre que son basilic a disparu et s'emporte contre les voleurs, tandis que Bouchikha lui répond qu'ils en sont débarrassés.",
+      "tags": [
+        "basil plant",
+        "stairwell",
+        "Bouchikha",
+        "Amm Sadok",
+        "misunderstanding",
+        "escalier",
+        "basilic",
+        "الحبق",
+        "الدروج",
+        "بوشيخة",
+        "عم الصادق",
+        "7baq",
+        "drouj",
+        "bouchikha"
+      ],
+      "title_en": "The Missing Basil Plant in the Stairwell",
+      "title_fr": "Le pot de basilic disparu dans l'escalier"
+    },
+    {
+      "characters": [
+        "Slimen",
+        "Fatma",
+        "Amani",
+        "Fadhila",
+        "Zina"
+      ],
+      "end_sec": 152,
+      "location": "Slimen and Zina's house / dining area",
+      "start_sec": 88,
+      "summary_en": "When Slimen arrives home for lunch, Fatma and Amani deliberately greet him as 'tonton' before pretending to apologize, prompting Slimen to joke that they need glasses while insurance still covers them. Fadhila then calls him 'Sbouhi' and Zina greets him as 'Dali', leaving Slimen laughing as he realizes all three generations—or rather two—of women in the house have teamed up to prank him with wrong names.",
+      "summary_fr": "À son arrivée pour le déjeuner, Slimen est accueilli par Fatma et Amani qui l'appellent exprès « tonton », puis Fadhila le nomme « Sbouhi » et Zina « Dali ». Slimen comprend en riant que les femmes de la maison se sont alliées pour lui jouer un tour en écorchant son prénom.",
+      "tags": [
+        "family prank",
+        "wrong names",
+        "lunch",
+        "teasing",
+        "blague en famille",
+        "déjeuner",
+        "نكتة عائلية",
+        "تسمية خاطئة",
+        "فطور",
+        "سليمان",
+        "زينة",
+        "slimen",
+        "zina",
+        "tonton"
+      ],
+      "title_en": "The Women of the House Prank Slimen with Wrong Names",
+      "title_fr": "Les femmes de la maison taquinent Slimen avec de faux prénoms"
+    },
+    {
+      "characters": [
+        "Client",
+        "Guest",
+        "Unknown"
+      ],
+      "end_sec": 291,
+      "location": "Outside Janet's fortune-telling house",
+      "start_sec": 153,
+      "summary_en": "A desperate man covered in severe rashes and itching groans in pain outside Janet's house, cursing the rival fortune teller Diamonta who gave him a talisman to soak and drink, causing his skin to blister. A woman outside scolds him for ignoring her advice and praises Auntie Janet's powers, while warning another visiting woman—who sewed Diamonta's amulet into her husband's pillow—to abandon Diamonta and enter Janet's door immediately. As the itching man suddenly laughs in relief before even stepping inside, the woman points to it as proof of Janet's miraculous blessing.",
+      "summary_fr": "Un homme souffrant de terribles démangeaisons et de cloques maudit la voyante Diamonta, dont le talisman bu en infusion lui a irrité la peau. Une femme devant la porte vante les mérites de khalti Janet et dissuade une autre cliente, qui avait cousu un talisman de Diamonta dans l'oreiller de son mari, de retourner la payer, l'encourageant plutôt à entrer chez Janet.",
+      "tags": [
+        "fortune teller",
+        "talisman",
+        "itching rash",
+        "Diamonta",
+        "Janet",
+        "voyante",
+        "talisman",
+        "démangeaisons",
+        "حرز",
+        "عرافة",
+        "جنات",
+        "ديامونتا",
+        "حكاك",
+        "7erz",
+        "3arrafa"
+      ],
+      "title_en": "Cursed by Diamonta's Talisman Outside Janet's Door",
+      "title_fr": "Les mésaventures du talisman de Diamonta devant chez Janet"
+    },
+    {
+      "characters": [
+        "Slimen",
+        "Zina",
+        "Amani"
+      ],
+      "end_sec": 360,
+      "location": "Slimen and Zina's living room",
+      "start_sec": 291,
+      "summary_en": "To get back at Zina for calling him 'Dali', Slimen repeatedly calls her 'Zeinab' while asking for another glass of tea, annoying her into telling him not to slip up again. Amani then interrupts with a list of French universities from the French Cultural Center, asking for permission to submit a pre-registration to study abroad. Both Zina and Slimen enthusiastically support her plan, with Slimen promising to budget for her transfer once they move into the new house.",
+      "summary_fr": "Pour taquiner Zina après qu'elle l'a appelé « Dali », Slimen l'appelle avec insistance « Zeinab » en demandant un autre verre de thé, ce qui l'agace. Amani arrive ensuite avec une liste d'universités françaises obtenue au Centre culturel français pour faire une pré-inscription à l'étranger, et ses parents acceptent avec enthousiasme.",
+      "tags": [
+        "tea",
+        "studying abroad",
+        "French universities",
+        "pre-registration",
+        "new house",
+        "thé",
+        "études en France",
+        "pré-inscription",
+        "تاي",
+        "دراسة في فرنسا",
+        "زينب",
+        "أماني",
+        "slimen",
+        "zina",
+        "amani"
+      ],
+      "title_en": "Slimen Teases Zina as Zeinab and Amani Plans to Study in France",
+      "title_fr": "Slimen appelle Zina « Zeinab » et Amani veut étudier en France"
+    }
+  ]
+}

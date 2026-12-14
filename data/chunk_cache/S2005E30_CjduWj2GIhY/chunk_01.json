@@ -1,0 +1,445 @@
+{
+  "lines": [
+    {
+      "end_sec": 7,
+      "speaker": "Patient",
+      "start_sec": 0,
+      "text": "شد... شد... (تبكي)"
+    },
+    {
+      "end_sec": 12,
+      "speaker": "Dalenda",
+      "start_sec": 7,
+      "text": "عالسلامة مدام. سبوعي، هاو صحفة نظيفة آه؟"
+    },
+    {
+      "end_sec": 17,
+      "speaker": "Sboui",
+      "start_sec": 12,
+      "text": "آه؟ شقولك؟ بنينة تقتل آه؟"
+    },
+    {
+      "end_sec": 26,
+      "speaker": "Patient",
+      "start_sec": 18,
+      "text": "والله ليكم كعبة حمص ما جات فمي... كلتيهالي الكل هاذيك."
+    },
+    {
+      "end_sec": 31,
+      "speaker": "Dalenda",
+      "start_sec": 27,
+      "text": "آه، تلقاها مسكينة اشتهاتها، ماكش ترا فيها حبلى؟"
+    },
+    {
+      "end_sec": 36,
+      "speaker": "Sboui",
+      "start_sec": 31,
+      "text": "ياخي هي برك حبلى؟ ولا راني ما نعرفش شعملتلها!"
+    },
+    {
+      "end_sec": 42,
+      "speaker": "Dalenda",
+      "start_sec": 36,
+      "text": "تي عاد، تعمل خير وتقعد تندم؟ إنت شخاسر؟ برا امشي اخطف روحك وعاود جيب صحفة أخرى."
+    },
+    {
+      "end_sec": 47,
+      "speaker": "Sboui",
+      "start_sec": 42,
+      "text": "وكان يشلق بي سيدي خويا؟"
+    },
+    {
+      "end_sec": 50,
+      "speaker": "Dalenda",
+      "start_sec": 45,
+      "text": "آه، اسمع، إنت ما تبطاش وأنا تو نتصرف. صباح الخير!"
+    },
+    {
+      "end_sec": 55,
+      "speaker": "Dalenda",
+      "start_sec": 50,
+      "text": "صباح الخير مدام! أيا مبروك، مبروك! ربي يوصل بالسالم."
+    },
+    {
+      "end_sec": 60,
+      "speaker": "Dalenda",
+      "start_sec": 55,
+      "text": "يا لالة مرحبا بيك وبالترس اللي في كرشك."
+    },
+    {
+      "end_sec": 65,
+      "speaker": "Patient",
+      "start_sec": 59,
+      "text": "بالصح ولدي عايش ذا، تو إنت ما تنجمش قبل ما توفالي صحفتي؟"
+    },
+    {
+      "end_sec": 72,
+      "speaker": "Dalenda",
+      "start_sec": 66,
+      "text": "ووه! ياخي شبيه؟ ليه ليه حتى شي، تلقاه مازال شاهي صحفة أخرى. إنت ذقت منه؟"
+    },
+    {
+      "end_sec": 77,
+      "speaker": "Patient",
+      "start_sec": 72,
+      "text": "آه، أنا ضربت صحفة كاملة!"
+    },
+    {
+      "end_sec": 85,
+      "speaker": "Patient",
+      "start_sec": 77,
+      "text": "لا بنة! شنوة بنة! لا قبلها ولا بعدها! ليه، وحدو اللبلابي راهو! يرحم والديك!"
+    },
+    {
+      "end_sec": 95,
+      "speaker": "Azza",
+      "start_sec": 86,
+      "text": "أيا تفضل مدام."
+    },
+    {
+      "end_sec": 101,
+      "speaker": "Azza",
+      "start_sec": 96,
+      "text": "أيا تفضل ادخل، هايكا النانا تستنى فيك."
+    },
+    {
+      "end_sec": 108,
+      "speaker": "Janet",
+      "start_sec": 101,
+      "text": "مرحبا لا مسعودة مرحبا! ربي يخلص وحلك! قلتلكشي؟ أيا عاد، جبت معاك البشارة ولا ليه؟"
+    },
+    {
+      "end_sec": 115,
+      "speaker": "Guest",
+      "start_sec": 109,
+      "text": "تهنى يا لالة جنات، بشارتك في الحفظ والأمان."
+    },
+    {
+      "end_sec": 122,
+      "speaker": "Janet",
+      "start_sec": 115,
+      "text": "أيا تفضل، تفضل اقعد. آه، احكيلي شعملت، آه؟"
+    },
+    {
+      "end_sec": 133,
+      "speaker": "Guest",
+      "start_sec": 122,
+      "text": "هاني يا خالتي جنات، من صباح ربي وأنا نعرف. شوف، لا عاد روبة تجي قدي، لا عاد صباط يدخلي في ساقيا! أما نفضلك نحي الصباط؟"
+    },
+    {
+      "end_sec": 138,
+      "speaker": "Janet",
+      "start_sec": 133,
+      "text": "ووه! ديما ضاربك الصباط؟"
+    },
+    {
+      "end_sec": 142,
+      "speaker": "Guest",
+      "start_sec": 136,
+      "text": "ش نعمل يا خالتي جنات؟ يعيشك."
+    },
+    {
+      "end_sec": 154,
+      "speaker": "Janet",
+      "start_sec": 143,
+      "text": "اسمع، بعد ما نكمل مع مدام مسعودة، برا للباجي، قلو ابتداءً من الشهر الجاي باش نزيد عشرلاف في الكراء، حق التصليح."
+    },
+    {
+      "end_sec": 164,
+      "speaker": "Azza",
+      "start_sec": 154,
+      "text": "باش تزيد للكرية الكل؟"
+    },
+    {
+      "end_sec": 166,
+      "speaker": "Janet",
+      "start_sec": 159,
+      "text": "ليه، كان اللي صحو في العريضة وشكاو بيا."
+    },
+    {
+      "end_sec": 170,
+      "speaker": "Azza",
+      "start_sec": 164,
+      "text": "حتى سبوعي زادة؟"
+    },
+    {
+      "end_sec": 178,
+      "speaker": "Janet",
+      "start_sec": 167,
+      "text": "ممم، ما تخافش، هذاكا شفعت فيه تصتيقتك. تي نقصد دهميكتو وتطبيعو للباجي."
+    },
+    {
+      "end_sec": 189,
+      "speaker": "Guest",
+      "start_sec": 179,
+      "text": "إن شاء الله فيه بشارة أخرى كيف البشارة هذي."
+    },
+    {
+      "end_sec": 197,
+      "speaker": "Janet",
+      "start_sec": 184,
+      "text": "يعيشك، وتفرحنا هكا كيما إنت فرحانة. نسيتش تو وإنت تغشى عليك قدام باب سيدي محرز؟"
+    },
+    {
+      "end_sec": 204,
+      "speaker": "Janet",
+      "start_sec": 197,
+      "text": "هاه، نبداو بالفنجان ولا بالبشارة؟"
+    },
+    {
+      "end_sec": 209,
+      "speaker": "Guest",
+      "start_sec": 201,
+      "text": "نبداو بالفنجان على خاطرني مزروبة. شوف يا خالتي جنات، راهي حماتي مازالت عاملة فيا..."
+    },
+    {
+      "end_sec": 215,
+      "speaker": "Janet",
+      "start_sec": 209,
+      "text": "ووه! ياخي ما كانت كالبة على صغير؟ هاو بقدرة ربي جايا في الثنية!"
+    },
+    {
+      "end_sec": 225,
+      "speaker": "Guest",
+      "start_sec": 215,
+      "text": "ليه، تو ولات تحب على ذكر! تي هي لوستي اللي جايبة خمسة على زلكة، ولات تغزرلي وتضابي عليا."
+    },
+    {
+      "end_sec": 234,
+      "speaker": "Janet",
+      "start_sec": 225,
+      "text": "إيه، هاني نرى في بشارة أخرى جاية. جايك فحل ولد فحل!"
+    },
+    {
+      "end_sec": 241,
+      "speaker": "Guest",
+      "start_sec": 234,
+      "text": "زعما؟ ما زلت ثبت مليح."
+    },
+    {
+      "end_sec": 244,
+      "speaker": "Janet",
+      "start_sec": 237,
+      "text": "ووه، هاني قاعدة نشوف قدامك في الفنجان!"
+    },
+    {
+      "end_sec": 256,
+      "speaker": "Guest",
+      "start_sec": 241,
+      "text": "تيه على خاطرني مشيت للطبيبة عملت écho، قالي عندك طفلة. وأمي قالتلي كرشك بالطول جاية، معناها طفل. وخالة راجلي قالتلي كرشك متاع طفلة، على خاطرها تهز بالاجناب."
+    },
+    {
+      "end_sec": 267,
+      "speaker": "Janet",
+      "start_sec": 256,
+      "text": "تراه يقف يقف نثبت... والله يضربني الشك."
+    },
+    {
+      "end_sec": 276,
+      "speaker": "Guest",
+      "start_sec": 267,
+      "text": "إمالا، نعاودو نعملو écho واحدة أخرى؟"
+    },
+    {
+      "end_sec": 277,
+      "speaker": "Janet",
+      "start_sec": 272,
+      "text": "آه؟ ليه، نقصد نقراو فنجان آخر!"
+    },
+    {
+      "end_sec": 282,
+      "speaker": "Guest",
+      "start_sec": 277,
+      "text": "صباح الخير tout le monde! صباح الخير maman!"
+    },
+    {
+      "end_sec": 287,
+      "speaker": "Guest",
+      "start_sec": 282,
+      "text": "يعيشك ما تسكرش الباب أختي فضيلة، حوسي حالّتو ورايا."
+    },
+    {
+      "end_sec": 293,
+      "speaker": "Fadhila",
+      "start_sec": 287,
+      "text": "قهرتوني إنت وبنتك بصباح الخير بعد الحداش! نشهدلكم قداش تقوموا مؤخر!"
+    },
+    {
+      "end_sec": 299,
+      "speaker": "Guest",
+      "start_sec": 293,
+      "text": "يعيشك أختي فضيلة، un verre d'eau، كاس ماء باش نموت بالعطش!"
+    },
+    {
+      "end_sec": 304,
+      "speaker": "Guest",
+      "start_sec": 299,
+      "text": "زينوبة، alors، ça baigne؟ كيما يقولوا البنات؟"
+    },
+    {
+      "end_sec": 309,
+      "speaker": "Guest",
+      "start_sec": 304,
+      "text": "لاباس لاباس. قلي maman، ياخي توة ما قلقتش منو سي حوسي متاعك آه؟"
+    },
+    {
+      "end_sec": 316,
+      "speaker": "Guest",
+      "start_sec": 309,
+      "text": "أوه زينوبة، ساعة قطعة ذمار، tu ne trouves pas؟ وزيد على هذا، يحبني يموت عليا!"
+    },
+    {
+      "end_sec": 319,
+      "speaker": "Guest",
+      "start_sec": 316,
+      "text": "يحبك؟ تي الراجل شاد في كحة!"
+    },
+    {
+      "end_sec": 324,
+      "speaker": "Guest",
+      "start_sec": 319,
+      "text": "Et alors! في عمري ma chérie، الراجل بحضورو، مش بصحة بدنه!"
+    },
+    {
+      "end_sec": 330,
+      "speaker": "Fadhila",
+      "start_sec": 324,
+      "text": "أختي دوجة، يمشي سي حوسي رقد على درجة من الدرجات؟"
+    },
+    {
+      "end_sec": 337,
+      "speaker": "Guest",
+      "start_sec": 330,
+      "text": "ليه، هاو ظهر! تو بقدرة ربي ربيع ساعة ويكون حداك."
+    },
+    {
+      "end_sec": 342,
+      "speaker": "Azza",
+      "start_sec": 338,
+      "text": "عالسلامة سي حوسي! عزة!"
+    },
+    {
+      "end_sec": 348,
+      "speaker": "Guest",
+      "start_sec": 342,
+      "text": "شكون؟ عزة؟ آه يا عزة! المولى يصونك! يا محلى عيونك يا عزة!"
+    },
+    {
+      "end_sec": 351,
+      "speaker": "Azza",
+      "start_sec": 348,
+      "text": "يعيشك سي حوسي، يعيشك! هيا في الأمان."
+    },
+    {
+      "end_sec": 354,
+      "speaker": "Guest",
+      "start_sec": 351,
+      "text": "اقعد اقعد شوية، مازال بكري! محلاك يا عزة، اقعد اقعد!"
+    },
+    {
+      "end_sec": 357,
+      "speaker": "Azza",
+      "start_sec": 354,
+      "text": "ليه عاد، ما نحبش نعطلك، تو لا دوجة تستنى فيك راهي!"
+    },
+    {
+      "end_sec": 360,
+      "speaker": "Guest",
+      "start_sec": 357,
+      "text": "تي دوجة متاعك سيب عليك! اقعد اقعد احكي شوية، ربي يزيـ... ردّت عنفست الروح..."
+    }
+  ],
+  "scenes": [
+    {
+      "characters": [
+        "Dalenda",
+        "Sboui",
+        "Patient"
+      ],
+      "end_sec": 86,
+      "location": "Slimen's Clinic",
+      "start_sec": 0,
+      "summary_en": "At Slimen's clinic reception, a pregnant patient cries bitterly because Sboui ate the entire bowl of lablabi she had been craving, leaving not even a single chickpea. Dalenda scolds Sboui for eating a pregnant woman's food and sends him rushing out to buy a replacement bowl before Slimen finds out. Dalenda then tries to comfort the sobbing woman, laughing as the patient praises the lablabi as unequaled while still weeping over her unfinished craving.",
+      "summary_fr": "À la réception du cabinet de Slimen, une patiente enceinte pleure à chaudes larmes parce que Sboui a mangé tout son bol de lablabi sans lui laisser un seul pois chiche. Dalenda réprimande Sboui et l'envoie en courant acheter un autre bol avant que Slimen ne s'en aperçoive, tout en consolant la future maman qui vante le goût exceptionnel du plat.",
+      "tags": [
+        "lablabi",
+        "pregnant patient",
+        "craving",
+        "clinic reception",
+        "Sboui eating",
+        "لبلابي",
+        "حبلى",
+        "سبوعي",
+        "دلندة",
+        "عيادة سليمان",
+        "envie de femme enceinte",
+        "cabinet médical",
+        "lablabi Sboui",
+        "7obla"
+      ],
+      "title_en": "Sboui eats a pregnant patient's lablabi at the clinic",
+      "title_fr": "Sboui mange le lablabi d'une patiente enceinte au cabinet"
+    },
+    {
+      "characters": [
+        "Janet",
+        "Azza",
+        "Guest"
+      ],
+      "end_sec": 276,
+      "location": "Janet's House",
+      "start_sec": 86,
+      "summary_en": "Azza welcomes a pregnant client, Madame Massaouda, into Janet's fortune-telling parlor, where Massaouda complains about her swollen feet and tight shoes. Janet quietly instructs Azza to tell Beji that she is raising the rent by 10 dinars next month for repairs on the tenants who signed the petition against her, while sparing Sboui. Reading Massaouda's coffee cup, Janet predicts a baby boy to counter Massaouda's demanding mother-in-law, but grows doubtful after Massaouda mentions her doctor's ultrasound showed a girl and suggests reading a second cup instead.",
+      "summary_fr": "Azza accueille Madame Massaouda, une cliente enceinte, dans le salon de voyance de Janet. Tout en recevant la cliente qui se plaint de ses chaussures serrées, Janet demande discrètement à Azza d'avertir Beji d'une augmentation de loyer de 10 dinars pour les locataires signataires de la pétition, tout en épargnant Sboui. En lisant le marc de café, Janet prédit la naissance d'un garçon avant de douter face aux résultats de l'échographie et de proposer un deuxième café.",
+      "tags": [
+        "fortune telling",
+        "coffee cup reading",
+        "rent increase",
+        "Beji",
+        "ultrasound",
+        "pregnancy prediction",
+        "قراءة الفنجان",
+        "خالتي جنات",
+        "زيادة في الكراء",
+        "عزة",
+        "إيكو",
+        "voyance marc de café",
+        "augmentation loyer",
+        "choufli hal janet",
+        "9rayet el fenjel"
+      ],
+      "title_en": "Janet reads Massaouda's coffee cup and plots a rent hike",
+      "title_fr": "Janet lit le marc de café de Massaouda et prépare une hausse de loyer"
+    },
+    {
+      "characters": [
+        "Fadhila",
+        "Azza",
+        "Guest"
+      ],
+      "end_sec": 360,
+      "location": "Fadhila's House",
+      "start_sec": 276,
+      "summary_en": "Guest Douja and her daughter Zinouba arrive at Fadhila's house late in the morning, with Fadhila teasing them for waking up after 11 AM while Douja asks for a glass of water. Zinouba questions her mother about her elderly husband Si Houssi's fragile health, and Douja defends him with humor before Fadhila wonders if he fell asleep on the stairs. Out on the landing, Azza greets Si Houssi, who charms and compliments her eyes while trying to keep her chatting instead of hurrying inside to Douja.",
+      "summary_fr": "Douja et sa fille Zinouba arrivent chez Fadhila en fin de matinée, où Fadhila les taquine sur leur réveil tardif après 11 heures pendant que Douja réclame un verre d'eau. Zinouba taquine sa mère sur l'état de santé de son vieux mari Si Houssi, que Douja défend avec humour. Dans l'escalier, Azza croise Si Houssi, qui la complimente chaleureusement sur ses yeux et tente de la retenir pour discuter.",
+      "tags": [
+        "Fadhila's house",
+        "morning visit",
+        "elderly husband",
+        "staircase flirting",
+        "guests",
+        "فضيلة",
+        "عزة",
+        "دوجة",
+        "سي حوسي",
+        "صباح الخير",
+        "visite matinale",
+        "escalier",
+        "dar fadhila",
+        "si houssi"
+      ],
+      "title_en": "Douja and Zinouba visit Fadhila while Si Houssi chats with Azza on the stairs",
+      "title_fr": "Douja et Zinouba rendent visite à Fadhila tandis que Si Houssi retient Azza dans l'escalier"
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+# --- Large / re-downloadable media (NOT committed) ---
+data/audio/
+data/audio_chunks/
+data/videos/
+clips/
+
+# --- Derived index (rebuilt in ~15s from data/verified by `python3 choufli_rag.py build`) ---
+# The SQLite DB is ~95 MB (too close to GitHub's 100 MB per-file limit).
+data/choufli_hal_rag.db
+data/choufli_hal_rag.db-journal
+data/scene_tfidf.npz
+
+# --- Local tool binaries (yt-dlp standalone + deno; see README) ---
+bin/
+
+# --- Python / OS noise ---
+__pycache__/
+*.pyc
+.venv/
+venv/
+.DS_Store
+*.part
+*.ytdl

@@ -1,0 +1,990 @@
+{
+  "lines": [
+    {
+      "clean_text": "وراسك إنت، وراسك يا عزّوزتي، وراسك إنت!",
+      "id": 407,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "ربّي، يزّيني من الحلفان براسي، هرّستلي راسي!",
+      "id": 408,
+      "speaker": "Azza"
+    },
+    {
+      "clean_text": "علامو؟",
+      "id": 409,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "سلام!",
+      "id": 410,
+      "speaker": "Client"
+    },
+    {
+      "clean_text": "سوسو، إنت وينك؟",
+      "id": 411,
+      "speaker": "Client"
+    },
+    {
+      "clean_text": "ها الغيبة!",
+      "id": 412,
+      "speaker": "Client"
+    },
+    {
+      "clean_text": "ما تتصوّرش قدّاش توحّشتك!",
+      "id": 413,
+      "speaker": "Client"
+    },
+    {
+      "clean_text": "توحّشتني يا وحيدة، وإلّا توحّشت كادواتي؟ شدّي بالله...",
+      "id": 414,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "هاو اللي وعدتك بيه.",
+      "id": 415,
+      "speaker": "Client"
+    },
+    {
+      "clean_text": "يعيّشك سوسو، اسمع دخّلني فيسع على جنات.",
+      "id": 416,
+      "speaker": "Client"
+    },
+    {
+      "clean_text": "مزروبة ويلزمني نروّح بأمّي... أمّك؟",
+      "id": 417,
+      "speaker": "Client"
+    },
+    {
+      "clean_text": "بالرّوح!",
+      "id": 418,
+      "speaker": "Client"
+    },
+    {
+      "clean_text": "علاه مازال عندو شي يركرك في كرشو هذا كي",
+      "id": 419,
+      "speaker": "Client"
+    },
+    {
+      "clean_text": "العادة، وكمّل ريّح كلمتو!",
+      "id": 420,
+      "speaker": "Client"
+    },
+    {
+      "clean_text": "بربّي فكّ عليك منّو، طفّيه، عنّي وسلّكنا بالله!",
+      "id": 421,
+      "speaker": "Client"
+    },
+    {
+      "clean_text": "سامحني ياخي، موش أنا قبلها؟",
+      "id": 422,
+      "speaker": "Client"
+    },
+    {
+      "clean_text": "شبيه هذا زادة ياخي! وإذا كان تعدّيت قبلك؟",
+      "id": 423,
+      "speaker": "Client"
+    },
+    {
+      "clean_text": "ما سمعتنيش مزروبة؟",
+      "id": 424,
+      "speaker": "Client"
+    },
+    {
+      "clean_text": "حتّى أنا مزروب! هو قبل وهو يتعدّى قبل!",
+      "id": 425,
+      "speaker": "Client"
+    },
+    {
+      "clean_text": "وإنت ش مدخّلك؟ سوسو، لا قبلها ولا بعدها...",
+      "id": 426,
+      "speaker": "Client"
+    },
+    {
+      "clean_text": "وزيد عندو كلمة، موش كي برشا ناس، سوسو!",
+      "id": 427,
+      "speaker": "Client"
+    },
+    {
+      "clean_text": "يا سي الزاهي، من فضلك يزّي من البكاء!",
+      "id": 428,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "حاول تهدّي روحك شوية quand même.",
+      "id": 429,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "باهي، قل لي شن هيّ مشكلتك اليوم؟",
+      "id": 430,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "ربّي يعدّي هالنهار على خير!",
+      "id": 431,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "آه، التصاور!",
+      "id": 432,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "فيسع فيسع فيسع!",
+      "id": 433,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "إي علّقهم غادي وكي نقوللك بدّل علّق تصويرة",
+      "id": 434,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "أخرى، ومن غير ما تعلّق!",
+      "id": 435,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "شنوّة توّة؟ نعلّق ولّا ما نعلّقش؟",
+      "id": 436,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "علّق واسكت!",
+      "id": 437,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "Bon، سي الزاهي، حاول تثبّت في التصاور هذوما",
+      "id": 438,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "وقل لي فاش يفكّروك.",
+      "id": 439,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "سيدي خويا، يصير وقتاش نتكلّم؟",
+      "id": 440,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "يا ودي شنوّة توّة؟ نعدّيك إنت ولّا هو؟",
+      "id": 441,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "فرططّو...",
+      "id": 442,
+      "speaker": "Patient"
+    },
+    {
+      "clean_text": "نعم؟ ما سمعتكش، فرططّو؟",
+      "id": 443,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "فرططّو؟ فرططّو؟ شوف شوف، تثبّت تثبّت مليح، الشجرة",
+      "id": 444,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "مقلوبة!",
+      "id": 445,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "توّة هكّا توّة؟ توّة هكّا توّة؟",
+      "id": 446,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "وشبيك يا سي الزاهي، شنوّة هو ضربة ضربتين وإنت عامللي",
+      "id": 447,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "نوحة؟",
+      "id": 448,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "برّا اش يفكّنا توّة!",
+      "id": 449,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "سيدي خويا، سيدي خويا، حطّ التصويرة متاع",
+      "id": 450,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "الدخّان متاع المردومة، شوف يطلع شي... حطّ",
+      "id": 451,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "التصاور غاديكا فيسع! حطّ حطّ واخرج عليّ، وردّ بالك",
+      "id": 452,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "نخرج وما نلقاكش!",
+      "id": 453,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "آه يا سي الزاهي، ثبّت لي في التصويرة هذيّة",
+      "id": 454,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "وقل لي فاش تفكّرك.",
+      "id": 455,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "إش تعمل؟",
+      "id": 456,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "شيء، قلتلك الـ croissant بلاكش ما عجبتكش... اخرج!",
+      "id": 457,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "عليّ، اخرج!",
+      "id": 458,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "أوه!",
+      "id": 459,
+      "speaker": "Janet"
+    },
+    {
+      "clean_text": "هاو نرى في cadeau يلمع!",
+      "id": 460,
+      "speaker": "Janet"
+    },
+    {
+      "clean_text": "يظهر لي diamant!",
+      "id": 461,
+      "speaker": "Janet"
+    },
+    {
+      "clean_text": "شنوّة خالتي جنات، من التّلوة طلّعت لي diamant؟",
+      "id": 462,
+      "speaker": "Client"
+    },
+    {
+      "clean_text": "يا للّا، من التّلوة طلّعت البلاصات، خلّي",
+      "id": 463,
+      "speaker": "Janet"
+    },
+    {
+      "clean_text": "كعبات الـ diamant!",
+      "id": 464,
+      "speaker": "Janet"
+    },
+    {
+      "clean_text": "استنّى يطلّق الساعة من مرتو، والله لما",
+      "id": 465,
+      "speaker": "Client"
+    },
+    {
+      "clean_text": "نهديلك الـ diamant! وهي حبّت تفهم روحها",
+      "id": 466,
+      "speaker": "Client"
+    },
+    {
+      "clean_text": "القردة!",
+      "id": 467,
+      "speaker": "Client"
+    },
+    {
+      "clean_text": "آه وحرّم عليّ، والله إنت المفيد طمّنتني، حتى",
+      "id": 468,
+      "speaker": "Client"
+    },
+    {
+      "clean_text": "أنا مخّي قعد يهلوس، زعما بش يهديلي في عيد",
+      "id": 469,
+      "speaker": "Client"
+    },
+    {
+      "clean_text": "ميلادي؟ إي صحيح، هو الواحد يحير بعد ما يهدي",
+      "id": 470,
+      "speaker": "Janet"
+    },
+    {
+      "clean_text": "حانوت في الـ Lac وكرهبة من القرطاس، ترا إش",
+      "id": 471,
+      "speaker": "Janet"
+    },
+    {
+      "clean_text": "باش يهدي من بعد ترا؟ والله كي تجي تشوف c'est",
+      "id": 472,
+      "speaker": "Client"
+    },
+    {
+      "clean_text": "le geste qui compte، الفايدة في النيّة، إن شاء الله",
+      "id": 473,
+      "speaker": "Client"
+    },
+    {
+      "clean_text": "يهديلي حتى وردة!",
+      "id": 474,
+      "speaker": "Client"
+    },
+    {
+      "clean_text": "جدّ عليك يا بنتي؟ نفدلك معاك؟ تراه يجرّب يهديلي",
+      "id": 475,
+      "speaker": "Janet"
+    },
+    {
+      "clean_text": "جرد حشيشة، والله لما نكمّل على مرمّتو!",
+      "id": 476,
+      "speaker": "Janet"
+    },
+    {
+      "clean_text": "يعطيك إن شاء الله",
+      "id": 477,
+      "speaker": "Client"
+    },
+    {
+      "clean_text": "خير، رجعلك شاهد العقل توّة يا خالتي جنات؟ ولو،",
+      "id": 478,
+      "speaker": "Client"
+    },
+    {
+      "clean_text": "كان يرجع لي شاهد العقل، منّي ما عادش نجيك!",
+      "id": 479,
+      "speaker": "Client"
+    },
+    {
+      "clean_text": "والله ماني مسيّبتو إلّا ما يعرّس بيّا ويكتب",
+      "id": 480,
+      "speaker": "Client"
+    },
+    {
+      "clean_text": "لي اللي يملك الكلّ!",
+      "id": 481,
+      "speaker": "Client"
+    },
+    {
+      "clean_text": "هيّا قول لي شلزمني نعمل توّة، راهو مكهّب على",
+      "id": 482,
+      "speaker": "Client"
+    },
+    {
+      "clean_text": "السبعين، وكان ما نزربش روحي باش يفوتني",
+      "id": 483,
+      "speaker": "Client"
+    },
+    {
+      "clean_text": "الفوت ونخرج من السوق قبل الشهبوت!",
+      "id": 484,
+      "speaker": "Client"
+    },
+    {
+      "clean_text": "سامحني يا خالتي جنات، دقيقة.",
+      "id": 485,
+      "speaker": "Client"
+    },
+    {
+      "clean_text": "Allô?",
+      "id": 486,
+      "speaker": "Client"
+    },
+    {
+      "clean_text": "Salut!",
+      "id": 487,
+      "speaker": "Client"
+    },
+    {
+      "clean_text": "لا يا روحي ما نجمش اليوم،",
+      "id": 488,
+      "speaker": "Client"
+    },
+    {
+      "clean_text": "خارجة نتعشّى.",
+      "id": 489,
+      "speaker": "Client"
+    },
+    {
+      "clean_text": "معاه، ياخي أمّالا مع شكون؟",
+      "id": 490,
+      "speaker": "Client"
+    },
+    {
+      "clean_text": "باهي...",
+      "id": 491,
+      "speaker": "Client"
+    },
+    {
+      "clean_text": "قدّاش مازال؟",
+      "id": 492,
+      "speaker": "Client"
+    },
+    {
+      "clean_text": "اصبر شوية، ما لك؟",
+      "id": 493,
+      "speaker": "Client"
+    },
+    {
+      "clean_text": "باهي يا روحي، d'accord.",
+      "id": 494,
+      "speaker": "Client"
+    },
+    {
+      "clean_text": "OK، روّح، ياللا bye! يا عمّي باش ينكّد...",
+      "id": 495,
+      "speaker": "Client"
+    },
+    {
+      "clean_text": "ظاهرلي Toto هذا هو اللي باش يقبض الهبوط،",
+      "id": 496,
+      "speaker": "Janet"
+    },
+    {
+      "clean_text": "مش هكّا؟",
+      "id": 497,
+      "speaker": "Janet"
+    },
+    {
+      "clean_text": "إنت شوف القهوة وتوّ تعرف!",
+      "id": 498,
+      "speaker": "Client"
+    },
+    {
+      "clean_text": "أهلا أهلا tonton، إش تعمل؟",
+      "id": 499,
+      "speaker": "Fatma"
+    },
+    {
+      "clean_text": "شيّ فطّومة، نتصارع في ساقيّا، نصبّن!",
+      "id": 500,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "تعيش وتصبّن!",
+      "id": 501,
+      "speaker": "Fatma"
+    },
+    {
+      "clean_text": "فطّومة، شاللّي عندك في الباكو؟ كعبة croissant؟",
+      "id": 502,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "إي، croissant.",
+      "id": 503,
+      "speaker": "Fatma"
+    },
+    {
+      "clean_text": "ما لقيتش وقت باش ناكلها.",
+      "id": 504,
+      "speaker": "Fatma"
+    },
+    {
+      "clean_text": "ما تاكليهاش فطّوم، أعطيهالي، ماني عمّك!",
+      "id": 505,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "OK.",
+      "id": 506,
+      "speaker": "Fatma"
+    },
+    {
+      "clean_text": "يعيّشك يا فطّومة!",
+      "id": 507,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "اسمع، هات ألفين وخذها.",
+      "id": 508,
+      "speaker": "Fatma"
+    },
+    {
+      "clean_text": "علاه لالا؟ أنا مستانس كعبة الـ croissant بـ 350!",
+      "id": 509,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "لازم 1500!",
+      "id": 510,
+      "speaker": "Fatma"
+    },
+    {
+      "clean_text": "يظهر لك موش كيف كيف! أنا كعبة الـ croissant متاعي",
+      "id": 511,
+      "speaker": "Fatma"
+    },
+    {
+      "clean_text": "سخونة بنسمة، اللي يقوللك إش",
+      "id": 512,
+      "speaker": "Fatma"
+    },
+    {
+      "clean_text": "بيني؟ قلتلك أحلى كعبة croissant بالمضمون!",
+      "id": 513,
+      "speaker": "Fatma"
+    },
+    {
+      "clean_text": "فطّومة، عمّك تغشّي فيه بدينار؟",
+      "id": 514,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "باهي دينار، موش كلّ كعبة...",
+      "id": 515,
+      "speaker": "Fatma"
+    },
+    {
+      "clean_text": "ما تخسّش ما تخسّش، شنوّة ألفين؟ نعرف حرفتهم!",
+      "id": 516,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "أصحاب في التسمير والبيعة والشرية مع عمّك؟",
+      "id": 517,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "شدّ ودّ عمّك!",
+      "id": 518,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "إنت برّا بركة، ما يغلاوشين على عزّة!",
+      "id": 519,
+      "speaker": "Fatma"
+    },
+    {
+      "clean_text": "عزّة؟ شمدخّل عزّة في ألفين والـ croissant؟",
+      "id": 520,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "إنت ليه نحكيو برّة؟ اسمع tonton، إنت ديما",
+      "id": 521,
+      "speaker": "Fatma"
+    },
+    {
+      "clean_text": "لهنا هكّيّة؟",
+      "id": 522,
+      "speaker": "Fatma"
+    },
+    {
+      "clean_text": "وين عندي نمشي أنا؟ علاش تسأل؟ خاطر فدّيت معاك؟",
+      "id": 523,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "عسل يا خويا!",
+      "id": 524,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "ربّي يخلّي لي عزّوق!",
+      "id": 525,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "باردة شوية، ما يسالش، خير من بلاش!",
+      "id": 526,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "زعما؟ برّا خلّينا نمشي!",
+      "id": 527,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "السبوعي، أعمل... برّا أمّي،",
+      "id": 528,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "كنت نشري في الخبز هذا،",
+      "id": 529,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "الـ croissant هاتهوني!",
+      "id": 530,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "ربّي يصبّر، ربع ساعة ونفطرو كلّنا!",
+      "id": 531,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "بسم الله...",
+      "id": 532,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "يا ربّي...",
+      "id": 533,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "امشي!",
+      "id": 534,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "عزّة، نحبّ نقوللك حاجة أمّا أنا نعرفك ماكش",
+      "id": 535,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "باش تصدّقني، شريتلك croissant",
+      "id": 536,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "وكلاوهالك!",
+      "id": 537,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "طاطا؟ إش فيك فطّوم إنت زادة؟",
+      "id": 538,
+      "speaker": "Azza"
+    },
+    {
+      "clean_text": "شفت، بعد ما بعتلك الـ croissant،",
+      "id": 539,
+      "speaker": "Fatma"
+    },
+    {
+      "clean_text": "أمّي دخلت بكعبة، وكان مازلت حاجتك",
+      "id": 540,
+      "speaker": "Fatma"
+    },
+    {
+      "clean_text": "نعملك سوم! فطّومة، إنت هذيكا الكعبة اللي",
+      "id": 541,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "بعتيلي، إنت وأمّي فكّتها! أمان فاطمة، رجّعي لي",
+      "id": 542,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "الكعبة!",
+      "id": 543,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "نرجّع لك؟ وأنا ش مدخّلني؟",
+      "id": 544,
+      "speaker": "Fatma"
+    },
+    {
+      "clean_text": "تشري ولّا لا؟",
+      "id": 545,
+      "speaker": "Fatma"
+    },
+    {
+      "clean_text": "نشري نشري، استنّى نشوف.",
+      "id": 546,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "دينار، نسيّبلك على الطاولة!",
+      "id": 547,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "توّة شنوّة توّة، السبوعي؟",
+      "id": 548,
+      "speaker": "Azza"
+    },
+    {
+      "clean_text": "كبّدو مليح، يا... والرّاجل كلمتو!",
+      "id": 549,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "توّة جايبلي كعبة الـ croissant تحبّني ناكل",
+      "id": 551,
+      "speaker": "Azza"
+    },
+    {
+      "clean_text": "شيفونة lisse؟",
+      "id": 552,
+      "speaker": "Azza"
+    },
+    {
+      "clean_text": "كولها إنت، أمّا ننصحك ما تبعدش من بحذا",
+      "id": 553,
+      "speaker": "Azza"
+    },
+    {
+      "clean_text": "السّبّالة، لا تغصّش!",
+      "id": 554,
+      "speaker": "Azza"
+    },
+    {
+      "clean_text": "شوف، شوف لي حل",
+      "id": 555,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "شوف لي حل",
+      "id": 556,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "شوف، شوف لي حل، شوف لي حل",
+      "id": 557,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "شوف، شوف لي حل، شوف لي حل، شوف، شوف لي",
+      "id": 558,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "شوف",
+      "id": 560,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "شوف لي حل",
+      "id": 561,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "شوف لي حل",
+      "id": 562,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "شوف",
+      "id": 563,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "شوف لي حل",
+      "id": 564,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "شوف لي حل",
+      "id": 565,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "شوف",
+      "id": 566,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "شوف لي حل",
+      "id": 567,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "شوف لي حل",
+      "id": 568,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "شوف",
+      "id": 569,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "شوف لي حل",
+      "id": 570,
+      "speaker": "Unknown"
+    }
+  ],
+  "scenes": [
+    {
+      "characters": [
+        "Sboui",
+        "Azza",
+        "Client"
+      ],
+      "end_sec": 1405,
+      "location": "Janet's fortune-telling waiting area",
+      "start_sec": 1349,
+      "summary_en": "While Sboui swears by Azza's head until she begs him to stop, a regular female client (Wahida) arrives with a promised gift for Sboui and asks him to sneak her in immediately to see Janet. She tries to cut ahead of a waiting male client by claiming she needs to rush home to her mother, sparking an argument when Azza steps in and insists the man was there first and must enter before her.",
+      "summary_fr": "Alors que Sboui jure sur la tête d'Azza jusqu'à l'exaspérer, une cliente habituée (Wahida) arrive avec un cadeau promis pour Sboui et lui demande de la faire passer tout de suite chez Janet. Elle tente de doubler un client qui attendait déjà, provoquant une dispute lorsqu'Azza intervient pour défendre l'ordre de passage.",
+      "tags": [
+        "Choufli Hal",
+        "waiting room",
+        "line cutting",
+        "bribe gift",
+        "fortune teller",
+        "salle d'attente",
+        "voyante",
+        "شوفلي حل",
+        "السبوعي",
+        "عزة",
+        "عرافة",
+        "جنات",
+        "sboui",
+        "azza"
+      ],
+      "title_en": "Line-Cutting Argument Outside Janet's Room",
+      "title_fr": "Dispute dans la salle d'attente de Janet"
+    },
+    {
+      "characters": [
+        "Slimen",
+        "Sboui",
+        "Patient"
+      ],
+      "end_sec": 1530,
+      "location": "Slimen's clinic office",
+      "start_sec": 1419,
+      "summary_en": "In his clinic, Slimen tries to calm a weeping patient, Si Zahi, and conducts a Rorschach-style visual association test, telling Sboui to hang the inkblot pictures without making any comments (\"من غير ما تعلّق\"). Sboui immediately disobeys and interrupts when Si Zahi sees a butterfly (\"فرططّو\"), insisting the image is an upside-down tree (\"الشجرة مقلوبة\") and rambling about chimney smoke, which reduces Si Zahi to tears again before Sboui offers Slimen a croissant and gets thrown out.",
+      "summary_fr": "Dans son cabinet, Slimen tente de calmer un patient en pleurs, Si Zahi, et lui fait passer un test visuel de type Rorschach en demandant à Sboui d'accrocher les images sans faire de commentaires. Sboui désobéit aussitôt lorsque Si Zahi voit un papillon, affirmant que c'est un arbre à l'envers, ce qui refait pleurer le patient et pousse Slimen à chasser Sboui après une histoire de croissant.",
+      "tags": [
+        "psychotherapist",
+        "Rorschach test",
+        "butterfly",
+        "upside down tree",
+        "crying patient",
+        "croissant",
+        "cabinet médical",
+        "test psychologique",
+        "سليمان",
+        "السبوعي",
+        "فرططو",
+        "الشجرة مقلوبة",
+        "slimen",
+        "sboui"
+      ],
+      "title_en": "Rorschach Test Interrupted by Sboui in Slimen's Clinic",
+      "title_fr": "Test de Rorschach perturbé par Sboui au cabinet de Slimen"
+    },
+    {
+      "characters": [
+        "Janet",
+        "Client"
+      ],
+      "end_sec": 1657,
+      "location": "Janet's fortune-telling room",
+      "start_sec": 1534,
+      "summary_en": "Reading the coffee grounds (\"التلوة\"), Janet spots a sparkling diamond gift and grand properties in the client's future. The client reveals she is scheming to marry a wealthy, nearly 70-year-old married man who already gives her lavish gifts—a shop at Les Berges du Lac and a brand-new car—while pretending \"c'est le geste qui compte,\" only for her young boyfriend Toto to call and have Janet tease that Toto will end up collecting the windfall.",
+      "summary_fr": "En lisant dans le marc de café, Janet prédit à sa cliente un cadeau étincelant en diamant et de belles propriétés. La cliente avoue vouloir épouser un homme riche approchant les 70 ans et déjà marié—qui lui offre une boutique au Lac et une voiture neuve—tout en recevant un appel de son jeune amant Toto, ce qui pousse Janet à plaisanter sur le fait que Toto profitera de tout le butin.",
+      "tags": [
+        "coffee grounds reading",
+        "diamond gift",
+        "Les Berges du Lac",
+        "new car",
+        "Toto phone call",
+        "marc de café",
+        "voyante",
+        "خالتي جنات",
+        "تلوة القهوة",
+        "ديامون",
+        "عرافة",
+        "toto",
+        "janet",
+        "kahwa"
+      ],
+      "title_en": "Coffee Grounds Fortune, Diamonds, and Toto's Phone Call",
+      "title_fr": "Marc de café, diamants et appel téléphonique de Toto"
+    },
+    {
+      "characters": [
+        "Sboui",
+        "Fatma",
+        "Fadhila"
+      ],
+      "end_sec": 1772,
+      "location": "Fadhila's house",
+      "start_sec": 1667,
+      "summary_en": "Fatma arrives with a croissant in her bag that she didn't have time to eat, and Sboui asks for it as her uncle before getting roped into haggling over the price. Fatma initially demands 2,000 millimes, mocks Sboui's 350-millime benchmark, and settles for one dinar while teasing him about Azza—only for Fadhila to walk in and confiscate the croissant before lunch, telling everyone to wait fifteen minutes to eat.",
+      "summary_fr": "Fatma arrive avec un croissant qu'elle n'a pas eu le temps de manger, et Sboui tente de le récupérer en jouant les tontons avant de devoir négocier le prix. Fatma réclame d'abord deux dinars puis accepte un dinar tout en le taquinant au sujet d'Azza, mais Fadhila surgit et confisque le croissant avant le repas en ordonnant d'attendre un quart d'heure.",
+      "tags": [
+        "croissant bargain",
+        "haggling",
+        "dinar",
+        "pocket money",
+        "Fadhila confiscates food",
+        "marchandage",
+        "croissant",
+        "السبوعي",
+        "فطومة",
+        "فضيلة",
+        "كعبة كرواسون",
+        "sboui",
+        "fatma",
+        "fadhila"
+      ],
+      "title_en": "Fatma Sells Sboui a Croissant Before Fadhila Confiscates It",
+      "title_fr": "Fatma vend un croissant à Sboui avant que Fadhila ne le confisque"
+    },
+    {
+      "characters": [
+        "Sboui",
+        "Azza",
+        "Fatma"
+      ],
+      "end_sec": 1863,
+      "location": "Fadhila's house",
+      "start_sec": 1784,
+      "summary_en": "Sboui tries to explain to Azza that he bought her a croissant that got eaten, when Fatma pops back in with a spare croissant brought by her mother and offers Sboui a deal. Sboui reluctantly pays another dinar for it, only for Azza to look at the squished, flat pastry (\"شيفونة lisse\") and tell him to eat it himself next to the faucet so he doesn't choke on it.",
+      "summary_fr": "Sboui essaie d'expliquer à Azza qu'il lui avait acheté un croissant qui a été pris, quand Fatma revient avec un autre croissant apporté par sa mère et lui propose de l'acheter. Sboui paie à contrecœur un autre dinar, mais Azza découvre une viennoiserie toute écrasée et lui conseille de la manger près du robinet pour ne pas s'étouffer.",
+      "tags": [
+        "squished croissant",
+        "flat pastry",
+        "faucet joke",
+        "choking warning",
+        "Azza and Sboui",
+        "croissant écrasé",
+        "robinet",
+        "السبوعي",
+        "عزة",
+        "فطومة",
+        "شيفونة",
+        "سبالة",
+        "azza",
+        "sboui"
+      ],
+      "title_en": "Sboui Buys Another Croissant Only for Azza to Mock It",
+      "title_fr": "Sboui rachète un croissant mais Azza s'en moque"
+    },
+    {
+      "characters": [
+        "Unknown"
+      ],
+      "end_sec": 1930,
+      "location": "Closing credits",
+      "start_sec": 1883,
+      "summary_en": "The episode concludes with the iconic Choufli Hal closing theme song repeating the refrain \"Choufli Hal\" over the end credits.",
+      "summary_fr": "L'épisode se termine sur le générique de fin emblématique de Choufli Hal reprenant le refrain « Choufli Hal ».",
+      "tags": [
+        "Choufli Hal",
+        "closing credits",
+        "theme song",
+        "outro music",
+        "générique de fin",
+        "chanson",
+        "شوفلي حل",
+        "تتر النهاية",
+        "أغنية",
+        "choufli hal",
+        "generique"
+      ],
+      "title_en": "Choufli Hal Closing Credits Theme Song",
+      "title_fr": "Générique de fin de Choufli Hal"
+    }
+  ]
+}

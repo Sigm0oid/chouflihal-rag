@@ -1,0 +1,527 @@
+{
+  "lines": [
+    {
+      "end_sec": 2,
+      "speaker": "Slimen",
+      "start_sec": 0,
+      "text": "لا يا ولدي أنا قمت كان بواجبي"
+    },
+    {
+      "end_sec": 10,
+      "speaker": "Patient",
+      "start_sec": 2,
+      "text": "آه قتلك docteur، تو بش تدوم العشرة، ما أحسنش من الصدق"
+    },
+    {
+      "end_sec": 12,
+      "speaker": "Slimen",
+      "start_sec": 10,
+      "text": "إيه إيه صحيح"
+    },
+    {
+      "end_sec": 23,
+      "speaker": "Patient",
+      "start_sec": 12,
+      "text": "ياخي قالتلي ما نصدقك كان ما نجي معاك للطبيب يشهد اللي إنت ما عادش، مش إنت أنا، ما عادش عندي علاقة بالجماعة الآخرين. هاي معاك يا سيدي احكي معاها"
+    },
+    {
+      "end_sec": 31,
+      "speaker": "Patient",
+      "start_sec": 23,
+      "text": "خلّينا docteur، خلّينا docteur... لا"
+    },
+    {
+      "end_sec": 34,
+      "speaker": "Client",
+      "start_sec": 31,
+      "text": "Bonsaï ! Hein ? Ça va نينو؟"
+    },
+    {
+      "end_sec": 38,
+      "speaker": "Sboui",
+      "start_sec": 34,
+      "text": "شبروش، الحمد لله، الحمد لله"
+    },
+    {
+      "end_sec": 41,
+      "speaker": "Client",
+      "start_sec": 38,
+      "text": "تي ويني يا..."
+    },
+    {
+      "end_sec": 42,
+      "speaker": "Sboui",
+      "start_sec": 41,
+      "text": "هاه؟ شكوني؟"
+    },
+    {
+      "end_sec": 46,
+      "speaker": "Client",
+      "start_sec": 42,
+      "text": "المركز التجاري الموازي مما، نحكي ع النصيبة التحفونة ويني؟"
+    },
+    {
+      "end_sec": 48,
+      "speaker": "Sboui",
+      "start_sec": 46,
+      "text": "آه مسكرين اليوم"
+    },
+    {
+      "end_sec": 55,
+      "speaker": "Client",
+      "start_sec": 48,
+      "text": "والله أحسن ما عملت يا فوشيكة، أما خوك مزروب حاجتي بلامة وعشيرة"
+    },
+    {
+      "end_sec": 57,
+      "speaker": "Sboui",
+      "start_sec": 55,
+      "text": "عشيرة شنوة؟"
+    },
+    {
+      "end_sec": 64,
+      "speaker": "Client",
+      "start_sec": 57,
+      "text": "يا ولدي شوية مصروف، أما اللامة نوعدك لو كان نتيح ما نحكيش وما نقرش منين شريتو، فهمت ع كيفاش آه؟"
+    },
+    {
+      "end_sec": 73,
+      "speaker": "Sboui",
+      "start_sec": 64,
+      "text": "خويا شبروش كانك على العشيرة خوك منثف، وكانك على اللامة ما عادش نبيعهم، نعمل في liquidation للسلعة معناها قاعد نسقد فيها"
+    },
+    {
+      "end_sec": 83,
+      "speaker": "Client",
+      "start_sec": 73,
+      "text": "آه microcosmos، أوكا تسقد فيا أنا فهمتني؟ نعرفك مما تبيعهم، أو تعرفني مما نعزك وما نحبش نشوف خويا في l'urgence"
+    },
+    {
+      "end_sec": 91,
+      "speaker": "Sboui",
+      "start_sec": 83,
+      "text": "خويا شبروش فاش قام l'urgence؟ باهي ارجعلي من بعد تو نتصرفلك في عشيرة ولامة"
+    },
+    {
+      "end_sec": 97,
+      "speaker": "Client",
+      "start_sec": 91,
+      "text": "أنا بعد واحد وأنا قالي بعد ولا بعد غدوة، تي أنا حاجة نجم ناخوها بالقوة ومن غير مروّح علاش بعد فهمتني؟"
+    },
+    {
+      "end_sec": 100,
+      "speaker": "Sboui",
+      "start_sec": 97,
+      "text": "ما تدخلش يا شبروش، استنى!"
+    },
+    {
+      "end_sec": 104,
+      "speaker": "Janet",
+      "start_sec": 100,
+      "text": "أيا تفضل تفضل مرحبا مرحبا"
+    },
+    {
+      "end_sec": 109,
+      "speaker": "Janet",
+      "start_sec": 104,
+      "text": "حمد الله عليك لقيتلنا client نستفتحو بيه"
+    },
+    {
+      "end_sec": 115,
+      "speaker": "Client",
+      "start_sec": 109,
+      "text": "شنية مما فزت الـ crayon الجديد متاعك؟ ما تقوليش هذي متاع قلم الكذا وبسم الله"
+    },
+    {
+      "end_sec": 120,
+      "speaker": "Janet",
+      "start_sec": 115,
+      "text": "أيا تفضل اقعد تفضل، باش تحب نشوفلك؟ بالكارطة ولا بالفنجان؟"
+    },
+    {
+      "end_sec": 125,
+      "speaker": "Client",
+      "start_sec": 120,
+      "text": "يعيشك، no woman no cry، عندي عينين نشوف بيها فهمت ع كيفاش"
+    },
+    {
+      "end_sec": 131,
+      "speaker": "Janet",
+      "start_sec": 125,
+      "text": "علاش ما تحبش نشوفلك أمورك القريبة والبعيدة و..."
+    },
+    {
+      "end_sec": 135,
+      "speaker": "Client",
+      "start_sec": 131,
+      "text": "إيش بيك مما إنت مكبرة ولا jumelles؟"
+    },
+    {
+      "end_sec": 138,
+      "speaker": "Janet",
+      "start_sec": 135,
+      "text": "فوشيكة، شكونو ها السيد اللي جبتهولي؟"
+    },
+    {
+      "end_sec": 142,
+      "speaker": "Sboui",
+      "start_sec": 138,
+      "text": "جارنا جارنا جا بقضية وماشي على روحو"
+    },
+    {
+      "end_sec": 148,
+      "speaker": "Client",
+      "start_sec": 142,
+      "text": "مما، إنت تو نرجعلك بعد خاطر عندي معاك حساب، فهمت ع كيفاش؟"
+    },
+    {
+      "end_sec": 159,
+      "speaker": "Client",
+      "start_sec": 148,
+      "text": "وإنت madame خزعبلات، قولي أش يقربلك Harry Potter 2؟"
+    },
+    {
+      "end_sec": 165,
+      "speaker": "Client",
+      "start_sec": 159,
+      "text": "فهمت ع كيفاش شبروش؟ مثقف بالضبط وعندو لهنا"
+    },
+    {
+      "end_sec": 167,
+      "speaker": "Janet",
+      "start_sec": 165,
+      "text": "مثقف؟"
+    },
+    {
+      "end_sec": 173,
+      "speaker": "Client",
+      "start_sec": 167,
+      "text": "إيه مثقف ولا هذيكا هي... حلوة هذي"
+    },
+    {
+      "end_sec": 180,
+      "speaker": "Slimen",
+      "start_sec": 176,
+      "text": "إي تفضلوا يا جماعة هاي تفضلوا"
+    },
+    {
+      "end_sec": 185,
+      "speaker": "Slimen",
+      "start_sec": 180,
+      "text": "هاوكا مشيش ما تستدعونيش لعرسكم"
+    },
+    {
+      "end_sec": 193,
+      "speaker": "Patient",
+      "start_sec": 185,
+      "text": "إن شاء الله docteur، تهنيت تو نجمو نعرسو، هيا هيا نمشيو هيا"
+    },
+    {
+      "end_sec": 199,
+      "speaker": "Patient",
+      "start_sec": 193,
+      "text": "docteur يلزمك حاجة؟"
+    },
+    {
+      "end_sec": 203,
+      "speaker": "Slimen",
+      "start_sec": 196,
+      "text": "يزي يا راجل يزي حشم، تعتبر هالـ consultation هذيا هديتي متاع عرسكم"
+    },
+    {
+      "end_sec": 205,
+      "speaker": "Patient",
+      "start_sec": 203,
+      "text": "يعيشك docteur"
+    },
+    {
+      "end_sec": 208,
+      "speaker": "Patient",
+      "start_sec": 205,
+      "text": "أختي إنت زادة تو نجيبلك استدعاء للعرس"
+    },
+    {
+      "end_sec": 211,
+      "speaker": "Dalenda",
+      "start_sec": 208,
+      "text": "يعيشك، كل شي بتمامو"
+    },
+    {
+      "end_sec": 223,
+      "speaker": "Patient",
+      "start_sec": 216,
+      "text": "حقا docteur ما حبيتش نقولك ومنوبية موجودة، l'ex متاعي مسلمة عليك"
+    },
+    {
+      "end_sec": 227,
+      "speaker": "Slimen",
+      "start_sec": 223,
+      "text": "l'ex متاعك؟ آنا هي اللي تابعة جماعة بسم الله؟"
+    },
+    {
+      "end_sec": 231,
+      "speaker": "Patient",
+      "start_sec": 227,
+      "text": "طلقنا أما مزالنا صحاب"
+    },
+    {
+      "end_sec": 245,
+      "speaker": "Dalenda",
+      "start_sec": 243,
+      "text": "إش قالك docteur؟"
+    },
+    {
+      "end_sec": 250,
+      "speaker": "Slimen",
+      "start_sec": 245,
+      "text": "قالي اللي l'ex متاعو تسلم عليا"
+    },
+    {
+      "end_sec": 254,
+      "speaker": "Dalenda",
+      "start_sec": 250,
+      "text": "تعرّفين مزال مش حاضر للعرس"
+    },
+    {
+      "end_sec": 258,
+      "speaker": "Slimen",
+      "start_sec": 254,
+      "text": "هذاكا ما يبرى إلا ما يعرس"
+    },
+    {
+      "end_sec": 262,
+      "speaker": "Dalenda",
+      "start_sec": 258,
+      "text": "آه، قول إنت يفهم اللي هو كان عايش في وهم؟"
+    },
+    {
+      "end_sec": 269,
+      "speaker": "Slimen",
+      "start_sec": 262,
+      "text": "لا، أما اعطيه شهرين برك مع منوبية لما يندم على طلاق الجنية"
+    },
+    {
+      "end_sec": 276,
+      "speaker": "Zina",
+      "start_sec": 272,
+      "text": "تعرف؟ جيت نلعب ياخي حصلت"
+    },
+    {
+      "end_sec": 286,
+      "speaker": "Zina",
+      "start_sec": 276,
+      "text": "تي الخدمة كثرت وجاه ذي طاح، وأو بو بو بو يا ميمتي يا حليلي واش ياكلو حلو"
+    },
+    {
+      "end_sec": 290,
+      "speaker": "Fadhila",
+      "start_sec": 286,
+      "text": "قول تبارك الله ما أكثرهم ناس بيتهم"
+    },
+    {
+      "end_sec": 294,
+      "speaker": "Fadhila",
+      "start_sec": 290,
+      "text": "زينوبة بنيتي شوفيلنا زوز صناعات الحق"
+    },
+    {
+      "end_sec": 298,
+      "speaker": "Zina",
+      "start_sec": 294,
+      "text": "واش؟ نحن نعركو العجين وهم يظلو يتراكسو؟"
+    },
+    {
+      "end_sec": 305,
+      "speaker": "Fadhila",
+      "start_sec": 298,
+      "text": "يزيني من التخلوض متاعك إنت، زوز بنات يعاونونا على حلال الحلو"
+    },
+    {
+      "end_sec": 312,
+      "speaker": "Amani",
+      "start_sec": 305,
+      "text": "كلثوم، لتو ما حددتلي سوريتي؟ ولا الجين متاعي وقتاش تعطفولي بربي!"
+    },
+    {
+      "end_sec": 322,
+      "speaker": "Kalthoum",
+      "start_sec": 312,
+      "text": "لا هني عندي وقت ليكم ولا حواليكم؟ كانش عاد نهز معايا دبش للدار نعطفهم ونحددهم وقت اللي الذراري يرقدو"
+    },
+    {
+      "end_sec": 329,
+      "speaker": "Amani",
+      "start_sec": 322,
+      "text": "آه هذي فكرة باهية يا كلثوم، ça va pas ! إيش عملنا توا؟ أنا السورية حاجتي بيها اليوم!"
+    },
+    {
+      "end_sec": 335,
+      "speaker": "Kalthoum",
+      "start_sec": 329,
+      "text": "مدام زينب، ماك بش تجيبي زوز صناعات، كملي الثالثة تعاونيني"
+    },
+    {
+      "end_sec": 352,
+      "speaker": "Sboui",
+      "start_sec": 348,
+      "text": "بسم الله العظيم الرحمن الرحيم"
+    },
+    {
+      "end_sec": 356,
+      "speaker": "Sboui",
+      "start_sec": 352,
+      "text": "بسم الله العظيم بسم الله بسم الله بسم الله بسم الله بسم الله"
+    },
+    {
+      "end_sec": 360,
+      "speaker": "Sboui",
+      "start_sec": 356,
+      "text": "بسم الله العظيم الرحمن الرحيم... بسم الله العظيم الرحمن الرحيم"
+    }
+  ],
+  "scenes": [
+    {
+      "characters": [
+        "Slimen",
+        "Patient",
+        "Guest"
+      ],
+      "end_sec": 31,
+      "location": "Slimen's Clinic",
+      "start_sec": 0,
+      "summary_en": "At the end of a therapy session, Slimen reassures his patient that he simply did his duty, while the relieved patient praises honesty for saving his upcoming marriage. The patient explains that his fiancée insisted on visiting the psychiatrist in person to hear confirmation that he has cut ties with the \"others\" (the supernatural spirits), and both laugh as they wrap up the consultation.",
+      "summary_fr": "À la fin d'une séance, Slimen rassure son patient en affirmant qu'il n'a fait que son devoir, tandis que le patient se réjouit que la franchise garantisse la durée de son mariage. Il explique que sa fiancée voulait une confirmation médicale qu'il n'a plus de lien avec les esprits, et le couple rit en terminant la consultation.",
+      "tags": [
+        "Slimen clinic",
+        "psychotherapy",
+        "marriage honesty",
+        "jinn patient",
+        "cabinet Slimen",
+        "consultation psychologue",
+        "عيادة سليمان",
+        "طبيب نفساني",
+        "عرس ومنوبية",
+        "3iyadet Slimen",
+        "tbib nafseni",
+        "3ers"
+      ],
+      "title_en": "Patient and Fiancée Wrap Up Therapy with Slimen",
+      "title_fr": "Fin de séance pour le patient et sa fiancée chez Slimen"
+    },
+    {
+      "characters": [
+        "Client",
+        "Sboui",
+        "Janet"
+      ],
+      "end_sec": 176,
+      "location": "Sboui's Reception / Janet's Fortune-Telling Room",
+      "start_sec": 31,
+      "summary_en": "Chabrouch arrives greeting Sboui with \"Bonsaï\" and asks about Sboui's parallel black-market stall, trying to buy razor blades and rolling supplies. Sboui claims he is liquidating his stock and tells Chabrouch to come back later, leading to a playful threat before Chabrouch steps into Janet's fortune-telling room. Janet eagerly welcomes him as her first client of the day, offering card or coffee-cup readings, which Chabrouch mocks by calling her \"Madame Khouzaabalat\" and comparing her to Harry Potter 2 before leaving.",
+      "summary_fr": "Chabrouch débarque en saluant Sboui par « Bonsaï » et réclame des lames et des fournitures à son commerce parallèle. Sboui prétend être en liquidation et tente de le renvoyer, mais Chabrouch entre dans le local de voyance de Janet. Janet l'accueille comme son premier client en lui proposant les cartes ou le marc de café, mais Chabrouch se moque d'elle en la surnommant « Madame Khouzaabalat » et en évoquant Harry Potter 2 avant de partir.",
+      "tags": [
+        "Chabrouch",
+        "Sboui black market",
+        "Janet fortune telling",
+        "coffee cup reading",
+        "tarot cards",
+        "Harry Potter joke",
+        "voyance Janet",
+        "marché parallèle Sboui",
+        "شبروش",
+        "فوشيكة",
+        "خالتي جنات قراية الكف والفنجان",
+        "chabrouch",
+        "sboui fouchika",
+        "khouzaabalat"
+      ],
+      "title_en": "Chabrouch Visits Sboui and Mocks Janet's Fortune-Telling",
+      "title_fr": "Chabrouch rend visite à Sboui et se moque de la voyance de Janet"
+    },
+    {
+      "characters": [
+        "Slimen",
+        "Patient",
+        "Guest",
+        "Dalenda"
+      ],
+      "end_sec": 271,
+      "location": "Slimen's Clinic & Reception",
+      "start_sec": 176,
+      "summary_en": "Slimen escorts the cured patient and his fiancée out, refusing payment and offering the consultation as a wedding gift while reminding them to invite him. The patient invites Dalenda to the wedding too, then steps back to whisper to Slimen that his \"ex\"—the spirit/jinn from the \"Bismillah\" realm—sends her regards, noting they divorced amicably. Afterward, Slimen tells Dalenda the patient isn't cured yet, joking that two months of marriage to Manoubia will make him regret divorcing the female jinn.",
+      "summary_fr": "Slimen raccompagne le patient et sa fiancée en offrant la consultation comme cadeau de mariage et en leur demandant une invitation. Le patient invite également Dalenda, puis glisse discrètement à Slimen que son « ex » — la djinn — lui passe le bonjour malgré leur divorce à l'amiable. Slimen confie ensuite à Dalenda que deux mois de mariage avec Manoubia feront regretter au patient son divorce avec la djinn.",
+      "tags": [
+        "wedding gift consultation",
+        "Dalenda reception",
+        "ex-wife jinn joke",
+        "Manoubia marriage",
+        "cadeau de mariage",
+        "consultation gratuite",
+        "دلندة",
+        "جماعة بسم الله",
+        "طلاق الجنية",
+        "dalenda",
+        "slimen docteur",
+        "manoubia"
+      ],
+      "title_en": "Slimen Gifts the Consultation and Jokes About the Patient's Jinn Ex",
+      "title_fr": "Slimen offre la consultation et plaisante sur l'ex-djinn du patient"
+    },
+    {
+      "characters": [
+        "Zina",
+        "Fadhila",
+        "Amani",
+        "Kalthoum"
+      ],
+      "end_sec": 336,
+      "location": "Slimen's House - Kitchen / Living Room",
+      "start_sec": 272,
+      "summary_en": "Zina complains about being overwhelmed making huge quantities of traditional sweets for an upcoming family event, while Fadhila marvels at the size of the household and suggests hiring two kitchen assistants. Zina grumbles about doing all the dough kneading while others dance, just as Amani interrupts to ask Kalthoum why her shirt isn't ironed and her jeans aren't hemmed yet. Kalthoum replies she barely has time and can only iron them at home after her kids sleep, prompting Amani to complain she needs the shirt today and Kalthoum to tell Zina to hire a third helper.",
+      "summary_fr": "Zina se plaint d'être débordée par la préparation d'une énorme quantité de pâtisseries, tandis que Fadhila propose de recruter deux ouvrières pour les aider. Amani interrompt pour réclamer à Kalthoum sa chemise repassée et son jean ourlé, mais Kalthoum répond qu'elle ne pourra le faire que le soir une fois ses enfants couchés. Exaspérée, Amani proteste qu'elle en a besoin aujourd'hui même, et Kalthoum suggère à Zina d'engager une troisième aide.",
+      "tags": [
+        "Zina making pastries",
+        "Fadhila kitchen",
+        "Amani shirt ironing",
+        "Kalthoum laundry jeans",
+        "hiring kitchen helpers",
+        "pâtisserie tunisienne",
+        "repassage chemise",
+        "زينة تخدم في الحلو",
+        "فضيلة وكلثوم",
+        "أماني وسوريتها",
+        "zina l7lou",
+        "fadhila kalthoum",
+        "amani sourya"
+      ],
+      "title_en": "Zina Overwhelmed Making Sweets While Amani Demands Her Ironed Shirt",
+      "title_fr": "Zina débordée par les gâteaux pendant qu'Amani réclame sa chemise repassée"
+    },
+    {
+      "characters": [
+        "Sboui"
+      ],
+      "end_sec": 360,
+      "location": "Dark Room / Corridor at Night",
+      "start_sec": 336,
+      "summary_en": "A creaking door and quiet footsteps echo in the dark as ominous background music builds. Sboui creeps nervously through the darkness, repeatedly whispering the protective Islamic phrase \"Bismillah al-Azim al-Rahman al-Rahim\" out of fear of spirits or the dark.",
+      "summary_fr": "Une porte grince et des pas discrets résonnent dans l'obscurité sur une musique inquiétante. Sboui avance prudemment dans le noir en chuchotant nerveusement et à répétition « Bismillah al-Azim al-Rahman al-Rahim » par peur des esprits.",
+      "tags": [
+        "Sboui in the dark",
+        "creepy night scene",
+        "whispering Bismillah",
+        "scared of ghosts jinn",
+        "suspense music",
+        "scène nocturne",
+        "peur des esprits",
+        "السبوعي في الظلام",
+        "بسم الله العظيم",
+        "خايف من الجنون",
+        "sboui f dhlam",
+        "bismillah"
+      ],
+      "title_en": "Sboui Creeps Through the Dark Whispering Prayers",
+      "title_fr": "Sboui se faufile dans le noir en murmurant des prières"
+    }
+  ]
+}

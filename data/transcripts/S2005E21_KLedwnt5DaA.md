@@ -1,0 +1,870 @@
+# S2005E21 — مسلسل شوفلي حل - الحلقة الحادية والعشرون
+
+- **YouTube**: https://www.youtube.com/watch?v=KLedwnt5DaA
+- **Season**: 2005 | **Episode**: 21 | **Duration**: 45:31
+- **Transcript Source**: `youtube_captions_verified`
+- **Characters**: Slimen, Zina, Fadhila, Amani, Fatma, Sboui, Azza, Beji, Dalenda, Guest, Janet
+
+**Summary (EN)**: Opening Theme Song (Choufli Hal) Breakfast Debate Over New Year's Eve Plans & Slimen's Private Club Invite Sboui's Candlelight Studio Proposal Rejected by Azza Beji Comforts Sboui and Offers to Join Him for New Year's Eve Dalenda & Sboui Prepare New Year's Cards as Slimen Receives a Call Slimen Warns Dalenda to Keep Sboui Away from Professor Ben Amor Slimen Asks Dalenda About New Year's Eve Plans Beji Decorates the Clinic Lobby and Discusses New Year Cards with Sboui
+
+**Résumé (FR)**: Générique d'ouverture (Choufli Hal) Débat au petit-déjeuner sur le réveillon et l'invitation de Slimen Azza rejette le réveillon aux chandelles dans le studio de Sboui Béji réconforte Sboui et lui propose de passer le réveillon ensemble Dalenda et Sboui préparent les cartes de vœux pendant l'appel du professeur Ben Amor Slimen prévient Dalenda d'éloigner Sboui du professeur Ben Amor Slimen demande à Dalenda ses plans pour le réveillon Béji décore l'accueil du cabinet et parle des cartes de vœux avec Sbouï
+
+## Scenes Index
+
+- **[00:07–02:08](https://youtu.be/KLedwnt5DaA?t=7)** — **Opening Theme Song (Choufli Hal)** (Title Sequence; Unknown)
+  - The iconic opening theme song of Choufli Hal plays over the episode's intro credits, repeating the catchy refrain "Choufli Hal."
+- **[02:18–05:27](https://youtu.be/KLedwnt5DaA?t=138)** — **Breakfast Debate Over New Year's Eve Plans & Slimen's Private Club Invite** (Slimen's House (Dining Room); Slimen, Zina, Fadhila, Amani, Fatma, Sboui)
+  - Over breakfast, Zina teases Slimen for rushing out to see his secretary, while Fadhila praises Sboui's punctuality. Amani and Fatma complain about always spending New Year's Eve (réveillon) at home in the living room, only to discover Slimen and Zina have a private doctors' club invitation for just the two of them. When Fatma tries to tell Slimen to stay home, he snaps at her, calling her a primary-school kid and a "panini," before rushing out and telling Sboui to head to the clinic early.
+- **[05:31–07:33](https://youtu.be/KLedwnt5DaA?t=331)** — **Sboui's Candlelight Studio Proposal Rejected by Azza** (Fadhila's House (Courtyard / Entrance); Sboui, Azza)
+  - Frustrated after Slimen dismisses him, Sboui runs into Azza and asks when they will make up and plan their engagement. He invites her to spend New Year's Eve together at his studio with a candlelight dinner and a slow dance, but Azza mocks his "30-star de luxe" studio for cockroaches and refuses. Instead, Azza says she wants either a top-tier restaurant with stars or to stay home watching an Adel Imam play to test if she still knows the lines by heart.
+- **[07:44–09:02](https://youtu.be/KLedwnt5DaA?t=464)** — **Beji Comforts Sboui and Offers to Join Him for New Year's Eve** (Slimen's Clinic (Reception); Sboui, Beji)
+  - At the clinic, Beji notices Sboui is down and hears how Azza turned down his romantic candlelight dinner and slow dance in his studio. Beji sympathizes, joking about a bowl of hargma at dawn and shisha at midnight, and offers to come spend New Year's Eve at Sboui's studio himself so Sboui won't be alone.
+- **[09:07–10:57](https://youtu.be/KLedwnt5DaA?t=547)** — **Dalenda & Sboui Prepare New Year's Cards as Slimen Receives a Call** (Slimen's Clinic (Reception & Office); Dalenda, Sboui, Slimen)
+  - Dalenda asks Sboui to put 20 dinars worth of stamps on Slimen's New Year's greeting cards and mail them, mentioning they are meant for reconciliation. Sboui jumps at the idea to patch things up with Azza and asks Dalenda for four extra cards, while Dalenda also asks him to bring back two pâtés from near the post office. Meanwhile, Slimen takes an enthusiastic phone call from his former professor, Dr. Ben Amor, before calling Dalenda on the intercom.
+- **[11:05–11:22](https://youtu.be/KLedwnt5DaA?t=665)** — **Slimen Warns Dalenda to Keep Sboui Away from Professor Ben Amor** (Slimen's Clinic (Office); Slimen, Dalenda)
+  - In his office, Slimen tells Dalenda that his esteemed former teacher, Professor Ben Amor, is coming to visit and instructs her to welcome him warmly without making him wait. He strictly warns Dalenda not to let Sboui speak to the professor, recalling how Sboui embarrassed him the last time.
+- **[11:28–12:08](https://youtu.be/KLedwnt5DaA?t=688)** — **Slimen Asks Dalenda About New Year's Eve Plans** (Slimen's clinic office; Slimen, Dalenda)
+  - Slimen and his secretary Dalenda finish discussing greeting cards (`cartes de souhait`) before Slimen calls her back to ask where she plans to spend New Year's Eve. Dalenda replies that she doesn't know yet, and Slimen casually explains he only asked because people check on each other during the holidays.
+- **[12:16–14:28](https://youtu.be/KLedwnt5DaA?t=736)** — **Beji Decorates the Clinic Lobby and Discusses New Year Cards with Sboui** (Clinic reception; Sboui, Beji)
+  - In the clinic reception, Beji drills into the walls to put up Christmas and New Year decorations (`Noël`, `réveillon`), defending the noise to Sboui as smart `marketing` to build a `base de clients`. Sboui complains about year-end expenses and tips expected by the guard, postman, and milkman before showing Beji Slimen's stack of New Year greeting cards (`cartes de bonne année`) and critiquing Beji's decorations as slightly overdone.
+- **[14:30–18:00](https://youtu.be/KLedwnt5DaA?t=870)** — **Slimen's Professor Flirts with Dalenda and Advises Bringing Her to the Réveillon** (Slimen's clinic office; Slimen, Guest, Dalenda)
+  - Slimen's former professor visits the clinic to request the year-end financial report before the New Year's dinner (`réveillon`) and repeatedly flirts with Dalenda when she serves him sweet coffee. The professor jokingly urges Slimen to bring Dalenda to the `réveillon` instead of his wife Zina, explaining that the invitation only specifies "Dr. Slimen El Abiadh and spouse" (`حرمه`) and that his association customarily sends all the wives away on a ski trip (`sport d'hiver`) to Switzerland.
+- **[18:23–22:15](https://youtu.be/KLedwnt5DaA?t=1103)** — **New Year Cards Mix-Up Sparks Jealousy Between Zina and Slimen Over Dalenda** (Slimen's house; Zina, Fadhila, Janet, Sboui, Slimen)
+  - At Slimen's house, Zina, Fadhila, Janet, and Sboui examine the delivered New Year's cards (`كوارط`), including an unaddressed one for Janet and one from Slimen that fills Fadhila with pride. Zina becomes furious when she finds a card addressed to Slimen's secretary Dalenda while she got none, prompting Slimen to inspect the handwriting upon arriving home and realize that Sboui wrote the cards and caused the whole mess.
+- **[22:18–23:28](https://youtu.be/KLedwnt5DaA?t=1338)** — **Zina Confronts Slimen Over the New Year Cards and Boycotts the Réveillon** (Slimen and Zina's home; Slimen, Zina)
+  - Zina confronts Slimen after discovering the New Year greeting cards distributed by Sboui, including one with Dalenda's name written on the back (verso) and one sent to Slimen's mother Fadhila while Zina received nothing. Slimen tries to explain that Sboui was joking around and blames Zina's jealousy for interrogating him, prompting Zina to declare she will boycott the New Year's Eve (réveillon) party and let Slimen go alone.
+- **[23:44–24:07](https://youtu.be/KLedwnt5DaA?t=1424)** — **Janet Praises Slimen's Card and Refuses to Make Peace with Fadhila** (Janet's house; Janet, Azza)
+  - At home, Janet marvels that Slimen sent her a New Year's greeting card wishing her well and praises his gesture. Azza urges her aunt/mother Janet to let go of her grudge and make peace with Fadhila, but Janet refuses, arguing that if Fadhila truly wanted reconciliation she would have sent a card herself.
+- **[24:11–25:01](https://youtu.be/KLedwnt5DaA?t=1451)** — **Living Room Banter, Boredom at Home, and Lingering Tension Over the Cards** (Slimen and Zina's home; Slimen, Zina, Unknown)
+  - In the living room, household banter over French vocabulary like "fermé" and "infirmier" and complaints about boredom from staying cooped up at home during the winter break gives way to Zina still fuming at Slimen over the New Year card incident. Classic Egyptian military comedy audio plays on the television in the background as Zina tells Slimen to stop dragging his brother into excuses.
+- **[25:05–28:19](https://youtu.be/KLedwnt5DaA?t=1505)** — **Fadhila Brings Chloé After Françoise's Injury and Demands a Papa Noël Celebration** (Slimen and Zina's home; Fadhila, Slimen, Zina, Amani, Guest)
+  - Fadhila arrives unexpectedly with Chloé, the young French daughter of her friend Françoise, explaining that Françoise twisted her ankle at the airport after collecting their luggage and had to stay three days in a clinic for monitoring due to diabetes and high blood pressure. Fadhila cancels her trip to the south and insists Slimen and Zina host Chloé and throw a full Papa Noël Christmas celebration with a decorated tree and shoes underneath, sparking a debate with Zina over baby-sitting and sleeping arrangements while Slimen jokes that Papa Noël is a soda commercial wearing red and white because he supports Club Africain.
+- **[28:29–30:17](https://youtu.be/KLedwnt5DaA?t=1709)** — **Sboui's Homemade New Year Card Messages Infuriate Ministry Officials** (Slimen's clinic (cabinet); Sboui, Dalenda, Slimen)
+  - Sboui strolls into the clinic carrying a hot baguette and tuna sandwich, casually telling Dalenda he stamped and mailed all of Slimen's New Year cards at the post office. A furious Slimen confronts Sboui after receiving baffled phone calls from the Ministry's chef de district, the secretary-general, and the assistant treasurer, because Sboui wrote absurd personal rhymes on their cards including "O my old woman, may one door close on us for the New Year."
+- **[30:22–31:17](https://youtu.be/KLedwnt5DaA?t=1822)** — **Azza Announces She Is Going to Slimen's Noël Dinner While Fadhila Will Visit Janet** (Janet's house; Azza, Janet)
+  - Azza tells Janet that she has been invited to Slimen's house as Sboui's fiancée for a special Noël dinner hosted for their young French guest. When Janet refuses to be left alone at night, Azza reveals that a guest bringing delicious food is coming over to keep her company—namely Fadhila, who swore she would never attend a Christmas party, leaving Janet shocked at the impending visit.
+- **[31:23–32:11](https://youtu.be/KLedwnt5DaA?t=1883)** — **Slimen Sends Apology Cards via Dalenda and Learns His Annual Meeting Is on New Year's Eve** (Slimen's clinic (cabinet); Slimen, Dalenda)
+  - Slimen hands Dalenda a fresh batch of replacement apology cards with instructions to address and mail them herself on her way home so Sboui cannot touch them. He then asks Dalenda whether their association's annual meeting on December 31—New Year's Eve—was scheduled by coincidence or on purpose, realizing he is expected to read the financial report right in the middle of the réveillon.
+- **[32:15–32:38](https://youtu.be/KLedwnt5DaA?t=1935)** — **Slimen Promises Dalenda Overtime Pay for Their Meeting** (Slimen's Clinic; Slimen, Dalenda)
+  - Slimen tells his secretary Dalenda that if he needs her to remind him of details during their upcoming meeting, he will compensate her with either a workday or overtime hours, insisting everything stays strictly professional. When Dalenda says merci, Slimen asks whether she is thanking him for the overtime or for spending New Year's Eve (réveillon), and she eagerly replies both.
+- **[32:53–33:29](https://youtu.be/KLedwnt5DaA?t=1973)** — **Slimen and Zina Talk Sweetly About Making Up for New Year's Eve** (Phone Call; Slimen, Zina)
+  - Slimen calls Zina affectionately, checking whether she finished the Noël shopping and insisting they must celebrate properly to make up for the New Year's Eve (réveillon) they are not spending together. Zina teases him that it has been a long time since he spoke so sweetly to her.
+- **[33:38–34:34](https://youtu.be/KLedwnt5DaA?t=2018)** — **Fadhila Agrees to Stay on New Year's Eve in Exchange for a Spring Zerda** (Slimen's House; Fadhila, Zina)
+  - Fadhila dramatically complains that the family is pushing her out to spend New Year's Eve at Janet's house, feeling unappreciated. Zina reassures her that she is always honored in their home, explaining that Slimen wants New Year's Eve and she needs Fadhila to look after the girls, so Fadhila agrees on the condition that they take her to Sidi El Bechir's spring festival (zerda) in return for putting up with Père Noël.
+- **[34:42–36:22](https://youtu.be/KLedwnt5DaA?t=2082)** — **Beji Sets Up Champs-Élysées Lights and Gets Annoyed by Slimen's Réveillon Scoop** (Slimen's House; Slimen, Beji, Zina)
+  - Slimen praises Beji's dazzling New Year's Eve lighting decorations, comparing them to the Champs-Élysées and joking that Canal+, TPS, and discothèques would shut down Beji's Paris shop over the neon and flash lights. Slimen then boasts he has a scoop about who he is spending réveillon with, takes an excited phone call from Zina (Touta), and frustrates Beji when the big reveal turns out to be his own wife.
+- **[36:30–37:11](https://youtu.be/KLedwnt5DaA?t=2190)** — **Fadhila Brings Janet Chakchouka and Bets on Cooking the Engagement Dinner** (Janet's House; Janet, Fadhila)
+  - Fadhila visits her sister Janet bringing homemade chakchouka even though Janet already prepared plenty of food for the evening. The two sisters playfully agree that whoever's cooking tastes better will prepare the upcoming engagement dinner, and Janet welcomes Fadhila inside.
+- **[37:19–38:14](https://youtu.be/KLedwnt5DaA?t=2239)** — **Amani Bribes Sboui with a Perfume and an Azza Date to Play Père Noël for Chloé** (Slimen's House; Amani, Sboui)
+  - Amani pleads with Sboui to dress up as Père Noël to cheer up Chloé, who stayed in bed all day missing her parents. To convince him, Amani promises to arrange a secret hangout with Azza tomorrow while Slimen and Zina are out and to give him a French perfume from her mother, while Sboui insists on getting his New Year's Eve dinner and the perfume in his studio.
+- **[38:20–38:41](https://youtu.be/KLedwnt5DaA?t=2300)** — **Slimen Asks Amani to Put Gifts Under the Sapin Before Visiting Wided at the Clinic** (Phone Call; Slimen, Amani)
+  - Slimen calls Amani to check on the surprise plans with Sboui and tells her he is counting on her to place the gifts under the Christmas tree (sapin) so Chloé finds them in the morning. Slimen adds that he is heading to the clinic to keep Wided company so she is not alone.
+- **[38:51–40:16](https://youtu.be/KLedwnt5DaA?t=2331)** — **Zina Talks About Her Boutique Sapin as the Family Prepares Chloé's Surprise Dinner** (Slimen's House; Fadhila, Zina, Fatma)
+  - Fadhila asks Zina where she found the Christmas tree (sapin), and Zina explains a vendor was selling them cheap like potatoes outside her boutique because many Tunisians now buy them for réveillon decor. As Fadhila announces dinner is ready and marvels at them going all out with Père Noël for little Chloé, Zina defends the effort since Chloé couldn't eat Tunisian food, and Fatma confirms everything is ready to bring Chloé in.
+- **[40:34–41:30](https://youtu.be/KLedwnt5DaA?t=2434)** — **Sboui Forgets 'Petit Papa Noël' and Gets Kicked Out of Dinner for His Tournée** (Slimen's House; Sboui, Amani, Fadhila, Zina)
+  - Dressed as Père Noël, Sboui enters greeting everyone in broken French ('Bonjour, bisous beaucoup'), but when Amani prompts him to sing 'Petit Papa Noël' on the count of three, he immediately forgets the lyrics. Fadhila warns that dinner is getting cold, and Zina and Amani playfully kick Sboui out of dinner, reminding him that Père Noël must leave to do his gift-delivery tournée for the other children.
+- **[41:38–42:44](https://youtu.be/KLedwnt5DaA?t=2498)** — **Sboui Convinces Azza to Leave the Door Unlocked at Midnight for a Père Noël Gift** (Courtyard / Outside Sboui's Studio; Sboui, Azza)
+  - Azza catches a sulking Sboui outside and promises to bring dinner to his studio soon, prompting Sboui to plot a surprise gift delivery. He tries to convince Azza to leave Janet's front door unlocked after midnight so Père Noël can sneak in and leave a gift in their basket, while Azza worries about burglars and demands to know what the present is.
+- **[44:11–44:20](https://youtu.be/KLedwnt5DaA?t=2651)** — **Janet Catches Sboui Sneaking In as Père Noël and Screams 'Thief!'** (Janet's House; Janet, Sboui)
+  - Janet spots Sboui sneaking into her house in the middle of the night in his Père Noël outfit and screams 'Thief!' while calling out for Azza. Panicked, Sboui frantically shouts for Aunt Janet not to be afraid and tries to explain that it is him dressed as Père Noël.
+- **[44:33–45:28](https://youtu.be/KLedwnt5DaA?t=2673)** — **Choufli Hal Closing Theme Song** (Closing Credits; Unknown)
+  - The iconic Tunisian sitcom closing theme song 'Choufli Hal' plays repeatedly over the end credits of Episode 21.
+
+## Full Verified Transcript (Tunisian Dialect + French)
+
+- `[00:07]` شوف شوف لي حل
+- `[00:09]` شوف لي حل
+- `[00:11]` شوف شوف لي [موسيقى] حل، شوف لي حل
+- `[00:15]` شوف شوف لي حل، شوف لي حل، شوف شوف لي
+- `[00:48]` شوف شوف لي [موسيقى] حل
+- `[00:51]` شوف لي حل
+- `[00:52]` شوف
+- `[00:54]` شوف لي حل
+- `[00:55]` شوف لي حل
+- `[00:56]` شوف
+- `[00:58]` شوف لي حل
+- `[00:59]` شوف لي حل
+- `[01:00]` شوف
+- `[01:02]` شوف لي [موسيقى] حل
+- `[01:13]` شوف شوف لي حل
+- `[01:15]` شوف لي حل
+- `[01:17]` شوف شوف لي حل [موسيقى] شوف لي حل
+- `[01:21]` شوف شوف شوف لي حل، شوف لي حل، شوف شوف لي
+- `[01:27]` حل
+- `[01:48]` با بلا با
+- `[01:54]` شوف
+- `[01:56]` لي حل، شوف لي حل
+- `[01:58]` شوف [موسيقى]
+- `[02:00]` شوف لي حل
+- `[02:01]` شوف لي حل
+- `[02:02]` شوف
+- `[02:04]` شوف لي حل
+- `[02:06]` شوف لي حل
+- `[02:07]` شوف
+- `[02:08]` شوف لي [موسيقى] حل
+- `[02:18]` **Zina**: كمّل افطر. — لا يزّيني، بكري على الخدمة.
+- `[02:23]` **Fadhila**: ريت كيفاش ولّى يخدم كي المنقال؟ لو كان
+- `[02:26]` **Fadhila**: تزيد توسّع بالك معاه شوية، تو تشوفو كيفاش
+- `[02:29]` **Fadhila**: يولّي.
+- `[02:29]` **Slimen**: إيه.
+- `[02:31]` **Zina**: زعما مزروب على الخدمة ولا على الكاتبة
+- `[02:33]` **Slimen**: الجديدة؟ شنوة زينب إنت توا، كل حد تلقاه
+- `[02:37]` **Slimen**: خارج مزروب من ها الدار هذيا على خاطر
+- `[02:40]` **Slimen**: الفرملية؟
+- `[02:41]` **Fatma**: حقّا بابا، وين باش نعدّيو الـ réveillon سنى؟
+- `[02:44]` **Fatma**: كل عام في بيت الصالة مربّعين، هكّا لازم
+- `[02:48]` **Fatma**: كل عام نقعدو فيها؟ علاش ما نخرجوش كي العباد
+- `[02:51]` **Fatma**: الكل؟
+- `[02:52]` **Amani**: ياخي ما تعرفش بوك ملّي عرّس ما عادش يحبّ
+- `[02:55]` **Amani**: الخرجة؟
+- `[02:55]` **Slimen**: لا لا، مش صحيح، مش ما نحبّش الخرجة، ما عاد
+- `[02:58]` **Slimen**: فيها ما يتخرج، دزّني وندزّك، وخاصة في
+- `[03:01]` **Slimen**: الـ réveillon، تطيح القدر والغشّة والفاتورات
+- `[03:04]` **Slimen**: اللي تجي تشحّت.
+- `[03:05]` **Amani**: يا فضيحتي! صاحبياتي الكل عاملين des programmes،
+- `[03:09]` **Amani**: حتى كان أنا؟ ش باش نقولّلهم أنا توا؟
+- `[03:12]` **Slimen**: قولي
+- `[03:13]` **Slimen**: لهم بابا بعقله، ما يحبّش يلوّح فلوسه من
+- `[03:15]` **Slimen**: الشبّاك.
+- `[03:16]` **Fadhila**: يعطيك الصحة. — حقّا،
+- `[03:16]` **Amani**: أنا سنى باش نكمّر سهرية في الجريدة، قال
+- `[03:20]` **Amani**: شنوة عدّيت réveillon يعشّق، إن شاء الله برك ما
+- `[03:23]` **Amani**: يطلعش واحد من صحابي مشى لنفس السهرية.
+- `[03:26]` **Slimen**: حقّا، Françoise...
+- `[03:28]` **Slimen**: صاحبة أمي اللي مستانسة تعدّي معاها الـ réveillon
+- `[03:30]` **Slimen**: كل عام،
+- `[03:31]` **Slimen**: السنة جاية هي وبنت بنتها باش يعدّيو Noël
+- `[03:35]` **Slimen**: والـ réveillon في الجنوب.
+- `[03:38]` **Fatma**: قلّي بربي، وبابا Noël باش يلقى في الجنوب
+- `[03:41]` **Fatma**: cheminée باش يتعدّى منها؟
+- `[03:43]` **Amani**: ياخي أختي، déjà باش تعدّي معاها، و بوها non؟
+- `[03:48]` **Slimen**: هي مستانسة تعدّي معاها الـ réveillon كهو، أمّا
+- `[03:51]` **Slimen**: سنى Noël زادة، على خاطر الطفلة يحبّو
+- `[03:54]` **Slimen**: يبعدوها على دارهم، بوها وأمها على أبواب
+- `[03:57]` **Slimen**: الطلاق.
+- `[03:59]` **Slimen**: حقّا، قلّي زينب، توا إنت ماشية معايا للنادي ليلة
+- `[04:02]` **Slimen**: راس العام ولا لا؟
+- `[04:04]` **Zina**: ما نعرفش، أتو نشوف نقولّك. — بربي استنّاو، مش
+- `[04:08]` **Amani**: قلتو ماكمش خارجين في الـ réveillon؟ ياخي إنتما
+- `[04:11]` **Amani**: طلعتو عندكم programme!
+- `[04:12]` **Slimen**: لا، ما عندناش programme، إحنا ماشيين لسهرية
+- `[04:15]` **Slimen**: راس عام، نادي privé، ماهوش réveillon، وثانيا
+- `[04:20]` **Slimen**: كاتبين على الاستدعاء الدكتور سليمان
+- `[04:23]` **Slimen**: الأبيض وحرمه، لا حاطّين لا بنته لا الكبيرة
+- `[04:26]` **Slimen**: ولا الصغيرة ولا ميمته.
+- `[04:29]` **Slimen**: Voilà!
+- `[04:34]` **Slimen**: قلّي زينب، توا ش نعمل؟ اعملي courage وامشي
+- `[04:37]` **Slimen**: معايا.
+- `[04:38]` **Zina**: اسمع...
+- `[04:40]` **Slimen**: تحبّني نمشي وحدي؟
+- `[04:41]` **Fatma**: بابا، علاش ما تقعدش تسهر بحذانا في الدفء
+- `[04:44]` **Fatma**: العائلي؟ إيش قلت أمي؟
+- `[04:47]` **Slimen**: اسمع إنت يا تعليم أساسي، مش وحدة كعبة
+- `[04:51]` **Slimen**: بانيني كيفك باش تحكم فيّ أنا نسهر ولا ما
+- `[04:53]` **Slimen**: نسهرش!
+- `[04:55]` **Fatma**: أنا ما حكمتش فيك أنا!
+- `[05:03]` **Slimen**: إنت، أنا ما حكمتش فيّ أنا، مش تحكم فيّ إنت!
+- `[05:13]` **Slimen**: وأنا قلتلك اسبق بكري للخدمة معايا، bye.
+- `[05:17]` **Sboui**: الحمد لله، الدنيا مازالت ما وفاتش.
+- `[05:20]` **Sboui**: سيدي خويا، الكلمة متاعك جات...
+- `[05:23]` **Sboui**: شوفها، وطرد فيّ بفخامة زادة، ربي يستر منّو
+- `[05:27]` **Sboui**: نهار اليوم!
+- `[05:31]` **Sboui**: أوف!
+- `[05:33]` **Sboui**: وعلى سعدي، حشّمني قدّامهم خويا سليمان!
+- `[05:36]` **Sboui**: شوف...
+- `[05:39]` **Sboui**: عزّوزتي!
+- `[05:41]` **Sboui**: توا كي تسامحينا، مش نعملو الخطبة؟
+- `[05:44]` **Azza**: وأنا منين نعرف؟ ما هو حتى أنا وإنت نتسامحو!
+- `[05:50]` **Sboui**: عزّوزتي...
+- `[05:52]` **Sboui**: الـ réveillon قرّب، ش قولك...
+- `[05:56]` **Sboui**: نعدّيوه مع بعضنا؟
+- `[05:58]` **Azza**: فين؟ في آنا هوتيلة؟
+- `[06:01]` **Sboui**: هكّا؟ الـ studio متاعي موجود وإنت تقولّي هوتيلة؟
+- `[06:05]` **Azza**: بربي قلّي، الـ studio متاعك قدّاش من نجمة؟ ولا
+- `[06:09]` **Azza**: قول قدّاش من خنفوسة مع الشفيرو؟
+- `[06:13]` **Sboui**: نقولو فيه 30 نجمة de luxe، وبخير ما عشّشوش الصغار.
+- `[06:17]` **Sboui**: ما عشّشوش الصغار!
+- `[06:19]` **Azza**: اسمع نقولّك، أنا نعدّي الـ réveillon على base، ومعناها
+- `[06:23]` **Azza**: في أعز restaurant وألمع نجوم الرقص والطرب،
+- `[06:27]` **Azza**: وإلا عاد...
+- `[06:28]` **Azza**: نقعد في داري تستر عاري.
+- `[06:32]` **Sboui**: عزّوزتي، ما نحكيش على الـ restaurant، شوف نقعدو في الـ studio متاعي
+- `[06:36]` **Sboui**: ونعملّك عشاء comme il faut بالشمع.
+- `[06:41]` **Azza**: وبعد؟
+- `[06:43]` **Sboui**: وكيف عالجو يا...
+- `[06:50]` **Azza**: أمّالا شنوة؟
+- `[06:52]` **Azza**: تزيد تكمّل لي البرنامج!
+- `[06:55]` **Azza**: شنوة بعد...
+- `[06:57]` **Azza**: العشاء؟
+- `[06:59]` **Sboui**: نحطّلك موزيكا هادية،
+- `[07:03]` **Sboui**: ونشطحو أنا وإنت slow.
+- `[07:06]` **Azza**: يا...
+- `[07:06]` **Azza**: في بالك...
+- `[07:08]` **Azza**: نصّ الليل... [ضحك]
+- `[07:11]` **Sboui**: عزّوزتي...
+- `[07:12]` **Azza**: ابعد!
+- `[07:13]` **Azza**: استنّى عاد استنّى،
+- `[07:15]` **Azza**: أنا عندي فكرة خير منّك.
+- `[07:18]` **Sboui**: قول قول، شوف لي خير.
+- `[07:21]` **Azza**: أنا مش نسهر
+- `[07:24]` **Azza**: بحذانا،
+- `[07:25]` **Azza**: باش نتفرّج في مسرحية من مسرحيات عادل إمام،
+- `[07:29]` **Azza**: نشوف روحي كان مازلت حافظتهم ولا لا، بخاطرك
+- `[07:33]` **Azza**: توا.
+- `[07:44]` **Beji**: صباح الخير السبوعي، لاباس؟ — يا سيدي ما نيش
+- `[07:49]` **Sboui**: قد بعضي.
+- `[07:50]` **Beji**: إيش فمّا؟ احكي لي.
+- `[07:52]` **Beji**: إنت، هاذيكا عزّة، إيش...
+- `[07:54]` **Sboui**: بها، إيش بها؟ حبّيت نعدّي الـ réveillon معاها رأس-لرأس
+- `[07:57]` **Sboui**: في الـ studio متاعي، ولّات تتفشّخ عليّ، وما
+- `[08:01]` **Sboui**: حقّهاش!
+- `[08:06]` **Sboui**: أنا كنت ناوي نعمللها عشاء بالشمع في
+- `[08:08]` **Sboui**: الـ studio متاعي في جو حميمي.
+- `[08:12]` **Beji**: قدّاشك romantique!
+- `[08:14]` **Sboui**: ريت بربي؟ ريت على زهري؟ — خصّني كان جا عندي
+- `[08:17]` **Beji**: شكون يعملّي dîner aux chandelles ليلة الـ réveillon،
+- `[08:21]` **Beji**: musique douce وفي الـ studio متاعو!
+- `[08:25]` **Beji**: حسرتك عالـ slow يا الباجي!
+- `[08:28]` **Beji**: السبوعي، صحفة الهرڨمة في الفجاري وشوية شيشة
+- `[08:32]` **Beji**: مع نص الليل.
+- `[08:35]` **Sboui**: نسيت، ذكّرتني يا... [ضحك]
+- `[08:40]` **Sboui**: وينه عاد؟ زايد، هذا ما حبّتش.
+- `[08:43]` **Beji**: اسمع، ما تغشّش روحك، كي ما مشاتش هي بحذاك، شكون
+- `[08:48]` **Beji**: يعرف، يمكن أنا نجي ونعدّي ليلة
+- `[08:53]` **Beji**: الـ réveillon بحذاك.
+- `[08:56]` **Sboui**: إنت تجي؟
+- `[08:57]` **Beji**: إيه، علاش لا؟ أنا ما عنديش programme،
+- `[09:02]` **Beji**: نحبّهم القعدات هاذوما، surtout كي تبدا إنت.
+- `[09:07]` **Dalenda**: حقّا على ذكر الـ réveillon، الكوارط هاذوما متاع
+- `[09:10]` **Dalenda**: الـ bonne année متاع سليمان، حطّيلهم تنابر وهزّهم
+- `[09:13]` **Dalenda**: للبوسطة، أنا قريب نكمّلهم، شوف هذاكا...
+- `[09:18]` **Sboui**: عالأصحاب؟ [ضحك]
+- `[09:21]` **Dalenda**: يا السبوعي، هو مازال فمّا واحد يهنّي صاحبه
+- `[09:23]` **Dalenda**: بالـ carte؟ هاذوما باعتهم للمصالحة.
+- `[09:30]` **Sboui**: باش نسألك،
+- `[09:31]` **Sboui**: كي يبداو متعاركين ويبعثو لبعضهم كوارط،
+- `[09:35]` **Sboui**: ينجّمو يتصالحو؟
+- `[09:37]` **Dalenda**: Bien sûr، علاش مجعولين les cartes de vœux؟
+- `[09:42]` **Sboui**: عندك carte زايدة؟
+- `[09:45]` **Dalenda**: يا وحيد، فهمتك! [ضحك]
+- `[09:49]` **Dalenda**: تحب ترجّع المياه لمجاريها مع الـ chérie متاعك!
+- `[09:54]` **Sboui**: إيه.
+- `[09:56]` **Sboui**: ددو، خلّيهم أربعة مرّة واحدة. [ضحك]
+- `[10:00]` **Dalenda**: يعطيك الصحة.
+- `[10:04]` **Dalenda**: دوز.
+- `[10:08]` **Slimen**: ألو!
+- `[10:09]` **Slimen**: أهلا أستاذي، شنو أحوالك؟ نعم؟ تي هذا كلام هذا؟
+- `[10:15]` **Slimen**: يا سيدي مرحبا بك في كل وقت، نستنّى فيك في الـ cabinet.
+- `[10:19]` **Slimen**: نستنّى فيك في أي وقت.
+- `[10:26]` **Slimen**: ألو، إيجاني، حاجتي بيك.
+- `[10:33]` **Dalenda**: السبوعي، docteur سليمان يناديلي، شدّ حطّ
+- `[10:37]` **Dalenda**: الكوارط هاذوما في جواباتهم حسب الأسامي، ردّ بالك لا تغلط.
+- `[10:39]` **Dalenda**: ردّ بالك لا تغلط.
+- `[10:41]` **Dalenda**: هاذوما 20 دينار متاع تنابر.
+- `[10:45]` **Dalenda**: اسمع، وإنت جاي من البوسطة خوذ كعبتين pâté.
+- `[10:49]` **Sboui**: ددو، ياخي إنت ما تاكلش pâté؟ — واه، كعبة ليّ وكعبة ليك.
+- `[10:53]` **Dalenda**: وكعبة ليك، شوف أنا كعبة بركة، كعبتين...
+- `[10:57]` **Dalenda**: يعملولي زرزور.
+- `[11:05]` **Dalenda**: Oui, docteur.
+- `[11:06]` **Slimen**: قلّي دلندة،
+- `[11:08]` **Slimen**: كلّمني professeur بن عمر أستاذي، قال باش يجي، بالله نعيّشك
+- `[11:11]` يجيونعيشك
+- `[11:14]` **Slimen**: تستقبليه، تفرحي بيه، ما تخليهش يستنّى.
+- `[11:17]` **Slimen**: أستاذي قرّاني، نقدّرو برشا، ما تخلّيش السبوعي يحكي معاه،
+- `[11:22]` **Slimen**: المرّة الأخرى حشّمني معاه!
+- `[11:28]` **Dalenda**: Docteur
+- `[11:29]` **Slimen**: قولّي دلندا
+- `[11:31]` **Dalenda**: و يعملّي
+- `[11:34]` **Dalenda**: في cartes de souhait عطيتهم و بعثتهم
+- `[11:42]` **Slimen**: دلندا!
+- `[11:43]` **Dalenda**: Oui؟
+- `[11:46]` **Slimen**: قلّي،
+- `[11:48]` **Slimen**: أنتِ وين باش تعدّي سهرية راس العام؟
+- `[11:52]` **Dalenda**: والله ما نعرفش
+- `[11:55]` **Dalenda**: علاش docteur؟
+- `[11:58]` **Slimen**: لا حتّى شي، حبّيت نعرف برك، تعرف الناس في
+- `[12:01]` **Slimen**: المناسبات هذيّا ينشدوا على بعضهم
+- `[12:04]` **Dalenda**: آه
+- `[12:06]` **Dalenda**: OK، bon travail docteur
+- `[12:08]` **Slimen**: Merci
+- `[12:16]` **Beji**: السبوعي، مازلت هوني، ça y est كمّلت؟
+- `[12:21]` **Sboui**: تي هكّا...
+- `[12:26]` **Beji**: ولاّ...
+- `[12:29]` **Sboui**: آه
+- `[12:32]` **Sboui**: لا، لا، لا
+- `[12:35]` **Sboui**: أوه، شنو هو يا باجي، حفّرتها الدنيا هذاكا!
+- `[12:40]` **Beji**: الـ marketing يا وليدي!
+- `[12:42]` **Beji**: Noël، le réveillon، شويّة زينة و ها الـ base de clients!
+- `[12:48]` **Beji**: شنو هو هذا؟
+- `[12:50]` **Sboui**: متاع عم سعيد
+- `[12:51]` **Beji**: شكون عم سعيد؟
+- `[12:54]` **Sboui**: صدّقني متاع الـ bonne année متاع سيدي خويا
+- `[12:57]` **Beji**: متاعي؟
+- `[12:59]` **Sboui**: أنا آخر العام نخاف منه، نعدّيه نتخسّر،
+- `[13:03]` **Sboui**: الفاتورات تدزّ، و الـ bonne année اللي يخسّر، هذا عسّاس،
+- `[13:06]` **Sboui**: هذا بوستاجي، هذا حليبي، و يعيّدوا و اليدين
+- `[13:10]` **Sboui**: ممدودة، عرفي، بنّاي، بقّالي، مدير،
+- `[13:17]` **Sboui**: و لي bonnes années على قسمه،
+- `[13:21]` **Sboui**: خوذ قيس، أمّا قلبي ما يعطينيش، بعد نقول
+- `[13:25]` **Sboui**: الحكاية تتعدّى مرّة في العام، موش مشكلة [ضحك]
+- `[13:29]` **Beji**: إيه، ما قلتليش هالكوارط متاع شكون هذوما، اسمع ما
+- `[13:34]` **Beji**: تعرفهمش؟
+- `[13:35]` **Beji**: آه، استنّى نطلّع
+- `[13:38]` **Beji**: فيهم وحدة للشرير متاعك يا وليدي
+- `[13:44]` **Beji**: روح، طلّعتها في زهرة، هذي زهرة، شوف شكون
+- `[13:48]` **Sboui**: أنا لا
+- `[13:51]` **Beji**: لا عاد، ما هذي زهرة زادة، أمّا الأخرى زهرة...
+- `[13:54]` **Beji**: شوف نقعد نتبّع الكارطة، باهي، شكون قعدنا؟ شكون
+- `[13:58]` **Sboui**: قعدنا؟ اسمع باجي، باجي، أنا لازمني نمشي، اقعد
+- `[14:01]` **Sboui**: أنت طلّع في عقلك ما دام أنا رجعت
+- `[14:06]` **Beji**: قولّي شنو هو رايك في هالـ décoration هاذي؟
+- `[14:11]` **Sboui**: باهية ياسر، شويّة مقوّي، راك تنقّص منه شويّة
+- `[14:17]` **Beji**: أنا سألتك على رايك، ما قلتلكش علّمني كيفاش
+- `[14:20]` **Beji**: نزيّن! و إيش بيك تعيّط، تي مانيش بالعاني!
+- `[14:23]` **Sboui**: نعم؟
+- `[14:25]` **Beji**: يا...
+- `[14:28]` **Sboui**: سيّيه ياخي...
+- `[14:30]` **Dalenda**: إي، تفضّل professeur
+- `[14:32]` **Slimen**: أهلاً أستاذ!
+- `[14:32]` **Guest**: الله يزيد فضلك، الله يزيد فضلك
+- `[14:35]` **Slimen**: إيش حالك؟ أهلاً
+- `[14:37]` **Slimen**: لاباس؟
+- `[14:38]` **Guest**: الحمد لله
+- `[14:38]` **Slimen**: والله توحّشتك
+- `[14:39]` **Guest**: الله لا يورّيك ما يوحّش
+- `[14:40]` **Slimen**: اقعد، اقعد، تفضّل! ها، إيش أحوالك؟
+- `[14:42]` **Guest**: و أنت شنوة الأمور، ça va très bien؟
+- `[14:45]` **Slimen**: باهي
+- `[14:45]` **Slimen**: إي
+- `[14:46]` **Dalenda**: تشرب حاجة؟
+- `[14:48]` **Guest**: عيّش بنتي
+- `[14:50]` **Guest**: ماذا بيّا على قهيوة حلوة كيف سكّرك، إن ما تراش
+- `[14:54]` **Guest**: مانع
+- `[14:55]` **Dalenda**: الله يبارك، و أنت docteur، كالعادة؟
+- `[14:57]` **Slimen**: كالعادة، merci
+- `[15:04]` **Slimen**: إيوا
+- `[15:05]` **Slimen**: تبارك الله عليك أستاذ، هاك ما بطيتش!
+- `[15:07]` **Guest**: عاد تعرفني sportif، قلتلك 10 دقايق
+- `[15:10]` **Guest**: و نكون بحذاك، dix minutes pile، موش هكّا؟
+- `[15:13]` **Guest**: قلّي شنوة...
+- `[15:16]` **Guest**: طارت الحشمة من تلميذك، أمـ...
+- `[15:19]` **Guest**: أمّا الكاتبة الجديدة متاعك حاجة ما ثمّاش!
+- `[15:22]` **Slimen**: آه، حاجة ما ثمّاش في الـ compétence، حاجة
+- `[15:24]` **Slimen**: ما ثمّاش!
+- `[15:25]` **Guest**: لا، حتّى في الـ élégance عندها ما تقول!
+- `[15:27]` **Slimen**: أستاذي عيّشك، نقعدوا في إطار الخدمة
+- `[15:30]` **Guest**: لا، أنا في الخدمة خويا [ضحك]
+- `[15:32]` **Slimen**: ياو كبرت...
+- `[15:35]` **Guest**: على كلّ، أنا جيتك فيما يهمّ التقرير المالي،
+- `[15:38]` **Guest**: ماذا بك تعمله قبل راس العام
+- `[15:40]` **Slimen**: والله يا أستاذي لا فضيتلها بالكلّ، أمّا
+- `[15:42]` **Slimen**: نوعدك، نوعدك، avant le 30 يكون عندك، كيفاش؟
+- `[15:46]` **Guest**: الأبيض،
+- `[15:46]` **Guest**: لازمنا نكونوا على علم بالمالية متاعها قبل ما
+- `[15:49]` **Guest**: نعدّيوا العشاء متاع الـ réveillon، و إذا كان الـ caisse
+- `[15:53]` **Guest**: معبّية، وقتها نحفّلوها على كيفك، شخص والله
+- `[15:56]` **Guest**: شخص!
+- `[16:02]` **Dalenda**: إي، تفضّل
+- `[16:03]` **Guest**: الله يزيد فضلك، الله يزيد فضلك
+- `[16:05]` **Dalenda**: يعيّشك، تفضّل docteur
+- `[16:06]` **Slimen**: Merci
+- `[16:09]` **Dalenda**: سامحني بالله
+- `[16:11]` **Dalenda**: قبيلة نسيت باش نقولّك على اسم... [تنحنُح]
+- `[16:14]` **Guest**: الله يبارك
+- `[16:17]` **Slimen**: إيوا
+- `[16:19]` **Slimen**: أمّا أنت أستاذي كثرت عندك النّزوة!
+- `[16:23]` **Slimen**: أمّا كالعوينات تبارك الله مازالوا صحاح
+- `[16:26]` **Slimen**: يطنطنوا [ضحك]
+- `[16:28]` **Guest**: هذا حدّ عقلك؟ أنا ننسى حكاية أسامينا
+- `[16:32]` **Guest**: بالعاني!
+- `[16:34]` **Slimen**: تزيدنا ماشية و جايّة
+- `[16:37]` **Guest**: والله ما يقولوها، ما ثمّاش تلميذ يزقّق أستاذه
+- `[16:47]` **Dalenda**: إن شاء الله بالشفاء
+- `[16:48]` **Guest**: الله يعيّشك، عيّش بنتي
+- `[16:51]` **Dalenda**: و أنت docteur ما تحبّش كويّس ماء؟ — لا لا، merci
+- `[16:53]` **Guest**: تجمّشي...
+- `[16:55]` **Slimen**: دلندا!
+- `[16:56]` **Dalenda**: نعم؟
+- `[16:56]` **Slimen**: سامحنا في تعبك [ضحك]
+- `[16:58]` **Dalenda**: العفو
+- `[17:05]` **Guest**: تعرف، الكاتبة متاعك هذي ننصحك هي اللي تهزّها
+- `[17:09]` **Guest**: للـ réveillon!
+- `[17:10]` **Slimen**: و مرتي باش ترضى؟
+- `[17:13]` **Guest**: و علاش تهزّها أنت مرتك؟ [ضحك] عجبتني! موش كاتبين
+- `[17:17]` **Guest**: في الاستدعاء الدكتور سليمان الأبيض و حرمه؟
+- `[17:20]` **Guest**: احنا ما سمّيناش حدّ، كاتبين الدكتور
+- `[17:25]` **Guest**: الأبيض و حرمه، موش السيّد و السيّدة الأبيض!
+- `[17:30]` **Guest**: هكّا ولاّ؟ و الحارة محلولة يعني، و كلّ قدير و قدره
+- `[17:34]` **Guest**: يا الأبيض
+- `[17:35]` **Slimen**: مالا قلّي، أنت ماكش هازّ الـ madame معاك يا راجل؟ حتّى...
+- `[17:40]` **Guest**: المرأة ماهي سافرت، ها، ما انا نبعثها
+- `[17:42]` **Guest**: لـ sport d'hiver تتزلّج،
+- `[17:45]` **Guest**: ولاّ كيفاش؟ و أنا بون، يظهرلي باش نهزّ معايا...
+- `[17:49]` **Guest**: فهمت؟
+- `[17:51]` **Slimen**: و تخلّي الـ madame تسافر وحدها؟
+- `[17:54]` **Guest**: ياخي أنا ما قلتلكش على التقاليد
+- `[17:56]` **Guest**: متاع الجمعية متاعنا؟
+- `[17:58]` **Guest**: كلّ راس عام نلمّ النّساء الكلّ
+- `[18:00]` **Guest**: و نبعثهم كلّهم مع بعضهم لسويسرا، موش هكّا فهمتني؟
+- `[18:23]` **Zina**: تفضّل، شنو هي الطلعة الجديدة اللي باش
+- `[18:25]` **Zina**: تطلعلي بها؟ ناوي باش تدعيني لـ réception في
+- `[18:28]` **Zina**: بيت الصحّة؟!
+- `[18:31]` **Sboui**: يا هاك حاتم شريف...
+- `[18:36]` **Sboui**: لا، هذا
+- `[18:37]` **Zina**: متاع شكون؟
+- `[18:39]` **Sboui**: جنات؟
+- `[18:41]` **Zina**: عزوزتي، جابلنا جوابات، فيهم واحد لخالتي جنات،
+- `[18:47]` **Zina**: هذا لخالتي جنات بلاش adresse، و هذا لعزوزتي!
+- `[18:53]` **Zina**: عرفته شكون البوستاجي؟
+- `[18:56]` **Janet**: ما تمشيش لداري زادة؟ جايبه نشوفه!
+- `[19:02]` **Zina**: إيه، مكتوب خلّيهم لفضيلة، و هذاكا شكون هو
+- `[19:07]` **Zina**: اللي وراك؟
+- `[19:11]` **Fadhila**: هذيّا
+- `[19:14]` **Fadhila**: متاع أختي جنات! [ضحك]
+- `[19:16]` **Zina**: بالله و إلاّ أنتِ بعثتلها في الكوارط؟
+- `[19:19]` **Fadhila**: اسكتي، اسكتي، لا تسمعنا...
+- `[19:21]` **Zina**: منها زادة! إيش بيك هكّا يا عزوزتي، أنا نحسّك
+- `[19:25]` **Zina**: تودّ كلّ الناس اللي تحبّهم،
+- `[19:27]` **Zina**: حتّى معناها قدري و قدرها عندك أنتِ كيف كيف؟
+- `[19:32]` **Fadhila**: لا، لا، أنتِ عاد ولاّ...
+- `[19:36]` **Fadhila**: أنتِ هكّا...
+- `[19:40]` **Zina**: بيّا اليوم بالصّباح الأعصاب...
+- `[19:47]` **Fadhila**: يرحم...
+- `[19:51]` **Janet**: عيّشك يا روح قلبي
+- `[19:56]` **Janet**: أختي زينب في الدار؟
+- `[20:00]` **Zina**: و نقعد فيها وقت اللي نحبّ!
+- `[20:02]` **Janet**: تسألني؟
+- `[20:05]` **Sboui**: لا عاد، ما عندها ضياف روّامة الليلة، تحبّ
+- `[20:09]` **Sboui**: تفرح بيهم بالقدا، هي و أمّها
+- `[20:13]` **Sboui**: أمّي! [ضحك]
+- `[20:15]` **Fadhila**: جاو حتّى الـ mandat؟ مازال الوقت يا ابني، موش...
+- `[20:19]` **Sboui**: mandat! يزّي، هذاكا الكارطة متاع...
+- `[20:23]` **Fadhila**: شكون بعثلها كارطة؟
+- `[20:26]` **Janet**: علاش؟
+- `[20:28]` **Janet**: قطعة حبل جابها واد! ما تلقى حدّ من
+- `[20:31]` **Janet**: الأحباب تفكّرني، موش كما الناس اللي عايشة في
+- `[20:34]` **Janet**: وسطهم! شوف ما أزينها!
+- `[20:37]` **Janet**: اقرا كان تحبّ
+- `[20:44]` **Fadhila**: أنتِ ها، من عند سليمان!
+- `[20:46]` **Janet**: سليمان؟
+- `[20:48]` **Fadhila**: سليمان ولدي!
+- `[20:50]` **Fadhila**: يا ميمتي على ولدي، يفرّحه و ينجّيه!
+- `[20:54]` **Fadhila**: تفكّر ميمته قبل كلّ حدّ!
+- `[20:58]` **Zina**: هذي بركة اللي بعثلها، و أنا ما بعثليش كارطة؟
+- `[21:03]` **Sboui**: لا...
+- `[21:04]` **Zina**: و هذاكا اللي في يدّك؟
+- `[21:08]` **Sboui**: متاع سيدي خويا
+- `[21:10]` **Zina**: شنو؟ ورّيني!
+- `[21:14]` **Zina**: دلندا؟!
+- `[21:16]` **Zina**: هكّا؟ يبعث كارطة باسم أمّه و كارطة باسم الكاتبة،
+- `[21:20]` **Zina**: و أنا مرته ما
+- `[21:21]` **Zina**: يبعثليش؟!
+- `[21:23]` **Zina**: ما تضحكش، [ضحك] فسّرلي، فسّرلي، ما تمشيش!
+- `[21:36]` **Slimen**: شنو هذا؟ شنوة الهمجيّة هذي؟!
+- `[21:39]` **Zina**: سي سليمان، علاش قمت تبعث لدلندا؟
+- `[21:43]` **Slimen**: بعثت لدلندا؟ و هذا شنوة فيه تكتب؟
+- `[21:48]` **Zina**: حلّ، هاني يدّك على الكارطة و اسمها على الـ verso!
+- `[21:53]` **Slimen**: الحكاية هذي شنو هي هذي؟ تراها!
+- `[21:57]` **Slimen**: كاتب داخل... هذا كاتبه أنا؟ لا، ماهوش
+- `[22:02]` **Slimen**: كاتبه أنا! اللي على الـ verso هذايا ماهوش
+- `[22:04]` **Slimen**: خطّي! استنّى ساعة، نعرفه الخطّ هذايا!
+- `[22:08]` **Slimen**: Bien sûr، هذايا ما هو خطّ السبوعي هذايا!
+- `[22:11]` **Slimen**: شكون يودّني بالمصايب على الصباح بخلاف
+- `[22:13]` **Slimen**: السبوعي!
+- `[22:15]` **Zina**: اسمع، أنا ما عادش يهمّني، نحسّ في الماء يلعب تحت...
+- `[22:18]` **Zina**: سقّيه وأنا ما هوش يساعدني.
+- `[22:20]` **Slimen**: يا بنتي يزّي بلا ماء وبلا سقيّك، هذاكا طَرْقْهَا...
+- `[22:23]` **Slimen**: السبوعي يفدلك، جبد واحدة من الكوارط ها...
+- `[22:27]` **Slimen**: وكتب على الـ verso اسم دلندة، بعثهولها comme quoi مري...
+- `[22:30]` **Slimen**: كلّفته باش يوزّع الكوارط على العباد اللي
+- `[22:32]` **Slimen**: نعرفهم.
+- `[22:33]` **Zina**: باهي، نقولو الكارطة هاذيكا ماهيش متاعك، وكيفاش
+- `[22:37]` **Zina**: سيدي تبعث كارطة لميمتك، وأنا مرتك أقرب
+- `[22:40]` **Zina**: الناس ليك تطفّيني وما تحسبنيش؟
+- `[22:43]` **Slimen**: Oh n'importe quoi بربّي! أنا بعثت لأمي؟ أنا بعثت لأمي؟
+- `[22:48]` **Slimen**: حتى هاذي زادة شكّيت فيها؟ قلّي برّه امشي زيد تثبّت
+- `[22:52]` **Slimen**: فيها!
+- `[22:52]` **Slimen**: يا بنتي إيش بيك داخلة عليّ سين وجيم؟ آه يظهرلي
+- `[22:56]` **Slimen**: إنتي الغيرة عملت فيك خلّاتك تهزّ وتسبّط!
+- `[23:00]` **Zina**: بالله؟
+- `[23:01]` **Zina**: ولّيت تسمّع فيّ في الكلام هكّا وإنت بديت...
+- `[23:05]` **Zina**: مش هكّا؟ ومن يزرع الرياح يحصد العواصف!
+- `[23:09]` **Slimen**: أنا عواصف؟
+- `[23:10]` **Zina**: إنت عواصف!
+- `[23:11]` **Slimen**: متثبّت أنا عواصف؟ إيه إنت عواصف، إيه!
+- `[23:14]` **Zina**: باهي أمّالا سهرية الـ réveillon امشيلها وحدك!
+- `[23:18]` **Slimen**: شنو؟
+- `[23:18]` **Zina**: مانيش ماشية معاك، نخليك تقعد فضيحة قدّام
+- `[23:21]` **Zina**: قدّام صحابك، إيش قالّك، إيش قال عليك: جا وحدو
+- `[23:24]` **Zina**: من غير مرتو، غشّاشها ياخي طفّاتو!
+- `[23:28]` **Slimen**: يا زينب، تَوْ شِي توّا؟
+- `[23:44]` **Janet**: أنا مانيش فاهمة فاش قام سليمان بعث لي
+- `[23:47]` **Janet**: كارطة يهنّي فيّ براس العام، زيد أنا بعث لي
+- `[23:50]` **Janet**: كارطة والله يعطيه الصحة!
+- `[23:53]` **Azza**: وإنت نانا العن الشيطان عاد، وقتاش ناوية
+- `[23:57]` **Azza**: تتصالح إنت وأمو؟
+- `[23:59]` **Janet**: أمو وش بيه؟ هي ما بعثتش تهنّي فيّ معاه، كان
+- `[24:03]` **Janet**: عينها بالصلح راهي بعثتلي، للآخر رانا
+- `[24:07]` **Janet**: هكاكا تصالحنا!
+- `[24:11]` على الـ ton...
+- `[24:15]` doublé
+- `[24:17]` لكن أخيرا...
+- `[24:19]` fermé في حاجات...
+- `[24:22]` شنو معناها يا fermé؟
+- `[24:23]` fermé!
+- `[24:24]` لا نقولو infirmier، هزّ هزّ وهزّ بلا حيلة!
+- `[24:30]` هايك كيفاش تجي حتى كـ ثلاث سنين.
+- `[24:34]` ربّي وقتاش توفى ها السلعة؟ الروح متاعي طلعت من
+- `[24:37]` القعدة في الدار!
+- `[24:39]` جمعة وشوية، حتى نحسب في الأيامات بالدقيقة
+- `[24:42]` والدرج!
+- `[24:42]` يا سلام يا سلام!
+- `[24:44]` هاذي تقول كان حزّهاش!
+- `[24:47]` **Zina**: آ خاول...
+- `[24:48]` **Zina**: نبّي عليك مرّة واحدة ما تبدا محلّقلي إنت
+- `[24:51]` **Zina**: والطفلة في البيت متاع أمي!
+- `[24:53]` **Zina**: سليمان يزّي!
+- `[24:55]` **Slimen**: يزّي خاطي خوك!
+- `[24:56]` **Slimen**: هذا الكلّو على كارطة بعثها لي؟
+- `[24:59]` العسكري حسنين عبد المولى قصدني النهارده
+- `[25:01]` أن أكلم سعادتك خدمة علشان...
+- `[25:05]` **Zina**: آه، لَلّا فضيلة...
+- `[25:10]` **Fadhila**: لا، alors نقدّم لكم Chloé، بنت صاحبتي Françoise هاذي.
+- `[25:16]` **Slimen**: Bonsoir!
+- `[25:17]` **Guest**: Bonsoir!
+- `[25:19]` **Fadhila**: هي ما تفهمش...
+- `[25:21]` **Zina**: ولّا لا؟
+- `[25:23]` **Zina**: ويني ماماتها؟
+- `[25:25]` **Fadhila**: ها! كان تعرفو إيش صار اليوم، تعدّالي نهار
+- `[25:29]` **Fadhila**: أزرق!
+- `[25:30]` **Fadhila**: كان نحكيلك أنا كيفاش تعدّالي النهار!
+- `[25:34]` **Zina**: باهي باهي، احكي لي إيش صار، إيش صار يا لَلّا؟
+- `[25:38]` **Fadhila**: بعد ما هبطت من الطيارة ومشات Françoise
+- `[25:41]` **Fadhila**: خذاو الـ bagage متاعهم والسيكان والفاليجات في
+- `[25:45]` **Fadhila**: المطار، تتلوى ساقها وتدعثر تطيح، ترسّيلها
+- `[25:49]` **Fadhila**: في تكسيرة!
+- `[25:54]` **Zina**: يا لطيف! وتوّا ça va؟ إيش من ça va أختي فضيلة!
+- `[25:59]` **Fadhila**: ماني عاد هزّيتها للـ clinique
+- `[26:02]` **Fadhila**: يعملولها جبيرة في ساقها، comme هي عندها
+- `[26:05]` **Fadhila**: حاشاك السكّر والـ tension،
+- `[26:08]` **Fadhila**: قالو يلزمها تقعد ثلاث أيام contrôle.
+- `[26:13]` **Slimen**: هكاكا الـ cliniques الكل، ما تمشيلهمش حتى على
+- `[26:16]` **Slimen**: برودة يشدّوك ثلاث أيام contrat!
+- `[26:19]` **Slimen**: يا أمي، أمّالا ماكمش ماشيين للجنوب؟
+- `[26:23]` **Fadhila**: لا، علاش ما وخّرناها المشية ما دامني أنا توّا
+- `[26:27]` **Fadhila**: باش نلتهى بالمرأة حتى لين تخرج. قلت لسليمان
+- `[26:31]` **Fadhila**: نجم نخلّي البنية هاذيا بحذاكم؟
+- `[26:34]` **Zina**: شنو؟
+- `[26:35]` **Fadhila**: سليمان...
+- `[26:35]` **Fadhila**: سليمان خويا...
+- `[26:38]` **Slimen**: لا لا، d'accord، تنجم تقعد بحذانا ها مع
+- `[26:41]` **Slimen**: البنات.
+- `[26:42]` **Zina**: ما تقوليش ناوين باش تخلّوها لنا هنا؟ أنا
+- `[26:44]` **Zina**: ها الـ baby-sitting ماهوش جوّي!
+- `[26:46]` **Slimen**: ترقد في البيت مع فاطمة!
+- `[26:47]` **Amani**: في البيت مع فاطمة؟ وأنا وين نبيت، في
+- `[26:50]` **Amani**: الصالة؟!
+- `[26:51]` **Fadhila**: لا باهي، أنا في بيتي، في الصالة التلفزة...
+- `[26:55]` **Slimen**: تشخّص بك...
+- `[26:56]` **Slimen**: قولي أمي، إيش باش تعملو توّا؟
+- `[26:58]` **Fadhila**: إيش باش نعمل؟ ما هو غدوة Noël وكنّا في بالنا
+- `[27:02]` **Fadhila**: باش نعملولها جوّ في الـ sud، فيه حتى من
+- `[27:05]` **Fadhila**: الـ cadeaux Françoise جابتهم معاها، يا عاد
+- `[27:10]` **Fadhila**: سلملم يعيشك، تنجموش تعملولها Papa Noël؟
+- `[27:15]` **Slimen**: اسمعي عيش أمي، البنية مرحبا بها، أمّا بوك
+- `[27:18]` **Slimen**: Noël لا!
+- `[27:19]` **Fadhila**: يا فلانة!
+- `[27:22]` **Fadhila**: الله!
+- `[27:23]` **Fadhila**: يا ربّي!
+- `[27:24]` **Slimen**: أمي أمي يعيشك، شوف البنية توّا جاتنا مرحبا
+- `[27:27]` **Slimen**: بها، نعملولها عشاء sympathique ومن غدويكا تلقى
+- `[27:30]` **Slimen**: les cadeaux متاعها عند راسها.
+- `[27:32]` **Fadhila**: Mais non سلملم، هو هذا تسمّيه Noël؟
+- `[27:37]` **Fadhila**: غدوة يلزم...
+- `[27:39]` **Fadhila**: مستأنسة مزيّن ومبرقش،
+- `[27:42]` **Fadhila**: بعد إيش تحطّ صبّاطها تحتو، وغدوة الصباح
+- `[27:46]` **Fadhila**: كي تقوم تلقى الـ cadeaux متاعها، قال شنو Papa
+- `[27:50]` **Fadhila**: Noël جا في الليل وجابلها!
+- `[27:53]` **Slimen**: ملّا سينما! علاش ما يعطيوهاش مهبة كيفنا وقصّ
+- `[27:57]` **Slimen**: النزاع!
+- `[27:58]` **Slimen**: كل بلاد ورطلها! باهي باهي أمي، تو نعملولها
+- `[28:02]` **Slimen**: كيما تحبّ هي!
+- `[28:03]` **Fadhila**: البدوع أمك ما فهمتوش وما نجمتوش!
+- `[28:07]` **Slimen**: يا أمي يا أمي، Noël ماهوش ديني! تعرف Papa Noël
+- `[28:12]` **Slimen**: في الأصل شنو يا جماعة؟
+- `[28:14]` **Slimen**: Publicité متاع قازوز!
+- `[28:15]` **Fadhila**: آه؟
+- `[28:15]` **Slimen**: آه تيني تتمسخر عليّ توّا، وتعرف Papa Noël
+- `[28:19]` **Slimen**: علاش يلبس بالأحمر والأبيض؟ خاطر يحبّ الـ Club!
+- `[28:29]` **Sboui**: جبتلك باڨيت سخونة، خذيت sandwich بالـ thon...
+- `[28:32]` **Dalenda**: يعطيك الصحة، هزّهم للكوجينة، خوك من بكري يسأل
+- `[28:34]` **Dalenda**: عليك!
+- `[28:35]` **Sboui**: علاش فمّا إيش عملت؟ ما سبّني امبارح على
+- `[28:38]` **Sboui**: الكارطة متاع أمي والـ...
+- `[28:39]` **Dalenda**: يظهرلي على الكوارط اللي عطيتهم لك باش
+- `[28:41]` **Dalenda**: تهزّهم للـ poste!
+- `[28:42]` **Sboui**: آه ما عندو ما يعمل لي عاد، وصلتهم وخذيت
+- `[28:45]` **Sboui**: لهم الـ timbre وعدّيتهم في الـ poste، بالمارّة في الـ poste
+- `[28:48]` **Sboui**: قالو لي يخلطو اليوم على الصباح، إيش
+- `[28:50]` **Sboui**: عندو باش يعمل؟
+- `[28:52]` **Slimen**: أهلاً وسهلاً يا مرحبا، جيت السيّب؟ وين كنت
+- `[28:57]` **Slimen**: سارح الصباح؟
+- `[28:58]` **Sboui**: آ...
+- `[29:00]` **Sboui**: قضية للـ bureau.
+- `[29:01]` **Slimen**: قضية للـ bureau؟
+- `[29:03]` **Slimen**: تعرف شكون كلّمني توّا؟
+- `[29:06]` **Slimen**: شدّ عندك، من الأوّل كلّمني الـ chef de district متاع
+- `[29:10]` **Slimen**: الوزارة، وقال لي: يا سي فلان، راني ما فهمتش
+- `[29:15]` **Slimen**: علاش في الكارطة متاع الـ bonne année كتبتلو: "يا
+- `[29:18]` **Slimen**: عزوزتي، إن شاء الله بمناسبة العام الجديد
+- `[29:22]` **Slimen**: يتسكّر علينا باب واحد"!
+- `[29:25]` **Sboui**: ما...
+- `[29:26]` **Slimen**: لا ماء لا قازوز!
+- `[29:28]` **Slimen**: ومن بعد كلّمني الكاتب العام متاع الـ district،
+- `[29:31]` **Slimen**: هو بيدو كلّمني، قال لي: "يا سي فلان، الكارطة
+- `[29:35]` **Slimen**: متاعك très originale، أمّا إيش تقصد: طاح الكفّ
+- `[29:38]` **Slimen**: على ظلمى ماكلتي ولا ماكلتك، الفايدة فينا..."!
+- `[29:43]` **Sboui**: سيدي خويا، أنا نفسّرلك...
+- `[29:44]` **Slimen**: ما تفسّرليش! ما عادش حاجتي باش تحكي معايا
+- `[29:47]` **Slimen**: جملة! أمّا قلّي بربّي، قدّاش من كارطة هكّا
+- `[29:51]` **Slimen**: بعثتها من تأليفك؟
+- `[29:54]` **Sboui**: يظهرلي زوز!
+- `[29:57]` **Slimen**: Allô، oui، إيه نعم، دقيقة...
+- `[30:02]` **Slimen**: أمين المال المساعد متاع الـ district!
+- `[30:05]` **Slimen**: يا ربّي يا ربّي، إيش تعطيني خوه السبوعي!
+- `[30:11]` **Sboui**: عدّيوني عدّيوني للـ...
+- `[30:13]` **Sboui**: آه معاك...
+- `[30:17]` **Sboui**: سيدي خويا...
+- `[30:22]` **Azza**: نانا!
+- `[30:27]` **Azza**: نانا!
+- `[30:30]` **Azza**: الليلة مستدعية في دار خويا سليمان، عاملين
+- `[30:33]` **Azza**: سهرية Noël!
+- `[30:34]` **Janet**: Noël؟ بأنا مناسبة؟
+- `[30:37]` **Azza**: ما هو عندهم بنية فرنساوية بحذاهم،
+- `[30:39]` **Azza**: عاملين عشاء ومستدعيني بحكم أنا خطيبة
+- `[30:43]` **Azza**: ولدهم.
+- `[30:46]` **Janet**: حتى تستنى ها الخطبة المحنونة!
+- `[30:49]` **Janet**: وإنت شكون قالّك اللي أنا باش نخلّيك تمشي؟
+- `[30:52]` **Janet**: تعرفني ما نحبّش نقعد وحدي في الليل!
+- `[30:55]` **Azza**: وإنت شكون قالّك اللي باش تقعدي وحدك في
+- `[30:57]` **Azza**: الليل؟ عندك ضيف جاي باش يسهر بحذاك!
+- `[31:01]` **Janet**: ضيف؟ فاش قامو ها الضيف؟
+- `[31:03]` **Azza**: هكّا ساعة، الضيف جايب معاه ماكلة بنينة باش
+- `[31:07]` **Azza**: يرضّيك!
+- `[31:08]` **Janet**: آه، انطقي، شكون جاي؟
+- `[31:10]` **Azza**: أمّي فضيلة جاية، قالت: ألف أعوذ بالله، ألف
+- `[31:13]` **Azza**: أعوذ بالله كان نحضر في سهرية Noël!
+- `[31:17]` **Janet**: فضيلة جايتني؟!
+- `[31:23]` **Dalenda**: عيّطتلي docteur؟
+- `[31:24]` **Slimen**: إيه، من فضلك يعيشك، هاذوما دلندة الكوارط
+- `[31:28]` **Slimen**: الجدد، وفيهم الاعتذارات متاعي قدر ربي. ها حطّ
+- `[31:33]` **Slimen**: عليهم les adresses الكل، وكي تجي مروّحة ابعثهم
+- `[31:37]` **Slimen**: إنت، تبعثهم.
+- `[31:38]` **Dalenda**: D'accord!
+- `[31:38]` **Slimen**: Merci beaucoup! قلّي دلندة...
+- `[31:42]` **Dalenda**: Oui?
+- `[31:43]` **Slimen**: سامحني، آ... حبّيت نعرف...
+- `[31:46]` **Slimen**: عنّا الاجتماع السنوي متاعنا متاع الجمعية
+- `[31:51]` **Slimen**: ليلة 31 ديسمبر.
+- `[31:53]` **Dalenda**: معناها ليلة الـ réveillon؟ صدّقني ما نعرفش.
+- `[31:56]` **Slimen**: الاجتماع هذايا جا هكّا بالزهر للـ réveillon
+- `[32:00]` **Slimen**: ولّا الحكاية مبرمجة؟
+- `[32:02]` **Dalenda**: باهي، تحبّني نفكّرك في الاجتماع نهار 31؟
+- `[32:05]` **Slimen**: OK! آنا دلندة سامحني، قدّاش يكون، قدّاش يكون...
+- `[32:11]` **Slimen**: نقرا التقرير المالي وسط الاجتماع عاد!
+- `[32:15]` **Slimen**: لربما أنا نحتاجلك آه، تبدا معايا تذكّرني
+- `[32:18]` **Slimen**: في معلومة ولا حاجة، والليلة ولا النهار اللي
+- `[32:21]` **Slimen**: باش نعدّيوه مع بعضنا في الاجتماع نعتبرهولك
+- `[32:25]` **Slimen**: نهار خدمة وإلا سوايع زايدة آه، كل حاجة
+- `[32:28]` **Slimen**: في بلاصتها
+- `[32:31]` **Dalenda**: merci
+- `[32:33]` **Slimen**: على شنوه؟ على السوايع الزايدة ولا...
+- `[32:36]` **Slimen**: ع الـ réveillon آه؟
+- `[32:38]` **Dalenda**: ع الزوز!
+- `[32:53]` **Slimen**: أهلا عزيزتي، شنوّة أحوالك؟
+- `[32:56]` **Slimen**: صدّقني توّا برك كنت نخمّم فيك
+- `[33:00]` **Slimen**: آه قول لي، قضيت قضية Noël؟
+- `[33:04]` **Zina**: إي يا...
+- `[33:07]` **Slimen**: اسمع اسمع، لازمنا نحفّلوها بالقدا عاد
+- `[33:11]` **Slimen**: oui خلّينا نعوّضوا ليلة الـ réveillon اللي موش
+- `[33:15]` **Slimen**: باش نعدّيوها مع بعضنا، خسارة خسارة خسارة
+- `[33:19]` **Zina**: عندك برشا ما قلتليش كلام حلو من هكا
+- `[33:24]` **Zina**: please
+- `[33:29]` **Slimen**: باهي
+- `[33:38]` **Fadhila**: وبالله وزادة؟ لا لطف، أنا قاعدة نحسّ اللي
+- `[33:43]` **Fadhila**: الدنيا باش توفى!
+- `[33:45]` **Fadhila**: بربّي باهي توّا، باهي كي تلزّوني نهبط من
+- `[33:49]` **Fadhila**: خشمي ونمشي نسهر في دار جنات!
+- `[33:52]` **Zina**: أمي فضيلة، ليلة راس العام باش تسهر بحذانا
+- `[33:56]` **Fadhila**: وعلاش تنشد منّا، تنفيوني في دار جارة أخرى؟
+- `[34:00]` **Zina**: أوه لطف عليك يا أمي فضيلة، راك في دارك
+- `[34:04]` **Zina**: مبجّلة مكرّمة، أما سليمان يحاول فيّا على
+- `[34:07]` **Zina**: سهرية راس العام، وأنا الحق الحق نحبّ ناخذ
+- `[34:10]` **Zina**: بخاطرو
+- `[34:12]` **Fadhila**: يا لندرى يجيش نهار نلقى شكون ياخذ بخاطري
+- `[34:15]` **Fadhila**: أنا!
+- `[34:16]` **Zina**: هيّا عاد يا أمي فضيلة
+- `[34:20]` **Zina**: ماك تعرفني راني ما نجم نعمل كان عليك، وزيد
+- `[34:23]` **Zina**: ما نحبّش نخلّي البنات وحدهم
+- `[34:26]` **Fadhila**: باهي يا للاّ باهي، أنا على شرط
+- `[34:29]` **Zina**: اشرطي يا للاّ، أنا معاك
+- `[34:32]` **Fadhila**: في الربيع تهزّوني نعمل زردة سيدي البشير
+- `[34:34]` **Fadhila**: ثمّاش ما ربّي يسامحكم على بابا نويل هذا!
+- `[34:42]` **Slimen**: أهلا بجبوج!
+- `[34:43]` **Beji**: أهلا سلّومة!
+- `[34:44]` **Slimen**: ça va?
+- `[34:45]` **Beji**: ça va!
+- `[34:47]` **Slimen**: آش قولك فيها الزينة؟ يعطيك الصحّة، ملّا ذوق
+- `[34:51]` **Slimen**: عندك، vraiment ما تقولش عليك alors là في
+- `[34:54]` **Slimen**: الـ Champs-Élysées! كان جا
+- `[34:56]` **Beji**: حانوتي في Paris راهو استغنيت م الـ néon والـ flash!
+- `[35:01]` **Slimen**: قول راهم شمّعولك الحانوت من الدقيقة
+- `[35:04]` **Slimen**: الأولى، يهبطوا عليك جماعة Canal+ و TPS
+- `[35:08]` **Slimen**: ومتاع الـ discothèques إلا ما مشّوكش [ضحك]
+- `[35:12]` **Slimen**: علينا م الحكايات الفارغة، قلّي باجي
+- `[35:14]` **Slimen**: عندي ليك خبر، عندي ليك خبر scoop!
+- `[35:19]` **Beji**: شنوّ هو؟
+- `[35:22]` **Slimen**: تعرف أنا وشكون باش نعدّي الـ réveillon؟
+- `[35:25]` **Beji**: يا بابا أنت!
+- `[35:28]` **Slimen**: سامحني لحظة برك
+- `[35:30]` **Slimen**: أي
+- `[35:34]` **Slimen**: oui أهلا زينب، ça va? وإيه...
+- `[35:40]` **Slimen**: نعم؟
+- `[35:44]` **Slimen**: إي علاش لا!
+- `[35:48]` **Slimen**: متأكّدة يا بنتي؟
+- `[35:50]` **Slimen**: إي فرحان، مانيش فرحان؟ أنا فرحان! باهي يا
+- `[35:56]` **Slimen**: توتة!
+- `[35:59]` **Beji**: هيّا عاد شوّقتني، مع شكون باش تعدّيه؟ تي تكلّم فيسع!
+- `[36:02]` **Slimen**: مع شكون باش نعدّيه؟
+- `[36:05]` **Slimen**: مع مرتي!
+- `[36:06]` **Slimen**: المرّة الأخرى باش نقوللها تـ...
+- `[36:08]` **Beji**: شكون؟
+- `[36:10]` **Beji**: كنت باش نعدّي معها... ما فهمتكش، أنا ما فهمتكش!
+- `[36:13]` **Beji**: ما فهمتنيش؟ كنت تقلّي باش نعدّيه مع الـ madame متاعي؟!
+- `[36:17]` **Slimen**: يا باجي بربّي مانيش ناقصك راني، فكّ
+- `[36:21]` **Slimen**: عليّا، تي روح! [موسيقى]
+- `[36:22]` **Beji**: علـ...
+- `[36:30]` **Janet**: أهلا فضيلة، مرحبا!
+- `[36:34]` **Fadhila**: يسعدك ويعيّشك أختي [ضحك]
+- `[36:37]` **Janet**: لو تتعّب في روحك، العشية عنّا تبارك الله خير ربّي
+- `[36:41]` **Fadhila**: نعرف يا أختي نعرف، أما حبّيت نودّك
+- `[36:46]` **Fadhila**: بحويجة نعرفك تحبّها برشا، ونوعدك من بعد
+- `[36:50]` **Fadhila**: أنا نذوق من عشاك
+- `[36:51]` **Janet**: ما تعرفش كيفاش، اللي ماكلتها أبنّ هي اللي
+- `[36:55]` **Janet**: تطيّب عشا الخطبة!
+- `[36:57]` **Fadhila**: يا للاّ متّفقين، أعطينا نذوقو، شوف عاد جبتلك...
+- `[37:04]` **Fadhila**: هاو شكشوكة!
+- `[37:06]` **Fadhila**: عرفتك باش تفرح بيها، صحّة وفرحة لأختي
+- `[37:09]` **Fadhila**: بالشفاء!
+- `[37:11]` **Janet**: تفضّلي، تفضّلي!
+- `[37:19]` **Amani**: هيّا عاد طونطون، كلوي اليوم مسكينة ما قامتش
+- `[37:22]` **Amani**: من فرشها جملة نهار كامل، زيد حاسّة على بوها
+- `[37:25]` **Amani**: وأمّها وزيد عليها... قول لي أمان، نعرف اللي
+- `[37:28]` **Amani**: قلبك حنين
+- `[37:30]` **Amani**: برشا، عيّشك يا طونطون!
+- `[37:35]` **Sboui**: لا، ما عادش...
+- `[37:37]` **Amani**: اسمع، كان توافق نبرمجلك غدوة مع عزّة، ما
+- `[37:40]` **Amani**: تنساش اللي بابا وماما خارجين للسهرة!
+- `[37:43]` **Sboui**: الفكرة هذي جاتني من قبلك، وهي قالت لي عاد
+- `[37:46]` **Sboui**: انت خلّيهم هما ينظّموا الحكاية وتو تشوف
+- `[37:49]` **Amani**: اسمع، ونزيد نهديلك parfum جابتهولي مامي
+- `[37:52]` **Amani**: من فرنسا، تهديها في السهرية، بقدرة ربي ما
+- `[37:55]` **Amani**: تمشي كان فرحانة، أمان طونطون بربّي!
+- `[37:59]` **Sboui**: الـ réveillon في الـ studio متاعي!
+- `[38:02]` **Sboui**: العشا زادة والـ parfum!
+- `[38:05]` **Sboui**: كلمة رجال!
+- `[38:11]` **Amani**: هيّا عاد طونطون، ما كانش نندم في حكاية
+- `[38:14]` **Amani**: الـ parfum!
+- `[38:20]` **Slimen**: ألو، آش عملت؟
+- `[38:23]` **Amani**: زايد مع طونطون، قالّي تعمل مبروك
+- `[38:25]` **Amani**: أما وحدة بوحدة، يقولك واحد...
+- `[38:28]` **Slimen**: آه مالا كيما تفاهمنا، je compte surtout sur toi بنتي!
+- `[38:32]` **Slimen**: ما تنساش باش تحطّ الكادوات تحت الـ sapin كي
+- `[38:36]` **Slimen**: تقوم في الصباح تلقاهم، خلّيني أنا توّا نمشي لهك
+- `[38:39]` **Slimen**: المرأة المغبونة وحدها في الكلينيك الآخر
+- `[38:41]` **Slimen**: نونسها، وداد!
+- `[38:51]` **Fadhila**: ما قلتليش عاد وين طحت بيه هالـ sapin هذا؟
+- `[38:55]` **Zina**: واحد ناصب بيهم قدّام الـ boutique متاعي يبيع فيهم
+- `[38:58]` **Zina**: كالبطاطا!
+- `[38:59]` **Fadhila**: c'est normal خاطر عندنا برشا قوّر في البلاد
+- `[39:02]` **Zina**: ملا تحبّ نقوللك، ثمّة برشا توانسة يشريو منو،
+- `[39:06]` **Zina**: قال شنوّ هو داخل في الـ décor متاع الـ réveillon!
+- `[39:09]` **Fadhila**: نعرف نعرف
+- `[39:12]` **Zina**: يمشي عاد، جاية يا أماني لحظة!
+- `[39:15]` **Fadhila**: بيهم داخلين يتسلّلوا الآخرين!
+- `[39:17]` **Fadhila**: يا جماعة العشا حضر!
+- `[39:21]` **Fadhila**: أنت هاو بابا نويل بيدو معانا هنا حتى...
+- `[39:25]` **Fadhila**: من ذا عملتوها يا أهوال!
+- `[39:28]` **Zina**: أنت بربّي آش تحبّنا نعملو، الطفلة صغيرة ومستانسة،
+- `[39:31]` **Zina**: وزيد حتّى من الماكلة متاعنا ما نجمتهاش
+- `[39:34]` **Zina**: مسكينة!
+- `[39:40]` **Zina**: شوف!
+- `[39:42]` **Fadhila**: ما تخلّيش... رجعت حسّيت بيه [ضحك]
+- `[39:45]` **Fatma**: بابا وين غاب؟
+- `[39:49]` **Zina**: مازال عاد يا... آش بيه، البنات حبّوا يعملوا
+- `[39:53]` **Zina**: مفاجأة لكلوي، والسبوعي ما قصّرش يعاون فيهم
+- `[39:58]` **Zina**: يحرص يحرص السبوعي تحت الضرسة... ونحكيولهم قال لي:
+- `[40:01]` **Zina**: بابا نويل هبط من... صحّ ولا ماشي
+- `[40:05]` **Zina**: م الـ cheminée متاع الـ bureau! [ضحك]
+- `[40:08]` **Zina**: حاضرة؟
+- `[40:09]` **Fatma**: توا حاضرة...
+- `[40:11]` **Zina**: فطّومة، تنجّم تجيبها، كل شي صافي؟
+- `[40:13]` **Fatma**: كل شي حاضر يا أمي!
+- `[40:14]` **Zina**: كل شي؟
+- `[40:16]` **Fatma**: كلّو!
+- `[40:34]` **Sboui**: Bonjour! Bisous, bisous, beaucoup!
+- `[40:39]` **Amani**: غنّيلنا الأغنية اللي تفاهمنا فيها!
+- `[40:44]` **Sboui**: Trois...
+- `[40:49]` **Amani**: موش تفاهمنا فيها طونطون! تفاهمنا في Petit Papa
+- `[40:52]` **Amani**: Noël طونطون! Un... [تنحنُح]
+- `[40:55]` **Amani**: deux...
+- `[40:58]` **Sboui**: نسيتها!
+- `[41:00]` **Fadhila**: تي موش كلّو أغنية، هيّا قوم العشا
+- `[41:03]` **Fadhila**: يبرد! إي أنا، إيش هذا؟ [ضحك] أقعد سي...
+- `[41:10]` **Zina**: يجي منو هو توّا، أنت بابا نويل ما تقعدش
+- `[41:14]` **Zina**: تتعشّى معانا، والأطفال الصغار الآخرين شكون
+- `[41:18]` **Zina**: يعطيهم الكادوات متاعهم؟ برّا توّا اعمل
+- `[41:21]` **Zina**: الـ tournée متاعك!
+- `[41:22]` **Amani**: بالحق طونطون، ما يجيش تقعد معانا، يلزمك
+- `[41:25]` **Amani**: تخرج!
+- `[41:27]` **Sboui**: Et bonne nuit, Noël, Noël...
+- `[41:30]` **Sboui**: آه...
+- `[41:38]` **Sboui**: أقعد أقعد برّا...
+- `[41:47]` **Azza**: سبوعي، استنّى!
+- `[41:51]` **Azza**: اسمع ما تتغشّش، تو بعد شوية نجيبلك عشاك
+- `[41:54]` **Azza**: حتّى للـ studio آه!
+- `[41:56]` **Sboui**: merci يا عزّوزتي، merci!
+- `[42:00]` **Sboui**: عزّة...
+- `[42:04]` **Sboui**: هاللبسة هذيّا جابتلي فكرة، آش قولك...
+- `[42:07]` **Sboui**: بابا نويل الليلة يجيبلك كادو؟
+- `[42:09]` **Azza**: بابا نويل يجيبلي كادو؟ علاش شفتني بنيّة
+- `[42:13]` **Azza**: صغيرة ولا قوّرية؟
+- `[42:15]` **Sboui**: لا، لازم في الليل بعد نص الليل نجي، تعرفي...
+- `[42:19]` **Sboui**: خويا ونجيبلك... الطفلة تقول لو كان انت ما
+- `[42:22]` **Sboui**: تسكّرش باب داركم من الداخل نجيبلك كادو غاديك
+- `[42:25]` **Sboui**: في الصباح!
+- `[42:26]` **Azza**: وآه؟
+- `[42:27]` **Azza**: يا أخي هبلت؟ تحبّني نخلّي باب الدار
+- `[42:29]` **Azza**: محلول، وكان يجينا سارق في الليل كيفاش؟ ما
+- `[42:33]` **Sboui**: تخافش، نحرس...
+- `[42:36]` **Sboui**: خلّيني ندسّ حوايجي
+- `[42:38]` **Azza**: قلّي ساعة شنو هو الكادو؟
+- `[42:41]` **Sboui**: ما نجمش نقولّك، شوف كيفاش مخبّيه في السلّة
+- `[42:44]` **Sboui**: متاعكم وحدك تلقاه! Ah.
+- `[44:11]` **Janet**: يا سارق! يا سارق! يا عزّة! [صراخ]
+- `[44:14]` **Sboui**: يا خالتي جنات، يا عزّة، يا خالتي! ما تخافش يا خالتي جنات!
+- `[44:20]` **Sboui**: أنا، أنا بابا نويل!
+- `[44:33]` شوف، شوف لي حلّ
+- `[44:36]` شوف لي حلّ
+- `[44:37]` شوف، شوف لي [موسيقى] حلّ، شوف لي حلّ
+- `[44:41]` شوف، شوف لي حلّ، شوف لي حلّ، شوف، شوف لي حلّ، شوف لي حلّ
+- `[45:16]` [موسيقى] شوف لي حلّ
+- `[45:17]` شوف لي حلّ
+- `[45:19]` شوف لي حلّ
+- `[45:20]` شوف لي حلّ
+- `[45:22]` شوف لي حلّ
+- `[45:23]` شوف لي حلّ
+- `[45:24]` شوف لي حلّ
+- `[45:26]` شوف لي حلّ
+- `[45:27]` شوف لي حلّ
+- `[45:28]` شوف لي حلّ

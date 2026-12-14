@@ -1,0 +1,581 @@
+{
+  "lines": [
+    {
+      "end_sec": 2,
+      "speaker": "Slimen",
+      "start_sec": 0,
+      "text": "حاول، انت شخسرت؟"
+    },
+    {
+      "end_sec": 7,
+      "speaker": "Zina",
+      "start_sec": 3,
+      "text": "باهي، وانت وقتاش باش تكلم أمك على بيعان الأرض؟"
+    },
+    {
+      "end_sec": 15,
+      "speaker": "Slimen",
+      "start_sec": 7,
+      "text": "تو هكا يا زينب هكا؟ دقو شقو؟ وزيد الحكاية مجهمة عليّ الحقيقة متاع ربي. في العقل، في العقل تو نقولولها، حتى لين ندبّرو خمسين مليون الساعة قبل."
+    },
+    {
+      "end_sec": 18,
+      "speaker": "Zina",
+      "start_sec": 15,
+      "text": "امالا ما نكلم أمي إلا ما تكلم أمك."
+    },
+    {
+      "end_sec": 27,
+      "speaker": "Slimen",
+      "start_sec": 18,
+      "text": "شوف توا، شوف توا يا رسول الله هوكا الـ stress بدا يهز فيّ وينفض قبل ما نبني وقبل ما نعمل حتى شيء، امالا كي نوصل للـ finition أش باش يصير فيّ!"
+    },
+    {
+      "end_sec": 34,
+      "speaker": "Sboui",
+      "start_sec": 28,
+      "text": "عزوزتي، ها نعملو طرح شكبة؟"
+    },
+    {
+      "end_sec": 40,
+      "speaker": "Azza",
+      "start_sec": 34,
+      "text": "وعلاش ما نهبطوش للقهوة مش خير؟ هكاكا نعملو شيشة زادة."
+    },
+    {
+      "end_sec": 46,
+      "speaker": "Sboui",
+      "start_sec": 40,
+      "text": "تي عاد يا عزوزتي أمان ما تقيمناش، اسمع نعملو طرح شكبة واللي يخسر..."
+    },
+    {
+      "end_sec": 48,
+      "speaker": "Azza",
+      "start_sec": 46,
+      "text": "يهبط الزبلة."
+    },
+    {
+      "end_sec": 54,
+      "speaker": "Sboui",
+      "start_sec": 48,
+      "text": "أوووه عزوزتي، تقولش عليك تبدا تستنى فيّ، نحي حوايجك ياولدي تذكر الزبلة."
+    },
+    {
+      "end_sec": 60,
+      "speaker": "Azza",
+      "start_sec": 54,
+      "text": "ماهو كاميونة البلدية قريب تتعدى، كي نهبطوها بكري تجيب لنا القطاطس والروايح الخايبة، فهمت سيدي؟"
+    },
+    {
+      "end_sec": 66,
+      "speaker": "Sboui",
+      "start_sec": 60,
+      "text": "حاضر يا madame لبيب. اسمعني عزوزتي، نرجع لحكاية السنافيّة، نعملو طرح اما ما فيه لا رابح لا خاسر، بالتوت!"
+    },
+    {
+      "end_sec": 68,
+      "speaker": "Azza",
+      "start_sec": 66,
+      "text": "باهي."
+    },
+    {
+      "end_sec": 74,
+      "speaker": "Unknown",
+      "start_sec": 69,
+      "text": "واحدة واحدة، ما تهزّش... تو نجيبوه."
+    },
+    {
+      "end_sec": 105,
+      "speaker": "Sboui",
+      "start_sec": 101,
+      "text": "فوشيكة؟ شتعمل هون؟ شكون عطاك المفتاح؟"
+    },
+    {
+      "end_sec": 115,
+      "speaker": "Fouchika",
+      "start_sec": 105,
+      "text": "نعلمك رسمياً يا بابا اللي البيت هذي ولات الـ studio متاعي. إي، هذاكا علاش مشيت لخالتك جنات أنا باش تكريهالي، عطاتني المفتاح، جيت نعمل في طلة."
+    },
+    {
+      "end_sec": 117,
+      "speaker": "Sboui",
+      "start_sec": 115,
+      "text": "إن شاء الله مبروك فوشيكة!"
+    },
+    {
+      "end_sec": 119,
+      "speaker": "Fouchika",
+      "start_sec": 117,
+      "text": "تعيش!"
+    },
+    {
+      "end_sec": 123,
+      "speaker": "Sboui",
+      "start_sec": 119,
+      "text": "بعد توا تتسمى جارنا!"
+    },
+    {
+      "end_sec": 127,
+      "speaker": "Fouchika",
+      "start_sec": 123,
+      "text": "علاه؟ ياخي قبل كنت نسكن في الرباط الآخر أنا؟"
+    },
+    {
+      "end_sec": 132,
+      "speaker": "Sboui",
+      "start_sec": 127,
+      "text": "حقا فوشيكة، مش عمك الصادق طلع عندو الحق؟"
+    },
+    {
+      "end_sec": 133,
+      "speaker": "Fouchika",
+      "start_sec": 132,
+      "text": "هاه؟ كيفاش؟"
+    },
+    {
+      "end_sec": 143,
+      "speaker": "Sboui",
+      "start_sec": 133,
+      "text": "توا أنا هابط، تعرضولي زوج رجال ينقلو في حوايج الكاري، ناوي على الفصعة! ياخي ما ريتهمش انت؟"
+    },
+    {
+      "end_sec": 155,
+      "speaker": "Fouchika",
+      "start_sec": 143,
+      "text": "إي إي، إي أما أنا ريتهم مطلعين الموبيليا مش مهبطينها، معناتها حسب رايك قاعدين يعمرو في الدار ولا يفرغو فيها؟"
+    },
+    {
+      "end_sec": 158,
+      "speaker": "Sboui",
+      "start_sec": 155,
+      "text": "إي... يعمرو."
+    },
+    {
+      "end_sec": 165,
+      "speaker": "Fouchika",
+      "start_sec": 158,
+      "text": "إي، والكاري يا خويا لو كان جا ناوي على الفصعة، يعمّر دارو قبل ما يفصع؟ لا!"
+    },
+    {
+      "end_sec": 171,
+      "speaker": "Fouchika",
+      "start_sec": 165,
+      "text": "إي، معناتها شكون توا عندو الحق؟ أنا ولا عمك الصادق؟"
+    },
+    {
+      "end_sec": 173,
+      "speaker": "Sboui",
+      "start_sec": 171,
+      "text": "انت انت..."
+    },
+    {
+      "end_sec": 183,
+      "speaker": "Fouchika",
+      "start_sec": 173,
+      "text": "اتهنا يا سبوعي يا خويا، أنا ما دامني دبّرت وين نسكن، بقدرة ربي أي برتمان يفرغ المرة الجاية نقوللكم عليه قبل ما تعاود تكريه خالتك جنات."
+    },
+    {
+      "end_sec": 187,
+      "speaker": "Sboui",
+      "start_sec": 183,
+      "text": "يعطيك فوشيكة..."
+    },
+    {
+      "end_sec": 196,
+      "speaker": "Sboui",
+      "start_sec": 188,
+      "text": "فوشيكة، شقلت توا، شقلت؟ \"قبل ما تعاود تكريه\"! توا فهمت الحكاية! بعد البرتمان فرغ وتعاود تكرا، وانت سيادتك طفّيت الضو ما جيتش قلتلنا! إي وهذاكا علاش عطاتك البيت!"
+    },
+    {
+      "end_sec": 198,
+      "speaker": "Azza",
+      "start_sec": 196,
+      "text": "شبيك وليت تتفلم انت؟"
+    },
+    {
+      "end_sec": 201,
+      "speaker": "Sboui",
+      "start_sec": 198,
+      "text": "شكون اللي معلّم ترى، أنا ولا انت؟ هاه؟ هذي صحبة سي فوشيكة؟ باهي فوشيكة باهي!"
+    },
+    {
+      "end_sec": 206,
+      "speaker": "Azza",
+      "start_sec": 201,
+      "text": "أمان السبوعي، هذاك فمي معاكم، كي وليت نخمم عليكم، وليت دوني؟ باهي، هاو ما عادش ندخل لا في شكون كرا لا في شكون نقل، باش نشد بيتي ودبرو روسكم."
+    },
+    {
+      "end_sec": 208,
+      "speaker": "Unknown",
+      "start_sec": 206,
+      "text": "شكراً. Allô؟"
+    },
+    {
+      "end_sec": 209,
+      "speaker": "Azza",
+      "start_sec": 208,
+      "text": "إن شاء الله خير، شكون؟"
+    },
+    {
+      "end_sec": 212,
+      "speaker": "Unknown",
+      "start_sec": 209,
+      "text": "خوتي هذي مش أخلاق، هكا كلام ما يصحش، Allô، آه!"
+    },
+    {
+      "end_sec": 213,
+      "speaker": "Janet",
+      "start_sec": 212,
+      "text": "Allô!"
+    },
+    {
+      "end_sec": 214,
+      "speaker": "Azza",
+      "start_sec": 213,
+      "text": "Allô!"
+    },
+    {
+      "end_sec": 215,
+      "speaker": "Janet",
+      "start_sec": 214,
+      "text": "شبيك؟ مو لاباس؟"
+    },
+    {
+      "end_sec": 221,
+      "speaker": "Azza",
+      "start_sec": 215,
+      "text": "لا، مانيش لاباس! هكا يا نانا؟ هكا تعمل فيّ؟ موش وعدتني كي يفرغ برتمان تخليهولي؟"
+    },
+    {
+      "end_sec": 223,
+      "speaker": "Janet",
+      "start_sec": 221,
+      "text": "برتمان فرغ؟ وقتاه؟"
+    },
+    {
+      "end_sec": 230,
+      "speaker": "Azza",
+      "start_sec": 223,
+      "text": "هالأيامات، واليوم تعاود تكرا! وبالأمارة هاوكا زوايز هكا النقالجية يطلعو في الموبيليا!"
+    },
+    {
+      "end_sec": 233,
+      "speaker": "Sboui",
+      "start_sec": 230,
+      "text": "إي، يحكي على البرتمان اللي فوق دار عم الصادق."
+    },
+    {
+      "end_sec": 243,
+      "speaker": "Janet",
+      "start_sec": 233,
+      "text": "آآآه سارة! فجعتوني، وانا سخابلي الحكاية بالمجد! يا لالا، البرتمان هذاكا مكري للكاري اللي باش يسكن فيه توا."
+    },
+    {
+      "end_sec": 246,
+      "speaker": "Azza",
+      "start_sec": 243,
+      "text": "ما فهمتش شيء!"
+    },
+    {
+      "end_sec": 250,
+      "speaker": "Janet",
+      "start_sec": 246,
+      "text": "هاو باش نفهمك."
+    },
+    {
+      "end_sec": 261,
+      "speaker": "Janet",
+      "start_sec": 250,
+      "text": "الكاري الأصلاني مشا يخدم في الخارج، وقبل ما يسافر حط خوه يسكن فيه باش من بعد كيف يعاود يرجع يعاود ياخذو من عندو ويعرّس فيه."
+    },
+    {
+      "end_sec": 263,
+      "speaker": "Azza",
+      "start_sec": 261,
+      "text": "حقا؟ وشبيني ما نعرفوش؟"
+    },
+    {
+      "end_sec": 268,
+      "speaker": "Janet",
+      "start_sec": 263,
+      "text": "تي لا عاد، هذي كرية قديمة صارت قبل ما تجي انت بحذايا."
+    },
+    {
+      "end_sec": 273,
+      "speaker": "Azza",
+      "start_sec": 268,
+      "text": "يا نانا، راني قريتك وحفظتك، انت مستانسة تخلي كرية من تحت كرية؟"
+    },
+    {
+      "end_sec": 280,
+      "speaker": "Janet",
+      "start_sec": 273,
+      "text": "عاد شبيه؟ ما دام شاوروني قبل، والكرا قعد هو هو ما تبدلش!"
+    },
+    {
+      "end_sec": 283,
+      "speaker": "Sboui",
+      "start_sec": 280,
+      "text": "بالله علاش... شبيه ينقل في دبشو بالليل هذاكا؟"
+    },
+    {
+      "end_sec": 293,
+      "speaker": "Janet",
+      "start_sec": 283,
+      "text": "هذاكا ماهو... باش ما يقلقش الجيران! آه، الراجل كان لبرة ومستانس بالنظام متاع القورة."
+    },
+    {
+      "end_sec": 297,
+      "speaker": "Sboui",
+      "start_sec": 293,
+      "text": "امالا وفوشيكة قال زادة..."
+    },
+    {
+      "end_sec": 306,
+      "speaker": "Janet",
+      "start_sec": 297,
+      "text": "سارة، فوشيكة هو اللي عمّر فيكم عليّ؟ آه؟ باقي ما شبعتوش منو ومن عمايلو؟ باقي تسمعو في كلامو؟"
+    },
+    {
+      "end_sec": 313,
+      "speaker": "Azza",
+      "start_sec": 306,
+      "text": "نقولك حاجة نانا، حكاية حيدريبك هذا اللي تحكي فيها ما دخلتش لمخي."
+    },
+    {
+      "end_sec": 316,
+      "speaker": "Sboui",
+      "start_sec": 313,
+      "text": "Oui، حتى أنا ما دخلتش لمخي."
+    },
+    {
+      "end_sec": 317,
+      "speaker": "Azza",
+      "start_sec": 316,
+      "text": "زايد الكلام توا."
+    },
+    {
+      "end_sec": 319,
+      "speaker": "Sboui",
+      "start_sec": 317,
+      "text": "زايد الكلام."
+    },
+    {
+      "end_sec": 321,
+      "speaker": "Azza",
+      "start_sec": 319,
+      "text": "اللي صار صار، أما..."
+    },
+    {
+      "end_sec": 323,
+      "speaker": "Sboui",
+      "start_sec": 321,
+      "text": "صحّ عليك! اللي صار صار."
+    },
+    {
+      "end_sec": 328,
+      "speaker": "Janet",
+      "start_sec": 323,
+      "text": "اسكت اش شدّك توا؟ وانت كيف الباباغايو، الهدرة بيني وبين بنتي انت شمدخلك؟"
+    },
+    {
+      "end_sec": 330,
+      "speaker": "Sboui",
+      "start_sec": 328,
+      "text": "بنتك ولاّت مرتي، ندخل ونص!"
+    },
+    {
+      "end_sec": 332,
+      "speaker": "Azza",
+      "start_sec": 330,
+      "text": "يزيتشي توا، نقصتك أنا يا خويا؟"
+    },
+    {
+      "end_sec": 336,
+      "speaker": "Azza",
+      "start_sec": 332,
+      "text": "اسمع نانا، هاني نبه عليك، المرة هذي هاني بلعت السكينة بدمها وسكتّ."
+    },
+    {
+      "end_sec": 340,
+      "speaker": "Azza",
+      "start_sec": 336,
+      "text": "أما المرة الجاية نسمع برتمان آخر فرغ وما خليتهوليش، نهج منو البلاد! وخلقتي، ريتها خلقتي؟ ما عادش تراها!"
+    },
+    {
+      "end_sec": 342,
+      "speaker": "Janet",
+      "start_sec": 340,
+      "text": "أوه، وه وه وه، وين باش تمشي؟"
+    },
+    {
+      "end_sec": 345,
+      "speaker": "Azza",
+      "start_sec": 342,
+      "text": "نمشي وين يجي! المهم ساقي ما عادش تحطها في هالدار!"
+    },
+    {
+      "end_sec": 348,
+      "speaker": "Janet",
+      "start_sec": 345,
+      "text": "أنا زادة! ساقي ووجهي ما عادش تشوفهم!"
+    },
+    {
+      "end_sec": 350,
+      "speaker": "Azza",
+      "start_sec": 348,
+      "text": "انت، ورايا!"
+    },
+    {
+      "end_sec": 353,
+      "speaker": "Janet",
+      "start_sec": 350,
+      "text": "ولّيك من ربي! أوووه!"
+    },
+    {
+      "end_sec": 360,
+      "speaker": "Sboui",
+      "start_sec": 353,
+      "text": "عزوزتي، وسّع بالك، وشهمك فيها، تو يجي نهار وتتحل... أمان..."
+    }
+  ],
+  "scenes": [
+    {
+      "characters": [
+        "Slimen",
+        "Zina"
+      ],
+      "end_sec": 27,
+      "location": "Slimen and Zina's house (بيت سليمان وزينة)",
+      "start_sec": 0,
+      "summary_en": "Zina presses Slimen on when he will finally tell his mother Fadhila about selling the land, refusing to talk to her own mother until he speaks to his first. Slimen complains that rushing the matter is overwhelming and asks to wait until they first secure 50 million, joking that the stress is already making him shake before construction or finishing work (finition) has even begun.",
+      "summary_fr": "Zina presse Slimen de parler enfin à sa mère Fadhila de la vente du terrain, refusant d'en parler à sa propre mère tant qu'il ne l'aura pas fait. Slimen se plaint que la situation l'accable, demande de patienter jusqu'à réunir cinquante millions, et plaisante sur le stress qui le fait déjà trembler avant même le début des travaux et des finitions.",
+      "tags": [
+        "Slimen and Zina",
+        "selling land",
+        "construction stress",
+        "50 million",
+        "vente de terrain",
+        "stress travaux",
+        "finition",
+        "بيعان الأرض",
+        "سليمان وزينة",
+        "خمسين مليون",
+        "bi3an el ardh",
+        "slimen w zina"
+      ],
+      "title_en": "Slimen and Zina Argue About Telling Fadhila to Sell the Land",
+      "title_fr": "Slimen et Zina se disputent au sujet de la vente du terrain"
+    },
+    {
+      "characters": [
+        "Sboui",
+        "Azza"
+      ],
+      "end_sec": 68,
+      "location": "Sboui and Azza's apartment (دار السبوعي وعزة)",
+      "start_sec": 28,
+      "summary_en": "Sboui suggests playing a game of chkobba at home, while Azza prefers going down to the café so she can also smoke shisha. When Sboui proposes that the loser of the card game has to take out the trash, Azza eagerly agrees and warns him about stray cats and bad smells before the municipal garbage truck passes, prompting Sboui to back down and insist on a friendly draw with no loser.",
+      "summary_fr": "Sboui propose à Azza de jouer une partie de chkobba, tandis qu'elle préfère descendre au café pour fumer une chicha. Quand Sboui parie que le perdant descendra les poubelles, Azza accepte aussitôt en évoquant les chats et les mauvaises odeurs avant le passage du camion municipal, poussant Sboui à préférer une partie sans perdant.",
+      "tags": [
+        "Sboui and Azza",
+        "chkobba card game",
+        "taking out trash",
+        "shisha cafe",
+        "municipal garbage truck",
+        "partie de chkobba",
+        "poubelles",
+        "طرح شكبة",
+        "الزبلة والقطاطس",
+        "السبوعي وعزة",
+        "tarh chkobba",
+        "sboui w azza"
+      ],
+      "title_en": "Sboui and Azza Play Chkobba and Bet on Taking Out the Trash",
+      "title_fr": "Sboui et Azza jouent à la chkobba avec les poubelles en jeu"
+    },
+    {
+      "characters": [
+        "Sboui",
+        "Fouchika",
+        "Unknown"
+      ],
+      "end_sec": 187,
+      "location": "Building stairwell and Janet's studio (مدرج العمارة والستوديو)",
+      "start_sec": 69,
+      "summary_en": "Hearing movers carrying furniture on the stairs, Sboui walks downstairs whistling and is stunned to find Fouchika holding a key to the room, which he proudly announces Janet just rented to him as his new studio. When Sboui mentions seeing two movers and suspects the neighbor is fleeing without paying rent, Fouchika points out they were carrying furniture up rather than down, then casually promises to tip Sboui off next time an apartment becomes vacant before Janet rents it out again.",
+      "summary_fr": "En entendant des déménageurs dans l'escalier, Sboui descend en sifflotant et tombe sur Fouchika qui lui annonce que Janet vient de lui louer la pièce comme studio. Quand Sboui soupçonne un locataire de partir à la cloche de bois, Fouchika lui fait remarquer que les hommes montaient les meubles au lieu de les descendre, avant de promettre innocemment de le prévenir la prochaine fois qu'un appartement se libérera avant que Janet ne le reloue.",
+      "tags": [
+        "Fouchika studio",
+        "Sboui and Fouchika",
+        "movers on stairs",
+        "furniture moving",
+        "renting apartment",
+        "déménageurs",
+        "nouveau studio",
+        "فوشيكة والستوديو",
+        "نقل الموبيليا",
+        "خالتي جنات والكرية",
+        "fouchika studio",
+        "sboui w fouchika"
+      ],
+      "title_en": "Sboui Discovers Fouchika Rented Janet's Studio and Debates the Movers",
+      "title_fr": "Sboui découvre que Fouchika a loué le studio de Janet"
+    },
+    {
+      "characters": [
+        "Sboui",
+        "Azza"
+      ],
+      "end_sec": 206,
+      "location": "Sboui and Azza's apartment (دار السبوعي وعزة)",
+      "start_sec": 188,
+      "summary_en": "Back inside, Sboui suddenly realizes what Fouchika's slip of the tongue meant—an apartment in the building actually emptied out and got re-rented while Fouchika stayed quiet to get the studio instead. Sboui fumes over Fouchika's betrayal, while Azza accuses him of overreacting and angrily declares she will stay in her room and stop meddling in who rents or moves in the building.",
+      "summary_fr": "Sboui comprend soudain le lapsus de Fouchika : un appartement s'est bien libéré et a été reloué en cachette pendant que Fouchika obtenait le studio. Furieux contre Fouchika, Sboui s'emporte tandis qu'Azza lui reproche d'en faire tout un film et décide de rester dans sa chambre sans plus se mêler des locations de l'immeuble.",
+      "tags": [
+        "Sboui realization",
+        "vacant apartment",
+        "Sboui and Azza argument",
+        "Fouchika betrayal",
+        "appartement reloué",
+        "dispute conjugale",
+        "السبوعي وعزة",
+        "البرتمان فرغ وتكرا",
+        "فوشيكة خبا الحكاية",
+        "sboui w azza",
+        "el bortmen fragh"
+      ],
+      "title_en": "Sboui Realizes an Apartment Was Re-rented and Argues with Azza",
+      "title_fr": "Sboui comprend qu'un appartement a été reloué et se dispute avec Azza"
+    },
+    {
+      "characters": [
+        "Azza",
+        "Janet",
+        "Sboui",
+        "Unknown"
+      ],
+      "end_sec": 360,
+      "location": "Sboui and Azza's apartment - phone call with Janet (دار السبوعي وعزة - مكالمة هاتفية مع جنات)",
+      "start_sec": 206,
+      "summary_en": "After a brief crossed-line misunderstanding with an angry man on the phone, Azza reaches Janet and confronts her for re-renting the apartment above Am Essadek instead of keeping her promise to give it to her. Janet claims the original tenant went to work abroad and left his brother to stay until he returns to get married, blaming Fouchika for stirring trouble while Sboui keeps echoing Azza like a parrot and gets snapped at by both women. Furious and unconvinced, Azza threatens never to set foot in Janet's house again if she hides the next vacant apartment, leading Janet to hang up in anger as Sboui tries to comfort his wife.",
+      "summary_fr": "Après un quiproquo avec un inconnu au téléphone, Azza joint Janet et lui reproche d'avoir reloué l'appartement au-dessus de chez Am Essadek malgré sa promesse. Janet prétend que le locataire parti à l'étranger a laissé son frère occuper les lieux et accuse Fouchika de monter les esprits, tout en rabrouant Sboui qui répète les propos d'Azza comme un perroquet. Peu convaincue, Azza menace de couper les ponts et de ne plus remettre les pieds chez sa mère la prochaine fois, poussant Janet à raccrocher furieuse pendant que Sboui tente de calmer Azza.",
+      "tags": [
+        "Azza and Janet phone call",
+        "apartment rental dispute",
+        "sublet excuse",
+        "Sboui parrot joke",
+        "family fight",
+        "dispute au téléphone",
+        "sous-location",
+        "عزة وجنات في التليفون",
+        "عم الصادق والبرتمان",
+        "حكاية الكاري في الخارج",
+        "السبوعي كيف الباباغايو",
+        "azza w janet telephone"
+      ],
+      "title_en": "Azza Confronts Janet by Phone Over the Apartment Rental and Cuts Ties",
+      "title_fr": "Azza confronte Janet au téléphone au sujet de l'appartement et coupe les ponts"
+    }
+  ]
+}

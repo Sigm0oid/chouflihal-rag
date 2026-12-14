@@ -1,0 +1,707 @@
+{
+  "lines": [
+    {
+      "end_sec": 4,
+      "speaker": "Slimen",
+      "start_sec": 0,
+      "text": "أمي، أمي، أمي! ما تاخوش عليها عالأعصاب المدة هذي الكلّ."
+    },
+    {
+      "end_sec": 11,
+      "speaker": "Fadhila",
+      "start_sec": 4,
+      "text": "لا لا يا وليدي، أنا ما ناخوش عليها، وما نتغشّش منها بالكلّ. أنا كي تبدا إنتي مرتاح هذيك الفايدة."
+    },
+    {
+      "end_sec": 16,
+      "speaker": "Slimen",
+      "start_sec": 11,
+      "text": "يعيشك يا أمي، يعيشك. حتى أنا يا أمي ما نلّوج كان على راحتك راهو."
+    },
+    {
+      "end_sec": 21,
+      "speaker": "Fadhila",
+      "start_sec": 16,
+      "text": "أنا مرتاح، بعد اللي عندي راجل، تبارك الله."
+    },
+    {
+      "end_sec": 24,
+      "speaker": "Slimen",
+      "start_sec": 21,
+      "text": "راجل... ونص!"
+    },
+    {
+      "end_sec": 30,
+      "speaker": "Fadhila",
+      "start_sec": 24,
+      "text": "هيا عاد، ما تنساش اللي ربّي رزقنا بالسبوعي وخَيّك."
+    },
+    {
+      "end_sec": 34,
+      "speaker": "Slimen",
+      "start_sec": 30,
+      "text": "إيه يا أمي، هذاك علاش قلت لك راجل ونص!"
+    },
+    {
+      "end_sec": 38,
+      "speaker": "Fadhila",
+      "start_sec": 34,
+      "text": "نعم بابا؟ أسبوعي نصّ مالا على ولديّ؟"
+    },
+    {
+      "end_sec": 44,
+      "speaker": "Slimen",
+      "start_sec": 38,
+      "text": "نفدلك معاك أمي، نفدلك معاك! هذاك أسبوعي حتى بالميزان يجي زوج رجال وربع!"
+    },
+    {
+      "end_sec": 48,
+      "speaker": "Fadhila",
+      "start_sec": 44,
+      "text": "إنتي ولّيت تهزّ وتصبط، أيا تصبح على خير."
+    },
+    {
+      "end_sec": 51,
+      "speaker": "Slimen",
+      "start_sec": 48,
+      "text": "تصبح على خير وعافية أمي."
+    },
+    {
+      "end_sec": 58,
+      "speaker": "Zina",
+      "start_sec": 55,
+      "text": "أيجا سلومة نحكيو على الدار اللي نحب نعملها."
+    },
+    {
+      "end_sec": 62,
+      "speaker": "Slimen",
+      "start_sec": 58,
+      "text": "حبّ على روحك! أنا الليلة نحب نرقد، متفاهمين؟"
+    },
+    {
+      "end_sec": 65,
+      "speaker": "Zina",
+      "start_sec": 62,
+      "text": "أمان سلومة، من بكري وأنا نستنى فيك راهو."
+    },
+    {
+      "end_sec": 73,
+      "speaker": "Slimen",
+      "start_sec": 65,
+      "text": "اسمع، لا سلومة ولا حلّومة، أيا يزّيني يعيشك! الليلة لا عاد نحب نسمع لا على كريديات ولا على فيلات!"
+    },
+    {
+      "end_sec": 82,
+      "speaker": "Sboui",
+      "start_sec": 75,
+      "text": "أويلي، أويلي... نهار باش نرجع نخدم حاس روحي هكا كي الكساد هبط عليّ..."
+    },
+    {
+      "end_sec": 85,
+      "speaker": "Azza",
+      "start_sec": 82,
+      "text": "بربي شنقول أنا؟ راجعة لنانا ومرجنانا!"
+    },
+    {
+      "end_sec": 92,
+      "speaker": "Sboui",
+      "start_sec": 85,
+      "text": "مرجنانا؟ اسمع اسمع، كان قالت لك هكا ولا هكا قلّي، راك ولّيت براجل راهو!"
+    },
+    {
+      "end_sec": 97,
+      "speaker": "Azza",
+      "start_sec": 92,
+      "text": "إيجا هوني سي بو قلادة، ما عادش نحبّك تخرج مهنتل."
+    },
+    {
+      "end_sec": 99,
+      "speaker": "Sboui",
+      "start_sec": 97,
+      "text": "شبيني أنا؟ هكا؟"
+    },
+    {
+      "end_sec": 104,
+      "speaker": "Azza",
+      "start_sec": 99,
+      "text": "سكّر سوريتك! أوف، حتى إنتي زادة ولّيت في ذمّة مرا راهو!"
+    },
+    {
+      "end_sec": 111,
+      "speaker": "Sboui",
+      "start_sec": 104,
+      "text": "هاو الكلام الحلو ولا لوّح! هكاكا نمشي نخدم في فورمة! هيا باي باي!"
+    },
+    {
+      "end_sec": 114,
+      "speaker": "Azza",
+      "start_sec": 111,
+      "text": "حقّا! فكّرتني."
+    },
+    {
+      "end_sec": 121,
+      "speaker": "Azza",
+      "start_sec": 114,
+      "text": "اسمع اسبوعي، هاني ننبّه عليك: الكيكيكي كوكوكو مع دلندة، ما عادش نحبّو. وحتى \"ددو\" هذي ما عادش نحبّ نسمعها."
+    },
+    {
+      "end_sec": 124,
+      "speaker": "Sboui",
+      "start_sec": 121,
+      "text": "إيوا، وشباش نعيّط لها؟"
+    },
+    {
+      "end_sec": 126,
+      "speaker": "Azza",
+      "start_sec": 124,
+      "text": "عيّط لها باسمها: أختي دلندة!"
+    },
+    {
+      "end_sec": 130,
+      "speaker": "Sboui",
+      "start_sec": 126,
+      "text": "ها قلتي في فمّك ريت: دلندة راهي كي أختي!"
+    },
+    {
+      "end_sec": 135,
+      "speaker": "Azza",
+      "start_sec": 130,
+      "text": "يظهر لك! ما ثمّاش أختي، كان من لحمي ودمي."
+    },
+    {
+      "end_sec": 142,
+      "speaker": "Azza",
+      "start_sec": 135,
+      "text": "وزيد أنا ما نحبّش يقولوا عليّ راجلها زعباء... حاجة أخرى!"
+    },
+    {
+      "end_sec": 147,
+      "speaker": "Sboui",
+      "start_sec": 142,
+      "text": "شنوّة تو؟ أمي ما نعيّط لهاش أمي، وخويا ما نعيّط لوش سيدي خويا؟!"
+    },
+    {
+      "end_sec": 154,
+      "speaker": "Azza",
+      "start_sec": 147,
+      "text": "لا. اللمجة متاع العشرة تفسّد لك فطورك. ولذا، ما ثمّاش كسكروت معجون وزبدة!"
+    },
+    {
+      "end_sec": 161,
+      "speaker": "Sboui",
+      "start_sec": 154,
+      "text": "أوه، اسمع اسمع: البنات تعافن وما قلنا شيء، بالماكلة!"
+    },
+    {
+      "end_sec": 164,
+      "speaker": "Azza",
+      "start_sec": 161,
+      "text": "نعم؟ نعم؟ البنات تعافن؟!"
+    },
+    {
+      "end_sec": 168,
+      "speaker": "Azza",
+      "start_sec": 164,
+      "text": "آه... إنتي يظهر لي باش نحرّم عليك البيرو جملة!"
+    },
+    {
+      "end_sec": 175,
+      "speaker": "Sboui",
+      "start_sec": 168,
+      "text": "لا لا، عزوزتي، ما نقصدش، نفدلك معاك، ما عادش فكّر عليّ، ماني ماشي للخدمة... هاه، bisou؟"
+    },
+    {
+      "end_sec": 177,
+      "speaker": "Azza",
+      "start_sec": 175,
+      "text": "ما ثمّاش bisou!"
+    },
+    {
+      "end_sec": 180,
+      "speaker": "Sboui",
+      "start_sec": 177,
+      "text": "أوه شنوّة!"
+    },
+    {
+      "end_sec": 183,
+      "speaker": "Sboui",
+      "start_sec": 180,
+      "text": "ددو... يعيشك فوشيكا..."
+    },
+    {
+      "end_sec": 185,
+      "speaker": "Sboui",
+      "start_sec": 183,
+      "text": "صباح الخير..."
+    },
+    {
+      "end_sec": 188,
+      "speaker": "Dalenda",
+      "start_sec": 185,
+      "text": "يو يو يو يو! صباح الخير سبوعي!"
+    },
+    {
+      "end_sec": 191,
+      "speaker": "Sboui",
+      "start_sec": 188,
+      "text": "اسكت! اسكت لا تسمعك الأخرى!"
+    },
+    {
+      "end_sec": 195,
+      "speaker": "Dalenda",
+      "start_sec": 191,
+      "text": "واه، ما نزغرطش على العروس مزال كي رجع لخدمتو؟ شكون الأخرى سبوعي، على عزوزتك؟"
+    },
+    {
+      "end_sec": 199,
+      "speaker": "Sboui",
+      "start_sec": 195,
+      "text": "إيه عزوزتي... ددو، ددو، ددو... نحكي لك من بعد."
+    },
+    {
+      "end_sec": 204,
+      "speaker": "Dalenda",
+      "start_sec": 199,
+      "text": "سبوعي إنتي علاش بعد؟ خير البرّ عاجله!"
+    },
+    {
+      "end_sec": 208,
+      "speaker": "Sboui",
+      "start_sec": 204,
+      "text": "نعم؟ وأنا مازلت نحكي حكاية قدّامك؟ شنوّة، تحبّ تفوّحك حكاية لوتيل؟"
+    },
+    {
+      "end_sec": 211,
+      "speaker": "Dalenda",
+      "start_sec": 208,
+      "text": "أمان سبوعي، ردّيتني صبّابة؟"
+    },
+    {
+      "end_sec": 213,
+      "speaker": "Sboui",
+      "start_sec": 211,
+      "text": "Oui، صبّابة!"
+    },
+    {
+      "end_sec": 225,
+      "speaker": "Dalenda",
+      "start_sec": 213,
+      "text": "باهي، أما كيما قال المتنبّي: كي يضيق بيك الدهر يا مزيّانة، تدور ما تلقاش غيري أنا. ساعة كنت باش نبشّرك بحكاية، أما توّا اقعد هكاك حتى نرضى عليك أنا."
+    },
+    {
+      "end_sec": 229,
+      "speaker": "Sboui",
+      "start_sec": 225,
+      "text": "وسّع بالك فوشيكا... إي احكي لي هيا!"
+    },
+    {
+      "end_sec": 234,
+      "speaker": "Sboui",
+      "start_sec": 229,
+      "text": "بعد، بعد... استنّى، عزوزتي تمشي لدار خالتي جنّات، وبعد نحكيو، تنجّم تسمعنا راهو."
+    },
+    {
+      "end_sec": 235,
+      "speaker": "Slimen",
+      "start_sec": 234,
+      "text": "صباح الخير."
+    },
+    {
+      "end_sec": 236,
+      "speaker": "Sboui",
+      "start_sec": 235,
+      "text": "صباح الخير سيدي خويا!"
+    },
+    {
+      "end_sec": 238,
+      "speaker": "Dalenda",
+      "start_sec": 236,
+      "text": "صباح الخير docteur."
+    },
+    {
+      "end_sec": 240,
+      "speaker": "Slimen",
+      "start_sec": 238,
+      "text": "ياخي إنتي اليوم ترجع؟"
+    },
+    {
+      "end_sec": 243,
+      "speaker": "Sboui",
+      "start_sec": 240,
+      "text": "ريت سيدي خويا! شهر العسل تعدّى فيسع!"
+    },
+    {
+      "end_sec": 247,
+      "speaker": "Slimen",
+      "start_sec": 243,
+      "text": "باهي بركة، باهي بركة. قل ربّي يعدّي هالنهار على خير."
+    },
+    {
+      "end_sec": 250,
+      "speaker": "Slimen",
+      "start_sec": 247,
+      "text": "عندي rendez-vous-ات الصباح؟"
+    },
+    {
+      "end_sec": 252,
+      "speaker": "Dalenda",
+      "start_sec": 250,
+      "text": "لا docteur."
+    },
+    {
+      "end_sec": 255,
+      "speaker": "Slimen",
+      "start_sec": 252,
+      "text": "Très bien. مالّا عدّيلي برك الإسكان."
+    },
+    {
+      "end_sec": 259,
+      "speaker": "Slimen",
+      "start_sec": 255,
+      "text": "وبربي نقصونا من الحكايات الفارغة هاه! ما تبطّاش."
+    },
+    {
+      "end_sec": 267,
+      "speaker": "Dalenda",
+      "start_sec": 262,
+      "text": "ياخي شبيها الأيامات، ديما منرفز؟ تعرف تبدّل معايا برشا برشا!"
+    },
+    {
+      "end_sec": 276,
+      "speaker": "Sboui",
+      "start_sec": 267,
+      "text": "ستانس، تو تستناس. أنا متبدّل معايا ملّي عرفنا بعضنا! هذاكا تلقاه الصباح يجي خارج، مرتو صبّت لو..."
+    },
+    {
+      "end_sec": 279,
+      "speaker": "Dalenda",
+      "start_sec": 276,
+      "text": "حقّ فكّرتني، احكيلي على مرتك!"
+    },
+    {
+      "end_sec": 281,
+      "speaker": "Zina",
+      "start_sec": 279,
+      "text": "يا فاطمة!"
+    },
+    {
+      "end_sec": 282,
+      "speaker": "Fatma",
+      "start_sec": 281,
+      "text": "نعم ماما؟"
+    },
+    {
+      "end_sec": 285,
+      "speaker": "Zina",
+      "start_sec": 282,
+      "text": "إيجا عيش بنتي إيجا."
+    },
+    {
+      "end_sec": 286,
+      "speaker": "Fatma",
+      "start_sec": 285,
+      "text": "نعم؟"
+    },
+    {
+      "end_sec": 293,
+      "speaker": "Zina",
+      "start_sec": 286,
+      "text": "اسمع فطّومة، برّا امشي جيبلي شوية أوراق بيض، وقلم، ومسطرة، و gomme."
+    },
+    {
+      "end_sec": 297,
+      "speaker": "Fatma",
+      "start_sec": 293,
+      "text": "لواش؟ ما تقوليش حتى إنتي مازلت ما كملتش devoir الـ math متاعك!"
+    },
+    {
+      "end_sec": 302,
+      "speaker": "Zina",
+      "start_sec": 297,
+      "text": "لا، برّا امشي جيب اللي قلت لك ويزّي مالضمير برّا!"
+    },
+    {
+      "end_sec": 304,
+      "speaker": "Fatma",
+      "start_sec": 302,
+      "text": "باهي."
+    },
+    {
+      "end_sec": 310,
+      "speaker": "Slimen",
+      "start_sec": 304,
+      "text": "عجب، مثبّت ثمّا كاري باش يخرج وأنا ما في باليش بيه؟"
+    },
+    {
+      "end_sec": 314,
+      "speaker": "Unknown",
+      "start_sec": 310,
+      "text": "Bon، عرفتي أنا مانيش sûr، أما تو نمشي نسقسي على الحكاية."
+    },
+    {
+      "end_sec": 319,
+      "speaker": "Slimen",
+      "start_sec": 314,
+      "text": "آه، نبّه عليك! تعرفني حكاية التنسنيس على الجيران ما نحبّهاش!"
+    },
+    {
+      "end_sec": 323,
+      "speaker": "Unknown",
+      "start_sec": 319,
+      "text": "عارفين. تي معناتها ردّ بالك وما تقلّقش سيدي..."
+    },
+    {
+      "end_sec": 326,
+      "speaker": "Slimen",
+      "start_sec": 323,
+      "text": "تمشيش تسمع بحاجة وما تقولّيش!"
+    },
+    {
+      "end_sec": 331,
+      "speaker": "Slimen",
+      "start_sec": 326,
+      "text": "إيه سيدي، إيه، مفهوم مفهوم. Très bien. باهي باهي. بارك الله فيك سيدي، في الأمان."
+    },
+    {
+      "end_sec": 338,
+      "speaker": "Slimen",
+      "start_sec": 334,
+      "text": "Oui، ألو؟ أه زينب، أه شثمّا؟"
+    },
+    {
+      "end_sec": 342,
+      "speaker": "Slimen",
+      "start_sec": 338,
+      "text": "مربّع مربّع؟ إيه... عشرين متر على عشرين."
+    },
+    {
+      "end_sec": 346,
+      "speaker": "Slimen",
+      "start_sec": 342,
+      "text": "شنوّة؟ دايرين بيها الجيران ولا لا؟"
+    },
+    {
+      "end_sec": 350,
+      "speaker": "Slimen",
+      "start_sec": 346,
+      "text": "بجاه ربّي قلّي، في حي النصر، كيفاش تحبها تكون؟"
+    },
+    {
+      "end_sec": 353,
+      "speaker": "Slimen",
+      "start_sec": 350,
+      "text": "وما تنساش زادة الجيران اللي يطلّوا عليك مالـ balcons-ات! إيه..."
+    },
+    {
+      "end_sec": 355,
+      "speaker": "Slimen",
+      "start_sec": 353,
+      "text": "قاعد نحسب إيه، قاعد نحسب... باهي باهي، في الأمان."
+    },
+    {
+      "end_sec": 357,
+      "speaker": "Slimen",
+      "start_sec": 355,
+      "text": "سبّق في الحصيرة قبل الدار... الجيران الجيران!"
+    },
+    {
+      "end_sec": 358,
+      "speaker": "Azza",
+      "start_sec": 357,
+      "text": "نانا! هاني جيت."
+    },
+    {
+      "end_sec": 360,
+      "speaker": "Janet",
+      "start_sec": 358,
+      "text": "عزّة! مرحبا مرحبا بيك في داركم، وفي كوجينتي!"
+    }
+  ],
+  "scenes": [
+    {
+      "characters": [
+        "Slimen",
+        "Fadhila"
+      ],
+      "end_sec": 55,
+      "location": "Slimen & Fadhila's House (Hallway / Living Room)",
+      "start_sec": 0,
+      "summary_en": "Slimen reassures his mother Fadhila not to get upset over recent tensions at home, telling her he only wants her comfort. Fadhila says she is happy having a dependable man in the house, and Slimen jokes that he is a 'man and a half' while teasing that Sboui weighs in as 'two men and a quarter' before saying goodnight.",
+      "summary_fr": "Slimen rassure sa mère Fadhila et lui demande de ne pas s'énerver à cause des tensions récentes, affirmant qu'il ne cherche que son bien-être. Fadhila répond qu'elle est sereine grâce à lui, et Slimen plaisante en se disant « un homme et demi » tout en taquinant Sboui qui pèserait « deux hommes et quart », avant de se souhaiter bonne nuit.",
+      "tags": [
+        "Slimen",
+        "Fadhila",
+        "Sboui joke",
+        "family reassurance",
+        "goodnight",
+        "راجل ونص",
+        "تصبح على خير",
+        "blague sur Sboui",
+        "famille",
+        "Choufli Hal",
+        "rajel w noss",
+        "ommi Fadhila"
+      ],
+      "title_en": "Slimen Reassures Fadhila and Jokes About Sboui",
+      "title_fr": "Slimen rassure Fadhila et plaisante sur Sboui"
+    },
+    {
+      "characters": [
+        "Zina",
+        "Slimen"
+      ],
+      "end_sec": 75,
+      "location": "Slimen & Zina's Bedroom",
+      "start_sec": 55,
+      "summary_en": "In their bedroom at night, Zina tries to talk to Slimen about the new house she wants to build. Exhausted, Slimen brushes her off and insists he just wants to sleep, refusing to hear anything about bank loans (crédits) or villas.",
+      "summary_fr": "Dans leur chambre la nuit, Zina essaie de discuter avec Slimen de la nouvelle maison qu'elle veut faire construire. Épuisé, Slimen la repousse pour dormir et refuse catégoriquement d'entendre parler de crédits ou de villas.",
+      "tags": [
+        "Slimen",
+        "Zina",
+        "new house",
+        "villa",
+        "bank loans",
+        "crédits",
+        "كريديات وفيلات",
+        "دار جديدة",
+        "bedroom",
+        "nher reqad",
+        "slouma",
+        "chambre"
+      ],
+      "title_en": "Zina Wants to Discuss Building a House While Slimen Wants to Sleep",
+      "title_fr": "Zina veut parler de construire une maison mais Slimen veut dormir"
+    },
+    {
+      "characters": [
+        "Sboui",
+        "Azza"
+      ],
+      "end_sec": 180,
+      "location": "Sboui & Azza's Home",
+      "start_sec": 75,
+      "summary_en": "Sboui dreads returning to work after his honeymoon while Azza fixes his messy shirt collar and warns him that he now has a wife to answer to. Azza sets strict rules: no playful flirting or calling Dalenda 'Dadou' (she must be called 'sister Dalenda'), no 10 AM jam-and-butter sandwich snack, and no goodbye kiss (bisou) before leaving.",
+      "summary_fr": "Sboui appréhende de reprendre le travail après sa lune de miel, tandis qu'Azza ajuste son col de chemise et lui rappelle qu'il est désormais marié. Elle lui impose des règles strictes : fini les familiarités et le surnom « Dadou » pour Dalenda (qu'il doit appeler « ma sœur Dalenda »), plus de casse-croûte confiture-beurre à dix heures, et pas de bisou avant de partir.",
+      "tags": [
+        "Sboui",
+        "Azza",
+        "return to work",
+        "jealousy rules",
+        "Dalenda nickname",
+        "jam and butter sandwich",
+        "كسكروت معجون وزبدة",
+        "بيزو",
+        "ما ثمّاش bisou",
+        "سورية مهنتلة",
+        "jalousie Azza",
+        "azouzti"
+      ],
+      "title_en": "Azza Sets Strict Rules for Sboui Before Returning to the Clinic",
+      "title_fr": "Azza impose des règles strictes à Sboui avant son retour au cabinet"
+    },
+    {
+      "characters": [
+        "Sboui",
+        "Dalenda",
+        "Slimen"
+      ],
+      "end_sec": 279,
+      "location": "Slimen's Clinic Reception",
+      "start_sec": 180,
+      "summary_en": "Sboui sneaks into the clinic reception whispering to Dalenda, who celebrates his return from his honeymoon with loud ululations (zaghrouta), making Sboui panic that Azza will overhear. Slimen arrives visibly stressed, checks if he has morning appointments, tells Dalenda to transfer the housing office call, and leaves them to gossip about how Sboui's marriage and Slimen's wife affect his mood.",
+      "summary_fr": "Sboui entre discrètement à l'accueil du cabinet et chuchote à Dalenda, qui accueille son retour de lune de miel par de grands youyous, paniquant Sboui qui craint qu'Azza ne les entende. Slimen arrive tendu, demande ses rendez-vous du matin, réclame qu'on lui passe l'appel du logement, puis laisse Dalenda et Sboui commenter sa mauvaise humeur matinale.",
+      "tags": [
+        "Sboui",
+        "Dalenda",
+        "Slimen",
+        "clinic reception",
+        "zaghrouta",
+        "ululation",
+        "تزغرط",
+        "فوشيكا",
+        "ددو",
+        "rendez-vous",
+        "الإسكان",
+        "retour de lune de miel"
+      ],
+      "title_en": "Sboui Returns to the Clinic Reception Under Slimen's Stressed Watch",
+      "title_fr": "Sboui revient à l'accueil du cabinet sous l'œil tendu de Slimen"
+    },
+    {
+      "characters": [
+        "Zina",
+        "Fatma"
+      ],
+      "end_sec": 304,
+      "location": "Slimen & Zina's House",
+      "start_sec": 279,
+      "summary_en": "Zina calls her younger daughter Fatma and asks her to fetch white sheets of paper, a pen, a ruler, and an eraser (gomme) so she can sketch house plans. Fatma jokingly asks if Zina still hasn't finished her math homework, prompting Zina to tell her to stop teasing and go get the supplies.",
+      "summary_fr": "Zina appelle sa fille cadette Fatma et lui demande d'apporter des feuilles blanches, un stylo, une règle et une gomme pour dessiner les plans de la maison. Fatma la taquine en lui demandant si elle n'a pas fini son devoir de maths, et Zina lui dit d'arrêter ses remarques et d'aller chercher le matériel.",
+      "tags": [
+        "Zina",
+        "Fatma",
+        "drawing supplies",
+        "white paper ruler eraser",
+        "math homework joke",
+        "أوراق بيض ومسطرة وgomme",
+        "devoir math",
+        "فطومة",
+        "house plans",
+        "plans de maison"
+      ],
+      "title_en": "Zina Asks Fatma for Paper, Ruler, and Eraser to Sketch Plans",
+      "title_fr": "Zina demande à Fatma du papier, une règle et une gomme pour dessiner"
+    },
+    {
+      "characters": [
+        "Slimen",
+        "Unknown"
+      ],
+      "end_sec": 357,
+      "location": "Slimen's Clinic Office",
+      "start_sec": 304,
+      "summary_en": "In his office, Slimen talks on the phone about a tenant possibly moving out, claiming he hates snooping on neighbors while still demanding to be kept informed. Immediately after, Zina (Zeineb) calls about a 20m x 20m square plot in Ennasr, and Slimen complains about being surrounded by neighbors overlooking from their balconies.",
+      "summary_fr": "Dans son bureau, Slimen téléphone au sujet d'un locataire qui pourrait partir, prétendant détester espionner les voisins tout en exigeant d'être tenu au courant. Ensuite, Zina (Zeineb) l'appelle pour un terrain carré de 20 mètres sur 20 à Ennasr, et Slimen s'inquiète des voisins qui donnent sur le terrain depuis leurs balcons.",
+      "tags": [
+        "Slimen",
+        "phone calls",
+        "neighbors gossip",
+        "Ennasr land plot",
+        "20m by 20m",
+        "balconies overlooking",
+        "حي النصر",
+        "الجيران والbalcons",
+        "التنسنيس على الجيران",
+        "terrain carré",
+        "locataire",
+        "Zina Zeineb"
+      ],
+      "title_en": "Slimen Takes Calls About a Vacating Tenant and a Plot in Ennasr",
+      "title_fr": "Slimen reçoit des appels sur un locataire et un terrain à Ennasr"
+    },
+    {
+      "characters": [
+        "Azza",
+        "Janet"
+      ],
+      "end_sec": 360,
+      "location": "Janet's House (Kitchen)",
+      "start_sec": 357,
+      "summary_en": "Azza arrives at her mother Janet's house as promised, and Janet warmly welcomes her back into the house and into her kitchen.",
+      "summary_fr": "Azza arrive chez sa mère Janet, qui l'accueille chaleureusement dans sa maison et dans sa cuisine.",
+      "tags": [
+        "Azza",
+        "Janet",
+        "mother and daughter",
+        "welcome home",
+        "kitchen",
+        "كوجينتي",
+        "خالتي جنات",
+        "نانا",
+        "welcome back"
+      ],
+      "title_en": "Janet Welcomes Azza Into Her Kitchen",
+      "title_fr": "Janet accueille Azza dans sa cuisine"
+    }
+  ]
+}

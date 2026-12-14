@@ -1,0 +1,631 @@
+{
+  "lines": [
+    {
+      "end_sec": 4,
+      "speaker": "Janet",
+      "start_sec": 0,
+      "text": "عزة! يا عزة! عزة!"
+    },
+    {
+      "end_sec": 8,
+      "speaker": "Azza",
+      "start_sec": 4,
+      "text": "سمعتك يا نانا سمعتك، مانيش طرشة راهو!"
+    },
+    {
+      "end_sec": 15,
+      "speaker": "Janet",
+      "start_sec": 8,
+      "text": "باهي بركا نعرفك ماكش طرشة. شو، كلمتني سوسو وقالتلي اليوم جاية العشية."
+    },
+    {
+      "end_sec": 19,
+      "speaker": "Azza",
+      "start_sec": 15,
+      "text": "أنا هي سوسو؟ آه! هذيكة اللي ماخذة راجل قد عزيزها؟"
+    },
+    {
+      "end_sec": 24,
+      "speaker": "Janet",
+      "start_sec": 19,
+      "text": "هذيكة هي! توة برشا ما جاتنيش، ماك تعرفها، يدها مسيبة وتهون."
+    },
+    {
+      "end_sec": 27,
+      "speaker": "Azza",
+      "start_sec": 24,
+      "text": "أيا مرحبا بيها! وباللي يعرفوا قيمة الـ pourboire."
+    },
+    {
+      "end_sec": 31,
+      "speaker": "Patient",
+      "start_sec": 29,
+      "text": "Salut يا جماعة!"
+    },
+    {
+      "end_sec": 34,
+      "speaker": "Dalenda",
+      "start_sec": 31,
+      "text": "أهلا ميدو! أهلا مرحبا!"
+    },
+    {
+      "end_sec": 38,
+      "speaker": "Sboui",
+      "start_sec": 34,
+      "text": "أهلا ميدو أهلا! اوه! يا لطيف يا ميدو! أنت وينو الـ tricot متاعك الـ rose هذاكة الـ moitié؟"
+    },
+    {
+      "end_sec": 43,
+      "speaker": "Patient",
+      "start_sec": 38,
+      "text": "أنا كنت moitié، هذاكة مش هو! شفت السخانة البرة؟"
+    },
+    {
+      "end_sec": 46,
+      "speaker": "Sboui",
+      "start_sec": 43,
+      "text": "اوه! كان جابو السخانة اللي هوني!"
+    },
+    {
+      "end_sec": 48,
+      "speaker": "Patient",
+      "start_sec": 46,
+      "text": "ما تقوليش الـ bureau بلاش climatiseur؟"
+    },
+    {
+      "end_sec": 53,
+      "speaker": "Dalenda",
+      "start_sec": 48,
+      "text": "آه، عرفي عندو مرمة، وقال ما يركب الـ climatiseur كان في الـ bureau الجديد."
+    },
+    {
+      "end_sec": 57,
+      "speaker": "Patient",
+      "start_sec": 53,
+      "text": "ما يعجبكشي السخانة جات على بكري السنا، وأنا ما تساعدنيش جملة."
+    },
+    {
+      "end_sec": 60,
+      "speaker": "Sboui",
+      "start_sec": 57,
+      "text": "ما تساعدنيش، تذوبلي كرشي!"
+    },
+    {
+      "end_sec": 67,
+      "speaker": "Patient",
+      "start_sec": 60,
+      "text": "أنت بابا كرشك هذيكة بتذوب؟ يلزمها chalumeau ولا يقنبلوهالك فهمتها؟"
+    },
+    {
+      "end_sec": 74,
+      "speaker": "Dalenda",
+      "start_sec": 67,
+      "text": "أنا بيدي السخانة تهبلني. تي احنا هكة ونمشيو ندورو في الساعة، خللي تزيد تسخن الدنيا."
+    },
+    {
+      "end_sec": 82,
+      "speaker": "Patient",
+      "start_sec": 74,
+      "text": "أوف! أنا اليوم حبيت نلبس T-shirt بلاش يدين، مبعد خفت قلت زنودي يتشوشتو."
+    },
+    {
+      "end_sec": 89,
+      "speaker": "Dalenda",
+      "start_sec": 83,
+      "text": "وأنت علاش ما تعملش écran total على زنودك قبل ما تخرج؟"
+    },
+    {
+      "end_sec": 96,
+      "speaker": "Patient",
+      "start_sec": 89,
+      "text": "يعطيني، ما خممتش فيها، مالا فكرة محلاها! ددو! قداش يلزمني indice؟"
+    },
+    {
+      "end_sec": 104,
+      "speaker": "Dalenda",
+      "start_sec": 97,
+      "text": "امم، إذا كان تحك فيك الشمس برشا، ما أقلش من أربعين."
+    },
+    {
+      "end_sec": 107,
+      "speaker": "Patient",
+      "start_sec": 104,
+      "text": "أربعين جعبة؟"
+    },
+    {
+      "end_sec": 113,
+      "speaker": "Dalenda",
+      "start_sec": 107,
+      "text": "يعطيك يا ميدو، قداشك numéro! اسمع، ادخل توة للـ docteur يستنى فيك، ومن بعد تو نكملو نحكيو."
+    },
+    {
+      "end_sec": 115,
+      "speaker": "Patient",
+      "start_sec": 113,
+      "text": "OK يا عسلة."
+    },
+    {
+      "end_sec": 120,
+      "speaker": "Dalenda",
+      "start_sec": 115,
+      "text": "Docteur، سي ميدو... سي محمد علي وصل. الله يبارك، ادخلو."
+    },
+    {
+      "end_sec": 124,
+      "speaker": "Patient",
+      "start_sec": 120,
+      "text": "إن شاء الله في دخلتك نعملو جو كبير ياسر، قول آمين!"
+    },
+    {
+      "end_sec": 126,
+      "speaker": "Dalenda",
+      "start_sec": 124,
+      "text": "آمين!"
+    },
+    {
+      "end_sec": 131,
+      "speaker": "Sboui",
+      "start_sec": 126,
+      "text": "يزغرت يا لوكزة! أو كي العادة ماسط هذا!"
+    },
+    {
+      "end_sec": 135,
+      "speaker": "Sboui",
+      "start_sec": 131,
+      "text": "ددو، زعمة أنا يلزمني indice قداش؟"
+    },
+    {
+      "end_sec": 142,
+      "speaker": "Dalenda",
+      "start_sec": 135,
+      "text": "أنت؟ أنت يلزمك أربعين جعبة كيما قال ميدو، يجعلوكشي تدهن بدنك الكل!"
+    },
+    {
+      "end_sec": 146,
+      "speaker": "Patient",
+      "start_sec": 144,
+      "text": "آش قولك في السخانة docteur؟"
+    },
+    {
+      "end_sec": 150,
+      "speaker": "Slimen",
+      "start_sec": 146,
+      "text": "تحكي عالسخانة بصفة عامة؟"
+    },
+    {
+      "end_sec": 154,
+      "speaker": "Patient",
+      "start_sec": 150,
+      "text": "لا، نحكي على سخانة اليوم docteur، مش normal."
+    },
+    {
+      "end_sec": 162,
+      "speaker": "Slimen",
+      "start_sec": 154,
+      "text": "أنا الحقيقة نحملها السخانة. هاك تشوف بيرويا، ما عنديش climatiseur، يمرضني، يقلقني."
+    },
+    {
+      "end_sec": 167,
+      "speaker": "Slimen",
+      "start_sec": 162,
+      "text": "باهي المفيد سيدي، تويكة ننتقلو للمرحلة الثانية متاع العلاج."
+    },
+    {
+      "end_sec": 171,
+      "speaker": "Patient",
+      "start_sec": 167,
+      "text": "اوه مبروك علينا! سامحني docteur، أنا توة مريض ولا normal؟"
+    },
+    {
+      "end_sec": 178,
+      "speaker": "Slimen",
+      "start_sec": 171,
+      "text": "شو، الـ séances اللولانيين حاولنا نشخصو disons ماهوش الحالة متاعك، mais الصعوبة اللي لاقيها في التأقلم مع محيطك."
+    },
+    {
+      "end_sec": 181,
+      "speaker": "Patient",
+      "start_sec": 178,
+      "text": "التأقلم مع محيطي؟ ياخي أنا حوتة docteur؟"
+    },
+    {
+      "end_sec": 184,
+      "speaker": "Slimen",
+      "start_sec": 181,
+      "text": "سي محمد علي، un peu de sérieux!"
+    },
+    {
+      "end_sec": 187,
+      "speaker": "Patient",
+      "start_sec": 184,
+      "text": "هاني sérieux docteur."
+    },
+    {
+      "end_sec": 191,
+      "speaker": "Slimen",
+      "start_sec": 187,
+      "text": "لذا أنا حضرتلك programme باش تحاول تطبقو في المرحلة هذي كل."
+    },
+    {
+      "end_sec": 195,
+      "speaker": "Patient",
+      "start_sec": 191,
+      "text": "سامحني docteur، في مرحلة أولى، نجم نحل الشباك خاللي يدخل شوية هواء ويدور الريح؟"
+    },
+    {
+      "end_sec": 199,
+      "speaker": "Slimen",
+      "start_sec": 195,
+      "text": "لا لا لا ماذا بيا لا، على خاطر حس الكراهب يقلقني."
+    },
+    {
+      "end_sec": 204,
+      "speaker": "Slimen",
+      "start_sec": 199,
+      "text": "أيا سيدي، bon، باش نحاولو توة نخدمو أولا على الصوت، la voix."
+    },
+    {
+      "end_sec": 206,
+      "speaker": "Patient",
+      "start_sec": 204,
+      "text": "الصوت؟"
+    },
+    {
+      "end_sec": 211,
+      "speaker": "Slimen",
+      "start_sec": 206,
+      "text": "إيه الصوت. باش تحاول تخشن في صوتك، وتنحي هاك الحلة متاع الكلام."
+    },
+    {
+      "end_sec": 217,
+      "speaker": "Patient",
+      "start_sec": 211,
+      "text": "آش بيه كلامي docteur؟ ساعة الـ charme متاعي الكل في كلامي أنا!"
+    },
+    {
+      "end_sec": 221,
+      "speaker": "Slimen",
+      "start_sec": 217,
+      "text": "Justement! يلزمك تنحي هاك الـ charme هذاكة!"
+    },
+    {
+      "end_sec": 223,
+      "speaker": "Patient",
+      "start_sec": 221,
+      "text": "ووه؟"
+    },
+    {
+      "end_sec": 227,
+      "speaker": "Slimen",
+      "start_sec": 223,
+      "text": "أيوة! ابدأ بـ ووه ساعة قبل كل شيء، classi-ها!"
+    },
+    {
+      "end_sec": 230,
+      "speaker": "Patient",
+      "start_sec": 227,
+      "text": "ووه؟ نحي ووه؟"
+    },
+    {
+      "end_sec": 235,
+      "speaker": "Slimen",
+      "start_sec": 230,
+      "text": "إيه تنحيها ووه. كيما قلتلك مالا، تحاول تخشن في صوتك، وتكبس روحك وقت اللي تتكلم."
+    },
+    {
+      "end_sec": 238,
+      "speaker": "Patient",
+      "start_sec": 235,
+      "text": "أنا؟ كيفاش نخشن صوتي ونكبس في روحي؟"
+    },
+    {
+      "end_sec": 245,
+      "speaker": "Slimen",
+      "start_sec": 238,
+      "text": "Voilà، هاو باش نعطيك مثال، شوف، voilà. آه، tiens، voilà. أنت مثلا نهار من النهارات هكة حبيت تتفرهد."
+    },
+    {
+      "end_sec": 249,
+      "speaker": "Slimen",
+      "start_sec": 245,
+      "text": "وين باش تمشي، وين باش تمشي، وين باش تمشي؟ مرة قلت تمشي للـ port."
+    },
+    {
+      "end_sec": 252,
+      "speaker": "Patient",
+      "start_sec": 249,
+      "text": "أنا نمشي للـ port، آش مهزني؟"
+    },
+    {
+      "end_sec": 255,
+      "speaker": "Slimen",
+      "start_sec": 252,
+      "text": "إيه إيه أنت، تمشي للـ port. مثلا."
+    },
+    {
+      "end_sec": 263,
+      "speaker": "Slimen",
+      "start_sec": 255,
+      "text": "تمشي تحوس في الـ port، لقيت جماعة بحارة، دونغري ومريول مخطط وقاعدين يرقعو في الشباك متاعهم."
+    },
+    {
+      "end_sec": 266,
+      "speaker": "Slimen",
+      "start_sec": 263,
+      "text": "تلفتلهم أنت هكة، وقلتلهم: أنستو يا رجال!"
+    },
+    {
+      "end_sec": 269,
+      "speaker": "Patient",
+      "start_sec": 266,
+      "text": "ما نعرفهمش docteur نقلهم أنستو؟"
+    },
+    {
+      "end_sec": 273,
+      "speaker": "Slimen",
+      "start_sec": 269,
+      "text": "إيه ولو! حاول!"
+    },
+    {
+      "end_sec": 281,
+      "speaker": "Patient",
+      "start_sec": 273,
+      "text": "يا ربي تستر... هيا. أنستو يا رجال!"
+    },
+    {
+      "end_sec": 285,
+      "speaker": "Slimen",
+      "start_sec": 281,
+      "text": "شنوة هكة في الـ port باش تقولها؟ شوية، لا، بعيد على بعضو شوية!"
+    },
+    {
+      "end_sec": 287,
+      "speaker": "Patient",
+      "start_sec": 285,
+      "text": "إيه شنعمل docteur؟"
+    },
+    {
+      "end_sec": 294,
+      "speaker": "Slimen",
+      "start_sec": 287,
+      "text": "عاود عاود، في جرة بعضو في جرة بعضو تو تستانس. شوف هاو... تعدي، normal: أنستو يا رجال! عاود."
+    },
+    {
+      "end_sec": 297,
+      "speaker": "Patient",
+      "start_sec": 294,
+      "text": "أنستو يا رجال!"
+    },
+    {
+      "end_sec": 302,
+      "speaker": "Slimen",
+      "start_sec": 297,
+      "text": "باهي، الصوت ماشي في ثنية باهية، أما اليد مزالت، يلزم تبع بعضو راهو، مالا!"
+    },
+    {
+      "end_sec": 305,
+      "speaker": "Patient",
+      "start_sec": 302,
+      "text": "Docteur، الصوت يتجرح ومانيش نحس في روحي à l'aise."
+    },
+    {
+      "end_sec": 307,
+      "speaker": "Slimen",
+      "start_sec": 305,
+      "text": "تو تستانس، تو تستانس."
+    },
+    {
+      "end_sec": 309,
+      "speaker": "Patient",
+      "start_sec": 307,
+      "text": "هوب! أنستو يا رجال!"
+    },
+    {
+      "end_sec": 310,
+      "speaker": "Slimen",
+      "start_sec": 309,
+      "text": "حلو، اقعد هكاكة!"
+    },
+    {
+      "end_sec": 315,
+      "speaker": "Guest",
+      "start_sec": 313,
+      "text": "السلام عليكم."
+    },
+    {
+      "end_sec": 317,
+      "speaker": "Dalenda",
+      "start_sec": 315,
+      "text": "عسلامة سي الطيب مرحبا."
+    },
+    {
+      "end_sec": 320,
+      "speaker": "Sboui",
+      "start_sec": 317,
+      "text": "عم الطيب ça va؟"
+    },
+    {
+      "end_sec": 322,
+      "speaker": "Guest",
+      "start_sec": 320,
+      "text": "لاباس، سليمان وحدو؟"
+    },
+    {
+      "end_sec": 328,
+      "speaker": "Dalenda",
+      "start_sec": 322,
+      "text": "آه، سامحني سي الطيب بحذاه patient، ما يسالش تستناه شوية؟"
+    },
+    {
+      "end_sec": 330,
+      "speaker": "Guest",
+      "start_sec": 328,
+      "text": "Bien sûr."
+    },
+    {
+      "end_sec": 333,
+      "speaker": "Dalenda",
+      "start_sec": 331,
+      "text": "نعملك قهوة؟"
+    },
+    {
+      "end_sec": 338,
+      "speaker": "Guest",
+      "start_sec": 333,
+      "text": "لا لا merci، قهوة في السخانة هذي؟ Je préfère كان فمة حاجة باردة."
+    },
+    {
+      "end_sec": 340,
+      "speaker": "Dalenda",
+      "start_sec": 338,
+      "text": "آه، ما عندنا كان ماء."
+    },
+    {
+      "end_sec": 346,
+      "speaker": "Sboui",
+      "start_sec": 340,
+      "text": "وماء مالسّبالة! سيدي خويا ما يحبش المصروف الزايد."
+    },
+    {
+      "end_sec": 350,
+      "speaker": "Guest",
+      "start_sec": 346,
+      "text": "ماء سبالة؟ مش باهي كلاويا."
+    },
+    {
+      "end_sec": 355,
+      "speaker": "Guest",
+      "start_sec": 350,
+      "text": "سبوعي! تخف روحك جبلنا باكو jus ودبوزة ماء باردة. أنت خفيف وjeune مش كيفي."
+    },
+    {
+      "end_sec": 358,
+      "speaker": "Guest",
+      "start_sec": 355,
+      "text": "وتخلي الباقي عندك."
+    },
+    {
+      "end_sec": 360,
+      "speaker": "Sboui",
+      "start_sec": 358,
+      "text": "عشرين!"
+    }
+  ],
+  "scenes": [
+    {
+      "characters": [
+        "Janet",
+        "Azza"
+      ],
+      "end_sec": 27,
+      "location": "Janet's House",
+      "start_sec": 0,
+      "summary_en": "Janet calls loudly for Azza, who complains that she is not deaf. Janet announces that Sousou called to say she is visiting that afternoon, and Azza recognizes her as the woman married to a much older man. Both look forward to her visit because Sousou is very generous and gives good tips (pourboire).",
+      "summary_fr": "Janet appelle Azza à tue-tête, et celle-ci rétorque qu'elle n'est pas sourde. Janet lui annonce que Sousou vient leur rendre visite dans l'après-midi, ce qui les réjouit car Sousou est très généreuse et laisse de bons pourboires.",
+      "tags": [
+        "Janet",
+        "Azza",
+        "Sousou",
+        "pourboire",
+        "guest visit",
+        "Tunisian family",
+        "خالتي جنات",
+        "عزة",
+        "سوسو",
+        "بوربوار",
+        "khalty janet",
+        "azza"
+      ],
+      "title_en": "Janet and Azza Anticipate Sousou's Generous Visit",
+      "title_fr": "Janet et Azza attendent la visite généreuse de Sousou"
+    },
+    {
+      "characters": [
+        "Patient",
+        "Dalenda",
+        "Sboui"
+      ],
+      "end_sec": 142,
+      "location": "Slimen's Clinic Reception",
+      "start_sec": 29,
+      "summary_en": "Mido (Si Mohamed Ali) arrives at the clinic reception complaining about the early summer heat and asking why there is no air conditioner (climatiseur); Dalenda explains Slimen is saving it for his new renovated office. They joke about Sboui's belly needing a blowtorch (chalumeau) to melt, Mido worrying his arms will burn in a sleeveless T-shirt, and Dalenda recommending SPF 40 sunblock (écran total). After Dalenda sends Mido in to see Slimen, Sboui mocks Mido and asks Dalenda what SPF he needs, prompting her to joke he would need forty tubes to cover his body.",
+      "summary_fr": "Mido (Si Mohamed Ali) arrive à la réception du cabinet en se plaignant de la chaleur et de l'absence de climatiseur, que Slimen réserve pour son futur bureau. Ils plaisantent sur le ventre de Sboui qui nécessiterait un chalumeau pour fondre et sur l'écran total indice 40 contre le soleil. Une fois Mido entré chez le docteur, Sboui se moque de lui et demande à Dalenda quel indice solaire il lui faudrait, s'attirant une réplique taquine.",
+      "tags": [
+        "Dalenda",
+        "Sboui",
+        "Mido",
+        "heatwave",
+        "climatiseur",
+        "sunscreen",
+        "écran total",
+        "clinic reception",
+        "السخانة",
+        "دلندة",
+        "السبوعي",
+        "ميدو",
+        "sboui",
+        "dalenda"
+      ],
+      "title_en": "Heatwave and Sunscreen Banter at the Clinic Reception",
+      "title_fr": "Plaisanteries sur la chaleur et l'écran total à la réception"
+    },
+    {
+      "characters": [
+        "Slimen",
+        "Patient"
+      ],
+      "end_sec": 310,
+      "location": "Slimen's Clinic Office",
+      "start_sec": 144,
+      "summary_en": "Inside Slimen's hot office—where Slimen refuses to open the window due to traffic noise and has no air conditioning—Slimen launches phase two of therapy with Si Mohamed Ali (Mido). Slimen explains the goal is helping him adapt to his surroundings by dropping his effeminate mannerisms, banning exclamations like \"ووه\", and deepening his voice. He guides Mido through a role-play scenario at the port greeting rugged fishermen in overalls and striped shirts with a firm, masculine \"أنستو يا رجال!\" while coaching his posture and hand gestures.",
+      "summary_fr": "Dans son bureau sans climatiseur où il refuse d'ouvrir la fenêtre à cause du bruit des voitures, Slimen entame la deuxième phase de thérapie avec Si Mohamed Ali (Mido). Il lui demande d'abandonner ses manières douces et ses exclamations pour adopter une voix plus grave et assurée. Slimen le fait répéter une mise en situation au port où il doit saluer virilement des pêcheurs en disant « أنستو يا رجال ! ».",
+      "tags": [
+        "Slimen",
+        "psychotherapy",
+        "voice training",
+        "role play",
+        "port fishermen",
+        "Mido",
+        "masculinity coaching",
+        "سليمان",
+        "علاج نفسي",
+        "أنستو يا رجال",
+        "السبوعي",
+        "slimen",
+        "docteur"
+      ],
+      "title_en": "Slimen Coaches Mido on Deepening His Voice",
+      "title_fr": "Slimen entraîne Mido à rendre sa voix plus grave"
+    },
+    {
+      "characters": [
+        "Guest",
+        "Dalenda",
+        "Sboui"
+      ],
+      "end_sec": 360,
+      "location": "Slimen's Clinic Reception",
+      "start_sec": 313,
+      "summary_en": "Si Tayeb arrives at the clinic reception asking for Slimen and agrees to wait while Dalenda notes Slimen is with a patient. Declining hot coffee in the summer heat and refusing Sboui's tap water (which Sboui jokes is all Slimen allows to avoid extra spending), Si Tayeb says tap water is bad for his kidneys. He hands Sboui a 20-dinar bill to buy a carton of juice and a bottle of cold water and tells him to keep the change, delighting Sboui.",
+      "summary_fr": "Si Tayeb arrive à la réception du cabinet pour voir Slimen et accepte de patienter pendant la consultation en cours. Refusant le café chaud ainsi que l'eau du robinet servie par économie, il donne de l'argent à Sboui pour aller acheter du jus et une bouteille d'eau fraîche, en lui laissant la monnaie sur un billet de vingt dinars.",
+      "tags": [
+        "Sboui",
+        "Dalenda",
+        "Si Tayeb",
+        "cold water",
+        "juice",
+        "tap water",
+        "clinic reception",
+        "keep the change",
+        "سي الطيب",
+        "ماء السبالة",
+        "عشرين دينار",
+        "السبوعي",
+        "sboui",
+        "jus"
+      ],
+      "title_en": "Si Tayeb Sends Sboui to Buy Cold Drinks",
+      "title_fr": "Si Tayeb envoie Sboui acheter des boissons fraîches"
+    }
+  ]
+}

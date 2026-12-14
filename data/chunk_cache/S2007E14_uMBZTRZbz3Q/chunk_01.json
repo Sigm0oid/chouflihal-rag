@@ -1,0 +1,712 @@
+{
+  "lines": [
+    {
+      "end_sec": 4,
+      "speaker": "Slimen",
+      "start_sec": 0,
+      "text": "...باش يحل هذي، هذي أصعب من code نتاع Canal."
+    },
+    {
+      "end_sec": 6,
+      "speaker": "Unknown",
+      "start_sec": 4,
+      "text": "صباح الخير خويا سليمان."
+    },
+    {
+      "end_sec": 7,
+      "speaker": "Slimen",
+      "start_sec": 6,
+      "text": "صباح الخير."
+    },
+    {
+      "end_sec": 10,
+      "speaker": "Beji",
+      "start_sec": 7,
+      "text": "لتوا سي الشباب؟ ما فيبالكش عندي dépannage؟"
+    },
+    {
+      "end_sec": 13,
+      "speaker": "Unknown",
+      "start_sec": 10,
+      "text": "آش تحبني نعمل يا عرفي، الدنيا تغلي لبرة."
+    },
+    {
+      "end_sec": 15,
+      "speaker": "Slimen",
+      "start_sec": 13,
+      "text": "شنوا؟ ياخي وليت تقضيلو لدارو؟"
+    },
+    {
+      "end_sec": 20,
+      "speaker": "Unknown",
+      "start_sec": 15,
+      "text": "لا لا خويا سليمان، شوية قضية للحانوت: دواء فار، دواء cafard، دواء ناموس، شوية DDT للنمل."
+    },
+    {
+      "end_sec": 22,
+      "speaker": "Beji",
+      "start_sec": 20,
+      "text": "باهي باهي برا دخلهم لداخل، هيا."
+    },
+    {
+      "end_sec": 25,
+      "speaker": "Slimen",
+      "start_sec": 22,
+      "text": "شنوا يا باجي؟ ياخي وليت حالل zoo نتاع حشرات وإلا إيه؟"
+    },
+    {
+      "end_sec": 29,
+      "speaker": "Beji",
+      "start_sec": 25,
+      "text": "آش تحبني نعمل؟ مادام سخنت الدنيا وحبو يصيفو عندي بكري."
+    },
+    {
+      "end_sec": 33,
+      "speaker": "Unknown",
+      "start_sec": 29,
+      "text": "عرفي عرفي، زدت جبت حبقة للحانوت."
+    },
+    {
+      "end_sec": 38,
+      "speaker": "Beji",
+      "start_sec": 33,
+      "text": "حبقة؟! بعد عليا! بعد عليا ما تعرفني نكرها ريحة الحبق!"
+    },
+    {
+      "end_sec": 43,
+      "speaker": "Slimen",
+      "start_sec": 38,
+      "text": "اش بيك ياخي هبلت وإلا اش بيك؟ ياخي ما تعرفش الباجي عندو حساسية للحبق آ؟"
+    },
+    {
+      "end_sec": 44,
+      "speaker": "Unknown",
+      "start_sec": 43,
+      "text": "حساسية؟"
+    },
+    {
+      "end_sec": 45,
+      "speaker": "Beji",
+      "start_sec": 44,
+      "text": "آه!"
+    },
+    {
+      "end_sec": 47,
+      "speaker": "Unknown",
+      "start_sec": 45,
+      "text": "لا، ما نعرفش."
+    },
+    {
+      "end_sec": 51,
+      "speaker": "Slimen",
+      "start_sec": 47,
+      "text": "Ah bon؟ ما تقولوليش ما تعرفوش الحساسية نتاع حب يقوسها الولاش!"
+    },
+    {
+      "end_sec": 52,
+      "speaker": "Unknown",
+      "start_sec": 51,
+      "text": "لا."
+    },
+    {
+      "end_sec": 57,
+      "speaker": "Slimen",
+      "start_sec": 52,
+      "text": "C'est normal، على خاطر ماهيش موجودة!"
+    },
+    {
+      "end_sec": 60,
+      "speaker": "Beji",
+      "start_sec": 57,
+      "text": "هيا خرج عليا حبقتك أنت أخرج! هز!"
+    },
+    {
+      "end_sec": 66,
+      "speaker": "Beji",
+      "start_sec": 61,
+      "text": "زيد بعد على الباب، حطها غادي، في التركينة."
+    },
+    {
+      "end_sec": 68,
+      "speaker": "Unknown",
+      "start_sec": 66,
+      "text": "باهي يا عرفي باهي."
+    },
+    {
+      "end_sec": 70,
+      "speaker": "Beji",
+      "start_sec": 68,
+      "text": "زيد غزرلي..."
+    },
+    {
+      "end_sec": 72,
+      "speaker": "Sboui",
+      "start_sec": 70,
+      "text": "أتشووو!"
+    },
+    {
+      "end_sec": 73,
+      "speaker": "Beji",
+      "start_sec": 72,
+      "text": "صحة سبوعي."
+    },
+    {
+      "end_sec": 76,
+      "speaker": "Sboui",
+      "start_sec": 73,
+      "text": "ش بيك؟ زارع النعناع في بقعتي؟"
+    },
+    {
+      "end_sec": 79,
+      "speaker": "Beji",
+      "start_sec": 76,
+      "text": "توا تشوف فيه نعناع هذايا يا سبوعي؟"
+    },
+    {
+      "end_sec": 80,
+      "speaker": "Sboui",
+      "start_sec": 79,
+      "text": "أمالا شنوا؟"
+    },
+    {
+      "end_sec": 83,
+      "speaker": "Beji",
+      "start_sec": 80,
+      "text": "حبقة يا سبوعي! حبقة!"
+    },
+    {
+      "end_sec": 85,
+      "speaker": "Sboui",
+      "start_sec": 83,
+      "text": "حبقة؟"
+    },
+    {
+      "end_sec": 88,
+      "speaker": "Kalthoum",
+      "start_sec": 85,
+      "text": "واه يعطي حريق على لسانك الطويل!"
+    },
+    {
+      "end_sec": 95,
+      "speaker": "Kalthoum",
+      "start_sec": 88,
+      "text": "اش بيك خرجت شوكتك يا وردة؟ ما هو باش ما تتخلطش مع نوار الدفلة. ملا حالة والله!"
+    },
+    {
+      "end_sec": 97,
+      "speaker": "Sboui",
+      "start_sec": 95,
+      "text": "تقلق في بنات الناس؟"
+    },
+    {
+      "end_sec": 104,
+      "speaker": "Kalthoum",
+      "start_sec": 97,
+      "text": "الله غالب يا سبوعي يا خويا، هالأيامات الشي كثر عليا! شوف عينيا تخبلت، البنات أنواع وأشكال، طالعين هابطين."
+    },
+    {
+      "end_sec": 109,
+      "speaker": "Kalthoum",
+      "start_sec": 104,
+      "text": "تبعت وحدة منهم، لقيتها طالعة لدار السيد اللي عرس جديد."
+    },
+    {
+      "end_sec": 112,
+      "speaker": "Sboui",
+      "start_sec": 109,
+      "text": "ممم، هذيك الدار اللي فلتت علينا؟"
+    },
+    {
+      "end_sec": 120,
+      "speaker": "Kalthoum",
+      "start_sec": 112,
+      "text": "هذيك هي! ريت ماو يا سبوعي، لو كان سكنت فيها أنت، راو البنات هذوكم الكل جايين ليك أنت!"
+    },
+    {
+      "end_sec": 124,
+      "speaker": "Sboui",
+      "start_sec": 120,
+      "text": "زعمة بوجهك؟"
+    },
+    {
+      "end_sec": 126,
+      "speaker": "Sboui",
+      "start_sec": 124,
+      "text": "عزة!"
+    },
+    {
+      "end_sec": 129,
+      "speaker": "Azza",
+      "start_sec": 126,
+      "text": "إيه! إيه!"
+    },
+    {
+      "end_sec": 134,
+      "speaker": "Kalthoum",
+      "start_sec": 129,
+      "text": "يا خوّاف من مرتك!"
+    },
+    {
+      "end_sec": 138,
+      "speaker": "Dalenda",
+      "start_sec": 136,
+      "text": "حاجتك بيا docteur؟"
+    },
+    {
+      "end_sec": 142,
+      "speaker": "Slimen",
+      "start_sec": 138,
+      "text": "إيه إيه دلندة، حاجتي بيك، اقعد اقعد."
+    },
+    {
+      "end_sec": 150,
+      "speaker": "Slimen",
+      "start_sec": 142,
+      "text": "شوف دلندة، أنا قاعد توا نحضر في درس للـ faculté، ومزروب بيه ياسر ياسر ياسر ياسر."
+    },
+    {
+      "end_sec": 155,
+      "speaker": "Slimen",
+      "start_sec": 150,
+      "text": "عاد حبيت نجرب معاك questionnaire يتعلق بهالدرس هذايا. ما يسالش ماو؟"
+    },
+    {
+      "end_sec": 158,
+      "speaker": "Dalenda",
+      "start_sec": 155,
+      "text": "شنوا docteur؟ باش تعملني cobaye؟"
+    },
+    {
+      "end_sec": 165,
+      "speaker": "Slimen",
+      "start_sec": 158,
+      "text": "Cobaye! يا حسرة عليك! أنت قول l'assistante نتاعي."
+    },
+    {
+      "end_sec": 168,
+      "speaker": "Dalenda",
+      "start_sec": 166,
+      "text": "باهي docteur، في اش باش تسألني؟"
+    },
+    {
+      "end_sec": 171,
+      "speaker": "Slimen",
+      "start_sec": 168,
+      "text": "Très bien. Bon."
+    },
+    {
+      "end_sec": 178,
+      "speaker": "Slimen",
+      "start_sec": 171,
+      "text": "شوف دلندة، أنا باش نبدا توا نسأل وأنت تجاوب، ومن بعد أنا نعمل الـ conclusion نتاعي هاه."
+    },
+    {
+      "end_sec": 183,
+      "speaker": "Slimen",
+      "start_sec": 178,
+      "text": "ومن بعد تقولي يا لندرة الحاجة هذيكا صحيحة وإلا لا. D'accord؟"
+    },
+    {
+      "end_sec": 186,
+      "speaker": "Dalenda",
+      "start_sec": 183,
+      "text": "حاضر docteur، نجمو نبداو."
+    },
+    {
+      "end_sec": 190,
+      "speaker": "Slimen",
+      "start_sec": 186,
+      "text": "نجمو نبداو. بسم الله الرحمن الرحيم. Bon."
+    },
+    {
+      "end_sec": 199,
+      "speaker": "Slimen",
+      "start_sec": 193,
+      "text": "شوف، الموضوع هو يتعلق بحالة هكا la dépression post-rupture،"
+    },
+    {
+      "end_sec": 205,
+      "speaker": "Slimen",
+      "start_sec": 200,
+      "text": "معناتها هكا حالة الإحباط اللي تصير بعد قطع علاقة عاطفية. D'accord؟"
+    },
+    {
+      "end_sec": 211,
+      "speaker": "Slimen",
+      "start_sec": 206,
+      "text": "السؤال الأول: هل عشتي حالة انقطاع علاقة عاطفية؟"
+    },
+    {
+      "end_sec": 214,
+      "speaker": "Dalenda",
+      "start_sec": 211,
+      "text": "نعم. ماو في بالك docteur."
+    },
+    {
+      "end_sec": 218,
+      "speaker": "Slimen",
+      "start_sec": 214,
+      "text": "آه إيه إيه، oui oui، في بالي، oui."
+    },
+    {
+      "end_sec": 220,
+      "speaker": "Slimen",
+      "start_sec": 218,
+      "text": "من وقتاش؟"
+    },
+    {
+      "end_sec": 223,
+      "speaker": "Dalenda",
+      "start_sec": 220,
+      "text": "منذ أكثر من شهرين."
+    },
+    {
+      "end_sec": 227,
+      "speaker": "Dalenda",
+      "start_sec": 223,
+      "text": "حتى هذي في بالك بيها docteur!"
+    },
+    {
+      "end_sec": 233,
+      "speaker": "Slimen",
+      "start_sec": 227,
+      "text": "إيه في بالي بيها، أما الله غالب، الأسئلة هذوما standard، الله غالب."
+    },
+    {
+      "end_sec": 241,
+      "speaker": "Slimen",
+      "start_sec": 235,
+      "text": "السؤال الثالث: هل هناك أمل لعودة المياه لمجاريها؟"
+    },
+    {
+      "end_sec": 243,
+      "speaker": "Dalenda",
+      "start_sec": 242,
+      "text": "أبداً."
+    },
+    {
+      "end_sec": 244,
+      "speaker": "Slimen",
+      "start_sec": 243,
+      "text": "تفضّت."
+    },
+    {
+      "end_sec": 245,
+      "speaker": "Dalenda",
+      "start_sec": 244,
+      "text": "شنوا؟"
+    },
+    {
+      "end_sec": 247,
+      "speaker": "Slimen",
+      "start_sec": 245,
+      "text": "لا لا، شي شي."
+    },
+    {
+      "end_sec": 251,
+      "speaker": "Slimen",
+      "start_sec": 247,
+      "text": "السؤال الرابع: هل هناك أمل لقيام علاقة أخرى؟"
+    },
+    {
+      "end_sec": 253,
+      "speaker": "Dalenda",
+      "start_sec": 251,
+      "text": "الجرح لا يزال مفتوحاً."
+    },
+    {
+      "end_sec": 255,
+      "speaker": "Slimen",
+      "start_sec": 253,
+      "text": "الجرح لا يزال مفتوحاً."
+    },
+    {
+      "end_sec": 257,
+      "speaker": "Dalenda",
+      "start_sec": 255,
+      "text": "وهالأيامات حالفة على الرجال."
+    },
+    {
+      "end_sec": 260,
+      "speaker": "Slimen",
+      "start_sec": 258,
+      "text": "لا لا من غير ما تحلف، نصدقك."
+    },
+    {
+      "end_sec": 262,
+      "speaker": "Slimen",
+      "start_sec": 260,
+      "text": "إييه واش عملنا توا عاد؟"
+    },
+    {
+      "end_sec": 263,
+      "speaker": "Dalenda",
+      "start_sec": 262,
+      "text": "في الـ questionnaire؟"
+    },
+    {
+      "end_sec": 266,
+      "speaker": "Slimen",
+      "start_sec": 263,
+      "text": "أما questionnaire؟ آه إيه إيه، questionnaire، oui oui oui."
+    },
+    {
+      "end_sec": 268,
+      "speaker": "Slimen",
+      "start_sec": 266,
+      "text": "هاو باش نعطيك النتيجة تويكا."
+    },
+    {
+      "end_sec": 270,
+      "speaker": "Dalenda",
+      "start_sec": 268,
+      "text": "اكاهاو docteur، وفي؟ أنت هاو فيسع ما كملت!"
+    },
+    {
+      "end_sec": 275,
+      "speaker": "Slimen",
+      "start_sec": 271,
+      "text": "إيه أنت ماو ربحاً للوقت، هاه؟ وهاو حسب المعطيات اللي عندي هذيا، لطف عليك هاه، لطف عليك، راو تنجم تصيرلك حالة إحباط!"
+    },
+    {
+      "end_sec": 280,
+      "speaker": "Slimen",
+      "start_sec": 275,
+      "text": "ولذا يلزمك تلقى في أقرب وقت خطيب، وتقدمهولي ليا أنا وزينب. نقصد في مرحلة أخرى هاه."
+    },
+    {
+      "end_sec": 284,
+      "speaker": "Dalenda",
+      "start_sec": 282,
+      "text": "نقولك الحقيقة docteur، ما تتغششش؟"
+    },
+    {
+      "end_sec": 285,
+      "speaker": "Slimen",
+      "start_sec": 284,
+      "text": "لا لا ما نتغششش."
+    },
+    {
+      "end_sec": 291,
+      "speaker": "Dalenda",
+      "start_sec": 287,
+      "text": "يظهرلي الـ questionnaire هذا يلزمو شوية تروشيك."
+    },
+    {
+      "end_sec": 292,
+      "speaker": "Slimen",
+      "start_sec": 291,
+      "text": "Ah bon؟"
+    },
+    {
+      "end_sec": 295,
+      "speaker": "Dalenda",
+      "start_sec": 292,
+      "text": "همم. أنا عمري ما حسيت روحي مرتاحة وعاملة جو قد هالأيامات."
+    },
+    {
+      "end_sec": 298,
+      "speaker": "Dalenda",
+      "start_sec": 295,
+      "text": "بالضبط بالضبط، ملي بطلت من شكيب."
+    },
+    {
+      "end_sec": 307,
+      "speaker": "Guest",
+      "start_sec": 300,
+      "text": "إيه إيه خالتي ديامونتا، هاني وصلت. بربي في أنا طابق أنت باش نطلعلك؟"
+    },
+    {
+      "end_sec": 309,
+      "speaker": "Guest",
+      "start_sec": 307,
+      "text": "OK باهي."
+    },
+    {
+      "end_sec": 313,
+      "speaker": "Sboui",
+      "start_sec": 309,
+      "text": "Mademoiselle، يا mademoiselle، بربي تكلم بشوية، حبقتي راقدة."
+    },
+    {
+      "end_sec": 315,
+      "speaker": "Guest",
+      "start_sec": 313,
+      "text": "نعم؟!"
+    },
+    {
+      "end_sec": 318,
+      "speaker": "Sboui",
+      "start_sec": 315,
+      "text": "حبقتي، حبقتي، خذات عين نخافك لا تفيقها."
+    },
+    {
+      "end_sec": 321,
+      "speaker": "Guest",
+      "start_sec": 318,
+      "text": "باللهي باللك؟ تعدي عليا في وقيت؟"
+    },
+    {
+      "end_sec": 325,
+      "speaker": "Sboui",
+      "start_sec": 321,
+      "text": "فاش قام تغششتي يا mademoiselle من فضلك آه؟"
+    },
+    {
+      "end_sec": 328,
+      "speaker": "Guest",
+      "start_sec": 325,
+      "text": "ومنين تعرفني سيدي أنت باش تفذلك معايا؟"
+    },
+    {
+      "end_sec": 331,
+      "speaker": "Sboui",
+      "start_sec": 328,
+      "text": "باهي هاكا بديت تعيط، هاك فيقتها، تهنيت؟"
+    },
+    {
+      "end_sec": 334,
+      "speaker": "Guest",
+      "start_sec": 331,
+      "text": "آه أنت ظاهرلي فيك ما تفهم كان بالفلاقي!"
+    },
+    {
+      "end_sec": 338,
+      "speaker": "Sboui",
+      "start_sec": 334,
+      "text": "ونفهم زادة بالغمزة، تراه جرب اغمزني باش تشوف كيفاش نرجعلك."
+    },
+    {
+      "end_sec": 342,
+      "speaker": "Guest",
+      "start_sec": 338,
+      "text": "بالغمزة؟! وهذي باهيشي؟ وهانا نوريك!"
+    },
+    {
+      "end_sec": 347,
+      "speaker": "Beji",
+      "start_sec": 342,
+      "text": "فوجهك بوليليك! الحر بالغمزة والبهيم من عيط..."
+    },
+    {
+      "end_sec": 349,
+      "speaker": "Fadhila",
+      "start_sec": 348,
+      "text": "عزة!"
+    },
+    {
+      "end_sec": 352,
+      "speaker": "Fadhila",
+      "start_sec": 350,
+      "text": "يا عزة!"
+    },
+    {
+      "end_sec": 359,
+      "speaker": "Azza",
+      "start_sec": 353,
+      "text": "أوه يا لالة! هذي ثالث مرة تعيطلي راو! ش بيك اش تحب؟"
+    },
+    {
+      "end_sec": 360,
+      "speaker": "Fadhila",
+      "start_sec": 359,
+      "text": "فاش قاعدة تعمـ..."
+    }
+  ],
+  "scenes": [
+    {
+      "characters": [
+        "Slimen",
+        "Beji",
+        "Sboui",
+        "Kalthoum",
+        "Azza",
+        "Unknown"
+      ],
+      "end_sec": 135,
+      "location": "Building hallway outside Beji's shop and Sboui's plant shop",
+      "start_sec": 0,
+      "summary_en": "Outside the shops in the building hallway, Beji scolds his apprentice for arriving late with pest-control supplies (rat poison, cockroach spray, mosquito spray, and DDT) and a basil plant (habqa) that Beji insists triggers his allergy, prompting Slimen to tease him with a made-up allergy name. After the apprentice moves the basil pot near Sboui's space, Sboui sneezes and argues over it before neighbor Kalthoum gossips about girls heading upstairs to the newlywed's apartment until Azza catches Sboui and chases him.",
+      "summary_fr": "Dans le couloir devant les boutiques, Béji réprimande son apprenti arrivé en retard avec des produits anti-nuisibles et un pot de basilic (habqa), prétendant être allergique à son odeur tandis que Slimen se moque de lui. L'apprenti déplace le pot près de l'espace de Sboui, qui éternue puis discute avec la voisine Kalthoum des jeunes filles montant chez le nouveau marié, jusqu'à ce qu'Azza le surprenne.",
+      "tags": [
+        "Beji",
+        "Slimen",
+        "Sboui",
+        "Kalthoum",
+        "Azza",
+        "basil plant",
+        "allergy joke",
+        "insecticide",
+        "gossip",
+        "basilic",
+        "حبق",
+        "حساسية",
+        "الباجي",
+        "7abqa"
+      ],
+      "title_en": "Beji's Pest Supplies, the Basil Plant Joke, and Kalthoum's Gossip",
+      "title_fr": "Les produits de Béji, la blague du basilic et les commérages de Kalthoum"
+    },
+    {
+      "characters": [
+        "Slimen",
+        "Dalenda"
+      ],
+      "end_sec": 299,
+      "location": "Slimen's clinic office (Cabinet)",
+      "start_sec": 136,
+      "summary_en": "Inside his clinic office, Slimen asks his secretary Dalenda to help test a university lecture questionnaire on post-breakup depression (la dépression post-rupture). He asks formal questions about her breakup with Chakib over two months earlier and warns that she risks depression unless she quickly finds a new fiancé, only for Dalenda to admit the questionnaire needs tweaking because she has never felt happier or freer since leaving Chakib.",
+      "summary_fr": "Dans son cabinet, Slimen demande à sa secrétaire Dalenda de tester un questionnaire pour son cours universitaire sur la dépression post-rupture. Il l'interroge sur sa séparation avec Chakib et lui conseille de retrouver un fiancé au plus vite, mais Dalenda lui confie que le questionnaire doit être retouché car elle ne s'est jamais sentie aussi épanouie depuis sa rupture.",
+      "tags": [
+        "Slimen",
+        "Dalenda",
+        "questionnaire",
+        "post-breakup depression",
+        "Chakib",
+        "clinic",
+        "dépression post-rupture",
+        "cabinet",
+        "دلندة",
+        "سليمان",
+        "إحباط",
+        "شكيب",
+        "dalenda",
+        "slimen"
+      ],
+      "title_en": "Slimen Tests a Post-Breakup Depression Questionnaire on Dalenda",
+      "title_fr": "Slimen teste un questionnaire sur la dépression post-rupture avec Dalenda"
+    },
+    {
+      "characters": [
+        "Sboui",
+        "Guest",
+        "Beji",
+        "Fadhila",
+        "Azza"
+      ],
+      "end_sec": 360,
+      "location": "Building entrance / Stairwell",
+      "start_sec": 300,
+      "summary_en": "A young visitor arrives on the phone with Khalti Diamanta asking which floor to climb to, and Sboui tries to flirt with her by telling her to speak softly because his basil plant is sleeping. Annoyed by his teasing, she tells him he only understands force, and when Sboui playfully invites her to wink at him, she slaps him while Beji laughs and Fadhila shouts for Azza.",
+      "summary_fr": "Une jeune visiteuse au téléphone avec Khalti Diamanta demande l'étage où monter, et Sboui tente de la draguer en lui demandant de parler bas pour ne pas réveiller son basilic. Agacée par ses taquineries, elle finit par le gifler sous les rires de Béji, juste avant que Fadhila n'appelle Azza à haute voix.",
+      "tags": [
+        "Sboui",
+        "Beji",
+        "Fadhila",
+        "Azza",
+        "Guest",
+        "flirting",
+        "slap",
+        "basil plant",
+        "draguer",
+        "gifle",
+        "سبوعي",
+        "حبق",
+        "عزة",
+        "sboui"
+      ],
+      "title_en": "Sboui Flirts Over His Sleeping Basil Plant and Gets Slapped",
+      "title_fr": "Sboui drague une visiteuse avec son basilic endormi et reçoit une gifle"
+    }
+  ]
+}

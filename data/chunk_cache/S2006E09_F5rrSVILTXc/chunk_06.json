@@ -1,0 +1,526 @@
+{
+  "lines": [
+    {
+      "end_sec": 4,
+      "speaker": "Guest",
+      "start_sec": 0,
+      "text": "أهلا وسهلا!"
+    },
+    {
+      "end_sec": 4,
+      "speaker": "Slimen",
+      "start_sec": 1,
+      "text": "مرحبا بيك، يعيشك. أي تفضل، تفضل."
+    },
+    {
+      "end_sec": 6,
+      "speaker": "Sboui",
+      "start_sec": 4,
+      "text": "شنوة سيدي خويا، علاش جينا قبل راهو؟"
+    },
+    {
+      "end_sec": 11,
+      "speaker": "Slimen",
+      "start_sec": 6,
+      "text": "يحشم! أنتوما باش تزيدو تستناو، على خاطر الضيفان قبل."
+    },
+    {
+      "end_sec": 18,
+      "speaker": "Dalenda",
+      "start_sec": 11,
+      "text": "آآ... علاش ماترجعوش العشية؟ اه... هاو متفاضي."
+    },
+    {
+      "end_sec": 21,
+      "speaker": "Sboui",
+      "start_sec": 18,
+      "text": "أنا خو الطبيب! وأنت عاد تّْطْرَدِي نَعَمْ!"
+    },
+    {
+      "end_sec": 27,
+      "speaker": "Dalenda",
+      "start_sec": 21,
+      "text": "وأنا نخدم في الصالة هوني، موش أنت اللي باش تطردني!"
+    },
+    {
+      "end_sec": 27,
+      "speaker": "Sboui",
+      "start_sec": 25,
+      "text": "آآه! هيهيهي!"
+    },
+    {
+      "end_sec": 30,
+      "speaker": "Slimen",
+      "start_sec": 27,
+      "text": "أي تفضل أستاذي."
+    },
+    {
+      "end_sec": 37,
+      "speaker": "Guest",
+      "start_sec": 30,
+      "text": "هاهم وريقاتك، وهكا فمّا القائمة متاع اللي باش يشاركو في الـ colloque من اللول، ومعاهم الـ dossier financier."
+    },
+    {
+      "end_sec": 40,
+      "speaker": "Slimen",
+      "start_sec": 38,
+      "text": "هايل ياسر. أهوم."
+    },
+    {
+      "end_sec": 47,
+      "speaker": "Guest",
+      "start_sec": 40,
+      "text": "أوكا حسب الحساب اللي عملتو، أه... الـ couple يطلع بـ 2500 دينار."
+    },
+    {
+      "end_sec": 51,
+      "speaker": "Slimen",
+      "start_sec": 47,
+      "text": "أهم. أهم."
+    },
+    {
+      "end_sec": 60,
+      "speaker": "Guest",
+      "start_sec": 51,
+      "text": "شوف سليمان، هاو اسمك ماهوش في الـ liste. اشنوة سيدي؟ باقي شاد صحيح؟"
+    },
+    {
+      "end_sec": 68,
+      "speaker": "Slimen",
+      "start_sec": 60,
+      "text": "والله يا أستاذي شوف، جيت نشوف نلقاها الحقيقة المشية تتكلف، وزيد أنا هاجم عليّا برشا مصروف متاع خطبة السبوعي."
+    },
+    {
+      "end_sec": 72,
+      "speaker": "Slimen",
+      "start_sec": 68,
+      "text": "وزيد آآ... أنا والـ madame سماطة."
+    },
+    {
+      "end_sec": 75,
+      "speaker": "Guest",
+      "start_sec": 72,
+      "text": "خير إن شاء الله، مو لاباس؟"
+    },
+    {
+      "end_sec": 84,
+      "speaker": "Slimen",
+      "start_sec": 75,
+      "text": "لا لا لاباس لاباس أما... الجوّ مكهرب شوية. ماعادش طايقين بعضنا، حتى من الـ migraine كثرتلها."
+    },
+    {
+      "end_sec": 97,
+      "speaker": "Guest",
+      "start_sec": 85,
+      "text": "آه... شوف يا سليمان خويا، إذا كان الـ madame متاعك وصلت للـ migraine، أعرف روحك أنت طحت لأكبر سوسة تضرب العرس: la routine."
+    },
+    {
+      "end_sec": 102,
+      "speaker": "Slimen",
+      "start_sec": 97,
+      "text": "إيه اشمن routine يا أستاذ اشمن routine؟ أنا النهار كلو وأنا مكبوب في الخدمة لهنا، وهي كان ماهياش في الدار، راهي في الـ boutique متاعها."
+    },
+    {
+      "end_sec": 111,
+      "speaker": "Guest",
+      "start_sec": 102,
+      "text": "إي باه justement، هذاك هو الـ modèle de base متاع الـ routine. اسمع كلامي، أنت القف روحك قبل ما بابورك يزفر."
+    },
+    {
+      "end_sec": 112,
+      "speaker": "Slimen",
+      "start_sec": 111,
+      "text": "كيفاش؟"
+    },
+    {
+      "end_sec": 122,
+      "speaker": "Guest",
+      "start_sec": 112,
+      "text": "إي... Tiens، par exemple، هاو عندنا الـ colloque متاع Venise. هيه! فعلاش ماتحوّنش شوية وتهزها معاك؟ هم؟"
+    },
+    {
+      "end_sec": 134,
+      "speaker": "Guest",
+      "start_sec": 122,
+      "text": "وأنت تعرف en plus، يا سليمان، تعرف إللي Venise عاصمة الحب! أوكا تضربولها شهر عسل ثاني، تروّحو تقولشي ما زلتو كي عرفتو بعضكم."
+    },
+    {
+      "end_sec": 135,
+      "speaker": "Slimen",
+      "start_sec": 134,
+      "text": "زعمة؟"
+    },
+    {
+      "end_sec": 146,
+      "speaker": "Guest",
+      "start_sec": 135,
+      "text": "اسمع كلامي يا سليمان، راني أستاذك حتى في الكذا وشي. هم؟ مالا أنا كيفاش قاعد نقاوم في اللي عندي؟ إما هو بالـ voyages والـ cadeaux، هو يا ربي شينخلط!"
+    },
+    {
+      "end_sec": 153,
+      "speaker": "Slimen",
+      "start_sec": 147,
+      "text": "باهي، توا نمشي ونهزها معايا."
+    },
+    {
+      "end_sec": 159,
+      "speaker": "Guest",
+      "start_sec": 153,
+      "text": "وين؟ attention آه! من غير جوديا، اعملها لها surprise باش هكا تجيب مفعول أحسن. وأنا نحققلك، تعدّي عام كامل بلاش مرج!"
+    },
+    {
+      "end_sec": 161,
+      "speaker": "Slimen",
+      "start_sec": 159,
+      "text": "عام كامل؟ مشات معاك!"
+    },
+    {
+      "end_sec": 169,
+      "speaker": "Guest",
+      "start_sec": 161,
+      "text": "آه... مالا سيدي كي قنعتك، هاو باش نزيدك cadeau من عندي أنا. الكاتبة متاعك، تنجم تجيبها زادة."
+    },
+    {
+      "end_sec": 173,
+      "speaker": "Slimen",
+      "start_sec": 169,
+      "text": "شنوة شنوة؟ تحبني نروّح من Venise بالعومان أنا؟"
+    },
+    {
+      "end_sec": 181,
+      "speaker": "Guest",
+      "start_sec": 173,
+      "text": "أوه! سامحني يا سليمان، نسيت يا خي، نسيت اللي المرا متاعك غايرة منها شوية."
+    },
+    {
+      "end_sec": 189,
+      "speaker": "Guest",
+      "start_sec": 181,
+      "text": "هو راهو c'est dommage... Bon، على كل حال توا احنا كي متفاهمين، خليني نمشي على خاطر وعدت الـ madame باش نهزها للـ restaurant نفطرو."
+    },
+    {
+      "end_sec": 198,
+      "speaker": "Slimen",
+      "start_sec": 189,
+      "text": "آي مالا تعرفش كيفاش أستاذ؟ هات رجّعلي الـ dossiers، خلّي نريڨل الحسابات من اللول، فماش ما نتقشف في المصاريف، هاه؟ والـ cotisation هكاكا تطلع أرفق."
+    },
+    {
+      "end_sec": 208,
+      "speaker": "Guest",
+      "start_sec": 198,
+      "text": "باهي ياسر. أما اسمع عاد، ماتڨينهاش. شوف توا دوب ما تكمل الحسابات، كلم هذيكا mademoiselle Salwa متاع الـ agence، هي باش تنظمنا المشية. هكا ما نتعطلوش. Très très bien."
+    },
+    {
+      "end_sec": 210,
+      "speaker": "Slimen",
+      "start_sec": 208,
+      "text": "أي تفضل."
+    },
+    {
+      "end_sec": 215,
+      "speaker": "Slimen",
+      "start_sec": 210,
+      "text": "أي أستاذي، توا نقولك في الأمان."
+    },
+    {
+      "end_sec": 217,
+      "speaker": "Guest",
+      "start_sec": 215,
+      "text": "بالسلامة سليمان."
+    },
+    {
+      "end_sec": 219,
+      "speaker": "Slimen",
+      "start_sec": 217,
+      "text": "يعيشك. خسارة!"
+    },
+    {
+      "end_sec": 229,
+      "speaker": "Slimen",
+      "start_sec": 219,
+      "text": "لا لا لا لا لا لا لا! أنتوما باش تزيدو تستناو شوية، على خاطر حاجتي بدلندة. دلندة، اخلط عليّ للـ bureau."
+    },
+    {
+      "end_sec": 232,
+      "speaker": "Dalenda",
+      "start_sec": 229,
+      "text": "حاضر docteur."
+    },
+    {
+      "end_sec": 243,
+      "speaker": "Slimen",
+      "start_sec": 239,
+      "text": "آ دلندة قوللي، أنت... برمجت الـ congé متاعك وإلا؟"
+    },
+    {
+      "end_sec": 244,
+      "speaker": "Dalenda",
+      "start_sec": 243,
+      "text": "لا."
+    },
+    {
+      "end_sec": 251,
+      "speaker": "Slimen",
+      "start_sec": 244,
+      "text": "آه... مالا اشقولك لو كان تاخذ congé ما بين نهار 15 ونهار 25؟ خاطر أنا... ماشي في colloque لـ Venise."
+    },
+    {
+      "end_sec": 255,
+      "speaker": "Dalenda",
+      "start_sec": 251,
+      "text": "إيه، الله يبارك docteur."
+    },
+    {
+      "end_sec": 258,
+      "speaker": "Slimen",
+      "start_sec": 255,
+      "text": "اسمع دلندة، وماذا بيا زينب ماتسمعش، هاه؟"
+    },
+    {
+      "end_sec": 260,
+      "speaker": "Dalenda",
+      "start_sec": 258,
+      "text": "ماتسمعش، تفاهمنا."
+    },
+    {
+      "end_sec": 263,
+      "speaker": "Slimen",
+      "start_sec": 260,
+      "text": "Merci. وتوا ناديلي السبوعي وعزة."
+    },
+    {
+      "end_sec": 265,
+      "speaker": "Dalenda",
+      "start_sec": 263,
+      "text": "حاضر docteur."
+    },
+    {
+      "end_sec": 268,
+      "speaker": "Dalenda",
+      "start_sec": 266,
+      "text": "أي تفضلو."
+    },
+    {
+      "end_sec": 279,
+      "speaker": "Slimen",
+      "start_sec": 271,
+      "text": "أي تفضلو اقعدو سيدي اقعدو. هاه. اشنية مشكلتكم سيدي؟ على شنوة تعاركتو؟"
+    },
+    {
+      "end_sec": 283,
+      "speaker": "Sboui",
+      "start_sec": 280,
+      "text": "على خاطر فديت مالغيرة متاعها!"
+    },
+    {
+      "end_sec": 287,
+      "speaker": "Azza",
+      "start_sec": 283,
+      "text": "وهو قلقني بدمو البارد وفديت من حكاياتو الفارغة!"
+    },
+    {
+      "end_sec": 294,
+      "speaker": "Slimen",
+      "start_sec": 287,
+      "text": "شو شو شو يا جماعة، أنا يظهرلي حكايتكم فارغة في فارغة، وبالنسبة ليا أنا، تتلخص في جملتين."
+    },
+    {
+      "end_sec": 298,
+      "speaker": "Sboui",
+      "start_sec": 294,
+      "text": "شنو شنو؟! ساعة واحنا نستناو وتدبلفط في جملتين؟!"
+    },
+    {
+      "end_sec": 307,
+      "speaker": "Slimen",
+      "start_sec": 299,
+      "text": "اسمع يا سي السبوعي، أنا مانيش هوني قاعد نعمل في consultation أولاً، وثانياً، لو كان مش عاجبك، تنجم تمشي تشكي لمنظمة الدفاع عن المستهلك."
+    },
+    {
+      "end_sec": 311,
+      "speaker": "Azza",
+      "start_sec": 308,
+      "text": "ريت ما هو خويا سليمان، ريتو كيفاش يعمل؟"
+    },
+    {
+      "end_sec": 318,
+      "speaker": "Slimen",
+      "start_sec": 311,
+      "text": "يا عزة، تو هكا؟ هكا عزة حتى تقوللي، ياخي مانعرفوش أنا؟ أنا راني عاذرك 100 في 100."
+    },
+    {
+      "end_sec": 327,
+      "speaker": "Slimen",
+      "start_sec": 318,
+      "text": "أما اش تحبني نقوللك تره؟ اشنو اللي تحبني نقوللك؟ ربي يعطيك الصبر وكهو."
+    },
+    {
+      "end_sec": 331,
+      "speaker": "Sboui",
+      "start_sec": 327,
+      "text": "أما سيدي خويا، في عوض تجي معايا جاي مع الغيرة؟"
+    },
+    {
+      "end_sec": 333,
+      "speaker": "Azza",
+      "start_sec": 331,
+      "text": "غير؟ أنا غيرة؟!"
+    },
+    {
+      "end_sec": 345,
+      "speaker": "Slimen",
+      "start_sec": 333,
+      "text": "من فضلكم يعيشكم الهدوء الهدوء الهدوء. رانا قاعدين نضيعو في الوقت في الحكايات الفارغة. أنا بالنسبة ليا أنا، فمّا سببين لحالة القدح اللي ما بيناتكم."
+    },
+    {
+      "end_sec": 347,
+      "speaker": "Sboui",
+      "start_sec": 345,
+      "text": "أنا موش..."
+    },
+    {
+      "end_sec": 351,
+      "speaker": "Slimen",
+      "start_sec": 347,
+      "text": "لا موش لا فيتوكس، وخليني نكمل كلامي من فضلك يعيشك."
+    },
+    {
+      "end_sec": 352,
+      "speaker": "Sboui",
+      "start_sec": 350,
+      "text": "أي حبيت نقول..."
+    },
+    {
+      "end_sec": 358,
+      "speaker": "Slimen",
+      "start_sec": 352,
+      "text": "شو، شو يقص عليّا باقي! هاه؟ هذيكا المشكلة الكبيرة متاعنا، مانسمعوش بعضنا. ترصّيلنا نحكيو في الحكايات الفارغة، كيف كلامنا كيف سوقاننا. مزعم كان في فكّان الأولوية وحرقان الضو الأحمر!"
+    },
+    {
+      "end_sec": 360,
+      "speaker": "Sboui",
+      "start_sec": 358,
+      "text": "برّا عاد! ولاّ درس auto-école توّا!"
+    }
+  ],
+  "scenes": [
+    {
+      "characters": [
+        "Guest",
+        "Slimen",
+        "Sboui",
+        "Dalenda",
+        "Azza"
+      ],
+      "end_sec": 27,
+      "location": "Slimen's clinic waiting room",
+      "start_sec": 0,
+      "summary_en": "Slimen greets his visiting professor at the clinic and ushers him into his office ahead of Sboui and Azza. Sboui protests that they arrived first, but Slimen insists guests take priority, while Dalenda suggests Sboui and Azza return in the afternoon when Slimen is free. Sboui pulls rank as the doctor's brother and threatens to kick Dalenda out, prompting her to shoot back that she works there and he has no authority over her.",
+      "summary_fr": "Slimen accueille son professeur invité à la clinique et le fait entrer dans son bureau avant Sboui et Azza. Sboui proteste qu'ils sont arrivés les premiers, mais Slimen insiste sur la priorité aux invités, tandis que Dalenda leur propose de revenir l'après-midi. Sboui se vante d'être le frère du docteur et menace de renvoyer Dalenda, qui lui réplique vertement qu'elle travaille ici et qu'il n'a aucune autorité sur elle.",
+      "tags": [
+        "clinic waiting room",
+        "Sboui vs Dalenda",
+        "doctor brother argument",
+        "guests first",
+        "Tunisian sitcom",
+        "Choufli Hal",
+        "salle d'attente",
+        "dispute Sboui Dalenda",
+        "frère du docteur",
+        "السبوعي ودلندة",
+        "صالة الانتظار",
+        "شوفلي حل",
+        "sboui dalenda clinic",
+        "khou el tbib"
+      ],
+      "title_en": "Sboui and Dalenda Clash in the Waiting Room",
+      "title_fr": "Altercation entre Sboui et Dalenda en salle d'attente"
+    },
+    {
+      "characters": [
+        "Slimen",
+        "Guest"
+      ],
+      "end_sec": 219,
+      "location": "Slimen's clinic office",
+      "start_sec": 27,
+      "summary_en": "Inside his office, Slimen reviews the Venice colloquium participant list and financial dossier with his professor, noting the 2,500-dinar couple fee and admitting he hesitated due to Sboui's engagement expenses and marital tension with Zina, who has been getting migraines. The professor diagnoses marriage routine and persuades Slimen to surprise Zina with a romantic second honeymoon in Venice, promising a whole year of peace. When the professor jokingly suggests bringing Dalenda too, Slimen laughs that Zina's jealousy would force him to swim back from Venice, then takes the dossiers to recalculate expenses and call Mademoiselle Salwa at the travel agency.",
+      "summary_fr": "Dans son bureau, Slimen examine la liste des participants et le dossier financier du colloque de Venise avec son professeur, évoquant le tarif de 2 500 dinars par couple, les dépenses de fiançailles de Sboui et les tensions avec Zina. Le professeur diagnostique la routine conjugale et convainc Slimen d'offrir à Zina une surprise romantique à Venise pour une seconde lune de miel. Lorsque le professeur suggère en plaisantant d'emmener aussi sa secrétaire Dalenda, Slimen rit de la jalousie de Zina avant de reprendre les dossiers pour réduire les frais et contacter l'agence de voyages.",
+      "tags": [
+        "Venice colloquium",
+        "marriage routine",
+        "second honeymoon surprise",
+        "Zina jealousy Dalenda",
+        "colloque de Venise",
+        "routine conjugale",
+        "voyage surprise Zina",
+        "dossier financier",
+        "مؤتمر فينيز",
+        "روتين الزواج",
+        "شهر عسل ثاني",
+        "غيرة زينة من دلندة",
+        "venise colloque slimen",
+        "zina migraine routine"
+      ],
+      "title_en": "Professor Convinces Slimen to Surprise Zina with Venice Trip",
+      "title_fr": "Le professeur convainc Slimen d'emmener Zina à Venise"
+    },
+    {
+      "characters": [
+        "Slimen",
+        "Dalenda",
+        "Sboui",
+        "Azza"
+      ],
+      "end_sec": 267,
+      "location": "Slimen's clinic waiting room and office",
+      "start_sec": 219,
+      "summary_en": "After seeing his professor off, Slimen stops Sboui and Azza from barging in and calls his secretary Dalenda into his office instead. Privately, Slimen asks Dalenda if she has planned her annual leave and suggests she take her vacation between the 15th and 25th while he attends the Venice colloquium, warning her to keep it secret from Zina. Dalenda agrees discreetly and then goes to call Sboui and Azza into the office.",
+      "summary_fr": "Après le départ de son professeur, Slimen empêche Sboui et Azza d'entrer et appelle d'abord sa secrétaire Dalenda dans son bureau. En privé, il lui demande si elle a posé ses congés et lui propose de partir en vacances du 15 au 25 pendant son colloque à Venise, tout en lui demandant de ne rien dire à Zina. Dalenda accepte discrètement puis fait entrer Sboui et Azza.",
+      "tags": [
+        "Dalenda annual leave",
+        "keep secret from Zina",
+        "Venice trip dates",
+        "congé Dalenda",
+        "secret Zina",
+        "bureau du docteur",
+        "عطلة دلندة",
+        "فينيز زينة ماتسمعش",
+        "سليمان ودلندة",
+        "conge dalenda 15 25",
+        "slimen bureau secret"
+      ],
+      "title_en": "Slimen Asks Dalenda to Take Leave During His Venice Trip",
+      "title_fr": "Slimen demande à Dalenda de prendre congé pendant Venise"
+    },
+    {
+      "characters": [
+        "Slimen",
+        "Sboui",
+        "Azza"
+      ],
+      "end_sec": 360,
+      "location": "Slimen's clinic office",
+      "start_sec": 267,
+      "summary_en": "Sboui and Azza sit in Slimen's office and immediately trade accusations—Sboui fed up with Azza's jealousy and Azza sick of Sboui's coldness and empty chatter. Slimen dismisses their fight as trivial nonsense that takes two sentences to resolve, offending Sboui and prompting Slimen to tell him to complain to the consumer protection agency if he is unhappy. When they keep interrupting each other, Slimen delivers a Flytox pun and compares their inability to listen to Tunisian driving habits—stealing right-of-way and running red lights—while Sboui jokes that it has turned into a driving school lesson.",
+      "summary_fr": "Sboui et Azza s'assoient dans le bureau de Slimen et s'accusent mutuellement, Sboui reprochant la jalousie d'Azza et elle sa froideur et ses bavardages. Slimen juge leur querelle futile et expédiable en deux phrases, ce qui vexe Sboui qu'il renvoie vers l'organisation de défense du consommateur. Face à leurs interruptions incessantes, Slimen fait un jeu de mots avec Flytox et compare leur manque d'écoute à la conduite tunisienne — refus de priorité et feux rouges grillés — poussant Sboui à demander s'ils suivent un cours d'auto-école.",
+      "tags": [
+        "Sboui Azza fight",
+        "consumer protection joke",
+        "Tunisian driving metaphor",
+        "auto-ecole joke",
+        "Flytox pun",
+        "dispute Sboui Azza",
+        "défense du consommateur",
+        "cours auto-école",
+        "عركة السبوعي وعزة",
+        "منظمة الدفاع عن المستهلك",
+        "حرقان الضو الأحمر",
+        "درس auto ecole",
+        "sboui azza ghira"
+      ],
+      "title_en": "Slimen Mediates Sboui and Azza's Fight with Driving Metaphors",
+      "title_fr": "Slimen arbitre la dispute de Sboui et Azza avec humour"
+    }
+  ]
+}

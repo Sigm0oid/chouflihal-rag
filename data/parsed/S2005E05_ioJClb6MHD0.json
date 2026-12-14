@@ -1,0 +1,5678 @@
+{
+  "playlist_index": 5,
+  "video_id": "ioJClb6MHD0",
+  "episode_code": "S2005E05",
+  "season": 2005,
+  "episode_number": 5,
+  "title_ar": "مسلسل شوفلي حل - الحلقة الخامسة",
+  "duration_sec": 1939,
+  "url": "https://www.youtube.com/watch?v=ioJClb6MHD0",
+  "status": "available",
+  "source_file": "ioJClb6MHD0.ar-orig.json3",
+  "line_count": 566,
+  "speech_line_count": 546,
+  "word_count": 2756,
+  "coverage_pct": 99.4,
+  "lines": [
+    {
+      "id": 1,
+      "start_ms": 7120,
+      "end_ms": 9760,
+      "start_ts": "00:07",
+      "end_ts": "00:09",
+      "raw_text": "شوف شوف لي حل [موسيقى]",
+      "is_tag": false,
+      "speaker_change": false
+    },
+    {
+      "id": 2,
+      "start_ms": 9760,
+      "end_ms": 11200,
+      "start_ts": "00:09",
+      "end_ts": "00:11",
+      "raw_text": "شوف لي حل",
+      "is_tag": false,
+      "speaker_change": true
+    },
+    {
+      "id": 3,
+      "start_ms": 11200,
+      "end_ms": 15320,
+      "start_ts": "00:11",
+      "end_ts": "00:15",
+      "raw_text": "شوف شوف لي حل شوف لي حل",
+      "is_tag": false,
+      "speaker_change": true
+    },
+    {
+      "id": 4,
+      "start_ms": 15320,
+      "end_ms": 21279,
+      "start_ts": "00:15",
+      "end_ts": "00:21",
+      "raw_text": "شوف شوف [موسيقى] لي حل شوف لي حل شوف شوف",
+      "is_tag": false,
+      "speaker_change": true
+    },
+    {
+      "id": 5,
+      "start_ms": 21279,
+      "end_ms": 22925,
+      "start_ts": "00:21",
+      "end_ts": "00:22",
+      "raw_text": "لي",
+      "is_tag": false,
+      "speaker_change": false
+    },
+    {
+      "id": 6,
+      "start_ms": 22925,
+      "end_ms": 24945,
+      "start_ts": "00:22",
+      "end_ts": "00:24",
+      "raw_text": "[موسيقى]",
+      "is_tag": true,
+      "speaker_change": true
+    },
+    {
+      "id": 7,
+      "start_ms": 32095,
+      "end_ms": 34115,
+      "start_ts": "00:32",
+      "end_ts": "00:34",
+      "raw_text": "[موسيقى]",
+      "is_tag": true,
+      "speaker_change": false
+    },
+    {
+      "id": 8,
+      "start_ms": 40280,
+      "end_ms": 43239,
+      "start_ts": "00:40",
+      "end_ts": "00:43",
+      "raw_text": "شوف شو في حل [موسيقى]",
+      "is_tag": false,
+      "speaker_change": true
+    },
+    {
+      "id": 9,
+      "start_ms": 43239,
+      "end_ms": 44360,
+      "start_ts": "00:43",
+      "end_ts": "00:44",
+      "raw_text": "شوف لي حل",
+      "is_tag": false,
+      "speaker_change": true
+    },
+    {
+      "id": 10,
+      "start_ms": 44360,
+      "end_ms": 46120,
+      "start_ts": "00:44",
+      "end_ts": "00:46",
+      "raw_text": "شو",
+      "is_tag": false,
+      "speaker_change": true
+    },
+    {
+      "id": 11,
+      "start_ms": 46120,
+      "end_ms": 48440,
+      "start_ts": "00:46",
+      "end_ts": "00:48",
+      "raw_text": "في حل شوف لي حل",
+      "is_tag": false,
+      "speaker_change": false
+    },
+    {
+      "id": 12,
+      "start_ms": 48440,
+      "end_ms": 50280,
+      "start_ts": "00:48",
+      "end_ts": "00:50",
+      "raw_text": "شو",
+      "is_tag": false,
+      "speaker_change": true
+    },
+    {
+      "id": 13,
+      "start_ms": 50280,
+      "end_ms": 51600,
+      "start_ts": "00:50",
+      "end_ts": "00:51",
+      "raw_text": "في [موسيقى] حل",
+      "is_tag": false,
+      "speaker_change": false
+    },
+    {
+      "id": 14,
+      "start_ms": 51600,
+      "end_ms": 52680,
+      "start_ts": "00:51",
+      "end_ts": "00:52",
+      "raw_text": "شوف لي حل",
+      "is_tag": false,
+      "speaker_change": true
+    },
+    {
+      "id": 15,
+      "start_ms": 52680,
+      "end_ms": 54199,
+      "start_ts": "00:52",
+      "end_ts": "00:54",
+      "raw_text": "شوف",
+      "is_tag": false,
+      "speaker_change": true
+    },
+    {
+      "id": 16,
+      "start_ms": 54199,
+      "end_ms": 57879,
+      "start_ts": "00:54",
+      "end_ts": "00:57",
+      "raw_text": "شوف لي حل",
+      "is_tag": false,
+      "speaker_change": false
+    },
+    {
+      "id": 17,
+      "start_ms": 61570,
+      "end_ms": 63590,
+      "start_ts": "01:01",
+      "end_ts": "01:03",
+      "raw_text": "[موسيقى]",
+      "is_tag": true,
+      "speaker_change": false
+    },
+    {
+      "id": 18,
+      "start_ms": 72520,
+      "end_ms": 75799,
+      "start_ts": "01:12",
+      "end_ts": "01:15",
+      "raw_text": "كسبها نهار حد قاعد في الدار مش قلت لي",
+      "is_tag": false,
+      "speaker_change": false
+    },
+    {
+      "id": 19,
+      "start_ms": 75799,
+      "end_ms": 79600,
+      "start_ts": "01:15",
+      "end_ts": "01:19",
+      "raw_text": "ماشي تستطاد انت والباجيه",
+      "is_tag": false,
+      "speaker_change": false
+    },
+    {
+      "id": 20,
+      "start_ms": 79600,
+      "end_ms": 84560,
+      "start_ts": "01:19",
+      "end_ts": "01:24",
+      "raw_text": "اولا يا مدام الابيض نقولوا صباح الخير",
+      "is_tag": false,
+      "speaker_change": true
+    },
+    {
+      "id": 21,
+      "start_ms": 84560,
+      "end_ms": 87799,
+      "start_ts": "01:24",
+      "end_ts": "01:27",
+      "raw_text": "ثانيا اليوم صباح الطقس حموم والدنيا",
+      "is_tag": false,
+      "speaker_change": false
+    },
+    {
+      "id": 22,
+      "start_ms": 87799,
+      "end_ms": 92079,
+      "start_ts": "01:27",
+      "end_ts": "01:32",
+      "raw_text": "بارده ياسر البحر ما فيش يا حوت ابو",
+      "is_tag": false,
+      "speaker_change": false
+    },
+    {
+      "id": 23,
+      "start_ms": 92079,
+      "end_ms": 92640,
+      "start_ts": "01:32",
+      "end_ts": "01:32",
+      "raw_text": "اوي",
+      "is_tag": false,
+      "speaker_change": true
+    },
+    {
+      "id": 24,
+      "start_ms": 92640,
+      "end_ms": 96759,
+      "start_ts": "01:32",
+      "end_ts": "01:36",
+      "raw_text": "يا اخي الحوت زاده يبرد في الشتاء",
+      "is_tag": false,
+      "speaker_change": true
+    },
+    {
+      "id": 25,
+      "start_ms": 96759,
+      "end_ms": 99720,
+      "start_ts": "01:36",
+      "end_ts": "01:39",
+      "raw_text": "بجاه ربي يا ميمتي بجاه ربي اش مخرجك في",
+      "is_tag": false,
+      "speaker_change": true
+    },
+    {
+      "id": 26,
+      "start_ms": 99720,
+      "end_ms": 102119,
+      "start_ts": "01:39",
+      "end_ts": "01:42",
+      "raw_text": "طقس كما اليوم",
+      "is_tag": false,
+      "speaker_change": false
+    },
+    {
+      "id": 27,
+      "start_ms": 102119,
+      "end_ms": 104960,
+      "start_ts": "01:42",
+      "end_ts": "01:44",
+      "raw_text": "يا وليدي كان ما نخرجش انا اشكون باش يخرج",
+      "is_tag": false,
+      "speaker_change": true
+    },
+    {
+      "id": 28,
+      "start_ms": 104960,
+      "end_ms": 107960,
+      "start_ts": "01:44",
+      "end_ts": "01:47",
+      "raw_text": "يعق زينب",
+      "is_tag": false,
+      "speaker_change": false
+    },
+    {
+      "id": 29,
+      "start_ms": 107960,
+      "end_ms": 112079,
+      "start_ts": "01:47",
+      "end_ts": "01:52",
+      "raw_text": "ايش تقصد يا مي فاضيل هنا حتى شيء قلت",
+      "is_tag": false,
+      "speaker_change": true
+    },
+    {
+      "id": 30,
+      "start_ms": 112079,
+      "end_ms": 114320,
+      "start_ts": "01:52",
+      "end_ts": "01:54",
+      "raw_text": "اليوم نعملوا فاي كسي بولد البحر",
+      "is_tag": false,
+      "speaker_change": false
+    },
+    {
+      "id": 31,
+      "start_ms": 114320,
+      "end_ms": 114960,
+      "start_ts": "01:54",
+      "end_ts": "01:54",
+      "raw_text": "ايه",
+      "is_tag": false,
+      "speaker_change": true
+    },
+    {
+      "id": 32,
+      "start_ms": 114960,
+      "end_ms": 117680,
+      "start_ts": "01:54",
+      "end_ts": "01:57",
+      "raw_text": "تعديت لسوق الحوت اللهم صلي على النبي يا",
+      "is_tag": false,
+      "speaker_change": true
+    },
+    {
+      "id": 33,
+      "start_ms": 117680,
+      "end_ms": 120759,
+      "start_ts": "01:57",
+      "end_ts": "02:00",
+      "raw_text": "وليدي اللهم صلي على النبي تقول البحر",
+      "is_tag": false,
+      "speaker_change": false
+    },
+    {
+      "id": 34,
+      "start_ms": 120759,
+      "end_ms": 122320,
+      "start_ts": "02:00",
+      "end_ts": "02:02",
+      "raw_text": "رحله",
+      "is_tag": false,
+      "speaker_change": false
+    },
+    {
+      "id": 35,
+      "start_ms": 122320,
+      "end_ms": 125079,
+      "start_ts": "02:02",
+      "end_ts": "02:05",
+      "raw_text": "واه يا اخي مش قلت لي ما فماش حوت في",
+      "is_tag": false,
+      "speaker_change": true
+    },
+    {
+      "id": 36,
+      "start_ms": 125079,
+      "end_ms": 129959,
+      "start_ts": "02:05",
+      "end_ts": "02:09",
+      "raw_text": "البرد لا الحوت اللي تقصد فيه امي اصطادوه",
+      "is_tag": false,
+      "speaker_change": false
+    },
+    {
+      "id": 37,
+      "start_ms": 129959,
+      "end_ms": 132720,
+      "start_ts": "02:09",
+      "end_ts": "02:12",
+      "raw_text": "من الكونجيلاتور الابيض المتوسط",
+      "is_tag": false,
+      "speaker_change": false
+    },
+    {
+      "id": 38,
+      "start_ms": 132720,
+      "end_ms": 135840,
+      "start_ts": "02:12",
+      "end_ts": "02:15",
+      "raw_text": "بجا ربي يقول لي شكون هو الصياد البارع",
+      "is_tag": false,
+      "speaker_change": false
+    },
+    {
+      "id": 39,
+      "start_ms": 135840,
+      "end_ms": 139120,
+      "start_ts": "02:15",
+      "end_ts": "02:19",
+      "raw_text": "هذايا باش يخرج في هسقنتري والموجه تقلب",
+      "is_tag": false,
+      "speaker_change": false
+    },
+    {
+      "id": 40,
+      "start_ms": 139120,
+      "end_ms": 141959,
+      "start_ts": "02:19",
+      "end_ts": "02:21",
+      "raw_text": "على كعبتين تريله يتقذوا",
+      "is_tag": false,
+      "speaker_change": false
+    },
+    {
+      "id": 41,
+      "start_ms": 141959,
+      "end_ms": 144239,
+      "start_ts": "02:21",
+      "end_ts": "02:24",
+      "raw_text": "بارده برشا لبراه",
+      "is_tag": false,
+      "speaker_change": true
+    },
+    {
+      "id": 42,
+      "start_ms": 144239,
+      "end_ms": 147840,
+      "start_ts": "02:24",
+      "end_ts": "02:27",
+      "raw_text": "بالنسبه لي انا الطقس عادي اما انت برد ما",
+      "is_tag": false,
+      "speaker_change": false
+    },
+    {
+      "id": 43,
+      "start_ms": 147840,
+      "end_ms": 150319,
+      "start_ts": "02:27",
+      "end_ts": "02:30",
+      "raw_text": "توقوش",
+      "is_tag": false,
+      "speaker_change": false
+    },
+    {
+      "id": 44,
+      "start_ms": 150319,
+      "end_ms": 153800,
+      "start_ts": "02:30",
+      "end_ts": "02:33",
+      "raw_text": "اسمعني كان تحب تتعلم الطيب الكسكسي",
+      "is_tag": false,
+      "speaker_change": false
+    },
+    {
+      "id": 45,
+      "start_ms": 153800,
+      "end_ms": 157400,
+      "start_ts": "02:33",
+      "end_ts": "02:37",
+      "raw_text": "بالحوت تبعني للكوجينه اما ها قدام بيتك",
+      "is_tag": false,
+      "speaker_change": false
+    },
+    {
+      "id": 46,
+      "start_ms": 157400,
+      "end_ms": 161239,
+      "start_ts": "02:37",
+      "end_ts": "02:41",
+      "raw_text": "ما تمس حتى شي",
+      "is_tag": false,
+      "speaker_change": false
+    },
+    {
+      "id": 47,
+      "start_ms": 162560,
+      "end_ms": 166920,
+      "start_ts": "02:42",
+      "end_ts": "02:46",
+      "raw_text": "ريت ريت ما يمك ترمي في المعنى على تاتيبي",
+      "is_tag": false,
+      "speaker_change": true
+    },
+    {
+      "id": 48,
+      "start_ms": 166920,
+      "end_ms": 169599,
+      "start_ts": "02:46",
+      "end_ts": "02:49",
+      "raw_text": "بربي كيفاش تحبني ما ننساش اذا كان نهار",
+      "is_tag": false,
+      "speaker_change": false
+    },
+    {
+      "id": 49,
+      "start_ms": 169599,
+      "end_ms": 171680,
+      "start_ts": "02:49",
+      "end_ts": "02:51",
+      "raw_text": "طوله وهي مكبشه في الكوجينه",
+      "is_tag": false,
+      "speaker_change": false
+    },
+    {
+      "id": 50,
+      "start_ms": 171680,
+      "end_ms": 174680,
+      "start_ts": "02:51",
+      "end_ts": "02:54",
+      "raw_text": "تيزي تيزي ايش بك منقوره تفدلك معك",
+      "is_tag": false,
+      "speaker_change": true
+    },
+    {
+      "id": 51,
+      "start_ms": 174680,
+      "end_ms": 177800,
+      "start_ts": "02:54",
+      "end_ts": "02:57",
+      "raw_text": "لا لا ماهيش قاعده تفضلك انا نعلمك",
+      "is_tag": false,
+      "speaker_change": true
+    },
+    {
+      "id": 52,
+      "start_ms": 177800,
+      "end_ms": 179680,
+      "start_ts": "02:57",
+      "end_ts": "02:59",
+      "raw_text": "ونعلمها",
+      "is_tag": false,
+      "speaker_change": false
+    },
+    {
+      "id": 53,
+      "start_ms": 179680,
+      "end_ms": 183040,
+      "start_ts": "02:59",
+      "end_ts": "03:03",
+      "raw_text": "عندي صيفه كسكسي بالحوت والسفرجل بالله",
+      "is_tag": false,
+      "speaker_change": true
+    },
+    {
+      "id": 54,
+      "start_ms": 183040,
+      "end_ms": 183959,
+      "start_ts": "03:03",
+      "end_ts": "03:03",
+      "raw_text": "سكت الصغير",
+      "is_tag": false,
+      "speaker_change": false
+    },
+    {
+      "id": 55,
+      "start_ms": 183959,
+      "end_ms": 186280,
+      "start_ts": "03:03",
+      "end_ts": "03:06",
+      "raw_text": "سفرجل",
+      "is_tag": false,
+      "speaker_change": true
+    },
+    {
+      "id": 56,
+      "start_ms": 186280,
+      "end_ms": 190040,
+      "start_ts": "03:06",
+      "end_ts": "03:10",
+      "raw_text": "يغصص هذا سي نورمال يسكت الصغير",
+      "is_tag": false,
+      "speaker_change": false
+    },
+    {
+      "id": 57,
+      "start_ms": 190040,
+      "end_ms": 192440,
+      "start_ts": "03:10",
+      "end_ts": "03:12",
+      "raw_text": "عجبك الكسكسي بالمسلال اعكم",
+      "is_tag": false,
+      "speaker_change": true
+    },
+    {
+      "id": 58,
+      "start_ms": 192440,
+      "end_ms": 196280,
+      "start_ts": "03:12",
+      "end_ts": "03:16",
+      "raw_text": "نعم شنو هو بالمسلال يا بنتي قولوا",
+      "is_tag": false,
+      "speaker_change": true
+    },
+    {
+      "id": 59,
+      "start_ms": 196280,
+      "end_ms": 198640,
+      "start_ts": "03:16",
+      "end_ts": "03:18",
+      "raw_text": "بالمسلان ان",
+      "is_tag": false,
+      "speaker_change": false
+    },
+    {
+      "id": 60,
+      "start_ms": 198640,
+      "end_ms": 201720,
+      "start_ts": "03:18",
+      "end_ts": "03:21",
+      "raw_text": "المفيد كسكسي ميدوم يبقبق في الخشم",
+      "is_tag": false,
+      "speaker_change": false
+    },
+    {
+      "id": 61,
+      "start_ms": 201720,
+      "end_ms": 204319,
+      "start_ts": "03:21",
+      "end_ts": "03:24",
+      "raw_text": "يبقبق في الخشم يبقبق في الخشم عجبتكم عين",
+      "is_tag": false,
+      "speaker_change": true
+    },
+    {
+      "id": 62,
+      "start_ms": 204319,
+      "end_ms": 206680,
+      "start_ts": "03:24",
+      "end_ts": "03:26",
+      "raw_text": "السبانوريه اعكم قد ما هكا تخش عليها عين",
+      "is_tag": false,
+      "speaker_change": false
+    },
+    {
+      "id": 63,
+      "start_ms": 206680,
+      "end_ms": 209120,
+      "start_ts": "03:26",
+      "end_ts": "03:29",
+      "raw_text": "حوته طالعه في سياق كركدن",
+      "is_tag": false,
+      "speaker_change": false
+    },
+    {
+      "id": 64,
+      "start_ms": 209120,
+      "end_ms": 214760,
+      "start_ts": "03:29",
+      "end_ts": "03:34",
+      "raw_text": "هكا عجبكم الملفوث بالراس اعكم",
+      "is_tag": false,
+      "speaker_change": true
+    },
+    {
+      "id": 65,
+      "start_ms": 214760,
+      "end_ms": 215480,
+      "start_ts": "03:34",
+      "end_ts": "03:35",
+      "raw_text": "بسم الله",
+      "is_tag": false,
+      "speaker_change": true
+    },
+    {
+      "id": 66,
+      "start_ms": 215480,
+      "end_ms": 219000,
+      "start_ts": "03:35",
+      "end_ts": "03:39",
+      "raw_text": "شنو هو اسم الله ششبيك زاده لاباس شنو",
+      "is_tag": false,
+      "speaker_change": true
+    },
+    {
+      "id": 67,
+      "start_ms": 219000,
+      "end_ms": 221239,
+      "start_ts": "03:39",
+      "end_ts": "03:41",
+      "raw_text": "بيني باش نموت بالبرد",
+      "is_tag": false,
+      "speaker_change": false
+    },
+    {
+      "id": 68,
+      "start_ms": 221239,
+      "end_ms": 222560,
+      "start_ts": "03:41",
+      "end_ts": "03:42",
+      "raw_text": "اه",
+      "is_tag": false,
+      "speaker_change": true
+    },
+    {
+      "id": 69,
+      "start_ms": 222560,
+      "end_ms": 225200,
+      "start_ts": "03:42",
+      "end_ts": "03:45",
+      "raw_text": "مانيش فاهمه علاش ما نركبوش شوفاج سونطرال",
+      "is_tag": false,
+      "speaker_change": true
+    },
+    {
+      "id": 70,
+      "start_ms": 225200,
+      "end_ms": 228360,
+      "start_ts": "03:45",
+      "end_ts": "03:48",
+      "raw_text": "شوفاج سونطرال ماال شوفاج سونطرال",
+      "is_tag": false,
+      "speaker_change": true
+    },
+    {
+      "id": 71,
+      "start_ms": 228360,
+      "end_ms": 231680,
+      "start_ts": "03:48",
+      "end_ts": "03:51",
+      "raw_text": "ماكفكمششوفاج الكتريك في كل بيت",
+      "is_tag": false,
+      "speaker_change": false
+    },
+    {
+      "id": 72,
+      "start_ms": 231680,
+      "end_ms": 234920,
+      "start_ts": "03:51",
+      "end_ts": "03:54",
+      "raw_text": "غيركم يدف على كانون وماهوش عامل هزنزانه",
+      "is_tag": false,
+      "speaker_change": false
+    },
+    {
+      "id": 73,
+      "start_ms": 234920,
+      "end_ms": 239120,
+      "start_ts": "03:54",
+      "end_ts": "03:59",
+      "raw_text": "هذه اي مش كيف ياكل برشا ضو وزيد ما يسخنش",
+      "is_tag": false,
+      "speaker_change": false
+    },
+    {
+      "id": 74,
+      "start_ms": 239120,
+      "end_ms": 240840,
+      "start_ts": "03:59",
+      "end_ts": "04:00",
+      "raw_text": "ما شوفش سونطرال",
+      "is_tag": false,
+      "speaker_change": false
+    },
+    {
+      "id": 75,
+      "start_ms": 240840,
+      "end_ms": 242840,
+      "start_ts": "04:00",
+      "end_ts": "04:02",
+      "raw_text": "يا خويا اناجمش",
+      "is_tag": false,
+      "speaker_change": true
+    },
+    {
+      "id": 76,
+      "start_ms": 242840,
+      "end_ms": 245319,
+      "start_ts": "04:02",
+      "end_ts": "04:05",
+      "raw_text": "يا اخي انت اللي باش تركبه ما برمش يكلم",
+      "is_tag": false,
+      "speaker_change": true
+    },
+    {
+      "id": 77,
+      "start_ms": 245319,
+      "end_ms": 246280,
+      "start_ts": "04:05",
+      "end_ts": "04:06",
+      "raw_text": "الملاكه",
+      "is_tag": false,
+      "speaker_change": false
+    },
+    {
+      "id": 78,
+      "start_ms": 246280,
+      "end_ms": 250159,
+      "start_ts": "04:06",
+      "end_ts": "04:10",
+      "raw_text": "ملاكه هكم ما تعرفلهاش الملاكه هذه انت",
+      "is_tag": false,
+      "speaker_change": true
+    },
+    {
+      "id": 79,
+      "start_ms": 250159,
+      "end_ms": 252400,
+      "start_ts": "04:10",
+      "end_ts": "04:12",
+      "raw_text": "كان تمشيلها تقولوا لها السقف باش يطيح",
+      "is_tag": false,
+      "speaker_change": false
+    },
+    {
+      "id": 80,
+      "start_ms": 252400,
+      "end_ms": 255360,
+      "start_ts": "04:12",
+      "end_ts": "04:15",
+      "raw_text": "على راسي ت تقوللك حاول كيفاش تصلحه",
+      "is_tag": false,
+      "speaker_change": false
+    },
+    {
+      "id": 81,
+      "start_ms": 255360,
+      "end_ms": 258639,
+      "start_ts": "04:15",
+      "end_ts": "04:18",
+      "raw_text": "بالسكوتش تحب تكلمك انت انا ما نمشيلهاش",
+      "is_tag": false,
+      "speaker_change": false
+    },
+    {
+      "id": 82,
+      "start_ms": 258639,
+      "end_ms": 261000,
+      "start_ts": "04:18",
+      "end_ts": "04:21",
+      "raw_text": "هي نمشي نكلمها مال ما نكلمهاش شب ايش",
+      "is_tag": false,
+      "speaker_change": true
+    },
+    {
+      "id": 83,
+      "start_ms": 261000,
+      "end_ms": 264040,
+      "start_ts": "04:21",
+      "end_ts": "04:24",
+      "raw_text": "بيني خايفه ولا حاشمه منها",
+      "is_tag": false,
+      "speaker_change": false
+    },
+    {
+      "id": 84,
+      "start_ms": 264040,
+      "end_ms": 264160,
+      "start_ts": "04:24",
+      "end_ts": "04:24",
+      "raw_text": "ايش",
+      "is_tag": false,
+      "speaker_change": false
+    },
+    {
+      "id": 85,
+      "start_ms": 264160,
+      "end_ms": 266160,
+      "start_ts": "04:24",
+      "end_ts": "04:26",
+      "raw_text": "باش ترد روحها",
+      "is_tag": false,
+      "speaker_change": true
+    },
+    {
+      "id": 86,
+      "start_ms": 266160,
+      "end_ms": 266800,
+      "start_ts": "04:26",
+      "end_ts": "04:26",
+      "raw_text": "ها",
+      "is_tag": false,
+      "speaker_change": true
+    },
+    {
+      "id": 87,
+      "start_ms": 266800,
+      "end_ms": 268080,
+      "start_ts": "04:26",
+      "end_ts": "04:28",
+      "raw_text": "وين ماشيه",
+      "is_tag": false,
+      "speaker_change": true
+    },
+    {
+      "id": 88,
+      "start_ms": 268080,
+      "end_ms": 269840,
+      "start_ts": "04:28",
+      "end_ts": "04:29",
+      "raw_text": "كسي را بالحوت يا بنتي",
+      "is_tag": false,
+      "speaker_change": true
+    },
+    {
+      "id": 89,
+      "start_ms": 269840,
+      "end_ms": 273280,
+      "start_ts": "04:29",
+      "end_ts": "04:33",
+      "raw_text": "في بالي بيه كسكسي بالحوت علاش",
+      "is_tag": false,
+      "speaker_change": true
+    },
+    {
+      "id": 90,
+      "start_ms": 273280,
+      "end_ms": 276759,
+      "start_ts": "04:33",
+      "end_ts": "04:36",
+      "raw_text": "اه لا مش في بالي ماشيه تجيب الببن حبيت",
+      "is_tag": false,
+      "speaker_change": true
+    },
+    {
+      "id": 91,
+      "start_ms": 276759,
+      "end_ms": 279840,
+      "start_ts": "04:36",
+      "end_ts": "04:39",
+      "raw_text": "نقوللك مره اخرى الليصي بالحوت ماجيش معه",
+      "is_tag": false,
+      "speaker_change": false
+    },
+    {
+      "id": 92,
+      "start_ms": 279840,
+      "end_ms": 282800,
+      "start_ts": "04:39",
+      "end_ts": "04:42",
+      "raw_text": "البن",
+      "is_tag": false,
+      "speaker_change": false
+    },
+    {
+      "id": 93,
+      "start_ms": 282800,
+      "end_ms": 286039,
+      "start_ts": "04:42",
+      "end_ts": "04:46",
+      "raw_text": "يورلي الدار بدات تسخن",
+      "is_tag": false,
+      "speaker_change": false
+    },
+    {
+      "id": 94,
+      "start_ms": 288858,
+      "end_ms": 290878,
+      "start_ts": "04:48",
+      "end_ts": "04:50",
+      "raw_text": "[صراخ]",
+      "is_tag": true,
+      "speaker_change": true
+    },
+    {
+      "id": 95,
+      "start_ms": 297320,
+      "end_ms": 300600,
+      "start_ts": "04:57",
+      "end_ts": "05:00",
+      "raw_text": "شيص خالص ليس خبار",
+      "is_tag": false,
+      "speaker_change": true
+    },
+    {
+      "id": 96,
+      "start_ms": 300600,
+      "end_ms": 305520,
+      "start_ts": "05:00",
+      "end_ts": "05:05",
+      "raw_text": "ما يطلعش زده الكره ومش واصل",
+      "is_tag": false,
+      "speaker_change": false
+    },
+    {
+      "id": 97,
+      "start_ms": 306543,
+      "end_ms": 308120,
+      "start_ts": "05:06",
+      "end_ts": "05:08",
+      "raw_text": "[صراخ]",
+      "is_tag": true,
+      "speaker_change": false
+    },
+    {
+      "id": 98,
+      "start_ms": 308120,
+      "end_ms": 309680,
+      "start_ts": "05:08",
+      "end_ts": "05:09",
+      "raw_text": "اطلع واصل",
+      "is_tag": false,
+      "speaker_change": false
+    },
+    {
+      "id": 99,
+      "start_ms": 309680,
+      "end_ms": 312440,
+      "start_ts": "05:09",
+      "end_ts": "05:12",
+      "raw_text": "على الشور",
+      "is_tag": false,
+      "speaker_change": true
+    },
+    {
+      "id": 100,
+      "start_ms": 312440,
+      "end_ms": 315280,
+      "start_ts": "05:12",
+      "end_ts": "05:15",
+      "raw_text": "عيوني",
+      "is_tag": false,
+      "speaker_change": false
+    },
+    {
+      "id": 101,
+      "start_ms": 320960,
+      "end_ms": 322240,
+      "start_ts": "05:20",
+      "end_ts": "05:22",
+      "raw_text": "ش عامل فيك البرد",
+      "is_tag": false,
+      "speaker_change": false
+    },
+    {
+      "id": 102,
+      "start_ms": 322240,
+      "end_ms": 324360,
+      "start_ts": "05:22",
+      "end_ts": "05:24",
+      "raw_text": "برد وسكت وشفت الريحه",
+      "is_tag": false,
+      "speaker_change": true
+    },
+    {
+      "id": 103,
+      "start_ms": 324360,
+      "end_ms": 328800,
+      "start_ts": "05:24",
+      "end_ts": "05:28",
+      "raw_text": "ا خلي عاد من الريح حتى من البارابول هربت",
+      "is_tag": false,
+      "speaker_change": true
+    },
+    {
+      "id": 104,
+      "start_ms": 328800,
+      "end_ms": 330759,
+      "start_ts": "05:28",
+      "end_ts": "05:30",
+      "raw_text": "تفرجوا باللونتين",
+      "is_tag": false,
+      "speaker_change": false
+    },
+    {
+      "id": 105,
+      "start_ms": 330759,
+      "end_ms": 333520,
+      "start_ts": "05:30",
+      "end_ts": "05:33",
+      "raw_text": "ك شفت قصعه حماتي البارح دارت راسات",
+      "is_tag": false,
+      "speaker_change": true
+    },
+    {
+      "id": 106,
+      "start_ms": 333520,
+      "end_ms": 336018,
+      "start_ts": "05:33",
+      "end_ts": "05:36",
+      "raw_text": "اسبوعي ليله كامله وهو سير فوق السطح",
+      "is_tag": false,
+      "speaker_change": false
+    },
+    {
+      "id": 107,
+      "start_ms": 336018,
+      "end_ms": 337199,
+      "start_ts": "05:36",
+      "end_ts": "05:37",
+      "raw_text": "[ضحك]",
+      "is_tag": true,
+      "speaker_change": false
+    },
+    {
+      "id": 108,
+      "start_ms": 337199,
+      "end_ms": 338960,
+      "start_ts": "05:37",
+      "end_ts": "05:38",
+      "raw_text": "قل",
+      "is_tag": false,
+      "speaker_change": false
+    },
+    {
+      "id": 109,
+      "start_ms": 338960,
+      "end_ms": 342600,
+      "start_ts": "05:38",
+      "end_ts": "05:42",
+      "raw_text": "هي الساله تفضل",
+      "is_tag": false,
+      "speaker_change": false
+    },
+    {
+      "id": 110,
+      "start_ms": 343319,
+      "end_ms": 346280,
+      "start_ts": "05:43",
+      "end_ts": "05:46",
+      "raw_text": "نانا شو شكون جاي",
+      "is_tag": false,
+      "speaker_change": false
+    },
+    {
+      "id": 111,
+      "start_ms": 346280,
+      "end_ms": 350759,
+      "start_ts": "05:46",
+      "end_ts": "05:50",
+      "raw_text": "يا مرحبا يا مرحبا",
+      "is_tag": false,
+      "speaker_change": true
+    },
+    {
+      "id": 112,
+      "start_ms": 352120,
+      "end_ms": 355800,
+      "start_ts": "05:52",
+      "end_ts": "05:55",
+      "raw_text": "الصعيد تفضل يا ليله تفضل",
+      "is_tag": false,
+      "speaker_change": false
+    },
+    {
+      "id": 113,
+      "start_ms": 355800,
+      "end_ms": 358919,
+      "start_ts": "05:55",
+      "end_ts": "05:58",
+      "raw_text": "عندي مديده ملي نحب نتعدك قلت اليوم حد",
+      "is_tag": false,
+      "speaker_change": false
+    },
+    {
+      "id": 114,
+      "start_ms": 358919,
+      "end_ms": 362199,
+      "start_ts": "05:58",
+      "end_ts": "06:02",
+      "raw_text": "راك متفاضيه جاب ربي فم نهير حد نتنفسوا",
+      "is_tag": false,
+      "speaker_change": false
+    },
+    {
+      "id": 115,
+      "start_ms": 362199,
+      "end_ms": 366280,
+      "start_ts": "06:02",
+      "end_ts": "06:06",
+      "raw_text": "فيه وان هكاك وجيوني الكليونات",
+      "is_tag": false,
+      "speaker_change": false
+    },
+    {
+      "id": 116,
+      "start_ms": 366280,
+      "end_ms": 369880,
+      "start_ts": "06:06",
+      "end_ts": "06:09",
+      "raw_text": "صح عليكم انتما سي سليمان كليونيت وما",
+      "is_tag": false,
+      "speaker_change": false
+    },
+    {
+      "id": 117,
+      "start_ms": 369880,
+      "end_ms": 374039,
+      "start_ts": "06:09",
+      "end_ts": "06:14",
+      "raw_text": "يقلقوش بالكل حتى في سير لي لا جنات حتى",
+      "is_tag": false,
+      "speaker_change": false
+    },
+    {
+      "id": 118,
+      "start_ms": 374039,
+      "end_ms": 377120,
+      "start_ts": "06:14",
+      "end_ts": "06:17",
+      "raw_text": "سليمان كليونات يقلقوه",
+      "is_tag": false,
+      "speaker_change": false
+    },
+    {
+      "id": 119,
+      "start_ms": 377120,
+      "end_ms": 381080,
+      "start_ts": "06:17",
+      "end_ts": "06:21",
+      "raw_text": "يطلبوه حتى في الليل خاصه وحده منهم ما",
+      "is_tag": false,
+      "speaker_change": false
+    },
+    {
+      "id": 120,
+      "start_ms": 381080,
+      "end_ms": 384599,
+      "start_ts": "06:21",
+      "end_ts": "06:24",
+      "raw_text": "تقوليش انت زاده تحب تولي من كليناتي تاع",
+      "is_tag": false,
+      "speaker_change": false
+    },
+    {
+      "id": 121,
+      "start_ms": 384599,
+      "end_ms": 388560,
+      "start_ts": "06:24",
+      "end_ts": "06:28",
+      "raw_text": "نهار الاحد للا ماجيتكش على هذاك جيتك على",
+      "is_tag": false,
+      "speaker_change": false
+    },
+    {
+      "id": 122,
+      "start_ms": 388560,
+      "end_ms": 389400,
+      "start_ts": "06:28",
+      "end_ts": "06:29",
+      "raw_text": "حاجه اخرى",
+      "is_tag": false,
+      "speaker_change": false
+    },
+    {
+      "id": 123,
+      "start_ms": 389400,
+      "end_ms": 394960,
+      "start_ts": "06:29",
+      "end_ts": "06:34",
+      "raw_text": "لا على خاطر جبتلي على المراه قلت يمكن شي",
+      "is_tag": false,
+      "speaker_change": true
+    },
+    {
+      "id": 124,
+      "start_ms": 394960,
+      "end_ms": 397120,
+      "start_ts": "06:34",
+      "end_ts": "06:37",
+      "raw_text": "ما يمكنش",
+      "is_tag": false,
+      "speaker_change": false
+    },
+    {
+      "id": 125,
+      "start_ms": 397120,
+      "end_ms": 400080,
+      "start_ts": "06:37",
+      "end_ts": "06:40",
+      "raw_text": "الشي اعك الحق الحق",
+      "is_tag": false,
+      "speaker_change": false
+    },
+    {
+      "id": 126,
+      "start_ms": 400080,
+      "end_ms": 401720,
+      "start_ts": "06:40",
+      "end_ts": "06:41",
+      "raw_text": "ماقولش به",
+      "is_tag": false,
+      "speaker_change": false
+    },
+    {
+      "id": 127,
+      "start_ms": 401720,
+      "end_ms": 406120,
+      "start_ts": "06:41",
+      "end_ts": "06:46",
+      "raw_text": "تعالوا هك من الاول وبعد كي جربوا حصلوا",
+      "is_tag": false,
+      "speaker_change": true
+    },
+    {
+      "id": 128,
+      "start_ms": 406120,
+      "end_ms": 410120,
+      "start_ts": "06:46",
+      "end_ts": "06:50",
+      "raw_text": "عزه برا عملنا زوايز قهاوي عربي ولا تحب",
+      "is_tag": false,
+      "speaker_change": true
+    },
+    {
+      "id": 129,
+      "start_ms": 410120,
+      "end_ms": 411120,
+      "start_ts": "06:50",
+      "end_ts": "06:51",
+      "raw_text": "تشرب حاجه اخرى",
+      "is_tag": false,
+      "speaker_change": false
+    },
+    {
+      "id": 130,
+      "start_ms": 411120,
+      "end_ms": 415599,
+      "start_ts": "06:51",
+      "end_ts": "06:55",
+      "raw_text": "لا مايسالش قهوه عربي",
+      "is_tag": false,
+      "speaker_change": true
+    },
+    {
+      "id": 131,
+      "start_ms": 416840,
+      "end_ms": 421824,
+      "start_ts": "06:56",
+      "end_ts": "07:01",
+      "raw_text": "خاطر قلت بكشي قع الفنجالصلحنا من بعدمان",
+      "is_tag": false,
+      "speaker_change": true
+    },
+    {
+      "id": 132,
+      "start_ms": 421824,
+      "end_ms": 423120,
+      "start_ts": "07:01",
+      "end_ts": "07:03",
+      "raw_text": "[ضحك]",
+      "is_tag": true,
+      "speaker_change": false
+    },
+    {
+      "id": 133,
+      "start_ms": 423120,
+      "end_ms": 428120,
+      "start_ts": "07:03",
+      "end_ts": "07:08",
+      "raw_text": "لجنات اموري عال العقل حاجه وحده ناقصني",
+      "is_tag": false,
+      "speaker_change": false
+    },
+    {
+      "id": 134,
+      "start_ms": 428120,
+      "end_ms": 429639,
+      "start_ts": "07:08",
+      "end_ts": "07:09",
+      "raw_text": "الدفاء",
+      "is_tag": false,
+      "speaker_change": false
+    },
+    {
+      "id": 135,
+      "start_ms": 429639,
+      "end_ms": 431319,
+      "start_ts": "07:09",
+      "end_ts": "07:11",
+      "raw_text": "على نتفكي",
+      "is_tag": false,
+      "speaker_change": false
+    },
+    {
+      "id": 136,
+      "start_ms": 431319,
+      "end_ms": 435919,
+      "start_ts": "07:11",
+      "end_ts": "07:15",
+      "raw_text": "الدار جنات جلاص سخنا زمرنا شي ماك تعرف",
+      "is_tag": false,
+      "speaker_change": true
+    },
+    {
+      "id": 137,
+      "start_ms": 435919,
+      "end_ms": 439400,
+      "start_ts": "07:15",
+      "end_ts": "07:19",
+      "raw_text": "البنيه قديمه وتشد ندنا",
+      "is_tag": false,
+      "speaker_change": false
+    },
+    {
+      "id": 138,
+      "start_ms": 439400,
+      "end_ms": 441639,
+      "start_ts": "07:19",
+      "end_ts": "07:21",
+      "raw_text": "جنات تركبلنا شوف سونطال",
+      "is_tag": false,
+      "speaker_change": false
+    },
+    {
+      "id": 139,
+      "start_ms": 441639,
+      "end_ms": 443639,
+      "start_ts": "07:21",
+      "end_ts": "07:23",
+      "raw_text": "شوف سونطالوا",
+      "is_tag": false,
+      "speaker_change": true
+    },
+    {
+      "id": 140,
+      "start_ms": 443639,
+      "end_ms": 445599,
+      "start_ts": "07:23",
+      "end_ts": "07:25",
+      "raw_text": "بنيتيش",
+      "is_tag": false,
+      "speaker_change": false
+    },
+    {
+      "id": 141,
+      "start_ms": 445599,
+      "end_ms": 448360,
+      "start_ts": "07:25",
+      "end_ts": "07:28",
+      "raw_text": "خير من الكانون اعمل حياه في كل بيت",
+      "is_tag": false,
+      "speaker_change": false
+    },
+    {
+      "id": 142,
+      "start_ms": 448360,
+      "end_ms": 449759,
+      "start_ts": "07:28",
+      "end_ts": "07:29",
+      "raw_text": "وتفكرني بخير",
+      "is_tag": false,
+      "speaker_change": false
+    },
+    {
+      "id": 143,
+      "start_ms": 449759,
+      "end_ms": 453080,
+      "start_ts": "07:29",
+      "end_ts": "07:33",
+      "raw_text": "ريت ما هو ترزينا في التلفزه باش تراسيلنا",
+      "is_tag": false,
+      "speaker_change": true
+    },
+    {
+      "id": 144,
+      "start_ms": 453080,
+      "end_ms": 457800,
+      "start_ts": "07:33",
+      "end_ts": "07:37",
+      "raw_text": "هك الغدوه حتى يجي يعمل بيجي ماتريكس",
+      "is_tag": false,
+      "speaker_change": false
+    },
+    {
+      "id": 145,
+      "start_ms": 458840,
+      "end_ms": 465240,
+      "start_ts": "07:38",
+      "end_ts": "07:45",
+      "raw_text": "انت كي تخرج سكر الباب وراك علي وضي",
+      "is_tag": false,
+      "speaker_change": false
+    },
+    {
+      "id": 146,
+      "start_ms": 469479,
+      "end_ms": 473639,
+      "start_ts": "07:49",
+      "end_ts": "07:53",
+      "raw_text": "اه يلا جنات باش تركبلنا شوفاج",
+      "is_tag": false,
+      "speaker_change": true
+    },
+    {
+      "id": 147,
+      "start_ms": 473639,
+      "end_ms": 478759,
+      "start_ts": "07:53",
+      "end_ts": "07:58",
+      "raw_text": "وهو يعطيها ان شاء الله قهوه جابتها تشوشت",
+      "is_tag": false,
+      "speaker_change": false
+    },
+    {
+      "id": 148,
+      "start_ms": 478759,
+      "end_ms": 481560,
+      "start_ts": "07:58",
+      "end_ts": "08:01",
+      "raw_text": "يلا جنات رانا كارين من عندك ثلاثه",
+      "is_tag": false,
+      "speaker_change": false
+    },
+    {
+      "id": 149,
+      "start_ms": 481560,
+      "end_ms": 484159,
+      "start_ts": "08:01",
+      "end_ts": "08:04",
+      "raw_text": "برتمانات تبارك الله را مش خساره فينا",
+      "is_tag": false,
+      "speaker_change": false
+    },
+    {
+      "id": 150,
+      "start_ms": 484159,
+      "end_ms": 488440,
+      "start_ts": "08:04",
+      "end_ts": "08:08",
+      "raw_text": "الشوفاج انت عندك حانوت متع تحف علاش ما",
+      "is_tag": false,
+      "speaker_change": false
+    },
+    {
+      "id": 151,
+      "start_ms": 488440,
+      "end_ms": 491520,
+      "start_ts": "08:08",
+      "end_ts": "08:11",
+      "raw_text": "تعاونش راسك وتدخلوا ه الشوفاش المحنون",
+      "is_tag": false,
+      "speaker_change": false
+    },
+    {
+      "id": 152,
+      "start_ms": 491520,
+      "end_ms": 494639,
+      "start_ts": "08:11",
+      "end_ts": "08:14",
+      "raw_text": "بربي يخليني جنات الحانوت اعي ماهوش ماشي",
+      "is_tag": false,
+      "speaker_change": true
+    },
+    {
+      "id": 153,
+      "start_ms": 494639,
+      "end_ms": 499080,
+      "start_ts": "08:14",
+      "end_ts": "08:19",
+      "raw_text": "بالكل عليه احكي",
+      "is_tag": false,
+      "speaker_change": false
+    },
+    {
+      "id": 154,
+      "start_ms": 503700,
+      "end_ms": 505720,
+      "start_ts": "08:23",
+      "end_ts": "08:25",
+      "raw_text": "[لهاث]",
+      "is_tag": true,
+      "speaker_change": true
+    },
+    {
+      "id": 155,
+      "start_ms": 510905,
+      "end_ms": 512925,
+      "start_ts": "08:30",
+      "end_ts": "08:32",
+      "raw_text": "[لهاث]",
+      "is_tag": true,
+      "speaker_change": false
+    },
+    {
+      "id": 156,
+      "start_ms": 515959,
+      "end_ms": 520959,
+      "start_ts": "08:35",
+      "end_ts": "08:40",
+      "raw_text": "صباح الخير سبعون صباح الخير عز [لهاث]",
+      "is_tag": false,
+      "speaker_change": true
+    },
+    {
+      "id": 157,
+      "start_ms": 520959,
+      "end_ms": 524279,
+      "start_ts": "08:40",
+      "end_ts": "08:44",
+      "raw_text": "يا اخي عمرك ما تحل الشباكه",
+      "is_tag": false,
+      "speaker_change": true
+    },
+    {
+      "id": 158,
+      "start_ms": 524279,
+      "end_ms": 526800,
+      "start_ts": "08:44",
+      "end_ts": "08:46",
+      "raw_text": "الدنيا بارده والعسخ",
+      "is_tag": false,
+      "speaker_change": true
+    },
+    {
+      "id": 159,
+      "start_ms": 526800,
+      "end_ms": 528360,
+      "start_ts": "08:46",
+      "end_ts": "08:48",
+      "raw_text": "عندك سخانه",
+      "is_tag": false,
+      "speaker_change": false
+    },
+    {
+      "id": 160,
+      "start_ms": 528360,
+      "end_ms": 529800,
+      "start_ts": "08:48",
+      "end_ts": "08:49",
+      "raw_text": "را نشوف",
+      "is_tag": false,
+      "speaker_change": true
+    },
+    {
+      "id": 161,
+      "start_ms": 529800,
+      "end_ms": 530920,
+      "start_ts": "08:49",
+      "end_ts": "08:50",
+      "raw_text": "يا [صراخ]",
+      "is_tag": false,
+      "speaker_change": true
+    },
+    {
+      "id": 162,
+      "start_ms": 530920,
+      "end_ms": 535680,
+      "start_ts": "08:50",
+      "end_ts": "08:55",
+      "raw_text": "يدي يمينتي ياك شارجك البتريه يا اخي ايش",
+      "is_tag": false,
+      "speaker_change": false
+    },
+    {
+      "id": 163,
+      "start_ms": 535680,
+      "end_ms": 539360,
+      "start_ts": "08:55",
+      "end_ts": "08:59",
+      "raw_text": "كنت تعمل [ضحك] كنتصلع ماشوفهاش البارح",
+      "is_tag": false,
+      "speaker_change": false
+    },
+    {
+      "id": 164,
+      "start_ms": 539360,
+      "end_ms": 541640,
+      "start_ts": "08:59",
+      "end_ts": "09:01",
+      "raw_text": "طلعت الرجل في البرابور بتاع امي يا اخي",
+      "is_tag": false,
+      "speaker_change": false
+    },
+    {
+      "id": 165,
+      "start_ms": 541640,
+      "end_ms": 544640,
+      "start_ts": "09:01",
+      "end_ts": "09:04",
+      "raw_text": "بطفه",
+      "is_tag": false,
+      "speaker_change": false
+    },
+    {
+      "id": 166,
+      "start_ms": 546276,
+      "end_ms": 548000,
+      "start_ts": "09:06",
+      "end_ts": "09:08",
+      "raw_text": "[ضحك] سبعون",
+      "is_tag": false,
+      "speaker_change": false
+    },
+    {
+      "id": 167,
+      "start_ms": 548000,
+      "end_ms": 552320,
+      "start_ts": "09:08",
+      "end_ts": "09:12",
+      "raw_text": "انا جيتك على خاطر انا زيد عندي مشكل",
+      "is_tag": false,
+      "speaker_change": false
+    },
+    {
+      "id": 168,
+      "start_ms": 552320,
+      "end_ms": 555446,
+      "start_ts": "09:12",
+      "end_ts": "09:15",
+      "raw_text": "ونعرفك ما تحل كان انت ياشي",
+      "is_tag": false,
+      "speaker_change": false
+    },
+    {
+      "id": 169,
+      "start_ms": 555446,
+      "end_ms": 557466,
+      "start_ts": "09:15",
+      "end_ts": "09:17",
+      "raw_text": "[ضحك]",
+      "is_tag": true,
+      "speaker_change": true
+    },
+    {
+      "id": 170,
+      "start_ms": 558880,
+      "end_ms": 560360,
+      "start_ts": "09:18",
+      "end_ts": "09:20",
+      "raw_text": "المشكل",
+      "is_tag": false,
+      "speaker_change": true
+    },
+    {
+      "id": 171,
+      "start_ms": 560360,
+      "end_ms": 563839,
+      "start_ts": "09:20",
+      "end_ts": "09:23",
+      "raw_text": "تطلع لط تحت رجلنا البرابول",
+      "is_tag": false,
+      "speaker_change": true
+    },
+    {
+      "id": 172,
+      "start_ms": 563839,
+      "end_ms": 567760,
+      "start_ts": "09:23",
+      "end_ts": "09:27",
+      "raw_text": "هو ده مش ترصيني في السطح مره اخرى",
+      "is_tag": false,
+      "speaker_change": false
+    },
+    {
+      "id": 173,
+      "start_ms": 567760,
+      "end_ms": 573131,
+      "start_ts": "09:27",
+      "end_ts": "09:33",
+      "raw_text": "امان سبعون ترزاني نقعد من غير تلفزه",
+      "is_tag": false,
+      "speaker_change": true
+    },
+    {
+      "id": 174,
+      "start_ms": 573131,
+      "end_ms": 573959,
+      "start_ts": "09:33",
+      "end_ts": "09:33",
+      "raw_text": "[لهاث]",
+      "is_tag": true,
+      "speaker_change": false
+    },
+    {
+      "id": 175,
+      "start_ms": 573959,
+      "end_ms": 579081,
+      "start_ts": "09:33",
+      "end_ts": "09:39",
+      "raw_text": "باي باي ت على خاطك حتى القبره [ضحك]",
+      "is_tag": false,
+      "speaker_change": false
+    },
+    {
+      "id": 176,
+      "start_ms": 580600,
+      "end_ms": 584680,
+      "start_ts": "09:40",
+      "end_ts": "09:44",
+      "raw_text": "اه انت يلزمك تيزانه سخونه تعرفش كيفاش ش",
+      "is_tag": false,
+      "speaker_change": true
+    },
+    {
+      "id": 177,
+      "start_ms": 584680,
+      "end_ms": 587399,
+      "start_ts": "09:44",
+      "end_ts": "09:47",
+      "raw_text": "برا امشي البس كبوت ولا بلوزون مادام انا",
+      "is_tag": false,
+      "speaker_change": false
+    },
+    {
+      "id": 178,
+      "start_ms": 587399,
+      "end_ms": 592126,
+      "start_ts": "09:47",
+      "end_ts": "09:52",
+      "raw_text": "طيبت التيزانه وجيت اه [ضحك]",
+      "is_tag": false,
+      "speaker_change": false
+    },
+    {
+      "id": 179,
+      "start_ms": 592126,
+      "end_ms": 594146,
+      "start_ts": "09:52",
+      "end_ts": "09:54",
+      "raw_text": "[لهاث]",
+      "is_tag": true,
+      "speaker_change": false
+    },
+    {
+      "id": 180,
+      "start_ms": 596040,
+      "end_ms": 598760,
+      "start_ts": "09:56",
+      "end_ts": "09:58",
+      "raw_text": "يعطيني الصحه",
+      "is_tag": false,
+      "speaker_change": true
+    },
+    {
+      "id": 181,
+      "start_ms": 598760,
+      "end_ms": 600959,
+      "start_ts": "09:58",
+      "end_ts": "10:00",
+      "raw_text": "زايد كسكسيه وحده",
+      "is_tag": false,
+      "speaker_change": false
+    },
+    {
+      "id": 182,
+      "start_ms": 600959,
+      "end_ms": 603440,
+      "start_ts": "10:00",
+      "end_ts": "10:03",
+      "raw_text": "عاد تقولي لي انا يا عمي",
+      "is_tag": false,
+      "speaker_change": true
+    },
+    {
+      "id": 183,
+      "start_ms": 603440,
+      "end_ms": 605880,
+      "start_ts": "10:03",
+      "end_ts": "10:05",
+      "raw_text": "صحه عليك صحه والله عملت بالرايك قعدت",
+      "is_tag": false,
+      "speaker_change": false
+    },
+    {
+      "id": 184,
+      "start_ms": 605880,
+      "end_ms": 606760,
+      "start_ts": "10:05",
+      "end_ts": "10:06",
+      "raw_text": "تفطر",
+      "is_tag": false,
+      "speaker_change": false
+    },
+    {
+      "id": 185,
+      "start_ms": 606760,
+      "end_ms": 610839,
+      "start_ts": "10:06",
+      "end_ts": "10:10",
+      "raw_text": "وليدي سامحني جعت الله غال تحب نهزلك توا",
+      "is_tag": false,
+      "speaker_change": true
+    },
+    {
+      "id": 186,
+      "start_ms": 610839,
+      "end_ms": 613880,
+      "start_ts": "10:10",
+      "end_ts": "10:13",
+      "raw_text": "لا يا امي علينا مشاكل نفطر قبل ما تجي",
+      "is_tag": false,
+      "speaker_change": true
+    },
+    {
+      "id": 187,
+      "start_ms": 613880,
+      "end_ms": 619120,
+      "start_ts": "10:13",
+      "end_ts": "10:19",
+      "raw_text": "زينب عليه كسي مازال سخو وبالحوت تو يدفيك",
+      "is_tag": false,
+      "speaker_change": false
+    },
+    {
+      "id": 188,
+      "start_ms": 619120,
+      "end_ms": 622079,
+      "start_ts": "10:19",
+      "end_ts": "10:22",
+      "raw_text": "كان على زينبك باها يستنى فيها والكسي",
+      "is_tag": false,
+      "speaker_change": false
+    },
+    {
+      "id": 189,
+      "start_ms": 622079,
+      "end_ms": 624839,
+      "start_ts": "10:22",
+      "end_ts": "10:24",
+      "raw_text": "تبارك الله بزايد تجمر وتاكل",
+      "is_tag": false,
+      "speaker_change": false
+    },
+    {
+      "id": 190,
+      "start_ms": 624839,
+      "end_ms": 627680,
+      "start_ts": "10:24",
+      "end_ts": "10:27",
+      "raw_text": "زعما",
+      "is_tag": false,
+      "speaker_change": true
+    },
+    {
+      "id": 191,
+      "start_ms": 627680,
+      "end_ms": 629519,
+      "start_ts": "10:27",
+      "end_ts": "10:29",
+      "raw_text": "ها جات ها جات",
+      "is_tag": false,
+      "speaker_change": true
+    },
+    {
+      "id": 192,
+      "start_ms": 629519,
+      "end_ms": 632800,
+      "start_ts": "10:29",
+      "end_ts": "10:32",
+      "raw_text": "عاد سامحني علاش ما تهزش مفتحها معها",
+      "is_tag": false,
+      "speaker_change": true
+    },
+    {
+      "id": 193,
+      "start_ms": 632800,
+      "end_ms": 635680,
+      "start_ts": "10:32",
+      "end_ts": "10:35",
+      "raw_text": "يا امي شكون قاللقحلقوم",
+      "is_tag": false,
+      "speaker_change": true
+    },
+    {
+      "id": 194,
+      "start_ms": 635680,
+      "end_ms": 636160,
+      "start_ts": "10:35",
+      "end_ts": "10:36",
+      "raw_text": "انا",
+      "is_tag": false,
+      "speaker_change": false
+    },
+    {
+      "id": 195,
+      "start_ms": 636160,
+      "end_ms": 641307,
+      "start_ts": "10:36",
+      "end_ts": "10:41",
+      "raw_text": "لا ما تقومش انت تنقوم من [موسيقى][جرس]",
+      "is_tag": false,
+      "speaker_change": true
+    },
+    {
+      "id": 196,
+      "start_ms": 644680,
+      "end_ms": 647279,
+      "start_ts": "10:44",
+      "end_ts": "10:47",
+      "raw_text": "سالمها",
+      "is_tag": false,
+      "speaker_change": false
+    },
+    {
+      "id": 197,
+      "start_ms": 647279,
+      "end_ms": 649120,
+      "start_ts": "10:47",
+      "end_ts": "10:49",
+      "raw_text": "باش جابك للدار",
+      "is_tag": false,
+      "speaker_change": false
+    },
+    {
+      "id": 198,
+      "start_ms": 649120,
+      "end_ms": 650959,
+      "start_ts": "10:49",
+      "end_ts": "10:50",
+      "raw_text": "خدمت يا ابن عروس",
+      "is_tag": false,
+      "speaker_change": true
+    },
+    {
+      "id": 199,
+      "start_ms": 650959,
+      "end_ms": 655079,
+      "start_ts": "10:50",
+      "end_ts": "10:55",
+      "raw_text": "الفله تستقبلني في دار بنتي مانيش عليك",
+      "is_tag": false,
+      "speaker_change": true
+    },
+    {
+      "id": 200,
+      "start_ms": 655079,
+      "end_ms": 656959,
+      "start_ts": "10:55",
+      "end_ts": "10:56",
+      "raw_text": "على المكلبه اللي في شونك",
+      "is_tag": false,
+      "speaker_change": false
+    },
+    {
+      "id": 201,
+      "start_ms": 656959,
+      "end_ms": 661557,
+      "start_ts": "10:56",
+      "end_ts": "11:01",
+      "raw_text": "واسكت بشويه هذك بابوش كتفهم كل شيء",
+      "is_tag": false,
+      "speaker_change": true
+    },
+    {
+      "id": 202,
+      "start_ms": 661557,
+      "end_ms": 661680,
+      "start_ts": "11:01",
+      "end_ts": "11:01",
+      "raw_text": "[أصوات شخير]",
+      "is_tag": true,
+      "speaker_change": false
+    },
+    {
+      "id": 203,
+      "start_ms": 661680,
+      "end_ms": 664360,
+      "start_ts": "11:01",
+      "end_ts": "11:04",
+      "raw_text": "انا لا نفهم شكشوكه ولا بابوشه انا مره",
+      "is_tag": false,
+      "speaker_change": true
+    },
+    {
+      "id": 204,
+      "start_ms": 664360,
+      "end_ms": 667519,
+      "start_ts": "11:04",
+      "end_ts": "11:07",
+      "raw_text": "نصلي ما نحملش الكلابس وليد فضيله تحس",
+      "is_tag": false,
+      "speaker_change": false
+    },
+    {
+      "id": 205,
+      "start_ms": 667519,
+      "end_ms": 670120,
+      "start_ts": "11:07",
+      "end_ts": "11:10",
+      "raw_text": "سايب بوشكه هكا سايبه في الشارع تفرد في",
+      "is_tag": false,
+      "speaker_change": false
+    },
+    {
+      "id": 206,
+      "start_ms": 670120,
+      "end_ms": 673959,
+      "start_ts": "11:10",
+      "end_ts": "11:13",
+      "raw_text": "لي بوبيل هذيك كل يوم تغسل بشامبوان",
+      "is_tag": false,
+      "speaker_change": false
+    },
+    {
+      "id": 207,
+      "start_ms": 673959,
+      "end_ms": 679279,
+      "start_ts": "11:13",
+      "end_ts": "11:19",
+      "raw_text": "سبيسيال وتفوح برفان سينيغ لا شو",
+      "is_tag": false,
+      "speaker_change": false
+    },
+    {
+      "id": 208,
+      "start_ms": 679279,
+      "end_ms": 682000,
+      "start_ts": "11:19",
+      "end_ts": "11:22",
+      "raw_text": "نسيب",
+      "is_tag": false,
+      "speaker_change": false
+    },
+    {
+      "id": 209,
+      "start_ms": 682000,
+      "end_ms": 685079,
+      "start_ts": "11:22",
+      "end_ts": "11:25",
+      "raw_text": "يلا دوجا يلا دوجه من فضلك عايشك امي رجيك",
+      "is_tag": false,
+      "speaker_change": false
+    },
+    {
+      "id": 210,
+      "start_ms": 685079,
+      "end_ms": 686200,
+      "start_ts": "11:25",
+      "end_ts": "11:26",
+      "raw_text": "للكلاب",
+      "is_tag": false,
+      "speaker_change": false
+    },
+    {
+      "id": 211,
+      "start_ms": 686200,
+      "end_ms": 689600,
+      "start_ts": "11:26",
+      "end_ts": "11:29",
+      "raw_text": "تعرف يا سليمان ايش قالت بريجيد بردو قالت",
+      "is_tag": false,
+      "speaker_change": true
+    },
+    {
+      "id": 212,
+      "start_ms": 689600,
+      "end_ms": 694320,
+      "start_ts": "11:29",
+      "end_ts": "11:34",
+      "raw_text": "اللي ما يحبش الحيوانات ما يحبش العباد",
+      "is_tag": false,
+      "speaker_change": false
+    },
+    {
+      "id": 213,
+      "start_ms": 694320,
+      "end_ms": 698079,
+      "start_ts": "11:34",
+      "end_ts": "11:38",
+      "raw_text": "سطوم بيان انا لا نحب برجي بردو لا نحب",
+      "is_tag": false,
+      "speaker_change": false
+    },
+    {
+      "id": 214,
+      "start_ms": 698079,
+      "end_ms": 702560,
+      "start_ts": "11:38",
+      "end_ts": "11:42",
+      "raw_text": "افلامها لا نحب كلامها كلابها سليمان",
+      "is_tag": false,
+      "speaker_change": false
+    },
+    {
+      "id": 215,
+      "start_ms": 702560,
+      "end_ms": 705920,
+      "start_ts": "11:42",
+      "end_ts": "11:45",
+      "raw_text": "ت انت تبيب راك ما يخرجش عليك الكلام هذا",
+      "is_tag": false,
+      "speaker_change": false
+    },
+    {
+      "id": 216,
+      "start_ms": 705920,
+      "end_ms": 709880,
+      "start_ts": "11:45",
+      "end_ts": "11:49",
+      "raw_text": "ها قلتها بفمك انا يلا طبيب نفساني مانيش",
+      "is_tag": false,
+      "speaker_change": true
+    },
+    {
+      "id": 217,
+      "start_ms": 709880,
+      "end_ms": 711920,
+      "start_ts": "11:49",
+      "end_ts": "11:51",
+      "raw_text": "فيتيرينير",
+      "is_tag": false,
+      "speaker_change": false
+    },
+    {
+      "id": 218,
+      "start_ms": 711920,
+      "end_ms": 713959,
+      "start_ts": "11:51",
+      "end_ts": "11:53",
+      "raw_text": "تقولوليش فينهم البنات",
+      "is_tag": false,
+      "speaker_change": false
+    },
+    {
+      "id": 219,
+      "start_ms": 713959,
+      "end_ms": 717320,
+      "start_ts": "11:53",
+      "end_ts": "11:57",
+      "raw_text": "اماني مشات مع صاحباتها تاكل بيتزا وفاطمه",
+      "is_tag": false,
+      "speaker_change": true
+    },
+    {
+      "id": 220,
+      "start_ms": 717320,
+      "end_ms": 718639,
+      "start_ts": "11:57",
+      "end_ts": "11:58",
+      "raw_text": "مازال تراق",
+      "is_tag": false,
+      "speaker_change": false
+    },
+    {
+      "id": 221,
+      "start_ms": 718639,
+      "end_ms": 722040,
+      "start_ts": "11:58",
+      "end_ts": "12:02",
+      "raw_text": "بجه ربي قولوا لي اشكون خلاها تخرج في",
+      "is_tag": false,
+      "speaker_change": true
+    },
+    {
+      "id": 222,
+      "start_ms": 722040,
+      "end_ms": 724680,
+      "start_ts": "12:02",
+      "end_ts": "12:04",
+      "raw_text": "نهار ما اليوم هالبرد هذا باش تاكل",
+      "is_tag": false,
+      "speaker_change": false
+    },
+    {
+      "id": 223,
+      "start_ms": 724680,
+      "end_ms": 726880,
+      "start_ts": "12:04",
+      "end_ts": "12:06",
+      "raw_text": "البيتزا المحنونه اللي باش تكلفلي بقف",
+      "is_tag": false,
+      "speaker_change": false
+    },
+    {
+      "id": 224,
+      "start_ms": 726880,
+      "end_ms": 727839,
+      "start_ts": "12:06",
+      "end_ts": "12:07",
+      "raw_text": "فدوه",
+      "is_tag": false,
+      "speaker_change": false
+    },
+    {
+      "id": 225,
+      "start_ms": 727839,
+      "end_ms": 730639,
+      "start_ts": "12:07",
+      "end_ts": "12:10",
+      "raw_text": "شكون اللي خلاها تخرج وتمشي مع اللي تحب",
+      "is_tag": false,
+      "speaker_change": true
+    },
+    {
+      "id": 226,
+      "start_ms": 730639,
+      "end_ms": 732880,
+      "start_ts": "12:10",
+      "end_ts": "12:12",
+      "raw_text": "وتقعد مع اللي تحب وتكلم اللي تحب غير",
+      "is_tag": false,
+      "speaker_change": false
+    },
+    {
+      "id": 227,
+      "start_ms": 732880,
+      "end_ms": 733720,
+      "start_ts": "12:12",
+      "end_ts": "12:13",
+      "raw_text": "مرتك",
+      "is_tag": false,
+      "speaker_change": false
+    },
+    {
+      "id": 228,
+      "start_ms": 733720,
+      "end_ms": 736199,
+      "start_ts": "12:13",
+      "end_ts": "12:16",
+      "raw_text": "يا اخي فيني زينب هي",
+      "is_tag": false,
+      "speaker_change": true
+    },
+    {
+      "id": 229,
+      "start_ms": 736199,
+      "end_ms": 739639,
+      "start_ts": "12:16",
+      "end_ts": "12:19",
+      "raw_text": "ما نعرفش ك طفله كيمها يخرجوا ما يقولوش",
+      "is_tag": false,
+      "speaker_change": true
+    },
+    {
+      "id": 230,
+      "start_ms": 739639,
+      "end_ms": 741760,
+      "start_ts": "12:19",
+      "end_ts": "12:21",
+      "raw_text": "هاي وصقضيه للجاره توجي",
+      "is_tag": false,
+      "speaker_change": true
+    },
+    {
+      "id": 231,
+      "start_ms": 741760,
+      "end_ms": 743399,
+      "start_ts": "12:21",
+      "end_ts": "12:23",
+      "raw_text": "انا جاره",
+      "is_tag": false,
+      "speaker_change": true
+    },
+    {
+      "id": 232,
+      "start_ms": 743399,
+      "end_ms": 746000,
+      "start_ts": "12:23",
+      "end_ts": "12:26",
+      "raw_text": "جنات العرافه",
+      "is_tag": false,
+      "speaker_change": true
+    },
+    {
+      "id": 233,
+      "start_ms": 746000,
+      "end_ms": 747320,
+      "start_ts": "12:26",
+      "end_ts": "12:27",
+      "raw_text": "عرافه",
+      "is_tag": false,
+      "speaker_change": true
+    },
+    {
+      "id": 234,
+      "start_ms": 747320,
+      "end_ms": 749519,
+      "start_ts": "12:27",
+      "end_ts": "12:29",
+      "raw_text": "سليمان ايش عملت لبنتي",
+      "is_tag": false,
+      "speaker_change": true
+    },
+    {
+      "id": 235,
+      "start_ms": 749519,
+      "end_ms": 752160,
+      "start_ts": "12:29",
+      "end_ts": "12:32",
+      "raw_text": "لا لا ما تخافش تهنى وتمات صح سالم",
+      "is_tag": false,
+      "speaker_change": true
+    },
+    {
+      "id": 236,
+      "start_ms": 752160,
+      "end_ms": 754480,
+      "start_ts": "12:32",
+      "end_ts": "12:34",
+      "raw_text": "مشات باش تكلمها على الشوفاج سونترال ولا",
+      "is_tag": false,
+      "speaker_change": true
+    },
+    {
+      "id": 237,
+      "start_ms": 754480,
+      "end_ms": 755320,
+      "start_ts": "12:34",
+      "end_ts": "12:35",
+      "raw_text": "شنو",
+      "is_tag": false,
+      "speaker_change": false
+    },
+    {
+      "id": 238,
+      "start_ms": 755320,
+      "end_ms": 758199,
+      "start_ts": "12:35",
+      "end_ts": "12:38",
+      "raw_text": "والله بحق الدرب بارده",
+      "is_tag": false,
+      "speaker_change": true
+    },
+    {
+      "id": 239,
+      "start_ms": 758199,
+      "end_ms": 761000,
+      "start_ts": "12:38",
+      "end_ts": "12:41",
+      "raw_text": "وعلي وعلي ربي يستر بابوشك ان شاء الله ما",
+      "is_tag": false,
+      "speaker_change": false
+    },
+    {
+      "id": 240,
+      "start_ms": 761000,
+      "end_ms": 764440,
+      "start_ts": "12:41",
+      "end_ts": "12:44",
+      "raw_text": "تمرضليش مازالت كي قامت من بروشي تمسنا",
+      "is_tag": false,
+      "speaker_change": false
+    },
+    {
+      "id": 241,
+      "start_ms": 764440,
+      "end_ms": 766120,
+      "start_ts": "12:44",
+      "end_ts": "12:46",
+      "raw_text": "مغبونه تسخر",
+      "is_tag": false,
+      "speaker_change": false
+    },
+    {
+      "id": 242,
+      "start_ms": 766120,
+      "end_ms": 769440,
+      "start_ts": "12:46",
+      "end_ts": "12:49",
+      "raw_text": "تسمع تسمع بابوشك",
+      "is_tag": false,
+      "speaker_change": true
+    },
+    {
+      "id": 243,
+      "start_ms": 788079,
+      "end_ms": 789680,
+      "start_ts": "13:08",
+      "end_ts": "13:09",
+      "raw_text": "يا مرحبا يا مرحبا",
+      "is_tag": false,
+      "speaker_change": false
+    },
+    {
+      "id": 244,
+      "start_ms": 789680,
+      "end_ms": 790959,
+      "start_ts": "13:09",
+      "end_ts": "13:10",
+      "raw_text": "على السلامه",
+      "is_tag": false,
+      "speaker_change": true
+    },
+    {
+      "id": 245,
+      "start_ms": 790959,
+      "end_ms": 791880,
+      "start_ts": "13:10",
+      "end_ts": "13:11",
+      "raw_text": "يسلمك",
+      "is_tag": false,
+      "speaker_change": true
+    },
+    {
+      "id": 246,
+      "start_ms": 791880,
+      "end_ms": 796040,
+      "start_ts": "13:11",
+      "end_ts": "13:16",
+      "raw_text": "يا مامي وقت جيت",
+      "is_tag": false,
+      "speaker_change": true
+    },
+    {
+      "id": 247,
+      "start_ms": 797639,
+      "end_ms": 799680,
+      "start_ts": "13:17",
+      "end_ts": "13:19",
+      "raw_text": "و ما احلاه الكنيشه",
+      "is_tag": false,
+      "speaker_change": false
+    },
+    {
+      "id": 248,
+      "start_ms": 799680,
+      "end_ms": 802320,
+      "start_ts": "13:19",
+      "end_ts": "13:22",
+      "raw_text": "كانيشه تقتل مش هكا",
+      "is_tag": false,
+      "speaker_change": true
+    },
+    {
+      "id": 249,
+      "start_ms": 802320,
+      "end_ms": 805680,
+      "start_ts": "13:22",
+      "end_ts": "13:25",
+      "raw_text": "هذك هديه",
+      "is_tag": false,
+      "speaker_change": true
+    },
+    {
+      "id": 250,
+      "start_ms": 806000,
+      "end_ms": 809360,
+      "start_ts": "13:26",
+      "end_ts": "13:29",
+      "raw_text": "اسمعني انتقوللكش مخارجك فيهاقتري وف",
+      "is_tag": false,
+      "speaker_change": false
+    },
+    {
+      "id": 251,
+      "start_ms": 809360,
+      "end_ms": 811920,
+      "start_ts": "13:29",
+      "end_ts": "13:31",
+      "raw_text": "الحاله هذ حتى كان جيت لابسه سروال",
+      "is_tag": false,
+      "speaker_change": false
+    },
+    {
+      "id": 252,
+      "start_ms": 811920,
+      "end_ms": 814240,
+      "start_ts": "13:31",
+      "end_ts": "13:34",
+      "raw_text": "وكاشكول",
+      "is_tag": false,
+      "speaker_change": false
+    },
+    {
+      "id": 253,
+      "start_ms": 814240,
+      "end_ms": 819480,
+      "start_ts": "13:34",
+      "end_ts": "13:39",
+      "raw_text": "شكون خليوه كل يومي تفطر وحدك يستنى في",
+      "is_tag": false,
+      "speaker_change": false
+    },
+    {
+      "id": 254,
+      "start_ms": 819480,
+      "end_ms": 821160,
+      "start_ts": "13:39",
+      "end_ts": "13:41",
+      "raw_text": "امك وان جعت",
+      "is_tag": false,
+      "speaker_change": false
+    },
+    {
+      "id": 255,
+      "start_ms": 821160,
+      "end_ms": 824000,
+      "start_ts": "13:41",
+      "end_ts": "13:44",
+      "raw_text": "امي نقوللك الحقيقه",
+      "is_tag": false,
+      "speaker_change": true
+    },
+    {
+      "id": 256,
+      "start_ms": 824000,
+      "end_ms": 827240,
+      "start_ts": "13:44",
+      "end_ts": "13:47",
+      "raw_text": "يعيشك را التماسح اع كرشي تزقزق حطلي نفطر",
+      "is_tag": false,
+      "speaker_change": false
+    },
+    {
+      "id": 257,
+      "start_ms": 827240,
+      "end_ms": 828480,
+      "start_ts": "13:47",
+      "end_ts": "13:48",
+      "raw_text": "في الكوجينه يعيشك",
+      "is_tag": false,
+      "speaker_change": false
+    },
+    {
+      "id": 258,
+      "start_ms": 828480,
+      "end_ms": 831800,
+      "start_ts": "13:48",
+      "end_ts": "13:51",
+      "raw_text": "عل تفطر في الكوجينه انت استنيت استنيت",
+      "is_tag": false,
+      "speaker_change": true
+    },
+    {
+      "id": 259,
+      "start_ms": 831800,
+      "end_ms": 835120,
+      "start_ts": "13:51",
+      "end_ts": "13:55",
+      "raw_text": "هاني كملت ت نحط الطاوله وتفطروا الكل مع",
+      "is_tag": false,
+      "speaker_change": false
+    },
+    {
+      "id": 260,
+      "start_ms": 835120,
+      "end_ms": 839120,
+      "start_ts": "13:55",
+      "end_ts": "13:59",
+      "raw_text": "بعضكم حتى دوجه هاي محسوب جات في الوقت",
+      "is_tag": false,
+      "speaker_change": false
+    },
+    {
+      "id": 261,
+      "start_ms": 839120,
+      "end_ms": 842800,
+      "start_ts": "13:59",
+      "end_ts": "14:02",
+      "raw_text": "امي قلت لك يعيشك حطلي توا توا كانزيد",
+      "is_tag": false,
+      "speaker_change": true
+    },
+    {
+      "id": 262,
+      "start_ms": 842800,
+      "end_ms": 847320,
+      "start_ts": "14:02",
+      "end_ts": "14:07",
+      "raw_text": "تبدا سيادتها ت نطيح بالجوع",
+      "is_tag": false,
+      "speaker_change": false
+    },
+    {
+      "id": 263,
+      "start_ms": 847480,
+      "end_ms": 849320,
+      "start_ts": "14:07",
+      "end_ts": "14:09",
+      "raw_text": "سلام لميعيشك",
+      "is_tag": false,
+      "speaker_change": false
+    },
+    {
+      "id": 264,
+      "start_ms": 849320,
+      "end_ms": 852320,
+      "start_ts": "14:09",
+      "end_ts": "14:12",
+      "raw_text": "خلي تريف حوت ونفهمشوك",
+      "is_tag": false,
+      "speaker_change": true
+    },
+    {
+      "id": 265,
+      "start_ms": 852320,
+      "end_ms": 855199,
+      "start_ts": "14:12",
+      "end_ts": "14:15",
+      "raw_text": "وجيبوا لي البابوشك امانك من فطور الصباح",
+      "is_tag": false,
+      "speaker_change": false
+    },
+    {
+      "id": 266,
+      "start_ms": 855199,
+      "end_ms": 859160,
+      "start_ts": "14:15",
+      "end_ts": "14:19",
+      "raw_text": "وهي على ريق سني مسكينه شنو هو شنو نعطي",
+      "is_tag": false,
+      "speaker_change": false
+    },
+    {
+      "id": 267,
+      "start_ms": 859160,
+      "end_ms": 863079,
+      "start_ts": "14:19",
+      "end_ts": "14:23",
+      "raw_text": "المنان الببوشكه تاكل تموت عليه",
+      "is_tag": false,
+      "speaker_change": false
+    },
+    {
+      "id": 268,
+      "start_ms": 863079,
+      "end_ms": 867160,
+      "start_ts": "14:23",
+      "end_ts": "14:27",
+      "raw_text": "الله يبارك شنو سومه هو المنش ببوشك ما",
+      "is_tag": false,
+      "speaker_change": false
+    },
+    {
+      "id": 269,
+      "start_ms": 867160,
+      "end_ms": 871320,
+      "start_ts": "14:27",
+      "end_ts": "14:31",
+      "raw_text": "تكلش منه هنهار الازرق",
+      "is_tag": false,
+      "speaker_change": false
+    },
+    {
+      "id": 270,
+      "start_ms": 871320,
+      "end_ms": 875519,
+      "start_ts": "14:31",
+      "end_ts": "14:35",
+      "raw_text": "ماميش عايز تكل الحوته بيان س",
+      "is_tag": false,
+      "speaker_change": false
+    },
+    {
+      "id": 271,
+      "start_ms": 875519,
+      "end_ms": 877279,
+      "start_ts": "14:35",
+      "end_ts": "14:37",
+      "raw_text": "اللي هديه لي قال تاكل حتى السومون",
+      "is_tag": false,
+      "speaker_change": true
+    },
+    {
+      "id": 272,
+      "start_ms": 877279,
+      "end_ms": 878399,
+      "start_ts": "14:37",
+      "end_ts": "14:38",
+      "raw_text": "والكروفيت",
+      "is_tag": false,
+      "speaker_change": false
+    },
+    {
+      "id": 273,
+      "start_ms": 878399,
+      "end_ms": 884639,
+      "start_ts": "14:38",
+      "end_ts": "14:44",
+      "raw_text": "مامي بونجور اه عيشه عيشه بنوتي عيشه",
+      "is_tag": false,
+      "speaker_change": true
+    },
+    {
+      "id": 274,
+      "start_ms": 884639,
+      "end_ms": 887199,
+      "start_ts": "14:44",
+      "end_ts": "14:47",
+      "raw_text": "ياه ما احلاه كلبك",
+      "is_tag": false,
+      "speaker_change": true
+    },
+    {
+      "id": 275,
+      "start_ms": 887199,
+      "end_ms": 890399,
+      "start_ts": "14:47",
+      "end_ts": "14:50",
+      "raw_text": "لا ديك بنوته واسمها بابوشكا",
+      "is_tag": false,
+      "speaker_change": true
+    },
+    {
+      "id": 276,
+      "start_ms": 890399,
+      "end_ms": 891920,
+      "start_ts": "14:50",
+      "end_ts": "14:51",
+      "raw_text": "بابوشكه",
+      "is_tag": false,
+      "speaker_change": true
+    },
+    {
+      "id": 277,
+      "start_ms": 891920,
+      "end_ms": 894079,
+      "start_ts": "14:51",
+      "end_ts": "14:54",
+      "raw_text": "ويني بيجو بابوشك",
+      "is_tag": false,
+      "speaker_change": true
+    },
+    {
+      "id": 278,
+      "start_ms": 894079,
+      "end_ms": 897600,
+      "start_ts": "14:54",
+      "end_ts": "14:57",
+      "raw_text": "ما تبصش الكلاب",
+      "is_tag": false,
+      "speaker_change": true
+    },
+    {
+      "id": 279,
+      "start_ms": 897600,
+      "end_ms": 900399,
+      "start_ts": "14:57",
+      "end_ts": "15:00",
+      "raw_text": "اجي هز حينقصيلك البنيه عزه وعيط لعمك باش",
+      "is_tag": false,
+      "speaker_change": false
+    },
+    {
+      "id": 280,
+      "start_ms": 900399,
+      "end_ms": 901560,
+      "start_ts": "15:00",
+      "end_ts": "15:01",
+      "raw_text": "يفطر يلا",
+      "is_tag": false,
+      "speaker_change": false
+    },
+    {
+      "id": 281,
+      "start_ms": 901560,
+      "end_ms": 906079,
+      "start_ts": "15:01",
+      "end_ts": "15:06",
+      "raw_text": "اوه يا ربي سيدي على الخلوط",
+      "is_tag": false,
+      "speaker_change": true
+    },
+    {
+      "id": 282,
+      "start_ms": 907800,
+      "end_ms": 909800,
+      "start_ts": "15:07",
+      "end_ts": "15:09",
+      "raw_text": "احكي ليش",
+      "is_tag": false,
+      "speaker_change": false
+    },
+    {
+      "id": 283,
+      "start_ms": 909800,
+      "end_ms": 913160,
+      "start_ts": "15:09",
+      "end_ts": "15:13",
+      "raw_text": "تحكي لي",
+      "is_tag": false,
+      "speaker_change": false
+    },
+    {
+      "id": 284,
+      "start_ms": 915240,
+      "end_ms": 916519,
+      "start_ts": "15:15",
+      "end_ts": "15:16",
+      "raw_text": "يا",
+      "is_tag": false,
+      "speaker_change": false
+    },
+    {
+      "id": 285,
+      "start_ms": 916519,
+      "end_ms": 920560,
+      "start_ts": "15:16",
+      "end_ts": "15:20",
+      "raw_text": "ايش فيك انت مش خش",
+      "is_tag": false,
+      "speaker_change": true
+    },
+    {
+      "id": 286,
+      "start_ms": 920680,
+      "end_ms": 922720,
+      "start_ts": "15:20",
+      "end_ts": "15:22",
+      "raw_text": "ايش فيك لابس هكا",
+      "is_tag": false,
+      "speaker_change": true
+    },
+    {
+      "id": 287,
+      "start_ms": 922720,
+      "end_ms": 926160,
+      "start_ts": "15:22",
+      "end_ts": "15:26",
+      "raw_text": "عندك الحق ما تعرفش البرد اللي شلفه",
+      "is_tag": false,
+      "speaker_change": true
+    },
+    {
+      "id": 288,
+      "start_ms": 926160,
+      "end_ms": 932240,
+      "start_ts": "15:26",
+      "end_ts": "15:32",
+      "raw_text": "وتيزانه كيفاش تشربها خليها بعدعلي",
+      "is_tag": false,
+      "speaker_change": false
+    },
+    {
+      "id": 289,
+      "start_ms": 932800,
+      "end_ms": 937560,
+      "start_ts": "15:32",
+      "end_ts": "15:37",
+      "raw_text": "هذك بعد الفوق",
+      "is_tag": false,
+      "speaker_change": false
+    },
+    {
+      "id": 290,
+      "start_ms": 938240,
+      "end_ms": 939560,
+      "start_ts": "15:38",
+      "end_ts": "15:39",
+      "raw_text": "فومه",
+      "is_tag": false,
+      "speaker_change": true
+    },
+    {
+      "id": 291,
+      "start_ms": 939560,
+      "end_ms": 944040,
+      "start_ts": "15:39",
+      "end_ts": "15:44",
+      "raw_text": "عسلمه عسلمه عزه",
+      "is_tag": false,
+      "speaker_change": false
+    },
+    {
+      "id": 292,
+      "start_ms": 944040,
+      "end_ms": 945720,
+      "start_ts": "15:44",
+      "end_ts": "15:45",
+      "raw_text": "اب",
+      "is_tag": false,
+      "speaker_change": false
+    },
+    {
+      "id": 293,
+      "start_ms": 945720,
+      "end_ms": 947959,
+      "start_ts": "15:45",
+      "end_ts": "15:47",
+      "raw_text": "يا عايش سوبرمان",
+      "is_tag": false,
+      "speaker_change": false
+    },
+    {
+      "id": 294,
+      "start_ms": 947959,
+      "end_ms": 951279,
+      "start_ts": "15:47",
+      "end_ts": "15:51",
+      "raw_text": "وين ماشي",
+      "is_tag": false,
+      "speaker_change": false
+    },
+    {
+      "id": 295,
+      "start_ms": 951639,
+      "end_ms": 956365,
+      "start_ts": "15:51",
+      "end_ts": "15:56",
+      "raw_text": "ماي نسيت اللي سوبرمان يطير زياده [ضحك]",
+      "is_tag": false,
+      "speaker_change": true
+    },
+    {
+      "id": 296,
+      "start_ms": 956440,
+      "end_ms": 959959,
+      "start_ts": "15:56",
+      "end_ts": "15:59",
+      "raw_text": "عز هذا بعثته لكم يايعيشهم",
+      "is_tag": false,
+      "speaker_change": true
+    },
+    {
+      "id": 297,
+      "start_ms": 959959,
+      "end_ms": 961800,
+      "start_ts": "15:59",
+      "end_ts": "16:01",
+      "raw_text": "فذيله",
+      "is_tag": false,
+      "speaker_change": false
+    },
+    {
+      "id": 298,
+      "start_ms": 961800,
+      "end_ms": 964639,
+      "start_ts": "16:01",
+      "end_ts": "16:04",
+      "raw_text": "ها طو ش نقول لهم انا اللي استناو فيك",
+      "is_tag": false,
+      "speaker_change": true
+    },
+    {
+      "id": 299,
+      "start_ms": 964639,
+      "end_ms": 965600,
+      "start_ts": "16:04",
+      "end_ts": "16:05",
+      "raw_text": "للفطور",
+      "is_tag": false,
+      "speaker_change": false
+    },
+    {
+      "id": 300,
+      "start_ms": 965600,
+      "end_ms": 967480,
+      "start_ts": "16:05",
+      "end_ts": "16:07",
+      "raw_text": "يقولوا خلط",
+      "is_tag": false,
+      "speaker_change": true
+    },
+    {
+      "id": 301,
+      "start_ms": 967480,
+      "end_ms": 968160,
+      "start_ts": "16:07",
+      "end_ts": "16:08",
+      "raw_text": "اوكي",
+      "is_tag": false,
+      "speaker_change": true
+    },
+    {
+      "id": 302,
+      "start_ms": 968160,
+      "end_ms": 969199,
+      "start_ts": "16:08",
+      "end_ts": "16:09",
+      "raw_text": "تفضل ما",
+      "is_tag": false,
+      "speaker_change": true
+    },
+    {
+      "id": 303,
+      "start_ms": 969199,
+      "end_ms": 969680,
+      "start_ts": "16:09",
+      "end_ts": "16:09",
+      "raw_text": "اه",
+      "is_tag": false,
+      "speaker_change": true
+    },
+    {
+      "id": 304,
+      "start_ms": 969680,
+      "end_ms": 973120,
+      "start_ts": "16:09",
+      "end_ts": "16:13",
+      "raw_text": "استنى شنو هو الفطور؟",
+      "is_tag": false,
+      "speaker_change": true
+    },
+    {
+      "id": 305,
+      "start_ms": 973120,
+      "end_ms": 975440,
+      "start_ts": "16:13",
+      "end_ts": "16:15",
+      "raw_text": "الفطور",
+      "is_tag": false,
+      "speaker_change": false
+    },
+    {
+      "id": 306,
+      "start_ms": 975440,
+      "end_ms": 978279,
+      "start_ts": "16:15",
+      "end_ts": "16:18",
+      "raw_text": "كسكسي بالمنامي",
+      "is_tag": false,
+      "speaker_change": false
+    },
+    {
+      "id": 307,
+      "start_ms": 978279,
+      "end_ms": 980880,
+      "start_ts": "16:18",
+      "end_ts": "16:20",
+      "raw_text": "وفلفل مقلي [ضحك]",
+      "is_tag": false,
+      "speaker_change": false
+    },
+    {
+      "id": 308,
+      "start_ms": 980880,
+      "end_ms": 984240,
+      "start_ts": "16:20",
+      "end_ts": "16:24",
+      "raw_text": "وريحه فلفلكحز",
+      "is_tag": false,
+      "speaker_change": true
+    },
+    {
+      "id": 309,
+      "start_ms": 994600,
+      "end_ms": 999079,
+      "start_ts": "16:34",
+      "end_ts": "16:39",
+      "raw_text": "انت مزروبه في التلوزه",
+      "is_tag": false,
+      "speaker_change": false
+    },
+    {
+      "id": 310,
+      "start_ms": 999279,
+      "end_ms": 1000880,
+      "start_ts": "16:39",
+      "end_ts": "16:40",
+      "raw_text": "ابو",
+      "is_tag": false,
+      "speaker_change": true
+    },
+    {
+      "id": 311,
+      "start_ms": 1000880,
+      "end_ms": 1004199,
+      "start_ts": "16:40",
+      "end_ts": "16:44",
+      "raw_text": "مديم الكسكسي ابجل مني برا",
+      "is_tag": false,
+      "speaker_change": false
+    },
+    {
+      "id": 312,
+      "start_ms": 1004199,
+      "end_ms": 1008959,
+      "start_ts": "16:44",
+      "end_ts": "16:48",
+      "raw_text": "نستنى غدوه كيجي عم بيجي ماتريكس",
+      "is_tag": false,
+      "speaker_change": false
+    },
+    {
+      "id": 313,
+      "start_ms": 1009839,
+      "end_ms": 1011839,
+      "start_ts": "16:49",
+      "end_ts": "16:51",
+      "raw_text": "اه",
+      "is_tag": false,
+      "speaker_change": true
+    },
+    {
+      "id": 314,
+      "start_ms": 1011839,
+      "end_ms": 1015639,
+      "start_ts": "16:51",
+      "end_ts": "16:55",
+      "raw_text": "لقيت الحل تش كيفاش",
+      "is_tag": false,
+      "speaker_change": false
+    },
+    {
+      "id": 315,
+      "start_ms": 1015639,
+      "end_ms": 1021240,
+      "start_ts": "16:55",
+      "end_ts": "17:01",
+      "raw_text": "امشي افطر تنعيط لمومو شكون شكون مومو هذ",
+      "is_tag": false,
+      "speaker_change": false
+    },
+    {
+      "id": 316,
+      "start_ms": 1021240,
+      "end_ms": 1027520,
+      "start_ts": "17:01",
+      "end_ts": "17:07",
+      "raw_text": "مومو المونجي ليديون تاع الدوزيام شو اخر",
+      "is_tag": false,
+      "speaker_change": true
+    },
+    {
+      "id": 317,
+      "start_ms": 1027520,
+      "end_ms": 1030319,
+      "start_ts": "17:07",
+      "end_ts": "17:10",
+      "raw_text": "كرهتهم ليدي كرهتهم",
+      "is_tag": false,
+      "speaker_change": false
+    },
+    {
+      "id": 318,
+      "start_ms": 1030319,
+      "end_ms": 1034720,
+      "start_ts": "17:10",
+      "end_ts": "17:14",
+      "raw_text": "ليه عاد هذا تبارك عليه ذكي وقراي ما",
+      "is_tag": false,
+      "speaker_change": true
+    },
+    {
+      "id": 319,
+      "start_ms": 1034720,
+      "end_ms": 1039000,
+      "start_ts": "17:14",
+      "end_ts": "17:19",
+      "raw_text": "يحيرش في تسليح البارابول وسيت قوي وبدنه",
+      "is_tag": false,
+      "speaker_change": false
+    },
+    {
+      "id": 320,
+      "start_ms": 1039000,
+      "end_ms": 1042480,
+      "start_ts": "17:19",
+      "end_ts": "17:22",
+      "raw_text": "صحيح ما ظهرلي كان باش يخاف من شويه ريح",
+      "is_tag": false,
+      "speaker_change": false
+    },
+    {
+      "id": 321,
+      "start_ms": 1042480,
+      "end_ms": 1049480,
+      "start_ts": "17:22",
+      "end_ts": "17:29",
+      "raw_text": "فوق السطح باهي باهي وين ماشيه باهي بهي",
+      "is_tag": false,
+      "speaker_change": false
+    },
+    {
+      "id": 322,
+      "start_ms": 1050320,
+      "end_ms": 1053307,
+      "start_ts": "17:30",
+      "end_ts": "17:33",
+      "raw_text": "سيف [لهاث]",
+      "is_tag": false,
+      "speaker_change": false
+    },
+    {
+      "id": 323,
+      "start_ms": 1053799,
+      "end_ms": 1056919,
+      "start_ts": "17:33",
+      "end_ts": "17:36",
+      "raw_text": "علي طالع انت تقعد تستناني جش التصويره",
+      "is_tag": false,
+      "speaker_change": false
+    },
+    {
+      "id": 324,
+      "start_ms": 1056919,
+      "end_ms": 1060600,
+      "start_ts": "17:36",
+      "end_ts": "17:40",
+      "raw_text": "تكلمني باللوطه ديكوردو",
+      "is_tag": false,
+      "speaker_change": false
+    },
+    {
+      "id": 325,
+      "start_ms": 1060600,
+      "end_ms": 1063799,
+      "start_ts": "17:40",
+      "end_ts": "17:43",
+      "raw_text": "تكلم من الشباك اع دارنا",
+      "is_tag": false,
+      "speaker_change": false
+    },
+    {
+      "id": 326,
+      "start_ms": 1063799,
+      "end_ms": 1068960,
+      "start_ts": "17:43",
+      "end_ts": "17:48",
+      "raw_text": "الكسده اللي ضارب حانوتك من جارك الليصقك",
+      "is_tag": false,
+      "speaker_change": true
+    },
+    {
+      "id": 327,
+      "start_ms": 1068960,
+      "end_ms": 1072799,
+      "start_ts": "17:48",
+      "end_ts": "17:52",
+      "raw_text": "الكسكرو تجي ولا العطار الشي جايك من حاجه",
+      "is_tag": false,
+      "speaker_change": false
+    },
+    {
+      "id": 328,
+      "start_ms": 1072799,
+      "end_ms": 1077200,
+      "start_ts": "17:52",
+      "end_ts": "17:57",
+      "raw_text": "فيها ماكله الكسكرو تاجي حتى هو نهار كامل",
+      "is_tag": false,
+      "speaker_change": false
+    },
+    {
+      "id": 329,
+      "start_ms": 1077200,
+      "end_ms": 1081200,
+      "start_ts": "17:57",
+      "end_ts": "18:01",
+      "raw_text": "يملى ويفرغ العباد اعطيهم المكله وسيبهم",
+      "is_tag": false,
+      "speaker_change": false
+    },
+    {
+      "id": 330,
+      "start_ms": 1081200,
+      "end_ms": 1082480,
+      "start_ts": "18:01",
+      "end_ts": "18:02",
+      "raw_text": "اللطف",
+      "is_tag": false,
+      "speaker_change": false
+    },
+    {
+      "id": 331,
+      "start_ms": 1082480,
+      "end_ms": 1086320,
+      "start_ts": "18:02",
+      "end_ts": "18:06",
+      "raw_text": "كليتش مره من عنده",
+      "is_tag": false,
+      "speaker_change": true
+    },
+    {
+      "id": 332,
+      "start_ms": 1086320,
+      "end_ms": 1089799,
+      "start_ts": "18:06",
+      "end_ts": "18:09",
+      "raw_text": "كل يوم نعمل هكا وحيد كاسكروت كفتاجي عنده",
+      "is_tag": false,
+      "speaker_change": true
+    },
+    {
+      "id": 333,
+      "start_ms": 1089799,
+      "end_ms": 1092240,
+      "start_ts": "18:09",
+      "end_ts": "18:12",
+      "raw_text": "تسطيره ما فماش",
+      "is_tag": false,
+      "speaker_change": false
+    },
+    {
+      "id": 334,
+      "start_ms": 1092240,
+      "end_ms": 1095640,
+      "start_ts": "18:12",
+      "end_ts": "18:15",
+      "raw_text": "يا عاد بالسيف امورك معطله ها ساهل باش",
+      "is_tag": false,
+      "speaker_change": true
+    },
+    {
+      "id": 335,
+      "start_ms": 1095640,
+      "end_ms": 1097480,
+      "start_ts": "18:15",
+      "end_ts": "18:17",
+      "raw_text": "يحوك فيك",
+      "is_tag": false,
+      "speaker_change": false
+    },
+    {
+      "id": 336,
+      "start_ms": 1097480,
+      "end_ms": 1101440,
+      "start_ts": "18:17",
+      "end_ts": "18:21",
+      "raw_text": "اسمع منه هكا ما عادش تاكل في حانوتك",
+      "is_tag": false,
+      "speaker_change": false
+    },
+    {
+      "id": 337,
+      "start_ms": 1101440,
+      "end_ms": 1105200,
+      "start_ts": "18:21",
+      "end_ts": "18:25",
+      "raw_text": "تبداش كعب زيتون لا",
+      "is_tag": false,
+      "speaker_change": false
+    },
+    {
+      "id": 338,
+      "start_ms": 1105200,
+      "end_ms": 1107159,
+      "start_ts": "18:25",
+      "end_ts": "18:27",
+      "raw_text": "يا لطيف",
+      "is_tag": false,
+      "speaker_change": false
+    },
+    {
+      "id": 339,
+      "start_ms": 1107159,
+      "end_ms": 1110159,
+      "start_ts": "18:27",
+      "end_ts": "18:30",
+      "raw_text": "والتسطيره",
+      "is_tag": false,
+      "speaker_change": false
+    },
+    {
+      "id": 340,
+      "start_ms": 1110320,
+      "end_ms": 1114919,
+      "start_ts": "18:30",
+      "end_ts": "18:34",
+      "raw_text": "ا سيت الراجل فوق الساح",
+      "is_tag": false,
+      "speaker_change": false
+    },
+    {
+      "id": 341,
+      "start_ms": 1114919,
+      "end_ms": 1119640,
+      "start_ts": "18:34",
+      "end_ts": "18:39",
+      "raw_text": "وعلى السعدي روجند بالبرد",
+      "is_tag": false,
+      "speaker_change": false
+    },
+    {
+      "id": 342,
+      "start_ms": 1119640,
+      "end_ms": 1123559,
+      "start_ts": "18:39",
+      "end_ts": "18:43",
+      "raw_text": "اوه ما فم شيء",
+      "is_tag": false,
+      "speaker_change": false
+    },
+    {
+      "id": 343,
+      "start_ms": 1124880,
+      "end_ms": 1127919,
+      "start_ts": "18:44",
+      "end_ts": "18:47",
+      "raw_text": "اه اسوعي",
+      "is_tag": false,
+      "speaker_change": false
+    },
+    {
+      "id": 344,
+      "start_ms": 1127919,
+      "end_ms": 1129679,
+      "start_ts": "18:47",
+      "end_ts": "18:49",
+      "raw_text": "يا اسبوعي",
+      "is_tag": false,
+      "speaker_change": false
+    },
+    {
+      "id": 345,
+      "start_ms": 1129679,
+      "end_ms": 1133640,
+      "start_ts": "18:49",
+      "end_ts": "18:53",
+      "raw_text": "ما فم شيء راهو",
+      "is_tag": false,
+      "speaker_change": false
+    },
+    {
+      "id": 346,
+      "start_ms": 1134600,
+      "end_ms": 1136360,
+      "start_ts": "18:54",
+      "end_ts": "18:56",
+      "raw_text": "بيه",
+      "is_tag": false,
+      "speaker_change": false
+    },
+    {
+      "id": 347,
+      "start_ms": 1136360,
+      "end_ms": 1139760,
+      "start_ts": "18:56",
+      "end_ts": "18:59",
+      "raw_text": "سم بطه",
+      "is_tag": false,
+      "speaker_change": false
+    },
+    {
+      "id": 348,
+      "start_ms": 1143600,
+      "end_ms": 1146600,
+      "start_ts": "19:03",
+      "end_ts": "19:06",
+      "raw_text": "احنا",
+      "is_tag": false,
+      "speaker_change": false
+    },
+    {
+      "id": 349,
+      "start_ms": 1147039,
+      "end_ms": 1150679,
+      "start_ts": "19:07",
+      "end_ts": "19:10",
+      "raw_text": "ايش بك ما كلمتش من قبيله سامحني سبعون",
+      "is_tag": false,
+      "speaker_change": true
+    },
+    {
+      "id": 350,
+      "start_ms": 1150679,
+      "end_ms": 1152280,
+      "start_ts": "19:10",
+      "end_ts": "19:12",
+      "raw_text": "بالريح ما سمعتكش",
+      "is_tag": false,
+      "speaker_change": false
+    },
+    {
+      "id": 351,
+      "start_ms": 1152280,
+      "end_ms": 1157039,
+      "start_ts": "19:12",
+      "end_ts": "19:17",
+      "raw_text": "ريح هو ريح وسكت هو شرط طيرني انا والقصعه",
+      "is_tag": false,
+      "speaker_change": true
+    },
+    {
+      "id": 352,
+      "start_ms": 1157039,
+      "end_ms": 1160360,
+      "start_ts": "19:17",
+      "end_ts": "19:20",
+      "raw_text": "حقتكم مرغوفه هكك بالسيركم برا شوف",
+      "is_tag": false,
+      "speaker_change": false
+    },
+    {
+      "id": 353,
+      "start_ms": 1160360,
+      "end_ms": 1162080,
+      "start_ts": "19:20",
+      "end_ts": "19:22",
+      "raw_text": "التصويره رجعت برا",
+      "is_tag": false,
+      "speaker_change": false
+    },
+    {
+      "id": 354,
+      "start_ms": 1162080,
+      "end_ms": 1166320,
+      "start_ts": "19:22",
+      "end_ts": "19:26",
+      "raw_text": "ت برك كنت نشوف ما لقيت حت شي",
+      "is_tag": false,
+      "speaker_change": true
+    },
+    {
+      "id": 355,
+      "start_ms": 1166320,
+      "end_ms": 1167880,
+      "start_ts": "19:26",
+      "end_ts": "19:27",
+      "raw_text": "برز تثبت",
+      "is_tag": false,
+      "speaker_change": true
+    },
+    {
+      "id": 356,
+      "start_ms": 1167880,
+      "end_ms": 1170880,
+      "start_ts": "19:27",
+      "end_ts": "19:30",
+      "raw_text": "لا لا ما تساعدنيش تحب تعبت",
+      "is_tag": false,
+      "speaker_change": true
+    },
+    {
+      "id": 357,
+      "start_ms": 1170880,
+      "end_ms": 1172240,
+      "start_ts": "19:30",
+      "end_ts": "19:32",
+      "raw_text": "صبروني عايشك",
+      "is_tag": false,
+      "speaker_change": false
+    },
+    {
+      "id": 358,
+      "start_ms": 1172240,
+      "end_ms": 1175480,
+      "start_ts": "19:32",
+      "end_ts": "19:35",
+      "raw_text": "يا اخوي استح اطلع اطلع [صراخ] ياسر",
+      "is_tag": false,
+      "speaker_change": true
+    },
+    {
+      "id": 359,
+      "start_ms": 1175480,
+      "end_ms": 1180480,
+      "start_ts": "19:35",
+      "end_ts": "19:40",
+      "raw_text": "بربي يا سبعون شكون عندينا غير",
+      "is_tag": false,
+      "speaker_change": true
+    },
+    {
+      "id": 360,
+      "start_ms": 1184679,
+      "end_ms": 1187600,
+      "start_ts": "19:44",
+      "end_ts": "19:47",
+      "raw_text": "خاله رجعت لي ت واللغه",
+      "is_tag": false,
+      "speaker_change": false
+    },
+    {
+      "id": 361,
+      "start_ms": 1187600,
+      "end_ms": 1190600,
+      "start_ts": "19:47",
+      "end_ts": "19:50",
+      "raw_text": "عل",
+      "is_tag": false,
+      "speaker_change": false
+    },
+    {
+      "id": 362,
+      "start_ms": 1190640,
+      "end_ms": 1195600,
+      "start_ts": "19:50",
+      "end_ts": "19:55",
+      "raw_text": "ردي بالك على روحك هاني مش نشوف",
+      "is_tag": false,
+      "speaker_change": true
+    },
+    {
+      "id": 363,
+      "start_ms": 1195600,
+      "end_ms": 1199559,
+      "start_ts": "19:55",
+      "end_ts": "19:59",
+      "raw_text": "تعرف شكون معطلتك في دارك",
+      "is_tag": false,
+      "speaker_change": true
+    },
+    {
+      "id": 364,
+      "start_ms": 1199559,
+      "end_ms": 1204520,
+      "start_ts": "19:59",
+      "end_ts": "20:04",
+      "raw_text": "شنو باش تقولي حماتي",
+      "is_tag": false,
+      "speaker_change": false
+    },
+    {
+      "id": 365,
+      "start_ms": 1205000,
+      "end_ms": 1209159,
+      "start_ts": "20:05",
+      "end_ts": "20:09",
+      "raw_text": "امبوسيبل المراه ناس طيبه شويه فوعه اما",
+      "is_tag": false,
+      "speaker_change": false
+    },
+    {
+      "id": 366,
+      "start_ms": 1209159,
+      "end_ms": 1212400,
+      "start_ts": "20:09",
+      "end_ts": "20:12",
+      "raw_text": "قلبها ابيض انا نقوللك",
+      "is_tag": false,
+      "speaker_change": false
+    },
+    {
+      "id": 367,
+      "start_ms": 1212400,
+      "end_ms": 1216600,
+      "start_ts": "20:12",
+      "end_ts": "20:16",
+      "raw_text": "الاشياء هذه ما تعديت عل فما ناس ما",
+      "is_tag": false,
+      "speaker_change": false
+    },
+    {
+      "id": 368,
+      "start_ms": 1216600,
+      "end_ms": 1220480,
+      "start_ts": "20:16",
+      "end_ts": "20:20",
+      "raw_text": "تجيبهاش فيهم وجيوني قالولو لي اعمل واعمل",
+      "is_tag": false,
+      "speaker_change": false
+    },
+    {
+      "id": 369,
+      "start_ms": 1220480,
+      "end_ms": 1222640,
+      "start_ts": "20:20",
+      "end_ts": "20:22",
+      "raw_text": "وزيد اعمل واعمل واعمل",
+      "is_tag": false,
+      "speaker_change": false
+    },
+    {
+      "id": 370,
+      "start_ms": 1222640,
+      "end_ms": 1226600,
+      "start_ts": "20:22",
+      "end_ts": "20:26",
+      "raw_text": "والله ك تجي تشوف يظهرلي عندك الحق انت",
+      "is_tag": false,
+      "speaker_change": true
+    },
+    {
+      "id": 371,
+      "start_ms": 1226600,
+      "end_ms": 1229280,
+      "start_ts": "20:26",
+      "end_ts": "20:29",
+      "raw_text": "اكثرش مني انا شكون قال نهار من نهارات",
+      "is_tag": false,
+      "speaker_change": false
+    },
+    {
+      "id": 372,
+      "start_ms": 1229280,
+      "end_ms": 1232240,
+      "start_ts": "20:29",
+      "end_ts": "20:32",
+      "raw_text": "باش نجيب حداك وتقرا لي الفنجان هنا جيران",
+      "is_tag": false,
+      "speaker_change": false
+    },
+    {
+      "id": 373,
+      "start_ms": 1232240,
+      "end_ms": 1233919,
+      "start_ts": "20:32",
+      "end_ts": "20:33",
+      "raw_text": "تو تبارك الله قديش من عام",
+      "is_tag": false,
+      "speaker_change": false
+    },
+    {
+      "id": 374,
+      "start_ms": 1233919,
+      "end_ms": 1236120,
+      "start_ts": "20:33",
+      "end_ts": "20:36",
+      "raw_text": "تبارك الله مديده",
+      "is_tag": false,
+      "speaker_change": true
+    },
+    {
+      "id": 375,
+      "start_ms": 1236120,
+      "end_ms": 1238840,
+      "start_ts": "20:36",
+      "end_ts": "20:38",
+      "raw_text": "لعمرها صارت بيناتنا كلمه اعوذ",
+      "is_tag": false,
+      "speaker_change": true
+    },
+    {
+      "id": 376,
+      "start_ms": 1238840,
+      "end_ms": 1242960,
+      "start_ts": "20:38",
+      "end_ts": "20:42",
+      "raw_text": "القدر هو الكل الحمد لله الفاده في الكلمه",
+      "is_tag": false,
+      "speaker_change": false
+    },
+    {
+      "id": 377,
+      "start_ms": 1242960,
+      "end_ms": 1248200,
+      "start_ts": "20:42",
+      "end_ts": "20:48",
+      "raw_text": "الطيبه وصحه البدن يعطيك الصحه يا جنات",
+      "is_tag": false,
+      "speaker_change": false
+    },
+    {
+      "id": 378,
+      "start_ms": 1248200,
+      "end_ms": 1254080,
+      "start_ts": "20:48",
+      "end_ts": "20:54",
+      "raw_text": "وعلى ذكر صحه البدن اشنا في حكايه الشوفاج",
+      "is_tag": false,
+      "speaker_change": false
+    },
+    {
+      "id": 379,
+      "start_ms": 1258120,
+      "end_ms": 1261320,
+      "start_ts": "20:58",
+      "end_ts": "21:01",
+      "raw_text": "يا اسبوعي ارجع ارجع شويه كيف ما كنت",
+      "is_tag": false,
+      "speaker_change": false
+    },
+    {
+      "id": 380,
+      "start_ms": 1261320,
+      "end_ms": 1264679,
+      "start_ts": "21:01",
+      "end_ts": "21:04",
+      "raw_text": "الساعه التصويره جيت وبعد مشيت",
+      "is_tag": false,
+      "speaker_change": false
+    },
+    {
+      "id": 381,
+      "start_ms": 1264679,
+      "end_ms": 1266600,
+      "start_ts": "21:04",
+      "end_ts": "21:06",
+      "raw_text": "على زات",
+      "is_tag": false,
+      "speaker_change": false
+    },
+    {
+      "id": 382,
+      "start_ms": 1266600,
+      "end_ms": 1270000,
+      "start_ts": "21:06",
+      "end_ts": "21:10",
+      "raw_text": "انت ماك تعرفني ما تفرش كيف شت بالعربي",
+      "is_tag": false,
+      "speaker_change": true
+    },
+    {
+      "id": 383,
+      "start_ms": 1270000,
+      "end_ms": 1276000,
+      "start_ts": "21:10",
+      "end_ts": "21:16",
+      "raw_text": "ايه شويه خسره برا شوف",
+      "is_tag": false,
+      "speaker_change": false
+    },
+    {
+      "id": 384,
+      "start_ms": 1276000,
+      "end_ms": 1278720,
+      "start_ts": "21:16",
+      "end_ts": "21:18",
+      "raw_text": "ذاك علاش انا ما نحبش نطيح القدر مع جيران",
+      "is_tag": false,
+      "speaker_change": true
+    },
+    {
+      "id": 385,
+      "start_ms": 1278720,
+      "end_ms": 1281080,
+      "start_ts": "21:18",
+      "end_ts": "21:21",
+      "raw_text": "على خاطر دوما يتحلوا في الحديد تجي حكايه",
+      "is_tag": false,
+      "speaker_change": false
+    },
+    {
+      "id": 386,
+      "start_ms": 1281080,
+      "end_ms": 1283799,
+      "start_ts": "21:21",
+      "end_ts": "21:23",
+      "raw_text": "الفلوس يا اخي مخك كان في الفلوسه ما",
+      "is_tag": false,
+      "speaker_change": false
+    },
+    {
+      "id": 387,
+      "start_ms": 1283799,
+      "end_ms": 1286159,
+      "start_ts": "21:23",
+      "end_ts": "21:26",
+      "raw_text": "قلتلكش يخلصوا على 36 شهر",
+      "is_tag": false,
+      "speaker_change": false
+    },
+    {
+      "id": 388,
+      "start_ms": 1286159,
+      "end_ms": 1288200,
+      "start_ts": "21:26",
+      "end_ts": "21:28",
+      "raw_text": "لا معناها لا",
+      "is_tag": false,
+      "speaker_change": true
+    },
+    {
+      "id": 389,
+      "start_ms": 1288200,
+      "end_ms": 1292720,
+      "start_ts": "21:28",
+      "end_ts": "21:32",
+      "raw_text": "باهي حتى نلقاو حل وحدنا",
+      "is_tag": false,
+      "speaker_change": true
+    },
+    {
+      "id": 390,
+      "start_ms": 1294919,
+      "end_ms": 1297960,
+      "start_ts": "21:34",
+      "end_ts": "21:37",
+      "raw_text": "بربي قول لي قديش يلزمك على تقشقش لحناك",
+      "is_tag": false,
+      "speaker_change": false
+    },
+    {
+      "id": 391,
+      "start_ms": 1297960,
+      "end_ms": 1302559,
+      "start_ts": "21:37",
+      "end_ts": "21:42",
+      "raw_text": "اع بكري لحاتلك ك نلحق عيني نشرمها انا",
+      "is_tag": false,
+      "speaker_change": false
+    },
+    {
+      "id": 392,
+      "start_ms": 1302559,
+      "end_ms": 1307080,
+      "start_ts": "21:42",
+      "end_ts": "21:47",
+      "raw_text": "الناس عل هك بالصف شكون وشكون يا خلطي على",
+      "is_tag": false,
+      "speaker_change": false
+    },
+    {
+      "id": 393,
+      "start_ms": 1307080,
+      "end_ms": 1310960,
+      "start_ts": "21:47",
+      "end_ts": "21:50",
+      "raw_text": "تقشقيشه من تشقشقاق تشقيقه من تشقاق تفك",
+      "is_tag": false,
+      "speaker_change": false
+    },
+    {
+      "id": 394,
+      "start_ms": 1310960,
+      "end_ms": 1312440,
+      "start_ts": "21:50",
+      "end_ts": "21:52",
+      "raw_text": "عل على رونديفو معايا",
+      "is_tag": false,
+      "speaker_change": false
+    },
+    {
+      "id": 395,
+      "start_ms": 1312440,
+      "end_ms": 1315880,
+      "start_ts": "21:52",
+      "end_ts": "21:55",
+      "raw_text": "علاش هذا الكل باش تعمرهم على حماواتهم",
+      "is_tag": false,
+      "speaker_change": true
+    },
+    {
+      "id": 396,
+      "start_ms": 1315880,
+      "end_ms": 1319640,
+      "start_ts": "21:55",
+      "end_ts": "21:59",
+      "raw_text": "ولا باش تجبدهم في الشبوك مع جيرانهم اسمع",
+      "is_tag": false,
+      "speaker_change": false
+    },
+    {
+      "id": 397,
+      "start_ms": 1319640,
+      "end_ms": 1322640,
+      "start_ts": "21:59",
+      "end_ts": "22:02",
+      "raw_text": "علاش ما تجينيش كل شهر مره نقال لك بختك",
+      "is_tag": false,
+      "speaker_change": false
+    },
+    {
+      "id": 398,
+      "start_ms": 1322640,
+      "end_ms": 1326919,
+      "start_ts": "22:02",
+      "end_ts": "22:06",
+      "raw_text": "بلاش تو بعد 36 شهر يخلص الشوف يا نانا",
+      "is_tag": false,
+      "speaker_change": false
+    },
+    {
+      "id": 399,
+      "start_ms": 1326919,
+      "end_ms": 1327600,
+      "start_ts": "22:06",
+      "end_ts": "22:07",
+      "raw_text": "شريني",
+      "is_tag": false,
+      "speaker_change": false
+    },
+    {
+      "id": 400,
+      "start_ms": 1327600,
+      "end_ms": 1328200,
+      "start_ts": "22:07",
+      "end_ts": "22:08",
+      "raw_text": "ايش بيه",
+      "is_tag": false,
+      "speaker_change": true
+    },
+    {
+      "id": 401,
+      "start_ms": 1328200,
+      "end_ms": 1332640,
+      "start_ts": "22:08",
+      "end_ts": "22:12",
+      "raw_text": "يا نانا شريني يا نانا اسبوعي يا ناناش",
+      "is_tag": false,
+      "speaker_change": true
+    },
+    {
+      "id": 402,
+      "start_ms": 1332640,
+      "end_ms": 1335720,
+      "start_ts": "22:12",
+      "end_ts": "22:15",
+      "raw_text": "اسبوعي يا بيه اسبوعي يا انت",
+      "is_tag": false,
+      "speaker_change": true
+    },
+    {
+      "id": 403,
+      "start_ms": 1335720,
+      "end_ms": 1339200,
+      "start_ts": "22:15",
+      "end_ts": "22:19",
+      "raw_text": "طلع بش قدامنا القسعه بتاع تلبزتنا",
+      "is_tag": false,
+      "speaker_change": true
+    },
+    {
+      "id": 404,
+      "start_ms": 1339200,
+      "end_ms": 1342600,
+      "start_ts": "22:19",
+      "end_ts": "22:22",
+      "raw_text": "يا اخي ايش بيه يا اخي طاح من فوق السطح",
+      "is_tag": false,
+      "speaker_change": true
+    },
+    {
+      "id": 405,
+      "start_ms": 1342600,
+      "end_ms": 1344730,
+      "start_ts": "22:22",
+      "end_ts": "22:24",
+      "raw_text": "يالا [صراخ]",
+      "is_tag": false,
+      "speaker_change": false
+    },
+    {
+      "id": 406,
+      "start_ms": 1344730,
+      "end_ms": 1346000,
+      "start_ts": "22:24",
+      "end_ts": "22:26",
+      "raw_text": "[ضحك]",
+      "is_tag": true,
+      "speaker_change": false
+    },
+    {
+      "id": 407,
+      "start_ms": 1346000,
+      "end_ms": 1348120,
+      "start_ts": "22:26",
+      "end_ts": "22:28",
+      "raw_text": "بسم الله عليك بسم الله ولدي بسم الله",
+      "is_tag": false,
+      "speaker_change": false
+    },
+    {
+      "id": 408,
+      "start_ms": 1348120,
+      "end_ms": 1351000,
+      "start_ts": "22:28",
+      "end_ts": "22:31",
+      "raw_text": "عليك بسم الله",
+      "is_tag": false,
+      "speaker_change": false
+    },
+    {
+      "id": 409,
+      "start_ms": 1351000,
+      "end_ms": 1352559,
+      "start_ts": "22:31",
+      "end_ts": "22:32",
+      "raw_text": "بابا",
+      "is_tag": false,
+      "speaker_change": true
+    },
+    {
+      "id": 410,
+      "start_ms": 1352559,
+      "end_ms": 1356440,
+      "start_ts": "22:32",
+      "end_ts": "22:36",
+      "raw_text": "مازال راسك وجع فيك مازال اخويا مازال",
+      "is_tag": false,
+      "speaker_change": false
+    },
+    {
+      "id": 411,
+      "start_ms": 1356440,
+      "end_ms": 1359559,
+      "start_ts": "22:36",
+      "end_ts": "22:39",
+      "raw_text": "ها يا سيدي افرقوا علينا الحظ",
+      "is_tag": false,
+      "speaker_change": false
+    },
+    {
+      "id": 412,
+      "start_ms": 1359559,
+      "end_ms": 1361320,
+      "start_ts": "22:39",
+      "end_ts": "22:41",
+      "raw_text": "السركف",
+      "is_tag": false,
+      "speaker_change": false
+    },
+    {
+      "id": 413,
+      "start_ms": 1361320,
+      "end_ms": 1364200,
+      "start_ts": "22:41",
+      "end_ts": "22:44",
+      "raw_text": "هايا ما صار شي تجموا تمشيوا الا فاطمه",
+      "is_tag": false,
+      "speaker_change": false
+    },
+    {
+      "id": 414,
+      "start_ms": 1364200,
+      "end_ms": 1367240,
+      "start_ts": "22:44",
+      "end_ts": "22:47",
+      "raw_text": "الا اماني ما عندكمش ما تراجعوا ها",
+      "is_tag": false,
+      "speaker_change": false
+    },
+    {
+      "id": 415,
+      "start_ms": 1367240,
+      "end_ms": 1370720,
+      "start_ts": "22:47",
+      "end_ts": "22:50",
+      "raw_text": "سامحوني مال",
+      "is_tag": false,
+      "speaker_change": false
+    },
+    {
+      "id": 416,
+      "start_ms": 1372960,
+      "end_ms": 1379559,
+      "start_ts": "22:52",
+      "end_ts": "22:59",
+      "raw_text": "انا جنات قلت راهو شيص تجموا تمشيوا",
+      "is_tag": false,
+      "speaker_change": true
+    },
+    {
+      "id": 417,
+      "start_ms": 1380880,
+      "end_ms": 1382520,
+      "start_ts": "23:00",
+      "end_ts": "23:02",
+      "raw_text": "اه لا تحبوا تقعدوا بيان سير اقعدوا على",
+      "is_tag": false,
+      "speaker_change": true
+    },
+    {
+      "id": 418,
+      "start_ms": 1382520,
+      "end_ms": 1387279,
+      "start_ts": "23:02",
+      "end_ts": "23:07",
+      "raw_text": "رواحكم ليه لا خلينا الدار وحدها عزه",
+      "is_tag": false,
+      "speaker_change": false
+    },
+    {
+      "id": 419,
+      "start_ms": 1387279,
+      "end_ms": 1389799,
+      "start_ts": "23:07",
+      "end_ts": "23:09",
+      "raw_text": "هيخلي الراجل يرتاح",
+      "is_tag": false,
+      "speaker_change": false
+    },
+    {
+      "id": 420,
+      "start_ms": 1389799,
+      "end_ms": 1392799,
+      "start_ts": "23:09",
+      "end_ts": "23:12",
+      "raw_text": "اخت",
+      "is_tag": false,
+      "speaker_change": false
+    },
+    {
+      "id": 421,
+      "start_ms": 1392840,
+      "end_ms": 1395960,
+      "start_ts": "23:12",
+      "end_ts": "23:15",
+      "raw_text": "الكل مني سامحني اسبوعي ان شاء الله ما",
+      "is_tag": false,
+      "speaker_change": true
+    },
+    {
+      "id": 422,
+      "start_ms": 1395960,
+      "end_ms": 1403960,
+      "start_ts": "23:15",
+      "end_ts": "23:23",
+      "raw_text": "عندك سو عز يا مش هروح بره روح بره",
+      "is_tag": false,
+      "speaker_change": false
+    },
+    {
+      "id": 423,
+      "start_ms": 1406080,
+      "end_ms": 1410240,
+      "start_ts": "23:26",
+      "end_ts": "23:30",
+      "raw_text": "بسم الله بسم الله عليكزبطني",
+      "is_tag": false,
+      "speaker_change": true
+    },
+    {
+      "id": 424,
+      "start_ms": 1411200,
+      "end_ms": 1412960,
+      "start_ts": "23:31",
+      "end_ts": "23:32",
+      "raw_text": "مره في ساعه اغسل فمك ويديك بالماء",
+      "is_tag": false,
+      "speaker_change": false
+    },
+    {
+      "id": 425,
+      "start_ms": 1412960,
+      "end_ms": 1415320,
+      "start_ts": "23:32",
+      "end_ts": "23:35",
+      "raw_text": "والصابون",
+      "is_tag": false,
+      "speaker_change": false
+    },
+    {
+      "id": 426,
+      "start_ms": 1418760,
+      "end_ms": 1421400,
+      "start_ts": "23:38",
+      "end_ts": "23:41",
+      "raw_text": "يا مي يا ميمتي على ولدي",
+      "is_tag": false,
+      "speaker_change": false
+    },
+    {
+      "id": 427,
+      "start_ms": 1421400,
+      "end_ms": 1424641,
+      "start_ts": "23:41",
+      "end_ts": "23:44",
+      "raw_text": "يا ميمتي على ولدي مازال جامد يا وخيان",
+      "is_tag": false,
+      "speaker_change": true
+    },
+    {
+      "id": 428,
+      "start_ms": 1424641,
+      "end_ms": 1425480,
+      "start_ts": "23:44",
+      "end_ts": "23:45",
+      "raw_text": "[بكاء]",
+      "is_tag": true,
+      "speaker_change": false
+    },
+    {
+      "id": 429,
+      "start_ms": 1425480,
+      "end_ms": 1427159,
+      "start_ts": "23:45",
+      "end_ts": "23:47",
+      "raw_text": "بسم الله على ولدي اسم الله",
+      "is_tag": false,
+      "speaker_change": false
+    },
+    {
+      "id": 430,
+      "start_ms": 1427159,
+      "end_ms": 1429720,
+      "start_ts": "23:47",
+      "end_ts": "23:49",
+      "raw_text": "بالله العظيم ولينا كراكوز في ه الدار ت",
+      "is_tag": false,
+      "speaker_change": true
+    },
+    {
+      "id": 431,
+      "start_ms": 1429720,
+      "end_ms": 1432640,
+      "start_ts": "23:49",
+      "end_ts": "23:52",
+      "raw_text": "هوك يمثل عليكم وتوما كلكم غطفين معه تو",
+      "is_tag": false,
+      "speaker_change": false
+    },
+    {
+      "id": 432,
+      "start_ms": 1432640,
+      "end_ms": 1435159,
+      "start_ts": "23:52",
+      "end_ts": "23:55",
+      "raw_text": "بربي كان اسمع واحد يقول بالحق هذايا طاح",
+      "is_tag": false,
+      "speaker_change": false
+    },
+    {
+      "id": 433,
+      "start_ms": 1435159,
+      "end_ms": 1438400,
+      "start_ts": "23:55",
+      "end_ts": "23:58",
+      "raw_text": "من السطح و شن هي الحكايه",
+      "is_tag": false,
+      "speaker_change": false
+    },
+    {
+      "id": 434,
+      "start_ms": 1438400,
+      "end_ms": 1441640,
+      "start_ts": "23:58",
+      "end_ts": "24:01",
+      "raw_text": "الكابل اع لونتين تلهوتلوله في سقيه تصلب",
+      "is_tag": false,
+      "speaker_change": false
+    },
+    {
+      "id": 435,
+      "start_ms": 1441640,
+      "end_ms": 1445039,
+      "start_ts": "24:01",
+      "end_ts": "24:05",
+      "raw_text": "على القصعه وتعرف فوق منها ا",
+      "is_tag": false,
+      "speaker_change": false
+    },
+    {
+      "id": 436,
+      "start_ms": 1445039,
+      "end_ms": 1447960,
+      "start_ts": "24:05",
+      "end_ts": "24:07",
+      "raw_text": "يا سليمانيز اخت اخوك وقول الحمد لله جا",
+      "is_tag": false,
+      "speaker_change": true
+    },
+    {
+      "id": 437,
+      "start_ms": 1447960,
+      "end_ms": 1453200,
+      "start_ts": "24:07",
+      "end_ts": "24:13",
+      "raw_text": "لابس الكاس ماكش تسمع فيه ينين بالوجيعه",
+      "is_tag": false,
+      "speaker_change": false
+    },
+    {
+      "id": 438,
+      "start_ms": 1453919,
+      "end_ms": 1457320,
+      "start_ts": "24:13",
+      "end_ts": "24:17",
+      "raw_text": "هذاك راس يوجع فيه على خاطر قعدنا ساعه",
+      "is_tag": false,
+      "speaker_change": false
+    },
+    {
+      "id": 439,
+      "start_ms": 1457320,
+      "end_ms": 1460960,
+      "start_ts": "24:17",
+      "end_ts": "24:20",
+      "raw_text": "كامله وحنا نفارعوا في الكاسك باش قلعناه",
+      "is_tag": false,
+      "speaker_change": false
+    },
+    {
+      "id": 440,
+      "start_ms": 1460960,
+      "end_ms": 1464279,
+      "start_ts": "24:20",
+      "end_ts": "24:24",
+      "raw_text": "من فوق راسليم",
+      "is_tag": false,
+      "speaker_change": false
+    },
+    {
+      "id": 441,
+      "start_ms": 1465080,
+      "end_ms": 1470159,
+      "start_ts": "24:25",
+      "end_ts": "24:30",
+      "raw_text": "زينب انت ماني تعرفت على واحد",
+      "is_tag": false,
+      "speaker_change": false
+    },
+    {
+      "id": 442,
+      "start_ms": 1470159,
+      "end_ms": 1474039,
+      "start_ts": "24:30",
+      "end_ts": "24:34",
+      "raw_text": "يا مرحبا مبروك ان شاء اللهنا",
+      "is_tag": false,
+      "speaker_change": true
+    },
+    {
+      "id": 443,
+      "start_ms": 1474039,
+      "end_ms": 1476919,
+      "start_ts": "24:34",
+      "end_ts": "24:36",
+      "raw_text": "يعيشك يبارك فيك فضيله",
+      "is_tag": false,
+      "speaker_change": true
+    },
+    {
+      "id": 444,
+      "start_ms": 1476919,
+      "end_ms": 1482039,
+      "start_ts": "24:36",
+      "end_ts": "24:42",
+      "raw_text": "من المره هذه سي سيريو هو الليدلي بابوشك",
+      "is_tag": false,
+      "speaker_change": false
+    },
+    {
+      "id": 445,
+      "start_ms": 1482039,
+      "end_ms": 1484880,
+      "start_ts": "24:42",
+      "end_ts": "24:44",
+      "raw_text": "انت علاش هكا يا عمي بربي علاش ماك تعرف",
+      "is_tag": false,
+      "speaker_change": false
+    },
+    {
+      "id": 446,
+      "start_ms": 1484880,
+      "end_ms": 1488159,
+      "start_ts": "24:44",
+      "end_ts": "24:48",
+      "raw_text": "سليمان ما يحبش الكلابستومون",
+      "is_tag": false,
+      "speaker_change": false
+    },
+    {
+      "id": 447,
+      "start_ms": 1488159,
+      "end_ms": 1491760,
+      "start_ts": "24:48",
+      "end_ts": "24:51",
+      "raw_text": "على خاطر حسين باش يتعديلي بعد شويه باش",
+      "is_tag": false,
+      "speaker_change": false
+    },
+    {
+      "id": 448,
+      "start_ms": 1491760,
+      "end_ms": 1494919,
+      "start_ts": "24:51",
+      "end_ts": "24:54",
+      "raw_text": "يخرجني من هوني الوغ قلت فين باش نخليها",
+      "is_tag": false,
+      "speaker_change": false
+    },
+    {
+      "id": 449,
+      "start_ms": 1494919,
+      "end_ms": 1498120,
+      "start_ts": "24:54",
+      "end_ts": "24:58",
+      "raw_text": "بابوشكا فين باش نخليها بابوشكه",
+      "is_tag": false,
+      "speaker_change": false
+    },
+    {
+      "id": 450,
+      "start_ms": 1498120,
+      "end_ms": 1501480,
+      "start_ts": "24:58",
+      "end_ts": "25:01",
+      "raw_text": "لا مانيش موافق وبوانبا",
+      "is_tag": false,
+      "speaker_change": true
+    },
+    {
+      "id": 451,
+      "start_ms": 1501480,
+      "end_ms": 1505207,
+      "start_ts": "25:01",
+      "end_ts": "25:05",
+      "raw_text": "فين زعما باش نخليها بابوشكه",
+      "is_tag": false,
+      "speaker_change": true
+    },
+    {
+      "id": 452,
+      "start_ms": 1505207,
+      "end_ms": 1506440,
+      "start_ts": "25:05",
+      "end_ts": "25:06",
+      "raw_text": "[أصوات شخير]",
+      "is_tag": true,
+      "speaker_change": false
+    },
+    {
+      "id": 453,
+      "start_ms": 1506440,
+      "end_ms": 1509600,
+      "start_ts": "25:06",
+      "end_ts": "25:09",
+      "raw_text": "تحب تخليها عندي وترجع اليوم تهز ميساش",
+      "is_tag": false,
+      "speaker_change": false
+    },
+    {
+      "id": 454,
+      "start_ms": 1509600,
+      "end_ms": 1512039,
+      "start_ts": "25:09",
+      "end_ts": "25:12",
+      "raw_text": "واذا كان ز تحب تخليها تبات في الاستديو",
+      "is_tag": false,
+      "speaker_change": false
+    },
+    {
+      "id": 455,
+      "start_ms": 1512039,
+      "end_ms": 1517399,
+      "start_ts": "25:12",
+      "end_ts": "25:17",
+      "raw_text": "اعي ما عليك تزيد تحبيه شويه",
+      "is_tag": false,
+      "speaker_change": false
+    },
+    {
+      "id": 456,
+      "start_ms": 1517652,
+      "end_ms": 1519672,
+      "start_ts": "25:17",
+      "end_ts": "25:19",
+      "raw_text": "[صراخ]",
+      "is_tag": true,
+      "speaker_change": false
+    },
+    {
+      "id": 457,
+      "start_ms": 1528520,
+      "end_ms": 1530960,
+      "start_ts": "25:28",
+      "end_ts": "25:30",
+      "raw_text": "امان نانا ما تنساش باش عضو تقول عامل",
+      "is_tag": false,
+      "speaker_change": true
+    },
+    {
+      "id": 458,
+      "start_ms": 1530960,
+      "end_ms": 1533559,
+      "start_ts": "25:30",
+      "end_ts": "25:33",
+      "raw_text": "بيجي ماتريكس يركللنا البارابو",
+      "is_tag": false,
+      "speaker_change": false
+    },
+    {
+      "id": 459,
+      "start_ms": 1533559,
+      "end_ms": 1536240,
+      "start_ts": "25:33",
+      "end_ts": "25:36",
+      "raw_text": "انت ما تعرفوش البيجي ماتريكس هذاك داه",
+      "is_tag": false,
+      "speaker_change": true
+    },
+    {
+      "id": 460,
+      "start_ms": 1536240,
+      "end_ms": 1539480,
+      "start_ts": "25:36",
+      "end_ts": "25:39",
+      "raw_text": "فلوس يقوللك خلصوني شبيه",
+      "is_tag": false,
+      "speaker_change": false
+    },
+    {
+      "id": 461,
+      "start_ms": 1539480,
+      "end_ms": 1540880,
+      "start_ts": "25:39",
+      "end_ts": "25:40",
+      "raw_text": "هذك خدمته",
+      "is_tag": false,
+      "speaker_change": true
+    },
+    {
+      "id": 462,
+      "start_ms": 1540880,
+      "end_ms": 1545760,
+      "start_ts": "25:40",
+      "end_ts": "25:45",
+      "raw_text": "ولو و ما يقولش بالجوره والعشره",
+      "is_tag": false,
+      "speaker_change": true
+    },
+    {
+      "id": 463,
+      "start_ms": 1545760,
+      "end_ms": 1549520,
+      "start_ts": "25:45",
+      "end_ts": "25:49",
+      "raw_text": "احسن حل يركح الريح برا كل اسبوع يعاود",
+      "is_tag": false,
+      "speaker_change": false
+    },
+    {
+      "id": 464,
+      "start_ms": 1549520,
+      "end_ms": 1551360,
+      "start_ts": "25:49",
+      "end_ts": "25:51",
+      "raw_text": "يطلع يري القصق",
+      "is_tag": false,
+      "speaker_change": false
+    },
+    {
+      "id": 465,
+      "start_ms": 1551360,
+      "end_ms": 1555480,
+      "start_ts": "25:51",
+      "end_ts": "25:55",
+      "raw_text": "وه الراجل مازال مدقدق لا يا بابا فك علي",
+      "is_tag": false,
+      "speaker_change": true
+    },
+    {
+      "id": 466,
+      "start_ms": 1555480,
+      "end_ms": 1557640,
+      "start_ts": "25:55",
+      "end_ts": "25:57",
+      "raw_text": "تراسيليشي مطلوبه زاده",
+      "is_tag": false,
+      "speaker_change": false
+    },
+    {
+      "id": 467,
+      "start_ms": 1557640,
+      "end_ms": 1559480,
+      "start_ts": "25:57",
+      "end_ts": "25:59",
+      "raw_text": "دبر راسك",
+      "is_tag": false,
+      "speaker_change": true
+    },
+    {
+      "id": 468,
+      "start_ms": 1559480,
+      "end_ms": 1562919,
+      "start_ts": "25:59",
+      "end_ts": "26:02",
+      "raw_text": "انا البيجي ماتريكس منخ خلصوش والله يقعد",
+      "is_tag": false,
+      "speaker_change": false
+    },
+    {
+      "id": 469,
+      "start_ms": 1562919,
+      "end_ms": 1566799,
+      "start_ts": "26:02",
+      "end_ts": "26:06",
+      "raw_text": "البارابول ظهره كامل مقصوص",
+      "is_tag": false,
+      "speaker_change": false
+    },
+    {
+      "id": 470,
+      "start_ms": 1566799,
+      "end_ms": 1570200,
+      "start_ts": "26:06",
+      "end_ts": "26:10",
+      "raw_text": "نجم نعيش من غير تلبز انت اللي تحشش على",
+      "is_tag": false,
+      "speaker_change": false
+    },
+    {
+      "id": 471,
+      "start_ms": 1570200,
+      "end_ms": 1573840,
+      "start_ts": "26:10",
+      "end_ts": "26:13",
+      "raw_text": "المنوعات والمسلسلات",
+      "is_tag": false,
+      "speaker_change": false
+    },
+    {
+      "id": 472,
+      "start_ms": 1573840,
+      "end_ms": 1580520,
+      "start_ts": "26:13",
+      "end_ts": "26:20",
+      "raw_text": "بهي تو نتصرف اجون ايش معناها تتصرف",
+      "is_tag": false,
+      "speaker_change": true
+    },
+    {
+      "id": 473,
+      "start_ms": 1581360,
+      "end_ms": 1583440,
+      "start_ts": "26:21",
+      "end_ts": "26:23",
+      "raw_text": "اه",
+      "is_tag": false,
+      "speaker_change": false
+    },
+    {
+      "id": 474,
+      "start_ms": 1583440,
+      "end_ms": 1586399,
+      "start_ts": "26:23",
+      "end_ts": "26:26",
+      "raw_text": "شقولك نانا كان غدوه نقول عم الباجي",
+      "is_tag": false,
+      "speaker_change": false
+    },
+    {
+      "id": 475,
+      "start_ms": 1586399,
+      "end_ms": 1589320,
+      "start_ts": "26:26",
+      "end_ts": "26:29",
+      "raw_text": "ماتريكس اللي قصعه سي سليمان دارت ونوريه",
+      "is_tag": false,
+      "speaker_change": false
+    },
+    {
+      "id": 476,
+      "start_ms": 1589320,
+      "end_ms": 1592640,
+      "start_ts": "26:29",
+      "end_ts": "26:32",
+      "raw_text": "قصعتنا اكايك هيك يرجلنا القصعه وهو ماشي",
+      "is_tag": false,
+      "speaker_change": false
+    },
+    {
+      "id": 477,
+      "start_ms": 1592640,
+      "end_ms": 1595840,
+      "start_ts": "26:32",
+      "end_ts": "26:35",
+      "raw_text": "في باله قصعه صاحبه وهكك يرجله لنا من غير",
+      "is_tag": false,
+      "speaker_change": false
+    },
+    {
+      "id": 478,
+      "start_ms": 1595840,
+      "end_ms": 1597000,
+      "start_ts": "26:35",
+      "end_ts": "26:37",
+      "raw_text": "ما ياخذ فلوس",
+      "is_tag": false,
+      "speaker_change": false
+    },
+    {
+      "id": 479,
+      "start_ms": 1597000,
+      "end_ms": 1601120,
+      "start_ts": "26:37",
+      "end_ts": "26:41",
+      "raw_text": "يازم التخلويض اعك وبرا كل اسبوعي مش خاطر",
+      "is_tag": false,
+      "speaker_change": true
+    },
+    {
+      "id": 480,
+      "start_ms": 1601120,
+      "end_ms": 1603440,
+      "start_ts": "26:41",
+      "end_ts": "26:43",
+      "raw_text": "طاح مره باش يقعد يعاود يتيه",
+      "is_tag": false,
+      "speaker_change": false
+    },
+    {
+      "id": 481,
+      "start_ms": 1603440,
+      "end_ms": 1609480,
+      "start_ts": "26:43",
+      "end_ts": "26:49",
+      "raw_text": "باهي نكمل الحديد ونمشيله كيقدر علي ربي",
+      "is_tag": false,
+      "speaker_change": true
+    },
+    {
+      "id": 482,
+      "start_ms": 1610240,
+      "end_ms": 1612360,
+      "start_ts": "26:50",
+      "end_ts": "26:52",
+      "raw_text": "تفضل مرحبا",
+      "is_tag": false,
+      "speaker_change": true
+    },
+    {
+      "id": 483,
+      "start_ms": 1612360,
+      "end_ms": 1614919,
+      "start_ts": "26:52",
+      "end_ts": "26:54",
+      "raw_text": "مرحبا",
+      "is_tag": false,
+      "speaker_change": false
+    },
+    {
+      "id": 484,
+      "start_ms": 1614919,
+      "end_ms": 1619720,
+      "start_ts": "26:54",
+      "end_ts": "26:59",
+      "raw_text": "تفضل افضل اه",
+      "is_tag": false,
+      "speaker_change": false
+    },
+    {
+      "id": 485,
+      "start_ms": 1620440,
+      "end_ms": 1621880,
+      "start_ts": "27:00",
+      "end_ts": "27:01",
+      "raw_text": "تفضل حوسي",
+      "is_tag": false,
+      "speaker_change": false
+    },
+    {
+      "id": 486,
+      "start_ms": 1621880,
+      "end_ms": 1626000,
+      "start_ts": "27:01",
+      "end_ts": "27:06",
+      "raw_text": "حوسي ايش مازل فيه من حوسي هذا نقدم لكم",
+      "is_tag": false,
+      "speaker_change": true
+    },
+    {
+      "id": 487,
+      "start_ms": 1626000,
+      "end_ms": 1628720,
+      "start_ts": "27:06",
+      "end_ts": "27:08",
+      "raw_text": "حوسين تفضل",
+      "is_tag": false,
+      "speaker_change": false
+    },
+    {
+      "id": 488,
+      "start_ms": 1628720,
+      "end_ms": 1630520,
+      "start_ts": "27:08",
+      "end_ts": "27:10",
+      "raw_text": "السلام عليكم",
+      "is_tag": false,
+      "speaker_change": true
+    },
+    {
+      "id": 489,
+      "start_ms": 1630520,
+      "end_ms": 1633840,
+      "start_ts": "27:10",
+      "end_ts": "27:13",
+      "raw_text": "يا مرحبا يا مرحبا",
+      "is_tag": false,
+      "speaker_change": true
+    },
+    {
+      "id": 490,
+      "start_ms": 1633840,
+      "end_ms": 1635279,
+      "start_ts": "27:13",
+      "end_ts": "27:15",
+      "raw_text": "دكتور سليمان الابيض",
+      "is_tag": false,
+      "speaker_change": false
+    },
+    {
+      "id": 491,
+      "start_ms": 1635279,
+      "end_ms": 1636120,
+      "start_ts": "27:15",
+      "end_ts": "27:16",
+      "raw_text": "ا",
+      "is_tag": false,
+      "speaker_change": true
+    },
+    {
+      "id": 492,
+      "start_ms": 1636120,
+      "end_ms": 1639000,
+      "start_ts": "27:16",
+      "end_ts": "27:19",
+      "raw_text": "ايواكيسونيا وزيد ما يسمعش",
+      "is_tag": false,
+      "speaker_change": true
+    },
+    {
+      "id": 493,
+      "start_ms": 1639000,
+      "end_ms": 1643919,
+      "start_ts": "27:19",
+      "end_ts": "27:23",
+      "raw_text": "دكتور سليمان الابيض راجل بنت دوجه",
+      "is_tag": false,
+      "speaker_change": true
+    },
+    {
+      "id": 494,
+      "start_ms": 1643919,
+      "end_ms": 1650480,
+      "start_ts": "27:23",
+      "end_ts": "27:30",
+      "raw_text": "انت البسيكوبا انا بسيكوتيرا طبيب نفساني",
+      "is_tag": false,
+      "speaker_change": true
+    },
+    {
+      "id": 495,
+      "start_ms": 1650480,
+      "end_ms": 1654840,
+      "start_ts": "27:30",
+      "end_ts": "27:34",
+      "raw_text": "وين زينب تعرف",
+      "is_tag": false,
+      "speaker_change": false
+    },
+    {
+      "id": 496,
+      "start_ms": 1654840,
+      "end_ms": 1659120,
+      "start_ts": "27:34",
+      "end_ts": "27:39",
+      "raw_text": "وان العزوزه ام الطبيب عزوز ركبته واحل في",
+      "is_tag": false,
+      "speaker_change": false
+    },
+    {
+      "id": 497,
+      "start_ms": 1659120,
+      "end_ms": 1664480,
+      "start_ts": "27:39",
+      "end_ts": "27:44",
+      "raw_text": "ربوع كحه نقدم لك فضيله ام سي سليمان",
+      "is_tag": false,
+      "speaker_change": false
+    },
+    {
+      "id": 498,
+      "start_ms": 1664480,
+      "end_ms": 1668880,
+      "start_ts": "27:44",
+      "end_ts": "27:48",
+      "raw_text": "ا نتشرفوا نتشرفوا اقتاح",
+      "is_tag": false,
+      "speaker_change": true
+    },
+    {
+      "id": 499,
+      "start_ms": 1668880,
+      "end_ms": 1671919,
+      "start_ts": "27:48",
+      "end_ts": "27:51",
+      "raw_text": "يظهرني فضيله شفتها واقفه شويه",
+      "is_tag": false,
+      "speaker_change": true
+    },
+    {
+      "id": 500,
+      "start_ms": 1671919,
+      "end_ms": 1675120,
+      "start_ts": "27:51",
+      "end_ts": "27:55",
+      "raw_text": "ا تحب تشرب كيستيه",
+      "is_tag": false,
+      "speaker_change": true
+    },
+    {
+      "id": 501,
+      "start_ms": 1675120,
+      "end_ms": 1676679,
+      "start_ts": "27:55",
+      "end_ts": "27:56",
+      "raw_text": "احمر ولا اخضر",
+      "is_tag": false,
+      "speaker_change": false
+    },
+    {
+      "id": 502,
+      "start_ms": 1676679,
+      "end_ms": 1678640,
+      "start_ts": "27:56",
+      "end_ts": "27:58",
+      "raw_text": "ازرق باش ينحيلك الجلطين",
+      "is_tag": false,
+      "speaker_change": true
+    },
+    {
+      "id": 503,
+      "start_ms": 1678640,
+      "end_ms": 1679440,
+      "start_ts": "27:58",
+      "end_ts": "27:59",
+      "raw_text": "ها",
+      "is_tag": false,
+      "speaker_change": true
+    },
+    {
+      "id": 504,
+      "start_ms": 1679440,
+      "end_ms": 1683399,
+      "start_ts": "27:59",
+      "end_ts": "28:03",
+      "raw_text": "اخضر اخضر ومنعنع من يدين امي فضيله",
+      "is_tag": false,
+      "speaker_change": true
+    },
+    {
+      "id": 505,
+      "start_ms": 1683399,
+      "end_ms": 1686200,
+      "start_ts": "28:03",
+      "end_ts": "28:06",
+      "raw_text": "الملاح",
+      "is_tag": false,
+      "speaker_change": false
+    },
+    {
+      "id": 506,
+      "start_ms": 1686200,
+      "end_ms": 1693039,
+      "start_ts": "28:06",
+      "end_ts": "28:13",
+      "raw_text": "على خاطر الاحمر قاللي بيبي طلع الدم تفضل",
+      "is_tag": false,
+      "speaker_change": false
+    },
+    {
+      "id": 507,
+      "start_ms": 1693039,
+      "end_ms": 1693880,
+      "start_ts": "28:13",
+      "end_ts": "28:13",
+      "raw_text": "انت تفضلي",
+      "is_tag": false,
+      "speaker_change": true
+    },
+    {
+      "id": 508,
+      "start_ms": 1693880,
+      "end_ms": 1699240,
+      "start_ts": "28:13",
+      "end_ts": "28:19",
+      "raw_text": "انت ذوقه قبل كان لقيته قوي ما تشربوش",
+      "is_tag": false,
+      "speaker_change": true
+    },
+    {
+      "id": 509,
+      "start_ms": 1699240,
+      "end_ms": 1703080,
+      "start_ts": "28:19",
+      "end_ts": "28:23",
+      "raw_text": "ما يطلعش حلو ياسر على خاطر التبيبه زاده",
+      "is_tag": false,
+      "speaker_change": false
+    },
+    {
+      "id": 510,
+      "start_ms": 1703080,
+      "end_ms": 1704880,
+      "start_ts": "28:23",
+      "end_ts": "28:24",
+      "raw_text": "فقال",
+      "is_tag": false,
+      "speaker_change": false
+    },
+    {
+      "id": 511,
+      "start_ms": 1704880,
+      "end_ms": 1706039,
+      "start_ts": "28:24",
+      "end_ts": "28:26",
+      "raw_text": "السكر لا",
+      "is_tag": false,
+      "speaker_change": false
+    },
+    {
+      "id": 512,
+      "start_ms": 1706039,
+      "end_ms": 1709720,
+      "start_ts": "28:26",
+      "end_ts": "28:29",
+      "raw_text": "كان حلو نزيدوه الماء كان حلو يزيدوه",
+      "is_tag": false,
+      "speaker_change": true
+    },
+    {
+      "id": 513,
+      "start_ms": 1709720,
+      "end_ms": 1710279,
+      "start_ts": "28:29",
+      "end_ts": "28:30",
+      "raw_text": "الماء",
+      "is_tag": false,
+      "speaker_change": false
+    },
+    {
+      "id": 514,
+      "start_ms": 1710279,
+      "end_ms": 1714320,
+      "start_ts": "28:30",
+      "end_ts": "28:34",
+      "raw_text": "ايه زيت فضلك هي فاضلها مشك",
+      "is_tag": false,
+      "speaker_change": true
+    },
+    {
+      "id": 515,
+      "start_ms": 1714320,
+      "end_ms": 1717320,
+      "start_ts": "28:34",
+      "end_ts": "28:37",
+      "raw_text": "اي",
+      "is_tag": false,
+      "speaker_change": true
+    },
+    {
+      "id": 516,
+      "start_ms": 1717679,
+      "end_ms": 1722200,
+      "start_ts": "28:37",
+      "end_ts": "28:42",
+      "raw_text": "لا لا يعطيك الصحه و هايل ياسر هذا مش",
+      "is_tag": false,
+      "speaker_change": true
+    },
+    {
+      "id": 517,
+      "start_ms": 1722200,
+      "end_ms": 1725120,
+      "start_ts": "28:42",
+      "end_ts": "28:45",
+      "raw_text": "كماك الترونزيه اعك السوري",
+      "is_tag": false,
+      "speaker_change": false
+    },
+    {
+      "id": 518,
+      "start_ms": 1725120,
+      "end_ms": 1731159,
+      "start_ts": "28:45",
+      "end_ts": "28:51",
+      "raw_text": "ا تبارك الله على سبعاتك يا فذيله",
+      "is_tag": false,
+      "speaker_change": true
+    },
+    {
+      "id": 519,
+      "start_ms": 1731159,
+      "end_ms": 1734320,
+      "start_ts": "28:51",
+      "end_ts": "28:54",
+      "raw_text": "تاعك يعشق",
+      "is_tag": false,
+      "speaker_change": false
+    },
+    {
+      "id": 520,
+      "start_ms": 1735559,
+      "end_ms": 1739120,
+      "start_ts": "28:55",
+      "end_ts": "28:59",
+      "raw_text": "اي عاد يا حوسي زمنا نخرجوا بكري",
+      "is_tag": false,
+      "speaker_change": false
+    },
+    {
+      "id": 521,
+      "start_ms": 1739120,
+      "end_ms": 1741440,
+      "start_ts": "28:59",
+      "end_ts": "29:01",
+      "raw_text": "يا بنتي مازال بكري هنا قعدين انت ما",
+      "is_tag": false,
+      "speaker_change": true
+    },
+    {
+      "id": 522,
+      "start_ms": 1741440,
+      "end_ms": 1743279,
+      "start_ts": "29:01",
+      "end_ts": "29:03",
+      "raw_text": "احلاها قعيده",
+      "is_tag": false,
+      "speaker_change": false
+    },
+    {
+      "id": 523,
+      "start_ms": 1743279,
+      "end_ms": 1747600,
+      "start_ts": "29:03",
+      "end_ts": "29:07",
+      "raw_text": "انت قلت ليلزمك تروح بكري",
+      "is_tag": false,
+      "speaker_change": true
+    },
+    {
+      "id": 524,
+      "start_ms": 1747600,
+      "end_ms": 1751159,
+      "start_ts": "29:07",
+      "end_ts": "29:11",
+      "raw_text": "من جد ما يلزمنيش نقطع على حربشتي",
+      "is_tag": false,
+      "speaker_change": false
+    },
+    {
+      "id": 525,
+      "start_ms": 1751159,
+      "end_ms": 1751880,
+      "start_ts": "29:11",
+      "end_ts": "29:11",
+      "raw_text": "فلا",
+      "is_tag": false,
+      "speaker_change": true
+    },
+    {
+      "id": 526,
+      "start_ms": 1751880,
+      "end_ms": 1755399,
+      "start_ts": "29:11",
+      "end_ts": "29:15",
+      "raw_text": "ايه تعرف كيفاش ايهقولكم في بدايه ربي",
+      "is_tag": false,
+      "speaker_change": true
+    },
+    {
+      "id": 527,
+      "start_ms": 1755399,
+      "end_ms": 1756919,
+      "start_ts": "29:15",
+      "end_ts": "29:16",
+      "raw_text": "طبعا",
+      "is_tag": false,
+      "speaker_change": false
+    },
+    {
+      "id": 528,
+      "start_ms": 1756919,
+      "end_ms": 1759240,
+      "start_ts": "29:16",
+      "end_ts": "29:19",
+      "raw_text": "فين سمتيكا",
+      "is_tag": false,
+      "speaker_change": false
+    },
+    {
+      "id": 529,
+      "start_ms": 1759240,
+      "end_ms": 1760919,
+      "start_ts": "29:19",
+      "end_ts": "29:20",
+      "raw_text": "اي ياسر [ضحك]",
+      "is_tag": false,
+      "speaker_change": true
+    },
+    {
+      "id": 530,
+      "start_ms": 1760919,
+      "end_ms": 1763360,
+      "start_ts": "29:20",
+      "end_ts": "29:23",
+      "raw_text": "ما احلاها قعيده كركروا معك",
+      "is_tag": false,
+      "speaker_change": true
+    },
+    {
+      "id": 531,
+      "start_ms": 1763360,
+      "end_ms": 1765159,
+      "start_ts": "29:23",
+      "end_ts": "29:25",
+      "raw_text": "يعيشك",
+      "is_tag": false,
+      "speaker_change": true
+    },
+    {
+      "id": 532,
+      "start_ms": 1765159,
+      "end_ms": 1771195,
+      "start_ts": "29:25",
+      "end_ts": "29:31",
+      "raw_text": "ما تكركروش برشا تخافوا لا يتهرا [ضحك]",
+      "is_tag": false,
+      "speaker_change": true
+    },
+    {
+      "id": 533,
+      "start_ms": 1771640,
+      "end_ms": 1775760,
+      "start_ts": "29:31",
+      "end_ts": "29:35",
+      "raw_text": "والله غمر يا امي ربي بركه يطول في انفاسه",
+      "is_tag": false,
+      "speaker_change": true
+    },
+    {
+      "id": 534,
+      "start_ms": 1775760,
+      "end_ms": 1778679,
+      "start_ts": "29:35",
+      "end_ts": "29:38",
+      "raw_text": "للعرس",
+      "is_tag": false,
+      "speaker_change": false
+    },
+    {
+      "id": 535,
+      "start_ms": 1778679,
+      "end_ms": 1781480,
+      "start_ts": "29:38",
+      "end_ts": "29:41",
+      "raw_text": "اسمع عزه مش تقول خاطر نحبك ونموت عليك",
+      "is_tag": false,
+      "speaker_change": true
+    },
+    {
+      "id": 536,
+      "start_ms": 1781480,
+      "end_ms": 1785039,
+      "start_ts": "29:41",
+      "end_ts": "29:45",
+      "raw_text": "تقوم تخرجني في البرد ابريت تو انا ابجل",
+      "is_tag": false,
+      "speaker_change": false
+    },
+    {
+      "id": 537,
+      "start_ms": 1785039,
+      "end_ms": 1788159,
+      "start_ts": "29:45",
+      "end_ts": "29:48",
+      "raw_text": "من التلفزه والبارابول اعك اسمع [ضحك] هذه",
+      "is_tag": false,
+      "speaker_change": false
+    },
+    {
+      "id": 538,
+      "start_ms": 1788159,
+      "end_ms": 1793080,
+      "start_ts": "29:48",
+      "end_ts": "29:53",
+      "raw_text": "حكايه الصح تنساها فهمتي ولا تعبني نتغش",
+      "is_tag": false,
+      "speaker_change": false
+    },
+    {
+      "id": 539,
+      "start_ms": 1793080,
+      "end_ms": 1797039,
+      "start_ts": "29:53",
+      "end_ts": "29:57",
+      "raw_text": "ش قالك بابوشك مش حقي قلت لها هك كي تجي",
+      "is_tag": false,
+      "speaker_change": false
+    },
+    {
+      "id": 540,
+      "start_ms": 1797039,
+      "end_ms": 1801159,
+      "start_ts": "29:57",
+      "end_ts": "30:01",
+      "raw_text": "تشوف ببوشك ت نساه الكل وانت كلبه وتعرف",
+      "is_tag": false,
+      "speaker_change": false
+    },
+    {
+      "id": 541,
+      "start_ms": 1801159,
+      "end_ms": 1803919,
+      "start_ts": "30:01",
+      "end_ts": "30:03",
+      "raw_text": "را يحبوا الراجل تصحيبك",
+      "is_tag": false,
+      "speaker_change": false
+    },
+    {
+      "id": 542,
+      "start_ms": 1803919,
+      "end_ms": 1808760,
+      "start_ts": "30:03",
+      "end_ts": "30:08",
+      "raw_text": "عنده وين الريح الريحسي",
+      "is_tag": false,
+      "speaker_change": false
+    },
+    {
+      "id": 543,
+      "start_ms": 1810679,
+      "end_ms": 1812360,
+      "start_ts": "30:10",
+      "end_ts": "30:12",
+      "raw_text": "شكون",
+      "is_tag": false,
+      "speaker_change": false
+    },
+    {
+      "id": 544,
+      "start_ms": 1812360,
+      "end_ms": 1815039,
+      "start_ts": "30:12",
+      "end_ts": "30:15",
+      "raw_text": "عزه",
+      "is_tag": false,
+      "speaker_change": true
+    },
+    {
+      "id": 545,
+      "start_ms": 1815039,
+      "end_ms": 1817200,
+      "start_ts": "30:15",
+      "end_ts": "30:17",
+      "raw_text": "يا اخي راقد",
+      "is_tag": false,
+      "speaker_change": false
+    },
+    {
+      "id": 546,
+      "start_ms": 1817200,
+      "end_ms": 1820159,
+      "start_ts": "30:17",
+      "end_ts": "30:20",
+      "raw_text": "لاه ليه حش حس",
+      "is_tag": false,
+      "speaker_change": false
+    },
+    {
+      "id": 547,
+      "start_ms": 1820159,
+      "end_ms": 1824720,
+      "start_ts": "30:20",
+      "end_ts": "30:24",
+      "raw_text": "ليه قلت مادام الريح ركح تنجم تطلع ترجلنا",
+      "is_tag": false,
+      "speaker_change": true
+    },
+    {
+      "id": 548,
+      "start_ms": 1824720,
+      "end_ms": 1827720,
+      "start_ts": "30:24",
+      "end_ts": "30:27",
+      "raw_text": "البارابو",
+      "is_tag": false,
+      "speaker_change": false
+    },
+    {
+      "id": 549,
+      "start_ms": 1827960,
+      "end_ms": 1834519,
+      "start_ts": "30:27",
+      "end_ts": "30:34",
+      "raw_text": "زيد ما تفهمني تقدرني كان انت جاكش",
+      "is_tag": false,
+      "speaker_change": false
+    },
+    {
+      "id": 550,
+      "start_ms": 1849120,
+      "end_ms": 1851440,
+      "start_ts": "30:49",
+      "end_ts": "30:51",
+      "raw_text": "تشكيله",
+      "is_tag": false,
+      "speaker_change": false
+    },
+    {
+      "id": 551,
+      "start_ms": 1860240,
+      "end_ms": 1864320,
+      "start_ts": "31:00",
+      "end_ts": "31:04",
+      "raw_text": "شوف شوف لي حل شوف لي حل",
+      "is_tag": false,
+      "speaker_change": false
+    },
+    {
+      "id": 552,
+      "start_ms": 1864320,
+      "end_ms": 1868480,
+      "start_ts": "31:04",
+      "end_ts": "31:08",
+      "raw_text": "شوف شوف لي حل شوف لي حل",
+      "is_tag": false,
+      "speaker_change": true
+    },
+    {
+      "id": 553,
+      "start_ms": 1868480,
+      "end_ms": 1874631,
+      "start_ts": "31:08",
+      "end_ts": "31:14",
+      "raw_text": "شوف شوف لي حل شوف لي حل شوف شوف لي",
+      "is_tag": false,
+      "speaker_change": true
+    },
+    {
+      "id": 554,
+      "start_ms": 1874631,
+      "end_ms": 1876651,
+      "start_ts": "31:14",
+      "end_ts": "31:16",
+      "raw_text": "[موسيقى]",
+      "is_tag": true,
+      "speaker_change": false
+    },
+    {
+      "id": 555,
+      "start_ms": 1879216,
+      "end_ms": 1881236,
+      "start_ts": "31:19",
+      "end_ts": "31:21",
+      "raw_text": "[موسيقى]",
+      "is_tag": true,
+      "speaker_change": true
+    },
+    {
+      "id": 556,
+      "start_ms": 1893399,
+      "end_ms": 1896360,
+      "start_ts": "31:33",
+      "end_ts": "31:36",
+      "raw_text": "شوف شو في حل",
+      "is_tag": false,
+      "speaker_change": true
+    },
+    {
+      "id": 557,
+      "start_ms": 1896360,
+      "end_ms": 1897519,
+      "start_ts": "31:36",
+      "end_ts": "31:37",
+      "raw_text": "شوف لي حل",
+      "is_tag": false,
+      "speaker_change": true
+    },
+    {
+      "id": 558,
+      "start_ms": 1897519,
+      "end_ms": 1899279,
+      "start_ts": "31:37",
+      "end_ts": "31:39",
+      "raw_text": "شو",
+      "is_tag": false,
+      "speaker_change": true
+    },
+    {
+      "id": 559,
+      "start_ms": 1899279,
+      "end_ms": 1900519,
+      "start_ts": "31:39",
+      "end_ts": "31:40",
+      "raw_text": "في حل",
+      "is_tag": false,
+      "speaker_change": false
+    },
+    {
+      "id": 560,
+      "start_ms": 1900519,
+      "end_ms": 1901600,
+      "start_ts": "31:40",
+      "end_ts": "31:41",
+      "raw_text": "شوف لي حل",
+      "is_tag": false,
+      "speaker_change": true
+    },
+    {
+      "id": 561,
+      "start_ms": 1901600,
+      "end_ms": 1903399,
+      "start_ts": "31:41",
+      "end_ts": "31:43",
+      "raw_text": "شو",
+      "is_tag": false,
+      "speaker_change": true
+    },
+    {
+      "id": 562,
+      "start_ms": 1903399,
+      "end_ms": 1904760,
+      "start_ts": "31:43",
+      "end_ts": "31:44",
+      "raw_text": "في [موسيقى] حل",
+      "is_tag": false,
+      "speaker_change": false
+    },
+    {
+      "id": 563,
+      "start_ms": 1904760,
+      "end_ms": 1905760,
+      "start_ts": "31:44",
+      "end_ts": "31:45",
+      "raw_text": "شوف لي حل",
+      "is_tag": false,
+      "speaker_change": true
+    },
+    {
+      "id": 564,
+      "start_ms": 1905760,
+      "end_ms": 1907360,
+      "start_ts": "31:45",
+      "end_ts": "31:47",
+      "raw_text": "شو",
+      "is_tag": false,
+      "speaker_change": true
+    },
+    {
+      "id": 565,
+      "start_ms": 1907360,
+      "end_ms": 1911120,
+      "start_ts": "31:47",
+      "end_ts": "31:51",
+      "raw_text": "شوف لي [موسيقى] حل",
+      "is_tag": false,
+      "speaker_change": false
+    },
+    {
+      "id": 566,
+      "start_ms": 1925722,
+      "end_ms": 1927742,
+      "start_ts": "32:05",
+      "end_ts": "32:07",
+      "raw_text": "[موسيقى]",
+      "is_tag": true,
+      "speaker_change": false
+    }
+  ]
+}

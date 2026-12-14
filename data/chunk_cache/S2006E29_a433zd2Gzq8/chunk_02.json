@@ -1,0 +1,521 @@
+{
+  "lines": [
+    {
+      "end_sec": 4,
+      "speaker": "Zina",
+      "start_sec": 0,
+      "text": "علاش تسمّوه journal intime؟ ووه! ياخي بيناتنا أسرار؟"
+    },
+    {
+      "end_sec": 11,
+      "speaker": "Amani",
+      "start_sec": 4,
+      "text": "Eh oui! كيف ما إنتي عندك أسرارك وبابا عندو أسرارو، أنا زادة عندي أسراري."
+    },
+    {
+      "end_sec": 15,
+      "speaker": "Zina",
+      "start_sec": 11,
+      "text": "كي عندك أسرارك، علاش خليت تاتا فوفة تقرا، وماما لا؟"
+    },
+    {
+      "end_sec": 23,
+      "speaker": "Amani",
+      "start_sec": 16,
+      "text": "آه، موش كيف! تاتا فوفة تفهمني. وإنتي، يعطيك الصحة ع المينا!"
+    },
+    {
+      "end_sec": 27,
+      "speaker": "Fatma",
+      "start_sec": 25,
+      "text": "ماما شبيك؟ لاباس؟"
+    },
+    {
+      "end_sec": 29,
+      "speaker": "Zina",
+      "start_sec": 27,
+      "text": "لاباس، لاباس."
+    },
+    {
+      "end_sec": 33,
+      "speaker": "Amani",
+      "start_sec": 29,
+      "text": "إي ولتوّا ما عرفتوش علاش ما جاتش؟"
+    },
+    {
+      "end_sec": 39,
+      "speaker": "Slimen",
+      "start_sec": 33,
+      "text": "شيّ، شيّ! خايف لا تطلع فصعت فرد مرّة."
+    },
+    {
+      "end_sec": 42,
+      "speaker": "Amani",
+      "start_sec": 39,
+      "text": "خايف؟ وعلاش خايف عليها بابا؟"
+    },
+    {
+      "end_sec": 49,
+      "speaker": "Slimen",
+      "start_sec": 42,
+      "text": "ما فهمتنيش، ما هو البارح سيدي خويا عمل فيها سنيانة عاد حافظو حفاظة."
+    },
+    {
+      "end_sec": 57,
+      "speaker": "Slimen",
+      "start_sec": 49,
+      "text": "نعرفو راهو كي يبدا قالب وجهو، مدّ شوايفو قد ذراع هكّايا، الطفلة هجّت منو في نهار!"
+    },
+    {
+      "end_sec": 63,
+      "speaker": "Slimen",
+      "start_sec": 57,
+      "text": "ش نقول أنا، ملّي حلّيت عليّا هذاكا المقرّص، هذاكا الشمّيّة."
+    },
+    {
+      "end_sec": 66,
+      "speaker": "Sboui",
+      "start_sec": 64,
+      "text": "وين دادّو؟"
+    },
+    {
+      "end_sec": 72,
+      "speaker": "Sboui",
+      "start_sec": 66,
+      "text": "ألو؟ إيه، هذايا الـ cabinet نتاع الدوكتور سليمان، إي."
+    },
+    {
+      "end_sec": 76,
+      "speaker": "Sboui",
+      "start_sec": 72,
+      "text": "نعم؟ يا خويا راني مازلت كي جيت، كلّمني مبعد."
+    },
+    {
+      "end_sec": 81,
+      "speaker": "Sboui",
+      "start_sec": 76,
+      "text": "إيه هكّاكا، ساعة أخرى، ما بين عرفت راسي من ساقيّا، في لمان، باهي."
+    },
+    {
+      "end_sec": 87,
+      "speaker": "Sboui",
+      "start_sec": 83,
+      "text": "واحد طلب على rendez-vous، وأنا مازلت..."
+    },
+    {
+      "end_sec": 90,
+      "speaker": "Azza",
+      "start_sec": 87,
+      "text": "مازلت مخّك في الدودة نتاعك!"
+    },
+    {
+      "end_sec": 94,
+      "speaker": "Sboui",
+      "start_sec": 90,
+      "text": "إنتي شبيك يا عزّوز، ياخي موش في بالي بيك ولّيت إنتي ودلندة صحاب؟"
+    },
+    {
+      "end_sec": 98,
+      "speaker": "Azza",
+      "start_sec": 94,
+      "text": "لا، non! كل حاجة في بلاصتها، اللعب بعشينا ليه!"
+    },
+    {
+      "end_sec": 107,
+      "speaker": "Sboui",
+      "start_sec": 98,
+      "text": "أوه، ما تذكّرنيش بالعشاء! إنتي شبيك راني شدّيت الخدمة من الصباح، وكرشي نعرفها راهي نص نهار باش تبدا تقروط هذيكا."
+    },
+    {
+      "end_sec": 117,
+      "speaker": "Sboui",
+      "start_sec": 113,
+      "text": "ألو؟ لا لا، ما جاش حدّ... باهي باهي."
+    },
+    {
+      "end_sec": 122,
+      "speaker": "Sboui",
+      "start_sec": 118,
+      "text": "إيه، سيدي خويا..."
+    },
+    {
+      "end_sec": 128,
+      "speaker": "Azza",
+      "start_sec": 123,
+      "text": "ياخي قلّي، علاش ما تقعدش في بيرو دلندة؟ كل ما ينقز التليفون تراسيلك تقوم تجري؟"
+    },
+    {
+      "end_sec": 135,
+      "speaker": "Sboui",
+      "start_sec": 128,
+      "text": "ما نجمش! ماني غادي نشمّ عليه ريحة... ريحة... تدّي لريحة الشياط!"
+    },
+    {
+      "end_sec": 136,
+      "speaker": "Azza",
+      "start_sec": 135,
+      "text": "إنا شياط؟"
+    },
+    {
+      "end_sec": 140,
+      "speaker": "Sboui",
+      "start_sec": 136,
+      "text": "ريحة شياط بعد ما إنتي تشحّ فيّا!"
+    },
+    {
+      "end_sec": 145,
+      "speaker": "Sboui",
+      "start_sec": 141,
+      "text": "ع السلامة أختي، مرحبا بيك! جيت لخالتي جنّات العرّافة؟"
+    },
+    {
+      "end_sec": 146,
+      "speaker": "Client",
+      "start_sec": 145,
+      "text": "إي."
+    },
+    {
+      "end_sec": 149,
+      "speaker": "Sboui",
+      "start_sec": 146,
+      "text": "مرحبا، هيا التحفونة هذي تو توصّلك."
+    },
+    {
+      "end_sec": 154,
+      "speaker": "Azza",
+      "start_sec": 151,
+      "text": "تفضّلي معايا أختي."
+    },
+    {
+      "end_sec": 162,
+      "speaker": "Sboui",
+      "start_sec": 160,
+      "text": "سيدي خويا، نجم نحكي معاك؟"
+    },
+    {
+      "end_sec": 168,
+      "speaker": "Slimen",
+      "start_sec": 162,
+      "text": "هيه! بعد ما زدمت عليّا، آش ناوي؟ تشطحلي الفزّاني وتخرج؟ تفضّل سيدي اشكي!"
+    },
+    {
+      "end_sec": 174,
+      "speaker": "Sboui",
+      "start_sec": 168,
+      "text": "ما دامني جيت نخدم ع الصباح بكري، وقتاش نجم نروّح؟"
+    },
+    {
+      "end_sec": 181,
+      "speaker": "Slimen",
+      "start_sec": 174,
+      "text": "والله العظيم غريبة هذي، غريبة! بجاة ربّي قلّي، وقتاش جيت تخدم إنتي حتى تخمّم في المرواح؟"
+    },
+    {
+      "end_sec": 186,
+      "speaker": "Slimen",
+      "start_sec": 181,
+      "text": "حتى مالـ rendez-vous-ات تقطّع! بسم الله العظيم الرحمن الرحيم."
+    },
+    {
+      "end_sec": 195,
+      "speaker": "Sboui",
+      "start_sec": 186,
+      "text": "ما فهمتنيش! ما دامني قمت بكري وما قريتش حساباتي، يلزمني نروّح بكري زادة باش نقيل، كيفك إنتي!"
+    },
+    {
+      "end_sec": 203,
+      "speaker": "Slimen",
+      "start_sec": 195,
+      "text": "نعم؟! أولاً نعلمك اللي أنا المعلّم هوني، نروّح وقت اللي نحب ومانيش مربوط بيك."
+    },
+    {
+      "end_sec": 209,
+      "speaker": "Slimen",
+      "start_sec": 203,
+      "text": "ثانياً إنتي ما تروّح كان ما تكمل الخدمة، وما عاد حد يطلب rendez-vous."
+    },
+    {
+      "end_sec": 214,
+      "speaker": "Sboui",
+      "start_sec": 209,
+      "text": "نعرفوك إنتي المعلّم، نعرفوك! المفيد أنا وقتاش نقيل؟"
+    },
+    {
+      "end_sec": 221,
+      "speaker": "Slimen",
+      "start_sec": 214,
+      "text": "شوف شوف، بديناها من الصباح توّا؟ يا سيدي مالا ماكش مقيل، وبرّا شدّ بيروك!"
+    },
+    {
+      "end_sec": 226,
+      "speaker": "Sboui",
+      "start_sec": 221,
+      "text": "أيوا! معناها إنتي ميسالش كي تقيل، وأنا علاه؟"
+    },
+    {
+      "end_sec": 232,
+      "speaker": "Slimen",
+      "start_sec": 226,
+      "text": "أنا يا سيد نقيل على خاطرني النهار كامل وأنا نكلت ونسلت على يامي!"
+    },
+    {
+      "end_sec": 235,
+      "speaker": "Sboui",
+      "start_sec": 232,
+      "text": "وأنا نخدم ونسلت ونكلت على يامي!"
+    },
+    {
+      "end_sec": 243,
+      "speaker": "Slimen",
+      "start_sec": 235,
+      "text": "لا يا سيدي، إنتي النهار كلّو وإنتي ملطوخ على كرسي، يكابي فيك النوم، وكل تحريكة بمصيبة!"
+    },
+    {
+      "end_sec": 245,
+      "speaker": "Sboui",
+      "start_sec": 243,
+      "text": "قل لا زادة!"
+    },
+    {
+      "end_sec": 247,
+      "speaker": "Slimen",
+      "start_sec": 245,
+      "text": "لا زادة!"
+    },
+    {
+      "end_sec": 251,
+      "speaker": "Slimen",
+      "start_sec": 247,
+      "text": "بون، برّا امشي برّا! برّا امشي كركر في بيروك، أخرج عليّا!"
+    },
+    {
+      "end_sec": 256,
+      "speaker": "Sboui",
+      "start_sec": 251,
+      "text": "باهي، قيل إنتي! وأنا ترقدلك حلفة في الخدمة! آي آي آي!"
+    },
+    {
+      "end_sec": 258,
+      "speaker": "Fatma",
+      "start_sec": 256,
+      "text": "ماما هاني خارجة تو نجي."
+    },
+    {
+      "end_sec": 261,
+      "speaker": "Zina",
+      "start_sec": 258,
+      "text": "إيجا هوني! وين ماشية؟"
+    },
+    {
+      "end_sec": 264,
+      "speaker": "Fatma",
+      "start_sec": 261,
+      "text": "باش نشري carte للـ portable نتاعي."
+    },
+    {
+      "end_sec": 268,
+      "speaker": "Fatma",
+      "start_sec": 264,
+      "text": "قعدت نهرّ أنا وتاتا فوفة حتى لين وفات، قدّاش sympathique هاك المرا!"
+    },
+    {
+      "end_sec": 274,
+      "speaker": "Zina",
+      "start_sec": 270,
+      "text": "باهي، باهي، ما تبطاش ورد بالك تشقّ الكيّاس."
+    },
+    {
+      "end_sec": 278,
+      "speaker": "Amani",
+      "start_sec": 275,
+      "text": "فطّوم، استنّى استنّى، حتى أنا يلزمني carte."
+    },
+    {
+      "end_sec": 283,
+      "speaker": "Zina",
+      "start_sec": 279,
+      "text": "ياخي ما تقولوليش منين تجيبوا في فلوس الكوارط؟ بوكم عطاكم؟"
+    },
+    {
+      "end_sec": 289,
+      "speaker": "Amani",
+      "start_sec": 283,
+      "text": "تي لا ماما، ما هي تاتا فوفة عطاتنا البارح كل وحدة 10 آلاف، هكّاكا باش نجموا نكلّموها على راحتنا."
+    },
+    {
+      "end_sec": 331,
+      "speaker": "Unknown",
+      "start_sec": 322,
+      "text": "أما لا إذا خطيبها حرّم عليها الخدمة، يا ذنوبي لو كان تعاود ترجع! العرس عندها توّا أبجل من الخدمة."
+    },
+    {
+      "end_sec": 337,
+      "speaker": "Unknown",
+      "start_sec": 331,
+      "text": "بعد ما تعرس بيه، تولّي ترجع للخدمة وتمشّيه على السكّة."
+    },
+    {
+      "end_sec": 341,
+      "speaker": "Slimen",
+      "start_sec": 337,
+      "text": "تقول إنتي خذات في خاطرها ومشات ضربة وحدة؟"
+    },
+    {
+      "end_sec": 350,
+      "speaker": "Unknown",
+      "start_sec": 342,
+      "text": "سليمان... توّا ما بيناتنا، علاش رخيت فيها العين؟ غير عليها؟"
+    },
+    {
+      "end_sec": 356,
+      "speaker": "Slimen",
+      "start_sec": 351,
+      "text": "شنوّا شنوّا؟ غير عليها؟ لا، اش بيها؟ مرتي هي ولا خطيبتي؟!"
+    },
+    {
+      "end_sec": 359,
+      "speaker": "Unknown",
+      "start_sec": 356,
+      "text": "لا لا، أنا وين نعرف..."
+    }
+  ],
+  "scenes": [
+    {
+      "characters": [
+        "Zina",
+        "Amani",
+        "Fatma",
+        "Slimen"
+      ],
+      "end_sec": 63,
+      "location": "Slimen and Zina's house",
+      "start_sec": 0,
+      "summary_en": "Zina confronts Amani about keeping a secret diary (journal intime) and letting Tata Foufa read it instead of her own mother, while Amani sarcastically scolds Fatma for snitching. Amani then notices Zina looks troubled and asks Slimen if they know why his secretary Dalenda has not come to work, leading Slimen to complain that Sboui drove her away in one day with his sulking and pouting.",
+      "summary_fr": "Zina reproche à Amani de tenir un journal intime secret et de laisser Tata Foufa le lire alors que sa mère n'y a pas droit, tandis qu'Amani lance une pique à Fatma. Amani demande ensuite à Slimen s'ils savent pourquoi sa secrétaire Dalenda n'est pas venue travailler, et Slimen accuse Sboui de l'avoir fait fuir dès le premier jour par son attitude boudeuse.",
+      "tags": [
+        "Choufli Hal",
+        "journal intime",
+        "secrets",
+        "Tata Foufa",
+        "Dalenda",
+        "Amani",
+        "Zina",
+        "Slimen",
+        "تاتا فوفة",
+        "دلندة",
+        "أسرار",
+        "journal intime Amani",
+        "Sboui moue"
+      ],
+      "title_en": "Amani's Secret Diary and Dalenda's Absence",
+      "title_fr": "Le journal intime d'Amani et l'absence de Dalenda"
+    },
+    {
+      "characters": [
+        "Sboui",
+        "Azza",
+        "Client"
+      ],
+      "end_sec": 156,
+      "location": "Slimen's clinic reception",
+      "start_sec": 64,
+      "summary_en": "Arriving at the clinic looking for Dalenda, Sboui clumsily fields patient appointment phone calls while complaining to Azza that he is starving and already thinking about lunch. When Azza asks why he does not sit at Dalenda's desk instead of running back and forth to answer the phone, Sboui jokes that the desk smells burnt because of how sharply she roasts him, before welcoming a female client visiting Janet the fortune teller.",
+      "summary_fr": "Arrivé au cabinet en cherchant Dalenda, Sboui gère maladroitement les appels de rendez-vous tout en se plaignant à Azza d'avoir faim. Lorsqu'Azza lui demande pourquoi il ne s'assoit pas au bureau de Dalenda pour éviter de courir à chaque sonnerie, Sboui plaisante sur une odeur de brûlé due à ses piques, avant d'accueillir une cliente venue consulter la voyante Janet.",
+      "tags": [
+        "clinic reception",
+        "Sboui phone calls",
+        "Azza",
+        "Janet fortune teller",
+        "rendez-vous",
+        "bureau Dalenda",
+        "شياط",
+        "السبوعي",
+        "عزة",
+        "خالتي جنات العرافة",
+        "cabinet Slimen",
+        "Sboui faim"
+      ],
+      "title_en": "Sboui Struggles with Clinic Phones and Reception",
+      "title_fr": "Sboui aux prises avec le téléphone et l'accueil du cabinet"
+    },
+    {
+      "characters": [
+        "Sboui",
+        "Slimen"
+      ],
+      "end_sec": 255,
+      "location": "Slimen's clinic",
+      "start_sec": 157,
+      "summary_en": "Slimen scolds Sboui for brushing off patients calling for appointments, while Sboui insists he should be allowed to leave early for an afternoon siesta since he arrived early in the morning. Slimen reminds Sboui that he is the boss and accuses Sboui of dozing off at his desk all day, ordering him back to reception as Sboui vows to sleep on the job in protest.",
+      "summary_fr": "Slimen reproche à Sboui de renvoyer les appels de rendez-vous, tandis que Sboui réclame de rentrer tôt pour faire la sieste sous prétexte qu'il est arrivé tôt le matin. Slimen lui rappelle qu'il est le patron et l'accuse de somnoler toute la journée sur sa chaise, le renvoyant à son bureau pendant que Sboui promet de dormir au travail.",
+      "tags": [
+        "siesta",
+        "nqayyel",
+        "Sboui vs Slimen",
+        "clinic argument",
+        "boss and employee",
+        "نقيل",
+        "سيدي خويا",
+        "السبوعي وسليمان",
+        "sieste",
+        "khedma",
+        "sbe7 bekri"
+      ],
+      "title_en": "Sboui Demands an Afternoon Siesta from Slimen",
+      "title_fr": "Sboui réclame une sieste à Slimen"
+    },
+    {
+      "characters": [
+        "Fatma",
+        "Amani",
+        "Zina"
+      ],
+      "end_sec": 290,
+      "location": "Slimen and Zina's house",
+      "start_sec": 256,
+      "summary_en": "Fatma tells Zina she is going out to buy a mobile phone recharge card after using up all her credit chatting with Tata Foufa, praising how nice she is. Amani rushes after her to buy a card too, and when Zina asks where they got the money, Amani reveals Tata Foufa gave each of them 10 dinars the previous day so they could call her freely.",
+      "summary_fr": "Fatma prévient Zina qu'elle sort acheter une carte de recharge téléphonique après avoir épuisé son crédit en discutant avec Tata Foufa, qu'elle trouve très sympathique. Amani la suit pour en acheter une aussi et explique à Zina que Tata Foufa leur a donné 10 dinars chacune la veille pour pouvoir l'appeler librement.",
+      "tags": [
+        "phone recharge card",
+        "carte portable",
+        "10 dinars",
+        "Tata Foufa",
+        "Fatma and Amani",
+        "Zina",
+        "كوارط البورطابل",
+        "تاتا فوفة",
+        "عشرة آلاف",
+        "carte recharge",
+        "flouss el kwaret"
+      ],
+      "title_en": "Fatma and Amani Buy Phone Credit with Tata Foufa's Money",
+      "title_fr": "Fatma et Amani achètent des cartes de recharge grâce à Tata Foufa"
+    },
+    {
+      "characters": [
+        "Slimen",
+        "Unknown"
+      ],
+      "end_sec": 360,
+      "location": "Slimen's office at the clinic",
+      "start_sec": 291,
+      "summary_en": "Following a quiet musical transition into Slimen's office, a male visitor comments that if Dalenda's fiancé forbade her from working, she probably will not return until after her wedding when she can take charge of her husband. When Slimen wonders aloud if Dalenda really quit out of hurt feelings, the visitor teases Slimen by asking if he is jealous over her, prompting Slimen to protest indignantly.",
+      "summary_fr": "Après une transition musicale vers le bureau de Slimen, un visiteur estime que si le fiancé de Dalenda lui a interdit de travailler, elle ne reviendra qu'après le mariage une fois qu'elle mènera son mari à la baguette. Lorsque Slimen se demande si elle est partie pour de bon par contrariété, le visiteur le taquine en lui demandant s'il est jaloux, ce que Slimen nie vivement.",
+      "tags": [
+        "Dalenda resignation",
+        "Dalenda fiance",
+        "jealousy teasing",
+        "Slimen office",
+        "marriage advice",
+        "خطيب دلندة",
+        "غير عليها",
+        "الخدمة والعرس",
+        "bureau Slimen",
+        "jalousie",
+        "khatib Dalenda"
+      ],
+      "title_en": "Slimen Discusses Dalenda's Resignation with a Visitor",
+      "title_fr": "Slimen évoque le départ de Dalenda avec un visiteur"
+    }
+  ]
+}

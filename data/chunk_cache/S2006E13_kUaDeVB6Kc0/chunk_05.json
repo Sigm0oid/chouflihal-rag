@@ -1,0 +1,212 @@
+{
+  "lines": [
+    {
+      "end_sec": 4,
+      "speaker": "Zina",
+      "start_sec": 0,
+      "text": "ياخي ما تعرفش السبوعي؟ ديما étourdi."
+    },
+    {
+      "end_sec": 9,
+      "speaker": "Fadhila",
+      "start_sec": 4,
+      "text": "شنية يعيش بنتي هاذي بيتوردي؟ اسمع راهو ولدي عمرو ما جبدك آ!"
+    },
+    {
+      "end_sec": 15,
+      "speaker": "Slimen",
+      "start_sec": 9,
+      "text": "يا أمي حكاية فارغة، حكاية فارغة! étourdi معناتها واحد مخو مش فوقو، أكهو."
+    },
+    {
+      "end_sec": 18,
+      "speaker": "Fadhila",
+      "start_sec": 15,
+      "text": "ش تقصدو؟ ولدي مهبول آ؟"
+    },
+    {
+      "end_sec": 22,
+      "speaker": "Slimen",
+      "start_sec": 18,
+      "text": "يا أمي توا أحنا قلنا مهبول آ؟"
+    },
+    {
+      "end_sec": 28,
+      "speaker": "Sboui",
+      "start_sec": 26,
+      "text": "عليك صباح..."
+    },
+    {
+      "end_sec": 29,
+      "speaker": "Slimen",
+      "start_sec": 28,
+      "text": "ش تعمل؟"
+    },
+    {
+      "end_sec": 33,
+      "speaker": "Sboui",
+      "start_sec": 29,
+      "text": "لا لا شي، نجرب في الضو يمشي ولا لا... قلي، السبالة تمشي؟"
+    },
+    {
+      "end_sec": 35,
+      "speaker": "Zina",
+      "start_sec": 33,
+      "text": "لاباس عليها، علاش؟"
+    },
+    {
+      "end_sec": 43,
+      "speaker": "Sboui",
+      "start_sec": 35,
+      "text": "إي باهي! ماني نسيت زادة ما خلصتش فاتورة الضو والماء، أما موش مشكل راهو، مادام مازال ما تقصش تو نخلصو بعد الفطور."
+    },
+    {
+      "end_sec": 47,
+      "speaker": "Fatma",
+      "start_sec": 44,
+      "text": "بابا! شكون قص الضو؟"
+    },
+    {
+      "end_sec": 50,
+      "speaker": "Fatma",
+      "start_sec": 47,
+      "text": "وزيد تطفى فرد ضربة!"
+    },
+    {
+      "end_sec": 53,
+      "speaker": "Sboui",
+      "start_sec": 50,
+      "text": "أمي!"
+    },
+    {
+      "end_sec": 58,
+      "speaker": "Slimen",
+      "start_sec": 55,
+      "text": "خلطلي فطوري للاستوديو!"
+    },
+    {
+      "end_sec": 60,
+      "speaker": "Zina",
+      "start_sec": 58,
+      "text": "أيجا هنا يعيشك!"
+    },
+    {
+      "end_sec": 61,
+      "speaker": "Slimen",
+      "start_sec": 59,
+      "text": "أيجا هوني!"
+    },
+    {
+      "end_sec": 66,
+      "speaker": "Fadhila",
+      "start_sec": 61,
+      "text": "يعيش ولدي، كون العقل منك، ماك تعرفو خيك بيتوردي!"
+    },
+    {
+      "end_sec": 79,
+      "speaker": "Unknown",
+      "start_sec": 68,
+      "text": "شوف شوف شوف، شوفلي حل، شوفلي حل، شوف شوف شوف، شوفلي حل، شوفلي حل."
+    },
+    {
+      "end_sec": 90,
+      "speaker": "Unknown",
+      "start_sec": 79,
+      "text": "شوف شوف شوف، شوفلي حل، شوفلي حل، شوف شوف شوف، شوفلي حل."
+    },
+    {
+      "end_sec": 124,
+      "speaker": "Unknown",
+      "start_sec": 110,
+      "text": "شوف، شوفلي حل، شوفلي حل، شوف، شوفلي حل، شوفلي حل."
+    }
+  ],
+  "scenes": [
+    {
+      "characters": [
+        "Zina",
+        "Fadhila",
+        "Slimen"
+      ],
+      "end_sec": 23,
+      "location": "Slimen's House - Living Room",
+      "start_sec": 0,
+      "summary_en": "Zina remarks that Sboui is always absent-minded (\"étourdi\"), which immediately offends Fadhila, who mishears the French word as \"bétourdi\" and defends her son. Slimen steps in to explain that \"étourdi\" simply means someone whose head is not quite in the right place, prompting Fadhila to indignantly ask whether they are calling Sboui crazy (\"مهبول\").",
+      "summary_fr": "Zina fait remarquer que Sboui est toujours étourdi, ce qui vexe immédiatement Fadhila qui déforme le mot en « bétourdi » et prend la défense de son fils. Slimen tente d'apaiser sa mère en lui expliquant qu'être étourdi signifie simplement avoir la tête ailleurs, mais Fadhila s'offusque en demandant s'ils traitent son fils de fou.",
+      "tags": [
+        "étourdi",
+        "family argument",
+        "misunderstanding",
+        "French loanwords",
+        "dispute familiale",
+        "malentendu",
+        "سليمان",
+        "زينة",
+        "فضيلة",
+        "السبوعي",
+        "مهبول",
+        "شوفلي حل",
+        "Choufli Hal",
+        "sboui etourdi"
+      ],
+      "title_en": "Family Argues Over Sboui Being Called Étourdi",
+      "title_fr": "Dispute familiale autour de Sboui qualifié d'étourdi"
+    },
+    {
+      "characters": [
+        "Sboui",
+        "Slimen",
+        "Zina",
+        "Fadhila",
+        "Fatma"
+      ],
+      "end_sec": 66,
+      "location": "Slimen's House",
+      "start_sec": 23,
+      "summary_en": "Slimen catches Sboui testing the light switch, and Sboui asks Zina if the water tap is still running before casually admitting he forgot to pay the electricity and water bills (\"فاتورة الضو والماء\"), claiming he will pay them after lunch since service hasn't been cut yet. Seconds later, the power suddenly goes out across the house as Fatma cries out asking who cut the electricity; an angry Slimen storms off telling them to bring his meal to the studio while Fadhila begs him to be the wiser brother toward absent-minded Sboui.",
+      "summary_fr": "Slimen surprend Sboui en train de tester l'interrupteur, puis Sboui demande à Zina si le robinet coule encore avant d'avouer qu'il a oublié de payer les factures d'électricité et d'eau, pensant régler le tout après le repas. Aussitôt, une coupure de courant plonge la maison dans le noir et Fatma demande qui a coupé la lumière ; excédé, Slimen s'en va en demandant qu'on lui apporte son repas au studio pendant que Fadhila le supplie d'être le plus raisonnable face à son frère étourdi.",
+      "tags": [
+        "power outage",
+        "unpaid utility bills",
+        "electricity water bill",
+        "blackout",
+        "coupure d'électricité",
+        "facture eau électricité",
+        "قص الضو",
+        "فاتورة الضو والماء",
+        "السبالة",
+        "السبوعي",
+        "فاطمة",
+        "9ass edhaw",
+        "fatouret edhaw wel me",
+        "choufli hal"
+      ],
+      "title_en": "Power Cut After Sboui Forgets to Pay the Utility Bills",
+      "title_fr": "Coupure de courant après l'oubli des factures par Sboui"
+    },
+    {
+      "characters": [
+        "Unknown"
+      ],
+      "end_sec": 124,
+      "location": "Closing Credits",
+      "start_sec": 66,
+      "summary_en": "The episode concludes with the signature upbeat \"Choufli Hal\" closing theme song (\"شوف شوف شوف، شوفلي حل\") featuring lively Tunisian percussion and synthesizer melodies as the end credits roll.",
+      "summary_fr": "L'épisode se termine sur le générique de fin entraînant de « Choufli Hal » (« Chouf choufli hal »), mêlant percussions tunisiennes et synthétiseur pendant le défilement des crédits.",
+      "tags": [
+        "closing theme",
+        "end credits",
+        "theme song",
+        "générique de fin",
+        "musique tunisienne",
+        "جنيريك النهاية",
+        "شوفلي حل",
+        "تتر النهاية",
+        "choufli hal generique",
+        "choufli hal song"
+      ],
+      "title_en": "Choufli Hal Closing Credits and Theme Song",
+      "title_fr": "Générique de fin de Choufli Hal"
+    }
+  ]
+}

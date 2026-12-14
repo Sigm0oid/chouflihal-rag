@@ -1,0 +1,184 @@
+{
+  "lines": [
+    {
+      "clean_text": "إي شوية.",
+      "id": 414,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "سخّفني في الصباح، جبتلنا اللبلابي وقعدت.",
+      "id": 415,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "إنت بلا شي ياخي؟ جبتلك صحفة من حانوت.",
+      "id": 416,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "وحدك وحدك يا تو تعرف صار مزلت كيف تردّ.",
+      "id": 417,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "ولا تعرف تجيب... شني هذا؟ خلّيتش الأربعة، ملّا هات!",
+      "id": 418,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "رجّعو للكوجينة! سيّب سيّب، مازال أنا هذا.",
+      "id": 419,
+      "speaker": "Zina"
+    },
+    {
+      "clean_text": "نحطّها في يدّو.",
+      "id": 420,
+      "speaker": "Zina"
+    },
+    {
+      "clean_text": "أعيينا هوني.",
+      "id": 421,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "وهذا...",
+      "id": 422,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "آه، حتى أنا قمت في عيني.",
+      "id": 423,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "شوية يرحم والديك، أنا فضيلة!",
+      "id": 424,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "فوّحهم يا ستّي.",
+      "id": 425,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "ماك قلت...",
+      "id": 426,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "لذيذ أخ.",
+      "id": 427,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "يا جماعة، يا ولد أمّك صنفة!",
+      "id": 428,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "صنفة! إي بسم الله، حتى...",
+      "id": 429,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "صحفة، إنت ركّب 66...",
+      "id": 430,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "كيلو ما تحبّش؟",
+      "id": 432,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "خير، بسم...",
+      "id": 433,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "الله... شوف، شوفلي حل، شوفلي حل، شوف شوفلي",
+      "id": 434,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "حل، شوفلي حل، شوف شوفلي حل، شوفلي حل، شوف",
+      "id": 435,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "شوفلي حل",
+      "id": 436,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "شوف شوفلي حل، شوفلي حل",
+      "id": 438,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "شوفلي حل، شوفلي حل",
+      "id": 439,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "شوفلي حل",
+      "id": 440,
+      "speaker": "Unknown"
+    }
+  ],
+  "scenes": [
+    {
+      "characters": [
+        "Fadhila",
+        "Sboui",
+        "Slimen",
+        "Zina"
+      ],
+      "end_sec": 1859,
+      "location": "Slimen's house (kitchen and dining table)",
+      "start_sec": 1752,
+      "summary_en": "In the episode's closing family scene at Slimen's house, Sboui brings morning lablabi (Tunisian chickpea soup) from a local shop and the family gathers between the kitchen and dining table to serve and season the bowls. Amid playful banter about portions, bowls, and putting dishes back in the kitchen, Fadhila asks everyone to slow down and reminds them she is there before they say \"Bismillah\" to eat.",
+      "summary_fr": "Dans la scène familiale de clôture chez Slimen, Sboui rapporte du lablabi le matin d'une boutique du quartier et la famille se rassemble entre la cuisine et la table pour servir et assaisonner les bols. Entre plaisanteries sur les portions, l'assaisonnement et les va-et-vient à la cuisine, Fadhila leur demande de se calmer un peu avant de dire « Bismillah » pour commencer à manger.",
+      "tags": [
+        "Choufli Hal",
+        "lablabi",
+        "Tunisian breakfast",
+        "family meal",
+        "kitchen",
+        "Fadhila",
+        "Sboui",
+        "Slimen",
+        "شوفلي حل",
+        "لبلابي",
+        "صحفة لبلابي",
+        "كوجينة",
+        "leblebi",
+        "koujina"
+      ],
+      "title_en": "Morning Lablabi Gathering at Slimen's House",
+      "title_fr": "Dégustation matinale de lablabi chez Slimen"
+    },
+    {
+      "characters": [],
+      "end_sec": 1921,
+      "location": "Closing Credits",
+      "start_sec": 1870,
+      "summary_en": "Following the final \"Bismillah\" at the family table, the episode transitions into the closing credits accompanied by the iconic \"Choufli Hal\" theme song.",
+      "summary_fr": "Après le « Bismillah » final autour de la table familiale, l'épisode laisse place au générique de fin accompagné de la célèbre chanson thème « Choufli Hal ».",
+      "tags": [
+        "Choufli Hal",
+        "closing credits",
+        "theme song",
+        "outro",
+        "générique de fin",
+        "chanson thème",
+        "شوفلي حل",
+        "جينيريك",
+        "أغنية شوفلي حل",
+        "choufli hal generique"
+      ],
+      "title_en": "Closing Credits and Choufli Hal Theme Song",
+      "title_fr": "Générique de fin et chanson thème Choufli Hal"
+    }
+  ]
+}

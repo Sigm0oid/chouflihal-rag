@@ -1,0 +1,1217 @@
+{
+  "lines": [
+    {
+      "clean_text": "شوف شوفلي حل، شوفلي حل، شوف شوفلي حل",
+      "id": 2,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "شوفلي حل، شوف شوفلي حل، شوفلي حل، شوف",
+      "id": 3,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "شوفلي",
+      "id": 4,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "شوف شوفلي حل، شوفلي حل",
+      "id": 6,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "شوف شوفلي حل، شوفلي حل",
+      "id": 7,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "شوف شوفلي حل، شوفلي حل",
+      "id": 8,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "شوف شوفلي",
+      "id": 9,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "حل، شوف شوفلي حل، شوفلي حل، شوف شوفلي حل",
+      "id": 11,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "شوفلي حل، شوف شوف شوفلي حل، شوفلي حل",
+      "id": 12,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "شوف شوفلي",
+      "id": 13,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "حل يا يابا",
+      "id": 15,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "بابا",
+      "id": 16,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "شوفلي حل، شوفلي حل",
+      "id": 17,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "شوفلي حل، شوفلي حل",
+      "id": 18,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "شوفلي حل، شوفلي حل",
+      "id": 19,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "شوف شوفلي",
+      "id": 20,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "إيه يا ربي، مريم تاخذ بالك شبيك نسيت؟",
+      "id": 23,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "زيدي أحسن حاجة بطّالة قبل ما...",
+      "id": 24,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "صباح الخير أمي فضيلة. — صباح الخير. — ها حكيتش",
+      "id": 26,
+      "speaker": "Zina"
+    },
+    {
+      "clean_text": "معاه البارح في الليل؟ — عييت وأنا نحاول فيه،",
+      "id": 27,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "قاللك شيء، السبوعي هو اللي حب يبطّل وهو",
+      "id": 28,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "لقاها من الجنّة والنّاس. — شبيه هو ما حاول؟",
+      "id": 29,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "كلّ شيء راجع لخوه، حسب كلامو من الأوّل مشى في",
+      "id": 30,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "بالو دلال، أمّا راهو السبوعي سمعو الكلام",
+      "id": 31,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "قدّام الباجي.",
+      "id": 32,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "صباح الخير أمي. — صباح الخير سليمان.",
+      "id": 33,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "أمي، صباح الخير. — صباح",
+      "id": 34,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "الخير. قلّي زينب، شنوّ برنامجك اليوم آه؟",
+      "id": 35,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "اليوم ماشية أنا وماما لقربة، آه تعرف واحد",
+      "id": 36,
+      "speaker": "Zina"
+    },
+    {
+      "clean_text": "غاديكا يبيع في الموبيليا القديمة، قلت",
+      "id": 37,
+      "speaker": "Zina"
+    },
+    {
+      "clean_text": "نمشي نشري من عندو حوايجات نبرقشهم،",
+      "id": 38,
+      "speaker": "Zina"
+    },
+    {
+      "clean_text": "نزيّنهم ونحطّهم في الـ boutique، قال شنوّ:",
+      "id": 39,
+      "speaker": "Zina"
+    },
+    {
+      "clean_text": "antique! والله شدّتلكم الجماعة هذي، والله",
+      "id": 40,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "العظيم...",
+      "id": 41,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "بربّي هذوما اللّي يشريو من عندكم ما يفيقوش",
+      "id": 42,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "بكم كي تشريو الحاجة بـ 10000 وتبيعوها بـ",
+      "id": 43,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "300 دينار؟ ما يفيقوش؟ أنا نرى اللّي عيب شوي،",
+      "id": 44,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "غالي!",
+      "id": 45,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "في لـ antiquariat سي سليمان ما فمّاش عيب.",
+      "id": 46,
+      "speaker": "Zina"
+    },
+    {
+      "clean_text": "بصحّتك والله بصحّتك، ما دام العباد يشريو",
+      "id": 47,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "ما يفيقوش، بصحّتك.",
+      "id": 48,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "آه حقّا،",
+      "id": 49,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "قلّي ما تقوليش ماشية تصرف الفلوس اللّي باش",
+      "id": 50,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "ترجّعهم لي؟",
+      "id": 51,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "إنتي ماني قلتلك نهيرين ونرجّعهم لك هالثّلاثة",
+      "id": 52,
+      "speaker": "Zina"
+    },
+    {
+      "clean_text": "ملاين المحنونين! — آه توّ ولاّو محنونين؟ نستاهل،",
+      "id": 53,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "والله نستاهل. — رجعنا لداب التّوشويش؟ إذا",
+      "id": 54,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "حضوري يقلّقكم قولولي خلّي نمشي نتكبّ في بيت",
+      "id": 55,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "ولدي. — يا أمّي يا أمّي صلّي على النّبي، ياخي وين",
+      "id": 56,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "مشيت إنت؟ كنّا نحكيو على أمّك دوجة وكبايرها",
+      "id": 57,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "متاعها،",
+      "id": 58,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "وذوقها الفولكلوري الأصيل، هاه، مش",
+      "id": 59,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "هكّا؟",
+      "id": 60,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "أمي، شبيك؟ بسم الله عليك!",
+      "id": 61,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "آه خاطر من بكري وأنا نسمع فيك تتنفّس",
+      "id": 62,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "بصعوبة. علاش ما تمشيش تتفرهد في قربة مع",
+      "id": 63,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "زينب وأمّك دوجة؟ هاو تسرّح سويقاتك، هكّا تدولش،",
+      "id": 64,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "تتفرهد، تشمّ شويّة نسمة متاع بحر، علاش لا؟",
+      "id": 65,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "كيفاش قلبي يعطيني نتفرهد وولدي بطّال،",
+      "id": 66,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "ضربتو الحيوط الأربعة؟",
+      "id": 67,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "يا أمّي، قوم حلّ عينيك... عزّة؟!",
+      "id": 68,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "آه ياخي توّا رقدت، كنت قبل ما تجي",
+      "id": 69,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "إنت قوم ما عادش بكري! — بربّي آش ما عادش",
+      "id": 70,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "بكري؟ ما في بالكش بيّا بطّلت الخدمة وهذي",
+      "id": 71,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "مصيبة وتتنسى! قوم امشي اطلب السّماح من",
+      "id": 72,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "خوك. — باهي خلّيني نرتاح شويّة، وخلّي نفرّغ شويّة",
+      "id": 73,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "مشاكل من مخّي. — إنت مخّك هكّا ومشاكلك بالبالة؟",
+      "id": 74,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "خلّي عاد، تكمل تفرّغو! قوم ازرب روحك لعلّك",
+      "id": 75,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "تلقاه.",
+      "id": 76,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "أيا أسكت، خلّيكم...",
+      "id": 77,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "صباح الخير ماما. — صباح الخير.",
+      "id": 78,
+      "speaker": "Zina"
+    },
+    {
+      "clean_text": "زينة، حاضرة؟",
+      "id": 79,
+      "speaker": "Douja"
+    },
+    {
+      "clean_text": "دقيقة، نكمّل قهوتي",
+      "id": 80,
+      "speaker": "Zina"
+    },
+    {
+      "clean_text": "ونمشيو. — صباح الخير سي سليمان. — صباح الخير. — صباح",
+      "id": 81,
+      "speaker": "Douja"
+    },
+    {
+      "clean_text": "الخير أختي فضيلة، مرحبا بك في دار بنتك.",
+      "id": 82,
+      "speaker": "Douja"
+    },
+    {
+      "clean_text": "أختي، مرحبا بيك، في دارك إنت زادة أختي.",
+      "id": 83,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "فضيلة! يا حسرة كي كانت داري وكنت بكلمتي،",
+      "id": 84,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "أمّا توّا ولاّو يوشوشو عليّ! إيه يا وقت كي",
+      "id": 85,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "تدور، وبابورك تاكلو",
+      "id": 86,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "البحور. — يزّي يزّي أختي فضيلة، شوف زادة اليوم",
+      "id": 87,
+      "speaker": "Douja"
+    },
+    {
+      "clean_text": "كآبة وتقصيع بالله، أنا اليوم بالذّات بيّا",
+      "id": 88,
+      "speaker": "Douja"
+    },
+    {
+      "clean_text": "نجنّح نطير، نطير وسط",
+      "id": 89,
+      "speaker": "Douja"
+    },
+    {
+      "clean_text": "السّحاب. — صار أنا ماخذ بنت superwoman وأنا",
+      "id": 90,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "ما في باليش؟",
+      "id": 91,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "أختي إنت ماكش كيفي أنا، ما عندكش ولد بطّال،",
+      "id": 92,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "طردوه على سبب ما لو",
+      "id": 93,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "معنى! سي سليمان، نحّوك من ليستة الـ psychiatres؟",
+      "id": 94,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "بالله يهديك يعيّشك، يزّي من هالفالات متاع",
+      "id": 95,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "الصّباح! ما يزّيش توّا القهوة طايبة بالتّنهيدة،",
+      "id": 96,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "ها، وزيد إنت تحبّ تشطبني؟ ما...",
+      "id": 97,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "لاباس يا أمّي.",
+      "id": 98,
+      "speaker": "Zina"
+    },
+    {
+      "clean_text": "السبوعي خرج من الخدمة، آش بك تكملها طردوه؟",
+      "id": 99,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "يا أمّي من فضلك يعيّشك، ما طردناهش، قدّم",
+      "id": 100,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "استقالتو.",
+      "id": 101,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "ما تبدّاش تزخّم فيها! الاستقالة والتّطريدة كيف",
+      "id": 102,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "كيف. — لكن علاش؟ ولّا",
+      "id": 103,
+      "speaker": "Douja"
+    },
+    {
+      "clean_text": "démissionné-تو يا ملّا سيدو؟",
+      "id": 104,
+      "speaker": "Douja"
+    },
+    {
+      "clean_text": "تحبّو تعرفو علاش؟ أوّلا خرج وحدو ساعة،",
+      "id": 105,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "ثانيا السّيّد هذايا ما يشمّ presque حتّى شيء مـ",
+      "id": 106,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "الخدمة، وكلّ يوم يجي موخّر ويكركر ويعملّي في",
+      "id": 107,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "المشاكل مع المرضى، والنّهار طولو يا إمّا",
+      "id": 108,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "ياكل وإلّا مخّو سارح في عزّة. هاو علاش ما عادش",
+      "id": 109,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "يساعدني نخدم السبوعي معايا. — يا ناري عليك",
+      "id": 110,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "يا فضيلة، وحّد ربّي عليك يا فضيلة! مشى في",
+      "id": 111,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "بالي تهنّيت على وليداتي الزّوز،",
+      "id": 112,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "احياني بالحيّ! شفت قابيل وهابيل؟",
+      "id": 113,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "علاش، أنا",
+      "id": 114,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "قابيل؟ أنا شرّير؟ بارك الله فيك، بارك الله",
+      "id": 115,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "فيك سي سليمان، ربّي يوسّع بالك، هدّي روحك، برّا امشي",
+      "id": 116,
+      "speaker": "Douja"
+    },
+    {
+      "clean_text": "للبيرو، برّا. — يزّي الحديث معها توّا، أمّي قوم هاو",
+      "id": 117,
+      "speaker": "Zina"
+    },
+    {
+      "clean_text": "نمشيو.",
+      "id": 118,
+      "speaker": "Zina"
+    },
+    {
+      "clean_text": "أيّوا! بربّي أجاو أجاو شوفو! أجاو أجاو، يبدا",
+      "id": 120,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "أنا نغلي ونفرك والمرضى يشويولي الكبدة متاعي،",
+      "id": 121,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "والسّيّد ماهوش هوني، قاعد يخرّج في زمانو!",
+      "id": 122,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "اسمع يا سيدي راو ما نسمحلكش تكلّمني هكّا قدّام",
+      "id": 123,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "مرتي! — سامحني خويا سليمان، جيت في بالي باش",
+      "id": 124,
+      "speaker": "Beji"
+    },
+    {
+      "clean_text": "نقيم السبوعي باش يطلب منك السّماح. — شنو؟ أبدا!",
+      "id": 125,
+      "speaker": "Beji"
+    },
+    {
+      "clean_text": "أبدا! هو، هو يجي يطلب منّي السّماح، وشوف وشوف",
+      "id": 126,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "نقبلشي أنا! تعرفش كيفاش؟ شوف وشوف في عقلك،",
+      "id": 127,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "خاطر أنا النّاس ما يـdémissionner-وش عندي، أنا",
+      "id": 128,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "نطردك وزيد نطردك، ونعوّضك، مش كيفك،",
+      "id": 129,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "طفلة قارية وعاقلة ورزينة وحطّ على...",
+      "id": 130,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "على...",
+      "id": 131,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "وشنوّ زادة؟ قول يا سي سليمان، شنوّ",
+      "id": 132,
+      "speaker": "Zina"
+    },
+    {
+      "clean_text": "حكاية الطّفلة؟",
+      "id": 133,
+      "speaker": "Zina"
+    },
+    {
+      "clean_text": "طفلة؟ آه ياخي أنا ما قلتلكش؟ — لا بابا، من",
+      "id": 134,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "فمّك نسمع. — Bon، ما لّي كلّمت البارح bureau الشّغل،",
+      "id": 135,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "هاو باش يبعثولي infirmière، إيه. — واللّي عطاوك أوصاف",
+      "id": 136,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "ستّ الحسن ولّا شفتها déjà؟ — أنا شفتها؟ يهديك يا",
+      "id": 137,
+      "speaker": "Zina"
+    },
+    {
+      "clean_text": "بنتي! تفاهمت أنا ويّاهم باش يبعثولي",
+      "id": 138,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "مترشّحات وأنا نختار. — ومترشّحات زادة؟ قلّي",
+      "id": 139,
+      "speaker": "Zina"
+    },
+    {
+      "clean_text": "ناوي تعمل طريق النّجوم الثّلاثة وأنا ما في",
+      "id": 140,
+      "speaker": "Zina"
+    },
+    {
+      "clean_text": "باليش؟ وعلاش بنات مش رجال؟ — لا لا يا بنتي،",
+      "id": 141,
+      "speaker": "Zina"
+    },
+    {
+      "clean_text": "قدّاش نعاودلك من مرّة، الطّبيب النّفساني كي",
+      "id": 142,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "يبدا راجل يشخّص البو عند المريض، donc",
+      "id": 143,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "l'infirmière لازمها تشخّص الأمّ عند المريض، bien",
+      "id": 144,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "sûr، وهالأمّ نقصد الـ infirmière. — ما ذا بيك عاد تكون",
+      "id": 145,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "صغيرة وترنكوشة ومزيانة، مش هكّا؟ — إيه، bien sûr،",
+      "id": 146,
+      "speaker": "Zina"
+    },
+    {
+      "clean_text": "هكّاك... إنت والكفاءة متاعها! ياخي أنا توّا باش",
+      "id": 147,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "نختارها على زينها ولّا على عمرها؟ الفايدة",
+      "id": 148,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "كي تخدم خدمتها على قاعدة. — امم، باهي!",
+      "id": 149,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "D'accord، مالّا كي باش تعمل recrutement، أنا قاعدة",
+      "id": 150,
+      "speaker": "Zina"
+    },
+    {
+      "clean_text": "معاك هوني. — أشو السّلافة؟ وقربة يا زينّوبة؟ آه قربة!",
+      "id": 151,
+      "speaker": "Douja"
+    },
+    {
+      "clean_text": "وهي مازال فيها قربة؟ أنا قاعدة معاه هوني",
+      "id": 152,
+      "speaker": "Zina"
+    },
+    {
+      "clean_text": "باش نختار معاه الـ infirmière. — شنو يا بنتي، لازم",
+      "id": 153,
+      "speaker": "Zina"
+    },
+    {
+      "clean_text": "الهزّان متاعك ها؟ — وإنت شبيك متقلّق ما دام",
+      "id": 154,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "ضميرك مرتاح؟ نحضر معاك، إنت تثبّت في كفاءتها",
+      "id": 155,
+      "speaker": "Zina"
+    },
+    {
+      "clean_text": "المهنيّة وأنا نثبّت في كفاءتها",
+      "id": 156,
+      "speaker": "Zina"
+    },
+    {
+      "clean_text": "الأخرى. — خارجة وحدي!",
+      "id": 157,
+      "speaker": "Douja"
+    },
+    {
+      "clean_text": "واه السبوعي، آش تعمل لهنا؟ ما تقولّي لا شيء.",
+      "id": 158,
+      "speaker": "Azza"
+    },
+    {
+      "clean_text": "نستنّى في سيدي خويا يخرج، عندي ما نحكي معاه. — هاه؟ مازال",
+      "id": 159,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "تحبّ تحكي مع سيّدك خوك؟ سيّدك خوك مشى يدخّل في",
+      "id": 160,
+      "speaker": "Azza"
+    },
+    {
+      "clean_text": "infirmière اليوم، الفوق كنت نسمع فيه. — ما يهمّنيش،",
+      "id": 161,
+      "speaker": "Azza"
+    },
+    {
+      "clean_text": "ربّي يعينو ويعينها، على كلّ حال أنا ما",
+      "id": 162,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "ظلمتوش. — هايا السبوعي، باش تبقى هكّاك في يديْك؟",
+      "id": 163,
+      "speaker": "Azza"
+    },
+    {
+      "clean_text": "آش باش تعمل توّا؟ — توّا؟ توّا ماشي نرقد!",
+      "id": 164,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "آش قولك في الفطور اليوم؟ هاذيكا اسمها شكمّونيّة!",
+      "id": 166,
+      "speaker": "Azza"
+    },
+    {
+      "clean_text": "شكمّونيّة؟ معناها؟",
+      "id": 168,
+      "speaker": "Janet"
+    },
+    {
+      "clean_text": "الشكشوكة بالكمّونيّة! اليوم الصّباح هابطة مـ الدّروج",
+      "id": 169,
+      "speaker": "Azza"
+    },
+    {
+      "clean_text": "شمّيت ريحة الكمّونيّة!",
+      "id": 170,
+      "speaker": "Azza"
+    },
+    {
+      "clean_text": "مش نبّهت عليك تخرج تقضي، الرّاس مطبّس والخشم",
+      "id": 171,
+      "speaker": "Janet"
+    },
+    {
+      "clean_text": "مقفول؟ — عاد أنا، سامحني، الرّيحة ما تتخبّاش!",
+      "id": 172,
+      "speaker": "Azza"
+    },
+    {
+      "clean_text": "وزيد إنت نعرفك، الكبدة حالفة",
+      "id": 173,
+      "speaker": "Janet"
+    },
+    {
+      "clean_text": "عليها! كي تعرّس، اعمل كبيدة تروّيك على",
+      "id": 174,
+      "speaker": "Janet"
+    },
+    {
+      "clean_text": "شهاويك! خلّي عاد وقتها تسمن وتتحلّ، والـ robe",
+      "id": 175,
+      "speaker": "Janet"
+    },
+    {
+      "clean_text": "اللّي باش تخيّطها تاكللك أكثر قماش! — يا",
+      "id": 176,
+      "speaker": "Janet"
+    },
+    {
+      "clean_text": "ميمتي، يا ميمتي، مش لازم منّها اللّقمة",
+      "id": 177,
+      "speaker": "Azza"
+    },
+    {
+      "clean_text": "القاسمة، علّق وبرّا! — اقعد! راني فايقة بيك، راني!",
+      "id": 178,
+      "speaker": "Janet"
+    },
+    {
+      "clean_text": "آش عملت زادة؟ — اممم! عندك مديدة وإنت كلّ يوم",
+      "id": 179,
+      "speaker": "Janet"
+    },
+    {
+      "clean_text": "تخلق عذر وقت الفطور باش تمشي تفطر بحذا",
+      "id": 180,
+      "speaker": "Janet"
+    },
+    {
+      "clean_text": "الجيران!",
+      "id": 181,
+      "speaker": "Janet"
+    },
+    {
+      "clean_text": "أوّلا ما همش الجيران، هذوكم حماتي وسلفي",
+      "id": 182,
+      "speaker": "Azza"
+    },
+    {
+      "clean_text": "ومرت سلفي! ثانيا على الأقلّ أمّي فضيلة، ربّي",
+      "id": 183,
+      "speaker": "Azza"
+    },
+    {
+      "clean_text": "يفضّلها، تعمللي شويّة...",
+      "id": 184,
+      "speaker": "Azza"
+    },
+    {
+      "clean_text": "ها السبوعي، باهي هاني جبتلك كويّس أخضر باش",
+      "id": 185,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "تهضم.",
+      "id": 186,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "لا وليدي، بسم الله على ولدي! حالتك ما",
+      "id": 187,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "تعجبش يا السبوعي. — الحمد لله يا",
+      "id": 188,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "أمي، الحمد لله. — يقول الحمد لله! لاباس لاباس،",
+      "id": 189,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "لاباس؟ هاو حتّى قصعة المقرونة ما كمّلتهاش،",
+      "id": 190,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "ماكش مستانس تخلّي فيها حاجة! — ربّي يهنّيني يا أمّي، ما عادش",
+      "id": 191,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "عندي شهيّة. — ولدك بقّور، دي بقّور!",
+      "id": 192,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "بسم الله عليك يا بابا، بسم الله عليك!",
+      "id": 193,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "أربع سنين! أربع سنين وأنا نخدم ونكنّس وفي الآخر",
+      "id": 194,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "ساكت، بعد أربع سنين هكّا؟",
+      "id": 195,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "خدمة بضمير، ولا حسب ولا حساب، ولّا السّيّد هذاك",
+      "id": 196,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "اللّي يسيّر!",
+      "id": 197,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "يا وليدي ما كانش صحّحت راسك وعطيتو",
+      "id": 198,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "الـ commission متاعي؟ آش من commission؟ Démission!",
+      "id": 199,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "Commission هاذيكا نعطيوها باش ندبّرو خدمة! — باهي، أيّا",
+      "id": 200,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "انعل الشّيطان، تمشي تكبّ على خوك الكبير",
+      "id": 201,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "وتطلب منّو السّماح، وخلّيني أنا نرمي عليه",
+      "id": 202,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "الدّهشة. — نطلب منّو السّماح هذاك؟ مازال والله!",
+      "id": 203,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "حقّو يحلم بروحو! شبيك تطيّحلي قدري قدّام",
+      "id": 204,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "الباجي؟ هذاك مازال حدّ يطلب منّو السّماح؟ زيد",
+      "id": 205,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "قالّي الباجي: هو هذاك يطيّح الواحد قدرو",
+      "id": 206,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "قدّامو؟ راجل خوّاف من مرتو،",
+      "id": 207,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "قلقال نهار وطولو، وهو إمّا رامي عينو على",
+      "id": 208,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "الـ couloir ولّا عاطي وذن للدّروج تمّاش ما ينطر!",
+      "id": 209,
+      "speaker": "Sboui"
+    }
+  ],
+  "scenes": [
+    {
+      "characters": [
+        "Unknown"
+      ],
+      "end_sec": 129,
+      "location": "Opening Credits / Title Sequence",
+      "start_sec": 8,
+      "summary_en": "The opening title sequence and theme song of Choufli Hal plays at the start of episode 17, repeating the signature refrain \"Choufli Hal.\"",
+      "summary_fr": "Le générique d'ouverture et la chanson thème de Choufli Hal retentissent au début de l'épisode 17 avec le célèbre refrain « Choufli Hal ».",
+      "tags": [
+        "Choufli Hal",
+        "générique",
+        "opening theme",
+        "شوفلي حل",
+        "جينيريك",
+        "choufli hal intro",
+        "Tunisian sitcom",
+        "تتر البداية"
+      ],
+      "title_en": "Choufli Hal Opening Theme Song",
+      "title_fr": "Générique d'ouverture de Choufli Hal"
+    },
+    {
+      "characters": [
+        "Zina",
+        "Fadhila",
+        "Slimen"
+      ],
+      "end_sec": 305,
+      "location": "Slimen's Apartment - Living Room / Kitchen",
+      "start_sec": 154,
+      "summary_en": "Zina asks Fadhila if she talked to Sboui the night before about quitting his job, and Fadhila defends Sboui while noting Slimen scolded him in front of Beji. Slimen enters and teases Zina about going to Korba with her mother Douja to buy cheap vintage furniture for 10 dinars and resell it in her antiques boutique for 300 dinars, reminding her of the three million she still owes him. Feeling excluded by their whispering, Fadhila threatens to retreat to her room, so Slimen suggests she join Zina and Douja in Korba to get some sea air, which she refuses while Sboui is unemployed.",
+      "summary_fr": "Zina demande à Fadhila si elle a parlé à Sboui la veille au sujet de son départ du cabinet, et Fadhila défend son fils tout en rappelant que Slimen l'a réprimandé devant Beji. Slimen arrive et taquine Zina sur son voyage à Korba avec sa mère Douja pour acheter de vieux meubles à bas prix et les revendre cher dans sa boutique d'antiquités, lui rappelant les trois millions qu'elle doit lui rendre. Se sentant mise à l'écart, Fadhila menace de s'enfermer dans sa chambre ; Slimen lui propose alors d'aller prendre l'air marin à Korba, mais elle refuse tant que Sboui est au chômage.",
+      "tags": [
+        "Sboui",
+        "Slimen",
+        "Zina",
+        "Fadhila",
+        "Korba",
+        "antiques boutique",
+        "قربة",
+        "موبيليا قديمة",
+        "السبوعي بطل الخدمة",
+        "الباجي",
+        "antiquariat",
+        "choufli hal s2005e17",
+        "sboui batal el khedma"
+      ],
+      "title_en": "Morning Talk About Sboui's Resignation and Zina's Antique Trip to Korba",
+      "title_fr": "Discussion matinale sur Sboui et le voyage de Zina à Korba"
+    },
+    {
+      "characters": [
+        "Fadhila",
+        "Sboui"
+      ],
+      "end_sec": 353,
+      "location": "Sboui's Bedroom",
+      "start_sec": 313,
+      "summary_en": "Fadhila wakes Sboui up in his bedroom, warning him it is late and telling him to go apologize to his brother Slimen. Still groggy and dreaming of Azza, Sboui complains about losing his job and wants to rest to clear his head, while Fadhila scolds him for his pile of problems and urges him to hurry before Slimen leaves.",
+      "summary_fr": "Fadhila réveille Sboui dans sa chambre en lui disant qu'il n'est plus tôt et en le pressant d'aller demander pardon à son frère Slimen. Encore endormi et pensant à Azza, Sboui se plaint de s'être retrouvé sans travail et demande à se reposer pour se vider l'esprit, tandis que Fadhila le pousse à se dépêcher avant que Slimen ne parte.",
+      "tags": [
+        "Fadhila",
+        "Sboui",
+        "bedroom",
+        "apology",
+        "Azza",
+        "السبوعي",
+        "فضيلة",
+        "اطلب السماح",
+        "بطلت الخدمة",
+        "réveil",
+        "sboui raked"
+      ],
+      "title_en": "Fadhila Wakes Sboui Up and Urges Him to Apologize",
+      "title_fr": "Fadhila réveille Sboui et le pousse à s'excuser"
+    },
+    {
+      "characters": [
+        "Zina",
+        "Douja",
+        "Fadhila",
+        "Slimen"
+      ],
+      "end_sec": 498,
+      "location": "Slimen's Apartment - Living Room",
+      "start_sec": 361,
+      "summary_en": "Zina's mother Douja arrives in high spirits to take Zina to Korba, prompting Slimen to joke that he married Superwoman's daughter. Fadhila complains that Sboui was fired unfairly and asks if Slimen was struck off the psychiatrists' list, while Slimen counters that Sboui resigned on his own after repeatedly arriving late, causing trouble with patients, eating nonstop, and daydreaming about Azza. Fadhila compares her two sons to Cain and Abel before Douja and Zina tell Slimen to calm down and head to his office.",
+      "summary_fr": "Douja, la mère de Zina, arrive pleine d'entrain pour emmener Zina à Korba, poussant Slimen à plaisanter qu'il a épousé la fille de Superwoman. Fadhila affirme que Sboui a été renvoyé injustement, mais Slimen explique qu'il a démissionné de lui-même parce qu'il arrivait en retard, créait des problèmes avec les patients, mangeait sans arrêt et rêvassait au sujet d'Azza. Fadhila compare ses deux fils à Caïn et Abel avant que Douja et Zina ne conseillent à Slimen de se calmer et de partir travailler.",
+      "tags": [
+        "Douja",
+        "Zina",
+        "Fadhila",
+        "Slimen",
+        "démission",
+        "psychiatrist",
+        "دوجة",
+        "استقالة السبوعي",
+        "قابيل وهابيل",
+        "superwoman",
+        "cabient Slimen",
+        "choufli hal douja"
+      ],
+      "title_en": "Douja Arrives and Slimen Explains Why Sboui Quit",
+      "title_fr": "Arrivée de Douja et explications de Slimen sur le départ de Sboui"
+    },
+    {
+      "characters": [
+        "Slimen",
+        "Beji",
+        "Zina",
+        "Douja"
+      ],
+      "end_sec": 652,
+      "location": "Slimen's Apartment - Living Room / Entrance",
+      "start_sec": 506,
+      "summary_en": "Overwhelmed by patients while Sboui is absent, Slimen snaps at Beji in front of Zina and rejects Beji's attempt to wake Sboui up to apologize, declaring he will replace Sboui with an educated, level-headed young woman. Slimen explains that he called the employment office to send female nurse candidates, arguing a female nurse represents the maternal figure alongside a male psychiatrist. Growing suspicious, Zina questions him about the candidates' appearance and cancels her trip to supervise the hiring herself, leaving Douja to head to Korba alone.",
+      "summary_fr": "Débordé par les patients en l'absence de Sboui, Slimen rabroue Beji devant Zina et refuse d'accepter des excuses, annonçant qu'il va engager une jeune femme instruite et sérieuse pour le remplacer. Il explique avoir contacté le bureau de l'emploi pour recruter une infirmière afin d'incarner la figure maternelle auprès des patients. Soupçonneuse, Zina l'interroge sur le physique des candidates et décide de rester pour superviser le recrutement, laissant Douja partir seule à Korba.",
+      "tags": [
+        "Slimen",
+        "Beji",
+        "Zina",
+        "Douja",
+        "recrutement",
+        "infirmière",
+        "الباجي",
+        "فرملية",
+        "توظيف سكرتيرة",
+        "jalousie Zina",
+        "bureau de l'emploi",
+        "sbaoui dalenda"
+      ],
+      "title_en": "Slimen Plans to Hire a Female Nurse and Zina Stays to Supervise",
+      "title_fr": "Slimen veut recruter une infirmière et Zina reste pour surveiller"
+    },
+    {
+      "characters": [
+        "Azza",
+        "Sboui"
+      ],
+      "end_sec": 676,
+      "location": "Apartment Building - Hallway / Stairs",
+      "start_sec": 658,
+      "summary_en": "Azza runs into Sboui waiting in the hallway and asks what he is doing there, learning he is waiting for Slimen to leave so he can talk to him. She reveals she overheard Slimen from upstairs planning to hire a female nurse today, and when she asks Sboui what he intends to do next, he says he is going back to sleep.",
+      "summary_fr": "Azza croise Sboui dans le couloir et lui demande ce qu'il attend, apprenant qu'il guette la sortie de Slimen pour lui parler. Elle lui révèle avoir entendu depuis l'étage que Slimen veut embaucher une infirmière aujourd'hui, et lorsqu'elle lui demande ce qu'il va faire maintenant, Sboui répond qu'il retourne dormir.",
+      "tags": [
+        "Azza",
+        "Sboui",
+        "hallway",
+        "stairs",
+        "infirmière",
+        "عزة",
+        "السبوعي",
+        "الدروج",
+        "فرملية",
+        "choufli hal azza sboui",
+        "maachi norqod"
+      ],
+      "title_en": "Azza Tells Sboui About the New Nurse in the Hallway",
+      "title_fr": "Azza informe Sboui du recrutement d'une infirmière dans le couloir"
+    },
+    {
+      "characters": [
+        "Azza",
+        "Janet"
+      ],
+      "end_sec": 762,
+      "location": "Janet's Apartment - Kitchen / Dining Room",
+      "start_sec": 693,
+      "summary_en": "Upstairs, Azza jokes about lunch being \"chakmounia\" (shakshouka with kamounia) after smelling kamounia on the stairs earlier that morning. Janet scolds her for sniffing out food while running errands and warns that she will gain weight and need extra fabric for her wedding dress, then accuses Azza of inventing daily excuses to eat lunch with the neighbors, whom Azza defends as her future in-laws.",
+      "summary_fr": "À l'étage, Azza plaisante sur le déjeuner qu'elle surnomme « chakmounia » après avoir senti une odeur de kamounia dans les escaliers le matin. Janet la gronde pour sa gourmandise et la met en garde contre une prise de poids avant la confection de sa robe de mariée, puis lui reproche d'inventer des prétextes chaque midi pour aller manger chez les voisins, qu'Azza défend comme sa future belle-famille.",
+      "tags": [
+        "Azza",
+        "Janet",
+        "kamounia",
+        "chakmounia",
+        "wedding dress",
+        "عزة",
+        "جنات",
+        "كمونية",
+        "شكمونية",
+        "روبة العرس",
+        "فطور الجيران",
+        "hamati w selfi"
+      ],
+      "title_en": "Janet Scolds Azza Over Kamounia and Lunching Next Door",
+      "title_fr": "Janet réprimande Azza à propos de la kamounia et des déjeuners chez les voisins"
+    },
+    {
+      "characters": [
+        "Fadhila",
+        "Sboui"
+      ],
+      "end_sec": 856,
+      "location": "Slimen's Apartment - Living Room / Dining Table",
+      "start_sec": 771,
+      "summary_en": "Fadhila brings Sboui a glass of green tea to aid his digestion and worries when he leaves his bowl of pasta unfinished despite his normally huge appetite. Sboui complains bitterly about working four years tirelessly without gratitude and corrects Fadhila when she confuses \"démission\" with \"commission.\" When Fadhila urges him to swallow his pride and apologize to Slimen, Sboui refuses, furious at being humiliated in front of Beji and mocking Slimen as a henpecked eavesdropper who listens at the stairs.",
+      "summary_fr": "Fadhila apporte à Sboui un verre de thé vert pour sa digestion et s'inquiète en voyant qu'il n'a pas fini son assiette de pâtes malgré son grand appétit habituel. Sboui se plaint d'avoir travaillé quatre ans avec dévouement sans reconnaissance et reprend sa mère qui confond « démission » et « commission ». Lorsque Fadhila le supplie de demander pardon à Slimen, Sboui refuse catégoriquement, furieux d'avoir perdu sa dignité devant Beji et traitant Slimen d'homme soumis à sa femme qui espionne dans le couloir.",
+      "tags": [
+        "Fadhila",
+        "Sboui",
+        "Beji",
+        "green tea",
+        "pasta",
+        "démission",
+        "commission",
+        "السبوعي",
+        "فضيلة",
+        "الباجي",
+        "مقرونة",
+        "خواف من مرتو",
+        "كويس اخضر"
+      ],
+      "title_en": "Fadhila Comforts Sboui Over Tea and He Refuses to Apologize",
+      "title_fr": "Fadhila réconforte Sboui avec du thé et il refuse de s'excuser"
+    }
+  ]
+}

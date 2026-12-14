@@ -1,0 +1,1168 @@
+{
+  "lines": [
+    {
+      "clean_text": "شوف شوفلي حل، شوفلي حل، شوف شوفلي حل",
+      "id": 2,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "شوفلي حل، شوف شوفلي حل، شوفلي حل، شوف",
+      "id": 3,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "شوفلي",
+      "id": 4,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "شوف شوفلي حل، شوفلي حل، شوف",
+      "id": 6,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "في حل، شوفلي حل، شوف",
+      "id": 7,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "في حل، شوفلي حل، شوف",
+      "id": 8,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "شوفلي حل!",
+      "id": 9,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "وتتكسل؟ صباح الخير سيدي خويا، كي تقول...",
+      "id": 13,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "فطومة زومة...",
+      "id": 14,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "والله على كل حال فطومة عندها حويجة في...",
+      "id": 15,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "...مخها، أنت ضمارك sans provision، قيّد قيّد!",
+      "id": 16,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "عندنا rendez-vous ثاني في التسعة مع سي الهادي.",
+      "id": 17,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "ما عندك rendez-vous مع سي عامر!",
+      "id": 18,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "مش مشكل، مش مشكل، سي الهادي مش باقي برشا، juste باش...",
+      "id": 19,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "...ينشدني على حاجة ويمشي، تفاهمنا؟ تفاهمنا يا...",
+      "id": 20,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "...docteur! الأبيض شنو؟",
+      "id": 21,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "فاش قام هذا؟ أبيض مستيلي هكا، إي madame...",
+      "id": 22,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "...ضماري ما عجبكش؟ نزيدو نعليو فيه حرف!",
+      "id": 23,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "ألوغ، هاك بدينا الصباح...",
+      "id": 24,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "إيش بيك أنت يا سيد؟ إيش صاير بروحك؟",
+      "id": 25,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "يا نهار اللي نطرشق عليك أنت تعرف ربي!",
+      "id": 26,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "يحرزلك يحرزلك، جات أمي في وسطنا وإلا تشوف!",
+      "id": 27,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "شكون هاللي جات في الوسط؟",
+      "id": 28,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "كالعادة، الفجوع!",
+      "id": 29,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "خير عزوزتي!",
+      "id": 30,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "قولّي عزوزتي، مازلت ماخذة في خاطرك مني ثلاث...",
+      "id": 31,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "...أيام؟ راك مطفي يا ابني ماش...",
+      "id": 32,
+      "speaker": "Azza"
+    },
+    {
+      "clean_text": "سامحني.",
+      "id": 33,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "نبّهت عليك ألف مرة ما عادش تعربش باسمي!",
+      "id": 34,
+      "speaker": "Azza"
+    },
+    {
+      "clean_text": "أنا غلطت.",
+      "id": 35,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "وزيد شكون قالك أنا متغششة عليك؟",
+      "id": 36,
+      "speaker": "Azza"
+    },
+    {
+      "clean_text": "ياخي بيناتنا حاجة؟",
+      "id": 37,
+      "speaker": "Azza"
+    },
+    {
+      "clean_text": "لا قدر الله!",
+      "id": 38,
+      "speaker": "Azza"
+    },
+    {
+      "clean_text": "وغيري باهي يزيك، إيه عام كي يبداو يجيو نعيطلك...",
+      "id": 39,
+      "speaker": "Azza"
+    },
+    {
+      "clean_text": "...باي عزوز، نعيطلك نعيطلك، باي بشار!",
+      "id": 40,
+      "speaker": "Azza"
+    },
+    {
+      "clean_text": "وتنحي الغش، قلت باش نفطّرك. وين؟ في داركم وإلا...",
+      "id": 41,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "...في الجينيرو اللي تسكن فيه؟",
+      "id": 42,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "البرّا، في restaurant!",
+      "id": 43,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "Restaurant؟ علاه، تعرفني نجم ندخل ونخرج كيما...",
+      "id": 44,
+      "speaker": "Azza"
+    },
+    {
+      "clean_text": "...نحب؟ يا عزوزتي، ما نعرفكش أنك تحب حاجة...",
+      "id": 45,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "شكون يقولك لا؟ هيا عزوز، وافق يعيشك، قولّي...",
+      "id": 46,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "باهي باهي، أني نشوف. قولّي الساعة وين ناوي...",
+      "id": 47,
+      "speaker": "Azza"
+    },
+    {
+      "clean_text": "...تفطّرني؟",
+      "id": 48,
+      "speaker": "Azza"
+    },
+    {
+      "clean_text": "في restaurant ماكلتو بنينة ياسر، قاللي...",
+      "id": 49,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "...عليه. شنو؟",
+      "id": 50,
+      "speaker": "Azza"
+    },
+    {
+      "clean_text": "قاللي عليه صاحبي.",
+      "id": 51,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "وين جاي؟ في الحمامات وإلا في قمرت؟",
+      "id": 52,
+      "speaker": "Azza"
+    },
+    {
+      "clean_text": "جاي في الأسواق.",
+      "id": 53,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "نتركنو في سقيفة،",
+      "id": 54,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "ما يشوفنا حد.",
+      "id": 55,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "هذاك اللي مازال!",
+      "id": 56,
+      "speaker": "Azza"
+    },
+    {
+      "clean_text": "بالي في restaurant فخم في الحمامات، في سوسة...",
+      "id": 57,
+      "speaker": "Azza"
+    },
+    {
+      "clean_text": "تحب توكلني الكفتاجي في وسط ريحة المقلية؟",
+      "id": 58,
+      "speaker": "Azza"
+    },
+    {
+      "clean_text": "باهي، حمامات حمامات! توا ناخذو الـ car ونمشيو...",
+      "id": 59,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "نعم يا بابا؟",
+      "id": 60,
+      "speaker": "Azza"
+    },
+    {
+      "clean_text": "نمشي للحمامات في car؟ علاه، هبلت وإلا بعقلي؟",
+      "id": 61,
+      "speaker": "Azza"
+    },
+    {
+      "clean_text": "آه يا ربي، قداش تتشرط!",
+      "id": 62,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "Car confort!",
+      "id": 63,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "Louage؟ إيش قالك في louage؟ اسمع، أنا نمشي في...",
+      "id": 64,
+      "speaker": "Azza"
+    },
+    {
+      "clean_text": "...كرهبة بقدري وبوقاري وإلا لا!",
+      "id": 65,
+      "speaker": "Azza"
+    },
+    {
+      "clean_text": "باش ندبّر على الكرهبة؟",
+      "id": 66,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "تصرّف!",
+      "id": 67,
+      "speaker": "Azza"
+    },
+    {
+      "clean_text": "تصرّف، كرهبة خوك مثلا!",
+      "id": 68,
+      "speaker": "Azza"
+    },
+    {
+      "clean_text": "خويا؟ تعرفوش يرعش على كرهبتو؟ ما يسوّقش، أنت ما يخرجكش نهار باش يمشي...",
+      "id": 69,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "همم...",
+      "id": 70,
+      "speaker": "Azza"
+    },
+    {
+      "clean_text": "علاش ما تكريش كرهبة؟",
+      "id": 71,
+      "speaker": "Azza"
+    },
+    {
+      "clean_text": "ما نجمش نكري كرهبة على خاطر ما عنديش...",
+      "id": 72,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "...ما عندكش فلوس؟",
+      "id": 73,
+      "speaker": "Azza"
+    },
+    {
+      "clean_text": "مالك أنت منتّف علاه باش تخرجني؟ عاد نقعد...",
+      "id": 74,
+      "speaker": "Azza"
+    },
+    {
+      "clean_text": "...ناكل شكشوكة بحذانا خير، على الأقل بلاش...",
+      "id": 75,
+      "speaker": "Azza"
+    },
+    {
+      "clean_text": "...همّ وبقدري، علاش نحكي على الفلوس؟",
+      "id": 76,
+      "speaker": "Azza"
+    },
+    {
+      "clean_text": "ما عنديش يا ربي! آش هو ما عندكش يا ربي؟ يا...",
+      "id": 77,
+      "speaker": "Azza"
+    },
+    {
+      "clean_text": "...فضيحتك يا السبوعي، يا فضيحتك يا السبوعي!",
+      "id": 78,
+      "speaker": "Azza"
+    },
+    {
+      "clean_text": "هاذيا تحشم اللي ما عندكش فلوس؟ لا، أنت ظاهر...",
+      "id": 79,
+      "speaker": "Azza"
+    },
+    {
+      "clean_text": "...فيك باش تقعد بايري!",
+      "id": 80,
+      "speaker": "Azza"
+    },
+    {
+      "clean_text": "مالا شنو؟",
+      "id": 81,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "أنا مثلا ما نتصورش روحي يجيني نهار ناخذ...",
+      "id": 82,
+      "speaker": "Azza"
+    },
+    {
+      "clean_text": "...راجل بخيل برميل!",
+      "id": 83,
+      "speaker": "Azza"
+    },
+    {
+      "clean_text": "أيا بخاطرك، توا ما تحبش تعبّي عمري، والله...",
+      "id": 84,
+      "speaker": "Azza"
+    },
+    {
+      "clean_text": "...ما عادش نجم!",
+      "id": 85,
+      "speaker": "Azza"
+    },
+    {
+      "clean_text": "وأنت اليوم زادة ماكش خارجة؟",
+      "id": 86,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "شنو هو يا أمي فضيلة، قلقتك في داري؟ لا...",
+      "id": 87,
+      "speaker": "Zina"
+    },
+    {
+      "clean_text": "...خاطر ريتك سلمت ضربة واحدة في حانوتك.",
+      "id": 88,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "لا يزي أمورك مش ماشية، وزيد تخسر في شهرية...",
+      "id": 89,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "...حرام للطفلة! حرام عليك أنت يا أمي فضيلة،",
+      "id": 90,
+      "speaker": "Zina"
+    },
+    {
+      "clean_text": "الطفلة مسكينة تاخذ في شهرية باش تستحمل...",
+      "id": 91,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "...القلق والضيق، في عوض ما تسكرها الحانوت!",
+      "id": 92,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "واه؟ نسكر ونقعد في الدار؟ Impossible! والخدمة...",
+      "id": 93,
+      "speaker": "Zina"
+    },
+    {
+      "clean_text": "...هاذي إيش تسميها؟ توريق المجلات، سنيورة في...",
+      "id": 94,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "...الصالة!",
+      "id": 95,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "حلوة هاذي أمي، ربي منين جبتها؟ اسكت أنت، أنا...",
+      "id": 96,
+      "speaker": "Zina"
+    },
+    {
+      "clean_text": "...مشروعي بكلو ربح، ناقصني كان راس مال باش...",
+      "id": 97,
+      "speaker": "Zina"
+    },
+    {
+      "clean_text": "...نشري سلعة جديدة، c'est tout! آه، سرّ! هاذي هي...",
+      "id": 98,
+      "speaker": "Zina"
+    },
+    {
+      "clean_text": "...الحكاية! وعلاش ما تتسلفش شوية فلوس بربي؟ من...",
+      "id": 99,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "...عند شكون تحبني نتسلف؟ من عند سليمان؟ لا...",
+      "id": 100,
+      "speaker": "Zina"
+    },
+    {
+      "clean_text": "...عاد أنا نقصد في دوجة أمك، تبارك الله...",
+      "id": 101,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "...لاباس عليها، تقعد تفندق في فلوسها وهي...",
+      "id": 102,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "...نهار الكل من بلاد لبلاد، وسيار ميار على...",
+      "id": 103,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "...الطبة، تشحط في جلدتها في عوض اللي راهي...",
+      "id": 104,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "...بسبحتها! أمي فضيلة يعيشك، كل شيء إلا أمي!",
+      "id": 105,
+      "speaker": "Zina"
+    },
+    {
+      "clean_text": "أنا ما يسالش، هاني ناكل في الساكتة ونستحمل...",
+      "id": 106,
+      "speaker": "Zina"
+    },
+    {
+      "clean_text": "...ونقول أم سليمان كيما أمي، وإلا أنا إيش قلتلك؟",
+      "id": 107,
+      "speaker": "Zina"
+    },
+    {
+      "clean_text": "وخيتي نتكلم وبرا، وزيد نوقف فيك، مش...",
+      "id": 108,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "...مشكل، ما قلت أنت شنو هو اللي مدخلني أنا؟",
+      "id": 109,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "إيش دخلني؟ أها، أنا ما قلتلكش إيش مدخلك!",
+      "id": 110,
+      "speaker": "Zina"
+    },
+    {
+      "clean_text": "صباح الخير.",
+      "id": 111,
+      "speaker": "Amani"
+    },
+    {
+      "clean_text": "إيش بيك أمي؟ يا أمي، ça va ما ça va-ش؟",
+      "id": 112,
+      "speaker": "Amani"
+    },
+    {
+      "clean_text": "هاك تشوف في بوستي، احكيلي احكيلي احكيلي...",
+      "id": 113,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "...وفرغلي قلبك يا وخيتي وما تحشمش مني، راني...",
+      "id": 114,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "...محسوب صحاب! شور أمك الساعة، ما عنديش حق...",
+      "id": 115,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "...ندخل حتى في الحاجات اللي تخص عيلتي!",
+      "id": 116,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "نعم، إيش بيك تخزرلي هكا؟ ما تعرفش أمك ياخى...",
+      "id": 117,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "...كي تبدا تزيد؟ وأنت الساعة، إيش بيك ماكش في...",
+      "id": 118,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "...المكتب؟ ما قلتلكمش؟ أنا ماني قايدة كان في...",
+      "id": 119,
+      "speaker": "Amani"
+    },
+    {
+      "clean_text": "...نادي لبيب تاع الـ collège، نخصّصو صبحية مرة في...",
+      "id": 120,
+      "speaker": "Amani"
+    },
+    {
+      "clean_text": "...الجمعة نلمّو فيها الـ papier والحكوك الفارغة...",
+      "id": 121,
+      "speaker": "Amani"
+    },
+    {
+      "clean_text": "...والـ sachets اللي في الشارع. شكون هذا لبيب؟ يقرا...",
+      "id": 122,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "...معاك؟ وبوك في بالو؟ يعطيني قصرة في لساني...",
+      "id": 123,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "...يخليني نرتاح! أنت لاهية يا أماني بلبيب...",
+      "id": 124,
+      "speaker": "Zina"
+    },
+    {
+      "clean_text": "...تاع المحيط، وأنت كان مشيت نظفت المحيط تاع...",
+      "id": 125,
+      "speaker": "Zina"
+    },
+    {
+      "clean_text": "...بيتك مش خير يا ميمتي على هاك الحالة؟ تب...",
+      "id": 126,
+      "speaker": "Zina"
+    },
+    {
+      "clean_text": "الطنجرة على فمها تطلع الطفلة لأمها! إيش...",
+      "id": 127,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "...بيها الطنجرة أمي؟ شوف، يعيش بنتي خليني في...",
+      "id": 128,
+      "speaker": "Zina"
+    },
+    {
+      "clean_text": "...سكاتي!",
+      "id": 129,
+      "speaker": "Zina"
+    },
+    {
+      "clean_text": "صباح الخير، سامحني سامحني خويا وصلت موخر.",
+      "id": 130,
+      "speaker": "Patient"
+    },
+    {
+      "clean_text": "الله غالب، الـ circulation!",
+      "id": 131,
+      "speaker": "Patient"
+    },
+    {
+      "clean_text": "ع الصباح تقول في كرنفال خويا، شادّين الصف...",
+      "id": 132,
+      "speaker": "Patient"
+    },
+    {
+      "clean_text": "...على مطار! سمحلي، تسوق أنت؟",
+      "id": 133,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "إي، علاش؟ حبيتك تفسّرلي شوية بلايك. آه، ما...",
+      "id": 134,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "...نجمش، ما عنديش وقت وقلتلو راني للطبيب اللي...",
+      "id": 135,
+      "speaker": "Patient"
+    },
+    {
+      "clean_text": "...مانيش باقي، و en plus ماك تعرف جيت في...",
+      "id": 136,
+      "speaker": "Patient"
+    },
+    {
+      "clean_text": "...في ساع دخلني للطبيب، ما نحب يشوفني حتى حد!",
+      "id": 137,
+      "speaker": "Patient"
+    },
+    {
+      "clean_text": "اسمع، زويز وإلا ثلاثة بلايك يعيشك! باهي باهي...",
+      "id": 138,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "...زوز بلايك وقول لعرفك راني وصلت. نخليهم...",
+      "id": 139,
+      "speaker": "Patient"
+    },
+    {
+      "clean_text": "...ثلاثة وأنا ندخلك direct من غير ما نكلمو...",
+      "id": 140,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "...بالتليفون. باهي يا سيدي باهي، ورّيني فيسع!",
+      "id": 141,
+      "speaker": "Patient"
+    },
+    {
+      "clean_text": "ازرب روحك يعيشك! شوف هاذيا: طفلة...",
+      "id": 142,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "...واللي معاها طفل صغير واقفين، شنو معناها؟",
+      "id": 143,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "يعملو في stop ويلزم واحد يهزهم، وإلا ولّد...",
+      "id": 144,
+      "speaker": "Patient"
+    },
+    {
+      "clean_text": "...يا سيدي معناها راك متعدي قدام مكتب!",
+      "id": 145,
+      "speaker": "Patient"
+    },
+    {
+      "clean_text": "بلاك أنت، هي كمارتها توصل في ولدها للمكتب،",
+      "id": 146,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "وكي تطلع أختو اللي أكبر منو؟ خل نخمّم نخمّم...",
+      "id": 147,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "...وإلا بنت جيرانهم؟ إي يا ولدي، إن شاء الله...",
+      "id": 148,
+      "speaker": "Patient"
+    },
+    {
+      "clean_text": "...تبدا بنت أخت جارة الصبّاط تاع كواش حومة!",
+      "id": 149,
+      "speaker": "Patient"
+    },
+    {
+      "clean_text": "عملو، شنو يهمني أنا؟ اعطيني يعيش خويا...",
+      "id": 150,
+      "speaker": "Patient"
+    },
+    {
+      "clean_text": "...البلاكة الثانية فيسع، ما عادش وقت عليّ!",
+      "id": 151,
+      "speaker": "Patient"
+    },
+    {
+      "clean_text": "السلام.",
+      "id": 152,
+      "speaker": "Patient"
+    },
+    {
+      "clean_text": "سي عامر؟!",
+      "id": 153,
+      "speaker": "Patient"
+    },
+    {
+      "clean_text": "سي الهادي؟ مرحبا، نسمع فيك تعيش، فيك من ربي! لا...",
+      "id": 154,
+      "speaker": "Patient"
+    },
+    {
+      "clean_text": "...لا مرحبا بيك لا حتى شي، كنت نتخطّر أنا...",
+      "id": 155,
+      "speaker": "Patient"
+    },
+    {
+      "clean_text": "...والسيد على البلايك تاع الـ code!",
+      "id": 156,
+      "speaker": "Patient"
+    },
+    {
+      "clean_text": "أنت إيش تعمل هوني؟ ما تقوليش جاي هنا! لا لا...",
+      "id": 157,
+      "speaker": "Patient"
+    },
+    {
+      "clean_text": "...جيت جيت للعرّافة، آه العرّافة اللي هوني يا...",
+      "id": 158,
+      "speaker": "Patient"
+    },
+    {
+      "clean_text": "...خويا قالو يدها تجمّد الماء! إيه إيه، سي...",
+      "id": 159,
+      "speaker": "Patient"
+    },
+    {
+      "clean_text": "...عامر، وأنت قولّي سي عامر جيت للـ...",
+      "id": 160,
+      "speaker": "Patient"
+    },
+    {
+      "clean_text": "أنا؟ حتى أنا جيت للعرّافة راهو! يا باهي، حتى...",
+      "id": 161,
+      "speaker": "Patient"
+    },
+    {
+      "clean_text": "...أنا قلت ما نظنش عاد كان سي عامر يجي يعدّي...",
+      "id": 162,
+      "speaker": "Patient"
+    },
+    {
+      "clean_text": "...عند الـ psy! سي... سي...",
+      "id": 163,
+      "speaker": "Patient"
+    },
+    {
+      "clean_text": "جايبني بنفسي...",
+      "id": 164,
+      "speaker": "Patient"
+    },
+    {
+      "clean_text": "سي الهادي! على السلامة، comment allez-vous؟ يعيشك سي...",
+      "id": 165,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "...عامر، شنو أحوالك؟ جيت موخر شوية وإلا ما تقوليش...",
+      "id": 166,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "...جيت من بكري وما قاللي حتى حد؟",
+      "id": 167,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "Finalement وقت يلزمني نمشي!",
+      "id": 168,
+      "speaker": "Patient"
+    },
+    {
+      "clean_text": "كان حبّيت نعدّي، هزّني في ثنيتك...",
+      "id": 169,
+      "speaker": "Patient"
+    },
+    {
+      "clean_text": "بارك الله فيك.",
+      "id": 170,
+      "speaker": "Patient"
+    },
+    {
+      "clean_text": "شفت، شفت الخدمة السحاق تاعك؟ لو كان دخلت...",
+      "id": 171,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "...الراجل من بكري راهو عدّى الـ visite تاعو وما...",
+      "id": 172,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "...تقابلش هو وصاحبو! وآش دخلني أنا سيدي خويا؟ هو...",
+      "id": 173,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "...اسكت اسكت! وشنو هو هذا اللي في يدك؟ هذا...",
+      "id": 174,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "...شنو؟ كتاب تاع شنو هذا؟ هذاكا code de la route! ماني...",
+      "id": 175,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "...حبيتك تعلمني قوانين السقان سيدي خويا،",
+      "id": 176,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "وأنت راو تبارك الله عليك تسوق مليح وطيّارة،",
+      "id": 177,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "وعمرك ما عملت accident! آه صحيح، أنا نسوق...",
+      "id": 178,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "...مليح effectivement، وكان جاو الناس الكل...",
+      "id": 179,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "...يسوقو كيفي رانا ما ناش ضاربين الرقم...",
+      "id": 180,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "...القياسي في حوادث الطرقات.",
+      "id": 181,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "سيدي خويا،",
+      "id": 182,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "أنا راو يلزمني نتعلم شوية code، وما نلقاش...",
+      "id": 183,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "...professeur كيفك أنت، علمني!",
+      "id": 184,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "ما يسالش، ما دامني فاضي شغل من جرتك أنت، هيا...",
+      "id": 185,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "...تنجم تسألني في كل حاجة تصعب عليك وعلى...",
+      "id": 186,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "...فهمك الأفلاطوني. ربي يفضلك وربي يفضلك...",
+      "id": 187,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "...الـ madame، يفضلك...",
+      "id": 188,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "ça va؟ وأنت كيف يعلّم شانك، كان تقرّي...",
+      "id": 189,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "شنو هذا؟!",
+      "id": 190,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "شنو؟",
+      "id": 191,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "سيدي خويا، باش نسأل سؤال في مخي عمل...",
+      "id": 192,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "...joint de culasse!",
+      "id": 193,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "اسأل يا سيدي، تفضل.",
+      "id": 194,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "هاذي سيدي خويا المقروضة الصفراء، مقروضة معناها نندّ...",
+      "id": 195,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "...ما يهمنيش في الكراهب اللي تشقّ...",
+      "id": 196,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "أولا يا سيد، الساعة ما نقولوش \"نندّ\"، اللهم...",
+      "id": 197,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "...إذا سيادتك تندّ في كرّيطة ويسوق فيها بغل!",
+      "id": 198,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "ثانيا، المقروضة اللي تحكي عليها losange...",
+      "id": 199,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "...أصفر، هذا معناه الكياس اللي أنت في وسطو...",
+      "id": 200,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "...عندك فيه الأولوية.",
+      "id": 201,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "اسكت خليني نكمل، ما تقصّش عليّ!",
+      "id": 202,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "عندك فيه الأولوية، أما نظريا برك، طيب شدّ...",
+      "id": 203,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "على إيش؟ ما فهمتش خويا، أنا اللي نحب نعرفو...",
+      "id": 204,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "...شكونهم اللي عندهم الأولوية أما مش نظريا!",
+      "id": 205,
+      "speaker": "Sboui"
+    }
+  ],
+  "scenes": [
+    {
+      "characters": [
+        "Unknown"
+      ],
+      "end_sec": 53,
+      "location": "Intro / Title Sequence",
+      "start_sec": 6,
+      "summary_en": "Opening title sequence and theme song of the Tunisian sitcom Choufli Hal, repeating the iconic chorus \"Choufli Hal\".",
+      "summary_fr": "Générique d'ouverture et chanson thème de la sitcom tunisienne Choufli Hal, reprenant le refrain emblématique.",
+      "tags": [
+        "Choufli Hal",
+        "شوفلي حل",
+        "choufli hal generic",
+        "opening theme",
+        "générique",
+        "تونسية",
+        "Tunisian sitcom",
+        "saison 1"
+      ],
+      "title_en": "Opening Theme Song (Choufli Hal)",
+      "title_fr": "Générique d'ouverture (Choufli Hal)"
+    },
+    {
+      "characters": [
+        "Slimen",
+        "Sboui"
+      ],
+      "end_sec": 120,
+      "location": "Slimen's House",
+      "start_sec": 74,
+      "summary_en": "Slimen and Sboui discuss morning clinic appointments for Si Hedi and Si Amer while Slimen mocks Sboui's empty head (\"sans provision\") and odd white outfit. Slimen gets irritated with Sboui's antics and threatens to explode on him just as their mother Fadhila walks in.",
+      "summary_fr": "Slimen et Sboui passent en revue les rendez-vous du matin avec Si Hédi et Si Amer tandis que Slimen se moque de Sboui et de sa tenue blanche. Exaspéré, Slimen menace d'éclater juste au moment où Fadhila entre.",
+      "tags": [
+        "Slimen",
+        "Sboui",
+        "سليمان",
+        "السبوعي",
+        "rendez-vous",
+        "sans provision",
+        "morning banter",
+        "clinic schedule",
+        "sbitar",
+        "sbeh el khir"
+      ],
+      "title_en": "Slimen and Sboui Banter About Appointments and Attire",
+      "title_fr": "Taquineries matinales entre Slimen et Sboui"
+    },
+    {
+      "characters": [
+        "Sboui",
+        "Azza",
+        "Fadhila"
+      ],
+      "end_sec": 337,
+      "location": "Slimen's House",
+      "start_sec": 125,
+      "summary_en": "Fadhila interrupts the brothers and calls Sboui a glutton, while Azza scolds Sboui for still calling her \"Azzouzti\" and refuses to eat kefteji in the souks. When Sboui suggests going to Hammamet by bus (\"car confort\") because he has no money to rent a car and Slimen won't lend his, Azza calls him cheap and walks out.",
+      "summary_fr": "Fadhila interrompt les deux frères et traite Sboui de glouton, tandis qu'Azza réprimande Sboui de l'appeler \"Azzouzti\" et refuse de manger du kefteji dans les souks. Lorsqu'il propose d'aller à Hammamet en car faute d'argent pour louer une voiture, Azza le traite de radin et s'en va.",
+      "tags": [
+        "Sboui",
+        "Azza",
+        "Fadhila",
+        "السبوعي",
+        "عزة",
+        "عزوزتي",
+        "kefteji",
+        "Hammamet",
+        "car confort",
+        "louage",
+        "cheikhchouka",
+        "bakhil"
+      ],
+      "title_en": "Sboui and Azza Argue Over a Lunch Date and Transportation",
+      "title_fr": "Dispute entre Sboui et Azza sur une invitation au restaurant"
+    },
+    {
+      "characters": [
+        "Fadhila",
+        "Zina",
+        "Amani"
+      ],
+      "end_sec": 488,
+      "location": "Slimen's House",
+      "start_sec": 341,
+      "summary_en": "Fadhila criticizes Zina for neglecting her shop, paying an employee to do nothing, and flipping through magazines in the living room instead of borrowing capital from her wealthy mother Douja. Amani comes home during school hours and explains she joined the Labib environmental club at college to pick up litter, prompting Zina to tell her to clean her own messy room first.",
+      "summary_fr": "Fadhila reproche à Zina de délaisser sa boutique et de feuilleter des magazines au salon au lieu d'emprunter du capital à sa mère Douja. Amani rentre pendant les heures de cours en expliquant participer au club écologique Labib au collège, ce qui pousse Zina à lui rappeler de ranger d'abord sa propre chambre.",
+      "tags": [
+        "Fadhila",
+        "Zina",
+        "Amani",
+        "فضيلة",
+        "زينة",
+        "أماني",
+        "نادي لبيب",
+        "Douja",
+        "دوجة",
+        "boutique",
+        "collège",
+        "tanegra ala fomha",
+        "الطنجرة على فمها"
+      ],
+      "title_en": "Fadhila Scolds Zina Over Her Shop and Amani's Eco-Club",
+      "title_fr": "Fadhila critique la boutique de Zina et Amani parle du club Labib"
+    },
+    {
+      "characters": [
+        "Sboui",
+        "Patient",
+        "Slimen"
+      ],
+      "end_sec": 629,
+      "location": "Slimen's Clinic",
+      "start_sec": 491,
+      "summary_en": "Si Amer arrives late at the clinic wanting to see Slimen secretly without anyone noticing, so Sboui bargains to skip the intercom in exchange for a lesson on three traffic signs, starting with the school crossing sign. When another patient, Si Hedi, walks in, both embarrassed men lie that they came to see the fortune teller upstairs whose hand freezes water, until Slimen walks out and exposes them.",
+      "summary_fr": "Si Amer arrive en retard au cabinet et veut voir Slimen discrètement, obligeant Sboui à lui demander d'expliquer trois panneaux du code de la route en échange. Quand Si Hédi entre, les deux hommes gênés prétendent venir voir la voyante dont la main gèle l'eau, jusqu'à ce que Slimen sorte et ruine leur couverture.",
+      "tags": [
+        "Sboui",
+        "Slimen",
+        "Patient",
+        "Si Amer",
+        "Si Hedi",
+        "السبوعي",
+        "سليمان",
+        "العرافة",
+        "code de la route",
+        "psy",
+        "clinic",
+        "boulayek",
+        "بلايك",
+        "سي عامر",
+        "سي الهادي"
+      ],
+      "title_en": "Patients Hide Their Visit With Fortune Teller Excuse at the Clinic",
+      "title_fr": "Deux patients inventent une excuse sur la voyante au cabinet"
+    },
+    {
+      "characters": [
+        "Slimen",
+        "Sboui"
+      ],
+      "end_sec": 743,
+      "location": "Slimen's Clinic",
+      "start_sec": 632,
+      "summary_en": "Slimen scolds Sboui for delaying the patient until his friend arrived, then spots Sboui holding a highway code book and agrees to tutor him while boasting about his own flawless driving record. Sboui asks about the yellow diamond priority sign (\"losange\"), and Slimen mocks his rural cart-driving slang \"nand\" before clarifying that priority is only theoretical.",
+      "summary_fr": "Slimen réprimande Sboui pour avoir fait attendre le patient, puis découvre son livre de code de la route et accepte de lui donner des cours tout en vantant sa conduite exemplaire. Sboui pose une question sur le panneau losange jaune de priorité, et Slimen se moque de son argot \"nand\" avant d'expliquer que la priorité reste théorique.",
+      "tags": [
+        "Slimen",
+        "Sboui",
+        "سليمان",
+        "السبوعي",
+        "code de la route",
+        "losange",
+        "المقروضة الصفراء",
+        "joint de culasse",
+        "driving lesson",
+        "قوانين السقان",
+        "الأولوية",
+        "priority sign"
+      ],
+      "title_en": "Slimen Tutors Sboui on the Highway Code and Priority Sign",
+      "title_fr": "Slimen explique le code de la route et le losange jaune à Sboui"
+    }
+  ]
+}

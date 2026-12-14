@@ -1,0 +1,512 @@
+{
+  "lines": [
+    {
+      "end_sec": 13,
+      "speaker": "Patient",
+      "start_sec": 11,
+      "text": "صباح الخير يا السبوعي."
+    },
+    {
+      "end_sec": 16,
+      "speaker": "Sboui",
+      "start_sec": 13,
+      "text": "صباح الخير يا باجي!"
+    },
+    {
+      "end_sec": 18,
+      "speaker": "Patient",
+      "start_sec": 16,
+      "text": "صباح الخير ددو."
+    },
+    {
+      "end_sec": 20,
+      "speaker": "Sboui",
+      "start_sec": 18,
+      "text": "صباح الخير خويا."
+    },
+    {
+      "end_sec": 23,
+      "speaker": "Dalenda",
+      "start_sec": 20,
+      "text": "صباح الخ..."
+    },
+    {
+      "end_sec": 27,
+      "speaker": "Patient",
+      "start_sec": 24,
+      "text": "شبيكم؟ تضحك عليا؟"
+    },
+    {
+      "end_sec": 31,
+      "speaker": "Sboui",
+      "start_sec": 27,
+      "text": "علاه نضحك عليك خويا؟ شبيك يضحّك إنت؟"
+    },
+    {
+      "end_sec": 37,
+      "speaker": "Patient",
+      "start_sec": 31,
+      "text": "وانا وين نعرف؟ الناس الكل حاقريني! دوب ما نتكلم الناس الكل تضحك عليا!"
+    },
+    {
+      "end_sec": 42,
+      "speaker": "Patient",
+      "start_sec": 37,
+      "text": "ذاك اللي بيك، تي راني كيفك! الناس الكل تضحك عليا!"
+    },
+    {
+      "end_sec": 46,
+      "speaker": "Patient",
+      "start_sec": 42,
+      "text": "ونزيدك زيادة، حتى ما نقول حتى كلمة وهما يضحكوا عليا!"
+    },
+    {
+      "end_sec": 48,
+      "speaker": "Dalenda",
+      "start_sec": 46,
+      "text": "تي عاد monsieur، ماني قلتلك مانيش قاعدة نضحك عليك!"
+    },
+    {
+      "end_sec": 52,
+      "speaker": "Patient",
+      "start_sec": 48,
+      "text": "تضحك عليا أنا..."
+    },
+    {
+      "end_sec": 60,
+      "speaker": "Patient",
+      "start_sec": 53,
+      "text": "ددو، توا أنا يلزمني نفهم: إذا ماكش تضحك عليا، أمالا تضحك عليا أنا؟"
+    },
+    {
+      "end_sec": 63,
+      "speaker": "Dalenda",
+      "start_sec": 60,
+      "text": "لا، مانيش قاعدة نضحك عليك!"
+    },
+    {
+      "end_sec": 69,
+      "speaker": "Patient",
+      "start_sec": 63,
+      "text": "مالا علاش إنت تضحك؟ قتلك تضحك عليا أنا!"
+    },
+    {
+      "end_sec": 76,
+      "speaker": "Sboui",
+      "start_sec": 71,
+      "text": "خويا، كيجي الطبيب إشكي به!"
+    },
+    {
+      "end_sec": 78,
+      "speaker": "Dalenda",
+      "start_sec": 76,
+      "text": "تحب تعرف علاش قاعدة نضحك؟"
+    },
+    {
+      "end_sec": 81,
+      "speaker": "Patient",
+      "start_sec": 78,
+      "text": "إي، علاش تضحك؟"
+    },
+    {
+      "end_sec": 92,
+      "speaker": "Dalenda",
+      "start_sec": 90,
+      "text": "صباح الخير خويا سليمان."
+    },
+    {
+      "end_sec": 95,
+      "speaker": "Slimen",
+      "start_sec": 92,
+      "text": "صباح الخير، صباح الخير."
+    },
+    {
+      "end_sec": 100,
+      "speaker": "Sboui",
+      "start_sec": 98,
+      "text": "صباح الخير docteur."
+    },
+    {
+      "end_sec": 109,
+      "speaker": "Unknown",
+      "start_sec": 101,
+      "text": "هاو اللوبان، هاو البخور، هيا الفاسخ وفيسوخ، السواك الحار، يا اللي تشري!"
+    },
+    {
+      "end_sec": 113,
+      "speaker": "Slimen",
+      "start_sec": 109,
+      "text": "عجب! ياخي سوق سيدي البحري زحف لهوني؟!"
+    },
+    {
+      "end_sec": 119,
+      "speaker": "Unknown",
+      "start_sec": 113,
+      "text": "آيا الفول! آيا الحمص! آي الحلوى الفليو! آيا الحلوى الشامية!"
+    },
+    {
+      "end_sec": 125,
+      "speaker": "Unknown",
+      "start_sec": 119,
+      "text": "والملسوق الدياري، يا اللي تشري! آيا الحلوى، الحلوى القفصية!"
+    },
+    {
+      "end_sec": 144,
+      "speaker": "Sboui",
+      "start_sec": 136,
+      "text": "قلّي سليمان، بالمجد اللوبيا المنفخة تبيع فيها مرت خوك من الجنينة متاع الفيلا متاعك؟"
+    },
+    {
+      "end_sec": 156,
+      "speaker": "Patient",
+      "start_sec": 151,
+      "text": "أهلا docteur، شني أحوالك؟ تفكرتني docteur أنا مرة جيتك..."
+    },
+    {
+      "end_sec": 162,
+      "speaker": "Patient",
+      "start_sec": 157,
+      "text": "حتى الـ docteur حاقرني!"
+    },
+    {
+      "end_sec": 194,
+      "speaker": "Patient",
+      "start_sec": 183,
+      "text": "ألو أمي... يا أمي، يا أمي ما عطاك عوينة وتشوف ولدك في أنهي حالة!"
+    },
+    {
+      "end_sec": 200,
+      "speaker": "Patient",
+      "start_sec": 194,
+      "text": "علاه يا أمي، علاش عملت لعمري هكا، علاه؟"
+    },
+    {
+      "end_sec": 205,
+      "speaker": "Patient",
+      "start_sec": 201,
+      "text": "ألو أمي سامحني..."
+    },
+    {
+      "end_sec": 210,
+      "speaker": "Patient",
+      "start_sec": 205,
+      "text": "يا أمي توا نروح، توا نروح ونحكيلك..."
+    },
+    {
+      "end_sec": 214,
+      "speaker": "Patient",
+      "start_sec": 210,
+      "text": "آه توا نحكيلك عالفضايح!"
+    },
+    {
+      "end_sec": 219,
+      "speaker": "Patient",
+      "start_sec": 214,
+      "text": "لا لا، المرة هذي ماهوش السبوعي... والله أعلم!"
+    },
+    {
+      "end_sec": 225,
+      "speaker": "Patient",
+      "start_sec": 219,
+      "text": "لا لا لا تهنّى تهنّى، هاو توا نبرد يا أمي، توا نبرد."
+    },
+    {
+      "end_sec": 240,
+      "speaker": "Slimen",
+      "start_sec": 232,
+      "text": "دلندة، اللي بحذاك هذاكا patient، très très bien، قلّو يدخل."
+    },
+    {
+      "end_sec": 246,
+      "speaker": "Dalenda",
+      "start_sec": 242,
+      "text": "أيا تفضّل هاو الـ docteur يستنّى فيك."
+    },
+    {
+      "end_sec": 251,
+      "speaker": "Patient",
+      "start_sec": 247,
+      "text": "ماو حقرني كي دخل! فاش قام يعيّطلي؟"
+    },
+    {
+      "end_sec": 255,
+      "speaker": "Dalenda",
+      "start_sec": 252,
+      "text": "تي عاد monsieur، مالا كيفاش تحبّو يعدّي عليك؟"
+    },
+    {
+      "end_sec": 261,
+      "speaker": "Sboui",
+      "start_sec": 256,
+      "text": "أيا عاد إيي! ياخي ماكش شفتو كيفاش دخل؟ كاشش عالصباح!"
+    },
+    {
+      "end_sec": 263,
+      "speaker": "Patient",
+      "start_sec": 261,
+      "text": "وكي كشّ عليا..."
+    },
+    {
+      "end_sec": 268,
+      "speaker": "Sboui",
+      "start_sec": 263,
+      "text": "تهنّى تهنّى، الـ docteur ما يكشّش عالمرضى متاعو!"
+    },
+    {
+      "end_sec": 270,
+      "speaker": "Patient",
+      "start_sec": 268,
+      "text": "زعما؟"
+    },
+    {
+      "end_sec": 272,
+      "speaker": "Sboui",
+      "start_sec": 270,
+      "text": "إيه عاد!"
+    },
+    {
+      "end_sec": 277,
+      "speaker": "Sboui",
+      "start_sec": 272,
+      "text": "بشوية، ما تكشّش عليا يعيشك! أدخل!"
+    },
+    {
+      "end_sec": 282,
+      "speaker": "Slimen",
+      "start_sec": 280,
+      "text": "تفضّل أقعد."
+    },
+    {
+      "end_sec": 284,
+      "speaker": "Patient",
+      "start_sec": 282,
+      "text": "وين؟"
+    },
+    {
+      "end_sec": 288,
+      "speaker": "Patient",
+      "start_sec": 285,
+      "text": "وين نقعد؟ في القاعة؟ نقعد وين؟"
+    },
+    {
+      "end_sec": 291,
+      "speaker": "Slimen",
+      "start_sec": 288,
+      "text": "لا لا، ما قالّك حتى حدّ أقعد في القاعة!"
+    },
+    {
+      "end_sec": 302,
+      "speaker": "Patient",
+      "start_sec": 292,
+      "text": "خاطر سامحني بكري docteur إنت كي دخلت ما كلّمتنيش، قلت بالك ما قبلتنيش ولا حاجة، ولا..."
+    },
+    {
+      "end_sec": 307,
+      "speaker": "Patient",
+      "start_sec": 303,
+      "text": "سامحني... نجم نقعد لهنا؟"
+    },
+    {
+      "end_sec": 310,
+      "speaker": "Slimen",
+      "start_sec": 308,
+      "text": "أقعد وين يظهرلك."
+    },
+    {
+      "end_sec": 329,
+      "speaker": "Slimen",
+      "start_sec": 326,
+      "text": "شبيك مو لاباس؟"
+    },
+    {
+      "end_sec": 335,
+      "speaker": "Patient",
+      "start_sec": 330,
+      "text": "docteur... علاش ما تحبّنيش؟"
+    },
+    {
+      "end_sec": 339,
+      "speaker": "Slimen",
+      "start_sec": 336,
+      "text": "وعلاه سيدي ما نحبّكش؟"
+    },
+    {
+      "end_sec": 345,
+      "speaker": "Patient",
+      "start_sec": 339,
+      "text": "على خاطر أنا ما يحبّني حدّ! حتى حدّ ما يحبّني!"
+    },
+    {
+      "end_sec": 351,
+      "speaker": "Patient",
+      "start_sec": 346,
+      "text": "مرتي ما تحبّنيش... عرفي ما يحبّنيش..."
+    },
+    {
+      "end_sec": 355,
+      "speaker": "Patient",
+      "start_sec": 352,
+      "text": "جاري يا رسول الله ما يحبّنيش!"
+    },
+    {
+      "end_sec": 357,
+      "speaker": "Slimen",
+      "start_sec": 355,
+      "text": "تحبّشي روحك؟"
+    },
+    {
+      "end_sec": 360,
+      "speaker": "Patient",
+      "start_sec": 357,
+      "text": "لا، وهو..."
+    }
+  ],
+  "scenes": [
+    {
+      "characters": [
+        "Patient",
+        "Sboui",
+        "Dalenda"
+      ],
+      "end_sec": 84,
+      "location": "Slimen's Clinic Reception",
+      "start_sec": 0,
+      "summary_en": "An overly sensitive, weeping male patient arrives at Slimen's clinic reception and greets Sboui and Dalenda (Daddou). Seeing them laughing, he immediately assumes they are mocking him and complains that everyone looks down on him and laughs even when he stays silent. Sboui urges him to complain to the doctor upon arrival, while Dalenda teases him by offering to explain why she is really laughing.",
+      "summary_fr": "Un patient hypersensible et en pleurs arrive à la réception du cabinet de Slimen et salue Sboui et Dalenda (Daddou). En les voyant rire, il pense aussitôt qu'ils se moquent de lui et se plaint que tout le monde le méprise et rit de lui même lorsqu'il ne dit rien. Sboui lui conseille de se plaindre au docteur, tandis que Dalenda le taquine en lui proposant de lui expliquer la vraie raison de son rire.",
+      "tags": [
+        "Choufli Hal",
+        "Sboui",
+        "Dalenda",
+        "paranoid patient",
+        "clinic reception",
+        "mockery misunderstanding",
+        "cabinet médical",
+        "patient hypersensible",
+        "شوفلي حل",
+        "السبوعي",
+        "دلندة",
+        "حاقريني",
+        "tadh7ak 3leya",
+        "7a9rini"
+      ],
+      "title_en": "Paranoid Patient Thinks Sboui and Dalenda Are Laughing at Him",
+      "title_fr": "Un patient paranoïaque pense que Sboui et Dalenda se moquent de lui"
+    },
+    {
+      "characters": [
+        "Slimen",
+        "Sboui",
+        "Dalenda",
+        "Patient",
+        "Unknown"
+      ],
+      "end_sec": 165,
+      "location": "Slimen's Clinic Reception",
+      "start_sec": 85,
+      "summary_en": "Slimen arrives cheerfully at the clinic, only to be startled by loud market vendor cries selling incense, bkhour, siwak, and traditional sweets like halwa gafsia, wondering if the Sidi El Bahri market moved there. Sboui bursts out laughing and teases Slimen by asking if Azza is really selling soaked lupini beans (loubia) from the garden of Slimen's villa. Meanwhile, Slimen walks straight into his office without greeting the waiting patient, leaving the patient hurt and convinced that even the doctor looks down on him.",
+      "summary_fr": "Slimen arrive de bonne humeur au cabinet, mais est surpris par des cris de marchands ambulants vendant de l'encens, du bkhour, du siwak et des confiseries tunisiennes, se demandant si le souk Sidi El Bahri s'est déplacé ici. Sboui éclate de rire et taquine Slimen en lui demandant si Azza vend vraiment des haricots trempés dans le jardin de sa villa. Pendant ce temps, Slimen entre dans son bureau sans saluer le patient, qui se sent méprisé par le docteur.",
+      "tags": [
+        "Slimen",
+        "Sboui",
+        "Azza market stall",
+        "Sidi El Bahri souk",
+        "villa garden",
+        "loubia soaked beans",
+        "docteur Slimen",
+        "souk tunisien",
+        "سليمان",
+        "سوق سيدي البحري",
+        "اللوبيا المنفخة",
+        "الحلوى القفصية",
+        "slimen labiedh",
+        "sou9 sidi el ba7ri"
+      ],
+      "title_en": "Slimen's Arrival, Souk Vendor Montage, and Sboui's Teasing About Azza",
+      "title_fr": "L'arrivée de Slimen, les cris du souk et les moqueries de Sboui sur Azza"
+    },
+    {
+      "characters": [
+        "Patient"
+      ],
+      "end_sec": 231,
+      "location": "Slimen's Clinic Waiting Room",
+      "start_sec": 166,
+      "summary_en": "Feeling humiliated after Slimen walks past him without a word, the weeping patient sits in the waiting room and calls his mother on the phone. He cries about the miserable state he is in and promises to come home soon to tell her all about the scandals, clarifying that this time Sboui is not the one to blame before trying to calm himself down.",
+      "summary_fr": "Se sentant humilié après que Slimen est passé devant lui sans un mot, le patient en pleurs s'assoit dans la salle d'attente et appelle sa mère au téléphone. Il se lamente sur son état pitoyable et promet de rentrer bientôt lui raconter les scandales, précisant que cette fois ce n'est pas la faute de Sboui, tout en essayant de se calmer.",
+      "tags": [
+        "weeping patient",
+        "phone call to mother",
+        "clinic waiting room",
+        "Sboui mentioned",
+        "appel téléphonique",
+        "salle d'attente",
+        "مكالمة هاتفية",
+        "ألو أمي",
+        "الفضايح",
+        "السبوعي",
+        "allo ommi",
+        "tfadheya7"
+      ],
+      "title_en": "The Weeping Patient Calls His Mother From the Waiting Room",
+      "title_fr": "Le patient en pleurs appelle sa mère depuis la salle d'attente"
+    },
+    {
+      "characters": [
+        "Slimen",
+        "Dalenda",
+        "Sboui",
+        "Patient"
+      ],
+      "end_sec": 278,
+      "location": "Slimen's Clinic Reception",
+      "start_sec": 232,
+      "summary_en": "Slimen calls Dalenda on the intercom to send the waiting patient inside his consultation office. Still upset by Slimen's cold entrance, the patient complains that the doctor ignored and frowned at him earlier. Dalenda and Sboui reassure him that Slimen never frowns at his patients and urge him to go in, with Sboui jokingly telling the patient not to frown at him either.",
+      "summary_fr": "Slimen appelle Dalenda à l'interphone pour faire entrer le patient dans son bureau. Toujours vexé par l'entrée froide de Slimen, le patient se plaint que le docteur l'ait ignoré et lui ait fait grise mine. Dalenda et Sboui le rassurent en disant que le docteur ne fronce jamais les sourcils devant ses patients et l'invitent à entrer, Sboui lui demandant en plaisantant de ne pas lui faire grise mine non plus.",
+      "tags": [
+        "Slimen",
+        "Dalenda",
+        "Sboui",
+        "intercom call",
+        "clinic reception",
+        "reluctant patient",
+        "secrétaire Dalenda",
+        "entrée en consultation",
+        "دلندة",
+        "كاشش عالصباح",
+        "ما يكشش عالمرضى",
+        "kachech 3assbe7",
+        "odkhol"
+      ],
+      "title_en": "Dalenda and Sboui Convince the Reluctant Patient to Enter Slimen's Office",
+      "title_fr": "Dalenda et Sboui convainquent le patient réticent d'entrer chez Slimen"
+    },
+    {
+      "characters": [
+        "Slimen",
+        "Patient"
+      ],
+      "end_sec": 360,
+      "location": "Slimen's Consultation Office",
+      "start_sec": 279,
+      "summary_en": "The patient enters Slimen's consultation office hesitantly, even asking whether he should sit on the floor, and apologizes in case Slimen did not want to see him earlier. Once seated, he breaks down asking Slimen why he doesn't like him, lamenting that nobody loves him—not his wife, his boss, or even his neighbor—prompting Slimen to ask if he loves himself.",
+      "summary_fr": "Le patient entre timidement dans le bureau de Slimen, allant jusqu'à demander s'il doit s'asseoir par terre, et s'excuse au cas où Slimen n'aurait pas voulu le recevoir plus tôt. Une fois assis, il éclate en sanglots et demande à Slimen pourquoi il ne l'aime pas, déplorant que personne ne l'aime—ni sa femme, ni son patron, ni son voisin—ce qui pousse Slimen à lui demander s'il s'aime lui-même.",
+      "tags": [
+        "Slimen",
+        "therapy session",
+        "psychotherapy consultation",
+        "self-esteem",
+        "nobody loves me",
+        "sit on the floor",
+        "séance de thérapie",
+        "psychothérapeute",
+        "علاش ما تحبنيش",
+        "تحبشي روحك",
+        "ما يحبني حد",
+        "3lech ma t7ebnich",
+        "t7ebchi rou7ek"
+      ],
+      "title_en": "Therapy Session: The Patient Asks Why Nobody Loves Him",
+      "title_fr": "Séance de thérapie : le patient demande pourquoi personne ne l'aime"
+    }
+  ]
+}

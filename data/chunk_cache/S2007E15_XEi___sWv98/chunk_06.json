@@ -1,0 +1,77 @@
+{
+  "lines": [
+    {
+      "end_sec": 7,
+      "speaker": "Unknown",
+      "start_sec": 0,
+      "text": "لي حل، شوف، شوفلي حل"
+    },
+    {
+      "end_sec": 13,
+      "speaker": "Unknown",
+      "start_sec": 7,
+      "text": "شوف، شوفلي حل"
+    },
+    {
+      "end_sec": 30,
+      "speaker": "Unknown",
+      "start_sec": 22,
+      "text": "شوف شوف شوف، شوف شوف شوف، شوفلي حل شوف شوف، شوفلي حل"
+    },
+    {
+      "end_sec": 36,
+      "speaker": "Unknown",
+      "start_sec": 30,
+      "text": "شوف شوف شوف، شوف شوف شوف، شوفلي حل شوف شوف، شوفلي حل"
+    },
+    {
+      "end_sec": 46,
+      "speaker": "Unknown",
+      "start_sec": 36,
+      "text": "شوف، شوفلي حل، شوف، شوفلي حل"
+    },
+    {
+      "end_sec": 56,
+      "speaker": "Unknown",
+      "start_sec": 46,
+      "text": "شوف، شوفلي حل، شوف، شوفلي حل"
+    },
+    {
+      "end_sec": 60,
+      "speaker": "Unknown",
+      "start_sec": 56,
+      "text": "شوفلي حل"
+    }
+  ],
+  "scenes": [
+    {
+      "characters": [
+        "Unknown"
+      ],
+      "end_sec": 63,
+      "location": "Closing Credits",
+      "start_sec": 0,
+      "summary_en": "The episode concludes with the closing credits rolling over the iconic upbeat Choufli Hal theme song. The chorus repeatedly sings 'Choufli Hal' accompanied by rhythmic Tunisian percussion, keyboard melodies, and brass hits until the final instrumental outro.",
+      "summary_fr": "L'épisode se termine avec le générique de fin accompagné de la célèbre chanson rythmée de Choufli Hal. Le chœur répète « Choufli Hal » sur des percussions tunisiennes, des mélodies au synthétiseur et des cuivres jusqu'au final instrumental.",
+      "tags": [
+        "closing credits",
+        "theme song",
+        "outro",
+        "Choufli Hal",
+        "music",
+        "générique de fin",
+        "chanson thème",
+        "musique",
+        "جينيريك النهاية",
+        "أغنية شوفلي حل",
+        "شوفلي حل",
+        "موسيقى",
+        "choufli hal",
+        "generique",
+        "oghniya"
+      ],
+      "title_en": "Closing Credits and Choufli Hal Theme Song",
+      "title_fr": "Générique de fin et chanson thème de Choufli Hal"
+    }
+  ]
+}

@@ -1,0 +1,1168 @@
+{
+  "lines": [
+    {
+      "clean_text": "شوف شوف لي حل، شوف لي حل، شوف شوف لي حل",
+      "id": 1,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "شوف لي حل",
+      "id": 2,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "شوف شوف لي حل، شوف لي حل، شوف شوف لي",
+      "id": 3,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "نشوف",
+      "id": 5,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "شوف لي حل",
+      "id": 6,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "شوف لي حل",
+      "id": 7,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "شوف",
+      "id": 8,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "شوف لي حل",
+      "id": 9,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "شوف لي حل",
+      "id": 10,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "شوف",
+      "id": 11,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "شوف لي حل",
+      "id": 12,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "شوف لي حل",
+      "id": 13,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "شوف",
+      "id": 14,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "شوف لي حل",
+      "id": 15,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "شوف شوف لي حل",
+      "id": 17,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "شوف لي حل",
+      "id": 18,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "شوف شوف لي حل، شوف لي حل",
+      "id": 19,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "شوف شوف شوف لي حل، شوف لي حل، شوف شوف لي",
+      "id": 20,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "حل",
+      "id": 21,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "با",
+      "id": 23,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "شوف",
+      "id": 25,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "لي حل",
+      "id": 26,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "شوف لي حل",
+      "id": 27,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "شوف",
+      "id": 28,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "لي حل",
+      "id": 29,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "شوف لي حل",
+      "id": 30,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "شوف",
+      "id": 31,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "شوف لي حل",
+      "id": 32,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "شوف لي حل",
+      "id": 33,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "شوف",
+      "id": 34,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "شوف لي حل",
+      "id": 35,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "قول لهم يقعدوا يجريوا ويدوروا في الـ terrain",
+      "id": 36,
+      "speaker": "Client"
+    },
+    {
+      "clean_text": "حتى نجي، ما هو خسر... قالوا خليهم يتلهاو باللياقة",
+      "id": 37,
+      "speaker": "Client"
+    },
+    {
+      "clean_text": "البدنية، إيه، تتلهى عاللياقة البدنية",
+      "id": 38,
+      "speaker": "Client"
+    },
+    {
+      "clean_text": "سامحني أختي، دار جنات العرافة؟ تفضل اقعد",
+      "id": 39,
+      "speaker": "Client"
+    },
+    {
+      "clean_text": "ارتاح حتى تجي الطفلة متاعها، الدكتور قاسم",
+      "id": 40,
+      "speaker": "Guest"
+    },
+    {
+      "clean_text": "معاها صالة",
+      "id": 41,
+      "speaker": "Guest"
+    },
+    {
+      "clean_text": "ألو!",
+      "id": 42,
+      "speaker": "Client"
+    },
+    {
+      "clean_text": "Oui، شبيه جلال؟",
+      "id": 43,
+      "speaker": "Client"
+    },
+    {
+      "clean_text": "شنو؟ عمل روحه عنده crampe باش ما يجريش؟ باهي",
+      "id": 44,
+      "speaker": "Client"
+    },
+    {
+      "clean_text": "باهي باهي باهي، تو نجي نتفاهم معاه، باهي، اسمع إنت",
+      "id": 45,
+      "speaker": "Client"
+    },
+    {
+      "clean_text": "ارجع اجري معاه يا ولدي، راهو قريب يعيق",
+      "id": 46,
+      "speaker": "Client"
+    },
+    {
+      "clean_text": "بيك اللي إيدي قاعدة تصبّ لي، باهي d'accord",
+      "id": 47,
+      "speaker": "Client"
+    },
+    {
+      "clean_text": "تلعب الجمعة الجاية، تلعب الجمعة الجاية!",
+      "id": 48,
+      "speaker": "Client"
+    },
+    {
+      "clean_text": "سامحني أختي، الله غالب كي تشوف الخدمة هكا",
+      "id": 49,
+      "speaker": "Client"
+    },
+    {
+      "clean_text": "علاش؟ حتى مشكل، خذ راحتك",
+      "id": 50,
+      "speaker": "Guest"
+    },
+    {
+      "clean_text": "ألو!",
+      "id": 51,
+      "speaker": "Client"
+    },
+    {
+      "clean_text": "Oui!",
+      "id": 52,
+      "speaker": "Client"
+    },
+    {
+      "clean_text": "ها، لا يستحيل أبداً، أنا حلفت ما عادش نعطي حتى",
+      "id": 53,
+      "speaker": "Client"
+    },
+    {
+      "clean_text": "تصريح للجريدة متاعكم، علاش نسيت بالله",
+      "id": 54,
+      "speaker": "Client"
+    },
+    {
+      "clean_text": "جماعتين التالي كتبتوا العزيز، ونعلمك يا",
+      "id": 55,
+      "speaker": "Client"
+    },
+    {
+      "clean_text": "سيدي اللي أنا مانيش مدرب فاشل، إيه، إيه نعم",
+      "id": 56,
+      "speaker": "Client"
+    },
+    {
+      "clean_text": "مانيش مدرب فاشل، سامحني توا عندي double appel",
+      "id": 57,
+      "speaker": "Client"
+    },
+    {
+      "clean_text": "خويا، خويا شاكر، شنو أحوالك يا خويا، لاباس؟",
+      "id": 58,
+      "speaker": "Client"
+    },
+    {
+      "clean_text": "شنو عاد، ما لقتلناش حوايج في الخليج، يا ودي",
+      "id": 59,
+      "speaker": "Client"
+    },
+    {
+      "clean_text": "ما يسالش حتى في الـ division quatre، إيه لا",
+      "id": 60,
+      "speaker": "Client"
+    },
+    {
+      "clean_text": "ما يسالش ما يسالش، يعيشك يعيشك، ربي يفضلك",
+      "id": 61,
+      "speaker": "Client"
+    },
+    {
+      "clean_text": "الله يخليك، بالسلامة",
+      "id": 62,
+      "speaker": "Client"
+    },
+    {
+      "clean_text": "صباح الخير",
+      "id": 63,
+      "speaker": "Client"
+    },
+    {
+      "clean_text": "نهارك زين، والله صح عليك تخدم بالوقت! أنا",
+      "id": 64,
+      "speaker": "Janet"
+    },
+    {
+      "clean_text": "أختك نخدم 24 على 24، يا بالله طبت ما عادش",
+      "id": 65,
+      "speaker": "Janet"
+    },
+    {
+      "clean_text": "فيا",
+      "id": 66,
+      "speaker": "Janet"
+    },
+    {
+      "clean_text": "واه ياخي ماكش قاعدة ترقد مليح؟",
+      "id": 67,
+      "speaker": "Client"
+    },
+    {
+      "clean_text": "وقتاش باش نرقد؟ في الليل تلزّق وفي القايلة",
+      "id": 68,
+      "speaker": "Janet"
+    },
+    {
+      "clean_text": "كوجينة!",
+      "id": 69,
+      "speaker": "Janet"
+    },
+    {
+      "clean_text": "هذا تبعكم ولا تبعنا؟",
+      "id": 70,
+      "speaker": "Janet"
+    },
+    {
+      "clean_text": "متاعنا",
+      "id": 71,
+      "speaker": "Guest"
+    },
+    {
+      "clean_text": "أخويا هيا تفضل معايا! — Oui سي سالم، إيه نعم إيه",
+      "id": 72,
+      "speaker": "Janet"
+    },
+    {
+      "clean_text": "كان صار شي ما يسالش، إيه الله يبارك",
+      "id": 73,
+      "speaker": "Client"
+    },
+    {
+      "clean_text": "صباح الخير أمي فضيلة",
+      "id": 74,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "صباح الخير",
+      "id": 75,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "لاباس؟ قايمة عالحداش، أمي لاباس؟",
+      "id": 76,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "لا، لاباس",
+      "id": 77,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "أما سهرت قريت شوية قرآن وسبّحت كالعادة",
+      "id": 78,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "شهر رمضان شهر العبادة راهو، وإنتِ قمتِ",
+      "id": 79,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "مليحة؟",
+      "id": 80,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "أنا ça va",
+      "id": 81,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "هاك قمت بكري، حاطّة الحطّة، ما تقول إنتِ عندك",
+      "id": 82,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "خرجة!",
+      "id": 83,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "باش تعدّي لي فوفا فائقة صاحبتي، قالت لي باش",
+      "id": 84,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "نورّيك حاجات تصلح لك للـ boutique",
+      "id": 85,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "وها هي؟",
+      "id": 86,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "توا ما جاتش؟ — لا، من البارح قالت لي ممكن",
+      "id": 87,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "تبطى شوية",
+      "id": 88,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "باهي، أما إذا ما جاتش امشي معايا للـ marché",
+      "id": 89,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "هكّا تبديلتك ما تمشيش خسارة!",
+      "id": 90,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "أهيا مسكّرة تليفونها!",
+      "id": 91,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "شنو؟ شنو؟ يحبّوا يلعبوا match بين بعضهم؟ قول",
+      "id": 92,
+      "speaker": "Client"
+    },
+    {
+      "clean_text": "لهم الساعة يتعلّموا يركّحوا الكورة، ومن بعد",
+      "id": 93,
+      "speaker": "Client"
+    },
+    {
+      "clean_text": "يلعبوا!",
+      "id": 94,
+      "speaker": "Client"
+    },
+    {
+      "clean_text": "آه، مالا وين كنّا إحنا؟",
+      "id": 95,
+      "speaker": "Client"
+    },
+    {
+      "clean_text": "والله حتى أنا نسيت وين كنّا وعلاش جيت يا",
+      "id": 96,
+      "speaker": "Janet"
+    },
+    {
+      "clean_text": "وخاي، سكّر علينا هاك الـ portable خلينا نبداو",
+      "id": 97,
+      "speaker": "Janet"
+    },
+    {
+      "clean_text": "نخدموا على رواحنا!",
+      "id": 98,
+      "speaker": "Janet"
+    },
+    {
+      "clean_text": "ما نجمش نسكّر الـ portable، قاعد في الجمعية متاعي",
+      "id": 99,
+      "speaker": "Client"
+    },
+    {
+      "clean_text": "وعلاش ما تخلّيهش عند البنية متاعي؟ كان ثمّا",
+      "id": 100,
+      "speaker": "Janet"
+    },
+    {
+      "clean_text": "حاجة أكيدة تقول لك عليها هي من بعد كي نكمّلوا",
+      "id": 101,
+      "speaker": "Janet"
+    },
+    {
+      "clean_text": "باهي d'accord، أما بجاه ربي زربني على خاطر",
+      "id": 102,
+      "speaker": "Client"
+    },
+    {
+      "clean_text": "ما عادش على بكري، باهي؟",
+      "id": 103,
+      "speaker": "Client"
+    },
+    {
+      "clean_text": "عزة!",
+      "id": 104,
+      "speaker": "Janet"
+    },
+    {
+      "clean_text": "أيوا، مالا قلت لي ديما خاسر وتحب تعرف منين",
+      "id": 105,
+      "speaker": "Janet"
+    },
+    {
+      "clean_text": "جاية التّابعة!",
+      "id": 106,
+      "speaker": "Janet"
+    },
+    {
+      "clean_text": "إيه، وmadame جنات ماذا بيا زادة كان تقول لي",
+      "id": 107,
+      "speaker": "Client"
+    },
+    {
+      "clean_text": "قدّاش مازال لي قبل ما يطردوني من الجمعية!",
+      "id": 108,
+      "speaker": "Client"
+    },
+    {
+      "clean_text": "وكي تطلع مالتابعة، شنو مدخّلك إنت؟ ما هو يا",
+      "id": 109,
+      "speaker": "Janet"
+    },
+    {
+      "clean_text": "madame جنات، كي تولّي خسارة في جرّة الخسارة",
+      "id": 110,
+      "speaker": "Client"
+    },
+    {
+      "clean_text": "المدرب هو يولّي يتابع، وأنا من اللي بدات",
+      "id": 111,
+      "speaker": "Client"
+    },
+    {
+      "clean_text": "الـ championnat لليوم ما ربحت حتى match!",
+      "id": 112,
+      "speaker": "Client"
+    },
+    {
+      "clean_text": "باهي، سامحني سامحني... عزة!",
+      "id": 113,
+      "speaker": "Janet"
+    },
+    {
+      "clean_text": "يا عزة، إنتِ وينك؟",
+      "id": 114,
+      "speaker": "Janet"
+    },
+    {
+      "clean_text": "حي عليّ أنا!",
+      "id": 115,
+      "speaker": "Janet"
+    },
+    {
+      "clean_text": "قيّمتك من نومك؟ تستاهل هذاكة الكلّ! خذ",
+      "id": 116,
+      "speaker": "Janet"
+    },
+    {
+      "clean_text": "الـ portable متاع الراجل خلّيه عندك، حتى كان يجي",
+      "id": 117,
+      "speaker": "Janet"
+    },
+    {
+      "clean_text": "بيك يطلبه حد",
+      "id": 118,
+      "speaker": "Janet"
+    },
+    {
+      "clean_text": "قولي له من بعد نعاود نطلبه!",
+      "id": 119,
+      "speaker": "Janet"
+    },
+    {
+      "clean_text": "إيه، قصّ!",
+      "id": 120,
+      "speaker": "Azza"
+    },
+    {
+      "clean_text": "صباح الخير",
+      "id": 121,
+      "speaker": "Patient"
+    },
+    {
+      "clean_text": "صباح الخير",
+      "id": 122,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "سامحني، عندك rendez-vous مع الطبيب؟",
+      "id": 123,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "مالا جاي نحوّس ولا قلقت جاي نورّق في",
+      "id": 124,
+      "speaker": "Patient"
+    },
+    {
+      "clean_text": "المجلات البايتة؟ أنا سي جميل!",
+      "id": 125,
+      "speaker": "Patient"
+    },
+    {
+      "clean_text": "باهي، لحظة نشوف مع الطبيب، تفضل ارتاح",
+      "id": 126,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "لا هاني مرتاح، ما تخافش مانيش هارب!",
+      "id": 127,
+      "speaker": "Patient"
+    },
+    {
+      "clean_text": "الدكتور...",
+      "id": 128,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "الله يبارك",
+      "id": 129,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "تفضل، الدكتور يستنّى فيك",
+      "id": 130,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "كان حبّيت يعطيني rendez-vous ما يستنّانيش...",
+      "id": 131,
+      "speaker": "Patient"
+    },
+    {
+      "clean_text": "مرحبا بك",
+      "id": 132,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "سي جميل، موش هكا؟",
+      "id": 133,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "إذا عندك اسم آخر غير جميل تنجّم تعيّط لي",
+      "id": 134,
+      "speaker": "Patient"
+    },
+    {
+      "clean_text": "بيه!",
+      "id": 135,
+      "speaker": "Patient"
+    },
+    {
+      "clean_text": "لا، عندي كان سي جميل برك، تفضل اقعد، تفضل",
+      "id": 136,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "قل لي، حسب التليفون اللي عملته لي البارح،",
+      "id": 137,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "الخدمة باعثينك، موش هكا؟",
+      "id": 138,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "زايد باش تعاود لي معلومة أنا قلتها لك، أما",
+      "id": 139,
+      "speaker": "Patient"
+    },
+    {
+      "clean_text": "موش مشكل",
+      "id": 140,
+      "speaker": "Patient"
+    },
+    {
+      "clean_text": "المشكلة في الكلام متاعنا فيه برشا جمل",
+      "id": 141,
+      "speaker": "Patient"
+    },
+    {
+      "clean_text": "زايدة لا معنى لا فايدة! إيه نعم يا سيدي،",
+      "id": 142,
+      "speaker": "Patient"
+    },
+    {
+      "clean_text": "بعثتني الخدمة وأنا فاهم اللعبة!",
+      "id": 143,
+      "speaker": "Patient"
+    },
+    {
+      "clean_text": "أيوا، لعبة في الخدمة قلت لي؟",
+      "id": 144,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "شوف،",
+      "id": 145,
+      "speaker": "Patient"
+    },
+    {
+      "clean_text": "خلّيني نفهمك المسألة من الأول قبل ما",
+      "id": 146,
+      "speaker": "Patient"
+    },
+    {
+      "clean_text": "تتلخبط عليك الأمور",
+      "id": 147,
+      "speaker": "Patient"
+    },
+    {
+      "clean_text": "أنا في الخدمة هارب بيهم هروب،",
+      "id": 148,
+      "speaker": "Patient"
+    },
+    {
+      "clean_text": "الذكاء اللي عطاه لي ربي خلّاني نحس روحي",
+      "id": 149,
+      "speaker": "Patient"
+    },
+    {
+      "clean_text": "عملاق في وسط الأقزام!",
+      "id": 150,
+      "speaker": "Patient"
+    },
+    {
+      "clean_text": "ومتواضع زادة!",
+      "id": 151,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "فهمتك شتقصد docteur، أنا ذكي ومانيش حاشم من",
+      "id": 152,
+      "speaker": "Patient"
+    },
+    {
+      "clean_text": "عبقريتي!",
+      "id": 153,
+      "speaker": "Patient"
+    },
+    {
+      "clean_text": "وهذاك علاش في الخدمة ديما يكومبينولي",
+      "id": 154,
+      "speaker": "Patient"
+    },
+    {
+      "clean_text": "ويحبّوا كل مرة يطلعوا لي بطلعة باش يشكّوا",
+      "id": 155,
+      "speaker": "Patient"
+    },
+    {
+      "clean_text": "فيّا!",
+      "id": 156,
+      "speaker": "Patient"
+    },
+    {
+      "clean_text": "كيفاه الساعة؟ بالعكس، عندهم زهر يكسّر الحجر",
+      "id": 157,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "اللي واحد عبقري كيفك إنت يخدم معاهم",
+      "id": 158,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "ويسهّل لهم الخدمة، ما يجيكش عجب يجي نهار",
+      "id": 159,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "هوب وتاخذ لهم البقعة!",
+      "id": 160,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "وهكّا يولّيوا مبنّكين شيخين!",
+      "id": 161,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "إذا تحكي بجدك docteur،",
+      "id": 162,
+      "speaker": "Patient"
+    },
+    {
+      "clean_text": "نعلمك اللي إنت بديت تكبر في عيني!",
+      "id": 163,
+      "speaker": "Patient"
+    },
+    {
+      "clean_text": "مالا حسب تفكيرك...",
+      "id": 164,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "الصائب بطبيعة الحال!",
+      "id": 165,
+      "speaker": "Patient"
+    },
+    {
+      "clean_text": "إيه وهو كذلك، وهو كذلك! معناتها جماعة الخدمة",
+      "id": 166,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "باعثينك لهنا فماش ما يعملوا لك لعبة",
+      "id": 167,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "ويهمّشوك!",
+      "id": 168,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "شوف docteur،",
+      "id": 169,
+      "speaker": "Patient"
+    },
+    {
+      "clean_text": "نحس اللي أنا نمثّل خطر كبير عليهم",
+      "id": 170,
+      "speaker": "Patient"
+    },
+    {
+      "clean_text": "آه؟",
+      "id": 171,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "لأنّي فايق، وهما ما يحبّوش الفايق خاطر يفيّقهم!",
+      "id": 172,
+      "speaker": "Patient"
+    },
+    {
+      "clean_text": "ما عادش يحبّوا، يحبّوا اللي يحب يعمل carrière،",
+      "id": 173,
+      "speaker": "Patient"
+    },
+    {
+      "clean_text": "مسمار في حيط، carnet علاج وcrédits",
+      "id": 174,
+      "speaker": "Patient"
+    },
+    {
+      "clean_text": "اجتماعية",
+      "id": 175,
+      "speaker": "Patient"
+    },
+    {
+      "clean_text": "Par contre إنت تحب المجازفة، موش هكا؟",
+      "id": 176,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "بطبيعة الحال، المجازفة هي علامة من علامات",
+      "id": 177,
+      "speaker": "Patient"
+    },
+    {
+      "clean_text": "الذكاء!",
+      "id": 178,
+      "speaker": "Patient"
+    },
+    {
+      "clean_text": "شوف سي جميل، المسألة سهلة ياسر، إنت الشيء",
+      "id": 179,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "اللي عندك نعبّروا عليه بالعلم الحديث",
+      "id": 180,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "والمفردات الجديدة، وهذايا شيء ما يخفاش",
+      "id": 181,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "عليك بطبيعة الحال، إنّه الأنا متاعك طاغي",
+      "id": 182,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "على المحيط اللي تعيش فيه، أما حقيقة يعطيك",
+      "id": 183,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "الصحة، ظهرت ملمّ بعلمك، ولو إنّو علم النفس",
+      "id": 184,
+      "speaker": "Patient"
+    },
+    {
+      "clean_text": "يلزمه ثورة إصلاحية عميقة!",
+      "id": 185,
+      "speaker": "Patient"
+    },
+    {
+      "clean_text": "صحيح صحيح، عندك الحق، وأنا الحقيقة ناوي",
+      "id": 186,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "نعمل بحوث في السياق هذايا",
+      "id": 187,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "يعيشك docteur، خلّينا في مشكلة خدمتي!",
+      "id": 188,
+      "speaker": "Patient"
+    },
+    {
+      "clean_text": "وبجمار",
+      "id": 189,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "صباح الخير",
+      "id": 190,
+      "speaker": "Client"
+    },
+    {
+      "clean_text": "صباح الخير، مرحبا لالة، تفضّل",
+      "id": 191,
+      "speaker": "Beji"
+    },
+    {
+      "clean_text": "بربّي عندك Da Vinci Code؟ — شنو؟",
+      "id": 192,
+      "speaker": "Client"
+    },
+    {
+      "clean_text": "لا، ما ظهرلي، إنتِ عارفاني ما لقاش الـ code متاع",
+      "id": 193,
+      "speaker": "Beji"
+    },
+    {
+      "clean_text": "الـ Canal و الـ TPS باش تلقى عندو شسمو",
+      "id": 194,
+      "speaker": "Beji"
+    },
+    {
+      "clean_text": "هذا!",
+      "id": 195,
+      "speaker": "Beji"
+    },
+    {
+      "clean_text": "يا ولدي، ما سمعتش بـ Da Vinci؟",
+      "id": 196,
+      "speaker": "Client"
+    },
+    {
+      "clean_text": "عجبك على كتاب عامل طفرة في العالم!",
+      "id": 197,
+      "speaker": "Client"
+    },
+    {
+      "clean_text": "كتاب؟ صار إنتِ جاية على كتاب؟",
+      "id": 198,
+      "speaker": "Beji"
+    },
+    {
+      "clean_text": "لا أختي، هوني ما نبيعوش كتب، نكريو أفلام إيه،",
+      "id": 199,
+      "speaker": "Beji"
+    },
+    {
+      "clean_text": "أما كتب ما عنّاش!",
+      "id": 200,
+      "speaker": "Beji"
+    },
+    {
+      "clean_text": "إيه، أنا جاية على الفيلم، ما هو عملوه فيلم!",
+      "id": 201,
+      "speaker": "Client"
+    },
+    {
+      "clean_text": "صار ها؟ لا، ما نعرفوش وما عنّاش، شوف أختي",
+      "id": 202,
+      "speaker": "Beji"
+    },
+    {
+      "clean_text": "العزيزة، أنا الفيلم اللي ما يبداش فيه عادل إمام",
+      "id": 203,
+      "speaker": "Beji"
+    },
+    {
+      "clean_text": "ولا Jean-Claude Van Damme، يظهر لي فيلم بدون...",
+      "id": 204,
+      "speaker": "Beji"
+    }
+  ],
+  "scenes": [
+    {
+      "characters": [
+        "Unknown"
+      ],
+      "end_sec": 125,
+      "location": "Opening credits",
+      "start_sec": 3,
+      "summary_en": "The iconic Choufli Hal opening theme song (\"Choufli Hal\") plays over the episode's title sequence and cast credits.",
+      "summary_fr": "Le générique d'ouverture emblématique de Choufli Hal (« Choufli Hal ») retentit sur les crédits de l'épisode.",
+      "tags": [
+        "Choufli Hal",
+        "intro",
+        "theme song",
+        "generique",
+        "شوفلي حل",
+        "موسيقى البداية",
+        "choufli hal intro",
+        "Tunisian sitcom"
+      ],
+      "title_en": "Choufli Hal Opening Theme Song",
+      "title_fr": "Générique d'ouverture de Choufli Hal"
+    },
+    {
+      "characters": [
+        "Client",
+        "Guest",
+        "Janet"
+      ],
+      "end_sec": 258,
+      "location": "Janet's house entrance",
+      "start_sec": 128,
+      "summary_en": "A stressed football coach arrives at Janet's fortune-telling salon while taking non-stop phone calls about his players (Jalel faking a cramp to skip running), refusing to give statements to a sports newspaper after being called a failed coach, and asking his friend Chaker to find him a coaching job in the Gulf—even in Division 4. Janet finally appears, complaining she works 24/7 with no sleep during Ramadan due to kitchen chores and late nights, verifies whether the visitor is for her or the other household, and invites him inside.",
+      "summary_fr": "Un entraîneur de football stressé arrive chez la voyante Janet tout en passant des coups de fil incessants au sujet de ses joueurs (Jalel simulant une crampe), en refusant une interview à un journal et en demandant à son ami Chaker de lui trouver un poste d'entraîneur dans le Golfe, même en quatrième division. Janet finit par arriver, se plaignant de travailler 24h/24 sans dormir pendant le Ramadan à cause de la cuisine, puis l'invite à entrer.",
+      "tags": [
+        "football coach",
+        "Ramadan",
+        "Janet",
+        "fortune teller",
+        "Gulf job",
+        "entraîneur de football",
+        "voyante",
+        "جنات العرافة",
+        "مدرب كرة قدم",
+        "رمضان",
+        "janet l 3arrafa",
+        "jam3iya"
+      ],
+      "title_en": "Football Coach Waits for Janet While Making Phone Calls",
+      "title_fr": "Un entraîneur de football attend Janet au téléphone"
+    },
+    {
+      "characters": [
+        "Slimen",
+        "Fadhila"
+      ],
+      "end_sec": 318,
+      "location": "Slimen and Fadhila's house",
+      "start_sec": 267,
+      "summary_en": "Slimen greets his mother Fadhila on a Ramadan morning and is surprised to see her dressed up after staying up late reading the Quran and praying. Fadhila explains she is waiting for her friend Foufa Faika to bring items for her boutique, and Slimen jokes that if Foufa does not show up, Fadhila can come with him to the market so her outfit does not go to waste; Fadhila then discovers Foufa's phone is switched off.",
+      "summary_fr": "Slimen salue sa mère Fadhila un matin de Ramadan et s'étonne de la voir toute apprêtée après avoir veillé pour lire le Coran et prier. Fadhila explique qu'elle attend son amie Foufa Faika qui doit lui montrer des articles pour sa boutique, et Slimen plaisante en lui proposant de l'accompagner au marché si son amie ne vient pas pour ne pas gâcher sa tenue ; Fadhila constate alors que le téléphone de Foufa est éteint.",
+      "tags": [
+        "Slimen",
+        "Fadhila",
+        "Ramadan morning",
+        "boutique",
+        "market",
+        "marché",
+        "سليمان",
+        "فضيلة",
+        "رمضان",
+        "بوتيك",
+        "slimen w ommou fadhila",
+        "marche"
+      ],
+      "title_en": "Slimen Teases Dressed-Up Fadhila on a Ramadan Morning",
+      "title_fr": "Slimen taquine Fadhila toute apprêtée un matin de Ramadan"
+    },
+    {
+      "characters": [
+        "Janet",
+        "Client",
+        "Azza"
+      ],
+      "end_sec": 412,
+      "location": "Janet's fortune-telling room",
+      "start_sec": 321,
+      "summary_en": "During his consultation with Janet, the football coach keeps interrupting to yell at his team over the phone, desperate to know if a curse (\"tabaa\") is causing his championship losing streak before the club fires him. Annoyed by the constant phone interruptions, Janet wakes up her sleepy daughter Azza and orders her to hold the coach's mobile phone and take messages until the session ends.",
+      "summary_fr": "Pendant sa consultation avec Janet, l'entraîneur de football continue d'interrompre la séance pour crier sur son équipe au téléphone, cherchant à savoir si un mauvais sort (« tabaa ») explique sa série de défaites en championnat avant son licenciement. Agacée, Janet réveille sa fille Azza qui dormait encore et lui confie le portable du client pour prendre ses messages.",
+      "tags": [
+        "Janet",
+        "Azza",
+        "football coach",
+        "curse",
+        "portable phone",
+        "voyance",
+        "جنات",
+        "عزة",
+        "التابعة",
+        "مدرب",
+        "janet w azza",
+        "el tab3a"
+      ],
+      "title_en": "Janet Wakes Up Azza to Answer the Coach's Phone During Reading",
+      "title_fr": "Janet réveille Azza pour gérer le téléphone de l'entraîneur"
+    },
+    {
+      "characters": [
+        "Slimen",
+        "Sboui",
+        "Patient",
+        "Unknown"
+      ],
+      "end_sec": 637,
+      "location": "Slimen's clinic",
+      "start_sec": 418,
+      "summary_en": "A condescending patient named Si Jamil arrives at Slimen's clinic, trading sarcastic jabs with Sboui about appointments and old waiting-room magazines. Inside Slimen's office, Si Jamil claims his workplace sent him out of jealousy because he is a risk-taking genius—\"a giant among dwarfs\"—unlike colleagues chasing safe civil-service perks (\"mesmar fi hit\", medical booklet, social loans), while Slimen deadpans sarcastic praise and tells him his ego dominates his environment.",
+      "summary_fr": "Un patient arrogant nommé Si Jamil arrive au cabinet de Slimen et échange des piques sarcastiques avec Sboui à propos des rendez-vous et des vieux magazines. Dans le bureau, Si Jamil prétend que ses collègues complotent contre lui par jalousie parce qu'il est un génie aventurier — « un géant parmi les nains » — face aux fonctionnaires cherchant la sécurité, tandis que Slimen le flatte ironiquement en soulignant son ego surdimensionné.",
+      "tags": [
+        "Slimen",
+        "Sboui",
+        "Si Jamil",
+        "clinic",
+        "therapy",
+        "ego",
+        "cabinet",
+        "سليمان",
+        "السبوعي",
+        "سي جميل",
+        "مسمار في حيط",
+        "slimen cabinet",
+        "mesmar fi hit"
+      ],
+      "title_en": "Arrogant Patient Si Jamil Boasts of His Genius to Slimen",
+      "title_fr": "Le patient arrogant Si Jamil vante son génie à Slimen"
+    },
+    {
+      "characters": [
+        "Beji",
+        "Client"
+      ],
+      "end_sec": 683,
+      "location": "Beji's video club",
+      "start_sec": 642,
+      "summary_en": "A female customer visits Beji's video club asking for \"The Da Vinci Code,\" which Beji comically misunderstands as a pirated satellite TV code for Canal+ and TPS. When she explains it is a worldwide bestseller adapted into a movie, Beji insists he only rents films—not books—and declares that any movie without Adel Imam or Jean-Claude Van Damme is worthless.",
+      "summary_fr": "Une cliente entre dans le vidéoclub de Béji pour demander « The Da Vinci Code », que Béji confond comiquement avec un code pirate pour les chaînes Canal+ et TPS. Lorsqu'elle lui explique qu'il s'agit d'un livre à succès adapté au cinéma, Béji répond qu'il ne vend pas de livres et affirme qu'un film sans Adel Imam ou Jean-Claude Van Damme ne vaut rien.",
+      "tags": [
+        "Beji",
+        "video club",
+        "Da Vinci Code",
+        "Canal+ TPS",
+        "Adel Imam",
+        "Jean-Claude Van Damme",
+        "vidéoclub",
+        "الباجي",
+        "دافينشي كود",
+        "عادل إمام",
+        "beji matrix",
+        "video club beji"
+      ],
+      "title_en": "Customer Asks Beji for The Da Vinci Code at His Video Club",
+      "title_fr": "Une cliente demande The Da Vinci Code au vidéoclub de Béji"
+    }
+  ]
+}

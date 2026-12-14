@@ -1,0 +1,685 @@
+{
+  "lines": [
+    {
+      "end_sec": 5,
+      "speaker": "Patient",
+      "start_sec": 3,
+      "text": "صباح الخير."
+    },
+    {
+      "end_sec": 6,
+      "speaker": "Dalenda",
+      "start_sec": 4,
+      "text": "صباح الخير."
+    },
+    {
+      "end_sec": 9,
+      "speaker": "Patient",
+      "start_sec": 6,
+      "text": "عندي rendez-vous مع الطبيب، هو هوني؟"
+    },
+    {
+      "end_sec": 13,
+      "speaker": "Dalenda",
+      "start_sec": 9,
+      "text": "إيه مدام، لحظة قاعد يتكلم في التليفون تو يقبلك. تفضل ارتاح."
+    },
+    {
+      "end_sec": 14,
+      "speaker": "Patient",
+      "start_sec": 12,
+      "text": "Merci."
+    },
+    {
+      "end_sec": 20,
+      "speaker": "Azza",
+      "start_sec": 16,
+      "text": "سامحني أختي، إنت جيت لجنات العرافة؟"
+    },
+    {
+      "end_sec": 23,
+      "speaker": "Patient",
+      "start_sec": 20,
+      "text": "لا ياللا، أنا جيت للطبيب."
+    },
+    {
+      "end_sec": 28,
+      "speaker": "Azza",
+      "start_sec": 23,
+      "text": "هيه، مالّا جو! هكاكا واحد ينجم يظهر في التلفزة!"
+    },
+    {
+      "end_sec": 31,
+      "speaker": "Patient",
+      "start_sec": 28,
+      "text": "تلفزة؟ هوني؟"
+    },
+    {
+      "end_sec": 33,
+      "speaker": "Azza",
+      "start_sec": 31,
+      "text": "لا لا، لا لا..."
+    },
+    {
+      "end_sec": 38,
+      "speaker": "Sboui",
+      "start_sec": 33,
+      "text": "إيه مينة، هايكا غاديكا قاعدة تعطي في الـ interview عند خالتك جنات!"
+    },
+    {
+      "end_sec": 42,
+      "speaker": "Patient",
+      "start_sec": 38,
+      "text": "اسمع، تو تو هزني للعرافة متاعك!"
+    },
+    {
+      "end_sec": 44,
+      "speaker": "Dalenda",
+      "start_sec": 42,
+      "text": "يا مدام والـ rendez-vous متاعك؟"
+    },
+    {
+      "end_sec": 47,
+      "speaker": "Patient",
+      "start_sec": 44,
+      "text": "بطلت! أنا نحب الـ interview!"
+    },
+    {
+      "end_sec": 54,
+      "speaker": "Azza",
+      "start_sec": 47,
+      "text": "قولي إنت، ما تنجمش تسكت؟ تخبي خبزة في كرشك وما تخبيش كلمة؟"
+    },
+    {
+      "end_sec": 57,
+      "speaker": "Patient",
+      "start_sec": 54,
+      "text": "شنوة؟ قلّي قلّي، على شنوة الـ interview؟"
+    },
+    {
+      "end_sec": 59,
+      "speaker": "Azza",
+      "start_sec": 57,
+      "text": "ما نعرفش، هيا!"
+    },
+    {
+      "end_sec": 61,
+      "speaker": "Dalenda",
+      "start_sec": 59,
+      "text": "يا مدام!"
+    },
+    {
+      "end_sec": 65,
+      "speaker": "Dalenda",
+      "start_sec": 61,
+      "text": "ريت ما هو؟ باش تظهر في التلفزة فسعت من الـ rendez-vous متاعها."
+    },
+    {
+      "end_sec": 69,
+      "speaker": "Sboui",
+      "start_sec": 65,
+      "text": "Normal، normal، يا بنتي التلفزة راهي تلفزة!"
+    },
+    {
+      "end_sec": 77,
+      "speaker": "Slimen",
+      "start_sec": 69,
+      "text": "أهلاً وسهلاً! جيت سي الشباب؟ أيا الحمد لله على سلامتك! كنت سارح في سويقاتك بحذى عزة؟"
+    },
+    {
+      "end_sec": 81,
+      "speaker": "Sboui",
+      "start_sec": 77,
+      "text": "لا، مشيت هزيت التلفزة لخالتي جنات."
+    },
+    {
+      "end_sec": 91,
+      "speaker": "Slimen",
+      "start_sec": 81,
+      "text": "علاش؟ الـ impresario متاعها إنت؟ اسمع ونبي عليك، هالمشي والجاي أنا ما عادش ساعدني! هيا شد بيروك وما عادش تتحرك من غادي!"
+    },
+    {
+      "end_sec": 95,
+      "speaker": "Slimen",
+      "start_sec": 91,
+      "text": "قولي دلندة، المرأة اللي عندها معانا rendez-vous ما جاتش؟"
+    },
+    {
+      "end_sec": 100,
+      "speaker": "Dalenda",
+      "start_sec": 95,
+      "text": "جات docteur، أما يظهرلي الـ rendez-vous annulé."
+    },
+    {
+      "end_sec": 102,
+      "speaker": "Slimen",
+      "start_sec": 100,
+      "text": "Annulé؟ علاش؟"
+    },
+    {
+      "end_sec": 108,
+      "speaker": "Dalenda",
+      "start_sec": 102,
+      "text": "مو كي جات عزة وجبدتلها على التلفزة عند العرافة، بدلت رايها وقالت تحب تجرب العرافة."
+    },
+    {
+      "end_sec": 114,
+      "speaker": "Slimen",
+      "start_sec": 108,
+      "text": "Ah bon؟ أيوا! حتى من عزة زادة ولات تحب تفكلي لي patients متاعي!"
+    },
+    {
+      "end_sec": 117,
+      "speaker": "Sboui",
+      "start_sec": 114,
+      "text": "من فضلك، فاش جات عزة زادة؟"
+    },
+    {
+      "end_sec": 119,
+      "speaker": "Slimen",
+      "start_sec": 117,
+      "text": "سكر فمك إنت، اسكت!"
+    },
+    {
+      "end_sec": 124,
+      "speaker": "Slimen",
+      "start_sec": 119,
+      "text": "En plus المرأة هاذيكا مريضة، مريضة بالكذب، mythomane، ما هوش معقول تتعدى في التلفزة!"
+    },
+    {
+      "end_sec": 131,
+      "speaker": "Sboui",
+      "start_sec": 124,
+      "text": "إيه كلّو منك! اللي بيك قاعد تقشقش في حناكك، نقصد تتكلم في التليفون قرابة ساعة، راك دخلتها قبل ما تجي عزة!"
+    },
+    {
+      "end_sec": 136,
+      "speaker": "Slimen",
+      "start_sec": 131,
+      "text": "وليت ترجع عليا؟ هاه يا سبوعي هاه! استنى بركة يروحو جماعة التلفزة، أتو نقلك!"
+    },
+    {
+      "end_sec": 139,
+      "speaker": "Slimen",
+      "start_sec": 136,
+      "text": "دلندة، تنجم تخلط عليا للبيرو؟ حاجتي بيك."
+    },
+    {
+      "end_sec": 141,
+      "speaker": "Dalenda",
+      "start_sec": 139,
+      "text": "حاضر docteur."
+    },
+    {
+      "end_sec": 145,
+      "speaker": "Sboui",
+      "start_sec": 141,
+      "text": "ريت ما هو؟ ما كفتوش أنا تو يحب يدورلي على المدام! Très très bien!"
+    },
+    {
+      "end_sec": 148,
+      "speaker": "Dalenda",
+      "start_sec": 146,
+      "text": "Oui docteur."
+    },
+    {
+      "end_sec": 156,
+      "speaker": "Slimen",
+      "start_sec": 148,
+      "text": "سامحني دلندة، قولي... نظهر télégénique أنا هكا؟ Autrement dit، عندي وهرة التلفزة؟"
+    },
+    {
+      "end_sec": 161,
+      "speaker": "Dalenda",
+      "start_sec": 157,
+      "text": "Mais bien sûr docteur! Quoi que... الـ pochette موش حاجة."
+    },
+    {
+      "end_sec": 165,
+      "speaker": "Slimen",
+      "start_sec": 161,
+      "text": "Ah bon؟ والسورية؟ السورية تعطي sur écran؟"
+    },
+    {
+      "end_sec": 175,
+      "speaker": "Dalenda",
+      "start_sec": 165,
+      "text": "حتى السورية موش حاجة. كان تبدلها بيضاء ولا حتى زرقاء. تعرف docteur، اللون الأزرق il met en valeur لون عينيك، docteur."
+    },
+    {
+      "end_sec": 184,
+      "speaker": "Slimen",
+      "start_sec": 176,
+      "text": "Ah bon؟ أنا صار عينيا عندهم valeur؟ إيه، خلّي نمشي فيسع فيسع نبدل سوريتي والـ pochette متاعي قبل ما يرجعو!"
+    },
+    {
+      "end_sec": 186,
+      "speaker": "Slimen",
+      "start_sec": 184,
+      "text": "قولي دلندة، الـ parfum طالع عليا زادة؟"
+    },
+    {
+      "end_sec": 189,
+      "speaker": "Dalenda",
+      "start_sec": 186,
+      "text": "Docteur، الـ parfum ما يطلعش في التلفزة."
+    },
+    {
+      "end_sec": 194,
+      "speaker": "Slimen",
+      "start_sec": 189,
+      "text": "À tout à l'heure!"
+    },
+    {
+      "end_sec": 201,
+      "speaker": "Guest",
+      "start_sec": 199,
+      "text": "يعطيك الصحة. رضا، tu coupes؟"
+    },
+    {
+      "end_sec": 202,
+      "speaker": "Unknown",
+      "start_sec": 201,
+      "text": "C'est coupé."
+    },
+    {
+      "end_sec": 206,
+      "speaker": "Patient",
+      "start_sec": 202,
+      "text": "أكا هو؟ ما تحبش نزيد نحكيلك على مشاكلي؟"
+    },
+    {
+      "end_sec": 210,
+      "speaker": "Guest",
+      "start_sec": 206,
+      "text": "لا c'est bon، juste حبيت ناخو من عندك كلمتين أكا هو."
+    },
+    {
+      "end_sec": 214,
+      "speaker": "Patient",
+      "start_sec": 210,
+      "text": "زعمة موش شوية كلمتين؟ كان تحب تزيد تسألني على حاجات آخرين نجاوبك راهو."
+    },
+    {
+      "end_sec": 217,
+      "speaker": "Guest",
+      "start_sec": 214,
+      "text": "لا ça va يعيشك، خلي المرة الجاية."
+    },
+    {
+      "end_sec": 221,
+      "speaker": "Patient",
+      "start_sec": 217,
+      "text": "بربي ما تنساش باش تكلمني في التليفون وتقولي وقتاش يتعدى البرنامج متاعك."
+    },
+    {
+      "end_sec": 223,
+      "speaker": "Guest",
+      "start_sec": 221,
+      "text": "إيه، في الأمان."
+    },
+    {
+      "end_sec": 229,
+      "speaker": "Janet",
+      "start_sec": 223,
+      "text": "إيه أختي! نسيت ما خلصتنيش! ثلاثين دينار يعيشك!"
+    },
+    {
+      "end_sec": 234,
+      "speaker": "Patient",
+      "start_sec": 229,
+      "text": "نعم عمي ياللا؟ فاش قام باش نخلصك وعلى شنوة؟"
+    },
+    {
+      "end_sec": 239,
+      "speaker": "Janet",
+      "start_sec": 234,
+      "text": "شنوة اللي فاش قام؟ حق الفازيتة! ماك حبيت تجي للعرافة، ياك جيت!"
+    },
+    {
+      "end_sec": 243,
+      "speaker": "Patient",
+      "start_sec": 239,
+      "text": "بالله بالله! إنت عرافتك ما شافتليش حتى حاجة، نخلصها ثلاثين دينار؟"
+    },
+    {
+      "end_sec": 245,
+      "speaker": "Janet",
+      "start_sec": 243,
+      "text": "ماك خارجة من هوني إلا ما تخلص!"
+    },
+    {
+      "end_sec": 247,
+      "speaker": "Patient",
+      "start_sec": 245,
+      "text": "أما لا ياللا مانيش مخلصة، وبرا قول لعرافتك! وفي الأمان!"
+    },
+    {
+      "end_sec": 258,
+      "speaker": "Slimen",
+      "start_sec": 255,
+      "text": "إيه، والله عندها الحق!"
+    },
+    {
+      "end_sec": 261,
+      "speaker": "Zina",
+      "start_sec": 258,
+      "text": "شكون هي اللي عندها الحق؟"
+    },
+    {
+      "end_sec": 266,
+      "speaker": "Slimen",
+      "start_sec": 261,
+      "text": "زينب... سامحني... à propos، أها، ترى اغزر لعينيا! أش قولك؟"
+    },
+    {
+      "end_sec": 270,
+      "speaker": "Zina",
+      "start_sec": 266,
+      "text": "شبيهم عينيك؟ كالعادة."
+    },
+    {
+      "end_sec": 276,
+      "speaker": "Slimen",
+      "start_sec": 270,
+      "text": "لا لا لا لا، ثبت ثبت! بالسورية هاذيا، عينيا ما حلاوش في عينيك؟"
+    },
+    {
+      "end_sec": 282,
+      "speaker": "Fadhila",
+      "start_sec": 276,
+      "text": "يا بابا، الله أحد! وثم أحلى من عينين سليمان ولدي؟"
+    },
+    {
+      "end_sec": 285,
+      "speaker": "Slimen",
+      "start_sec": 282,
+      "text": "موش هكا يا أمي، موش هكا؟"
+    },
+    {
+      "end_sec": 291,
+      "speaker": "Fadhila",
+      "start_sec": 285,
+      "text": "هكا ونص يا بابا! عينيك الكلهم نور، كيف عينين السبوعي خوك!"
+    },
+    {
+      "end_sec": 293,
+      "speaker": "Slimen",
+      "start_sec": 291,
+      "text": "شوة؟ سبوعي؟"
+    },
+    {
+      "end_sec": 300,
+      "speaker": "Zina",
+      "start_sec": 293,
+      "text": "قولي سلومة، ياخي ما تقوليش بيك رجعت من البيرو تتهمم وتزين؟ ياخي عندك اجتماع في الجمعية؟"
+    },
+    {
+      "end_sec": 304,
+      "speaker": "Slimen",
+      "start_sec": 300,
+      "text": "لا لا لا لا لا، تبقى باش نعمل interview للتلفزة."
+    },
+    {
+      "end_sec": 308,
+      "speaker": "Fadhila",
+      "start_sec": 304,
+      "text": "لولولولولوي! باش يعديوك في التلفزة؟"
+    },
+    {
+      "end_sec": 310,
+      "speaker": "Slimen",
+      "start_sec": 308,
+      "text": "وهو كذلك يا أمي، وهو كذلك."
+    },
+    {
+      "end_sec": 313,
+      "speaker": "Fadhila",
+      "start_sec": 310,
+      "text": "سلومة بابا، ما تنساش وخيك السبوعي معاك!"
+    },
+    {
+      "end_sec": 314,
+      "speaker": "Slimen",
+      "start_sec": 313,
+      "text": "شوة؟"
+    },
+    {
+      "end_sec": 319,
+      "speaker": "Zina",
+      "start_sec": 314,
+      "text": "قولي مالا سلومة، قاعد تتهمم بالكشي تشوفك شي هكا وحدة من لي patientes متاعك في التلفزة؟"
+    },
+    {
+      "end_sec": 327,
+      "speaker": "Slimen",
+      "start_sec": 319,
+      "text": "يا خويا، يا خويا، وحدك كي تبدا تستخايل وتألف! واحد باش يتعدى في التلفزة، أقل شيء إنو يلبس مليح ويحط الحطة... حتى دلندة..."
+    },
+    {
+      "end_sec": 331,
+      "speaker": "Zina",
+      "start_sec": 327,
+      "text": "شنوة؟ جيناهاشي تو؟ ما تقوليش دلندة هي اللي دبرت عليك!"
+    },
+    {
+      "end_sec": 333,
+      "speaker": "Slimen",
+      "start_sec": 331,
+      "text": "أها... أيا بخاطركم تو!"
+    },
+    {
+      "end_sec": 336,
+      "speaker": "Zina",
+      "start_sec": 333,
+      "text": "يعجبك تو هكا أمي فضيلة، أش قولك في هالـ دلندة هاذي؟"
+    },
+    {
+      "end_sec": 338,
+      "speaker": "Fadhila",
+      "start_sec": 336,
+      "text": "الحق الحق، عندها ذوق!"
+    },
+    {
+      "end_sec": 348,
+      "speaker": "Slimen",
+      "start_sec": 341,
+      "text": "آه باجي! اسمع، عيش خويا لو كان جيت ليا أنا، راهو عندي rendez-vous مهم ومستعجل تو."
+    },
+    {
+      "end_sec": 350,
+      "speaker": "Beji",
+      "start_sec": 348,
+      "text": "لا لا لا ما حاجتيش بيك، ما حاجتيش بيك!"
+    },
+    {
+      "end_sec": 352,
+      "speaker": "Slimen",
+      "start_sec": 350,
+      "text": "في الأمان، في الأمان!"
+    },
+    {
+      "end_sec": 360,
+      "speaker": "Azza",
+      "start_sec": 355,
+      "text": "أختي مينة، شو، هاذي التصويرة متاعي باش تفكرني..."
+    }
+  ],
+  "scenes": [
+    {
+      "characters": [
+        "Patient",
+        "Dalenda",
+        "Azza",
+        "Sboui"
+      ],
+      "end_sec": 69,
+      "location": "Slimen's Clinic Waiting Room",
+      "start_sec": 0,
+      "summary_en": "A female patient arrives at Slimen's clinic for her appointment, and Dalenda asks her to wait while the doctor finishes a phone call. Chatting in the waiting room, Azza and Sboui accidentally reveal that a television crew is filming an interview next door at Aunt Janet's fortune-telling parlor. Excited to appear on TV, the patient cancels her therapy appointment and rushes over to Janet's with Azza despite Dalenda's protests.",
+      "summary_fr": "Une patiente arrive au cabinet de Slimen pour son rendez-vous, et Dalenda lui demande de patienter pendant que le docteur finit un appel. En discutant dans la salle d'attente, Azza et Sboui révèlent par inadvertance qu'une équipe de télévision tourne une interview juste à côté chez tante Janet la voyante. Ravie à l'idée de passer à la télé, la patiente annule aussitôt son rendez-vous et file chez Janet avec Azza malgré les rappels de Dalenda.",
+      "tags": [
+        "clinic waiting room",
+        "appointment cancelled",
+        "TV interview",
+        "fortune teller Janet",
+        "سليمان",
+        "دلندة",
+        "عزة",
+        "السبوعي",
+        "التلفزة",
+        "العرافة جنات",
+        "rendez-vous",
+        "interview télé",
+        "talfza",
+        "3arrafa"
+      ],
+      "title_en": "A Clinic Patient Abandons Her Appointment for a TV Interview at Janet's",
+      "title_fr": "Une patiente abandonne son rendez-vous pour une interview télé chez Janet"
+    },
+    {
+      "characters": [
+        "Slimen",
+        "Sboui",
+        "Dalenda"
+      ],
+      "end_sec": 145,
+      "location": "Slimen's Clinic Reception",
+      "start_sec": 69,
+      "summary_en": "Slimen arrives at the clinic and scolds Sboui for wandering off to take the TV crew to Aunt Janet's instead of staying at his reception desk. Dalenda reports that his mythomaniac patient cancelled her session after hearing about the TV cameras, infuriating Slimen, who accuses Azza of stealing his patients while Sboui blames Slimen for chatting too long on the phone. Slimen warns Sboui to wait until the TV crew leaves and calls Dalenda into his office, leaving Sboui muttering indignantly.",
+      "summary_fr": "Slimen arrive au cabinet et gronde Sboui d'être parti emmener l'équipe de télé chez tante Janet au lieu de rester à son bureau. Dalenda lui apprend que sa patiente mythomane a annulé sa séance pour aller passer à la télé, ce qui met Slimen en colère contre Azza, tandis que Sboui lui reproche d'avoir parlé trop longtemps au téléphone. Slimen menace Sboui de régler ses comptes après le départ de l'équipe télé et appelle Dalenda dans son bureau.",
+      "tags": [
+        "Slimen scolds Sboui",
+        "patient stealing",
+        "mythomaniac patient",
+        "clinic reception",
+        "سليمان والسبوعي",
+        "دلندة",
+        "عزة",
+        "فكتلي لي patients",
+        "التلفزة",
+        "impresario",
+        "mythomane",
+        "rendez-vous annulé",
+        "slimen sboui"
+      ],
+      "title_en": "Slimen Scolds Sboui and Learns Azza Took His Patient to Janet's",
+      "title_fr": "Slimen réprimande Sboui et apprend qu'Azza a emmené sa patiente chez Janet"
+    },
+    {
+      "characters": [
+        "Slimen",
+        "Dalenda"
+      ],
+      "end_sec": 198,
+      "location": "Slimen's Office",
+      "start_sec": 146,
+      "summary_en": "Inside his office, Slimen asks Dalenda whether he looks telegenic enough for a television appearance. Dalenda critiques his pocket square and shirt, suggesting a white or blue shirt instead because blue brings out the color of his eyes. Flattered, Slimen rushes out to change before the TV crew returns, and Dalenda amusingly reminds him when he asks about his cologne that perfume does not show up on television.",
+      "summary_fr": "Dans son bureau, Slimen demande à Dalenda s'il est assez télégénique pour passer à la télévision. Dalenda critique sa pochette et sa chemise, lui conseillant une chemise blanche ou bleue car le bleu met en valeur la couleur de ses yeux. Flatté, Slimen se dépêche de rentrer se changer avant le retour de l'équipe télé et demande si son parfum ressortira aussi, ce à quoi Dalenda lui rappelle avec humour que le parfum ne passe pas à l'écran.",
+      "tags": [
+        "telegenic look",
+        "blue shirt eyes",
+        "pocket square",
+        "perfume on TV joke",
+        "سليمان ودلندة",
+        "وهرة التلفزة",
+        "سورية زرقاء",
+        "لون عينيك",
+        "télégénique",
+        "chemise bleue",
+        "pochette",
+        "parfum télé",
+        "slimen dalenda"
+      ],
+      "title_en": "Dalenda Advises Slimen on His TV Look, Shirt Color, and Perfume",
+      "title_fr": "Dalenda conseille Slimen sur son apparence télé, sa chemise et son parfum"
+    },
+    {
+      "characters": [
+        "Guest",
+        "Unknown",
+        "Patient",
+        "Janet"
+      ],
+      "end_sec": 247,
+      "location": "Janet's Fortune-Telling Room",
+      "start_sec": 199,
+      "summary_en": "At Janet's parlor, the TV reporter tells cameraman Ridha to cut after recording just a couple of lines from the clinic patient, leaving the patient eager to share more problems and asking when the broadcast will air. As the patient tries to leave, Janet stops her and demands 30 dinars for the consultation fee. The patient refuses to pay a cent since Janet never told her fortune and walks out in defiance.",
+      "summary_fr": "Chez Janet, la journaliste demande au caméraman Ridha de couper après avoir pris seulement deux phrases de la patiente, qui voulait pourtant raconter davantage ses problèmes et demande la date de diffusion. Au moment de partir, Janet lui réclame 30 dinars pour la consultation. La patiente refuse de payer puisque la voyante ne lui a rien prédit et s'en va sans payer.",
+      "tags": [
+        "TV filming wrap-up",
+        "30 dinars fee dispute",
+        "fortune teller payment argument",
+        "cameraman Ridha",
+        "جنات العرافة",
+        "ثلاثين دينار",
+        "حق الفازيتة",
+        "برنامج تلفزيوني",
+        "interview télé",
+        "voyante Janet",
+        "tu coupes",
+        "30 dinars",
+        "jannet 3arrafa"
+      ],
+      "title_en": "TV Crew Wraps Up the Patient's Interview and Janet Demands 30 Dinars",
+      "title_fr": "L'équipe télé termine l'interview de la patiente et Janet réclame 30 dinars"
+    },
+    {
+      "characters": [
+        "Slimen",
+        "Zina",
+        "Fadhila"
+      ],
+      "end_sec": 340,
+      "location": "Slimen's House",
+      "start_sec": 248,
+      "summary_en": "Slimen comes home whistling and wearing his new blue shirt, asking Zina if it makes his eyes look nicer while Fadhila proudly compares his eyes to Sboui's. When Slimen reveals he dressed up for a TV interview, Fadhila celebrates with ululations and reminds him to include Sboui, while Zina suspects he is preening for female patients on television. Slimen accidentally lets slip that Dalenda advised his outfit, sparking Zina's jealousy as he leaves, while Fadhila concedes Dalenda has good taste.",
+      "summary_fr": "Slimen rentre chez lui en sifflotant avec sa nouvelle chemise bleue et demande à Zina si ses yeux paraissent plus beaux, tandis que Fadhila compare fièrement ses yeux à ceux de Sboui. Lorsqu'il annonce qu'il se prépare pour une interview télé, Fadhila pousse des youyous et lui demande de ne pas oublier Sboui, alors que Zina le soupçonne de vouloir plaire à ses patientes à l'écran. Slimen lâche par mégarde que c'est Dalenda qui l'a conseillé, déclenchant la jalousie de Zina au moment où il repart, même si Fadhila reconnaît que Dalenda a du goût.",
+      "tags": [
+        "Slimen blue shirt at home",
+        "Zina jealousy Dalenda",
+        "Fadhila ululations",
+        "TV interview preparation",
+        "سليمان وزينة وفضيلة",
+        "سورية زرقاء",
+        "عينين سليمان والسبوعي",
+        "دلندة عندها ذوق",
+        "chemise bleue",
+        "jalousie Zina",
+        "youyous Fadhila",
+        "interview télé",
+        "slimen zina fadhila"
+      ],
+      "title_en": "Slimen Shows Off His Blue Shirt at Home and Zina Suspects Dalenda",
+      "title_fr": "Slimen exhibe sa chemise bleue à la maison et Zina soupçonne Dalenda"
+    },
+    {
+      "characters": [
+        "Slimen",
+        "Beji",
+        "Azza"
+      ],
+      "end_sec": 360,
+      "location": "Building Hallway and Janet's Place",
+      "start_sec": 341,
+      "summary_en": "Heading back out, Slimen runs into handyman Beji and hastily excuses himself by claiming he has an urgent appointment, only for Beji to reply he was not looking for Slimen anyway. Meanwhile, Azza approaches the TV reporter Mina and hands over a photograph of herself so Mina will remember her.",
+      "summary_fr": "En sortant, Slimen croise le bricoleur Béji et s'excuse précipitamment en prétextant un rendez-vous urgent, mais Béji lui répond qu'il n'avait pas besoin de lui de toute façon. Pendant ce temps, Azza tend une photo d'elle à la journaliste Mina pour qu'elle se souvienne d'elle.",
+      "tags": [
+        "Slimen meets Beji",
+        "urgent appointment excuse",
+        "Azza photo TV reporter Mina",
+        "الباجي ماتريكس",
+        "سليمان والباجي",
+        "عزة ومينة",
+        "التصويرة متاعي",
+        "rendez-vous urgent",
+        "Beji Matrix",
+        "photo journaliste",
+        "beji slimen",
+        "azza photo"
+      ],
+      "title_en": "Slimen Brushes Off Beji While Azza Hands Her Photo to the TV Reporter",
+      "title_fr": "Slimen éconduit Béji tandis qu'Azza remet sa photo à la journaliste télé"
+    }
+  ]
+}

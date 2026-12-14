@@ -1,0 +1,240 @@
+{
+  "lines": [
+    {
+      "end_sec": 4,
+      "speaker": "Azza",
+      "start_sec": 0,
+      "text": "شبيك سبعول؟"
+    },
+    {
+      "end_sec": 11,
+      "speaker": "Sboui",
+      "start_sec": 4,
+      "text": "شيّ عزوزتي، طار عليّ النوم، وكرشي تقروض بالجوع، ما عادش منجّم."
+    },
+    {
+      "end_sec": 23,
+      "speaker": "Azza",
+      "start_sec": 11,
+      "text": "تي هيّا عاد سبعوتي، أيّامات وتستانسو. والله حتّى أنا زادة باش نموت بالجوع، أما الله غالب، لازمنا نشدّوا صحيح. أيّا ارقد ارقد أيّا."
+    },
+    {
+      "end_sec": 31,
+      "speaker": "Sboui",
+      "start_sec": 29,
+      "text": "أ عزوزتي... أ عزوزتي..."
+    },
+    {
+      "end_sec": 34,
+      "speaker": "Azza",
+      "start_sec": 32,
+      "text": "آآآه... شبيك؟"
+    },
+    {
+      "end_sec": 38,
+      "speaker": "Sboui",
+      "start_sec": 34,
+      "text": "ياخي... باش ترجع ترقد توّا؟"
+    },
+    {
+      "end_sec": 44,
+      "speaker": "Azza",
+      "start_sec": 38,
+      "text": "يا ذنوبي، بعد ما طيّرت عليّ النومة؟"
+    },
+    {
+      "end_sec": 51,
+      "speaker": "Sboui",
+      "start_sec": 44,
+      "text": "لا... أنا قلت... كان..."
+    },
+    {
+      "end_sec": 58,
+      "speaker": "Azza",
+      "start_sec": 51,
+      "text": "كان شنوّة؟ ما تقولّيش قاعد تخمّم في اللّي أنا نخمّم فيه!"
+    },
+    {
+      "end_sec": 65,
+      "speaker": "Slimen",
+      "start_sec": 60,
+      "text": "والله mannequin academy! شوف زينب كيفاش يعلّموا فيهم في الخطوة، هم؟"
+    },
+    {
+      "end_sec": 71,
+      "speaker": "Zina",
+      "start_sec": 65,
+      "text": "هذاك علاش ليلة كاملة بابا عينيك مرشوقة في l'écran، تتعلّملي في الخطوة؟"
+    },
+    {
+      "end_sec": 81,
+      "speaker": "Slimen",
+      "start_sec": 71,
+      "text": "لا لا لا يا عزيزتي! ماك تعرف حكاية الحمام اللّي حبّ يبدّل خطوتو. Par contre إنتِ، أي تعملّنا ماشية وجاية..."
+    },
+    {
+      "end_sec": 84,
+      "speaker": "Zina",
+      "start_sec": 81,
+      "text": "شنوّة عزيزي، تحبّني نمشيلك كي لي mannequin؟"
+    },
+    {
+      "end_sec": 89,
+      "speaker": "Slimen",
+      "start_sec": 84,
+      "text": "لا لا لا، تعملّنا ماشية وجاية للكوجينة، وتجيبلنا دبيبزة ماء!"
+    },
+    {
+      "end_sec": 93,
+      "speaker": "Zina",
+      "start_sec": 89,
+      "text": "شايح ريقك يا سلومة؟"
+    },
+    {
+      "end_sec": 105,
+      "speaker": "Zina",
+      "start_sec": 101,
+      "text": "شوف كيفاش خلّاو الـ frigidaire محلول!"
+    },
+    {
+      "end_sec": 112,
+      "speaker": "Sboui",
+      "start_sec": 109,
+      "text": "جاب ربي أمّي جاتو طيّبة بزايد!"
+    },
+    {
+      "end_sec": 117,
+      "speaker": "Azza",
+      "start_sec": 112,
+      "text": "ممم... حارّ، بنين موت!"
+    },
+    {
+      "end_sec": 120,
+      "speaker": "Sboui",
+      "start_sec": 117,
+      "text": "قالّو régime، قالّو régime!"
+    },
+    {
+      "end_sec": 126,
+      "speaker": "Sboui",
+      "start_sec": 121,
+      "text": "ما عادش خويا يجيب المقرونة... كول عزوزتي، كول كول!"
+    }
+  ],
+  "scenes": [
+    {
+      "characters": [
+        "Sboui",
+        "Azza"
+      ],
+      "end_sec": 60,
+      "location": "Sboui and Azza's bedroom",
+      "start_sec": 0,
+      "summary_en": "Late at night in bed, Sboui whimpers and complains to Azza that he cannot sleep because his stomach is growling from hunger during their diet. Azza tells him to stay strong even though she is starving too, and tries to go back to sleep. When Sboui wakes her up again hesitating to speak, Azza guesses with a laugh that they are both thinking about sneaking off to eat.",
+      "summary_fr": "Tard dans la nuit au lit, Sboui gémit et se plaint à Azza qu'il n'arrive pas à dormir tellement il a faim à cause du régime. Azza lui dit de tenir bon même si elle meurt de faim elle aussi, puis essaie de se rendormir. Quand Sboui la réveille à nouveau en hésitant, Azza devine en riant qu'ils pensent tous les deux à aller manger en cachette.",
+      "tags": [
+        "diet",
+        "hunger",
+        "midnight craving",
+        "bedroom",
+        "insomnia",
+        "régime",
+        "faim",
+        "insomnie",
+        "جوع",
+        "ريجيم",
+        "نوم",
+        "سبعول",
+        "عزوزتي",
+        "jou3",
+        "rjim"
+      ],
+      "title_en": "Sboui and Azza Can't Sleep From Hunger During Their Diet",
+      "title_fr": "Sboui et Azza n'arrivent pas à dormir à cause de la faim du régime"
+    },
+    {
+      "characters": [
+        "Slimen",
+        "Zina"
+      ],
+      "end_sec": 93,
+      "location": "Slimen's house (living room)",
+      "start_sec": 60,
+      "summary_en": "Slimen watches a modeling show ('Mannequin Academy') on TV and marvels at how they teach the runway walk. Zina teases him for staring at the screen all night, asking if he wants her to walk like the models for him. Slimen jokes back that she should instead walk back and forth to the kitchen to bring him a small bottle of water.",
+      "summary_fr": "Slimen regarde l'émission « Mannequin Academy » à la télévision et admire la façon dont on y apprend le défilé. Zina le taquine parce qu'il reste collé à l'écran toute la nuit et lui demande s'il veut qu'elle marche comme un mannequin. Slimen lui répond en plaisantant qu'elle ferait plutôt mieux de faire l'aller-retour à la cuisine pour lui apporter une petite bouteille d'eau.",
+      "tags": [
+        "television",
+        "Mannequin Academy",
+        "fashion walk",
+        "bottle of water",
+        "kitchen",
+        "couple banter",
+        "télévision",
+        "défilé",
+        "taquinerie",
+        "تلفزة",
+        "خطوة",
+        "دبيبزة ماء",
+        "كوجينة",
+        "slimen zina"
+      ],
+      "title_en": "Slimen Watches Mannequin Academy and Asks Zina for Water",
+      "title_fr": "Slimen regarde Mannequin Academy et demande de l'eau à Zina"
+    },
+    {
+      "characters": [
+        "Zina",
+        "Sboui",
+        "Azza"
+      ],
+      "end_sec": 137,
+      "location": "Slimen's kitchen",
+      "start_sec": 93,
+      "summary_en": "Zina walks into the dark kitchen to get water and notices someone left the refrigerator door open, closing it. Meanwhile, Sboui and Azza are sneaking leftover food together in the kitchen, devouring spicy dishes and pasta made by Fadhila while mocking their diet ('régime'). Sboui urges Azza to eat as the two burst into uncontrollable, muffled laughter.",
+      "summary_fr": "Zina entre dans la cuisine sombre pour chercher de l'eau et remarque que quelqu'un a laissé le frigidaire ouvert, puis le referme. Pendant ce temps, Sboui et Azza mangent en cachette les restes préparés par Fadhila, savourant un plat épicé et des pâtes tout en se moquant de leur régime. Sboui encourage Azza à manger alors qu'ils éclatent tous deux d'un fou rire étouffé.",
+      "tags": [
+        "fridge",
+        "midnight snack",
+        "breaking diet",
+        "spicy food",
+        "pasta",
+        "kitchen",
+        "frigidaire",
+        "grignotage nocturne",
+        "tricher au régime",
+        "فريجيدار",
+        "ماكلة في الليل",
+        "حار",
+        "مقرونة",
+        "ريجيم",
+        "mekla fel lil"
+      ],
+      "title_en": "Sboui and Azza Secretly Raid the Kitchen and Break Their Diet",
+      "title_fr": "Sboui et Azza pillent la cuisine la nuit et rompent leur régime"
+    },
+    {
+      "characters": [],
+      "end_sec": 234,
+      "location": "Credits / Outro",
+      "start_sec": 137,
+      "summary_en": "The episode concludes with the upbeat closing theme song and credits of Choufli Hal, featuring the chorus singing 'Choufli Hal'.",
+      "summary_fr": "L'épisode se termine avec le générique de fin et la chanson thème entraînante de Choufli Hal, portée par le chœur chantant « Choufli Hal ».",
+      "tags": [
+        "outro",
+        "closing credits",
+        "theme song",
+        "Choufli Hal",
+        "music",
+        "générique de fin",
+        "chanson thème",
+        "جينيريك النهاية",
+        "شوفلي حل",
+        "موسيقى",
+        "choufli hal",
+        "generique"
+      ],
+      "title_en": "Closing Credits and Choufli Hal Theme Song",
+      "title_fr": "Générique de fin et chanson thème de Choufli Hal"
+    }
+  ]
+}

@@ -1,0 +1,509 @@
+{
+  "lines": [
+    {
+      "end_sec": 5,
+      "speaker": "Patient",
+      "start_sec": 0,
+      "text": "اسمعني، انت كي تشدّها وتخرجها من الماء، شنوّة اللي يصيرلها؟"
+    },
+    {
+      "end_sec": 8,
+      "speaker": "Slimen",
+      "start_sec": 5,
+      "text": "شنيّة؟"
+    },
+    {
+      "end_sec": 10,
+      "speaker": "Patient",
+      "start_sec": 8,
+      "text": "الحوتة!"
+    },
+    {
+      "end_sec": 15,
+      "speaker": "Slimen",
+      "start_sec": 10,
+      "text": "آه، برّا برّا، تو فهمت علاش شلبة. الكلّو جاي من الراس."
+    },
+    {
+      "end_sec": 26,
+      "speaker": "Patient",
+      "start_sec": 15,
+      "text": "لا سيدي، المشكلة في الناس اللي دايرة بالراس، عذّبوني برّا شوف psy، برّا شوف psychiatre، حتى واحد ولد حلال قاللي برّا امشي لسي سليمان النفساني هو اللي يداويك."
+    },
+    {
+      "end_sec": 33,
+      "speaker": "Slimen",
+      "start_sec": 26,
+      "text": "Ah bon? Très très bien! أنا نشوف اللي عندهم الحق، وانت ما قصّرتش كي جيت."
+    },
+    {
+      "end_sec": 39,
+      "speaker": "Patient",
+      "start_sec": 33,
+      "text": "اسمعني شقولوا، المثل يقولك تبّع السارق حتى لباب الكوري."
+    },
+    {
+      "end_sec": 45,
+      "speaker": "Slimen",
+      "start_sec": 39,
+      "text": "Bon، مالّا كان تحكيلي شوية على طفولتك وشوية ذكرياتك مع العايلة."
+    },
+    {
+      "end_sec": 52,
+      "speaker": "Patient",
+      "start_sec": 45,
+      "text": "شوف يا دكتور، عندك بابا... أوباما، بابا وماما، ياسر كانوا صحاب صحاب معايا."
+    },
+    {
+      "end_sec": 59,
+      "speaker": "Patient",
+      "start_sec": 52,
+      "text": "معناها، الخرجة لا، الخلطة لا، محصور، محصور في بيت."
+    },
+    {
+      "end_sec": 67,
+      "speaker": "Patient",
+      "start_sec": 59,
+      "text": "الماء... الماء فيسع!"
+    },
+    {
+      "end_sec": 76,
+      "speaker": "Slimen",
+      "start_sec": 67,
+      "text": "Allô، دلندة فيسع فيسع ابعثلي السبوعي. هاو الكاتب متاعي جاي، تو يملالك القمصان، أما رد بالك ها، رد بالك تززّقلي البيرو."
+    },
+    {
+      "end_sec": 82,
+      "speaker": "Sboui",
+      "start_sec": 76,
+      "text": "Oui دكتور، الكاتبة متاعك قالتلي اللي حضرتك حاجتك بيّا."
+    },
+    {
+      "end_sec": 86,
+      "speaker": "Slimen",
+      "start_sec": 82,
+      "text": "فيسع فيسع برك، أملأ القمصان لسي شلبة."
+    },
+    {
+      "end_sec": 90,
+      "speaker": "Sboui",
+      "start_sec": 86,
+      "text": "بـ بالماء؟"
+    },
+    {
+      "end_sec": 93,
+      "speaker": "Slimen",
+      "start_sec": 90,
+      "text": "لا، بالشروبو!"
+    },
+    {
+      "end_sec": 98,
+      "speaker": "Patient",
+      "start_sec": 93,
+      "text": "لا، لا، الشروبو لا، الشروبو لا يعملي حساسية!"
+    },
+    {
+      "end_sec": 102,
+      "speaker": "Sboui",
+      "start_sec": 98,
+      "text": "شنوّة دكتور، حتى أنا دخلت في خناششو؟"
+    },
+    {
+      "end_sec": 106,
+      "speaker": "Slimen",
+      "start_sec": 102,
+      "text": "ما تخنشش عليّا توا، فيسع، فيسع، أمشي!"
+    },
+    {
+      "end_sec": 110,
+      "speaker": "Sboui",
+      "start_sec": 106,
+      "text": "ما تخافش، ما تخافش، هاني خانش!"
+    },
+    {
+      "end_sec": 115,
+      "speaker": "Patient",
+      "start_sec": 110,
+      "text": "السبوعي! على هكّة! على هكّة يا سي النفساني، على هكّة!"
+    },
+    {
+      "end_sec": 118,
+      "speaker": "Slimen",
+      "start_sec": 115,
+      "text": "شنوّة اللي على هكّة؟"
+    },
+    {
+      "end_sec": 122,
+      "speaker": "Patient",
+      "start_sec": 118,
+      "text": "علاش حاصرهم الحويتات هكّة؟ انت تعرف شكون يحصل في aquarium؟"
+    },
+    {
+      "end_sec": 126,
+      "speaker": "Slimen",
+      "start_sec": 122,
+      "text": "يا ولدي هاذوكم poisson rouge، مجعولين باش يعيشوا في aquarium!"
+    },
+    {
+      "end_sec": 131,
+      "speaker": "Patient",
+      "start_sec": 126,
+      "text": "لا، هاذوم يلزمك تسيّبهم! تعرفهم كان ينجموا يتكلموا شقالولك؟ أعطيني حريتي وأطلق جوانحي!"
+    },
+    {
+      "end_sec": 137,
+      "speaker": "Slimen",
+      "start_sec": 131,
+      "text": "أيّا من فضلك، أرجع أقعد، أرجع أقعد! ماناش باش نحكي هكّة، يا ولدي سيب الـ aquarium، هاذوكم حوتاتي أنا!"
+    },
+    {
+      "end_sec": 144,
+      "speaker": "Beji",
+      "start_sec": 138,
+      "text": "سامحني جيت نطل عليك، بكري خليتك متغششة شوية، لاباس؟"
+    },
+    {
+      "end_sec": 148,
+      "speaker": "Dalenda",
+      "start_sec": 144,
+      "text": "يعيشك عم الباجي، الحمد لله لاباس."
+    },
+    {
+      "end_sec": 152,
+      "speaker": "Beji",
+      "start_sec": 149,
+      "text": "شنو السبوعي؟ هذا كلّه عطش؟"
+    },
+    {
+      "end_sec": 158,
+      "speaker": "Sboui",
+      "start_sec": 152,
+      "text": "لا بجبوج، سيدي خويا عنده واحد مريض ما يتنفس كان كي يتبلّ."
+    },
+    {
+      "end_sec": 164,
+      "speaker": "Patient",
+      "start_sec": 160,
+      "text": "آه، نشّح الراجل! أوه! أوه! أوه!"
+    },
+    {
+      "end_sec": 167,
+      "speaker": "Slimen",
+      "start_sec": 164,
+      "text": "يا السبوعي شتعمل؟!"
+    },
+    {
+      "end_sec": 171,
+      "speaker": "Patient",
+      "start_sec": 167,
+      "text": "هكّة! هكّة يا سي النفساني، الصانع متاعك يحب يغرقني!"
+    },
+    {
+      "end_sec": 175,
+      "speaker": "Slimen",
+      "start_sec": 171,
+      "text": "وهي فمّا حوتة تغرق يا سي شلبة؟"
+    },
+    {
+      "end_sec": 182,
+      "speaker": "Slimen",
+      "start_sec": 175,
+      "text": "لا لا لا لا، اسمع، لا ماء ولا حتى شي، أرجع لبلاستك أرجع! أرجع!"
+    },
+    {
+      "end_sec": 190,
+      "speaker": "Sboui",
+      "start_sec": 182,
+      "text": "ريت سيدي خويا، كان ما صبّيتش عليه الماء، راهو ما قعدش بهداش!"
+    },
+    {
+      "end_sec": 198,
+      "speaker": "Slimen",
+      "start_sec": 190,
+      "text": "صحّيت يا سي الرجال ها! أيّا برّا، برّا أملأ هاك القمصان والمرّة هذيّة حطّو هنا فوق البيرو!"
+    },
+    {
+      "end_sec": 204,
+      "speaker": "Beji",
+      "start_sec": 200,
+      "text": "آه السبوعي لاباس؟ سمعنا حركة لداخل."
+    },
+    {
+      "end_sec": 218,
+      "speaker": "Sboui",
+      "start_sec": 204,
+      "text": "لاباس بجبوج، مشكلة صغيرة فضّيتها أنا. أيّا برّا ربي يشفّيك! اقصد اقصد حنوتك، أنا نمشي نملأ القمصان للمريض، قعد عليك! أوي أوي أوي، اش يلزّ!"
+    },
+    {
+      "end_sec": 236,
+      "speaker": "Azza",
+      "start_sec": 231,
+      "text": "آه، هاذوما متاع مدام حدّاد، آه؟"
+    },
+    {
+      "end_sec": 240,
+      "speaker": "Zina",
+      "start_sec": 236,
+      "text": "لا لا، عمك سالم الجاني هاذوكم."
+    },
+    {
+      "end_sec": 245,
+      "speaker": "Zina",
+      "start_sec": 242,
+      "text": "شكون؟"
+    },
+    {
+      "end_sec": 249,
+      "speaker": "Kalthoum",
+      "start_sec": 245,
+      "text": "كلثوم! كلثوم!"
+    },
+    {
+      "end_sec": 258,
+      "speaker": "Kalthoum",
+      "start_sec": 249,
+      "text": "ويشي! والله أنا رجليّا تقطّعت بحلّان الباب، وعلاش ما تخلوهش محلول؟ حنا في الحي متاعنا البيبان ديما محلولين ومستّر ربي!"
+    },
+    {
+      "end_sec": 261,
+      "speaker": "Fadhila",
+      "start_sec": 258,
+      "text": "انت منو؟"
+    },
+    {
+      "end_sec": 264,
+      "speaker": "Guest",
+      "start_sec": 261,
+      "text": "فوشيكا!"
+    },
+    {
+      "end_sec": 267,
+      "speaker": "Zina",
+      "start_sec": 264,
+      "text": "الحلو! أهلا كلثوم!"
+    },
+    {
+      "end_sec": 272,
+      "speaker": "Kalthoum",
+      "start_sec": 267,
+      "text": "مرحبا، مرحبا!"
+    },
+    {
+      "end_sec": 279,
+      "speaker": "Zina",
+      "start_sec": 273,
+      "text": "يعطيك يا فوشيكا، تقولش عليك marionnette هاربة من مسرح العرايس!"
+    },
+    {
+      "end_sec": 286,
+      "speaker": "Kalthoum",
+      "start_sec": 279,
+      "text": "علاش هكّة أختي زينة؟ ساعة أنا قلت الحلو تقليدي، نلبسولها لبسة تقليدية."
+    },
+    {
+      "end_sec": 293,
+      "speaker": "Fadhila",
+      "start_sec": 287,
+      "text": "وعلاش هكّة وليدي؟ تكبّش ساعتها ها اللبسة التقليدية حتى ولات كي عصفور بومزيّن."
+    },
+    {
+      "end_sec": 298,
+      "speaker": "Kalthoum",
+      "start_sec": 293,
+      "text": "الساع أنا ظهرتلي على مابهاها!"
+    },
+    {
+      "end_sec": 306,
+      "speaker": "Guest",
+      "start_sec": 298,
+      "text": "إيه! حتى قبيلة وأنا نشقّ الناصر على الموطور ولابس اللبسة هذيّة، الناس الكل قعدوا يغزرولي، معناتها عجبتهم!"
+    },
+    {
+      "end_sec": 313,
+      "speaker": "Fadhila",
+      "start_sec": 306,
+      "text": "باهتين في عجب ربي! أشكون ما يتلفتش كي يرى كراكوز هكّة متعدي قدامو!"
+    },
+    {
+      "end_sec": 320,
+      "speaker": "Zina",
+      "start_sec": 313,
+      "text": "Bon، هي كي تجي تشوف، مشقعبّة شوية، أما الفايدة مش كي تعجب، الفايدة كي تطرا."
+    },
+    {
+      "end_sec": 324,
+      "speaker": "Fadhila",
+      "start_sec": 320,
+      "text": "خايبة برشا بنيتي!"
+    },
+    {
+      "end_sec": 330,
+      "speaker": "Azza",
+      "start_sec": 324,
+      "text": "يا أمي فضيلة، رانا احنا ماناش نبيعوا في الحوايج، نبيعوا في الحلو، واحنا حتّينا اسمنا يتشهر حتى بحاجة مشقعبة."
+    },
+    {
+      "end_sec": 334,
+      "speaker": "Slimen",
+      "start_sec": 333,
+      "text": "أيّا تفضّل سي شلبة."
+    },
+    {
+      "end_sec": 337,
+      "speaker": "Patient",
+      "start_sec": 334,
+      "text": "بارك الله فيك."
+    },
+    {
+      "end_sec": 342,
+      "speaker": "Slimen",
+      "start_sec": 337,
+      "text": "أو كملنا موعدنا، السوق الجاي... إيه، نقصد الجمعة الداخلة."
+    },
+    {
+      "end_sec": 346,
+      "speaker": "Patient",
+      "start_sec": 342,
+      "text": "نعم؟ آه، باهي، باهي."
+    },
+    {
+      "end_sec": 351,
+      "speaker": "Slimen",
+      "start_sec": 346,
+      "text": "ومش كلامي تقيده على ظهر الحوتة ووب وتسيبها في البحر!"
+    },
+    {
+      "end_sec": 356,
+      "speaker": "Slimen",
+      "start_sec": 351,
+      "text": "أيواه، وما تسمعش كلام العباد، انت إنسان لاباس عليك، طبيعي مية في المية."
+    },
+    {
+      "end_sec": 360,
+      "speaker": "Slimen",
+      "start_sec": 356,
+      "text": "تبقى شنوة ساعة ساعة عندك هكّة تتزلبط شوية كي الحوتة، كي برشا ناس... في بالي، في بالي..."
+    }
+  ],
+  "scenes": [
+    {
+      "characters": [
+        "Slimen",
+        "Patient",
+        "Sboui"
+      ],
+      "end_sec": 137,
+      "location": "Slimen's clinic (office)",
+      "start_sec": 0,
+      "summary_en": "Slimen conducts a therapy session with Si Chelba, a patient who believes he is a fish and insists he cannot breathe out of water. When Si Chelba starts gasping for air, Slimen calls Sboui on the intercom to fetch water-filled flasks while warning him not to soak the desk, leading to absurd banter about syrup allergies and gills before Si Chelba tries to free the goldfish from Slimen's office aquarium.",
+      "summary_fr": "Slimen mène une séance de thérapie avec Si Chelba, un patient qui se prend pour un poisson et affirme manquer d'eau. Lorsque Si Chelba commence à suffoquer, Slimen appelle Sboui à l'interphone pour remplir des flacons d'eau, provoquant des échanges comiques sur une allergie au sirop avant que le patient ne tente de libérer les poissons rouges de l'aquarium du cabinet.",
+      "tags": [
+        "Slimen",
+        "Patient",
+        "Sboui",
+        "therapy session",
+        "aquarium",
+        "fish delusion",
+        "سليمان",
+        "السبوعي",
+        "شلبة",
+        "حوتة",
+        "cabinet",
+        "psychiatre",
+        "s7i7a wela le",
+        "Choufli Hal"
+      ],
+      "title_en": "Si Chelba's Fish Delusion Therapy & Aquarium Incident",
+      "title_fr": "Séance de thérapie de Si Chelba et incident de l'aquarium"
+    },
+    {
+      "characters": [
+        "Beji",
+        "Dalenda",
+        "Sboui",
+        "Slimen",
+        "Patient"
+      ],
+      "end_sec": 228,
+      "location": "Slimen's clinic (reception and office)",
+      "start_sec": 137,
+      "summary_en": "At the clinic reception, Beji checks in on Dalenda after she was upset earlier, then sees Sboui carrying a large amount of water and asks if he is thirsty. Sboui explains that Slimen has a patient who only breathes when wet, then bursts into the office and drenches Si Chelba, making the patient yell that the assistant is trying to drown him before Slimen sends Sboui back out to refill the flasks cleanly.",
+      "summary_fr": "À la réception du cabinet, Beji prend des nouvelles de Dalenda, puis croise Sboui portant beaucoup d'eau. Sboui explique qu'un patient ne respire que mouillé, entre dans le bureau et arrose Si Chelba qui crie qu'on veut le noyer, avant que Slimen ne renvoie Sboui remplir les flacons proprement.",
+      "tags": [
+        "Beji",
+        "Dalenda",
+        "Sboui",
+        "Slimen",
+        "Patient",
+        "splashing water",
+        "clinic reception",
+        "الباجي",
+        "دلندة",
+        "السبوعي",
+        "الماء",
+        "cabinet",
+        "arrosage",
+        "bejbej"
+      ],
+      "title_en": "Beji Checks on Dalenda & Sboui Drenches Si Chelba",
+      "title_fr": "Beji rassure Dalenda et Sboui arrose Si Chelba"
+    },
+    {
+      "characters": [
+        "Azza",
+        "Zina",
+        "Fadhila",
+        "Kalthoum",
+        "Guest"
+      ],
+      "end_sec": 333,
+      "location": "Slimen's house (living room)",
+      "start_sec": 228,
+      "summary_en": "At Slimen's house, Azza and Zina sort orders for traditional sweets before Kalthoum arrives with her delivery courier Fochika dressed in an outrageous traditional outfit. Zina, Fadhila, and Azza mock Fochika's marionette-like costume, though Fochika proudly claims people in Ennasr stared at him on his scooter, and Azza tells him to put Fadhila's name on the moped.",
+      "summary_fr": "Chez Slimen, Azza et Zina trient des commandes de pâtisseries traditionnelles lorsque Kalthoum arrive avec Fochika vêtu d'un costume traditionnel ridicule. Zina, Fadhila et Azza se moquent de sa tenue de marionnette, même si Fochika assure que les passants d'Ennasr l'ont admiré sur son scooter.",
+      "tags": [
+        "Kalthoum",
+        "Zina",
+        "Fadhila",
+        "Azza",
+        "Fochika",
+        "traditional sweets",
+        "costume comedy",
+        "كلثوم",
+        "فوشيكا",
+        "زينة",
+        "فضيلة",
+        "الحلو التقليدي",
+        "mobylette",
+        "marionnette"
+      ],
+      "title_en": "Kalthoum & Fochika's Traditional Costume Delivery at Slimen's House",
+      "title_fr": "Livraison en costume traditionnel de Kalthoum et Fochika chez Slimen"
+    },
+    {
+      "characters": [
+        "Slimen",
+        "Patient"
+      ],
+      "end_sec": 360,
+      "location": "Slimen's clinic (office)",
+      "start_sec": 333,
+      "summary_en": "Back at the clinic, Slimen wraps up Si Chelba's appointment and accidentally tells him to return next \"market\" before correcting himself to next week. Slimen playfully warns him not to write the advice on a fish's back and toss it into the sea, reassuring Si Chelba that he is completely normal aside from occasionally slipping around like a fish.",
+      "summary_fr": "De retour au cabinet, Slimen conclut la séance de Si Chelba et lui donne par lapsus rendez-vous au prochain « marché » avant de se corriger pour la semaine suivante. Il le taquine en lui conseillant de ne pas oublier ses paroles et le rassure en affirmant qu'il est tout à fait normal, mis à part quelques glissades de poisson.",
+      "tags": [
+        "Slimen",
+        "Patient",
+        "therapy wrap-up",
+        "next appointment",
+        "سليمان",
+        "شلبة",
+        "حوتة",
+        "rendez-vous",
+        "psychiatre",
+        "Choufli Hal"
+      ],
+      "title_en": "Slimen Wraps Up Si Chelba's Appointment with Reassuring Advice",
+      "title_fr": "Slimen clôt le rendez-vous de Si Chelba avec des conseils rassurants"
+    }
+  ]
+}

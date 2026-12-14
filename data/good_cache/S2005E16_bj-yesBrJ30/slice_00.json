@@ -1,0 +1,1244 @@
+{
+  "lines": [
+    {
+      "clean_text": "شوف، شوف، شوفلي حل، شوفلي حل، شوف، شوف.",
+      "id": 1,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "شوف، شوفلي حل، شوفلي حل، شوف، شوف، شوفلي.",
+      "id": 2,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "حل، شوفلي حل، شوف، شوف، شوفلي.",
+      "id": 3,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "حل.",
+      "id": 4,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "شوف، شوفلي حل، شوفلي حل.",
+      "id": 6,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "شوف، شوفلي حل، شوفلي حل.",
+      "id": 7,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "شوف، شوفلي حل، شوفلي حل، شوف، شوفلي.",
+      "id": 8,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "حل، شوف، شوف، شوفلي حل، شوفلي حل، شوف.",
+      "id": 10,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "شوف، شوف، شوفلي حل، شوفلي حل، شوف، شوف.",
+      "id": 11,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "شوفلي حل، شوفلي حل، شوف، شوف، شوفلي.",
+      "id": 12,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "حل، شوف، شوفلي حل، شوفلي حل.",
+      "id": 14,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "شوف، شوفلي حل، شوفلي حل.",
+      "id": 15,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "شوف، شوفلي حل، شوفلي حل، شوف، شوفلي.",
+      "id": 16,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "حل. سامعني؟ في أنا ليه...",
+      "id": 18,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "ليه.",
+      "id": 19,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "صباح الخير، صباح...",
+      "id": 20,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "الخير. اش بيك ما تردّش ولا باقي",
+      "id": 21,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "مبغّن؟ صباح الخير سيدي خويا!",
+      "id": 22,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "فلوسي؟",
+      "id": 23,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "صبحت تفضّح! مش قتلك المشاكل العائلية ما تجيبهاش",
+      "id": 24,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "للـ bureau؟ شكون عندو معايا rendez-vous؟",
+      "id": 25,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "وإلا علاش نخلّص فيك؟",
+      "id": 26,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "سيدي خويا، خدمة شكون",
+      "id": 27,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "هاذي؟",
+      "id": 28,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "خصّك...",
+      "id": 29,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "تتقلّق؟ أعطيني",
+      "id": 30,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "الـ fiche، نتفاهموا فيها هاذي بعد",
+      "id": 31,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "الخدمة! تفضّل سيدي، شكون عندو معايا rendez-vous؟",
+      "id": 32,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "أنت عندك rendez-vous معايا؟ شكون؟ أنا؟ جاي",
+      "id": 33,
+      "speaker": "Client"
+    },
+    {
+      "clean_text": "للعرافة. آه، مالا أنت! سامحني، أنا عندي معاك",
+      "id": 34,
+      "speaker": "Patient"
+    },
+    {
+      "clean_text": "rendez-vous. أهلاً بيك، تفضّل.",
+      "id": 35,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "تفضّل. لا لا لا، من هون، من",
+      "id": 36,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "هون.",
+      "id": 37,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "أمّا شنوّ هو عزّوش، اش بيك تدخل هكّا ما تصبّحش؟ يا",
+      "id": 38,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "خي متغشّشة فيّ وما تتكلّمش؟ الله غالب،",
+      "id": 39,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "صوتي هرب، هاك ترا رقبتي عريانة، لا حسّ ولا",
+      "id": 40,
+      "speaker": "Azza"
+    },
+    {
+      "clean_text": "خيالي. يا خي خذيت هواء على عظامي، حتى من",
+      "id": 41,
+      "speaker": "Azza"
+    },
+    {
+      "clean_text": "مفاصلي بردوا زادة. أه عادي. عزّوش، اش بيك قدّاش من مرّة",
+      "id": 42,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "باش نقعد نفسّرلك؟ اصبر بالضبط، ماني وعدتك دوب",
+      "id": 43,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "ما تجيني فلوسي... هاكو شقاشق، شقاشق!",
+      "id": 44,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "أمان، على خاطر سامحتك وما شدّيتش صحيح، ولّيت",
+      "id": 45,
+      "speaker": "Azza"
+    },
+    {
+      "clean_text": "تتخرّف في",
+      "id": 46,
+      "speaker": "Azza"
+    },
+    {
+      "clean_text": "جرتك؟ أنت عزّوش علاش تبدّلتِ؟ موش أحنا مخطوبين؟ أوّلاً",
+      "id": 47,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "هاو قلتها، مازلنا ما تخطبناش! ثانياً أنا ما",
+      "id": 48,
+      "speaker": "Azza"
+    },
+    {
+      "clean_text": "تبدّلتش، أنت ظهرتلي ما عادش نافع! بالعكس، بالعكس،",
+      "id": 49,
+      "speaker": "Azza"
+    },
+    {
+      "clean_text": "موش",
+      "id": 50,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "مانيش نافع، ومازلت نافع! أمّا أنتِ منصف كلّ",
+      "id": 51,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "حدّ على روحو. فهمتها هاذي ولا نزيد نوخّر",
+      "id": 52,
+      "speaker": "Azza"
+    },
+    {
+      "clean_text": "الخطبة جمعتين؟ فمّاش ما تدخل",
+      "id": 53,
+      "speaker": "Azza"
+    },
+    {
+      "clean_text": "لبقعتك يا سي جلّول!",
+      "id": 54,
+      "speaker": "Azza"
+    },
+    {
+      "clean_text": "تبعني.",
+      "id": 55,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "من وقتاش عندك ها الـ tic هذايا، ها التشنّج العصبي؟",
+      "id": 56,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "توّا... توّا...",
+      "id": 57,
+      "speaker": "Patient"
+    },
+    {
+      "clean_text": "توّا شهرين، شهرين، شهرين. ومن شهرين لتالي، juste",
+      "id": 58,
+      "speaker": "Patient"
+    },
+    {
+      "clean_text": "قبل ما يجيك ها الـ tic هذايا، عشت في حالة",
+      "id": 59,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "استثنائية هكا، مثلاً choc، ريت شي حاجة قوية",
+      "id": 60,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "ياسر وما نجمتش تردّ الفعل؟",
+      "id": 61,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "آه...",
+      "id": 62,
+      "speaker": "Patient"
+    },
+    {
+      "clean_text": "لا، ما تتفكّرش؟ لا ما تفكّرش. وكيفاش فقت بروحك",
+      "id": 63,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "عندك ها الـ tic هذايا؟",
+      "id": 64,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "حياتي، حياتي...",
+      "id": 65,
+      "speaker": "Patient"
+    },
+    {
+      "clean_text": "تبدّلت! في الشارع يغزرولي، وين؟ في الحومة",
+      "id": 66,
+      "speaker": "Patient"
+    },
+    {
+      "clean_text": "يضحكوا عليّ، في",
+      "id": 67,
+      "speaker": "Patient"
+    },
+    {
+      "clean_text": "الخدمة يتغامزوا ورا ظهري، في داري مرتي",
+      "id": 68,
+      "speaker": "Patient"
+    },
+    {
+      "clean_text": "قريب باش تقطّع شعرها، بعداللي",
+      "id": 69,
+      "speaker": "Patient"
+    },
+    {
+      "clean_text": "ولّت كيفي! شنوّ كيفك؟ مرتك ولّت عندها tic؟",
+      "id": 70,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "عدّيتها، عدّيتها! إي، ولّينا ما عادش نجموا نخرجوا",
+      "id": 71,
+      "speaker": "Patient"
+    },
+    {
+      "clean_text": "للشارع منهم! مرّة راجل شايب وعزوزة قعدوا",
+      "id": 72,
+      "speaker": "Patient"
+    },
+    {
+      "clean_text": "يغزرولنا ويش... يش... يشمتوا",
+      "id": 73,
+      "speaker": "Patient"
+    },
+    {
+      "clean_text": "فينا برشا. شوف، أنا الحقيقة اليوم ما نجمش",
+      "id": 74,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "نقدّم معاك أكثر، باش نبعثك لطبيب أعصاب زميلي",
+      "id": 75,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "باش يشخّص الحالة متاعك ويعمل",
+      "id": 76,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "الـ diagnostic متاعو. يا خي، يا خي أنا شكون",
+      "id": 77,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "اللي",
+      "id": 78,
+      "speaker": "Patient"
+    },
+    {
+      "clean_text": "بعثني؟ سي المناعي هو اللي بعثني، وعاطيني جواب!",
+      "id": 79,
+      "speaker": "Patient"
+    },
+    {
+      "clean_text": "جواب؟ إي، وينو الجواب؟",
+      "id": 80,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "آه، عند الفرملي... لا، في الدار! شنوّ في",
+      "id": 81,
+      "speaker": "Patient"
+    },
+    {
+      "clean_text": "الدار؟!",
+      "id": 82,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "برّي! أمي فضيلة، مرحبا، على الخطبة السعيدة! يعيشك.",
+      "id": 83,
+      "speaker": "Azza"
+    },
+    {
+      "clean_text": "اسمعني، بكري وأنا ننظّم في الماريو متاع",
+      "id": 84,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "الكوجينة، لقيتلك الطبلية هاذي جديدة، خوذ",
+      "id": 85,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "البسها، تقول عليها مش ملبوسة!",
+      "id": 86,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "ربّي يفضّلك يا أمي فضيلة، ياسر مزيانة، صحّة",
+      "id": 87,
+      "speaker": "Azza"
+    },
+    {
+      "clean_text": "وفرحة! إي فيك، راك بنتي بالفم والملاء، وهذا",
+      "id": 88,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "بخور لنهار الخطبة، ما نحبّش تحطّلي من بخور",
+      "id": 89,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "ننّتك، قلبي ما يقرّش عليه، تقول عليه لبان! بسم",
+      "id": 90,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "الله! سلامة خويا، حبّس علينا العقل",
+      "id": 91,
+      "speaker": "Janet"
+    },
+    {
+      "clean_text": "والدنيا! فضيلة، مرحبا بيك، تفضّلي معايا لالّة.",
+      "id": 92,
+      "speaker": "Janet"
+    },
+    {
+      "clean_text": "لا، وراس أختي، مزروبة، الفطور على الغاز",
+      "id": 93,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "خلّيتو. ننّة، شوف أمي فضيلة اش جابتلي! شفت ما",
+      "id": 94,
+      "speaker": "Azza"
+    },
+    {
+      "clean_text": "أحلاها هاذي! يعطيها الصحّة، يا خي مزية؟ يا",
+      "id": 95,
+      "speaker": "Azza"
+    },
+    {
+      "clean_text": "شومي، راهي عزّة بنتي! ربّي يفضّلك يا أمي",
+      "id": 96,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "فضيلة الغالية. أي اسمع، باش ننبّه عليك، ما",
+      "id": 97,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "عادش نحبّك تعيّطيلي أمي فضيلة، عود عيّطيلي أمي حاف!",
+      "id": 98,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "أيا، ربّي يعينك أختي جنات، وأنتِ شوية آخر",
+      "id": 99,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "تعدّالي نذوّقك من فطورنا. يعيشك يا أمي فضيلة.",
+      "id": 100,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "يلّا نمشي نجيب الـ client اللي من بعدو، قبل ما",
+      "id": 101,
+      "speaker": "Janet"
+    },
+    {
+      "clean_text": "تمشي، حتى أنا ما عادش نحبّك تعيّطيلي ننّة، واه؟",
+      "id": 102,
+      "speaker": "Janet"
+    },
+    {
+      "clean_text": "نعود نعيّطلك جنات هكا؟ جنات؟ الحشمة والقدر!",
+      "id": 103,
+      "speaker": "Azza"
+    },
+    {
+      "clean_text": "حتى أنا نحبّك تعود تعيّطيلي أمي جنات، وقدّام",
+      "id": 104,
+      "speaker": "Janet"
+    },
+    {
+      "clean_text": "العباد أمي حاف! باهي، يا أمي",
+      "id": 105,
+      "speaker": "Janet"
+    },
+    {
+      "clean_text": "فضيلة، أمي، أمي، أمي جنات... اش بيك تفغّل؟ حتى هاذي",
+      "id": 106,
+      "speaker": "Azza"
+    },
+    {
+      "clean_text": "صعبت عليك؟",
+      "id": 107,
+      "speaker": "Janet"
+    },
+    {
+      "clean_text": "لا، شي نهار ولا اثنين ونستانس",
+      "id": 108,
+      "speaker": "Azza"
+    },
+    {
+      "clean_text": "بالكلّ.",
+      "id": 109,
+      "speaker": "Azza"
+    },
+    {
+      "clean_text": "أيا سي سفيان، وما تنساش المرّة الجاية",
+      "id": 110,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "تجيبلي الجواب متاع طبيب الأعصاب، وقتاش تحبّ؟",
+      "id": 111,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "حتى لغدوة، نلقاه هنا؟ بارك الله فيك docteur.",
+      "id": 112,
+      "speaker": "Patient"
+    },
+    {
+      "clean_text": "وآه سي سفيان!",
+      "id": 113,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "سفيان!",
+      "id": 114,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "المرّة الجاية ثبّت مليح وحلّ عينيك، عندك",
+      "id": 115,
+      "speaker": "Guest"
+    },
+    {
+      "clean_text": "الحقّ. Madame، madame، برّبي",
+      "id": 116,
+      "speaker": "Patient"
+    },
+    {
+      "clean_text": "سامحيني! اش بيك يا راجل، ماكش لاباس أنت؟",
+      "id": 117,
+      "speaker": "Guest"
+    },
+    {
+      "clean_text": "Madame! يا ولدي، أنا قدّ أمّك، هذا...",
+      "id": 118,
+      "speaker": "Guest"
+    },
+    {
+      "clean_text": "أنت...",
+      "id": 119,
+      "speaker": "Guest"
+    },
+    {
+      "clean_text": "يا قليل الحياء يا ولدي، يزّي يا ولدي! شنوّ هذا يا سي الباجي؟",
+      "id": 120,
+      "speaker": "Guest"
+    },
+    {
+      "clean_text": "يا سي الباجي، ابعدو عليّ، ما تمسّنيش يا",
+      "id": 121,
+      "speaker": "Guest"
+    },
+    {
+      "clean_text": "سي الباجي، يا...",
+      "id": 122,
+      "speaker": "Guest"
+    },
+    {
+      "clean_text": "سيدي، آش عملّك؟ اش عملي؟ زدم فيّ ويغمز ويغزر ويحرّش!",
+      "id": 123,
+      "speaker": "Beji"
+    },
+    {
+      "clean_text": "اسمع، اعطيني خطّيني!",
+      "id": 124,
+      "speaker": "Guest"
+    },
+    {
+      "clean_text": "مريض!",
+      "id": 125,
+      "speaker": "Patient"
+    },
+    {
+      "clean_text": "مريض؟ تفلفل، يرحم والديك!",
+      "id": 126,
+      "speaker": "Beji"
+    },
+    {
+      "clean_text": "امشي!",
+      "id": 127,
+      "speaker": "Beji"
+    },
+    {
+      "clean_text": "روّح!",
+      "id": 128,
+      "speaker": "Beji"
+    },
+    {
+      "clean_text": "Madame!",
+      "id": 129,
+      "speaker": "Beji"
+    },
+    {
+      "clean_text": "يعيشك، جاب ربّي مازالوا رجال كيفك، أنا في",
+      "id": 130,
+      "speaker": "Guest"
+    },
+    {
+      "clean_text": "بالي",
+      "id": 131,
+      "speaker": "Guest"
+    },
+    {
+      "clean_text": "انقرضوا. العفو، العفو يا madame،",
+      "id": 132,
+      "speaker": "Beji"
+    },
+    {
+      "clean_text": "العفو، نهزّ معاك نعاونك، ما تتعبش روحك. يعيشك، نس...",
+      "id": 133,
+      "speaker": "Beji"
+    },
+    {
+      "clean_text": "نوصّلكشي، يا حرّة؟",
+      "id": 134,
+      "speaker": "Beji"
+    },
+    {
+      "clean_text": "يا حرّة، نعمل طلّة ونرجعلك. مرحبا",
+      "id": 135,
+      "speaker": "Beji"
+    },
+    {
+      "clean_text": "بك. نرجعلك، لازم",
+      "id": 136,
+      "speaker": "Beji"
+    },
+    {
+      "clean_text": "نرجعلك.",
+      "id": 137,
+      "speaker": "Beji"
+    },
+    {
+      "clean_text": "أهلاً أختي فضيلة، صباح الخير، صباح الورد",
+      "id": 139,
+      "speaker": "Guest"
+    },
+    {
+      "clean_text": "والياسمين! وقدّاش توحّشتك، وقدّاش أنا فرحانة",
+      "id": 140,
+      "speaker": "Guest"
+    },
+    {
+      "clean_text": "اليوم، هاك ما بطّيتش في بلاد الرومي، ما خلّاناش",
+      "id": 141,
+      "speaker": "Guest"
+    },
+    {
+      "clean_text": "الوقت نحسّوا، على",
+      "id": 142,
+      "speaker": "Guest"
+    },
+    {
+      "clean_text": "الأقل نموتوا عزيزين هوني! على السلامة ماما!",
+      "id": 143,
+      "speaker": "Zina"
+    },
+    {
+      "clean_text": "قلتلهم نحبّها تكون في الخدمة، تفضّل ماما، تفضّل.",
+      "id": 144,
+      "speaker": "Zina"
+    },
+    {
+      "clean_text": "Ça va؟",
+      "id": 145,
+      "speaker": "Zina"
+    },
+    {
+      "clean_text": "توحّشتك! ها لا باس، ça va. الـ voyage أ نقولّك الحقّ،",
+      "id": 146,
+      "speaker": "Guest"
+    },
+    {
+      "clean_text": "الحقّ قلقت، فدّيت! الـ croisière الكلّها موش متاعنا...",
+      "id": 147,
+      "speaker": "Guest"
+    },
+    {
+      "clean_text": "الهدوء والسكوت ومكدّة، تعرفني نحبّ الجوّ",
+      "id": 148,
+      "speaker": "Guest"
+    },
+    {
+      "clean_text": "ونحبّ الحركة، مادام بدني en forme، أختي",
+      "id": 149,
+      "speaker": "Guest"
+    },
+    {
+      "clean_text": "فضيلة! تحبّ ننصحك؟ مادام بدنك en forme، امشي",
+      "id": 150,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "اعمل",
+      "id": 151,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "عُمرة!",
+      "id": 152,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "والكعبة...",
+      "id": 153,
+      "speaker": "Guest"
+    },
+    {
+      "clean_text": "فيها البركة!",
+      "id": 154,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "يعيّشك أمي فضيلة، حبّيتك في حاجة",
+      "id": 155,
+      "speaker": "Guest"
+    },
+    {
+      "clean_text": "وسلامتك، فضيلة، قلتلك جيتك في موضوع صغير...",
+      "id": 156,
+      "speaker": "Guest"
+    },
+    {
+      "clean_text": "يعيشك؟",
+      "id": 157,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "نحبّك تسلّفني شوية فلوس، نرجّعهملك. فلوس؟!",
+      "id": 158,
+      "speaker": "Guest"
+    },
+    {
+      "clean_text": "آه، تعرف، روّحت من الـ croisière",
+      "id": 159,
+      "speaker": "Guest"
+    },
+    {
+      "clean_text": "حساباتي... أمي، أمي!",
+      "id": 160,
+      "speaker": "Zina"
+    },
+    {
+      "clean_text": "أمي!",
+      "id": 161,
+      "speaker": "Zina"
+    },
+    {
+      "clean_text": "اسكتي، خلّي من بعد يا زينة،",
+      "id": 162,
+      "speaker": "Guest"
+    },
+    {
+      "clean_text": "نحكيلك بعد.",
+      "id": 163,
+      "speaker": "Guest"
+    },
+    {
+      "clean_text": "أمي فضيلة، شفت قدّاش طلعت عليّ",
+      "id": 164,
+      "speaker": "Azza"
+    },
+    {
+      "clean_text": "الطبلية؟ صحّة، صحّة، إن شاء الله مبروكة، تلبس",
+      "id": 165,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "وتقطّع! أيا عزّوز، سلّم على طاطا دوجة. طاطا دوجة،",
+      "id": 166,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "مرحبا بيك يا بنتي، شنوّ أحوالك؟ يعيشك، يعيشك، شنوّ أحوالك",
+      "id": 167,
+      "speaker": "Guest"
+    },
+    {
+      "clean_text": "طاطا زينب؟ يعيشك... شنوّة هاذي طاطا زينب؟ زينب حاف!",
+      "id": 168,
+      "speaker": "Zina"
+    },
+    {
+      "clean_text": "أنتوما سلايف بعدها!",
+      "id": 169,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "ياخي ما بطّيتش في السفر؟ ما بطّيتش، على خاطر نحبّ",
+      "id": 170,
+      "speaker": "Guest"
+    },
+    {
+      "clean_text": "نخلط في خطبتك! ثبّت روحك عاد، رجعتِ على",
+      "id": 171,
+      "speaker": "Zina"
+    },
+    {
+      "clean_text": "خاطر الخطبة ولا على خاطر قلقتِ؟ على خاطر",
+      "id": 172,
+      "speaker": "Guest"
+    },
+    {
+      "clean_text": "قلقت، وعلى خاطر الخطبة زادة. أختي فضيلة، ما",
+      "id": 173,
+      "speaker": "Guest"
+    },
+    {
+      "clean_text": "قالولكش الخطبة",
+      "id": 174,
+      "speaker": "Guest"
+    },
+    {
+      "clean_text": "تؤخّرت؟ علاش تؤخّر؟ يا خي، باش نحكيلها من غبار",
+      "id": 175,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "الثنية؟ ما تقوليش زادة السبوعي مازال يخمّم!",
+      "id": 176,
+      "speaker": "Guest"
+    },
+    {
+      "clean_text": "لا، هو مسكين يستنّى في الخطبة بالريق الناشف،",
+      "id": 177,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "أمّا خوه بعد ما وعدو بالفرح، رخّ بيه! الله",
+      "id": 178,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "يسامح اللي كان",
+      "id": 179,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "السبب! الخطبة تأجّلت على خاطر خال عزّة ما",
+      "id": 180,
+      "speaker": "Zina"
+    },
+    {
+      "clean_text": "ينجّمش يجي الأحد هذا، وزيد السبوعي مش حاضر،",
+      "id": 181,
+      "speaker": "Zina"
+    },
+    {
+      "clean_text": "يحبّ يشري صياغة لأختي عزّة، وهو لقاهم فلوسو",
+      "id": 182,
+      "speaker": "Zina"
+    },
+    {
+      "clean_text": "باش يشري الصياغة؟ ما تشراو بيهم شقاشق يا",
+      "id": 183,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "عالم! يتباعوا ولا يقعدوا مكدّسين غادي! مالا",
+      "id": 184,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "الخطبة مش نهار الأحد هذا؟ Dommage! ماما، قال",
+      "id": 185,
+      "speaker": "Guest"
+    },
+    {
+      "clean_text": "سي سليمان علّه فيها خيرة. على خاطرني ماخذة",
+      "id": 186,
+      "speaker": "Zina"
+    },
+    {
+      "clean_text": "rendez-vous من عند شوشو، لين ريقي شاح. شكون",
+      "id": 187,
+      "speaker": "Azza"
+    },
+    {
+      "clean_text": "شوشو؟ خيّاطة هاذي، عمرك ما سمعتِ بشوشو؟",
+      "id": 188,
+      "speaker": "Azza"
+    },
+    {
+      "clean_text": "شوشو في تونس، عندها ساعات",
+      "id": 189,
+      "speaker": "Azza"
+    },
+    {
+      "clean_text": "تغزل وساعات تتعطّل. قلتلي، أختي فضيلة...",
+      "id": 190,
+      "speaker": "Guest"
+    },
+    {
+      "clean_text": "لا، مش عليك، عزّة، نعطيك",
+      "id": 191,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "قضيتك. أمي، وين ماشية؟ يا خي مروّحة؟ لا، لا،",
+      "id": 192,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "عندي الـ portable تحسّو، نحبّ نهزّو لسي",
+      "id": 193,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "الباجي يشوفهولي ونجي.",
+      "id": 194,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "شهية طيّبة زينب، شهية طيّبة أختي",
+      "id": 195,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "عزّة. برّبي يا أمي",
+      "id": 196,
+      "speaker": "Zina"
+    },
+    {
+      "clean_text": "فضيلة، اللي لابستها عزّة مش",
+      "id": 197,
+      "speaker": "Zina"
+    },
+    {
+      "clean_text": "طبليتي؟!",
+      "id": 198,
+      "speaker": "Zina"
+    },
+    {
+      "clean_text": "ما نتفكّرش، أنا لقيتها محشية في قاع الماريو!",
+      "id": 199,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "أعطيتها خير وإلا ملوّحة غادي! عجب! يا خي عمرك ما",
+      "id": 200,
+      "speaker": "Zina"
+    },
+    {
+      "clean_text": "شفتني لابستها؟ عجب، وأنتِ عمرك دخلتِ",
+      "id": 201,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "للكوجينة حتى نشوفك",
+      "id": 202,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "لابستها؟ تفضّل.",
+      "id": 203,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "اش بيك، برّبي قلّي، يا خي مقرّف على الخدمة ولا",
+      "id": 204,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "شنوّ هاذيا؟ شكون قالّك؟ ريت... هاذم خدمة الكلّ.",
+      "id": 205,
+      "speaker": "Unknown"
+    }
+  ],
+  "scenes": [
+    {
+      "characters": [
+        "Unknown"
+      ],
+      "end_sec": 147,
+      "location": "Opening Credits",
+      "start_sec": 10,
+      "summary_en": "The opening theme song and title sequence for Choufli Hal (S2005E16) plays, repeating the iconic chorus \"Choufli Hal\".",
+      "summary_fr": "Le générique d'ouverture de Choufli Hal (S2005E16) retentit avec son refrain emblématique « Choufli Hal ».",
+      "tags": [
+        "Choufli Hal",
+        "opening theme",
+        "générique",
+        "شوفلي حل",
+        "شارة البداية",
+        "choufli hal generique",
+        "Tunisian sitcom",
+        "sitcom tunisienne"
+      ],
+      "title_en": "Opening Theme Song (Choufli Hal)",
+      "title_fr": "Générique d'ouverture (Choufli Hal)"
+    },
+    {
+      "characters": [
+        "Slimen",
+        "Sboui",
+        "Client",
+        "Patient"
+      ],
+      "end_sec": 238,
+      "location": "Slimen's Clinic Waiting Room",
+      "start_sec": 162,
+      "summary_en": "Sboui greets Slimen at the clinic and asks about the money Slimen owes him, complaining that Slimen is ignoring him. Slimen scolds Sboui for bringing family issues to the bureau, asks for the patient fiche, and calls in the next appointment, directing a confused visitor looking for Janet the fortune teller and his patient Soufiane to the right door.",
+      "summary_fr": "Sboui accueille Slimen au cabinet et lui réclame son argent, se plaignant d'être ignoré. Slimen le réprimande de mêler les affaires familiales au bureau, réclame la fiche et appelle le rendez-vous suivant, orientant un visiteur cherchant la voyante Janet et son patient Soufiane vers la bonne porte.",
+      "tags": [
+        "Slimen",
+        "Sboui",
+        "clinic",
+        "rendez-vous",
+        "bureau",
+        "money dispute",
+        "سليمان",
+        "السبوعي",
+        "العيادة",
+        "العرافة",
+        "choufli hal cabinet",
+        "flous"
+      ],
+      "title_en": "Slimen Scolds Sboui Over Money Talk and Greets Patients",
+      "title_fr": "Slimen réprimande Sboui pour ses histoires d'argent et reçoit ses patients"
+    },
+    {
+      "characters": [
+        "Sboui",
+        "Azza"
+      ],
+      "end_sec": 308,
+      "location": "Slimen's Clinic Waiting Room",
+      "start_sec": 242,
+      "summary_en": "Azza arrives at the waiting room with a cold and a lost voice, upset with Sboui over their delayed engagement and the fact that Slimen spent Sboui's money on knick-knacks (shqasheq). Sboui defends himself, insisting they are engaged and he will pay once he gets his money back, while Azza threatens to push their engagement back by two more weeks.",
+      "summary_fr": "Azza arrive dans la salle d'attente enrhumée et aphone, furieuse contre Sboui à cause du retard de leurs fiançailles et de l'argent dépensé par Slimen en bricoles. Sboui se défend en promettant de tout régler dès qu'il récupérera son argent, tandis qu'Azza menace de reporter les fiançailles de deux semaines supplémentaires.",
+      "tags": [
+        "Sboui",
+        "Azza",
+        "engagement",
+        "fiançailles",
+        "shqasheq",
+        "money",
+        "السبوعي",
+        "عزة",
+        "الخطبة",
+        "شقاشق",
+        "khotba",
+        "3azza"
+      ],
+      "title_en": "Sboui and Azza Argue Over Money and Their Engagement",
+      "title_fr": "Dispute entre Sboui et Azza au sujet de l'argent et des fiançailles"
+    },
+    {
+      "characters": [
+        "Slimen",
+        "Patient"
+      ],
+      "end_sec": 431,
+      "location": "Slimen's Clinic Office (Cabinet)",
+      "start_sec": 328,
+      "summary_en": "Inside his cabinet, Slimen examines patient Soufiane, who developed a sudden nervous tic (winking and twitching) two months ago that has made him a laughingstock in his neighborhood and even spread to his wife. Slimen tries to refer him to a neurologist colleague for a diagnostic, only to learn a neurologist already referred Soufiane with a medical letter he forgot at home or with the nurse.",
+      "summary_fr": "Dans son cabinet, Slimen consulte Soufiane, un patient atteint depuis deux mois d'un tic nerveux soudain qui fait rire le quartier et qu'il a même transmis à sa femme. Slimen veut l'orienter vers un confrère neurologue pour un diagnostic, mais découvre qu'un neurologue l'avait déjà envoyé avec une lettre oubliée chez lui ou chez l'infirmier.",
+      "tags": [
+        "Slimen",
+        "Patient",
+        "nervous tic",
+        "neurologist",
+        "diagnostic",
+        "cabinet",
+        "سليمان",
+        "تشنج عصبي",
+        "طبيب أعصاب",
+        "تيك",
+        "psychanalyse",
+        "choufli hal tic"
+      ],
+      "title_en": "Slimen Treats Soufiane for His Contagious Nervous Tic",
+      "title_fr": "Slimen consulte Soufiane pour son tic nerveux contagieux"
+    },
+    {
+      "characters": [
+        "Fadhila",
+        "Azza",
+        "Janet"
+      ],
+      "end_sec": 545,
+      "location": "Janet's Apartment / Salon",
+      "start_sec": 435,
+      "summary_en": "Fadhila visits Azza at Janet's place, gifting her a kitchen apron (tabliya) she found in the closet and incense for the engagement while insulting Janet's incense. Fadhila insists Azza drop \"Fadhila\" and call her simply \"Omi,\" prompting a competitive Janet to demand Azza stop calling her \"Nanna\" and call her \"Omi\" in public too, leaving Azza completely tongue-tied.",
+      "summary_fr": "Fadhila rend visite à Azza chez Janet et lui offre un tablier trouvé dans le placard ainsi que de l'encens pour les fiançailles, tout en critiquant l'encens de Janet. Fadhila exige qu'Azza l'appelle simplement « Omi », ce qui pousse Janet à exiger à son tour d'être appelée « Omi » devant les gens plutôt que « Nanna », embrouillant complètement Azza.",
+      "tags": [
+        "Fadhila",
+        "Janet",
+        "Azza",
+        "apron",
+        "incense",
+        "tablier",
+        "فضيلة",
+        "جنات",
+        "عزة",
+        "طبلية",
+        "بخور",
+        "omi 7af"
+      ],
+      "title_en": "Fadhila Gifts Azza an Apron and Competes With Janet Over Titles",
+      "title_fr": "Fadhila offre un tablier à Azza et rivalise avec Janet sur leurs surnoms"
+    },
+    {
+      "characters": [
+        "Slimen",
+        "Patient"
+      ],
+      "end_sec": 568,
+      "location": "Slimen's Clinic Office (Cabinet)",
+      "start_sec": 547,
+      "summary_en": "Back in Slimen's cabinet, Slimen wraps up the session and reminds Soufiane to bring the neurologist's referral letter on his next visit. Soufiane thanks Slimen and promises to bring it by the next day.",
+      "summary_fr": "De retour dans son cabinet, Slimen conclut la séance en rappelant à Soufiane d'apporter le compte-rendu du neurologue la prochaine fois. Soufiane remercie le docteur et promet de revenir dès le lendemain avec le document.",
+      "tags": [
+        "Slimen",
+        "Patient",
+        "docteur",
+        "neurologist letter",
+        "cabinet",
+        "سليمان",
+        "سفيان",
+        "طبيب الأعصاب",
+        "choufli hal docteur"
+      ],
+      "title_en": "Slimen Concludes Soufiane's Consultation",
+      "title_fr": "Slimen conclut la consultation de Soufiane"
+    },
+    {
+      "characters": [
+        "Patient",
+        "Guest",
+        "Beji"
+      ],
+      "end_sec": 687,
+      "location": "Building Hallway / Entrance",
+      "start_sec": 582,
+      "summary_en": "Leaving the clinic, Soufiane bumps into a woman and his involuntary winking tic convinces her that he is shamelessly flirting with and harassing her. Handyman Beji steps in to defend the woman, chases Soufiane away, and gallantly offers to carry her bags and check back on her later.",
+      "summary_fr": "En sortant du cabinet, Soufiane bouscule une femme et son tic de clignement d'œil involontaire lui fait croire qu'il la drague effrontément. Le bricoleur Beji intervient pour la défendre, chasse Soufiane et se montre très galant en lui proposant de porter ses affaires et de repasser la voir.",
+      "tags": [
+        "Beji",
+        "Patient",
+        "Guest",
+        "winking tic",
+        "harassment misunderstanding",
+        "الباجي",
+        "الباجي ماتريكس",
+        "يغمز",
+        "تفلفل",
+        "beji matrix",
+        "galanterie"
+      ],
+      "title_en": "Beji Defends a Woman From Soufiane's Winking Tic",
+      "title_fr": "Beji défend une femme face au tic de clignement de Soufiane"
+    },
+    {
+      "characters": [
+        "Guest",
+        "Fadhila",
+        "Zina",
+        "Azza"
+      ],
+      "end_sec": 981,
+      "location": "Slimen's House",
+      "start_sec": 698,
+      "summary_en": "Zina's mother Douja returns early from a dull cruise (croisière) and quietly asks Fadhila for a loan because she ran out of money, while Fadhila advises her to go on Umrah instead. Azza arrives wearing the gifted apron and learns her engagement is delayed due to her uncle's absence and Slimen spending Sboui's money on antiques; Fadhila leaves to have Beji fix her portable phone, and Zina angrily spots her own missing kitchen apron on Azza, sparking a sharp roast from Fadhila.",
+      "summary_fr": "Douja, la mère de Zina, rentre d'une croisière ennuyeuse et demande discrètement de l'argent à Fadhila, qui lui conseille plutôt de faire une Omra. Azza arrive avec le tablier offert et apprend que ses fiançailles sont reportées à cause de l'absence de son oncle et des achats d'antiquités de Slimen ; Fadhila part faire réparer son portable par Beji, tandis que Zina reconnaît son propre tablier sur Azza et s'attire une réplique cinglante de Fadhila.",
+      "tags": [
+        "Zina",
+        "Fadhila",
+        "Azza",
+        "Guest",
+        "Douja",
+        "croisière",
+        "loan",
+        "apron",
+        "portable phone",
+        "Beji",
+        "زينة",
+        "فضيلة",
+        "طبلية",
+        "دوجة",
+        "الباجي"
+      ],
+      "title_en": "Douja Returns From Her Cruise and Zina Recognizes Her Apron on Azza",
+      "title_fr": "Douja rentre de croisière et Zina reconnaît son tablier sur Azza"
+    },
+    {
+      "characters": [
+        "Unknown"
+      ],
+      "end_sec": 995,
+      "location": "Unknown",
+      "start_sec": 983,
+      "summary_en": "A new scene opens at the very end of the slice with an argument questioning someone's attitude toward work before cutting off.",
+      "summary_fr": "Une nouvelle scène s'ouvre à la fin de l'extrait avec une remarque sur le comportement au travail avant la coupure.",
+      "tags": [
+        "work dispute",
+        "transition",
+        "الخدمة",
+        "شوفلي حل",
+        "choufli hal",
+        "travail",
+        "slice end",
+        "dialogue"
+      ],
+      "title_en": "Scene Transition: Remarks About Work",
+      "title_fr": "Transition de scène : remarques sur le travail"
+    }
+  ]
+}

@@ -1,0 +1,572 @@
+{
+  "lines": [
+    {
+      "end_sec": 8,
+      "speaker": "Janet",
+      "start_sec": 5,
+      "text": "يا ولد، خوك هوني؟"
+    },
+    {
+      "end_sec": 13,
+      "speaker": "Sboui",
+      "start_sec": 8,
+      "text": "آه شكون خويا؟ آه سيدي خويا، إيه أوكا في الـ bureau داخل."
+    },
+    {
+      "end_sec": 17,
+      "speaker": "Janet",
+      "start_sec": 13,
+      "text": "شنو هو باقي ينش في الذبان كيف العادة؟"
+    },
+    {
+      "end_sec": 21,
+      "speaker": "Sboui",
+      "start_sec": 17,
+      "text": "لا لا، حتى الذبان ما خذاش rendez-vous اليوم."
+    },
+    {
+      "end_sec": 24,
+      "speaker": "Janet",
+      "start_sec": 21,
+      "text": "هاني دخلت له."
+    },
+    {
+      "end_sec": 29,
+      "speaker": "Slimen",
+      "start_sec": 24,
+      "text": "شكون؟ آش بيك يا madame جنات ماو لاباس داخلة عليا هكا؟"
+    },
+    {
+      "end_sec": 31,
+      "speaker": "Janet",
+      "start_sec": 29,
+      "text": "شبيك تفجعت؟"
+    },
+    {
+      "end_sec": 37,
+      "speaker": "Slimen",
+      "start_sec": 31,
+      "text": "لا على خاطر كنت غاطس نخمم شنيا المصيبة اللي باش تهبط عليا على الصباح، هكاك وسيادتك دخلت."
+    },
+    {
+      "end_sec": 41,
+      "speaker": "Janet",
+      "start_sec": 37,
+      "text": "بالحق؟ قالولي أمورك موش ماشية مليح هالأيامات."
+    },
+    {
+      "end_sec": 44,
+      "speaker": "Slimen",
+      "start_sec": 41,
+      "text": "علاه يا لالة؟ ناوية تنقص لي في الكراء؟"
+    },
+    {
+      "end_sec": 49,
+      "speaker": "Janet",
+      "start_sec": 44,
+      "text": "هكا سي سليمان، هكا تنبز فيا؟ تقولش عليك تعرفني م البارح؟ تي عشرة يا راجل، عشرة رانا!"
+    },
+    {
+      "end_sec": 55,
+      "speaker": "Slimen",
+      "start_sec": 49,
+      "text": "لا على خاطر جيانك بيدك راس الشهر فيه إنّ، يا إما زيادة في الكراء وإلا طلعة جديدة."
+    },
+    {
+      "end_sec": 60,
+      "speaker": "Janet",
+      "start_sec": 55,
+      "text": "قليتي زادة وليت تقرا في الفنجال وتشوف الكارطة كيفي؟"
+    },
+    {
+      "end_sec": 65,
+      "speaker": "Slimen",
+      "start_sec": 60,
+      "text": "لا يا لالة نعلمك رسمياً، اللي العلم متاعك ما قريتوش أنا، أما قريت عليه."
+    },
+    {
+      "end_sec": 70,
+      "speaker": "Janet",
+      "start_sec": 65,
+      "text": "إمالا قلبك كبيرك، على خاطر فمة شوية من هذا وشوية من هذا."
+    },
+    {
+      "end_sec": 72,
+      "speaker": "Slimen",
+      "start_sec": 70,
+      "text": "ربي يقدر الخير."
+    },
+    {
+      "end_sec": 74,
+      "speaker": "Janet",
+      "start_sec": 72,
+      "text": "سي سليمان، قبل ما نبداو نحكيو..."
+    },
+    {
+      "end_sec": 78,
+      "speaker": "Slimen",
+      "start_sec": 74,
+      "text": "آيا madame سامحني، ماكينة القهوة مكسرة و sachets التاي وفاو، تحب شوية ماء؟"
+    },
+    {
+      "end_sec": 83,
+      "speaker": "Janet",
+      "start_sec": 78,
+      "text": "لا لا لا لا بارك الله فيك، بارك الله فيك، حبيت نقولك قبل ما نبداو نحكيو، كان تخلصني في كراوات الشهر اللي تعدى."
+    },
+    {
+      "end_sec": 88,
+      "speaker": "Slimen",
+      "start_sec": 83,
+      "text": "كراوات الشهر اللي تعدى؟ بربي قلي، شبيهم الأشهر في بلاصتك فيسع ما يتعداو انت؟"
+    },
+    {
+      "end_sec": 97,
+      "speaker": "Sboui",
+      "start_sec": 91,
+      "text": "عزة، عزة، حل عندي ما نحكي لك، يا عزة!"
+    },
+    {
+      "end_sec": 102,
+      "speaker": "Azza",
+      "start_sec": 97,
+      "text": "بشوية! فجعتني! حرت هالدنيا بالدقان! منين خرجت انت؟"
+    },
+    {
+      "end_sec": 106,
+      "speaker": "Sboui",
+      "start_sec": 102,
+      "text": "خرجت م الشباك وتزرزحت م الميزاب وجيت م الدروج."
+    },
+    {
+      "end_sec": 110,
+      "speaker": "Azza",
+      "start_sec": 106,
+      "text": "فيسع، آش تحب؟ إيه، جبت الـ cadeau؟"
+    },
+    {
+      "end_sec": 116,
+      "speaker": "Sboui",
+      "start_sec": 110,
+      "text": "تي justement، أنا جيت باش نسألك ع الـ cadeau الـ 10 آلاف اللي باش نهديها لك..."
+    },
+    {
+      "end_sec": 118,
+      "speaker": "Azza",
+      "start_sec": 116,
+      "text": "شبيها زادة؟"
+    },
+    {
+      "end_sec": 122,
+      "speaker": "Sboui",
+      "start_sec": 118,
+      "text": "حبيت نعرف الـ taille متاعها!"
+    },
+    {
+      "end_sec": 128,
+      "speaker": "Azza",
+      "start_sec": 123,
+      "text": "ابعد من قدامي!"
+    },
+    {
+      "end_sec": 135,
+      "speaker": "Sboui",
+      "start_sec": 128,
+      "text": "عزة اش بيك تغششت، عزة اش بيك تغششت! تي نفدلك معاك أنا! بعد ما نكمل الخدمة نجيب نهدي لك الـ 10 آلاف."
+    },
+    {
+      "end_sec": 140,
+      "speaker": "Azza",
+      "start_sec": 135,
+      "text": "إمالا كي تهدي لي الـ cadeau، وقتها احكي معايا، وتوا نحي يدك خليني نسكر الباب."
+    },
+    {
+      "end_sec": 146,
+      "speaker": "Sboui",
+      "start_sec": 140,
+      "text": "باهي ما لا كيما تفاهمنا، بعد الـ cadeau تصعد للـ studio عندي صبعين غبرة."
+    },
+    {
+      "end_sec": 150,
+      "speaker": "Azza",
+      "start_sec": 146,
+      "text": "أنا ما نصدق إلا ما نعانق."
+    },
+    {
+      "end_sec": 156,
+      "speaker": "Sboui",
+      "start_sec": 150,
+      "text": "واش خص، واش خص عندي! آي!"
+    },
+    {
+      "end_sec": 174,
+      "speaker": "Slimen",
+      "start_sec": 169,
+      "text": "شنو هو، شنو هو؟ لا هذي قتلهوم اسكتوا عاد!"
+    },
+    {
+      "end_sec": 179,
+      "speaker": "Slimen",
+      "start_sec": 174,
+      "text": "بالله سامحني يا madame عاود عاود، عاود عاود ما سمعتكش بالقداء."
+    },
+    {
+      "end_sec": 188,
+      "speaker": "Slimen",
+      "start_sec": 179,
+      "text": "أنا وإياك نتقاسموا الـ salle d'attente متاعي؟ أنا يا madame راني طبيب! تي طبيب أنا! وقاع أنا!"
+    },
+    {
+      "end_sec": 197,
+      "speaker": "Janet",
+      "start_sec": 188,
+      "text": "آش بيه؟ أنا الخاطر عليا برشة وبرطماني صغير، وزيد انت ما عندكش برشة كليونات، مرة بعد قداش نلقاش واحد يستنى في الـ salle."
+    },
+    {
+      "end_sec": 204,
+      "speaker": "Slimen",
+      "start_sec": 197,
+      "text": "هكا توا الكليونات البوخوخو متاعك انت، يستناو في الـ salle d'attente متاع psychothérapeute بسمعته وبقدره؟"
+    },
+    {
+      "end_sec": 211,
+      "speaker": "Janet",
+      "start_sec": 204,
+      "text": "لا محسوبة، اللي يسمع يقول هوني وصلت! ياخي عيبه كي كليوناتي أنا أكثر من كليوناتك؟"
+    },
+    {
+      "end_sec": 216,
+      "speaker": "Slimen",
+      "start_sec": 211,
+      "text": "بالله يعيشك يا madame نصحح لك معلوماتك une fois pour toutes."
+    },
+    {
+      "end_sec": 224,
+      "speaker": "Slimen",
+      "start_sec": 216,
+      "text": "أنا الكليونات اللي عندي ما نسمهمش كليونات، اسمهم des patients! وكان جات الدنيا دنيا، كليوناتك انت راهم كليوناتي أنا قبل ما يكونوا كليوناتك انت!"
+    },
+    {
+      "end_sec": 233,
+      "speaker": "Janet",
+      "start_sec": 224,
+      "text": "باهي، كي ما حبيتش ع الـ salle، داكوردو، فمة حل آخر. السبوعي يخرج م الـ studio، ناخذه أنا نعمله salle d'attente متخمة، ويا ناس ما كان باس."
+    },
+    {
+      "end_sec": 235,
+      "speaker": "Slimen",
+      "start_sec": 233,
+      "text": "إيه يا لالة والسبوعي وين يمشي؟"
+    },
+    {
+      "end_sec": 238,
+      "speaker": "Janet",
+      "start_sec": 235,
+      "text": "برطمانك تبارك الله واسع وعريض، يولي يسكن معاك في الدار!"
+    },
+    {
+      "end_sec": 240,
+      "speaker": "Slimen",
+      "start_sec": 238,
+      "text": "السبوعي يسكن بحذايا أنا في الدار؟"
+    },
+    {
+      "end_sec": 241,
+      "speaker": "Janet",
+      "start_sec": 240,
+      "text": "إيه!"
+    },
+    {
+      "end_sec": 243,
+      "speaker": "Slimen",
+      "start_sec": 241,
+      "text": "ياخي ماني ناقص أنا؟"
+    },
+    {
+      "end_sec": 253,
+      "speaker": "Janet",
+      "start_sec": 243,
+      "text": "الله غالب، ما عنديش حل آخر. وكان على صاحبك الباجي ماتريكس، ما يساعدنيش نخرجه من حانوته راهو، حب لي برشة هبوط."
+    },
+    {
+      "end_sec": 256,
+      "speaker": "Janet",
+      "start_sec": 253,
+      "text": "آش قعد؟ كونش نزيدك في الكراء؟"
+    },
+    {
+      "end_sec": 260,
+      "speaker": "Slimen",
+      "start_sec": 256,
+      "text": "آه، هكاكا، نجم نفرغ البرطمان متاع الطاق الفوقاني!"
+    },
+    {
+      "end_sec": 264,
+      "speaker": "Janet",
+      "start_sec": 260,
+      "text": "لا لا لا بارك الله فيك، زيادة الكراء خليها عندك!"
+    },
+    {
+      "end_sec": 273,
+      "speaker": "Slimen",
+      "start_sec": 264,
+      "text": "باهي يا لالة داكوردو، أتو نقسموها الـ salle d'attente متاعي. وتو نشوفوها التخليطة هذيا حمص وزبيب آش باش تعطي... تفضل لالة، هاو الشويك متاعك."
+    },
+    {
+      "end_sec": 276,
+      "speaker": "Janet",
+      "start_sec": 273,
+      "text": "شو محلاك كيف يرجع لك شاهد العقل، ما لا تفاهمنا."
+    },
+    {
+      "end_sec": 278,
+      "speaker": "Azza",
+      "start_sec": 276,
+      "text": "أنا جيت."
+    },
+    {
+      "end_sec": 280,
+      "speaker": "Fadhila",
+      "start_sec": 278,
+      "text": "أهلا بيك."
+    },
+    {
+      "end_sec": 287,
+      "speaker": "Azza",
+      "start_sec": 280,
+      "text": "آه سامحني يا مي فضيلة جيت بكري، أما ماك تعرف ما نتفضى كان لقيت هذا."
+    },
+    {
+      "end_sec": 293,
+      "speaker": "Fadhila",
+      "start_sec": 287,
+      "text": "إيجا معايا للكوجينة، صحنك حاضر والعصبانة مازالت سخونة."
+    },
+    {
+      "end_sec": 305,
+      "speaker": "Fatma",
+      "start_sec": 303,
+      "text": "Tonton!"
+    },
+    {
+      "end_sec": 307,
+      "speaker": "Sboui",
+      "start_sec": 305,
+      "text": "آش بيك؟"
+    },
+    {
+      "end_sec": 311,
+      "speaker": "Fatma",
+      "start_sec": 307,
+      "text": "كا السبة جيت بكري؟ ما تقوليش شميت ريحتها ياخي جيت تجري؟"
+    },
+    {
+      "end_sec": 314,
+      "speaker": "Sboui",
+      "start_sec": 311,
+      "text": "وانت ديما فاصعة م المكتب؟"
+    },
+    {
+      "end_sec": 318,
+      "speaker": "Fatma",
+      "start_sec": 314,
+      "text": "آش فاصعة يا tonton؟ غايبة خاطرني مريضة عندي السخانة."
+    },
+    {
+      "end_sec": 323,
+      "speaker": "Sboui",
+      "start_sec": 318,
+      "text": "عندك السخانة؟ البشكوتو هذايا توا ينحي لك السخانة... قلي، أمي ويني؟"
+    },
+    {
+      "end_sec": 324,
+      "speaker": "Fatma",
+      "start_sec": 323,
+      "text": "في الكوجينة."
+    },
+    {
+      "end_sec": 325,
+      "speaker": "Sboui",
+      "start_sec": 324,
+      "text": "وحدها؟"
+    },
+    {
+      "end_sec": 327,
+      "speaker": "Fatma",
+      "start_sec": 325,
+      "text": "مع عزة."
+    },
+    {
+      "end_sec": 334,
+      "speaker": "Sboui",
+      "start_sec": 327,
+      "text": "آه عزة... موش هكا عزك الطفلة اللي تسكن عند خالتك جنات هذيكا؟"
+    },
+    {
+      "end_sec": 338,
+      "speaker": "Fatma",
+      "start_sec": 334,
+      "text": "هذيكا هي، هكا اللي نهار الكل وانت تجري وراها."
+    },
+    {
+      "end_sec": 340,
+      "speaker": "Fatma",
+      "start_sec": 338,
+      "text": "اسمع يا tonton..."
+    },
+    {
+      "end_sec": 341,
+      "speaker": "Sboui",
+      "start_sec": 340,
+      "text": "آه؟"
+    },
+    {
+      "end_sec": 344,
+      "speaker": "Fatma",
+      "start_sec": 341,
+      "text": "مشات داخلة للكوجينة، حكيت عليك!"
+    },
+    {
+      "end_sec": 350,
+      "speaker": "Sboui",
+      "start_sec": 344,
+      "text": "يازي عاد! والله؟ حكيت عليا؟ قلي قلي آما واش قالت لك؟"
+    },
+    {
+      "end_sec": 353,
+      "speaker": "Fatma",
+      "start_sec": 350,
+      "text": "ما نتفكرش، مانيش مركزة."
+    },
+    {
+      "end_sec": 358,
+      "speaker": "Sboui",
+      "start_sec": 353,
+      "text": "فطومة، غزر لي، ركز معايا وقلي آش قالت لك وأنا راس الشهر نعطيك دينار."
+    },
+    {
+      "end_sec": 360,
+      "speaker": "Fatma",
+      "start_sec": 358,
+      "text": "شي، ما نجمش."
+    }
+  ],
+  "scenes": [
+    {
+      "characters": [
+        "Sboui",
+        "Janet",
+        "Slimen"
+      ],
+      "end_sec": 90,
+      "location": "Slimen's clinic (cabinet) — reception and office",
+      "start_sec": 0,
+      "summary_en": "At Slimen's empty clinic, Sboui jokes to Aunt Janet that not even flies booked an appointment today. Janet barges into Slimen's office to ask about his struggling practice and demand last month's overdue rent, teasing him about reading coffee cups and tarot cards while Slimen excuses himself from serving drinks by saying the coffee machine is broken and the tea sachets have run out.",
+      "summary_fr": "Dans le cabinet vide de Slimen, Sboui plaisante avec tante Janet en disant que même les mouches n'ont pas pris de rendez-vous aujourd'hui. Janet entre dans le bureau de Slimen pour lui réclamer le loyer du mois dernier, le taquinant sur sa situation financière alors que Slimen s'excuse en affirmant que la machine à café est cassée et qu'il n'y a plus de sachets de thé.",
+      "tags": [
+        "Slimen",
+        "Sboui",
+        "Janet",
+        "rent dispute",
+        "psychotherapy clinic",
+        "loyer impayé",
+        "cabinet médical",
+        "machine à café cassée",
+        "خلاص الكراء",
+        "عيادة سليمان",
+        "شوفلي حل",
+        "krea",
+        "3iyada",
+        "Sboui jokes"
+      ],
+      "title_en": "Janet Visits Slimen's Clinic Demanding Overdue Rent",
+      "title_fr": "Janet réclame le loyer impayé à Slimen dans son cabinet"
+    },
+    {
+      "characters": [
+        "Sboui",
+        "Azza"
+      ],
+      "end_sec": 165,
+      "location": "Building staircase / outside Azza's apartment door",
+      "start_sec": 91,
+      "summary_en": "Sboui sneaks up to Azza's apartment door knocking impatiently and claims he climbed out the window and slid down the gutter pipe just to see her. When Azza asks if he brought the promised gift, Sboui awkwardly asks for her size for a 10-dinar gift, causing Azza to shut the door on him and refuse to clean his dusty studio until he actually delivers the gift.",
+      "summary_fr": "Sboui frappe avec insistance à la porte d'Azza et prétend être passé par la fenêtre et la gouttière pour lui parler. Lorsqu'Azza lui demande s'il a apporté son cadeau, Sboui lui demande maladroitement sa taille pour un cadeau de dix dinars, ce qui pousse Azza à lui fermer la porte au nez jusqu'à ce qu'il tienne sa promesse avant de venir nettoyer son studio.",
+      "tags": [
+        "Sboui",
+        "Azza",
+        "gift size joke",
+        "studio cleaning",
+        "flirting",
+        "cadeau",
+        "porte claquée",
+        "السبوعي وعزة",
+        "كادو عشرة آلاف",
+        "تنظيف الستوديو",
+        "Sboui w Azza",
+        "cadeau Azza"
+      ],
+      "title_en": "Sboui Knocks on Azza's Door Asking About Her Gift Size",
+      "title_fr": "Sboui frappe à la porte d'Azza et demande la taille pour son cadeau"
+    },
+    {
+      "characters": [
+        "Slimen",
+        "Janet"
+      ],
+      "end_sec": 276,
+      "location": "Slimen's clinic (cabinet) — office",
+      "start_sec": 165,
+      "summary_en": "Startled by a loud scream outside, Janet pressures Slimen to let her fortune-telling clients share his clinic's waiting room because her apartment is too small and Slimen rarely has patients. Slimen protests that he is a psychotherapist with patients rather than clients, and rejects her alternative plans of moving Sboui into Slimen's home or evicting handyman Beji Matrix from his shop, before reluctantly agreeing to split the waiting room and handing Janet her rent check.",
+      "summary_fr": "Après un cri dans le couloir, Janet fait pression sur Slimen pour partager sa salle d'attente avec ses clientes de voyance, prétextant que son appartement est trop petit et que le cabinet est souvent vide. Slimen s'indigne qu'il est psychothérapeute avec des patients et refuse d'héberger Sboui chez lui ou de déloger Béji Matrix de son local, avant de céder à contrecœur et de lui remettre son chèque.",
+      "tags": [
+        "Slimen",
+        "Janet",
+        "Beji Matrix",
+        "waiting room sharing",
+        "psychotherapist patients vs clients",
+        "salle d'attente partagée",
+        "voyance et cartes",
+        "مقاسمة قاعة الانتظار",
+        "الباجي ماتريكس",
+        "طبيب نفساني",
+        "salle d'attente",
+        "Slimen w Janet",
+        "Beji shop"
+      ],
+      "title_en": "Janet Forces Slimen to Share His Waiting Room for Her Clients",
+      "title_fr": "Janet oblige Slimen à partager sa salle d'attente avec ses clientes"
+    },
+    {
+      "characters": [
+        "Azza",
+        "Fadhila",
+        "Fatma",
+        "Sboui"
+      ],
+      "end_sec": 360,
+      "location": "Slimen's house — hallway and kitchen entrance",
+      "start_sec": 276,
+      "summary_en": "Azza arrives early at Slimen's house and apologizes to Fadhila, who warmly invites her into the kitchen where a plate and hot osban are waiting. Moments later, Sboui arrives and finds his young niece Fatma skipping school while claiming she has a fever; offering her a biscuit and promising one dinar at the end of the month, Sboui eagerly tries to bribe Fatma into revealing what Azza said about him before going into the kitchen.",
+      "summary_fr": "Azza arrive tôt chez Slimen et s'excuse auprès de Fadhila, qui l'accueille chaleureusement dans la cuisine avec une assiette prête et du osban encore chaud. Peu après, Sboui arrive et surprend sa nièce Fatma absente de l'école sous prétexte de fièvre ; en lui offrant un biscuit et en lui promettant un dinar à la fin du mois, il tente de la soudoyer pour savoir ce qu'Azza a dit sur lui.",
+      "tags": [
+        "Azza",
+        "Fadhila",
+        "Fatma",
+        "Sboui",
+        "skipping school fever excuse",
+        "bribing niece for gossip",
+        "osban lunch",
+        "bribe one dinar",
+        "école buissonnière",
+        "عصبانة فاضلة",
+        "السبوعي وفطومة",
+        "فاصعة من المكتب",
+        "Sboui w Fatma",
+        "3osbana"
+      ],
+      "title_en": "Azza Visits Fadhila for Lunch While Sboui Bribes Fatma for Gossip",
+      "title_fr": "Azza déjeune chez Fadhila pendant que Sboui soudoie Fatma pour des confidences"
+    }
+  ]
+}

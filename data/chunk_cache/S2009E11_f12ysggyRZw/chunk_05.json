@@ -1,0 +1,519 @@
+{
+  "lines": [
+    {
+      "end_sec": 6,
+      "speaker": "Slimen",
+      "start_sec": 0,
+      "text": "لا لا ما نجمش نقول خطيرة ولا ماهيش خطيرة، أما عادية، تتعالج طول الوقت."
+    },
+    {
+      "end_sec": 11,
+      "speaker": "Patient",
+      "start_sec": 6,
+      "text": "يعيشك يا docteur، الله يخليك الله يفرحك، هنيتني!"
+    },
+    {
+      "end_sec": 21,
+      "speaker": "Slimen",
+      "start_sec": 11,
+      "text": "أما رد بالك! اللي ماهوش عادي أنك منعزل اجتماعيا، وتحس بروحك مكروه ومنبوذ، وكل شيء تحب تقدّه وحدك وماك معمل على حتى حد."
+    },
+    {
+      "end_sec": 24,
+      "speaker": "Patient",
+      "start_sec": 21,
+      "text": "معناتها حالتي ولات خطيرة؟"
+    },
+    {
+      "end_sec": 31,
+      "speaker": "Slimen",
+      "start_sec": 24,
+      "text": "لا لا، باهي كي تعمّل على روحك، أما لكن شنوّة يلزمك زادة تشارك الناس اللي دايرين بيك."
+    },
+    {
+      "end_sec": 42,
+      "speaker": "Patient",
+      "start_sec": 31,
+      "text": "Docteur، تبارك الله عليك. تعرف شنوّى نحس docteur؟ نحس اللي أنت بيدك عشت هالتجربة متاعي."
+    },
+    {
+      "end_sec": 45,
+      "speaker": "Slimen",
+      "start_sec": 42,
+      "text": "وشنوّى اللي خلاك تخمم هكة؟"
+    },
+    {
+      "end_sec": 54,
+      "speaker": "Patient",
+      "start_sec": 45,
+      "text": "شنوّى اللي خلاني نخمم هكة؟ نحس docteur، سامحني آه، اللي أنت بيدك... ماكش مبرمج."
+    },
+    {
+      "end_sec": 58,
+      "speaker": "Slimen",
+      "start_sec": 54,
+      "text": "لا لا، أنا مبرمج... ونص!"
+    },
+    {
+      "end_sec": 60,
+      "speaker": "Patient",
+      "start_sec": 58,
+      "text": "متأكد؟"
+    },
+    {
+      "end_sec": 66,
+      "speaker": "Slimen",
+      "start_sec": 60,
+      "text": "شنوّى سيدي؟ كل شيء تحب تعيشه وحدك إلا المرض؟"
+    },
+    {
+      "end_sec": 70,
+      "speaker": "Zina",
+      "start_sec": 66,
+      "text": "بالحق أمي فضيلة، أنا كنتك المفضلة... وعزة؟"
+    },
+    {
+      "end_sec": 74,
+      "speaker": "Fadhila",
+      "start_sec": 70,
+      "text": "هذيكا مرت وليدي المفضّل!"
+    },
+    {
+      "end_sec": 80,
+      "speaker": "Patient",
+      "start_sec": 74,
+      "text": "Docteur... docteur... docteur!"
+    },
+    {
+      "end_sec": 84,
+      "speaker": "Slimen",
+      "start_sec": 80,
+      "text": "آه نعم؟ إش قلت لي؟"
+    },
+    {
+      "end_sec": 93,
+      "speaker": "Guest",
+      "start_sec": 84,
+      "text": "إي يا سيدي، بعد ما تكملوا تحجزوا النصبة، تفقدوا لي هاك البيت لداخل فيه شي سلعة مكفنة هكة ولا هكة هاه! امشي امشي."
+    },
+    {
+      "end_sec": 104,
+      "speaker": "Azza",
+      "start_sec": 93,
+      "text": "خويا، أمان قصدك يا عيش خويا أمان، والله حرام عليكم هزيتوهم لي والله حرام! حرام عليكم يا حرام عليكم، وعلاه علاه؟"
+    },
+    {
+      "end_sec": 104,
+      "speaker": "Guest",
+      "start_sec": 99,
+      "text": "امشوا ما تاقفوش يا ولادي، إي!"
+    },
+    {
+      "end_sec": 109,
+      "speaker": "Azza",
+      "start_sec": 104,
+      "text": "سي بوشوشة، ياخي باش تكملوا تحجزوا لي على أولادي زادة؟"
+    },
+    {
+      "end_sec": 116,
+      "speaker": "Guest",
+      "start_sec": 109,
+      "text": "توا هذا كلام أختي عزة؟ قولي الساعة، البيبيات متاعك أنت جابتهم برخصة؟"
+    },
+    {
+      "end_sec": 118,
+      "speaker": "Azza",
+      "start_sec": 116,
+      "text": "نعم؟!"
+    },
+    {
+      "end_sec": 129,
+      "speaker": "Guest",
+      "start_sec": 118,
+      "text": "نفدلك معاك وبرّة نفدلك! هايا الأولاد، امشي امشي. لا لا اسمع اسمع، هذايا معبي بالماء خليوه توا يمسخ لنا الكرهبة! البيت لداخل فيسع فيسع، هايا!"
+    },
+    {
+      "end_sec": 135,
+      "speaker": "Azza",
+      "start_sec": 129,
+      "text": "سي بوشوشة، إش قولك لو كان نتفاهموا؟"
+    },
+    {
+      "end_sec": 138,
+      "speaker": "Guest",
+      "start_sec": 135,
+      "text": "وعلاش باش نتفاهموا؟"
+    },
+    {
+      "end_sec": 149,
+      "speaker": "Azza",
+      "start_sec": 138,
+      "text": "إيجا إيجا، إيجا خويا إيجا، إيجا ارتاح اقعد تفضل تفضل... قولي الساعة، أنت شوف أمورك وأنا نفرح بيك، واللازم لازم."
+    },
+    {
+      "end_sec": 152,
+      "speaker": "Guest",
+      "start_sec": 149,
+      "text": "سامحني ما فهمتكش."
+    },
+    {
+      "end_sec": 166,
+      "speaker": "Azza",
+      "start_sec": 152,
+      "text": "بالعربية، لواه الخطية ماشية للبلدية؟ علاش ما تستنفعش بيها أنت هاه؟ تي هاو ما يفيق بينا حد! اكتب اكتب على هاك الكارني قدّاش يلزمك!"
+    },
+    {
+      "end_sec": 175,
+      "speaker": "Guest",
+      "start_sec": 166,
+      "text": "إيش بيه علاش لا؟ أما إن شاء الله نلقى فيه بلاصة، خاطر ظهرلي تعبى بالمحاضر اللي عملتهم لك."
+    },
+    {
+      "end_sec": 180,
+      "speaker": "Guest",
+      "start_sec": 175,
+      "text": "يا منّ الزهر عندك! هاو مازال فيه وريقة!"
+    },
+    {
+      "end_sec": 183,
+      "speaker": "Azza",
+      "start_sec": 180,
+      "text": "آيا باهي مالا فيسع فيسع، اكتب فيسع!"
+    },
+    {
+      "end_sec": 194,
+      "speaker": "Guest",
+      "start_sec": 183,
+      "text": "حاضر يا للا. إيه: محاولة إرشاء عون بلدي أثناء القيام بعمله."
+    },
+    {
+      "end_sec": 197,
+      "speaker": "Azza",
+      "start_sec": 194,
+      "text": "هذا هاو محضر؟!"
+    },
+    {
+      "end_sec": 201,
+      "speaker": "Guest",
+      "start_sec": 197,
+      "text": "إيه نعم يا للا، هذا محضر في محاولة إرشاء عون بلدي."
+    },
+    {
+      "end_sec": 205,
+      "speaker": "Azza",
+      "start_sec": 201,
+      "text": "هكة بوشوشة؟ تحب تباصيني جملة؟!"
+    },
+    {
+      "end_sec": 208,
+      "speaker": "Guest",
+      "start_sec": 205,
+      "text": "لا يا madame، أما نحب نترقى!"
+    },
+    {
+      "end_sec": 216,
+      "speaker": "Patient",
+      "start_sec": 208,
+      "text": "Merci docteur، merci اللي سمعتني ووسعت بالك معايا، بارك الله فيك."
+    },
+    {
+      "end_sec": 226,
+      "speaker": "Slimen",
+      "start_sec": 216,
+      "text": "لا لا سيدي، هذا واجب. أما رد بالك: باش حالتك تتحسن يلزمك تكون منضبط وتحترم المواعيد متاعك. هايا، ملتقانا الجمعة الجاية."
+    },
+    {
+      "end_sec": 229,
+      "speaker": "Patient",
+      "start_sec": 226,
+      "text": "يعيشك، إلى اللقاء."
+    },
+    {
+      "end_sec": 231,
+      "speaker": "Slimen",
+      "start_sec": 229,
+      "text": "في الأمان."
+    },
+    {
+      "end_sec": 240,
+      "speaker": "Patient",
+      "start_sec": 235,
+      "text": "لوبيا وحمص منفخ وملصوقة... قدّاش لازمك أختي؟"
+    },
+    {
+      "end_sec": 243,
+      "speaker": "Dalenda",
+      "start_sec": 240,
+      "text": "أربعين دينار، كالعادة."
+    },
+    {
+      "end_sec": 246,
+      "speaker": "Patient",
+      "start_sec": 243,
+      "text": "إيه الحمد لله عليك، لا عقلتني."
+    },
+    {
+      "end_sec": 251,
+      "speaker": "Dalenda",
+      "start_sec": 246,
+      "text": "إيه ما بعد ما دخلت للـ docteur، مو أنت اللي كنت pyromane؟"
+    },
+    {
+      "end_sec": 257,
+      "speaker": "Patient",
+      "start_sec": 251,
+      "text": "شوف كان قبل مريض بالغمزان! صحّيت صحّيت، الحمد لله عليك لا عقلتني أنت زادة."
+    },
+    {
+      "end_sec": 260,
+      "speaker": "Dalenda",
+      "start_sec": 257,
+      "text": "شوف المقربعين اللي كيفك يتنساو."
+    },
+    {
+      "end_sec": 265,
+      "speaker": "Patient",
+      "start_sec": 260,
+      "text": "نعم؟ كيفاش قلت لي؟ أنا مقربع؟ معناتها أنا مهبول قدامك معناتها؟"
+    },
+    {
+      "end_sec": 269,
+      "speaker": "Dalenda",
+      "start_sec": 265,
+      "text": "شنوّة مهبول؟ تزيد متعتّق لها بلاد أنت! سبوعي!"
+    },
+    {
+      "end_sec": 275,
+      "speaker": "Patient",
+      "start_sec": 269,
+      "text": "شبيك تناديه برّبي؟ كل شيء يعدّي عند الطبيب، أنا ولا هو؟ ما لا والله!"
+    },
+    {
+      "end_sec": 281,
+      "speaker": "Patient",
+      "start_sec": 275,
+      "text": "اسمعني يا خويا، اسمعني أختي، أنا باش ندخل للـ docteur! أنا مهبول معناتها، باهي، يتحمل مسؤوليتو!"
+    },
+    {
+      "end_sec": 283,
+      "speaker": "Beji",
+      "start_sec": 281,
+      "text": "هي، ومن بعد؟"
+    },
+    {
+      "end_sec": 287,
+      "speaker": "Sboui",
+      "start_sec": 283,
+      "text": "صب يا باجي راني مازلت مشوكي."
+    },
+    {
+      "end_sec": 292,
+      "speaker": "Beji",
+      "start_sec": 287,
+      "text": "هي..."
+    },
+    {
+      "end_sec": 300,
+      "speaker": "Sboui",
+      "start_sec": 294,
+      "text": "شي يا باجي، ما نجمتش نخرج راس مالفوريان."
+    },
+    {
+      "end_sec": 306,
+      "speaker": "Sboui",
+      "start_sec": 300,
+      "text": "آه، واللي فاتك أغرب يا باجي."
+    },
+    {
+      "end_sec": 309,
+      "speaker": "Beji",
+      "start_sec": 306,
+      "text": "إحكي، إحكي."
+    },
+    {
+      "end_sec": 312,
+      "speaker": "Sboui",
+      "start_sec": 309,
+      "text": "صب يا باجي."
+    },
+    {
+      "end_sec": 315,
+      "speaker": "Beji",
+      "start_sec": 312,
+      "text": "هي، هي."
+    },
+    {
+      "end_sec": 326,
+      "speaker": "Sboui",
+      "start_sec": 319,
+      "text": "خالتي جنات، شدّت صحيح وقالت له توا ترجع لي فلوسي!"
+    },
+    {
+      "end_sec": 329,
+      "speaker": "Beji",
+      "start_sec": 326,
+      "text": "ورجّع لها فلوسها؟"
+    },
+    {
+      "end_sec": 336,
+      "speaker": "Sboui",
+      "start_sec": 333,
+      "text": "ما نعرش اسألو..."
+    },
+    {
+      "end_sec": 339,
+      "speaker": "Beji",
+      "start_sec": 336,
+      "text": "رجّع لها فلوسها؟"
+    },
+    {
+      "end_sec": 342,
+      "speaker": "Sboui",
+      "start_sec": 339,
+      "text": "آه؟ آه، شوي قهوة باش..."
+    },
+    {
+      "end_sec": 351,
+      "speaker": "Sboui",
+      "start_sec": 342,
+      "text": "ماك تعرفها خالتي جنات، قدام الفلوس ما تفهم حتى شيء. أما هاو كهاو، باش يرجعو لها ثاني ومثلث خطايا!"
+    },
+    {
+      "end_sec": 357,
+      "speaker": "Beji",
+      "start_sec": 351,
+      "text": "بالله راهي جاتها برشا خطايا!"
+    },
+    {
+      "end_sec": 360,
+      "speaker": "Beji",
+      "start_sec": 357,
+      "text": "ما نعرفش بصراحة..."
+    }
+  ],
+  "scenes": [
+    {
+      "characters": [
+        "Slimen",
+        "Patient",
+        "Zina",
+        "Fadhila"
+      ],
+      "end_sec": 84,
+      "location": "Slimen's clinic (office)",
+      "start_sec": 0,
+      "summary_en": "Slimen reassures an anxious patient about his condition while warning him against social isolation, only for the patient to bluntly tell Slimen that he seems \"unprogrammed\" (unstable) himself. As Slimen defends himself, he suddenly zones out into a brief flashback of Zina asking Fadhila if she is her favorite daughter-in-law and Fadhila laughing that Azza is the wife of her favorite son. The patient repeatedly calls out \"Docteur!\" to snap Slimen back to reality.",
+      "summary_fr": "Slimen rassure un patient anxieux tout en le mettant en garde contre l'isolement social, mais le patient lui fait remarquer qu'il semble lui-même « non programmé ». En se défendant, Slimen s'évade brièvement dans un souvenir où Zina demande à Fadhila si elle est sa belle-fille préférée, avant d'être ramené à la réalité par le patient qui l'interpelle.",
+      "tags": [
+        "Slimen",
+        "therapy",
+        "psychotherapist",
+        "patient",
+        "daydream",
+        "Fadhila",
+        "Zina",
+        "docteur",
+        "علاج نفسي",
+        "طبيب نفسي",
+        "سليمان",
+        "فضيلة",
+        "زينة",
+        "chouflihal",
+        "tbib nafsi"
+      ],
+      "title_en": "Slimen's Therapy Session & Family Flashback",
+      "title_fr": "Consultation de Slimen et souvenir de famille"
+    },
+    {
+      "characters": [
+        "Azza",
+        "Guest"
+      ],
+      "end_sec": 208,
+      "location": "Azza's shop / home",
+      "start_sec": 84,
+      "summary_en": "Municipal inspector Si Bouchoucha and his agents raid Azza's premises to confiscate unregistered merchandise and check inside rooms for hidden stock. After pleading and joking with him about whether she needs a permit for her children, Azza invites Si Bouchoucha to sit down and tries to bribe him directly out of his ticket book instead of paying the municipality. Unfazed, Si Bouchoucha calmly writes her an official citation for attempting to bribe a municipal officer, telling her he is aiming for a promotion.",
+      "summary_fr": "L'inspecteur municipal Si Bouchoucha et ses agents saisissent la marchandise non déclarée d'Azza et fouillent l'intérieur des lieux. Après avoir supplié et plaisanté sur un permis pour ses enfants, Azza tente de soudoyer Si Bouchoucha en lui proposant d'empocher l'amende, mais celui-ci dresse un procès-verbal pour tentative de corruption afin d'obtenir une promotion.",
+      "tags": [
+        "Azza",
+        "bribe",
+        "municipal inspector",
+        "seizure",
+        "fine",
+        "corruption",
+        "procès-verbal",
+        "عزة",
+        "بوشوشة",
+        "محضر",
+        "رشوة",
+        "حجز سلعة",
+        "بلدية",
+        "3azza",
+        "mahdhar"
+      ],
+      "title_en": "Si Bouchoucha Raids Azza and Writes a Bribery Ticket",
+      "title_fr": "Si Bouchoucha saisit Azza et dresse un procès-verbal"
+    },
+    {
+      "characters": [
+        "Slimen",
+        "Patient",
+        "Dalenda"
+      ],
+      "end_sec": 281,
+      "location": "Slimen's clinic (office & reception)",
+      "start_sec": 208,
+      "summary_en": "The patient thanks Slimen and leaves the office as Slimen reminds him to stay disciplined and respect his appointments. At the reception desk, the patient mutters dish names while paying Dalenda 40 dinars and expresses relief that she recognized him, prompting Dalenda to recall that he used to be a pyromaniac and call \"crazy\" people like him unforgettable. Offended at being called crazy (مقربع), the patient erupts in anger as Dalenda calls out for Sboui, and he insists on storming back into Slimen's office.",
+      "summary_fr": "Le patient remercie Slimen qui lui rappelle de respecter ses rendez-vous, puis sort à l'accueil régler 40 dinars auprès de Dalenda. Lorsqu'elle lui rappelle qu'il était pyromane et qualifie les gens comme lui de « fous », le patient s'emporte furieusement, obligeant Dalenda à appeler Sboui tandis qu'il menace de retourner voir le docteur.",
+      "tags": [
+        "Slimen",
+        "Dalenda",
+        "Patient",
+        "reception",
+        "pyromane",
+        "40 dinars",
+        "argument",
+        "cabinet",
+        "دلندة",
+        "أربعين دينار",
+        "مقربع",
+        "مهبول",
+        "سبوعي",
+        "dalenda",
+        "mahboul"
+      ],
+      "title_en": "Patient Argues with Dalenda at Reception",
+      "title_fr": "Altercation entre le patient et Dalenda à l'accueil"
+    },
+    {
+      "characters": [
+        "Sboui",
+        "Beji"
+      ],
+      "end_sec": 360,
+      "location": "Local café",
+      "start_sec": 281,
+      "summary_en": "At a café with Arabic music playing in the background, a visibly shaken Sboui asks Beji to pour him a drink because he is still in shock after failing to recover anything from the impound (fourrière). Sboui tells Beji that Khalti Janet stood her ground demanding her money back, though he zones out briefly before Beji repeats the question and Sboui asks for a bit of coffee. Sboui remarks that Janet loses all reason around money and will end up paying double and triple in fines, which makes Beji burst out laughing.",
+      "summary_fr": "Dans un café, un Sboui encore sous le choc demande à Béji de lui servir un verre après son échec à la fourrière. Il raconte que tante Janet a insisté pour récupérer son argent, mais finit par s'attirer le double et le triple d'amendes, ce qui fait éclater Béji de rire.",
+      "tags": [
+        "Sboui",
+        "Beji",
+        "café",
+        "Janet",
+        "fourrière",
+        "fines",
+        "shocked",
+        "السبوعي",
+        "الباجي",
+        "خالتي جنات",
+        "فوريان",
+        "خطايا",
+        "قهوة",
+        "sboui",
+        "beji"
+      ],
+      "title_en": "Shocked Sboui Recounts the Impound Incident to Beji",
+      "title_fr": "Sboui sous le choc raconte l'incident à Béji"
+    }
+  ]
+}

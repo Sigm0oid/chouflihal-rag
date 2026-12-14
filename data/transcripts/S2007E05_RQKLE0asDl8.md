@@ -1,0 +1,482 @@
+# S2007E05 — مسلسل شوفلي حل - الموسم 2007 - الحلقة الخامسة
+
+- **YouTube**: https://www.youtube.com/watch?v=RQKLE0asDl8
+- **Season**: 2007 | **Episode**: 5 | **Duration**: 38:00
+- **Transcript Source**: `audio_transcribed`
+- **Characters**: Sboui, Slimen, Zina, Fadhila, Azza, Janet, Dalenda, Fatma, Amani, Beji, Guest, Client, Fouchika
+
+**Summary (EN)**: Choufli Hal Opening Theme and Credits Courtyard Talk About Smoking and Moving Out Zina Pressures Slimen to Take a Bank Loan and Move Fadhila Enters and Expresses Maternal Worry Janet Welcomes Azza Into Her Kitchen Slimen Reassures Fadhila and Jokes About Sboui Zina Wants to Discuss Building a House While Slimen Wants to Sleep Azza Sets Strict Rules for Sboui Before Returning to the Clinic
+
+**Résumé (FR)**: Générique d'ouverture de Choufli Hal Discussion dans la cour sur la cigarette et le déménagement Zina pousse Slimen à prendre un crédit pour déménager Fadhila entre et exprime son inquiétude maternelle Janet accueille Azza dans sa cuisine Slimen rassure Fadhila et plaisante sur Sboui Zina veut parler de construire une maison mais Slimen veut dormir Azza impose des règles strictes à Sboui avant son retour au cabinet
+
+## Scenes Index
+
+- **[00:00–01:35](https://youtu.be/RQKLE0asDl8?t=0)** — **Choufli Hal Opening Theme and Credits** (Opening Credits; )
+  - The episode opens with the iconic Choufli Hal theme song ("Chouflihall") and opening credits sequence before transitioning to the courtyard at night.
+- **[01:36–03:10](https://youtu.be/RQKLE0asDl8?t=96)** — **Courtyard Talk About Smoking and Moving Out** (Building Entrance / Courtyard (السقيفة); Sboui, Unknown)
+  - At the building entrance at night, old Am Sadok scolds a young male tenant for smoking a cigarette, though the tenant explains his room is tiny like a matchbox and he came downstairs so he would not suffocate. After the young man puts out his cigarette and leaves, a female neighbor asks Am Sadok whether an upstairs tenant is moving out without paying rent to Aunt Janet, hoping to take over Sboui and Azza's studio if Janet gives them a bigger apartment. Sboui overhears and declares that this time he is truly fleeing for good.
+- **[03:28–05:38](https://youtu.be/RQKLE0asDl8?t=208)** — **Zina Pressures Slimen to Take a Bank Loan and Move** (Slimen and Zina's Bedroom; Slimen, Zina)
+  - In their bedroom, Zina laughs about her friend Foufa's hilarious husband and his mixed jokes, then compares their single room and Sboui's studio to Foufa's nice house. Slimen jokes that the difference is Zina's constant nagging, realizing she is deliberately trying to push him into signing a bank loan (crédit) to move out. Zina urges him to ask Et-Tayeb's banker about the interest rate (taux d'intérêt) and move to a chic neighborhood to stop paying separate rents for the house, clinic office (bureau), and studio, suggesting Fadhila can stay in the apartment with Sboui and Azza.
+- **[05:38–06:00](https://youtu.be/RQKLE0asDl8?t=338)** — **Fadhila Enters and Expresses Maternal Worry** (Slimen and Zina's Bedroom; Slimen, Zina, Fadhila)
+  - Slimen firmly tells Zina that he cannot bear to be separated from his mother, right as Fadhila walks into the room asking who would ever separate them. Surprised to see Fadhila still awake late at night, Zina tries to reassure her that Slimen is safe with her, but Fadhila replies that she cannot sleep until her son comes home and that a mother's heart ("kbida") always remains anxious.
+- **[05:57–06:00](https://youtu.be/RQKLE0asDl8?t=357)** — **Janet Welcomes Azza Into Her Kitchen** (Janet's House (Kitchen); Azza, Janet)
+  - Azza arrives at her mother Janet's house as promised, and Janet warmly welcomes her back into the house and into her kitchen.
+- **[06:00–06:55](https://youtu.be/RQKLE0asDl8?t=360)** — **Slimen Reassures Fadhila and Jokes About Sboui** (Slimen & Fadhila's House (Hallway / Living Room); Slimen, Fadhila)
+  - Slimen reassures his mother Fadhila not to get upset over recent tensions at home, telling her he only wants her comfort. Fadhila says she is happy having a dependable man in the house, and Slimen jokes that he is a 'man and a half' while teasing that Sboui weighs in as 'two men and a quarter' before saying goodnight.
+- **[06:55–07:15](https://youtu.be/RQKLE0asDl8?t=415)** — **Zina Wants to Discuss Building a House While Slimen Wants to Sleep** (Slimen & Zina's Bedroom; Zina, Slimen)
+  - In their bedroom at night, Zina tries to talk to Slimen about the new house she wants to build. Exhausted, Slimen brushes her off and insists he just wants to sleep, refusing to hear anything about bank loans (crédits) or villas.
+- **[07:15–09:00](https://youtu.be/RQKLE0asDl8?t=435)** — **Azza Sets Strict Rules for Sboui Before Returning to the Clinic** (Sboui & Azza's Home; Sboui, Azza)
+  - Sboui dreads returning to work after his honeymoon while Azza fixes his messy shirt collar and warns him that he now has a wife to answer to. Azza sets strict rules: no playful flirting or calling Dalenda 'Dadou' (she must be called 'sister Dalenda'), no 10 AM jam-and-butter sandwich snack, and no goodbye kiss (bisou) before leaving.
+- **[09:00–10:39](https://youtu.be/RQKLE0asDl8?t=540)** — **Sboui Returns to the Clinic Reception Under Slimen's Stressed Watch** (Slimen's Clinic Reception; Sboui, Dalenda, Slimen)
+  - Sboui sneaks into the clinic reception whispering to Dalenda, who celebrates his return from his honeymoon with loud ululations (zaghrouta), making Sboui panic that Azza will overhear. Slimen arrives visibly stressed, checks if he has morning appointments, tells Dalenda to transfer the housing office call, and leaves them to gossip about how Sboui's marriage and Slimen's wife affect his mood.
+- **[10:39–11:04](https://youtu.be/RQKLE0asDl8?t=639)** — **Zina Asks Fatma for Paper, Ruler, and Eraser to Sketch Plans** (Slimen & Zina's House; Zina, Fatma)
+  - Zina calls her younger daughter Fatma and asks her to fetch white sheets of paper, a pen, a ruler, and an eraser (gomme) so she can sketch house plans. Fatma jokingly asks if Zina still hasn't finished her math homework, prompting Zina to tell her to stop teasing and go get the supplies.
+- **[11:04–11:57](https://youtu.be/RQKLE0asDl8?t=664)** — **Slimen Takes Calls About a Vacating Tenant and a Plot in Ennasr** (Slimen's Clinic Office; Slimen, Unknown)
+  - In his office, Slimen talks on the phone about a tenant possibly moving out, claiming he hates snooping on neighbors while still demanding to be kept informed. Immediately after, Zina (Zeineb) calls about a 20m x 20m square plot in Ennasr, and Slimen complains about being surrounded by neighbors overlooking from their balconies.
+- **[12:00–13:38](https://youtu.be/RQKLE0asDl8?t=720)** — **Azza complains to Fadhila about living in the tiny studio over ftayer** (Fadhila's house (kitchen / dining area); Fadhila, Azza)
+  - Fadhila invites Azza and Sboui to eat couscous and offers Azza fresh ftayer (fried pastries) that Fouchika brought her. Azza refuses because she just ate with Sboui and wants him to lose weight after marriage, while complaining that she herself lost weight from stress living in their tiny studio apartment. Azza urges Fadhila to raise the rent to force a tenant out so they can move into the bigger apartment, but Fadhila explains she cannot legally or morally kick anyone out since she just raised the rent two months ago.
+- **[13:38–15:19](https://youtu.be/RQKLE0asDl8?t=818)** — **Zina sketches plans for the new Ennasr house and Amani refuses to share a room** (Slimen's house (living room); Zina, Fatma, Amani, Janet)
+  - Zina shows Fatma floor plans she drew for their new house in Ennasr while Slimen goes to check on a bank loan (crédit). Amani gets excited about finally moving to Ennasr and insists on having her own bedroom instead of sharing with Fatma, sparking a sibling argument over having a balcony or baie vitrée. Janet walks in, scolds Amani for wanting to separate from her sister, and laughs skeptically when Zina pretends the blueprints are just Fatma's school lessons.
+- **[15:19–16:02](https://youtu.be/RQKLE0asDl8?t=919)** — **Beji mediates between Sboui and Fouchika over the studio and apartment rumor** (Neighborhood street / Cafe; Sboui, Beji)
+  - Sboui complains to Beji about Fouchika calling him an informer (sabbeb) and refuses to forgive him unless Fouchika swears never to say it again. Beji mediates and whispers a deal: Fouchika heard a tenant in Fadhila's building is leaving, so if Sboui convinces his family to give him the apartment, Fouchika can take Sboui's studio. Excited by the prospect of leaving the cramped studio, Sboui cheers that half his problems would be solved, while Beji teases him relentlessly.
+- **[16:02–17:50](https://youtu.be/RQKLE0asDl8?t=962)** — **Slimen and Dalenda calculate the 250-million housing loan and discuss Chakib's MBA** (Slimen's clinic office; Slimen, Dalenda)
+  - Slimen calls Dalenda into his office with a calculator to compute the repayment cost of a 250-million-millime housing loan over 10 years with compounding interest rates of 4%, 8%, and 12%. When Dalenda calculates a staggering number with tons of zeros and suggests extending the loan to 20 years, Slimen insists he wants to retire early at 60 without debt and pivots to increasing his autofinancement (down payment). Impressed by her financial terms, Slimen learns Dalenda picked them up from her fiancé Chakib, who holds an MBA (Master of Business and Administration).
+- **[17:50–18:00](https://youtu.be/RQKLE0asDl8?t=1070)** — **Fadhila chats with a visitor about Azza returning from her honeymoon** (Fadhila's house; Fadhila, Guest)
+  - Back at Fadhila's house, Fadhila reassures a visiting guest that everything is fine. When the guest warmly wishes Fadhila joy for the occasion, Fadhila laughs and clarifies that Azza's wedding celebrations already happened and that she is a newlywed who just returned from her honeymoon.
+- **[18:00–19:49](https://youtu.be/RQKLE0asDl8?t=1080)** — **Janet and Azza argue over fortune-telling publicity and apartment rent** (Janet's house; Janet, Azza, Client)
+  - Janet boasts to her fortune-telling clients about breaking a curse (tabaa) for Azza and marrying her off to a nurse within a year, prompting Azza to sarcastically offer to tell the client more before Janet pulls her aside. In private, Azza accuses Janet of using her like newspaper publicité, and they bicker when Azza learns Janet actually expects full rent for her apartment rather than giving her a studio price. Azza leaves to have lunch with Sboui, leaving Janet worried about who will cook her couscous.
+- **[19:50–21:49](https://youtu.be/RQKLE0asDl8?t=1190)** — **Sboui and Azza calculate housing funds over tea and maqroudh with Fadhila** (Slimen and Fadhila's house; Sboui, Azza, Fadhila)
+  - Sboui and Azza sit with Fadhila drinking tea and eating smen maqroudh while trying to scrape together 80 million millimes for housing. Sboui jokes that Azza's rural hectare is only worth 30 million because it sits on a sloped mountain in "Sidi Bou Metrouk" instead of Sidi Bou Said, and Azza recounts lowball fonds de commerce offers for her shop from a sandwich maker (dépôt) and a grocer (cash and goods). Sboui excuses himself, refusing another maqroudh because it gives him heartburn.
+- **[21:50–22:40](https://youtu.be/RQKLE0asDl8?t=1310)** — **Slimen teases Fouchika over his ulterior motive in finding Sboui an apartment** (Slimen's clinic; Slimen, Guest)
+  - Fouchika (Guest), Beji's apprentice, arrives whistling at Slimen's clinic, and Slimen teases him for having a carefree head empty of problems and asks if Beji gave him a raise. Fouchika proudly reveals he found an apartment for Sboui, leading Slimen to wish he had a friend to advance him 50 million—until Fouchika admits he plans to take over Sboui's studio once Sboui moves out. Slimen laughs that Fouchika has ulterior motives just like his boss Beji.
+- **[22:41–24:00](https://youtu.be/RQKLE0asDl8?t=1361)** — **Fouchika tips off Janet about a secret midnight move-out and she swears him to secrecy** (Janet's house; Janet, Guest)
+  - Fouchika (Guest) visits Janet to tip her off that the tenant above Ammek Essadek's house is secretly moving out at night and that Beji and Sboui already suspect it. Janet urgently shushes him, promises to solve his housing problem if he keeps it a dead secret, and reveals she already knows because she instructed the tenant to move out under cover of night—hinting she expects a rent kickback from the scheme.
+- **[24:00–25:28](https://youtu.be/RQKLE0asDl8?t=1440)** — **Janet Secretly Rents the Old Concierge Room to Fouchika** (Janet's apartment / Palace entrance hallway (مدخل البالاص); Janet, Fouchika)
+  - Janet brags that nobody can outsmart her on rent day after secretly promising the vacant apartment to a new tenant, leaving Sboui and Azza waiting. When Fouchika complains about his cramped living conditions and broken spring mattress, Janet offers to rent him the old French-era concierge room in the building's entrance once he moves the junk up to the rooftop room, charging him roughly the price of Sboui's studio plus two months' deposit and one month's rent in advance—and swearing him to secrecy.
+- **[25:28–26:29](https://youtu.be/RQKLE0asDl8?t=1528)** — **Sboui Questions Fouchika and Gets Teased by Dalenda** (Street outside the Palace building; Fouchika, Sboui, Dalenda)
+  - Walking outside with Dalenda (Dadou), Fouchika comments on marriage being both good and difficult before Sboui calls him over to ask about the apartment rumor from Am Sadok. Fouchika claims the apartment rumor was false and rushes off before his boss fires him, while Dalenda teases Sboui about his fiancée Azza and leaves him flustered in the street.
+- **[26:29–28:34](https://youtu.be/RQKLE0asDl8?t=1589)** — **Fouchika's Boss Accuses Him of Trying to Steal His Customers** (Neighborhood shop (الحانوت); Fouchika, Unknown)
+  - Back at the shop, Fouchika reports to his boss (Arfi) about the tenant moving furniture at night out of fear of the evil eye and Janet raising the rent, then reveals he secured the ground-floor concierge room for himself. Envious because Janet refused to rent him the room over fonds de commerce fears, the boss tries to swap Sboui's future studio for the concierge room and then accuses Fouchika of plotting to open a rival grocery shop to steal his customers—only for Fouchika to clarify he would rather open a food business.
+- **[28:34–30:00](https://youtu.be/RQKLE0asDl8?t=1714)** — **Slimen and Zina Clash Over House and Clinic Construction Costs** (Slimen and Zina's home; Slimen, Zina)
+  - Slimen goes over Si Taieb's construction estimates with Zina, noting that the land, house, and clinic shell (gros œuvre) alone will cost 250 million millimes while Zina daydreams about a 400-square-meter plot with a swimming pool and lawn. When Slimen explains the bank requires an 80-million down payment and suggests borrowing 50 million from Zina's mother until the loan is paid off, Zina laughs off the idea because her mother keeps all her money tied up in investments and the stock market.
+- **[30:00–30:27](https://youtu.be/RQKLE0asDl8?t=1800)** — **Slimen and Zina Argue About Telling Fadhila to Sell the Land** (Slimen and Zina's house (بيت سليمان وزينة); Slimen, Zina)
+  - Zina presses Slimen on when he will finally tell his mother Fadhila about selling the land, refusing to talk to her own mother until he speaks to his first. Slimen complains that rushing the matter is overwhelming and asks to wait until they first secure 50 million, joking that the stress is already making him shake before construction or finishing work (finition) has even begun.
+- **[30:28–31:08](https://youtu.be/RQKLE0asDl8?t=1828)** — **Sboui and Azza Play Chkobba and Bet on Taking Out the Trash** (Sboui and Azza's apartment (دار السبوعي وعزة); Sboui, Azza)
+  - Sboui suggests playing a game of chkobba at home, while Azza prefers going down to the café so she can also smoke shisha. When Sboui proposes that the loser of the card game has to take out the trash, Azza eagerly agrees and warns him about stray cats and bad smells before the municipal garbage truck passes, prompting Sboui to back down and insist on a friendly draw with no loser.
+- **[31:09–33:07](https://youtu.be/RQKLE0asDl8?t=1869)** — **Sboui Discovers Fouchika Rented Janet's Studio and Debates the Movers** (Building stairwell and Janet's studio (مدرج العمارة والستوديو); Sboui, Fouchika, Unknown)
+  - Hearing movers carrying furniture on the stairs, Sboui walks downstairs whistling and is stunned to find Fouchika holding a key to the room, which he proudly announces Janet just rented to him as his new studio. When Sboui mentions seeing two movers and suspects the neighbor is fleeing without paying rent, Fouchika points out they were carrying furniture up rather than down, then casually promises to tip Sboui off next time an apartment becomes vacant before Janet rents it out again.
+- **[33:08–33:26](https://youtu.be/RQKLE0asDl8?t=1988)** — **Sboui Realizes an Apartment Was Re-rented and Argues with Azza** (Sboui and Azza's apartment (دار السبوعي وعزة); Sboui, Azza)
+  - Back inside, Sboui suddenly realizes what Fouchika's slip of the tongue meant—an apartment in the building actually emptied out and got re-rented while Fouchika stayed quiet to get the studio instead. Sboui fumes over Fouchika's betrayal, while Azza accuses him of overreacting and angrily declares she will stay in her room and stop meddling in who rents or moves in the building.
+- **[33:26–36:00](https://youtu.be/RQKLE0asDl8?t=2006)** — **Azza Confronts Janet by Phone Over the Apartment Rental and Cuts Ties** (Sboui and Azza's apartment - phone call with Janet (دار السبوعي وعزة - مكالمة هاتفية مع جنات); Azza, Janet, Sboui, Unknown)
+  - After a brief crossed-line misunderstanding with an angry man on the phone, Azza reaches Janet and confronts her for re-renting the apartment above Am Essadek instead of keeping her promise to give it to her. Janet claims the original tenant went to work abroad and left his brother to stay until he returns to get married, blaming Fouchika for stirring trouble while Sboui keeps echoing Azza like a parrot and gets snapped at by both women. Furious and unconvinced, Azza threatens never to set foot in Janet's house again if she hides the next vacant apartment, leading Janet to hang up in anger as Sboui tries to comfort his wife.
+- **[36:00–36:16](https://youtu.be/RQKLE0asDl8?t=2160)** — **Slimen and Zina's Late-Night Bedroom Banter and Sleeplessness** (Slimen and Zina's bedroom; Slimen, Zina)
+  - In their bedroom at night at the end of the episode, Slimen chuckles nervously while teasing Zina about not keeping quiet, then yelps in pain and asks what he did to her when she hits or nudges him. Frustrated and wide awake, Zina complains that she has no idea how she will calm down and manage to fall asleep tonight as Slimen lets out a tired sigh.
+- **[36:16–38:00](https://youtu.be/RQKLE0asDl8?t=2176)** — **Closing Credits and Choufli Hal Theme Song** (Closing credits; )
+  - The episode transitions into the closing credits accompanied by the upbeat Choufli Hal instrumental and vocal theme song featuring the repeated chorus "Choufli Hal."
+
+## Full Verified Transcript (Tunisian Dialect + French)
+
+- `[01:38]` يزّيك، يزّيك من الدخان يا طفل، تي راك باش تقضي على روحك!
+- `[01:43]` يمسّيك بالخير يا عم صادق، تي برّبّي شتحبّني نعمل؟ هبّطت على سيقارو، والبيت حكّة، كان تكيّف فيها تضربني الصنصالة!
+- `[01:52]` شنو هو كبره صدرك انت حتى تعبّيه بالدخان؟
+- `[01:57]` باهي يا سيدي، هاو على خاطرك طفّيت هالسيقارو، هاي، ليلتك سعيدة.
+- `[02:03]` إن شاء الله ولدي، هذا كان خلّانا الكاري الفوقاني رايضين، وما قامش ينقّل عقابات الليالي.
+- `[02:20]` عم صادق، ثمة كاري قاعد ينقّل؟ عجبت!
+- `[02:26]` زعما خالتك جنات في بالها؟ يمشيش ناوي يفصع من غير ما يخلّص الكراء؟
+- `[02:32]` واش خص! شماتة، شماتة في هك السحّارة جنات!
+- `[02:37]` يبشّرك بالخير يا عم صادق، هذا خبر هايل!
+- `[02:42]` وعلاش؟ اش عندك فيها انت، شوب ما تذوق انت؟
+- `[02:49]` يا عم صادق، مو خالتك جنات واعدة السبوعي وعزة باش تعطيهم برطمان ما أكبر، وأنا نقبل عليهم الـ studio!
+- `[02:59]` **Sboui**: السبوعي يسكن الفوقي؟ لا ختي، المرة هاذي باش نهجّ بالرسمي!
+- `[03:29]` **Zina**: ملّا فمّار عند... لا واللي يقتل من الحكاية، قالك شنو هو؟ كل شي ولّى mixte حتى من النكت!
+- `[03:36]` **Zina**: ملّا راجل عندها فوفة يقتل!
+- `[03:39]` **Slimen**: نعم للا زينب؟ اش تقصد؟
+- `[03:43]` **Zina**: شنو هو سلومة؟ غيرت؟
+- `[03:45]` **Slimen**: نغير؟ نعم، ما أنا نغير؟ اش عنده زايد عليّ راجل فوفة؟ مليار ولا زوج؟
+- `[03:51]` **Zina**: يا سيدي هاو فمّار ولا لوّح!
+- `[04:04]` **Zina**: شفت سلومة هك الدار اللي عندها فوفة؟
+- `[04:07]` **Slimen**: Ah oui.
+- `[04:09]` **Zina**: برّبّي قلّي، شنو هو الفرق تراه بيني أنا وإياك، وعزة والسبوعي؟
+- `[04:16]` **Slimen**: الفرق يا زينب هو التكنكين المستمرّ، والتكعرير المتواصل، وخاصة خاصة، الحكايات الفارغة!
+- `[04:27]` **Zina**: تي لا، نحكي عالوضع! توا هوما ساكنين في studio، وإحنا ساكنين في بيت،
+- `[04:34]` **Zina**: معناها كي تجي تشوف، إحنا وهوما كيف كيف!
+- `[04:39]` **Slimen**: اسمع زينب، راهو نعرفك كي تبدى تنحر فيّ راه، بالعاني تحبّ تفدّدني في الدار وفي السكنة هنايا، باش هكاك أنا نصحّح عالـ crédit!
+- `[04:48]` **Zina**: ما احلاك، ما احلاك يا سلومة كي تفهمني عالرمش!
+- `[04:54]` **Zina**: أه، اش قولك؟ هاك الطيّب قالك تو يكلّملك الـ banquier متاعه غدوة!
+- `[04:59]` **Slimen**: باهي باهي باهي، تو نشوف معاهم حكاية الـ taux d'intérêt، نعمل حساباتي وتو نقولك.
+- `[05:10]` **Zina**: هيّا عاد، courage بركة، وكانك عالـ crédit، أتو نعاونك!
+- `[05:16]` **Zina**: خلّينا بركة نخرجوا نسكنوا في بلاصة chic! اسمع، وما تنساش اللي انت باش ترتاح من كروات الدار والـ bureau والـ studio!
+- `[05:25]` **Slimen**: وأمّي خمّمتش فيها؟
+- `[05:27]` **Zina**: اش بيها أمّك؟ ما تو نخليو l'appartement للسبوعي، وأمّي فضيلة تسكن معاه!
+- `[05:31]` **Slimen**: السبوعي؟ تعرفني أنا نتهنّى بالسبوعي؟
+- `[05:34]` **Zina**: هايك معاها كنتها اللي تحبّها وتموت عليها، بالعكس، أنا نرى اللي هي باش ترتاح معاه.
+- `[05:38]` **Slimen**: اسمع، شوف، بالفلاقي، أنا ما نجمش نفارق أمّي.
+- `[05:41]` **Fadhila**: بسم الله العظيم، وشكون اللي باش يفرّقنا يا وليدي؟
+- `[05:43]` **Zina**: أمّي فضيلة، ياخي انت لتوا ما زلت ساهرة؟
+- `[05:45]` **Fadhila**: وأنا نجم نرقد ولا يجيني نوم قبل ما يروح ولدي؟
+- `[05:46]` **Slimen**: بجاه ربّي قلّي، في حي النصر، كيفاش تحبها تكون؟
+- `[05:48]` **Slimen**: يعيشك يا أمّي يعيشك.
+- `[05:50]` **Zina**: ما تخافش عليه يا أمّي فضيلة، ما دامه معايا، في الحفظ والأمان.
+- `[05:50]` **Slimen**: وما تنساش زادة الجيران اللي يطلّوا عليك مالـ balcons-ات! إيه...
+- `[05:53]` **Fadhila**: واللطف يا بنيتي، تقول عليك ما تعرفش كبيدة الأم. بربّي كيفاش تحبّني نعرفها وأنا الكبيدة متاعي ممعوصة؟
+- `[05:53]` **Slimen**: قاعد نحسب إيه، قاعد نحسب... باهي باهي، في الأمان.
+- `[05:55]` **Slimen**: سبّق في الحصيرة قبل الدار... الجيران الجيران!
+- `[05:57]` **Azza**: نانا! هاني جيت.
+- `[05:58]` **Janet**: عزّة! مرحبا مرحبا بيك في داركم، وفي كوجينتي!
+- `[06:00]` **Slimen**: أمي، أمي، أمي! ما تاخوش عليها عالأعصاب المدة هذي الكلّ.
+- `[06:04]` **Fadhila**: لا لا يا وليدي، أنا ما ناخوش عليها، وما نتغشّش منها بالكلّ. أنا كي تبدا إنتي مرتاح هذيك الفايدة.
+- `[06:11]` **Slimen**: يعيشك يا أمي، يعيشك. حتى أنا يا أمي ما نلّوج كان على راحتك راهو.
+- `[06:16]` **Fadhila**: أنا مرتاح، بعد اللي عندي راجل، تبارك الله.
+- `[06:21]` **Slimen**: راجل... ونص!
+- `[06:24]` **Fadhila**: هيا عاد، ما تنساش اللي ربّي رزقنا بالسبوعي وخَيّك.
+- `[06:30]` **Slimen**: إيه يا أمي، هذاك علاش قلت لك راجل ونص!
+- `[06:34]` **Fadhila**: نعم بابا؟ أسبوعي نصّ مالا على ولديّ؟
+- `[06:38]` **Slimen**: نفدلك معاك أمي، نفدلك معاك! هذاك أسبوعي حتى بالميزان يجي زوج رجال وربع!
+- `[06:44]` **Fadhila**: إنتي ولّيت تهزّ وتصبط، أيا تصبح على خير.
+- `[06:48]` **Slimen**: تصبح على خير وعافية أمي.
+- `[06:55]` **Zina**: أيجا سلومة نحكيو على الدار اللي نحب نعملها.
+- `[06:58]` **Slimen**: حبّ على روحك! أنا الليلة نحب نرقد، متفاهمين؟
+- `[07:02]` **Zina**: أمان سلومة، من بكري وأنا نستنى فيك راهو.
+- `[07:05]` **Slimen**: اسمع، لا سلومة ولا حلّومة، أيا يزّيني يعيشك! الليلة لا عاد نحب نسمع لا على كريديات ولا على فيلات!
+- `[07:15]` **Sboui**: أويلي، أويلي... نهار باش نرجع نخدم حاس روحي هكا كي الكساد هبط عليّ...
+- `[07:22]` **Azza**: بربي شنقول أنا؟ راجعة لنانا ومرجنانا!
+- `[07:25]` **Sboui**: مرجنانا؟ اسمع اسمع، كان قالت لك هكا ولا هكا قلّي، راك ولّيت براجل راهو!
+- `[07:32]` **Azza**: إيجا هوني سي بو قلادة، ما عادش نحبّك تخرج مهنتل.
+- `[07:37]` **Sboui**: شبيني أنا؟ هكا؟
+- `[07:39]` **Azza**: سكّر سوريتك! أوف، حتى إنتي زادة ولّيت في ذمّة مرا راهو!
+- `[07:44]` **Sboui**: هاو الكلام الحلو ولا لوّح! هكاكا نمشي نخدم في فورمة! هيا باي باي!
+- `[07:51]` **Azza**: حقّا! فكّرتني.
+- `[07:54]` **Azza**: اسمع اسبوعي، هاني ننبّه عليك: الكيكيكي كوكوكو مع دلندة، ما عادش نحبّو. وحتى "ددو" هذي ما عادش نحبّ نسمعها.
+- `[08:01]` **Sboui**: إيوا، وشباش نعيّط لها؟
+- `[08:04]` **Azza**: عيّط لها باسمها: أختي دلندة!
+- `[08:06]` **Sboui**: ها قلتي في فمّك ريت: دلندة راهي كي أختي!
+- `[08:10]` **Azza**: يظهر لك! ما ثمّاش أختي، كان من لحمي ودمي.
+- `[08:15]` **Azza**: وزيد أنا ما نحبّش يقولوا عليّ راجلها زعباء... حاجة أخرى!
+- `[08:22]` **Sboui**: شنوّة تو؟ أمي ما نعيّط لهاش أمي، وخويا ما نعيّط لوش سيدي خويا؟!
+- `[08:27]` **Azza**: لا. اللمجة متاع العشرة تفسّد لك فطورك. ولذا، ما ثمّاش كسكروت معجون وزبدة!
+- `[08:34]` **Sboui**: أوه، اسمع اسمع: البنات تعافن وما قلنا شيء، بالماكلة!
+- `[08:41]` **Azza**: نعم؟ نعم؟ البنات تعافن؟!
+- `[08:44]` **Azza**: آه... إنتي يظهر لي باش نحرّم عليك البيرو جملة!
+- `[08:48]` **Sboui**: لا لا، عزوزتي، ما نقصدش، نفدلك معاك، ما عادش فكّر عليّ، ماني ماشي للخدمة... هاه، bisou؟
+- `[08:55]` **Azza**: ما ثمّاش bisou!
+- `[08:57]` **Sboui**: أوه شنوّة!
+- `[09:00]` **Sboui**: ددو... يعيشك فوشيكا...
+- `[09:03]` **Sboui**: صباح الخير...
+- `[09:05]` **Dalenda**: يو يو يو يو! صباح الخير سبوعي!
+- `[09:08]` **Sboui**: اسكت! اسكت لا تسمعك الأخرى!
+- `[09:11]` **Dalenda**: واه، ما نزغرطش على العروس مزال كي رجع لخدمتو؟ شكون الأخرى سبوعي، على عزوزتك؟
+- `[09:15]` **Sboui**: إيه عزوزتي... ددو، ددو، ددو... نحكي لك من بعد.
+- `[09:19]` **Dalenda**: سبوعي إنتي علاش بعد؟ خير البرّ عاجله!
+- `[09:24]` **Sboui**: نعم؟ وأنا مازلت نحكي حكاية قدّامك؟ شنوّة، تحبّ تفوّحك حكاية لوتيل؟
+- `[09:28]` **Dalenda**: أمان سبوعي، ردّيتني صبّابة؟
+- `[09:31]` **Sboui**: Oui، صبّابة!
+- `[09:33]` **Dalenda**: باهي، أما كيما قال المتنبّي: كي يضيق بيك الدهر يا مزيّانة، تدور ما تلقاش غيري أنا. ساعة كنت باش نبشّرك بحكاية، أما توّا اقعد هكاك حتى نرضى عليك أنا.
+- `[09:45]` **Sboui**: وسّع بالك فوشيكا... إي احكي لي هيا!
+- `[09:49]` **Sboui**: بعد، بعد... استنّى، عزوزتي تمشي لدار خالتي جنّات، وبعد نحكيو، تنجّم تسمعنا راهو.
+- `[09:54]` **Slimen**: صباح الخير.
+- `[09:55]` **Sboui**: صباح الخير سيدي خويا!
+- `[09:56]` **Dalenda**: صباح الخير docteur.
+- `[09:58]` **Slimen**: ياخي إنتي اليوم ترجع؟
+- `[10:00]` **Sboui**: ريت سيدي خويا! شهر العسل تعدّى فيسع!
+- `[10:03]` **Slimen**: باهي بركة، باهي بركة. قل ربّي يعدّي هالنهار على خير.
+- `[10:07]` **Slimen**: عندي rendez-vous-ات الصباح؟
+- `[10:10]` **Dalenda**: لا docteur.
+- `[10:12]` **Slimen**: Très bien. مالّا عدّيلي برك الإسكان.
+- `[10:15]` **Slimen**: وبربي نقصونا من الحكايات الفارغة هاه! ما تبطّاش.
+- `[10:22]` **Dalenda**: ياخي شبيها الأيامات، ديما منرفز؟ تعرف تبدّل معايا برشا برشا!
+- `[10:27]` **Sboui**: ستانس، تو تستناس. أنا متبدّل معايا ملّي عرفنا بعضنا! هذاكا تلقاه الصباح يجي خارج، مرتو صبّت لو...
+- `[10:36]` **Dalenda**: حقّ فكّرتني، احكيلي على مرتك!
+- `[10:39]` **Zina**: يا فاطمة!
+- `[10:41]` **Fatma**: نعم ماما؟
+- `[10:42]` **Zina**: إيجا عيش بنتي إيجا.
+- `[10:45]` **Fatma**: نعم؟
+- `[10:46]` **Zina**: اسمع فطّومة، برّا امشي جيبلي شوية أوراق بيض، وقلم، ومسطرة، و gomme.
+- `[10:53]` **Fatma**: لواش؟ ما تقوليش حتى إنتي مازلت ما كملتش devoir الـ math متاعك!
+- `[10:57]` **Zina**: لا، برّا امشي جيب اللي قلت لك ويزّي مالضمير برّا!
+- `[11:02]` **Fatma**: باهي.
+- `[11:04]` **Slimen**: عجب، مثبّت ثمّا كاري باش يخرج وأنا ما في باليش بيه؟
+- `[11:10]` Bon، عرفتي أنا مانيش sûr، أما تو نمشي نسقسي على الحكاية.
+- `[11:14]` **Slimen**: آه، نبّه عليك! تعرفني حكاية التنسنيس على الجيران ما نحبّهاش!
+- `[11:19]` عارفين. تي معناتها ردّ بالك وما تقلّقش سيدي...
+- `[11:23]` **Slimen**: تمشيش تسمع بحاجة وما تقولّيش!
+- `[11:26]` **Slimen**: إيه سيدي، إيه، مفهوم مفهوم. Très bien. باهي باهي. بارك الله فيك سيدي، في الأمان.
+- `[11:34]` **Slimen**: Oui، ألو؟ أه زينب، أه شثمّا؟
+- `[11:38]` **Slimen**: مربّع مربّع؟ إيه... عشرين متر على عشرين.
+- `[11:42]` **Slimen**: شنوّة؟ دايرين بيها الجيران ولا لا؟
+- `[12:00]` **Azza**: مش هكا نانا؟
+- `[12:02]` **Fadhila**: يا خسارتك، ساعينا اليوم باش نطيب كسكسي، باش تجي إنت وراجلك تفطروا معايا.
+- `[12:07]` **Azza**: شنو هو هذا نانا؟ تقول نحلم!
+- `[12:12]` **Fadhila**: آي زيّزي من الدقّان، آي هاني قريتلك حسابك في فطيرة، بعثت الولايد فوشيكا جابهملي آي.
+- `[12:19]` **Azza**: لا الحمد لله نانا، مزلت كيف فطرت أنا والسبوعي.
+- `[12:23]` **Fadhila**: تي هيا عاد الفطاير يتاكلوا عالشّباع هيا.
+- `[12:27]` **Azza**: باهي، مشيت معاك.
+- `[12:31]` **Fadhila**: آه، يا غيبة السبوعي، نعرفو يموت عالفطاير.
+- `[12:37]` **Azza**: لا لا لا، أحسن كي ما يراهمش، الحق أنا نحبّو ينقّص شوية، ماك تعرف شِيقولوا عالعرس يحلّ البدن.
+- `[12:44]` **Fadhila**: اممم، هاه، الكلام هذايا قولوا لرويحتك يا بنيتي، حتى إنت ماكش ناقصة!
+- `[12:52]` **Azza**: يا حسرة عليك، ساعينا زدت ضعفت ملي عرّست.
+- `[12:57]` **Fadhila**: اممم، عاملة régime ولا بطّلت الفطاير برك؟
+- `[13:03]` **Azza**: لا، ضعفت مالغزّول اللي ماحرني، ملي سكنت في ستوديو العجب!
+- `[13:09]` **Fadhila**: ما أنا قلتلك دوب ما يفرغ ال...
+- `[13:12]` **Azza**: ...البورتمان تنقّلنا، حفظناها يا نانا، للّي ولّيت كي تصاور فلسطين في الأخبار.
+- `[13:18]` **Fadhila**: بربي قولّي شتحبّني نعمل؟ آه؟ ندور عليهم نخرج حد هكا من راسي ونطرّدو؟ تي حتى ماللحرام حرام.
+- `[13:26]` **Azza**: كان تزيدهم في الكراء، لا بد واحد منهم يهجّ.
+- `[13:31]` **Fadhila**: يا ريت! أما ما ننجّمش، مزلت كي زدتهم في الكراء عندي شهرين برك.
+- `[13:38]` **Zina**: هاكا شفتها؟
+- `[13:41]` **Fatma**: ساعينا ماما هاذي ظهرتلي صغيرة شوية.
+- `[13:45]` **Zina**: أو فتوّمة، خمسة ميترو على خمسة ميترو راه! أنا ظهرتلي ça va.
+- `[13:51]` **Amani**: Salut!
+- `[13:52]` **Zina**: أهلاً ميّ، salut.
+- `[13:54]` **Amani**: ياخي فاش تعملوا؟
+- `[13:56]` **Zina**: ماما قاعدة تصوّرلنا في دارنا الجديدة.
+- `[14:00]` **Amani**: ها! ça y est باش نسكنوا في النصر؟
+- `[14:02]` **Zina**: بشويّة، بابا اليوم مشى يشوفلنا في حكاية الـ crédit.
+- `[14:06]` **Amani**: الحمد لله يا ربي، وأخيراً حلم حياتي باش يتحقق!
+- `[14:12]` **Fatma**: تعرف ماما، تظهرلي باش نتوحّش حومتنا.
+- `[14:16]` **Zina**: بربي أخطاني إنت! ياخي طالعة لبوك ولا شنيّا حكايتك؟ باش تتوحّش حومتنا! ما قعدت الحومة كان في الـ publicité!
+- `[14:24]` **Zina**: قولّي أماني، شتحبّو نعملّكم في بيتكم؟ balcon ولا baie vitrée؟
+- `[14:30]` **Amani**: بيتكم؟ أسمع ماما هاني ننبّه عليك من توّا، أنا موش ناوية نعدّي بقيّة عمري فرد بيت، أنا وهذي!
+- `[14:38]` **Fatma**: حتى أنا ما حاجتيش بيك يا للّا، باهي ولاّ لا!
+- `[14:42]` **Janet**: شنو هو شنو هو، شبيكم تتعاركوا؟
+- `[14:46]` **Fatma**: لا، قاعدين نحكيو على بيتنا ال...
+- `[14:49]` **Zina**: للّا أماني، قالتلك ما عادش تحب تسكن فرد بيت هي وأختها، قال شنو هو الدار هذي ضياقت علينا!
+- `[14:58]` **Janet**: هو هذا كلام؟ ما لا شِيقولوا اللي يعيشوا بالعشرة من الناس فرد بيت؟ الأخوة عمرهم ما يتفارقوا للّي يكبروا، من بعد تفهم قيمة أختك بحذاك.
+- `[15:08]` **Janet**: وإنت شنوما هاك الأوراق؟
+- `[15:11]` **Zina**: لا قاعدة نفهم في فاطمة في دروسها.
+- `[15:15]` **Janet**: إنت تفهم في فاطمة في دروسها؟ ها؟ يصير...
+- `[15:19]` **Sboui**: أما فوشيكا... toujours فوشيكا، باش نقتلو على حكاية الدار كان باش تقولّي...
+- `[15:25]` **Beji**: ياخي قولّو عاد هاو طلب منك السماح.
+- `[15:28]` **Sboui**: لا، يلزمو يحلفلي ما عادش يقول عليّا صبّاب بالكل!
+- `[15:32]` **Beji**: يا سيدي تو نشهد أنا معاه، اللي إنت للناس ماكش الصبّاب.
+- `[15:36]` **Sboui**: أما فوشيكا قولّي قولّي... آه يلزمك تحلفلي!
+- `[15:39]` **Beji**: أسمع، طفي، أعطو نقولك أنا. سي فوشيكا سمع اللي فمّا كاري باش يخرج، إنت قول لنسيبتك تاخو البرطمان وهو ياخو الستوديو متاعك، هاكا عارفين شكون فينا الصبّاب توّا!
+- `[15:49]` **Sboui**: جوّ يا باجي جوّ! تعرف يا باجي، لو كان يفرغ البرطمان شطر مشاكلي تتحلّ!
+- `[15:56]` **Beji**: شتلّا غيرك، يكتب عليك الصداق! هههه برّا يا فريخ!
+- `[16:02]` **Slimen**: ألو دلندة، جيبي يعيشك هكّ الـ calculatrice وتيجي بحذايا.
+- `[16:11]` **Slimen**: تفضّل دلندة تفضّل أقعد أختي، باش تعاوني في الحساب يعيشك.
+- `[16:17]` **Dalenda**: حاضر docteur.
+- `[16:19]` **Slimen**: شوف، عندك ميتين وخمسين مليون.
+- `[16:22]` **Dalenda**: شخصّ!
+- `[16:24]` **Slimen**: شخصّ؟! كان تعرف قدّاش ترجّعهم ميتين وخمسين مليون، لمّا تحمد ربي اللي إنت عايشة مع الوالدة.
+- `[16:31]` **Slimen**: ترا ترا اضربهم اضربهم، اضربهم في الأربعة في المية. Ok؟
+- `[16:37]` **Slimen**: زيد توّا اضربهم في ثمانية في المية.
+- `[16:41]` **Slimen**: Ça va؟ وزيدهم ثناش في المية.
+- `[16:45]` **Slimen**: توّا اقسم الكل على ثناش في العشرة.
+- `[16:49]` **Dalenda**: في المية؟
+- `[16:51]` **Slimen**: لا، عشرة سنين، متاع ترجيع الـ crédit.
+- `[16:55]` **Dalenda**: وإنت علاه ترجّع فيه على عشرة سنين docteur؟ رجّعو على عشرين سنة أرتحلك.
+- `[17:00]` **Slimen**: عشرين سنة؟ هه، لا لا لا لا، أنا ناوي ناخذ التقاعد متاعي في الستين سنة، ونحب نرجّع الـ crédit هذايا قبل ما ناقف عالخدمة.
+- `[17:09]` **Dalenda**: علاه؟
+- `[17:11]` **Slimen**: لا ما هو نقصد أنا، إحنا les privés، عندنا الحق في التقاعد المبكر، نجموا ناخذوا التقاعد وإحنا صغار.
+- `[17:19]` **Slimen**: قدّاه طلعت قدّاه طلعت الحكاية؟
+- `[17:22]` **Dalenda**: اممم... برشا صفّارات.
+- `[17:25]` **Slimen**: ها؟ شنو هو؟
+- `[17:27]` **Slimen**: لا لا خويا ما يساعدش، ههه، لا لا لا موش حل هذايا.
+- `[17:32]` **Slimen**: تعرف كيفاش، الحل الثاني إنّي أنا يلزمني نسبّق أكثر فلوس من عندي.
+- `[17:37]` **Dalenda**: تحكي عالـ autofinancement؟
+- `[17:39]` **Slimen**: أسمع سيدي! راك تفهم في الحسابات!
+- `[17:42]` **Dalenda**: لا docteur، تي موش شكيب طيّارة متاع حسابات، عامل MBA، عرفتو ماو docteur؟ الـ Master of Business and Administration.
+- `[17:47]` **Slimen**: إيه إيه، الماستير الماستير، ما عادش فالح تقولّو الماستير توّا راه، هكا الماستير! باهي بارك الله فيك دلندة تنجم تمشي. أسمع سيدي، وعندو ماستير زادة!
+- `[17:50]` **Fadhila**: ما تخافش، بقدرة ربي لاباس.
+- `[17:52]` **Guest**: آي أختي تفضّل، إن شاء الله فرحتك.
+- `[17:54]` **Fadhila**: هيهيهي، هذيكا فرحت وفّات، عروسة جديدة راهي، مازالت كي روّحت من شهر العسل متاعها. عرّست...
+- `[18:00]` **Janet**: مالة! فكيت عليها التابعة، في أقل من عام عرّست لها بفرملي، يضرب يسرح! بنتي راهي بنتي!
+- `[18:10]` **Client**: حتى أنا خالتي جنات عيشك أحسبني بنتك، واللازم لازم راه ما يغلى عليك حتى شيء.
+- `[18:18]` **Janet**: إي مرحبا مرحبا بيك، بنتي ونصّ!
+- `[18:22]` **Client**: حتى أنا زادة ما تنسانيش في البشارة!
+- `[18:26]` **Janet**: عزّة! مشيتش توا؟
+- `[18:28]` **Azza**: قلّي يا أختي، تحبش نزيد نحكيلك عالتابعة اللي كانت عندي؟
+- `[18:31]` **Janet**: آش خص! دقيقة أختي، هاني جاية. أمشي، أمشي...
+- `[18:36]` **Janet**: إش بيك؟ إش بيك يا طفلة؟ هبلت؟ مستلسة ترمي روحك عالكليونات متاعي؟
+- `[18:44]` **Azza**: لا، أمّا حبيت نفهمك، إلّي أنا فهمت.
+- `[18:48]` **Janet**: فهمتني؟ إش عندك فهمت إن شاء الله خير؟
+- `[18:51]` **Azza**: إنت نانا عملتني كي الـ publicité متاع الجرايد!
+- `[18:55]` **Janet**: أني publicité؟ إش بيك يا طفلة تهز وتنفض؟ ياخي طلعت كي العرافات إلّي يبداو يحكيو على معجزاتهم باش تصدقهم العباد ويكثروا كليوناتها؟
+- `[19:03]` **Azza**: حاكلك، لحاكلك إن شاء الله! ساعة أنا نتفوخر بيك قدام كليوناتك آهو؟ لا راني طامعة فيك لا شيء!
+- `[19:12]` **Janet**: كان جيت طامعة فيّ، ما تخمّمش باش نعطيك تسكن في برتمان بحق كرا studio؟
+- `[19:18]` **Azza**: ياخي إنت ناوية تكري لي البرتمان بالفلوس ها؟
+- `[19:21]` **Janet**: ها؟ مالة بلاش جملة؟ تاو أقل برتمان يدخل لي 250 دينار في الشهر، وأنا حرام فيّ برتمان حتى بمليون؟
+- `[19:33]` **Azza**: إيه، كان جيت نكري في البرتمان بمليون، راني ما عادش نخدم في العشيات.
+- `[19:40]` **Janet**: خليني نمشي توا، المرا راهي قاعدة تستنى.
+- `[19:42]` **Azza**: باهي! وأنا هاني ماشية نفطر، مع السبوعي!
+- `[19:45]` **Janet**: ووه! والكسكسي شكون باش يطيبهولي؟
+- `[19:50]` **Sboui**: شو زين، راني شقلبتها عاليمين، شقلبتها عاليسار، درت منّ، درت منّ، زايد راه، ما ثماش حل! يلزمني نسبق من عندي أنا 80 مليون.
+- `[20:00]` **Fadhila**: إش قولكم في كويّس تاي؟
+- `[20:05]` **Sboui**: يعيشك يا أمي، يعيشك!
+- `[20:08]` **Azza**: Merci يا أمي فضيلة، عيشك.
+- `[20:11]` **Fadhila**: صحة وفرحة.
+- `[20:18]` **Azza**: إي، وطبّة الأرض متاع البلاد قدّاش تجيب؟
+- `[20:22]` **Sboui**: قدّاش تجيب، قدّاش؟ 30 مليون.
+- `[20:25]` **Azza**: شنوة؟ هكتار كامل بـ 30 مليون ها؟
+- `[20:31]` **Sboui**: هكتار، هكتار، هكتار... إسمع يا عزّة! أولاً الساعة الهكتار هذا جاي في جبل،
+- `[20:38]` **Sboui**: ثانياً جاي مصلوب، ماهوش بسيدي بوسعيد راه، في سيدي بو متروك!
+- `[20:45]` **Fadhila**: هايا سيدي، هاذم كعيبات مقروض باش تحلّيو.
+- `[20:54]` **Sboui**: يحلّي أيامك يا أمي!
+- `[20:56]` **Fadhila**: بالشفاء.
+- `[20:58]` **Sboui**: قلّي قلّي إنت، الحانوت متاعك قدّاش يجيب زعمة fonds de commerce؟
+- `[21:03]` **Azza**: بربي قلّي شكون مازال يحب يكري حانوتي؟ المرة الأخرى جاني الكاسكروتاجي، حب يعملو dépôt، عطاني فيه مليون هبوط.
+- `[21:11]` **Sboui**: شنوة مليون؟
+- `[21:14]` **Azza**: وجاني العطّار زادة، حب يتوسع، عطاني 500 دينار cash و800 سلعة.
+- `[21:21]` **Fadhila**: تعرف؟ المقروض عملتو بالسمن، جا يعطّش. ها، عجبكم التاي؟
+- `[21:29]` **Azza**: ياسر بنين يا أمي فضيلة، يعيشك!
+- `[21:33]` **Fadhila**: هاو الأعوام قدّامنا، وبقدرة السميع العليم تتعلّمي عليّ التاي.
+- `[21:37]` **Azza**: وهو ثمّ شكون ينجم يقدّك يا أمي فضيلة في التاي؟
+- `[21:40]` **Fadhila**: في التاي برك؟
+- `[21:42]` **Sboui**: آيا يا جماعة، بخاطركم توا.
+- `[21:45]` **Fadhila**: كل مقروض.
+- `[21:47]` **Sboui**: لا، يعمل لي الجاير.
+- `[21:50]` **Slimen**: آه سي فوشيكة! هاك تزفّر! والله صحة ليك، شايخ ناصب يا حبلفتى! أنا حاسدك على مخك الفارغ.
+- `[22:01]` **Guest**: توا ثبّت لي روحك خويا سليمان، تو إنت قاعد تشكر فيّ وإلا تذمّ فيّ؟
+- `[22:05]` **Slimen**: لا لا لا لا، لا هذا لا هذا! نقصد مخك فارغ من المشاكل الفارغة.
+- `[22:11]` **Slimen**: آي قلّي قلّي، علاش تزفّر؟ عرفك الباجي زادك في الشهرية؟
+- `[22:15]` **Guest**: لا خويا سليمان، أمّا أنا فرحان على خاطرني دبّرت برتمان لخويا السبوعي.
+- `[22:20]` **Slimen**: لسبوعي يا سيدي؟ إيه، هاي مازالت الصحبة تقضي! إش خص أنا لو كان يطيح بيّ صاحب هكّا، يسبق لي 50 مليون.
+- `[22:28]` **Guest**: إيه ما ماني ناوي نقبل عليه studio كي ينقّل منّو.
+- `[22:33]` **Slimen**: آه صار! هاي طلعت عندك مصلحة في جرتو! هاك طلعت صاحب كي عرفك الباجي!
+- `[22:41]` **Janet**: مممم، سي فوشيكة! الخطا السعيد! ما تقوليش جايني تحب نشوف لك؟
+- `[22:50]` **Guest**: لا خالتي جنات، جيت باش نعلمك إلّي فمّ كاري ناوي عالفصعة، إي! سقسيت لقيتو بالمجد، قاعد ينقّل في الليل بالسرقة.
+- `[22:59]` **Guest**: تعرف شكون هو؟ الكاري اللي فوق دار عمّك الصادق.
+- `[23:04]` **Janet**: وشكون آخر في بالو بالموضوع؟
+- `[23:07]` **Guest**: الباجي والسبوعي شاكّين، وأنا نستنّى في السبوعي يخرج باش نبشّرو.
+- `[23:18]` **Guest**: مو لاباس خالتي جنات؟
+- `[23:23]` **Janet**: أحكي بشويّة! إيه، إسمع، أقعد أقعد، أقعد.
+- `[23:27]` **Janet**: إسمع، هاني باش نلقى لك حل في السكنة.
+- `[23:31]` **Guest**: شنوة؟
+- `[23:33]` **Janet**: أمّا على شرط: ما تقول لحتّى حدّ عالكاري اللي باش يخرج.
+- `[23:37]` **Guest**: وعلاه؟
+- `[23:38]` **Janet**: نحبّو سرّ بيناتنا، يموت. خاطر نعرفك راهو: وين تمشي ولسانك يمشي.
+- `[23:43]` **Guest**: إنت شنويا خالتي جنات؟ على حكاية صارت مرّة شدّيتها لي عامين ها؟
+- `[23:46]` **Janet**: شوف، الكاري اللي باش يخرج أنا في بالي بيه.
+- `[23:51]` **Guest**: شنوة؟
+- `[23:52]` **Janet**: إيه! وأنا اللي قلت لو باش ينقّل بالليل، باش ما يفيقوش بيه الجماعة.
+- `[23:55]` **Guest**: صاار! هاذي الحكاية مش قادملك في كراه ولا حاجة؟
+- `[23:58]` **Janet**: مالة!
+- `[24:00]` **Janet**: ما ثمة حد ينجم يكذب جنات في نهار كراء!
+- `[24:04]` **Janet**: المهم المهم، الراجل حشمني، أي، وقالي باش يعطي الدار لخوه، يا عروس جديد ومخسور.
+- `[24:10]` **Fouchika**: شنوة يا جنات؟ حشمك ولا زادك مرشانة في الكراء؟
+- `[24:15]` **Janet**: أسكت أسكت!
+- `[24:17]` **Fouchika**: به، السبوعي وعزة كي يفيقوا بالكاريا الجديدة آش باش تقول لهم؟
+- `[24:21]` **Janet**: السبوعي وعزة هاذاكم مشكلتي أنا! الحكاية وما فيها خذيت خاطر في جردة يا ولدي، كانك ع البرطمانات ماهمش هاربين، توا تجيهم فرصة أخرى هايا.
+- `[24:34]` **Fouchika**: ومشكلتي أنا؟ هو وين باش نسكن؟ راني مليت من الغمة والنوم على المولة قسمت لي ظهري!
+- `[24:40]` **Janet**: باهي باهي اسكت بركة. هاو عندي بيت في المدخل متاع البالاص، قبل وقت الفرنسيس كان مجعول للـ concierge، ياك مسكر ومعبي بالخردة.
+- `[24:49]` **Janet**: برّا سيدي حط الخردة اللي فيه في بيت السطح واسكن فيه، ياك محسوب في كبر الـ studio متاع السبوعي ولا أصغر شوية.
+- `[24:57]` **Fouchika**: باهي باهي ما يسالش، أما ما تقوليش باش تحسب لي عاد كراء في سوم الـ studio متاع السبوعي!
+- `[25:03]` **Janet**: مادام باش تدهن وتنظف، إنت برّا يا سيدي نقولوا نكريهولك ولا نحسبهولك باش طرّح حق الكراء متاع السبوعي، ياك؟ باهي، والعام الجاي يعمل الله دليل.
+- `[25:11]` **Janet**: مالا تفاهمنا: كلمة ما تقولها لحد حتى يجي الكاري الجديد، ما كانش لا حلت لا ربطت!
+- `[25:17]` **Fouchika**: حاضر خالتي جنات، هاي خلّي نمشي أنا توا.
+- `[25:20]` **Janet**: إيجا لهوني! وين ماشي؟ اطلع بيهم! شنوما؟ شهرين ضمان وشهر كراء مسبق، كل حاجة في بلاصتها أوليدي.
+- `[25:25]` **Fouchika**: باهي خالتي جنات، راس الشهر نعطيهم لك.
+- `[25:28]` **Fouchika**: بيناتنا يا ددو، العرس باهي وخايب وصعاب.
+- `[25:34]` **Sboui**: فوشيكة! إيجا يا فوشيكة إيجا!
+- `[25:37]` **Fouchika**: آه السبوعي سامحني ما شفتكش، خلّي نمشي عرفي يستنى فيا.
+- `[25:42]` **Sboui**: يا ولدي إيجا دقيقة، إيجا إيجا! قلّي فوشيكة، ما سقسيتش ع البرطمان؟
+- `[25:48]` **Fouchika**: برطمان؟ إني برطمان؟ آه إي إي البرطمان اللي قال عليه عم الصادق؟ هاذيكا ما ظهرت إشاعة، ياخي ما تعرفوش عمك الصادق إنت؟
+- `[25:56]` **Sboui**: إيجا إيجا، قرّب قرّب، مالا شكون تعمل إنت عند خالتي جنات؟
+- `[26:00]` **Fouchika**: أنا؟ آه إي نسقسي لك على حكاية البرطمان، وزيد عندي قضية معاها! السبوعي، نخلط عليك من بعد للحانوت توا نحكي لك، أيا لا عرفي يطردني!
+- `[26:10]` **Dalenda**: تعرف فوشيكة؟ حقو مراتك عزة، باش تنحي له التمهميش وتجيب له الثنية!
+- `[26:16]` **Sboui**: شو معناتها ددو؟ معناتها أنا زادة مهمش؟
+- `[26:21]` **Dalenda**: آه؟ تو بلاش!
+- `[26:24]` **Sboui**: السبوعي! وإنت ترصّصها عاد اليوم، والله بهيج!
+- `[26:29]` بربي فك عليا، إنت ما تعرفش تنسّس، توا نمشي أنا نجيب الصحيح.
+- `[26:36]` **Fouchika**: في آش قام يا عرفي؟ تي نسألك: الراجل باش يبدل الـ mobilier متاعو!
+- `[26:40]` توا هكا؟ ثمة واحد يبدل الـ mobilier متاعو في الليل؟
+- `[26:44]` **Fouchika**: يبدل يا عرفي، على خاطر قال لك هو خايف من العينين، وخايف زادة لا خالتك جنات تشوفه تولّي تزيدو في سوم الكراء!
+- `[26:51]` والله كي تجي تشوف عندو الحق! ها، مالا باش ترسّي للسبوعي بلاش، وباش ترسّي لك إنت كالعادة هاكا عساس في الحانوت!
+- `[27:02]` **Fouchika**: لا يا حسرة يا عرفي! أنا سلكت أموري، وماني تفاهمت أنا وخالتي جنات باش تكريلي البيت متاع الـ concierge!
+- `[27:10]` شنهو؟ أمان أمان! وأنا قد ما لحلحت فيها باش تكريهالي ما حبتش، قالت لي خايفة من الـ fonds de commerce! بربي قلّي بقداش كراتهالك؟
+- `[27:21]` **Fouchika**: تحكي غير غالي بالكل يا عرفي، تي محسوب في سوم كراء الـ studio متاع السبوعي!
+- `[27:27]` يو! في وقتي وساع قلت باش تعمل فيها affaire! فوشيكة، تكونش dégourdi...
+- `[27:35]` كي ياخذ السبوعي البرطمان، تاخذ إنت الـ studio، وتعطيني بيت الـ concierge! آش قولك؟
+- `[27:41]` **Fouchika**: ها، لا سامحني يا عرفي عاد، أنا تساعدني بيت الـ concierge خير من studio السبوعي.
+- `[27:46]` عجب! مش قلت البيت أصغر من الـ studio وفرض سوم؟
+- `[27:50]` **Fouchika**: إيه يا عرفي، ما تنساش اللي هي في الـ rez-de-chaussée!
+- `[27:54]` أمان يا فوشيكة! أنا نقول لك البيت حاجتي به وإنت مكيكز! بربي قلّي، علاش كون جد بيت أصغر من الـ studio وفرض سوم؟
+- `[28:03]` هم! برّا برّا برّا... توا فهمت وفقت بالملعوب الكل، وفهمتك إنت علاش خذيت البيت وما تحبش تسلم فيها!
+- `[28:12]` ما تفسّر لي شيء! أنا نفيق بها على بعد كيلومترات وهي طايرة في السماء! إنت خذيت البيت باش تحل حانوت كيما حانوتي، وتلهف لي الحرفاء متاعي قبل ما يخلطولي!
+- `[28:23]` **Fouchika**: يا عرفي قدّاكش... ياخي أنا متاع هذا؟ أنا كي نحب نعمل commerce يا عرفي، نعمله متاع ماكلة يمشي خير!
+- `[28:34]` **Slimen**: أوح... شوف زينب، حسب كلام سي الطيب، الأرض والبني متاع الدار والـ cabinet باش يتكلفوا لنا مئتين وخمسين مليون، gros œuvre بركة!
+- `[28:46]` **Zina**: زعمة أربعمئة ميترو يكفيونا؟
+- `[28:50]` **Slimen**: أو، اسمع زينب: سنتيمتر carré آخر لا!
+- `[28:54]` **Zina**: أو سلومة، ساعنا شوية، piscine وتشيشة هكا gazon في جنينة!
+- `[29:00]` **Slimen**: شو؟ وكمل jacuzzi وقتها عاد! اسمع خليني نعيشك من فضلك تويكة اللازم في اللازم، ومن بعد ربي يعمل دليل.
+- `[29:11]` **Slimen**: Bon أنا كي حسبت وكلمت البنكاجي، تعرف اللي لازمنا نسبقوا من عندنا ثمانين مليون كاملين؟
+- `[29:19]` **Zina**: أي شني المشكل؟ ما هو الطيب يعرف البنكاجي. Attends نكلم فوفا، تكلم الطيب، يكلم البنكاجي.
+- `[29:25]` **Slimen**: هاك الدنيا مسيبة يا تهيّلك! شوف زينب، علاش إنت ما تكلمش أمك تسلفنا شوية فلوس، ونبداو نرجعوهم لها بعد ما نخلص الـ crédit؟
+- `[29:36]` **Zina**: أو أمي؟ ماك تعرفها، فلوسها يخدموا، شيء bloqué وشيء في البورصة! وبرّا عاد زيد قول لها اللي إنت باش ترجعهم لها بعد عشر سنين!
+- `[29:47]` **Slimen**: قلت نبدا نرجعهم لها بعد عشر سنين! ومنين أنا منين؟ منين باش نجيب خمسين مليون ضربة واحدة؟
+- `[29:56]` **Zina**: خمسين مليون؟! Impossible maman باش تسلفنا خمسين مليون!
+- `[30:00]` **Slimen**: حاول، انت شخسرت؟
+- `[30:03]` **Zina**: باهي، وانت وقتاش باش تكلم أمك على بيعان الأرض؟
+- `[30:07]` **Slimen**: تو هكا يا زينب هكا؟ دقو شقو؟ وزيد الحكاية مجهمة عليّ الحقيقة متاع ربي. في العقل، في العقل تو نقولولها، حتى لين ندبّرو خمسين مليون الساعة قبل.
+- `[30:15]` **Zina**: امالا ما نكلم أمي إلا ما تكلم أمك.
+- `[30:18]` **Slimen**: شوف توا، شوف توا يا رسول الله هوكا الـ stress بدا يهز فيّ وينفض قبل ما نبني وقبل ما نعمل حتى شيء، امالا كي نوصل للـ finition أش باش يصير فيّ!
+- `[30:28]` **Sboui**: عزوزتي، ها نعملو طرح شكبة؟
+- `[30:34]` **Azza**: وعلاش ما نهبطوش للقهوة مش خير؟ هكاكا نعملو شيشة زادة.
+- `[30:40]` **Sboui**: تي عاد يا عزوزتي أمان ما تقيمناش، اسمع نعملو طرح شكبة واللي يخسر...
+- `[30:46]` **Azza**: يهبط الزبلة.
+- `[30:48]` **Sboui**: أوووه عزوزتي، تقولش عليك تبدا تستنى فيّ، نحي حوايجك ياولدي تذكر الزبلة.
+- `[30:54]` **Azza**: ماهو كاميونة البلدية قريب تتعدى، كي نهبطوها بكري تجيب لنا القطاطس والروايح الخايبة، فهمت سيدي؟
+- `[31:00]` **Sboui**: حاضر يا madame لبيب. اسمعني عزوزتي، نرجع لحكاية السنافيّة، نعملو طرح اما ما فيه لا رابح لا خاسر، بالتوت!
+- `[31:06]` **Azza**: باهي.
+- `[31:09]` واحدة واحدة، ما تهزّش... تو نجيبوه.
+- `[31:41]` **Sboui**: فوشيكة؟ شتعمل هون؟ شكون عطاك المفتاح؟
+- `[31:45]` **Fouchika**: نعلمك رسمياً يا بابا اللي البيت هذي ولات الـ studio متاعي. إي، هذاكا علاش مشيت لخالتك جنات أنا باش تكريهالي، عطاتني المفتاح، جيت نعمل في طلة.
+- `[31:55]` **Sboui**: إن شاء الله مبروك فوشيكة!
+- `[31:57]` **Fouchika**: تعيش!
+- `[31:59]` **Sboui**: بعد توا تتسمى جارنا!
+- `[32:03]` **Fouchika**: علاه؟ ياخي قبل كنت نسكن في الرباط الآخر أنا؟
+- `[32:07]` **Sboui**: حقا فوشيكة، مش عمك الصادق طلع عندو الحق؟
+- `[32:12]` **Fouchika**: هاه؟ كيفاش؟
+- `[32:13]` **Sboui**: توا أنا هابط، تعرضولي زوج رجال ينقلو في حوايج الكاري، ناوي على الفصعة! ياخي ما ريتهمش انت؟
+- `[32:23]` **Fouchika**: إي إي، إي أما أنا ريتهم مطلعين الموبيليا مش مهبطينها، معناتها حسب رايك قاعدين يعمرو في الدار ولا يفرغو فيها؟
+- `[32:35]` **Sboui**: إي... يعمرو.
+- `[32:38]` **Fouchika**: إي، والكاري يا خويا لو كان جا ناوي على الفصعة، يعمّر دارو قبل ما يفصع؟ لا!
+- `[32:45]` **Fouchika**: إي، معناتها شكون توا عندو الحق؟ أنا ولا عمك الصادق؟
+- `[32:51]` **Sboui**: انت انت...
+- `[32:53]` **Fouchika**: اتهنا يا سبوعي يا خويا، أنا ما دامني دبّرت وين نسكن، بقدرة ربي أي برتمان يفرغ المرة الجاية نقوللكم عليه قبل ما تعاود تكريه خالتك جنات.
+- `[33:03]` **Sboui**: يعطيك فوشيكة...
+- `[33:08]` **Sboui**: فوشيكة، شقلت توا، شقلت؟ "قبل ما تعاود تكريه"! توا فهمت الحكاية! بعد البرتمان فرغ وتعاود تكرا، وانت سيادتك طفّيت الضو ما جيتش قلتلنا! إي وهذاكا علاش عطاتك البيت!
+- `[33:16]` **Azza**: شبيك وليت تتفلم انت؟
+- `[33:18]` **Sboui**: شكون اللي معلّم ترى، أنا ولا انت؟ هاه؟ هذي صحبة سي فوشيكة؟ باهي فوشيكة باهي!
+- `[33:21]` **Azza**: أمان السبوعي، هذاك فمي معاكم، كي وليت نخمم عليكم، وليت دوني؟ باهي، هاو ما عادش ندخل لا في شكون كرا لا في شكون نقل، باش نشد بيتي ودبرو روسكم.
+- `[33:26]` شكراً. Allô؟
+- `[33:28]` **Azza**: إن شاء الله خير، شكون؟
+- `[33:29]` خوتي هذي مش أخلاق، هكا كلام ما يصحش، Allô، آه!
+- `[33:32]` **Janet**: Allô!
+- `[33:33]` **Azza**: Allô!
+- `[33:34]` **Janet**: شبيك؟ مو لاباس؟
+- `[33:35]` **Azza**: لا، مانيش لاباس! هكا يا نانا؟ هكا تعمل فيّ؟ موش وعدتني كي يفرغ برتمان تخليهولي؟
+- `[33:41]` **Janet**: برتمان فرغ؟ وقتاه؟
+- `[33:43]` **Azza**: هالأيامات، واليوم تعاود تكرا! وبالأمارة هاوكا زوايز هكا النقالجية يطلعو في الموبيليا!
+- `[33:50]` **Sboui**: إي، يحكي على البرتمان اللي فوق دار عم الصادق.
+- `[33:53]` **Janet**: آآآه سارة! فجعتوني، وانا سخابلي الحكاية بالمجد! يا لالا، البرتمان هذاكا مكري للكاري اللي باش يسكن فيه توا.
+- `[34:03]` **Azza**: ما فهمتش شيء!
+- `[34:06]` **Janet**: هاو باش نفهمك.
+- `[34:10]` **Janet**: الكاري الأصلاني مشا يخدم في الخارج، وقبل ما يسافر حط خوه يسكن فيه باش من بعد كيف يعاود يرجع يعاود ياخذو من عندو ويعرّس فيه.
+- `[34:21]` **Azza**: حقا؟ وشبيني ما نعرفوش؟
+- `[34:23]` **Janet**: تي لا عاد، هذي كرية قديمة صارت قبل ما تجي انت بحذايا.
+- `[34:28]` **Azza**: يا نانا، راني قريتك وحفظتك، انت مستانسة تخلي كرية من تحت كرية؟
+- `[34:33]` **Janet**: عاد شبيه؟ ما دام شاوروني قبل، والكرا قعد هو هو ما تبدلش!
+- `[34:40]` **Sboui**: بالله علاش... شبيه ينقل في دبشو بالليل هذاكا؟
+- `[34:43]` **Janet**: هذاكا ماهو... باش ما يقلقش الجيران! آه، الراجل كان لبرة ومستانس بالنظام متاع القورة.
+- `[34:53]` **Sboui**: امالا وفوشيكة قال زادة...
+- `[34:57]` **Janet**: سارة، فوشيكة هو اللي عمّر فيكم عليّ؟ آه؟ باقي ما شبعتوش منو ومن عمايلو؟ باقي تسمعو في كلامو؟
+- `[35:06]` **Azza**: نقولك حاجة نانا، حكاية حيدريبك هذا اللي تحكي فيها ما دخلتش لمخي.
+- `[35:13]` **Sboui**: Oui، حتى أنا ما دخلتش لمخي.
+- `[35:16]` **Azza**: زايد الكلام توا.
+- `[35:17]` **Sboui**: زايد الكلام.
+- `[35:19]` **Azza**: اللي صار صار، أما...
+- `[35:21]` **Sboui**: صحّ عليك! اللي صار صار.
+- `[35:23]` **Janet**: اسكت اش شدّك توا؟ وانت كيف الباباغايو، الهدرة بيني وبين بنتي انت شمدخلك؟
+- `[35:28]` **Sboui**: بنتك ولاّت مرتي، ندخل ونص!
+- `[35:30]` **Azza**: يزيتشي توا، نقصتك أنا يا خويا؟
+- `[35:32]` **Azza**: اسمع نانا، هاني نبه عليك، المرة هذي هاني بلعت السكينة بدمها وسكتّ.
+- `[35:36]` **Azza**: أما المرة الجاية نسمع برتمان آخر فرغ وما خليتهوليش، نهج منو البلاد! وخلقتي، ريتها خلقتي؟ ما عادش تراها!
+- `[35:40]` **Janet**: أوه، وه وه وه، وين باش تمشي؟
+- `[35:42]` **Azza**: نمشي وين يجي! المهم ساقي ما عادش تحطها في هالدار!
+- `[35:45]` **Janet**: أنا زادة! ساقي ووجهي ما عادش تشوفهم!
+- `[35:48]` **Azza**: انت، ورايا!
+- `[35:50]` **Janet**: ولّيك من ربي! أوووه!
+- `[35:53]` **Sboui**: عزوزتي، وسّع بالك، وشهمك فيها، تو يجي نهار وتتحل... أمان...
+- `[36:00]` **Slimen**: تي عزوزي زادة تبارك الله عليك! ما سكتليش...
+- `[36:04]` **Slimen**: وشفتني أنا كيفاش زادة... حي! أوو! شعملتلك!
+- `[36:07]` **Zina**: الليلة هاذي، ما نعرفش كيفاش باش نبرّد ويجيني النوم!

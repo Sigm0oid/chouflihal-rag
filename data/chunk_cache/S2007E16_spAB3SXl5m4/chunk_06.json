@@ -1,0 +1,76 @@
+{
+  "lines": [
+    {
+      "end_sec": 11,
+      "speaker": "Unknown",
+      "start_sec": 2,
+      "text": "شوف شوف شوف، شوف شوف شوف، شوفلي حل، شوف شوف، شوفلي حل"
+    },
+    {
+      "end_sec": 20,
+      "speaker": "Unknown",
+      "start_sec": 11,
+      "text": "شوف شوف شوف، شوف شوف شوف، شوفلي حل، شوف شوف، شوفلي حل"
+    },
+    {
+      "end_sec": 25,
+      "speaker": "Unknown",
+      "start_sec": 20,
+      "text": "شوف، شوفلي حل"
+    },
+    {
+      "end_sec": 30,
+      "speaker": "Unknown",
+      "start_sec": 25,
+      "text": "شوف، شوفلي حل"
+    },
+    {
+      "end_sec": 34,
+      "speaker": "Unknown",
+      "start_sec": 30,
+      "text": "شوف، شوفلي حل"
+    },
+    {
+      "end_sec": 40,
+      "speaker": "Unknown",
+      "start_sec": 37,
+      "text": "شوفلي حل"
+    },
+    {
+      "end_sec": 52,
+      "speaker": "Unknown",
+      "start_sec": 48,
+      "text": "شوفلي حل"
+    }
+  ],
+  "scenes": [
+    {
+      "characters": [
+        "Unknown"
+      ],
+      "end_sec": 53,
+      "location": "Closing Credits",
+      "start_sec": 0,
+      "summary_en": "The closing credits sequence of the Choufli Hal episode plays over the show's signature upbeat theme song. A chorus sings the recurring refrain \"Chouf chouf chouf, choufli hal\" accompanied by lively brass, percussion, and string arrangements, concluding with final energetic group shouts of \"Choufli hal\" as the music fades out.",
+      "summary_fr": "Le générique de fin de l'épisode de Choufli Hal se déroule sur la chanson thème entraînante de la série. Un chœur chante le refrain emblématique « Chouf chouf chouf, choufli hal » accompagné de cuivres, de percussions et de cordes, se terminant par les derniers cris énergiques de « Choufli hal » avant la fin de la musique.",
+      "tags": [
+        "closing credits",
+        "outro theme song",
+        "Choufli Hal theme",
+        "episode ending",
+        "soundtrack music",
+        "générique de fin",
+        "chanson thème",
+        "musique de fin",
+        "شوفلي حل",
+        "جينيريك النهاية",
+        "أغنية المسلسل",
+        "تتر النهاية",
+        "choufli hal generique",
+        "chouf chouf chouf"
+      ],
+      "title_en": "Closing Credits and Choufli Hal Theme Song",
+      "title_fr": "Générique de fin et chanson thème de Choufli Hal"
+    }
+  ]
+}

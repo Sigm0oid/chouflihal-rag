@@ -1,0 +1,162 @@
+{
+  "lines": [
+    {
+      "end_sec": 1,
+      "speaker": "Slimen",
+      "start_sec": 0,
+      "text": "آه؟ ها؟"
+    },
+    {
+      "end_sec": 6,
+      "speaker": "Dalenda",
+      "start_sec": 1,
+      "text": "يا عرفي! صايي، هالجغّالي كرفتوه وهو خارج بالصاك من البلاص!"
+    },
+    {
+      "end_sec": 13,
+      "speaker": "Sboui",
+      "start_sec": 6,
+      "text": "وينو؟ ههه... وينو؟ كيما قال لي سيدي خويا، سي السارق ويدّو شمعلي!"
+    },
+    {
+      "end_sec": 18,
+      "speaker": "Beji",
+      "start_sec": 13,
+      "text": "الحمد لله، يعطيك الصحة يا سليمان يا خويا، vraiment هذي تستحق عليها بوسة!"
+    },
+    {
+      "end_sec": 20,
+      "speaker": "Slimen",
+      "start_sec": 18,
+      "text": "لا لا لا بربي يا باجي، اخطاني م البوس!"
+    },
+    {
+      "end_sec": 25,
+      "speaker": "Dalenda",
+      "start_sec": 20,
+      "text": "قتلك يا عرفي ما تخافش هاو تو تسلك! ها يا سيدي كل شيء بالبركة!"
+    },
+    {
+      "end_sec": 30,
+      "speaker": "Beji",
+      "start_sec": 25,
+      "text": "اسمع إنت، تقفّف ولا ما تقفّفش، الـ mise à pied في الحص!"
+    },
+    {
+      "end_sec": 36,
+      "speaker": "Slimen",
+      "start_sec": 30,
+      "text": "علاش يا باجي؟ اش عملك بوجيڨا واش مدخّلو هو؟ قالّو mise à pied!"
+    },
+    {
+      "end_sec": 43,
+      "speaker": "Beji",
+      "start_sec": 36,
+      "text": "إنت اسكت هاه! ما كانش والله تو ندخل على مرمّتك بالـ coup de pied، فماش ما نبرّد عليك شوية!"
+    },
+    {
+      "end_sec": 51,
+      "speaker": "Sboui",
+      "start_sec": 43,
+      "text": "و إنت، احمد ربي اللي أنا رجعت الذهب، ما كانش كان باش ترصيلك كل شهر تطلّع لي الغرام!"
+    },
+    {
+      "end_sec": 58,
+      "speaker": "Unknown",
+      "start_sec": 54,
+      "text": "شوفلي حل!"
+    },
+    {
+      "end_sec": 82,
+      "speaker": "Unknown",
+      "start_sec": 71,
+      "text": "شوف، شوفلي حل، شوف، شوفلي حل."
+    },
+    {
+      "end_sec": 92,
+      "speaker": "Unknown",
+      "start_sec": 82,
+      "text": "شوف، شوفلي حل، شوف، شوفلي حل."
+    },
+    {
+      "end_sec": 102,
+      "speaker": "Unknown",
+      "start_sec": 92,
+      "text": "شوف شوف شوف، شوف شوف شوف، شوفلي حل، شوف، شوفلي حل."
+    },
+    {
+      "end_sec": 112,
+      "speaker": "Unknown",
+      "start_sec": 102,
+      "text": "شوف شوف شوف، شوف شوف شوف، شوفلي حل، شوف شوف، شوفلي حل."
+    },
+    {
+      "end_sec": 124,
+      "speaker": "Unknown",
+      "start_sec": 112,
+      "text": "شوف، شوفلي حل، شوف، شوفلي حل، شوف، شوفلي حل."
+    },
+    {
+      "end_sec": 132,
+      "speaker": "Unknown",
+      "start_sec": 124,
+      "text": "شوفلي حل! شوفلي حل!"
+    }
+  ],
+  "scenes": [
+    {
+      "characters": [
+        "Dalenda",
+        "Slimen",
+        "Sboui",
+        "Beji"
+      ],
+      "end_sec": 51,
+      "location": "Slimen's clinic (cabinet)",
+      "start_sec": 0,
+      "summary_en": "Dalenda rushes into Slimen's clinic announcing that the thief has been collared outside while trying to leave with the bag. Sboui laughs and cries in relief over recovering the stolen gold, while Beji thanks Slimen and tries to kiss him, prompting Slimen to push him away. Tension flares again when Beji tells Dalenda she still faces a suspension (mise à pied), Slimen defends her, and Beji threatens to kick Slimen (coup de pied) to vent his frustration.",
+      "summary_fr": "Dalenda entre en courant au cabinet de Slimen pour annoncer que le voleur a été arrêté alors qu'il sortait avec le sac. Sboui rit et pleure de soulagement après la récupération de l'or, tandis que Beji remercie Slimen et tente de l'embrasser. La dispute reprend lorsque Beji menace Dalenda d'une mise à pied et menace Slimen d'un coup de pied quand celui-ci intervient.",
+      "tags": [
+        "stolen gold recovery",
+        "thief caught",
+        "mise à pied",
+        "coup de pied",
+        "clinic argument",
+        "voleur arrêté",
+        "cabinet médical",
+        "شوفلي حل",
+        "الذهب المسروق",
+        "سليمان والباجي",
+        "السبوعي ودلندة",
+        "choufli hal s2007e11",
+        "beji slimen sboui dalenda"
+      ],
+      "title_en": "Thief Caught with Stolen Gold and Heated Clinic Banter",
+      "title_fr": "Voleur arrêté avec l'or volé et altercation au cabinet"
+    },
+    {
+      "characters": [
+        "Unknown"
+      ],
+      "end_sec": 136,
+      "location": "Closing credits",
+      "start_sec": 51,
+      "summary_en": "The episode concludes with the upbeat Choufli Hal closing theme song and end credits rolling after the chaotic scene at Slimen's clinic. The chorus repeatedly sings 'Choufli Hal' over brass, percussion, and string instrumentation until the audio fades out at the end of the episode.",
+      "summary_fr": "L'épisode se termine avec le générique de fin et la chanson thème entraînante de Choufli Hal après la scène agitée au cabinet de Slimen. Le chœur chante à plusieurs reprises « Choufli Hal » sur un accompagnement de cuivres, percussions et cordes jusqu'à la fin de l'épisode.",
+      "tags": [
+        "closing credits",
+        "outro theme song",
+        "Choufli Hal song",
+        "générique de fin",
+        "musique finale",
+        "شوفلي حل",
+        "شارة النهاية",
+        "مسلسل شوفلي حل",
+        "choufli hal outro",
+        "generique choufli hal"
+      ],
+      "title_en": "Choufli Hal Closing Credits and Outro Theme Song",
+      "title_fr": "Générique de fin et chanson thème de Choufli Hal"
+    }
+  ]
+}

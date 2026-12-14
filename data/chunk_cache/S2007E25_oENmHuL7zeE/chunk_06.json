@@ -1,0 +1,224 @@
+{
+  "lines": [
+    {
+      "end_sec": 2,
+      "speaker": "Azza",
+      "start_sec": 0,
+      "text": "قلتلو وينها؟"
+    },
+    {
+      "end_sec": 7,
+      "speaker": "Guest",
+      "start_sec": 6,
+      "text": "يا سي السبوعي!"
+    },
+    {
+      "end_sec": 8,
+      "speaker": "Sboui",
+      "start_sec": 7,
+      "text": "نعم سي عم الصادق!"
+    },
+    {
+      "end_sec": 11,
+      "speaker": "Guest",
+      "start_sec": 8,
+      "text": "ظاهر فيك شدّيت حاجة قبل اليوم وخارج تبيع آ؟"
+    },
+    {
+      "end_sec": 15,
+      "speaker": "Sboui",
+      "start_sec": 11,
+      "text": "آ عيشك عم الصادق، الكلمة هاذي ماعادش تعاودها، راني ماعادش نعملها!"
+    },
+    {
+      "end_sec": 18,
+      "speaker": "Guest",
+      "start_sec": 16,
+      "text": "شبيك السبوعي؟ عندي قلتلك، يا حسابكش شدّيت حاجة..."
+    },
+    {
+      "end_sec": 24,
+      "speaker": "Sboui",
+      "start_sec": 19,
+      "text": "بالعاني، بالعاني عليا! هارب باش نقطّع سعد وجهي والله نمشي..."
+    },
+    {
+      "end_sec": 36,
+      "speaker": "Guest",
+      "start_sec": 25,
+      "text": "اسمع سي السبوعي، راك كثرت على موضوع النصبة متاعك! ياخي ما رقدتش على روحي مرتاح؟ أخ!"
+    },
+    {
+      "end_sec": 43,
+      "speaker": "Azza",
+      "start_sec": 40,
+      "text": "زعما شبيه لتوّا؟"
+    },
+    {
+      "end_sec": 56,
+      "speaker": "Sboui",
+      "start_sec": 52,
+      "text": "شدّي يانا، هاي النصبة الكلّ قدّامك، اختاري اللي تحبّ!"
+    },
+    {
+      "end_sec": 62,
+      "speaker": "Azza",
+      "start_sec": 57,
+      "text": "Merci سبّونتي، يعيشك."
+    },
+    {
+      "end_sec": 70,
+      "speaker": "Azza",
+      "start_sec": 63,
+      "text": "أما أنا توّا، شاهية حاجة أخرى، وحشمة منك."
+    },
+    {
+      "end_sec": 76,
+      "speaker": "Sboui",
+      "start_sec": 71,
+      "text": "قول لالة، ان شاء الله خير!"
+    },
+    {
+      "end_sec": 79,
+      "speaker": "Sboui",
+      "start_sec": 77,
+      "text": "شنو هو؟ آه!"
+    },
+    {
+      "end_sec": 82,
+      "speaker": "Azza",
+      "start_sec": 80,
+      "text": "أمان سبّونتي."
+    },
+    {
+      "end_sec": 89,
+      "speaker": "Guest",
+      "start_sec": 83,
+      "text": "يا السبوعي، يا السبوعي عيش خويا، رجّعلي النصبة متاعي يرحم والديك، باش تخلّيني نخدم غدوة الصباح أنا!"
+    },
+    {
+      "end_sec": 94,
+      "speaker": "Sboui",
+      "start_sec": 90,
+      "text": "ما تعرفش شباب! جرّة النصبة متاعك عزوزتي اشتهاتو!"
+    },
+    {
+      "end_sec": 97,
+      "speaker": "Guest",
+      "start_sec": 95,
+      "text": "ولّا شنيّا باش تخلّيها عندها زادة؟!"
+    },
+    {
+      "end_sec": 99,
+      "speaker": "Sboui",
+      "start_sec": 97,
+      "text": "اشتهيت نكدمك مالغشّ منّك!"
+    },
+    {
+      "end_sec": 103,
+      "speaker": "Guest",
+      "start_sec": 99,
+      "text": "تعمل عام وتكدمّني مالغشّ؟! سيّب يا سيدي! سيّب لي يا سيدي!"
+    },
+    {
+      "end_sec": 110,
+      "speaker": "Sboui",
+      "start_sec": 103,
+      "text": "تسبّوني إنتي وتعنّق خشمي؟! أخرج! أخرج! أخرج!"
+    },
+    {
+      "end_sec": 116,
+      "speaker": "Sboui",
+      "start_sec": 111,
+      "text": "آآآآآآآه!"
+    }
+  ],
+  "scenes": [
+    {
+      "characters": [
+        "Azza",
+        "Sboui",
+        "Guest"
+      ],
+      "end_sec": 38,
+      "location": "Street / Outside Neighborhood Stall",
+      "start_sec": 0,
+      "summary_en": "After a brief cut from Azza asking a question, Amm Sadok angrily confronts Sboui outside about his street stall (nasba) and accuses him of causing trouble. Sboui stammers apologies and begs him to stop, before a loud crash occurs as Sboui's stall is knocked over and Sadok scolds him for disturbing the neighborhood's peace and sleep.",
+      "summary_fr": "Après une brève transition depuis la réplique d'Azza, Amm Sadok interpelle violemment Sboui au sujet de son étal de rue (nasba) et l'accuse de semer le trouble. Sboui bégaie des excuses avant qu'un grand fracas ne se produise lorsque l'étal est renversé, tandis que Sadok lui reproche de l'empêcher de dormir tranquille.",
+      "tags": [
+        "Sboui",
+        "Azza",
+        "Amm Sadok",
+        "nasba",
+        "street stall",
+        "confrontation",
+        "argument",
+        "crash",
+        "السبوعي",
+        "النصبة",
+        "عم الصادق",
+        "عراك",
+        "Sbou3i",
+        "nasba mtak",
+        "dispute"
+      ],
+      "title_en": "Amm Sadok Confronts Sboui Over His Street Stall",
+      "title_fr": "Amm Sadok confronte Sboui au sujet de son étal de rue"
+    },
+    {
+      "characters": [
+        "Azza",
+        "Sboui",
+        "Guest"
+      ],
+      "end_sec": 116,
+      "location": "House (Sboui and Azza's Room)",
+      "start_sec": 39,
+      "summary_en": "Azza waits anxiously at home until an exhausted Sboui drags an entire street stall (nasba) inside for her to pick whatever she wants. After thanking her 'Sabbounti', Azza shyly confesses she has another craving, shocking Sboui, just before the angry vendor bursts in begging for his stall back so he can work the next morning. A chaotic scuffle ensues where Sboui snaps, bites the vendor in frustration, throws him out of the house, slams the door, and lets out a long scream.",
+      "summary_fr": "Azza attend impatiemment à la maison jusqu'à ce que Sboui, épuisé, rapporte tout un étal de rue à l'intérieur pour qu'elle choisisse ce qu'elle veut. Après avoir remercié son « Sabbounti », Azza lui avoue timidement une nouvelle envie de grossesse qui le choque, juste au moment où le vendeur furieux fait irruption pour récupérer son étal. S'ensuit une bagarre chaotique où Sboui mord le vendeur de colère, le met dehors en claquant la porte et pousse un long cri de désespoir.",
+      "tags": [
+        "Sboui",
+        "Azza",
+        "Sabbounti",
+        "cravings",
+        "pregnancy cravings",
+        "street stall",
+        "vendor",
+        "scuffle",
+        "bite",
+        "السبوعي",
+        "عزة",
+        "سبّونتي",
+        "وحم",
+        "النصبة",
+        "Sabbounti",
+        "tawahem"
+      ],
+      "title_en": "Sboui Brings a Whole Stall for Azza's Cravings and Fights the Vendor",
+      "title_fr": "Sboui rapporte un étal entier pour les envies d'Azza et chasse le vendeur"
+    },
+    {
+      "characters": [
+        "Unknown"
+      ],
+      "end_sec": 190,
+      "location": "Closing Credits",
+      "start_sec": 116,
+      "summary_en": "The episode concludes with the signature upbeat Choufli Hal closing theme song and end credits rolling after Sboui's final exasperated scream.",
+      "summary_fr": "L'épisode se termine sur le générique de fin et la chanson thème emblématique de Choufli Hal après le cri désespéré de Sboui.",
+      "tags": [
+        "Choufli Hal",
+        "theme song",
+        "closing credits",
+        "outro",
+        "music",
+        "générique de fin",
+        "شوفلي حل",
+        "أغنية النهاية",
+        "choufli hal song"
+      ],
+      "title_en": "Choufli Hal Closing Theme Song and Credits",
+      "title_fr": "Générique de fin de Choufli Hal"
+    }
+  ]
+}

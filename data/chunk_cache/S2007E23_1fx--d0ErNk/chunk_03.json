@@ -1,0 +1,727 @@
+{
+  "lines": [
+    {
+      "end_sec": 5,
+      "speaker": "Azza",
+      "start_sec": 0,
+      "text": "هاو نوصلوا العساس لفم الساس. أحكي."
+    },
+    {
+      "end_sec": 10,
+      "speaker": "Unknown",
+      "start_sec": 5,
+      "text": "عادي لينا، mais أما تعرفني عرفتي أنا منظم، ومذا بيا نحكي أنا وشريكتي راس راس."
+    },
+    {
+      "end_sec": 15,
+      "speaker": "Fadhila",
+      "start_sec": 10,
+      "text": "عزة، تنجم تخلينا وحدنا؟"
+    },
+    {
+      "end_sec": 18,
+      "speaker": "Fadhila",
+      "start_sec": 16,
+      "text": "هاي، هاني نسمع فيك، أحكي."
+    },
+    {
+      "end_sec": 27,
+      "speaker": "Unknown",
+      "start_sec": 18,
+      "text": "عم الأخضر السمسار وصلني على برطمان فارغ لهنا في الحومة، قالك الراجل مغصور ويحب يكري على بكري."
+    },
+    {
+      "end_sec": 34,
+      "speaker": "Fadhila",
+      "start_sec": 27,
+      "text": "يا لطيف! ساعة أنا عندي برطمان قريب يفرغ، أما وعدت بيه عزة والسبوعي."
+    },
+    {
+      "end_sec": 36,
+      "speaker": "Unknown",
+      "start_sec": 34,
+      "text": "بقداش كنت كاريته؟"
+    },
+    {
+      "end_sec": 40,
+      "speaker": "Fadhila",
+      "start_sec": 36,
+      "text": "250 دينار في الشهر، علاش تسأل؟"
+    },
+    {
+      "end_sec": 48,
+      "speaker": "Unknown",
+      "start_sec": 40,
+      "text": "لا خاطر الراجل اللي ناوي يكري الدار، قال مستعد ندفع 350 دينار في الشهر، ومعاهم شهرين ضمان."
+    },
+    {
+      "end_sec": 50,
+      "speaker": "Fadhila",
+      "start_sec": 48,
+      "text": "لاااا!"
+    },
+    {
+      "end_sec": 53,
+      "speaker": "Unknown",
+      "start_sec": 50,
+      "text": "إيه، وزيد عازب، لا مرا ولا صغار."
+    },
+    {
+      "end_sec": 56,
+      "speaker": "Fadhila",
+      "start_sec": 53,
+      "text": "إيه، وأنا آش باش نقول لعزة والسبوعي؟"
+    },
+    {
+      "end_sec": 60,
+      "speaker": "Unknown",
+      "start_sec": 56,
+      "text": "يا ودي إنتي خسايسة عرفتي! وزيد هوما بطبيعتهم باش ينقلوا لحي النصر. ها، آش قلت؟"
+    },
+    {
+      "end_sec": 64,
+      "speaker": "Fadhila",
+      "start_sec": 61,
+      "text": "استنى شوية، نزيد نخمم."
+    },
+    {
+      "end_sec": 77,
+      "speaker": "Guest",
+      "start_sec": 72,
+      "text": "زنوبة؟ صرت تسكن هوني؟"
+    },
+    {
+      "end_sec": 83,
+      "speaker": "Zina",
+      "start_sec": 77,
+      "text": "إيه، أما قريب ننقلوا، قاعدين نبنيو في دار بالـ piscine في حي النصر."
+    },
+    {
+      "end_sec": 86,
+      "speaker": "Zina",
+      "start_sec": 83,
+      "text": "حمزة، آش تعمل هوني؟"
+    },
+    {
+      "end_sec": 94,
+      "speaker": "Guest",
+      "start_sec": 86,
+      "text": "أمم... جيت باش نراجع مع أماني، ياخي tonton فوشيكة قالي عسلي على النصب."
+    },
+    {
+      "end_sec": 97,
+      "speaker": "Zina",
+      "start_sec": 94,
+      "text": "Tonton فوشيكة؟"
+    },
+    {
+      "end_sec": 99,
+      "speaker": "Guest",
+      "start_sec": 97,
+      "text": "آهو جا."
+    },
+    {
+      "end_sec": 101,
+      "speaker": "Guest",
+      "start_sec": 99,
+      "text": "أنستوا يا جماعة!"
+    },
+    {
+      "end_sec": 110,
+      "speaker": "Zina",
+      "start_sec": 101,
+      "text": "أهلا فوشيكة! نقدم لك فاكر ولد خالتي، جاي مالخارج. فاكر، نقدم لك سي فوشيكة العساس متاع الـ palace."
+    },
+    {
+      "end_sec": 112,
+      "speaker": "Guest",
+      "start_sec": 110,
+      "text": "مرحبا سي فوشيكة."
+    },
+    {
+      "end_sec": 115,
+      "speaker": "Guest",
+      "start_sec": 112,
+      "text": "مرحبا مرحبا! منين جا الأخ؟"
+    },
+    {
+      "end_sec": 117,
+      "speaker": "Guest",
+      "start_sec": 115,
+      "text": "من Toronto، فوشيكة."
+    },
+    {
+      "end_sec": 120,
+      "speaker": "Guest",
+      "start_sec": 117,
+      "text": "Toronto، Toronto... أه هذيا ما تكون كان في الطليان، آه؟"
+    },
+    {
+      "end_sec": 125,
+      "speaker": "Guest",
+      "start_sec": 120,
+      "text": "لا، في الـ Canada. Toronto هي العاصمة متاع l'Ontario."
+    },
+    {
+      "end_sec": 130,
+      "speaker": "Guest",
+      "start_sec": 125,
+      "text": "C'est ça! تبارك الله عليك، إنت ظاهر فيك طفل مثقف."
+    },
+    {
+      "end_sec": 136,
+      "speaker": "Zina",
+      "start_sec": 130,
+      "text": "إيه، حمزة هذاكا تبارك الله عليه، السنا يعدي الـ bac هو وأماني بنتي."
+    },
+    {
+      "end_sec": 143,
+      "speaker": "Guest",
+      "start_sec": 136,
+      "text": "Ah, c'est bien! مالا كي تاخذ الـ bac، تجي بحذايا للـ Canada، أتو ندبر لك inscription في جامعة هايلة."
+    },
+    {
+      "end_sec": 145,
+      "speaker": "Guest",
+      "start_sec": 143,
+      "text": "Merci tonton!"
+    },
+    {
+      "end_sec": 154,
+      "speaker": "Guest",
+      "start_sec": 145,
+      "text": "إيه يا خويا، هزو خليه يقرا في الـ Canada ونرتاحوا منو، خاطر السيد هذا كان يقعد، باش يغلي علينا الخبز!"
+    },
+    {
+      "end_sec": 161,
+      "speaker": "Guest",
+      "start_sec": 156,
+      "text": "Très sympathique, Fouchika!"
+    },
+    {
+      "end_sec": 174,
+      "speaker": "Unknown",
+      "start_sec": 169,
+      "text": "ألو، عم الأخضر؟"
+    },
+    {
+      "end_sec": 180,
+      "speaker": "Slimen",
+      "start_sec": 175,
+      "text": "أمي! يا!"
+    },
+    {
+      "end_sec": 184,
+      "speaker": "Fadhila",
+      "start_sec": 180,
+      "text": "أنعم، أنعم، هاني جيتك، هاه، هاه."
+    },
+    {
+      "end_sec": 190,
+      "speaker": "Slimen",
+      "start_sec": 184,
+      "text": "آشنية هالريحة البنينة اللي خارجة مالكوجينة؟ يظهر في هذا كسكسي بولد البحر!"
+    },
+    {
+      "end_sec": 195,
+      "speaker": "Fadhila",
+      "start_sec": 190,
+      "text": "إيه هاك طلعت! أما تحب الحق، راهو دبارة زينوب."
+    },
+    {
+      "end_sec": 197,
+      "speaker": "Slimen",
+      "start_sec": 195,
+      "text": "Ah bon؟"
+    },
+    {
+      "end_sec": 206,
+      "speaker": "Fadhila",
+      "start_sec": 197,
+      "text": "قالت ولد خالتها يموت عالكسكسي بولد البحر، قلت عايش في الغربة لبرة، لا بد توحش الكسكسي!"
+    },
+    {
+      "end_sec": 209,
+      "speaker": "Fadhila",
+      "start_sec": 206,
+      "text": "حسهم جاو!"
+    },
+    {
+      "end_sec": 215,
+      "speaker": "Zina",
+      "start_sec": 209,
+      "text": "يعطيك يا فاكر، أي تفضل تفضل! مرحبا بيك في داري!"
+    },
+    {
+      "end_sec": 217,
+      "speaker": "Fadhila",
+      "start_sec": 215,
+      "text": "داري؟!"
+    },
+    {
+      "end_sec": 221,
+      "speaker": "Zina",
+      "start_sec": 217,
+      "text": "آه فاكر، نقدم لك لالة فضيلة، حماة زينوبة."
+    },
+    {
+      "end_sec": 223,
+      "speaker": "Guest",
+      "start_sec": 221,
+      "text": "نتشرفوا يا لالة."
+    },
+    {
+      "end_sec": 225,
+      "speaker": "Fadhila",
+      "start_sec": 223,
+      "text": "مرحبا بيك سيدي."
+    },
+    {
+      "end_sec": 227,
+      "speaker": "Guest",
+      "start_sec": 225,
+      "text": "ظاهر فيك باش طباخة."
+    },
+    {
+      "end_sec": 228,
+      "speaker": "Fadhila",
+      "start_sec": 227,
+      "text": "باش عرفت؟"
+    },
+    {
+      "end_sec": 231,
+      "speaker": "Guest",
+      "start_sec": 228,
+      "text": "ما هيشي بالريحة البنينة اللي جاية مالكوجينة!"
+    },
+    {
+      "end_sec": 235,
+      "speaker": "Fadhila",
+      "start_sec": 231,
+      "text": "يا خو بخاطرك يا سيدي، خلي نمشي نتفقد أمالا لا نقعد في الحشمة."
+    },
+    {
+      "end_sec": 236,
+      "speaker": "Guest",
+      "start_sec": 235,
+      "text": "تفضل."
+    },
+    {
+      "end_sec": 239,
+      "speaker": "Zina",
+      "start_sec": 236,
+      "text": "فاكر، bien sûr تتفكر سليمان راجلي."
+    },
+    {
+      "end_sec": 241,
+      "speaker": "Guest",
+      "start_sec": 239,
+      "text": "إيه bien sûr، docteur سليمان."
+    },
+    {
+      "end_sec": 246,
+      "speaker": "Slimen",
+      "start_sec": 241,
+      "text": "يا حسرة! هذا توّا professeur سليمان الأبيض، psychothérapeute وأستاذ جامعي! تفضل اقعد اقعد!"
+    },
+    {
+      "end_sec": 249,
+      "speaker": "Slimen",
+      "start_sec": 246,
+      "text": "وإنت ما زلت غادي فاك البورصة؟"
+    },
+    {
+      "end_sec": 254,
+      "speaker": "Guest",
+      "start_sec": 249,
+      "text": "إيه، أما هاوكا توا عملت الـ cabinet de consulting. معناها أنا وليت ننصح العباد اللي يحبوا يستثمروا في البورصة."
+    },
+    {
+      "end_sec": 259,
+      "speaker": "Slimen",
+      "start_sec": 254,
+      "text": "Très, très bien، باهي! حتى أنا زادة هكاكا، نشجع ياسر الناس اللي يخدموا على حسابهم الخاص. Bien!"
+    },
+    {
+      "end_sec": 261,
+      "speaker": "Slimen",
+      "start_sec": 259,
+      "text": "حمزة، اقعد شبيك واقف؟"
+    },
+    {
+      "end_sec": 263,
+      "speaker": "Guest",
+      "start_sec": 261,
+      "text": "لا، توا باش نمشي نقرا مع أماني."
+    },
+    {
+      "end_sec": 265,
+      "speaker": "Slimen",
+      "start_sec": 263,
+      "text": "يا اقعد يا راجل، اقعد!"
+    },
+    {
+      "end_sec": 267,
+      "speaker": "Guest",
+      "start_sec": 265,
+      "text": "Merci tonton."
+    },
+    {
+      "end_sec": 272,
+      "speaker": "Guest",
+      "start_sec": 267,
+      "text": "آه tonton فاكر، ياخي بالحق فما récession في البورصات متاع شمال القارة الأمريكية؟"
+    },
+    {
+      "end_sec": 279,
+      "speaker": "Guest",
+      "start_sec": 272,
+      "text": "إيه، أما إنت والـ valeurs. الـ Nasdaq مثلاً، مش ديما stable. أما الصناعات اللي عندها علاقة بالنفط والأسلحة ديما قيمتها طالعة."
+    },
+    {
+      "end_sec": 281,
+      "speaker": "Guest",
+      "start_sec": 279,
+      "text": "J'imagine."
+    },
+    {
+      "end_sec": 283,
+      "speaker": "Amani",
+      "start_sec": 281,
+      "text": "على السلامة tonton!"
+    },
+    {
+      "end_sec": 287,
+      "speaker": "Guest",
+      "start_sec": 283,
+      "text": "آه، شوف شكون! أماني! Ça va؟ تبارك الله، وليت صبية، هاه؟"
+    },
+    {
+      "end_sec": 291,
+      "speaker": "Zina",
+      "start_sec": 287,
+      "text": "زيد تبارك الله، لا، ومحليها potelée هكا ولا لا؟"
+    },
+    {
+      "end_sec": 294,
+      "speaker": "Guest",
+      "start_sec": 291,
+      "text": "إيه، طالعة لبوها! آه إنت فطومة!"
+    },
+    {
+      "end_sec": 296,
+      "speaker": "Fatma",
+      "start_sec": 294,
+      "text": "على السلامة."
+    },
+    {
+      "end_sec": 299,
+      "speaker": "Guest",
+      "start_sec": 296,
+      "text": "Ça va فطومة؟ هذي خليتها bébé قدن هكا!"
+    },
+    {
+      "end_sec": 301,
+      "speaker": "Zina",
+      "start_sec": 299,
+      "text": "ما تقوليش زادة طالعة لبوها؟"
+    },
+    {
+      "end_sec": 304,
+      "speaker": "Guest",
+      "start_sec": 301,
+      "text": "آه، هذي طلعت coquette كيف أمها كي كانت صغيرة!"
+    },
+    {
+      "end_sec": 306,
+      "speaker": "Slimen",
+      "start_sec": 304,
+      "text": "Docteur!"
+    },
+    {
+      "end_sec": 307,
+      "speaker": "Guest",
+      "start_sec": 306,
+      "text": "أنعم؟"
+    },
+    {
+      "end_sec": 310,
+      "speaker": "Slimen",
+      "start_sec": 307,
+      "text": "راي كيف أختي، وما تنساش اللي أنا نعرفها قبلك."
+    },
+    {
+      "end_sec": 312,
+      "speaker": "Guest",
+      "start_sec": 310,
+      "text": "حتى إنت زادة كيف خويا!"
+    },
+    {
+      "end_sec": 315,
+      "speaker": "Guest",
+      "start_sec": 312,
+      "text": "Bon، هاذوما كادوات من الـ free shop."
+    },
+    {
+      "end_sec": 317,
+      "speaker": "Amani",
+      "start_sec": 315,
+      "text": "Oh, merci tonton!"
+    },
+    {
+      "end_sec": 319,
+      "speaker": "Guest",
+      "start_sec": 317,
+      "text": "إنتوما توا كي نحل الفاليجة نعطيكم كادواتكم."
+    },
+    {
+      "end_sec": 324,
+      "speaker": "Guest",
+      "start_sec": 319,
+      "text": "حمزة désolé، لو كان جيت نعرفك قبل، راني جبت لك على الأقل logiciel هايلة ولا كتاب عالبورصة ما دامك طلعت مغروم."
+    },
+    {
+      "end_sec": 327,
+      "speaker": "Guest",
+      "start_sec": 324,
+      "text": "Merci tonton! تعرف أنا ملي أنا صغير نحلم باش نولي courtier في البورصة."
+    },
+    {
+      "end_sec": 332,
+      "speaker": "Slimen",
+      "start_sec": 327,
+      "text": "Bien! شنوة شنوة؟ مش أول نهار جيتني للـ cabinet قلت لي تحب تتبع psychiatrie؟"
+    },
+    {
+      "end_sec": 334,
+      "speaker": "Guest",
+      "start_sec": 332,
+      "text": "إيه، وpsychiatre زادة!"
+    },
+    {
+      "end_sec": 337,
+      "speaker": "Amani",
+      "start_sec": 334,
+      "text": "Tonton، merci pour les cadeaux، c'est très gentil."
+    },
+    {
+      "end_sec": 341,
+      "speaker": "Guest",
+      "start_sec": 337,
+      "text": "صحة، صحة. ما تنساوش تعطيوا شوية chocolat معاكم لحمزة، هاه؟"
+    },
+    {
+      "end_sec": 344,
+      "speaker": "Guest",
+      "start_sec": 341,
+      "text": "Merci tonton! أنا ما دام حكيت معاك tonton، هذاكا هو اللي فيه الفايدة."
+    },
+    {
+      "end_sec": 347,
+      "speaker": "Amani",
+      "start_sec": 344,
+      "text": "هيا قوم قوم، قوم نمشيو نقراو، قدامي!"
+    },
+    {
+      "end_sec": 350,
+      "speaker": "Fadhila",
+      "start_sec": 347,
+      "text": "يا جماعة، الفطور حاضر. أيا تفطروا توا ولا ما زلتوا؟"
+    },
+    {
+      "end_sec": 353,
+      "speaker": "Guest",
+      "start_sec": 350,
+      "text": "كيفاه؟ شكون ينجم يصبر على هالريحة البنينة!"
+    },
+    {
+      "end_sec": 355,
+      "speaker": "Fadhila",
+      "start_sec": 353,
+      "text": "إن شاء الله يعجبك."
+    },
+    {
+      "end_sec": 358,
+      "speaker": "Guest",
+      "start_sec": 355,
+      "text": "باهيشي توا هذا حديث؟ تعرف اللي إنت تفكرني بالوالدة الله يرحمها؟"
+    },
+    {
+      "end_sec": 360,
+      "speaker": "Fadhila",
+      "start_sec": 358,
+      "text": "تعيش وتترحم. الله يرحمها."
+    }
+  ],
+  "scenes": [
+    {
+      "characters": [
+        "Azza",
+        "Fadhila",
+        "Unknown"
+      ],
+      "end_sec": 65,
+      "location": "Fadhila's house",
+      "start_sec": 0,
+      "summary_en": "Fadhila's associate asks Azza to step out so he can speak privately with his partner about a rental opportunity brought by broker Am Lakhdar. He tries to persuade Fadhila to rent out her upcoming vacant apartment to an urgent single tenant offering 350 dinars per month with two months' deposit instead of the 250 dinars she used to charge, despite Fadhila having already promised the apartment to Azza and Sboui. Fadhila hesitates and asks for time to think while the associate argues that Azza and Sboui are planning to move to Ennasr anyway.",
+      "summary_fr": "L'associé de Fadhila demande à Azza de les laisser seuls pour discuter d'une offre de location apportée par le courtier Am Lakhdar. Il tente de convaincre Fadhila de louer son appartement bientôt libre à un célibataire pressé prêt à payer 350 dinars par mois avec deux mois de caution, alors qu'elle le louait à 250 dinars et l'avait promis à Azza et Sboui. Fadhila hésite et demande à réfléchir, tandis qu'il lui rappelle qu'Azza et Sboui comptent déménager à Ennasr.",
+      "tags": [
+        "apartment rental",
+        "real estate broker",
+        "Fadhila",
+        "Azza",
+        "Sboui",
+        "Am Lakhdar",
+        "350 dinars",
+        "Ennasr",
+        "location appartement",
+        "courtier immobilier",
+        "كراء برطمان",
+        "عم الأخضر السمسار",
+        "عزة والسبوعي",
+        "حي النصر",
+        "kree bourtmen"
+      ],
+      "title_en": "Fadhila and her associate negotiate an apartment rental behind Azza and Sboui's back",
+      "title_fr": "Fadhila et son associé négocient la location d'un appartement à l'insu d'Azza et Sboui"
+    },
+    {
+      "characters": [
+        "Zina",
+        "Guest"
+      ],
+      "end_sec": 165,
+      "location": "Outside Le Palace",
+      "start_sec": 65,
+      "summary_en": "Outside Le Palace, Amani's classmate Hamza runs into Zina while waiting to study with Amani and temporarily watching the guard post for Fouchika. Zina tells Hamza they are building a house with a swimming pool in Ennasr and introduces her visiting cousin Faker from Toronto, Ontario, Canada—which Fouchika jokingly assumes is in Italy. Faker offers to get Hamza university admission in Canada once he passes his baccalauréat, and Fouchika cracks a joke that sending Hamza abroad will keep him from driving up the price of bread.",
+      "summary_fr": "Devant Le Palace, Hamza, le camarade d'Amani, croise Zina alors qu'il garde le poste pour Fouchika en attendant d'étudier avec Amani. Zina explique qu'ils construisent une maison avec piscine à Ennasr et présente son cousin Faker venu de Toronto, au Canada, que Fouchika croit à tort être en Italie. Faker propose d'aider Hamza à s'inscrire à l'université au Canada après son bac, et Fouchika plaisante qu'il vaut mieux l'envoyer là-bas pour qu'il ne fasse pas monter le prix du pain.",
+      "tags": [
+        "Le Palace",
+        "Fouchika",
+        "Faker",
+        "Hamza",
+        "Toronto Canada Ontario",
+        "swimming pool Ennasr",
+        "baccalaureat university",
+        "bread price joke",
+        "gardien palace",
+        "فوشيكة العساس",
+        "فاكر كندا تورونتو",
+        "حمزة وأماني",
+        "دار بالبيسين حي النصر",
+        "Fouchika el 3assess",
+        "Canada bac"
+      ],
+      "title_en": "Zina introduces her Canadian cousin Faker to Hamza and guard Fouchika outside Le Palace",
+      "title_fr": "Zina présente son cousin canadien Faker à Hamza et au gardien Fouchika devant Le Palace"
+    },
+    {
+      "characters": [
+        "Unknown"
+      ],
+      "end_sec": 175,
+      "location": "Street",
+      "start_sec": 165,
+      "summary_en": "In a brief phone-call cut, Fadhila's associate calls the real estate broker Am Lakhdar to follow up on the prospective apartment rental deal.",
+      "summary_fr": "Dans une brève transition téléphonique, l'associé de Fadhila appelle le courtier immobilier Am Lakhdar pour faire le suivi de l'affaire de location.",
+      "tags": [
+        "phone call",
+        "Am Lakhdar",
+        "real estate broker",
+        "apartment deal",
+        "appel téléphonique",
+        "courtier",
+        "مكالمة هاتفية",
+        "عم الأخضر السمسار",
+        "téléphone سمسار"
+      ],
+      "title_en": "Fadhila's associate calls broker Am Lakhdar on the phone",
+      "title_fr": "L'associé de Fadhila appelle le courtier Am Lakhdar au téléphone"
+    },
+    {
+      "characters": [
+        "Slimen",
+        "Fadhila"
+      ],
+      "end_sec": 209,
+      "location": "Slimen and Fadhila's house",
+      "start_sec": 175,
+      "summary_en": "Slimen smells delicious seafood couscous (kosksi b'weld el-bhar) wafting from the kitchen and calls out to Fadhila. Fadhila credits Zina for planning the meal specifically for her cousin Faker, who has been living abroad and must have missed Tunisian couscous, just as the guests arrive.",
+      "summary_fr": "Slimen sent la bonne odeur de couscous aux fruits de mer venant de la cuisine et appelle Fadhila. Fadhila lui explique que c'est une idée de Zina pour son cousin Faker qui vit à l'étranger et doit avoir la nostalgie du couscous, juste au moment où les invités arrivent.",
+      "tags": [
+        "seafood couscous",
+        "kosksi b'weld el-bhar",
+        "kitchen aroma",
+        "Slimen and Fadhila",
+        "Zina cousin Faker",
+        "couscous fruits de mer",
+        "كسكسي بولد البحر",
+        "ريحة الكوجينة",
+        "سليمان وفضيلة",
+        "kosksi weld el bhar"
+      ],
+      "title_en": "Slimen and Fadhila discuss the seafood couscous prepared for Faker",
+      "title_fr": "Slimen et Fadhila parlent du couscous aux fruits de mer préparé pour Faker"
+    },
+    {
+      "characters": [
+        "Zina",
+        "Fadhila",
+        "Slimen",
+        "Amani",
+        "Fatma",
+        "Guest"
+      ],
+      "end_sec": 347,
+      "location": "Slimen's living room",
+      "start_sec": 209,
+      "summary_en": "Zina welcomes Faker into \"her house\"—prompting a territorial reaction from Fadhila—and introduces him to Fadhila, Slimen, Amani, and Fatma. Slimen boasts of being a university professor and psychotherapist while Faker discusses his stock-market consulting firm, Nasdaq volatility, and oil and defense stocks with an eager Hamza, who suddenly switches his dream from psychiatry to becoming a stockbroker. Faker teases Slimen by calling Amani \"potelée\" like her dad and Fatma \"coquette\" like her mom, hands out duty-free gifts and chocolates, and Amani drags Hamza away to study.",
+      "summary_fr": "Zina accueille Faker dans « sa maison »—provoquant une réaction agacée de Fadhila—et le présente à Fadhila, Slimen, Amani et Fatma. Slimen se vante d'être professeur et psychothérapeute tandis que Faker parle de son cabinet de consulting, du Nasdaq et des actions pétrolières et d'armement avec Hamza, qui rêve soudain de devenir courtier en bourse plutôt que psychiatre. Faker taquine Slimen en qualifiant Amani de « potelée » comme son père et Fatma de « coquette » comme sa mère, puis distribue des cadeaux du free shop avant qu'Amani n'emmène Hamza étudier.",
+      "tags": [
+        "Faker visit",
+        "my house Fadhila Zina",
+        "psychotherapist professor Slimen",
+        "consulting stock market Nasdaq",
+        "stockbroker courtier Hamza",
+        "potelée coquette joke",
+        "free shop gifts chocolate",
+        "cabinet de consulting",
+        "داري فضيلة زينة",
+        "أستاذ جامعي psychothérapeute",
+        "البورصة Nasdaq courtier",
+        "كادوات free shop chocolat",
+        "أماني وفاطمة وحمزة",
+        "bourssa consulting"
+      ],
+      "title_en": "Faker visits Slimen's family, talks stock markets with Hamza, and hands out duty-free gifts",
+      "title_fr": "Faker rend visite à la famille de Slimen, parle de bourse avec Hamza et offre des cadeaux du free shop"
+    },
+    {
+      "characters": [
+        "Fadhila",
+        "Slimen",
+        "Zina",
+        "Guest"
+      ],
+      "end_sec": 360,
+      "location": "Slimen's living room",
+      "start_sec": 347,
+      "summary_en": "Fadhila announces that lunch is ready and asks if everyone wants to eat now. Faker enthusiastically praises the mouthwatering smell and tells Fadhila her cooking reminds him of his late mother, moving Fadhila and Slimen.",
+      "summary_fr": "Fadhila annonce que le déjeuner est prêt et demande s'ils veulent passer à table tout de suite. Faker s'enthousiasme pour la bonne odeur et confie à Fadhila qu'elle lui rappelle sa défunte mère, ce qui touche Fadhila et Slimen.",
+      "tags": [
+        "lunch ready",
+        "couscous meal",
+        "late mother memory",
+        "Fadhila cooking praise",
+        "déjeuner prêt",
+        "souvenir mère défunte",
+        "الفطور حاضر",
+        "تفكرني بالوالدة الله يرحمها",
+        "فضيلة وفاكر وسليمان",
+        "el ftour hadher"
+      ],
+      "title_en": "Fadhila calls everyone to lunch and Faker says she reminds him of his late mother",
+      "title_fr": "Fadhila appelle tout le monde à table et Faker lui dit qu'elle lui rappelle sa défunte mère"
+    }
+  ]
+}

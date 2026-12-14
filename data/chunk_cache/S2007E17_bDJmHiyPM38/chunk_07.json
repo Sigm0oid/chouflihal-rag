@@ -1,0 +1,166 @@
+{
+  "lines": [
+    {
+      "end_sec": 8,
+      "speaker": "Sboui",
+      "start_sec": 0,
+      "text": "ما تنساش، ما يعجبكش؟ باهي يا باجي! المفيد، انت ركش في الـ studio متاعك، وأنا نطل عند أم عزوزتي، حصرية معاك، ونرجع نلقاها أوبا!"
+    },
+    {
+      "end_sec": 11,
+      "speaker": "Azza",
+      "start_sec": 8,
+      "text": "عيشو سبعول!"
+    },
+    {
+      "end_sec": 18,
+      "speaker": "Azza",
+      "start_sec": 14,
+      "text": "واااه! ياخي مش بعثتك باش تجيب الخبز؟ وينو؟"
+    },
+    {
+      "end_sec": 23,
+      "speaker": "Sboui",
+      "start_sec": 18,
+      "text": "هاني ماشي، هاني ماشي... اما جيت باش نقولك حاجة... الليلة..."
+    },
+    {
+      "end_sec": 28,
+      "speaker": "Azza",
+      "start_sec": 23,
+      "text": "في بالي! باش تعمل لي surprise وتهزني للـ cinéma! شكون قال لك؟"
+    },
+    {
+      "end_sec": 36,
+      "speaker": "Azza",
+      "start_sec": 28,
+      "text": "صديقتك وزميلتك دلندة، سامحني، ددو، كيما تتربش بيها سيادتك!"
+    },
+    {
+      "end_sec": 40,
+      "speaker": "Sboui",
+      "start_sec": 36,
+      "text": "و... في بالك الباجي طردتو شيكة مـ الحانوت؟"
+    },
+    {
+      "end_sec": 43,
+      "speaker": "Azza",
+      "start_sec": 40,
+      "text": "لا، ما في باليش! علاش؟ شعمل؟"
+    },
+    {
+      "end_sec": 51,
+      "speaker": "Sboui",
+      "start_sec": 43,
+      "text": "آآ توا نحكيلك! توا كنت بحذاه، مسكين... يسخف! عاد قلت..."
+    },
+    {
+      "end_sec": 55,
+      "speaker": "Sboui",
+      "start_sec": 51,
+      "text": "الليلة... وكان..."
+    },
+    {
+      "end_sec": 57,
+      "speaker": "Azza",
+      "start_sec": 55,
+      "text": "كان شنوّة؟"
+    },
+    {
+      "end_sec": 66,
+      "speaker": "Sboui",
+      "start_sec": 57,
+      "text": "آه... كان تمشي انتي وياه للـ cinéma، منو يتفرهد شوية، و آني بتاع التسعة ليّا!"
+    }
+  ],
+  "scenes": [
+    {
+      "characters": [
+        "Sboui",
+        "Beji"
+      ],
+      "end_sec": 8,
+      "location": "Beji's studio / Sboui's studio",
+      "start_sec": 0,
+      "summary_en": "Sboui wraps up his instructions to Beji, telling him to stay put in the studio while he steps out to check on Azza's mother Janet. He adds that he expects everything to be finished and ready when he gets back.",
+      "summary_fr": "Sboui termine ses instructions à Beji, lui demandant de rester installé dans le studio pendant qu'il passe rapidement chez la mère d'Azza, Janet. Il ajoute qu'il s'attend à trouver tout prêt à son retour.",
+      "tags": [
+        "Sboui",
+        "Beji",
+        "studio",
+        "Choufli Hal",
+        "quick visit",
+        "mother-in-law",
+        "شوفلي حل",
+        "السبوعي",
+        "الباجي",
+        "استوديو",
+        "أم عزوزتي",
+        "Sbou3i",
+        "Beji Matrix"
+      ],
+      "title_en": "Sboui Leaves Beji in the Studio Before Visiting Azza's House",
+      "title_fr": "Sboui laisse Beji au studio avant de passer chez Azza"
+    },
+    {
+      "characters": [
+        "Sboui",
+        "Azza"
+      ],
+      "end_sec": 66,
+      "location": "Janet and Azza's house",
+      "start_sec": 8,
+      "summary_en": "Sboui arrives at Azza's home without the bread she had sent him to buy and nervously tries to bring up the evening. Azza sarcastically interrupts, thinking he is planning a surprise cinema date after hearing from his colleague Dalenda (\"Deddou\"), before Sboui pivots to explain that Chika kicked Beji out of the shop and awkwardly suggests Azza go to the cinema with Beji instead to cheer him up.",
+      "summary_fr": "Sboui arrive chez Azza sans le pain qu'elle lui avait demandé d'acheter et tente nerveusement d'évoquer le programme de la soirée. Azza l'interrompt avec sarcasme, croyant qu'il prépare une sortie surprise au cinéma d'après sa collègue Dalenda (« Deddou »), avant que Sboui n'explique que Chika a chassé Beji de la boutique et lui propose maladroitement d'aller au cinéma avec Beji pour lui changer les idées.",
+      "tags": [
+        "Sboui",
+        "Azza",
+        "Dalenda",
+        "Deddou",
+        "Beji",
+        "Chika",
+        "bread",
+        "cinema",
+        "surprise",
+        "شوفلي حل",
+        "السبوعي",
+        "عزة",
+        "دلندة",
+        "ددو",
+        "الباجي",
+        "شيكة",
+        "خبز",
+        "سينما",
+        "Sbou3i",
+        "3azza",
+        "khobz"
+      ],
+      "title_en": "Azza Confronts Sboui Over Bread, Dalenda, and the Cinema Outing",
+      "title_fr": "Azza confronte Sboui au sujet du pain, de Dalenda et du cinéma"
+    },
+    {
+      "characters": [],
+      "end_sec": 157,
+      "location": "Closing credits",
+      "start_sec": 66,
+      "summary_en": "Following Sboui's awkward proposal for Azza to go to the cinema with Beji, the episode ends and transitions into the upbeat Choufli Hal closing theme song and end credits.",
+      "summary_fr": "Juste après la proposition maladroite de Sboui d'envoyer Azza au cinéma avec Beji, l'épisode se termine et laisse place au générique de fin et à la chanson thème de Choufli Hal.",
+      "tags": [
+        "Choufli Hal",
+        "theme song",
+        "closing credits",
+        "outro",
+        "music",
+        "générique de fin",
+        "شوفلي حل",
+        "جينيريك",
+        "نهاية الحلقة",
+        "أغنية",
+        "Choufli 7al",
+        "generique"
+      ],
+      "title_en": "Choufli Hal Closing Credits and Theme Song",
+      "title_fr": "Générique de fin et chanson thème de Choufli Hal"
+    }
+  ]
+}

@@ -1,0 +1,555 @@
+{
+  "lines": [
+    {
+      "clean_text": "ما ناكلوش يا docteur، الفقوس نخاف نحط يدي على",
+      "id": 416,
+      "speaker": "Patient"
+    },
+    {
+      "clean_text": "كعبة تطلع مرّة، والبصل يبكيني، والبطاطا",
+      "id": 417,
+      "speaker": "Patient"
+    },
+    {
+      "clean_text": "تسمن، والفول والحمص ينفخ الكرش، والكرنب يعملي",
+      "id": 418,
+      "speaker": "Patient"
+    },
+    {
+      "clean_text": "الـ gaz.",
+      "id": 419,
+      "speaker": "Patient"
+    },
+    {
+      "clean_text": "ما نشريش بالكل خبز، كان خبز الشعير.",
+      "id": 420,
+      "speaker": "Patient"
+    },
+    {
+      "clean_text": "والغلة؟ البرتقال والمندرين يعملي الجير،",
+      "id": 421,
+      "speaker": "Patient"
+    },
+    {
+      "clean_text": "والتفاح مش باهي للقبض، والهندي عاد ما تعرف",
+      "id": 422,
+      "speaker": "Patient"
+    },
+    {
+      "clean_text": "الهضيم من الكلان، الحاصو كان الدلاع",
+      "id": 423,
+      "speaker": "Patient"
+    },
+    {
+      "clean_text": "والبنان. والخس؟ مالا فاش عايش، عايش بالخبز",
+      "id": 424,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "والطماطم والبنان؟ لا، ناكل شوية خس، أما الخس",
+      "id": 425,
+      "speaker": "Patient"
+    },
+    {
+      "clean_text": "بالكل، قاللك يا docteur بعض ساعات تبدى مش",
+      "id": 426,
+      "speaker": "Patient"
+    },
+    {
+      "clean_text": "مغسولة بالقدا ينجم يسبب في الـ kyste، بالحق؟ لا،",
+      "id": 427,
+      "speaker": "Patient"
+    },
+    {
+      "clean_text": "مادام تفوّح في ماكلتك بـ Javel ما عندك ما تخاف!",
+      "id": 428,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "سامحني، الله يعينك. يا عمي الله يهنيك، مع",
+      "id": 429,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "السلامة. زينة! أهلا سلومة، آش أحوال الخدمة",
+      "id": 430,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "اليوم؟ في بالك ولات عندي spécialité جديدة هنا",
+      "id": 431,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "في خدمتي، تدور تونس كاملة ما تلقاش! مبروك!",
+      "id": 432,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "وشنو هالاختصاص الجديد؟ vétérinaire أو psychothérapeute!",
+      "id": 433,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "شنية هذي، طبيب نفساني متاع علالش؟",
+      "id": 434,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "يا أمي والـ clients يجيب لي فيهم سيدي ولدك!",
+      "id": 435,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "يعطيه الصحة، ما قلتلكش تو يعمل قلب ويولي يخدم",
+      "id": 436,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "بالقدا، إن شاء الله.",
+      "id": 437,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "عالسلامة عم الباجي. على السلامة وليدي،",
+      "id": 438,
+      "speaker": "Beji"
+    },
+    {
+      "clean_text": "لاباس؟ عم الباجي آش عملت لنا في",
+      "id": 439,
+      "speaker": "Guest"
+    },
+    {
+      "clean_text": "الـ récepteur؟ والله تو قريب، قريب إن شاء",
+      "id": 440,
+      "speaker": "Beji"
+    },
+    {
+      "clean_text": "الله. آه هذا علوش هايل! آه غالي؟ والله ما",
+      "id": 441,
+      "speaker": "Beji"
+    },
+    {
+      "clean_text": "نعرف، بابا يقول غالي وأمي تقول رخيص. اسمع رد",
+      "id": 442,
+      "speaker": "Guest"
+    },
+    {
+      "clean_text": "بالك عليه وسايس عليه في الدروج لا يطيح.",
+      "id": 443,
+      "speaker": "Beji"
+    },
+    {
+      "clean_text": "ها يا سبوعي، يا السبوعي، إيجا خويا إيجا إيجا!",
+      "id": 444,
+      "speaker": "Beji"
+    },
+    {
+      "clean_text": "شوف هذا، آش قولك في العلوش، شباب ما هكا؟",
+      "id": 445,
+      "speaker": "Beji"
+    },
+    {
+      "clean_text": "هاو علوش! أما هو كان كراع من عند علوش",
+      "id": 446,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "رزوقة، قد يضربك من علوش... مرّة عنا أقوى واحد!",
+      "id": 447,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "خرّجلنا سي علوشنا خلينا نشوفوه آش عندو، سمعتو؟",
+      "id": 448,
+      "speaker": "Beji"
+    },
+    {
+      "clean_text": "سمعتو قالك جيب روحك تقعد هوني؟",
+      "id": 449,
+      "speaker": "Beji"
+    },
+    {
+      "clean_text": "ما تتحركش! سخّنوا،",
+      "id": 450,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "سخّن! سلومة زيدني بابا شريّط في الـ balcon،",
+      "id": 451,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "القديد والمرقاز! تبارك الله، علوشنا أكبر",
+      "id": 452,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "من تاع عامناول، بزهر عزة، خمسة وخميس عليه! الله",
+      "id": 453,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "يبارك يا عمي، الله يبارك!",
+      "id": 454,
+      "speaker": "Guest"
+    },
+    {
+      "clean_text": "شوف!",
+      "id": 455,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "شوف!",
+      "id": 456,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "شوف شوف هذا شنوة! الله الله عليك سي السبوعي، شنوة",
+      "id": 458,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "هوا، نلوموا على الكبار ولا على الصغار؟ وإنت",
+      "id": 459,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "يا سي الباجي قاعد تتفرج وعامل جو؟ إيه سيدي!",
+      "id": 460,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "أنا مش قاعد نتفرج وعامل جو، أنا مروّح على",
+      "id": 461,
+      "speaker": "Beji"
+    },
+    {
+      "clean_text": "روحي خويا، تصبح على خير. هاك السبوعي، شنوة هذا؟",
+      "id": 462,
+      "speaker": "Beji"
+    },
+    {
+      "clean_text": "إيه إنت يا طفل ما تزعلوش، هكا؟ برّا لداركم",
+      "id": 463,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "ادخل تعشى فيسع! اسمع، غدوة كملوا النطح في الباطيما!",
+      "id": 464,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "آوكا سي السبوعي، نعلمك اللي غدوة عيد،",
+      "id": 465,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "ماكش عارف اللي غدوة العيد؟ لا لا،",
+      "id": 466,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "غدوة! والعلوش باش يبات ينطح في",
+      "id": 467,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "كروشنا؟! سيدي",
+      "id": 468,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "خويا، عيش خويا،",
+      "id": 469,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "الحب فيه مش لعبة... شوف شوف، علوش باهي، أنا ما شريتوش باش",
+      "id": 470,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "تودّك تربيّه! هذاكا شاريه بـ 320 دينار أنا، بخلاف",
+      "id": 471,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "العلفة متاعو! حطّيت فيه جهد كبدي، تقولي علوش ما",
+      "id": 472,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "يتذبحش؟ معناتها مش باش يتذبح؟ ما تسمعش كلام... ولك",
+      "id": 473,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "عليك هذاكا رباني؟ عليّ... ادخل يا علوش، ادخل، ادخل!",
+      "id": 474,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "يا...",
+      "id": 475,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "أمي! ما نحبش علوشي يتذبح غدوة! شنية، شنية،",
+      "id": 477,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "شنية؟ شن هي الطلعة الجديدة اللي طلعت لي",
+      "id": 478,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "بيها؟ ما يتذبحش غدوة؟ مالا نرجعوه للشرّاية؟ لا،",
+      "id": 479,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "نحبو يقعد معايا في الـ studio متاعي!",
+      "id": 480,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "وربي يا أمي والله دخل لقلبي،",
+      "id": 481,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "ملي ريتو دخل للرحبة من دون العلالش،",
+      "id": 482,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "بقيت",
+      "id": 483,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "غزرتلو وغزرلي، وجت العين في العين،",
+      "id": 484,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "وحبينا",
+      "id": 485,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "بعضنا يا أمي، والله ربيت عليه الكبدة!",
+      "id": 486,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "والله كان ربيت عليه الكلوة! يزّيني من الهدرة",
+      "id": 487,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "الفارغة! بالرسمي هكا؟ إيجا نتعشاو! مانييش متعشّي!",
+      "id": 488,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "من اليوم كرهت اللحم!",
+      "id": 489,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "آ سي حمزة...",
+      "id": 490,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "الله يرحمك يا",
+      "id": 491,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "حمزة، خليت عليّا بلاصة",
+      "id": 492,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "كبيرة من...",
+      "id": 493,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "من كل ناحية! شوف شوف شوف شوف لي حل، شوف لي حل!",
+      "id": 496,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "شوف شوف شوف شوف لي حل، شوف لي حل، شوف شوف!",
+      "id": 497,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "شوف شوف لي حل، شوف لي حل، شوف شوف شوف شوف",
+      "id": 498,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "لي",
+      "id": 499,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "حل!",
+      "id": 501,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "شوف شوف لي حل، شوف لي حل، شوف شوف لي حل!",
+      "id": 503,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "شوف لي حل، شوف لي حل، شوف لي...",
+      "id": 504,
+      "speaker": "Unknown"
+    }
+  ],
+  "scenes": [
+    {
+      "characters": [
+        "Slimen",
+        "Patient"
+      ],
+      "end_sec": 1841,
+      "location": "Slimen's Clinic",
+      "start_sec": 1777,
+      "summary_en": "A hypochondriac patient at Slimen's clinic complains about being afraid to eat almost any fruits or vegetables—cucumber, onions, potatoes, fava beans, chickpeas, cabbage, oranges, mandarins, apples, and prickly pears—citing gas, heartburn, and constipation, leaving only watermelon, bananas, barley bread, and lettuce. When he asks if unwashed lettuce causes hydatid cysts (kyste), Slimen sarcastically reassures him that seasoning his food with bleach (Javel) leaves nothing to fear before seeing him out.",
+      "summary_fr": "Un patient hypocondriaque au cabinet de Slimen se plaint d'avoir peur de manger presque tous les fruits et légumes par crainte des gaz, des brûlures d'estomac et de la constipation, ne mangeant presque que du pain d'orge, de la pastèque, des bananes et un peu de laitue. Lorsqu'il demande si la laitue mal lavée provoque le kyste hydatique, Slimen lui répond avec ironie que tant qu'il assaisonne ses plats à l'eau de Javel, il n'a rien à craindre, avant de prendre congé.",
+      "tags": [
+        "Slimen clinic",
+        "hypochondriac patient",
+        "lettuce kyste Javel joke",
+        "Tunisian sitcom",
+        "cabinet Slimen",
+        "patient hypocondriaque",
+        "kyste laitue javel",
+        "عيادة سليمان",
+        "مريض موسوس",
+        "الخس والجافال",
+        "سليمان لبيض",
+        "choufli hal",
+        "slimen docteur",
+        "kyste javel"
+      ],
+      "title_en": "The Hypochondriac Patient and the Javel-Seasoned Lettuce",
+      "title_fr": "Le patient hypocondriaque et la laitue à l'eau de Javel"
+    },
+    {
+      "characters": [
+        "Slimen",
+        "Fadhila"
+      ],
+      "end_sec": 1879,
+      "location": "Slimen's House",
+      "start_sec": 1842,
+      "summary_en": "Arriving home, Slimen tells his mother Fadhila about his unusual workday and jokes that he has acquired a brand-new specialty unmatched in all of Tunisia: veterinarian and psychotherapist for sheep. He blames Sboui for bringing him such bizarre clients, while Fadhila praises Sboui for finally putting his heart into his work.",
+      "summary_fr": "En rentrant à la maison, Slimen raconte à sa mère Fadhila sa journée de travail insolite et plaisante en disant qu'il a désormais une nouvelle spécialité unique en Tunisie : vétérinaire et psychothérapeute pour moutons. Il reproche à Sboui de lui amener des clients pareils, tandis que Fadhila félicite Sboui de s'investir enfin sérieusement dans son travail.",
+      "tags": [
+        "Slimen Fadhila",
+        "veterinarian psychotherapist joke",
+        "sheep clients",
+        "spécialité vétérinaire",
+        "psychothérapeute moutons",
+        "سليمان وفضيلة",
+        "طبيب نفساني للعلالش",
+        "سليمان والسبوعي",
+        "slimen fadhila",
+        "choufli hal",
+        "clielnts sboui"
+      ],
+      "title_en": "Slimen Jokes About His New Specialty as a Sheep Psychotherapist",
+      "title_fr": "Slimen plaisante sur sa nouvelle spécialité de psychothérapeute pour moutons"
+    },
+    {
+      "characters": [
+        "Beji",
+        "Guest",
+        "Sboui",
+        "Slimen"
+      ],
+      "end_sec": 2021,
+      "location": "Apartment Building Staircase & Hallway",
+      "start_sec": 1880,
+      "summary_en": "In the building's staircase, handyman Beji greets a neighbor's boy carrying an Eid sheep upstairs, promises to finish fixing their satellite receiver (récepteur) soon, and warns him to be careful on the steps. Beji then calls Sboui out to compare sheep, prompting Sboui to brag about his ram—larger than last year's, thanks to Azza's good luck—and stage a noisy headbutting showdown until Slimen catches them, sends Beji and the boy away, and reminds Sboui that the 320-dinar sheep must be slaughtered tomorrow for Eid al-Adha.",
+      "summary_fr": "Dans l'escalier de l'immeuble, le bricoleur Beji salue le fils du voisin qui monte un mouton de l'Aïd, lui promet de réparer bientôt leur récepteur satellite et lui conseille de faire attention dans les marches. Beji appelle ensuite Sboui pour comparer les moutons, poussant Sboui à vanter le sien et à lancer un combat de coups de tête jusqu'à ce que Slimen les surprenne, renvoie Beji et l'enfant, et rappelle à Sboui que le mouton payé 320 dinars sera sacrifié demain pour l'Aïd.",
+      "tags": [
+        "Beji satellite receiver",
+        "Beji Sboui sheep fight",
+        "Eid al-Adha ram",
+        "320 dinars sheep",
+        "Beji Matrix réparateur",
+        "mouton Aïd Sboui",
+        "الباجي ماتريكس الريسبتور",
+        "علوش العيد السبوعي",
+        "نطح العلالش الدروج",
+        "320 دينار علوش",
+        "beji sboui slimen",
+        "3allouch el aid",
+        "récepteur beji"
+      ],
+      "title_en": "Beji, Sboui, and the Hallway Sheep Showdown Before Eid",
+      "title_fr": "Beji, Sboui et le duel de moutons dans l'escalier avant l'Aïd"
+    },
+    {
+      "characters": [
+        "Sboui",
+        "Fadhila",
+        "Slimen"
+      ],
+      "end_sec": 2090,
+      "location": "Slimen's House",
+      "start_sec": 2022,
+      "summary_en": "Inside the house, Sboui tearfully pleads with Fadhila not to let Slimen slaughter his sheep tomorrow, asking to keep the animal in his studio because they locked eyes at the livestock market (الرحبة) and he grew deeply attached to it. When Sboui dramatically says he grew a liver's worth of affection (\"ربيت عليه الكبدة\") for the sheep, Slimen quips about growing a kidney instead and calls him to dinner, causing Sboui to go on a meat strike and invoke the memory of his late father Hamza.",
+      "summary_fr": "À l'intérieur de la maison, Sboui supplie en larmes Fadhila d'empêcher l'abattage de son mouton demain, demandant à le garder dans son studio après avoir eu un coup de foudre en le croisant au marché aux bestiaux. Lorsque Sboui déclare s'être attaché au mouton (« rebbit alih el kebda »), Slimen réplique avec humour avant de l'appeler à dîner, ce qui pousse Sboui à refuser de manger, à jurer de ne plus toucher à la viande et à invoquer la mémoire de son défunt père Hamza.",
+      "tags": [
+        "Sboui refuses slaughter sheep",
+        "Sboui Fadhila Hamza",
+        "keep sheep in studio",
+        "Kebda Kelwa joke",
+        "Sboui mouton studio",
+        "رفض ذبح العلوش",
+        "السبوعي وفضيلة حمزة",
+        "ربيت عليه الكبدة والكلوة",
+        "كرهت اللحم السبوعي",
+        "sboui 3allouch studio",
+        "sboui hamza fadhila"
+      ],
+      "title_en": "Sboui Refuses to Slaughter His Beloved Eid Sheep",
+      "title_fr": "Sboui refuse de sacrifier son mouton de l'Aïd"
+    },
+    {
+      "characters": [
+        "Unknown"
+      ],
+      "end_sec": 2147,
+      "location": "Closing Credits",
+      "start_sec": 2091,
+      "summary_en": "The episode concludes with the iconic \"Choufli Hal\" closing theme song repeating \"Choufli Hal\" (\"Find me a solution\") as the end credits roll.",
+      "summary_fr": "L'épisode se termine sur le générique de fin emblématique de « Choufli Hal » reprenant le refrain « Choufli Hal » (« Trouve-moi une solution »).",
+      "tags": [
+        "Choufli Hal theme song",
+        "closing credits outro",
+        "générique de fin Choufli Hal",
+        "جنريك النهاية شوفلي حل",
+        "أغنية شوفلي حل",
+        "choufli hal outro",
+        "generique choufli hal",
+        "tunisian sitcom theme"
+      ],
+      "title_en": "Choufli Hal Closing Credits Theme",
+      "title_fr": "Générique de fin de Choufli Hal"
+    }
+  ]
+}

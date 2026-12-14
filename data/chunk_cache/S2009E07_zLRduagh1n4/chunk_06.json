@@ -1,0 +1,74 @@
+{
+  "lines": [
+    {
+      "end_sec": 6,
+      "speaker": "Unknown",
+      "start_sec": 0,
+      "text": "شوفلي حل"
+    },
+    {
+      "end_sec": 19,
+      "speaker": "Unknown",
+      "start_sec": 11,
+      "text": "شوف شوف شوف، شوف شوف شوف، شوفلي حل، شوف شوف، شوفلي حل"
+    },
+    {
+      "end_sec": 27,
+      "speaker": "Unknown",
+      "start_sec": 19,
+      "text": "شوف شوف شوف، شوف شوف شوف، شوفلي حل، شوف شوف، شوفلي حل"
+    },
+    {
+      "end_sec": 32,
+      "speaker": "Unknown",
+      "start_sec": 27,
+      "text": "شوف، شوفلي حل"
+    },
+    {
+      "end_sec": 37,
+      "speaker": "Unknown",
+      "start_sec": 32,
+      "text": "شوف، شوفلي حل"
+    },
+    {
+      "end_sec": 42,
+      "speaker": "Unknown",
+      "start_sec": 37,
+      "text": "شوف، شوفلي حل"
+    },
+    {
+      "end_sec": 44,
+      "speaker": "Unknown",
+      "start_sec": 42,
+      "text": "شوفلي حل"
+    }
+  ],
+  "scenes": [
+    {
+      "characters": [],
+      "end_sec": 44,
+      "location": "Closing Credits / Theme Song",
+      "start_sec": 0,
+      "summary_en": "The episode concludes with the closing credits accompanied by the signature upbeat Choufli Hal theme song. A chorus sings the recurring Tunisian lyrics over brass and percussion instrumentation until the end of the broadcast.",
+      "summary_fr": "L'épisode se termine sur le générique de fin accompagné de la célèbre chanson rythmée de Choufli Hal. Un chœur interprète le refrain en dialecte tunisien sur une musique de cuivres et de percussions jusqu'à la fin de l'épisode.",
+      "tags": [
+        "closing credits",
+        "theme song",
+        "outro",
+        "music",
+        "Choufli Hal",
+        "générique de fin",
+        "chanson thème",
+        "musique",
+        "شوفلي حل",
+        "جينيريك",
+        "أغنية النهاية",
+        "تتر النهاية",
+        "choufli hal",
+        "generique"
+      ],
+      "title_en": "Closing Credits and Choufli Hal Theme Song",
+      "title_fr": "Générique de fin et chanson thème de Choufli Hal"
+    }
+  ]
+}

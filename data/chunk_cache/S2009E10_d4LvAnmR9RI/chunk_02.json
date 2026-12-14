@@ -1,0 +1,579 @@
+{
+  "lines": [
+    {
+      "end_sec": 3,
+      "speaker": "Unknown",
+      "start_sec": 0,
+      "text": "حوسي! آه، وش الداني لهني؟"
+    },
+    {
+      "end_sec": 10,
+      "speaker": "Houssem",
+      "start_sec": 3,
+      "text": "إيه، الداني الداني تو نحكيلك قدّيش صار عليها، متاع البارح..."
+    },
+    {
+      "end_sec": 15,
+      "speaker": "Unknown",
+      "start_sec": 10,
+      "text": "خلاص! Désolé، إني ما نقعدش مع ناس تحكي بيديها. أبعد غادي، أبعد غادي!"
+    },
+    {
+      "end_sec": 24,
+      "speaker": "Fadhila",
+      "start_sec": 19,
+      "text": "ساعة... ساعة باش تسخن شوية حليب وقهوة؟"
+    },
+    {
+      "end_sec": 31,
+      "speaker": "Azza",
+      "start_sec": 24,
+      "text": "الكلو م الغاز. قتلك من هاك النهار، الكوانن قداموا، ما عادش يصلحوا."
+    },
+    {
+      "end_sec": 42,
+      "speaker": "Fadhila",
+      "start_sec": 31,
+      "text": "ما بيهم شي. وبرا الغاز ينعس، منها نستهلكوا أقل غاز، ومنها الماكلة تطيب سلا سلا."
+    },
+    {
+      "end_sec": 47,
+      "speaker": "Sboui",
+      "start_sec": 42,
+      "text": "آه عزوزتي... ووينو فنجالي متاع القهوة؟"
+    },
+    {
+      "end_sec": 52,
+      "speaker": "Azza",
+      "start_sec": 48,
+      "text": "و أنا ننساك يا دندوكي؟"
+    },
+    {
+      "end_sec": 57,
+      "speaker": "Sboui",
+      "start_sec": 52,
+      "text": "وحدك يا عزوزتي... إيه، وينو؟"
+    },
+    {
+      "end_sec": 62,
+      "speaker": "Azza",
+      "start_sec": 57,
+      "text": "هاكا حطيتلك صحين زيوان في الكوجينة."
+    },
+    {
+      "end_sec": 66,
+      "speaker": "Sboui",
+      "start_sec": 62,
+      "text": "زيوان؟ أنا تحطلي زيوان؟"
+    },
+    {
+      "end_sec": 70,
+      "speaker": "Azza",
+      "start_sec": 66,
+      "text": "للدندوك، موش ليك إنتي!"
+    },
+    {
+      "end_sec": 76,
+      "speaker": "Azza",
+      "start_sec": 70,
+      "text": "بليكش الزيوان ما يشبعوش، حطلو قطانية!"
+    },
+    {
+      "end_sec": 81,
+      "speaker": "Sboui",
+      "start_sec": 76,
+      "text": "شنوة؟ إيه... أنتوما باش تعديوا عليا وقيت؟"
+    },
+    {
+      "end_sec": 86,
+      "speaker": "Azza",
+      "start_sec": 81,
+      "text": "باهي ما تتغششش، هاو تو نمشي نجيبلك كاس."
+    },
+    {
+      "end_sec": 92,
+      "speaker": "Fadhila",
+      "start_sec": 87,
+      "text": "السبوعي، فماش دندوك عربي؟"
+    },
+    {
+      "end_sec": 96,
+      "speaker": "Sboui",
+      "start_sec": 92,
+      "text": "لا، الدنادك الكل سوري، متاع ماكينة."
+    },
+    {
+      "end_sec": 102,
+      "speaker": "Azza",
+      "start_sec": 97,
+      "text": "هاي... هاو كاسك."
+    },
+    {
+      "end_sec": 109,
+      "speaker": "Sboui",
+      "start_sec": 103,
+      "text": "آه عزوز... ما تنساشي خو عظمة."
+    },
+    {
+      "end_sec": 119,
+      "speaker": "Azza",
+      "start_sec": 110,
+      "text": "والله نشهدلك يا السبوعي والله، كيفاش قلبك يعطيك، وتنجم تاكل بني عمك مصموطين؟"
+    },
+    {
+      "end_sec": 134,
+      "speaker": "Fadhila",
+      "start_sec": 130,
+      "text": "سليمان وليدي، مازال بكري على خدمتك؟"
+    },
+    {
+      "end_sec": 140,
+      "speaker": "Slimen",
+      "start_sec": 134,
+      "text": "بربي أمي، إش تحبني نعمل؟ إش تحبني نعمل؟"
+    },
+    {
+      "end_sec": 146,
+      "speaker": "Slimen",
+      "start_sec": 142,
+      "text": "يجيش منو نمشي ونخلي السيد هذايا وحدو؟"
+    },
+    {
+      "end_sec": 151,
+      "speaker": "Fadhila",
+      "start_sec": 147,
+      "text": "سليمان، يا ولدي برا إمشي إخدم على روحك، هاي ماما جات تتلهى بيه."
+    },
+    {
+      "end_sec": 157,
+      "speaker": "Slimen",
+      "start_sec": 152,
+      "text": "يا زينب، زينب! شو، أنا قلت ما نمشي إلا ما نتهنى على الحكاية."
+    },
+    {
+      "end_sec": 159,
+      "speaker": "Zina",
+      "start_sec": 157,
+      "text": "إينا حكاية زادة؟"
+    },
+    {
+      "end_sec": 161,
+      "speaker": "Slimen",
+      "start_sec": 159,
+      "text": "تي حكاية متاع..."
+    },
+    {
+      "end_sec": 164,
+      "speaker": "Zina",
+      "start_sec": 161,
+      "text": "يا كلثوم! كلثوم!"
+    },
+    {
+      "end_sec": 167,
+      "speaker": "Slimen",
+      "start_sec": 164,
+      "text": "كلثوم، كلثوم... خلي، خلي تو نحل أنا، ما يسالش."
+    },
+    {
+      "end_sec": 170,
+      "speaker": "Zina",
+      "start_sec": 167,
+      "text": "تي باهي موش مستانسة إني نحل الباب ياخي، واش صار؟"
+    },
+    {
+      "end_sec": 177,
+      "speaker": "Slimen",
+      "start_sec": 170,
+      "text": "يا كلثوم، يا كلثوم! النهار كلو ويديك بالشحور، الدار الكل رديتها تتلبط!"
+    },
+    {
+      "end_sec": 179,
+      "speaker": "Kalthoum",
+      "start_sec": 177,
+      "text": "آه وخّي..."
+    },
+    {
+      "end_sec": 188,
+      "speaker": "Slimen",
+      "start_sec": 184,
+      "text": "آه... صار هو إنت؟"
+    },
+    {
+      "end_sec": 192,
+      "speaker": "Guest",
+      "start_sec": 188,
+      "text": "Bonjour، سلام لاباس؟ ياخي مو لاباس؟"
+    },
+    {
+      "end_sec": 196,
+      "speaker": "Zina",
+      "start_sec": 192,
+      "text": "سامحيني ومادوز، ما نجمش نسلم عليك، قالو لا يديك تتلبط."
+    },
+    {
+      "end_sec": 201,
+      "speaker": "Guest",
+      "start_sec": 196,
+      "text": "Ah non، ننصحك بـ une crème رخيصة و efficace، anti-mains moites."
+    },
+    {
+      "end_sec": 207,
+      "speaker": "Zina",
+      "start_sec": 201,
+      "text": "واش ها الطمطومات؟ بربي تو وقت كريمة؟ ماما، إيجا شوف... سي حوسي!"
+    },
+    {
+      "end_sec": 211,
+      "speaker": "Slimen",
+      "start_sec": 208,
+      "text": "Très bien، ملا هاني ماشي نخدم على روحي."
+    },
+    {
+      "end_sec": 214,
+      "speaker": "Fadhila",
+      "start_sec": 211,
+      "text": "في دعة ربي بابا."
+    },
+    {
+      "end_sec": 216,
+      "speaker": "Slimen",
+      "start_sec": 214,
+      "text": "بالسلامة يا أمي، يعيشك."
+    },
+    {
+      "end_sec": 224,
+      "speaker": "Slimen",
+      "start_sec": 216,
+      "text": "آه حقا، زينب! قلي... ياخي البنات، الخدامة متاعك، إش بيهم لتو ما جاو؟ رد بالك راهم يخرطوا عليك راهم!"
+    },
+    {
+      "end_sec": 233,
+      "speaker": "Zina",
+      "start_sec": 224,
+      "text": "ياخي أنا ما قتلكش؟ ماني قلتلهم باش يولّيو يوخروا على وقتهم بساعة، هكاكة ما توليش زحمة في الدار."
+    },
+    {
+      "end_sec": 237,
+      "speaker": "Slimen",
+      "start_sec": 233,
+      "text": "آه، ah bon! أيا بخاطركم أمالا."
+    },
+    {
+      "end_sec": 245,
+      "speaker": "Slimen",
+      "start_sec": 237,
+      "text": "شوف... الباب مغادي..."
+    },
+    {
+      "end_sec": 253,
+      "speaker": "Guest",
+      "start_sec": 248,
+      "text": "Mais qu'est-ce qui se passe؟ ماني فاهمة حتى شي! إحكيولي."
+    },
+    {
+      "end_sec": 257,
+      "speaker": "Fadhila",
+      "start_sec": 254,
+      "text": "فيقو وهو تو يحكيلك."
+    },
+    {
+      "end_sec": 264,
+      "speaker": "Guest",
+      "start_sec": 258,
+      "text": "Non... بيناتنا، خليه راقد خير، إحكيولي أنتوما."
+    },
+    {
+      "end_sec": 270,
+      "speaker": "Houssem",
+      "start_sec": 265,
+      "text": "آه... وجيكم... صباح الخير!"
+    },
+    {
+      "end_sec": 271,
+      "speaker": "Guest",
+      "start_sec": 270,
+      "text": "صباح الخير، ça va؟"
+    },
+    {
+      "end_sec": 273,
+      "speaker": "Houssem",
+      "start_sec": 271,
+      "text": "شنوة، باقي يجيك مخّر؟"
+    },
+    {
+      "end_sec": 277,
+      "speaker": "Zina",
+      "start_sec": 273,
+      "text": "يظهرلي تو ولى يعمل فيها بالعاني."
+    },
+    {
+      "end_sec": 287,
+      "speaker": "Fadhila",
+      "start_sec": 282,
+      "text": "إش تعمل يا السبوعي؟ يا ولدي قوم على الصندوق لا تفركو!"
+    },
+    {
+      "end_sec": 292,
+      "speaker": "Sboui",
+      "start_sec": 287,
+      "text": "علاش يخي نوزن؟ تي راني جرد فروج!"
+    },
+    {
+      "end_sec": 296,
+      "speaker": "Zina",
+      "start_sec": 292,
+      "text": "نعم؟ كانش من تشيرنوبيل!"
+    },
+    {
+      "end_sec": 302,
+      "speaker": "Guest",
+      "start_sec": 297,
+      "text": "يا شو، دار السيرك جا!"
+    },
+    {
+      "end_sec": 306,
+      "speaker": "Guest",
+      "start_sec": 302,
+      "text": "تقول إنتي هاذوما publicité للسيرك؟"
+    },
+    {
+      "end_sec": 310,
+      "speaker": "Guest",
+      "start_sec": 306,
+      "text": "أمّالا هذاك الكلون، وشو الآخر!"
+    },
+    {
+      "end_sec": 316,
+      "speaker": "Sboui",
+      "start_sec": 310,
+      "text": "الآخر! الآخر الدندوك هذاكا متاع الـ publicité والتصاور!"
+    },
+    {
+      "end_sec": 322,
+      "speaker": "Guest",
+      "start_sec": 316,
+      "text": "لا، لا، لا، لا، هذا ما يكون كان صيد!"
+    },
+    {
+      "end_sec": 326,
+      "speaker": "Sboui",
+      "start_sec": 322,
+      "text": "إيه، صيد إيه... وفروج!"
+    },
+    {
+      "end_sec": 329,
+      "speaker": "Guest",
+      "start_sec": 326,
+      "text": "فروج!"
+    },
+    {
+      "end_sec": 339,
+      "speaker": "Zina",
+      "start_sec": 332,
+      "text": "تو يعجبك هكا؟ حتى بنات البلاص ولاو عاملين علينا جو!"
+    },
+    {
+      "end_sec": 341,
+      "speaker": "Zina",
+      "start_sec": 339,
+      "text": "هاو جا!"
+    },
+    {
+      "end_sec": 343,
+      "speaker": "Fadhila",
+      "start_sec": 341,
+      "text": "أيا حمد الله على سلامتو!"
+    },
+    {
+      "end_sec": 345,
+      "speaker": "Guest",
+      "start_sec": 343,
+      "text": "أهلا بخويا صاحبي!"
+    },
+    {
+      "end_sec": 347,
+      "speaker": "Guest",
+      "start_sec": 345,
+      "text": "السبوعي، لاباس؟"
+    },
+    {
+      "end_sec": 348,
+      "speaker": "Sboui",
+      "start_sec": 347,
+      "text": "صار هو إنت؟"
+    },
+    {
+      "end_sec": 351,
+      "speaker": "Guest",
+      "start_sec": 348,
+      "text": "هكا يستقبلوا العباد ضيفانهم الصباح؟"
+    },
+    {
+      "end_sec": 356,
+      "speaker": "Sboui",
+      "start_sec": 351,
+      "text": "ما تاخذش عليه خويا صاحبي، منرفز، عندو rendez-vous مع واحد ووخر عليه."
+    },
+    {
+      "end_sec": 358,
+      "speaker": "Guest",
+      "start_sec": 356,
+      "text": "ما تقوليش إنتي زادة عندك spot؟"
+    },
+    {
+      "end_sec": 360,
+      "speaker": "Sboui",
+      "start_sec": 358,
+      "text": "Spot؟ كانش متاع قهوة عربي ببن..."
+    }
+  ],
+  "scenes": [
+    {
+      "characters": [
+        "Houssem",
+        "Unknown"
+      ],
+      "end_sec": 19,
+      "location": "Hallway / Clinic or Apartment Entrance",
+      "start_sec": 0,
+      "summary_en": "A woman abruptly cuts off Houssem as he tries to explain something from the previous night while gesturing frantically with his hands. Annoyed, she says \"désolé,\" refuses to stay around people who talk with their hands, and walks away as transitional music plays.",
+      "summary_fr": "Une femme interrompt brusquement Houssem alors qu'il tente d'expliquer un incident de la veille en gesticulant. Agacée, elle dit « désolé », refuse de rester avec des gens qui parlent avec leurs mains et s'en va sur une musique de transition.",
+      "tags": [
+        "Houssem",
+        "حوسي",
+        "7oussi",
+        "désolé",
+        "gesturing",
+        "argument",
+        "مشاداة",
+        "شوفلي حل",
+        "Choufli Hal",
+        "Tunisian sitcom"
+      ],
+      "title_en": "Woman Walks Out on Houssem's Hand-Gesturing Explanation",
+      "title_fr": "Une femme quitte Houssem agacée par ses gestes"
+    },
+    {
+      "characters": [
+        "Fadhila",
+        "Azza",
+        "Sboui"
+      ],
+      "end_sec": 130,
+      "location": "Slimen's House - Kitchen",
+      "start_sec": 19,
+      "summary_en": "Fadhila complains about the slow gas stove while heating milk and coffee, and Azza reminds her the old burners are worn out. Sboui asks for his coffee cup, prompting Azza to tease him by calling him \"Dandouk\" (songbird) and offering him birdseed (ziwen) and millet before handing him his coffee. When Sboui asks for a boiled egg, Azza bursts out laughing and asks how he can bear to eat his own \"boiled cousins.\"",
+      "summary_fr": "Fadhila se plaint de la lenteur de la gazinière pour chauffer le lait et le café, et Azza lui rappelle que les vieux brûleurs sont usés. Sboui réclame sa tasse de café, et Azza le taquine en l'appelant « Dandouk » et en lui proposant des graines pour oiseaux (ziwen) avant de lui donner sa tasse. Lorsqu'il demande un œuf, elle éclate de rire en lui demandant comment il ose manger ses propres cousins bouillis.",
+      "tags": [
+        "Fadhila",
+        "Azza",
+        "Sboui",
+        "gas stove",
+        "كوانن الغاز",
+        "دندوك",
+        "زيوان",
+        "عظمة مصموطة",
+        "dandouk",
+        "ziwen",
+        "boiled egg joke",
+        "coffee",
+        "قهوة",
+        "cuisine"
+      ],
+      "title_en": "Kitchen Banter About Slow Stove and Sboui the \"Dandouk\" Bird",
+      "title_fr": "Taquineries dans la cuisine : gazinière lente et Sboui le « Dandouk »"
+    },
+    {
+      "characters": [
+        "Fadhila",
+        "Slimen",
+        "Zina",
+        "Kalthoum",
+        "Guest"
+      ],
+      "end_sec": 247,
+      "location": "Slimen's House - Living Room and Front Door",
+      "start_sec": 130,
+      "summary_en": "Slimen hesitates to leave for work with an unexpected visitor (\"Si Houssi\") still in the house, while Fadhila urges him to go. When the doorbell rings, Slimen scolds the maid Kalthoum for getting grease and soot all over the house and opens the door to a French-speaking female neighbor, whom Zina refuses to shake hands with because of the greasy mess. The guest misunderstands and recommends an anti-sweaty-hands cream (anti-mains moites), before Slimen finally leaves for work after questioning Zina about her maids arriving an hour late.",
+      "summary_fr": "Slimen hésite à partir au travail en laissant « Si Houssi » à la maison, tandis que Fadhila le pousse à partir. Quand on sonne, Slimen gronde la bonne Kalthoum pour ses mains pleines de graisse et ouvre à une voisine francophone, à qui Zina refuse de serrer la main à cause de la saleté. L'invitée comprend mal et conseille une crème anti-mains moites, avant que Slimen ne parte finalement travailler après avoir interrogé Zina sur le retard des employées.",
+      "tags": [
+        "Slimen",
+        "Zina",
+        "Fadhila",
+        "Kalthoum",
+        "Guest",
+        "anti-mains moites",
+        "greasy hands",
+        "الشحور",
+        "تتلبط",
+        "doorbell",
+        "كلثوم",
+        "سي حوسي",
+        "maids",
+        "الخدامة"
+      ],
+      "title_en": "Slimen Leaves for Work Amid Greasy Door Misunderstanding",
+      "title_fr": "Départ de Slimen et quiproquo sur les mains moites à la porte"
+    },
+    {
+      "characters": [
+        "Guest",
+        "Fadhila",
+        "Zina",
+        "Houssem"
+      ],
+      "end_sec": 280,
+      "location": "Slimen's House - Living Room",
+      "start_sec": 247,
+      "summary_en": "Confused by the commotion, the French-speaking guest asks what is going on, and Fadhila tells her to wake the sleeping man so he can explain himself. The guest prefers to leave him asleep, but Houssem wakes up groggily on his own and greets everyone with \"صباح الخير,\" prompting Zina to remark that he seems to be acting up on purpose now.",
+      "summary_fr": "Perdue face à la situation, l'invitée francophone demande ce qui se passe et Fadhila lui suggère de réveiller l'homme qui dort pour qu'il s'explique. L'invitée préfère le laisser dormir, mais Houssem se réveille de lui-même en disant bonjour, ce qui pousse Zina à dire qu'il semble le faire exprès.",
+      "tags": [
+        "Guest",
+        "Fadhila",
+        "Zina",
+        "Houssem",
+        "waking up",
+        "راقد",
+        "صباح الخير",
+        "qu'est-ce qui se passe",
+        "living room",
+        "صالة"
+      ],
+      "title_en": "Houssem Wakes Up in the Living Room",
+      "title_fr": "Houssem se réveille dans le salon"
+    },
+    {
+      "characters": [
+        "Fadhila",
+        "Sboui",
+        "Zina",
+        "Guest",
+        "Houssem"
+      ],
+      "end_sec": 360,
+      "location": "Slimen's House - Living Room",
+      "start_sec": 280,
+      "summary_en": "Fadhila warns Sboui to get off a crate before he breaks it, and he protests that he is as light as a skinny rooster (\"جرد فروج\"), prompting Zina and the female guest to joke about Chernobyl and a circus advertisement comparing him to a clown and Houssem to a lion. Zina complains that high-society women (\"بنات البلاص\") are now mocking them. Finally, a male visitor arrives, greets Sboui, complains about the chilly morning welcome while Sboui excuses someone's bad mood over a delayed rendez-vous, and asks Sboui if he also has a TV commercial (\"spot\").",
+      "summary_fr": "Fadhila avertit Sboui de descendre d'une caisse avant de la casser, et il réplique qu'il est léger comme un petit coq, ce qui amène Zina et l'invitée à plaisanter sur Tchernobyl et une publicité de cirque entre un clown et un lion. Zina se plaint que même les « filles des beaux quartiers » se moquent d'eux. Un visiteur arrive ensuite, salue Sboui, s'étonne de l'accueil matinal et lui demande s'il a lui aussi un spot publicitaire.",
+      "tags": [
+        "Sboui",
+        "Fadhila",
+        "Zina",
+        "Guest",
+        "جرد فروج",
+        "تشيرنوبيل",
+        "Chernobyl",
+        "circus",
+        "سيرك",
+        "publicité",
+        "spot",
+        "بنات البلاص",
+        "crate",
+        "صندوق",
+        "صيد"
+      ],
+      "title_en": "Circus Jokes on a Crate and a New Visitor Asking About Sboui's Commercial Spot",
+      "title_fr": "Blagues de cirque sur une caisse et arrivée d'un visiteur parlant de spot publicitaire"
+    }
+  ]
+}

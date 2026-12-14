@@ -1,0 +1,1228 @@
+{
+  "playlist_index": 65,
+  "video_id": "SGLbW4ElhBk",
+  "episode_code": "S2007E07",
+  "season": 2007,
+  "episode_number": 7,
+  "title_ar": "مسلسل شوفلي حل - الموسم 2007 - الحلقة السابعة",
+  "duration_sec": 2210,
+  "url": "https://www.youtube.com/watch?v=SGLbW4ElhBk",
+  "status": "available",
+  "source_file": "SGLbW4ElhBk.ar-orig.json3",
+  "line_count": 121,
+  "speech_line_count": 74,
+  "word_count": 181,
+  "coverage_pct": 100.0,
+  "lines": [
+    {
+      "id": 1,
+      "start_ms": 2740,
+      "end_ms": 6469,
+      "start_ts": "00:02",
+      "end_ts": "00:06",
+      "raw_text": "[موسيقى]",
+      "is_tag": true,
+      "speaker_change": false
+    },
+    {
+      "id": 2,
+      "start_ms": 8850,
+      "end_ms": 16279,
+      "start_ts": "00:08",
+      "end_ts": "00:16",
+      "raw_text": "[موسيقى]",
+      "is_tag": true,
+      "speaker_change": false
+    },
+    {
+      "id": 3,
+      "start_ms": 19950,
+      "end_ms": 53210,
+      "start_ts": "00:19",
+      "end_ts": "00:53",
+      "raw_text": "[موسيقى]",
+      "is_tag": true,
+      "speaker_change": false
+    },
+    {
+      "id": 4,
+      "start_ms": 63410,
+      "end_ms": 73439,
+      "start_ts": "01:03",
+      "end_ts": "01:13",
+      "raw_text": "[موسيقى]",
+      "is_tag": true,
+      "speaker_change": false
+    },
+    {
+      "id": 5,
+      "start_ms": 78050,
+      "end_ms": 81129,
+      "start_ts": "01:18",
+      "end_ts": "01:21",
+      "raw_text": "[موسيقى]",
+      "is_tag": true,
+      "speaker_change": false
+    },
+    {
+      "id": 6,
+      "start_ms": 86140,
+      "end_ms": 119400,
+      "start_ts": "01:26",
+      "end_ts": "01:59",
+      "raw_text": "[موسيقى]",
+      "is_tag": true,
+      "speaker_change": false
+    },
+    {
+      "id": 7,
+      "start_ms": 124400,
+      "end_ms": 127459,
+      "start_ts": "02:04",
+      "end_ts": "02:07",
+      "raw_text": "[موسيقى]",
+      "is_tag": true,
+      "speaker_change": false
+    },
+    {
+      "id": 8,
+      "start_ms": 127860,
+      "end_ms": 130259,
+      "start_ts": "02:07",
+      "end_ts": "02:10",
+      "raw_text": "الكبير",
+      "is_tag": false,
+      "speaker_change": false
+    },
+    {
+      "id": 9,
+      "start_ms": 130259,
+      "end_ms": 133309,
+      "start_ts": "02:10",
+      "end_ts": "02:13",
+      "raw_text": "[موسيقى]",
+      "is_tag": true,
+      "speaker_change": false
+    },
+    {
+      "id": 10,
+      "start_ms": 150690,
+      "end_ms": 153690,
+      "start_ts": "02:30",
+      "end_ts": "02:33",
+      "raw_text": "الله",
+      "is_tag": false,
+      "speaker_change": false
+    },
+    {
+      "id": 11,
+      "start_ms": 231740,
+      "end_ms": 234160,
+      "start_ts": "03:51",
+      "end_ts": "03:54",
+      "raw_text": "معايا",
+      "is_tag": false,
+      "speaker_change": false
+    },
+    {
+      "id": 12,
+      "start_ms": 235310,
+      "end_ms": 238690,
+      "start_ts": "03:55",
+      "end_ts": "03:58",
+      "raw_text": "عليها وانا ما",
+      "is_tag": false,
+      "speaker_change": false
+    },
+    {
+      "id": 13,
+      "start_ms": 242270,
+      "end_ms": 249110,
+      "start_ts": "04:02",
+      "end_ts": "04:09",
+      "raw_text": "بيصير ربيع فيش قبل كم يوم في السنه فيه",
+      "is_tag": false,
+      "speaker_change": false
+    },
+    {
+      "id": 14,
+      "start_ms": 249110,
+      "end_ms": 251830,
+      "start_ts": "04:09",
+      "end_ts": "04:11",
+      "raw_text": "انا",
+      "is_tag": false,
+      "speaker_change": false
+    },
+    {
+      "id": 15,
+      "start_ms": 253370,
+      "end_ms": 256090,
+      "start_ts": "04:13",
+      "end_ts": "04:16",
+      "raw_text": "واحده",
+      "is_tag": false,
+      "speaker_change": false
+    },
+    {
+      "id": 16,
+      "start_ms": 257720,
+      "end_ms": 261200,
+      "start_ts": "04:17",
+      "end_ts": "04:21",
+      "raw_text": "استاذ معك فريسه طيب",
+      "is_tag": false,
+      "speaker_change": false
+    },
+    {
+      "id": 17,
+      "start_ms": 261200,
+      "end_ms": 266080,
+      "start_ts": "04:21",
+      "end_ts": "04:26",
+      "raw_text": "اليوم تقول عليها بالسفر الخارجي",
+      "is_tag": false,
+      "speaker_change": false
+    },
+    {
+      "id": 18,
+      "start_ms": 267760,
+      "end_ms": 270040,
+      "start_ts": "04:27",
+      "end_ts": "04:30",
+      "raw_text": "شويه بلادها",
+      "is_tag": false,
+      "speaker_change": false
+    },
+    {
+      "id": 19,
+      "start_ms": 270040,
+      "end_ms": 273670,
+      "start_ts": "04:30",
+      "end_ts": "04:33",
+      "raw_text": "الزيتون او شو يا ريس",
+      "is_tag": false,
+      "speaker_change": false
+    },
+    {
+      "id": 20,
+      "start_ms": 273670,
+      "end_ms": 278950,
+      "start_ts": "04:33",
+      "end_ts": "04:38",
+      "raw_text": "لعل وعسى لك شيء الاوجه ما يبدو",
+      "is_tag": false,
+      "speaker_change": false
+    },
+    {
+      "id": 21,
+      "start_ms": 278950,
+      "end_ms": 280690,
+      "start_ts": "04:38",
+      "end_ts": "04:40",
+      "raw_text": "وانت",
+      "is_tag": false,
+      "speaker_change": false
+    },
+    {
+      "id": 22,
+      "start_ms": 280690,
+      "end_ms": 283690,
+      "start_ts": "04:40",
+      "end_ts": "04:43",
+      "raw_text": "شايف",
+      "is_tag": false,
+      "speaker_change": false
+    },
+    {
+      "id": 23,
+      "start_ms": 302900,
+      "end_ms": 306050,
+      "start_ts": "05:02",
+      "end_ts": "05:06",
+      "raw_text": "[موسيقى]",
+      "is_tag": true,
+      "speaker_change": false
+    },
+    {
+      "id": 24,
+      "start_ms": 309580,
+      "end_ms": 312670,
+      "start_ts": "05:09",
+      "end_ts": "05:12",
+      "raw_text": "[موسيقى]",
+      "is_tag": true,
+      "speaker_change": false
+    },
+    {
+      "id": 25,
+      "start_ms": 336340,
+      "end_ms": 341510,
+      "start_ts": "05:36",
+      "end_ts": "05:41",
+      "raw_text": "[ضحك]",
+      "is_tag": true,
+      "speaker_change": false
+    },
+    {
+      "id": 26,
+      "start_ms": 350680,
+      "end_ms": 353470,
+      "start_ts": "05:50",
+      "end_ts": "05:53",
+      "raw_text": "داخل في الهواء",
+      "is_tag": false,
+      "speaker_change": false
+    },
+    {
+      "id": 27,
+      "start_ms": 353470,
+      "end_ms": 356470,
+      "start_ts": "05:53",
+      "end_ts": "05:56",
+      "raw_text": "اسبوع",
+      "is_tag": false,
+      "speaker_change": false
+    },
+    {
+      "id": 28,
+      "start_ms": 357650,
+      "end_ms": 360340,
+      "start_ts": "05:57",
+      "end_ts": "06:00",
+      "raw_text": "يسرق مش هيك",
+      "is_tag": false,
+      "speaker_change": false
+    },
+    {
+      "id": 29,
+      "start_ms": 362670,
+      "end_ms": 365660,
+      "start_ts": "06:02",
+      "end_ts": "06:05",
+      "raw_text": "ام",
+      "is_tag": false,
+      "speaker_change": false
+    },
+    {
+      "id": 30,
+      "start_ms": 417290,
+      "end_ms": 420540,
+      "start_ts": "06:57",
+      "end_ts": "07:00",
+      "raw_text": "[موسيقى]",
+      "is_tag": true,
+      "speaker_change": false
+    },
+    {
+      "id": 31,
+      "start_ms": 450490,
+      "end_ms": 453490,
+      "start_ts": "07:30",
+      "end_ts": "07:33",
+      "raw_text": "اه",
+      "is_tag": false,
+      "speaker_change": false
+    },
+    {
+      "id": 32,
+      "start_ms": 571170,
+      "end_ms": 574170,
+      "start_ts": "09:31",
+      "end_ts": "09:34",
+      "raw_text": "اكثر",
+      "is_tag": false,
+      "speaker_change": false
+    },
+    {
+      "id": 33,
+      "start_ms": 577680,
+      "end_ms": 581100,
+      "start_ts": "09:37",
+      "end_ts": "09:41",
+      "raw_text": "رب ان شاء الله",
+      "is_tag": false,
+      "speaker_change": false
+    },
+    {
+      "id": 34,
+      "start_ms": 630570,
+      "end_ms": 635550,
+      "start_ts": "10:30",
+      "end_ts": "10:35",
+      "raw_text": "اسبوعين حتى بيتك انا",
+      "is_tag": false,
+      "speaker_change": false
+    },
+    {
+      "id": 35,
+      "start_ms": 701500,
+      "end_ms": 704549,
+      "start_ts": "11:41",
+      "end_ts": "11:44",
+      "raw_text": "[موسيقى]",
+      "is_tag": true,
+      "speaker_change": false
+    },
+    {
+      "id": 36,
+      "start_ms": 724740,
+      "end_ms": 727840,
+      "start_ts": "12:04",
+      "end_ts": "12:07",
+      "raw_text": "[موسيقى]",
+      "is_tag": true,
+      "speaker_change": false
+    },
+    {
+      "id": 37,
+      "start_ms": 751890,
+      "end_ms": 755059,
+      "start_ts": "12:31",
+      "end_ts": "12:35",
+      "raw_text": "[موسيقى]",
+      "is_tag": true,
+      "speaker_change": false
+    },
+    {
+      "id": 38,
+      "start_ms": 774100,
+      "end_ms": 777200,
+      "start_ts": "12:54",
+      "end_ts": "12:57",
+      "raw_text": "[موسيقى]",
+      "is_tag": true,
+      "speaker_change": false
+    },
+    {
+      "id": 39,
+      "start_ms": 779730,
+      "end_ms": 782730,
+      "start_ts": "12:59",
+      "end_ts": "13:02",
+      "raw_text": "اه",
+      "is_tag": false,
+      "speaker_change": false
+    },
+    {
+      "id": 40,
+      "start_ms": 787350,
+      "end_ms": 790450,
+      "start_ts": "13:07",
+      "end_ts": "13:10",
+      "raw_text": "[موسيقى]",
+      "is_tag": true,
+      "speaker_change": false
+    },
+    {
+      "id": 41,
+      "start_ms": 800390,
+      "end_ms": 803490,
+      "start_ts": "13:20",
+      "end_ts": "13:23",
+      "raw_text": "[موسيقى]",
+      "is_tag": true,
+      "speaker_change": false
+    },
+    {
+      "id": 42,
+      "start_ms": 808120,
+      "end_ms": 812370,
+      "start_ts": "13:28",
+      "end_ts": "13:32",
+      "raw_text": "[ضحك]",
+      "is_tag": true,
+      "speaker_change": false
+    },
+    {
+      "id": 43,
+      "start_ms": 812370,
+      "end_ms": 815779,
+      "start_ts": "13:32",
+      "end_ts": "13:35",
+      "raw_text": "حتى شويه راح",
+      "is_tag": false,
+      "speaker_change": false
+    },
+    {
+      "id": 44,
+      "start_ms": 816839,
+      "end_ms": 820440,
+      "start_ts": "13:36",
+      "end_ts": "13:40",
+      "raw_text": "بالك على صحتك وانا",
+      "is_tag": false,
+      "speaker_change": false
+    },
+    {
+      "id": 45,
+      "start_ms": 820440,
+      "end_ms": 825680,
+      "start_ts": "13:40",
+      "end_ts": "13:45",
+      "raw_text": "ما بتعرف يحذر من امراض ما فينا",
+      "is_tag": false,
+      "speaker_change": false
+    },
+    {
+      "id": 46,
+      "start_ms": 825680,
+      "end_ms": 828680,
+      "start_ts": "13:45",
+      "end_ts": "13:48",
+      "raw_text": "انسحب",
+      "is_tag": false,
+      "speaker_change": false
+    },
+    {
+      "id": 47,
+      "start_ms": 831150,
+      "end_ms": 837320,
+      "start_ts": "13:51",
+      "end_ts": "13:57",
+      "raw_text": "الامر ينهار بدكم لك انا عندي جيب",
+      "is_tag": false,
+      "speaker_change": false
+    },
+    {
+      "id": 48,
+      "start_ms": 877380,
+      "end_ms": 880460,
+      "start_ts": "14:37",
+      "end_ts": "14:40",
+      "raw_text": "[موسيقى]",
+      "is_tag": true,
+      "speaker_change": false
+    },
+    {
+      "id": 49,
+      "start_ms": 896310,
+      "end_ms": 901210,
+      "start_ts": "14:56",
+      "end_ts": "15:01",
+      "raw_text": "[ضحك]",
+      "is_tag": true,
+      "speaker_change": false
+    },
+    {
+      "id": 50,
+      "start_ms": 904720,
+      "end_ms": 908600,
+      "start_ts": "15:04",
+      "end_ts": "15:08",
+      "raw_text": "[ضحك]",
+      "is_tag": true,
+      "speaker_change": false
+    },
+    {
+      "id": 51,
+      "start_ms": 930740,
+      "end_ms": 934570,
+      "start_ts": "15:30",
+      "end_ts": "15:34",
+      "raw_text": "[ضحك]",
+      "is_tag": true,
+      "speaker_change": false
+    },
+    {
+      "id": 52,
+      "start_ms": 954010,
+      "end_ms": 957010,
+      "start_ts": "15:54",
+      "end_ts": "15:57",
+      "raw_text": "اه",
+      "is_tag": false,
+      "speaker_change": false
+    },
+    {
+      "id": 53,
+      "start_ms": 967810,
+      "end_ms": 972390,
+      "start_ts": "16:07",
+      "end_ts": "16:12",
+      "raw_text": "[موسيقى]",
+      "is_tag": true,
+      "speaker_change": false
+    },
+    {
+      "id": 54,
+      "start_ms": 979710,
+      "end_ms": 982849,
+      "start_ts": "16:19",
+      "end_ts": "16:22",
+      "raw_text": "[موسيقى]",
+      "is_tag": true,
+      "speaker_change": false
+    },
+    {
+      "id": 55,
+      "start_ms": 999940,
+      "end_ms": 1003039,
+      "start_ts": "16:39",
+      "end_ts": "16:43",
+      "raw_text": "[موسيقى]",
+      "is_tag": true,
+      "speaker_change": false
+    },
+    {
+      "id": 56,
+      "start_ms": 1098100,
+      "end_ms": 1101100,
+      "start_ts": "18:18",
+      "end_ts": "18:21",
+      "raw_text": "اليوم",
+      "is_tag": false,
+      "speaker_change": false
+    },
+    {
+      "id": 57,
+      "start_ms": 1103300,
+      "end_ms": 1105750,
+      "start_ts": "18:23",
+      "end_ts": "18:25",
+      "raw_text": "ايه اللي",
+      "is_tag": false,
+      "speaker_change": false
+    },
+    {
+      "id": 58,
+      "start_ms": 1110970,
+      "end_ms": 1115270,
+      "start_ts": "18:30",
+      "end_ts": "18:35",
+      "raw_text": "طالعه طالعين البيئه وسط البلاد وما",
+      "is_tag": false,
+      "speaker_change": false
+    },
+    {
+      "id": 59,
+      "start_ms": 1115270,
+      "end_ms": 1120450,
+      "start_ts": "18:35",
+      "end_ts": "18:40",
+      "raw_text": "بتقبلوا فيها تقبلوا احلى يعني",
+      "is_tag": false,
+      "speaker_change": false
+    },
+    {
+      "id": 60,
+      "start_ms": 1120450,
+      "end_ms": 1124050,
+      "start_ts": "18:40",
+      "end_ts": "18:44",
+      "raw_text": "انا من قبل",
+      "is_tag": false,
+      "speaker_change": false
+    },
+    {
+      "id": 61,
+      "start_ms": 1135540,
+      "end_ms": 1140730,
+      "start_ts": "18:55",
+      "end_ts": "19:00",
+      "raw_text": "الفيزا يعني ما تقول",
+      "is_tag": false,
+      "speaker_change": false
+    },
+    {
+      "id": 62,
+      "start_ms": 1145080,
+      "end_ms": 1148200,
+      "start_ts": "19:05",
+      "end_ts": "19:08",
+      "raw_text": "[موسيقى]",
+      "is_tag": true,
+      "speaker_change": false
+    },
+    {
+      "id": 63,
+      "start_ms": 1159740,
+      "end_ms": 1162849,
+      "start_ts": "19:19",
+      "end_ts": "19:22",
+      "raw_text": "[موسيقى]",
+      "is_tag": true,
+      "speaker_change": false
+    },
+    {
+      "id": 64,
+      "start_ms": 1172530,
+      "end_ms": 1175390,
+      "start_ts": "19:32",
+      "end_ts": "19:35",
+      "raw_text": "نرجعوا",
+      "is_tag": false,
+      "speaker_change": false
+    },
+    {
+      "id": 65,
+      "start_ms": 1175390,
+      "end_ms": 1179400,
+      "start_ts": "19:35",
+      "end_ts": "19:39",
+      "raw_text": "اسبوع ما هو ما زادت وتيرتها",
+      "is_tag": false,
+      "speaker_change": false
+    },
+    {
+      "id": 66,
+      "start_ms": 1179710,
+      "end_ms": 1182340,
+      "start_ts": "19:39",
+      "end_ts": "19:42",
+      "raw_text": "ترجع محمد",
+      "is_tag": false,
+      "speaker_change": false
+    },
+    {
+      "id": 67,
+      "start_ms": 1188970,
+      "end_ms": 1191970,
+      "start_ts": "19:48",
+      "end_ts": "19:51",
+      "raw_text": "الوقت",
+      "is_tag": false,
+      "speaker_change": false
+    },
+    {
+      "id": 68,
+      "start_ms": 1196750,
+      "end_ms": 1198780,
+      "start_ts": "19:56",
+      "end_ts": "19:58",
+      "raw_text": "خلينا وحدنا",
+      "is_tag": false,
+      "speaker_change": false
+    },
+    {
+      "id": 69,
+      "start_ms": 1198780,
+      "end_ms": 1202620,
+      "start_ts": "19:58",
+      "end_ts": "20:02",
+      "raw_text": "ولكن تفكر اللي",
+      "is_tag": false,
+      "speaker_change": false
+    },
+    {
+      "id": 70,
+      "start_ms": 1207910,
+      "end_ms": 1209310,
+      "start_ts": "20:07",
+      "end_ts": "20:09",
+      "raw_text": "على",
+      "is_tag": false,
+      "speaker_change": false
+    },
+    {
+      "id": 71,
+      "start_ms": 1209310,
+      "end_ms": 1211690,
+      "start_ts": "20:09",
+      "end_ts": "20:11",
+      "raw_text": "حاله",
+      "is_tag": false,
+      "speaker_change": false
+    },
+    {
+      "id": 72,
+      "start_ms": 1211690,
+      "end_ms": 1214710,
+      "start_ts": "20:11",
+      "end_ts": "20:14",
+      "raw_text": "الطرف حتى",
+      "is_tag": false,
+      "speaker_change": false
+    },
+    {
+      "id": 73,
+      "start_ms": 1221170,
+      "end_ms": 1224010,
+      "start_ts": "20:21",
+      "end_ts": "20:24",
+      "raw_text": "ايضا",
+      "is_tag": false,
+      "speaker_change": false
+    },
+    {
+      "id": 74,
+      "start_ms": 1246870,
+      "end_ms": 1249870,
+      "start_ts": "20:46",
+      "end_ts": "20:49",
+      "raw_text": "والله",
+      "is_tag": false,
+      "speaker_change": false
+    },
+    {
+      "id": 75,
+      "start_ms": 1295750,
+      "end_ms": 1298320,
+      "start_ts": "21:35",
+      "end_ts": "21:38",
+      "raw_text": "محمد",
+      "is_tag": false,
+      "speaker_change": false
+    },
+    {
+      "id": 76,
+      "start_ms": 1306910,
+      "end_ms": 1309090,
+      "start_ts": "21:46",
+      "end_ts": "21:49",
+      "raw_text": "صغيره اخونا",
+      "is_tag": false,
+      "speaker_change": false
+    },
+    {
+      "id": 77,
+      "start_ms": 1309090,
+      "end_ms": 1313470,
+      "start_ts": "21:49",
+      "end_ts": "21:53",
+      "raw_text": "اه تقع فيها شويه",
+      "is_tag": false,
+      "speaker_change": false
+    },
+    {
+      "id": 78,
+      "start_ms": 1314790,
+      "end_ms": 1317430,
+      "start_ts": "21:54",
+      "end_ts": "21:57",
+      "raw_text": "يضاعف",
+      "is_tag": false,
+      "speaker_change": false
+    },
+    {
+      "id": 79,
+      "start_ms": 1317430,
+      "end_ms": 1322960,
+      "start_ts": "21:57",
+      "end_ts": "22:02",
+      "raw_text": "ضربه ضرب ل لو انتي عليش بدي نختبر وخمسه",
+      "is_tag": false,
+      "speaker_change": false
+    },
+    {
+      "id": 80,
+      "start_ms": 1322960,
+      "end_ms": 1325360,
+      "start_ts": "22:02",
+      "end_ts": "22:05",
+      "raw_text": "وخمسه وما شاء الله",
+      "is_tag": false,
+      "speaker_change": false
+    },
+    {
+      "id": 81,
+      "start_ms": 1325360,
+      "end_ms": 1329850,
+      "start_ts": "22:05",
+      "end_ts": "22:09",
+      "raw_text": "انا عندي انا",
+      "is_tag": false,
+      "speaker_change": false
+    },
+    {
+      "id": 82,
+      "start_ms": 1333990,
+      "end_ms": 1336240,
+      "start_ts": "22:13",
+      "end_ts": "22:16",
+      "raw_text": "[موسيقى]",
+      "is_tag": true,
+      "speaker_change": false
+    },
+    {
+      "id": 83,
+      "start_ms": 1336240,
+      "end_ms": 1339400,
+      "start_ts": "22:16",
+      "end_ts": "22:19",
+      "raw_text": "بالسعاده الحكومه الجديده لا تستحق كل",
+      "is_tag": false,
+      "speaker_change": false
+    },
+    {
+      "id": 84,
+      "start_ms": 1339400,
+      "end_ms": 1342600,
+      "start_ts": "22:19",
+      "end_ts": "22:22",
+      "raw_text": "حميه ولارجيم",
+      "is_tag": false,
+      "speaker_change": false
+    },
+    {
+      "id": 85,
+      "start_ms": 1346480,
+      "end_ms": 1349080,
+      "start_ts": "22:26",
+      "end_ts": "22:29",
+      "raw_text": "التمهيد",
+      "is_tag": false,
+      "speaker_change": false
+    },
+    {
+      "id": 86,
+      "start_ms": 1356460,
+      "end_ms": 1359690,
+      "start_ts": "22:36",
+      "end_ts": "22:39",
+      "raw_text": "[موسيقى]",
+      "is_tag": true,
+      "speaker_change": false
+    },
+    {
+      "id": 87,
+      "start_ms": 1366030,
+      "end_ms": 1369030,
+      "start_ts": "22:46",
+      "end_ts": "22:49",
+      "raw_text": "اخرى",
+      "is_tag": false,
+      "speaker_change": false
+    },
+    {
+      "id": 88,
+      "start_ms": 1414670,
+      "end_ms": 1417819,
+      "start_ts": "23:34",
+      "end_ts": "23:37",
+      "raw_text": "[موسيقى]",
+      "is_tag": true,
+      "speaker_change": false
+    },
+    {
+      "id": 89,
+      "start_ms": 1438450,
+      "end_ms": 1442140,
+      "start_ts": "23:58",
+      "end_ts": "24:02",
+      "raw_text": "تعرف حتى",
+      "is_tag": false,
+      "speaker_change": false
+    },
+    {
+      "id": 90,
+      "start_ms": 1445380,
+      "end_ms": 1450480,
+      "start_ts": "24:05",
+      "end_ts": "24:10",
+      "raw_text": "الشباب نعرفها ما الفائده",
+      "is_tag": false,
+      "speaker_change": false
+    },
+    {
+      "id": 91,
+      "start_ms": 1454270,
+      "end_ms": 1457260,
+      "start_ts": "24:14",
+      "end_ts": "24:17",
+      "raw_text": "الشخصيه",
+      "is_tag": false,
+      "speaker_change": false
+    },
+    {
+      "id": 92,
+      "start_ms": 1547650,
+      "end_ms": 1550100,
+      "start_ts": "25:47",
+      "end_ts": "25:50",
+      "raw_text": "ام",
+      "is_tag": false,
+      "speaker_change": false
+    },
+    {
+      "id": 93,
+      "start_ms": 1583150,
+      "end_ms": 1586179,
+      "start_ts": "26:23",
+      "end_ts": "26:26",
+      "raw_text": "[موسيقى]",
+      "is_tag": true,
+      "speaker_change": false
+    },
+    {
+      "id": 94,
+      "start_ms": 1595590,
+      "end_ms": 1598309,
+      "start_ts": "26:35",
+      "end_ts": "26:38",
+      "raw_text": "بعدها",
+      "is_tag": false,
+      "speaker_change": false
+    },
+    {
+      "id": 95,
+      "start_ms": 1629440,
+      "end_ms": 1632509,
+      "start_ts": "27:09",
+      "end_ts": "27:12",
+      "raw_text": "[موسيقى]",
+      "is_tag": true,
+      "speaker_change": false
+    },
+    {
+      "id": 96,
+      "start_ms": 1639150,
+      "end_ms": 1642509,
+      "start_ts": "27:19",
+      "end_ts": "27:22",
+      "raw_text": "[موسيقى]",
+      "is_tag": true,
+      "speaker_change": false
+    },
+    {
+      "id": 97,
+      "start_ms": 1697510,
+      "end_ms": 1700549,
+      "start_ts": "28:17",
+      "end_ts": "28:20",
+      "raw_text": "[موسيقى]",
+      "is_tag": true,
+      "speaker_change": false
+    },
+    {
+      "id": 98,
+      "start_ms": 1708300,
+      "end_ms": 1711349,
+      "start_ts": "28:28",
+      "end_ts": "28:31",
+      "raw_text": "[موسيقى]",
+      "is_tag": true,
+      "speaker_change": false
+    },
+    {
+      "id": 99,
+      "start_ms": 1738620,
+      "end_ms": 1741620,
+      "start_ts": "28:58",
+      "end_ts": "29:01",
+      "raw_text": "عندك",
+      "is_tag": false,
+      "speaker_change": false
+    },
+    {
+      "id": 100,
+      "start_ms": 1812890,
+      "end_ms": 1815890,
+      "start_ts": "30:12",
+      "end_ts": "30:15",
+      "raw_text": "القلب",
+      "is_tag": false,
+      "speaker_change": false
+    },
+    {
+      "id": 101,
+      "start_ms": 1883480,
+      "end_ms": 1886499,
+      "start_ts": "31:23",
+      "end_ts": "31:26",
+      "raw_text": "[موسيقى]",
+      "is_tag": true,
+      "speaker_change": false
+    },
+    {
+      "id": 102,
+      "start_ms": 1920790,
+      "end_ms": 1923849,
+      "start_ts": "32:00",
+      "end_ts": "32:03",
+      "raw_text": "[موسيقى]",
+      "is_tag": true,
+      "speaker_change": false
+    },
+    {
+      "id": 103,
+      "start_ms": 2004360,
+      "end_ms": 2007080,
+      "start_ts": "33:24",
+      "end_ts": "33:27",
+      "raw_text": "فيما",
+      "is_tag": false,
+      "speaker_change": false
+    },
+    {
+      "id": 104,
+      "start_ms": 2008500,
+      "end_ms": 2011340,
+      "start_ts": "33:28",
+      "end_ts": "33:31",
+      "raw_text": "بالحق",
+      "is_tag": false,
+      "speaker_change": false
+    },
+    {
+      "id": 105,
+      "start_ms": 2058190,
+      "end_ms": 2064389,
+      "start_ts": "34:18",
+      "end_ts": "34:24",
+      "raw_text": "[موسيقى]",
+      "is_tag": true,
+      "speaker_change": false
+    },
+    {
+      "id": 106,
+      "start_ms": 2089460,
+      "end_ms": 2097019,
+      "start_ts": "34:49",
+      "end_ts": "34:57",
+      "raw_text": "[موسيقى]",
+      "is_tag": true,
+      "speaker_change": false
+    },
+    {
+      "id": 107,
+      "start_ms": 2112290,
+      "end_ms": 2115429,
+      "start_ts": "35:12",
+      "end_ts": "35:15",
+      "raw_text": "[موسيقى]",
+      "is_tag": true,
+      "speaker_change": false
+    },
+    {
+      "id": 108,
+      "start_ms": 2118530,
+      "end_ms": 2132180,
+      "start_ts": "35:18",
+      "end_ts": "35:32",
+      "raw_text": "[موسيقى]",
+      "is_tag": true,
+      "speaker_change": false
+    },
+    {
+      "id": 109,
+      "start_ms": 2132180,
+      "end_ms": 2134569,
+      "start_ts": "35:32",
+      "end_ts": "35:34",
+      "raw_text": "نعم",
+      "is_tag": false,
+      "speaker_change": false
+    },
+    {
+      "id": 110,
+      "start_ms": 2139700,
+      "end_ms": 2142060,
+      "start_ts": "35:39",
+      "end_ts": "35:42",
+      "raw_text": "ام",
+      "is_tag": false,
+      "speaker_change": false
+    },
+    {
+      "id": 111,
+      "start_ms": 2143600,
+      "end_ms": 2145310,
+      "start_ts": "35:43",
+      "end_ts": "35:45",
+      "raw_text": "نعم",
+      "is_tag": false,
+      "speaker_change": false
+    },
+    {
+      "id": 112,
+      "start_ms": 2145310,
+      "end_ms": 2147930,
+      "start_ts": "35:45",
+      "end_ts": "35:47",
+      "raw_text": "[موسيقى]",
+      "is_tag": true,
+      "speaker_change": false
+    },
+    {
+      "id": 113,
+      "start_ms": 2147930,
+      "end_ms": 2150080,
+      "start_ts": "35:47",
+      "end_ts": "35:50",
+      "raw_text": "اللقاء",
+      "is_tag": false,
+      "speaker_change": false
+    },
+    {
+      "id": 114,
+      "start_ms": 2150080,
+      "end_ms": 2156550,
+      "start_ts": "35:50",
+      "end_ts": "35:56",
+      "raw_text": "[موسيقى]",
+      "is_tag": true,
+      "speaker_change": false
+    },
+    {
+      "id": 115,
+      "start_ms": 2175820,
+      "end_ms": 2180769,
+      "start_ts": "36:15",
+      "end_ts": "36:20",
+      "raw_text": "[موسيقى]",
+      "is_tag": true,
+      "speaker_change": false
+    },
+    {
+      "id": 116,
+      "start_ms": 2181329,
+      "end_ms": 2184049,
+      "start_ts": "36:21",
+      "end_ts": "36:24",
+      "raw_text": "ام",
+      "is_tag": false,
+      "speaker_change": false
+    },
+    {
+      "id": 117,
+      "start_ms": 2184450,
+      "end_ms": 2186540,
+      "start_ts": "36:24",
+      "end_ts": "36:26",
+      "raw_text": "ام",
+      "is_tag": false,
+      "speaker_change": false
+    },
+    {
+      "id": 118,
+      "start_ms": 2188400,
+      "end_ms": 2191400,
+      "start_ts": "36:28",
+      "end_ts": "36:31",
+      "raw_text": "نعم",
+      "is_tag": false,
+      "speaker_change": false
+    },
+    {
+      "id": 119,
+      "start_ms": 2191800,
+      "end_ms": 2201009,
+      "start_ts": "36:31",
+      "end_ts": "36:41",
+      "raw_text": "[موسيقى]",
+      "is_tag": true,
+      "speaker_change": false
+    },
+    {
+      "id": 120,
+      "start_ms": 2201009,
+      "end_ms": 2204009,
+      "start_ts": "36:41",
+      "end_ts": "36:44",
+      "raw_text": "ام",
+      "is_tag": false,
+      "speaker_change": false
+    },
+    {
+      "id": 121,
+      "start_ms": 2204100,
+      "end_ms": 2210000,
+      "start_ts": "36:44",
+      "end_ts": "36:50",
+      "raw_text": "[موسيقى]",
+      "is_tag": true,
+      "speaker_change": false
+    }
+  ]
+}

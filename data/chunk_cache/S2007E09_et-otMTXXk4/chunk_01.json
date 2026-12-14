@@ -1,0 +1,613 @@
+{
+  "lines": [
+    {
+      "end_sec": 5,
+      "speaker": "Slimen",
+      "start_sec": 0,
+      "text": "فاش يفكرني زينب فاش؟ أمم... كان على عيد ميلادك تعدّى."
+    },
+    {
+      "end_sec": 11,
+      "speaker": "Slimen",
+      "start_sec": 5,
+      "text": "نتاعي أنا والبنات مازالوا. أمي بطبيعتها ما تقولش بالحكايات هذوما. شكون مازال؟ شكون مازال ترا؟"
+    },
+    {
+      "end_sec": 14,
+      "speaker": "Slimen",
+      "start_sec": 11,
+      "text": "السبوعي! هههه"
+    },
+    {
+      "end_sec": 16,
+      "speaker": "Zina",
+      "start_sec": 14,
+      "text": "السبوعي؟"
+    },
+    {
+      "end_sec": 25,
+      "speaker": "Slimen",
+      "start_sec": 16,
+      "text": "هاه! هذيكا مرتو مرتاحة من الحكاية هذيا، يحتفل بيه مرة في الأربع سنين! السبوعي... ومولود نهار تسعة وعشرين فيفري!"
+    },
+    {
+      "end_sec": 27,
+      "speaker": "Zina",
+      "start_sec": 25,
+      "text": "آكاهو؟"
+    },
+    {
+      "end_sec": 29,
+      "speaker": "Slimen",
+      "start_sec": 27,
+      "text": "آه، ش مازال آخر؟"
+    },
+    {
+      "end_sec": 32,
+      "speaker": "Zina",
+      "start_sec": 29,
+      "text": "إمالا تفكر في عقلك."
+    },
+    {
+      "end_sec": 40,
+      "speaker": "Slimen",
+      "start_sec": 32,
+      "text": "آ خويا... أوه! Voilà! نفس المعبوكة: عيد ميلاد عرسنا!"
+    },
+    {
+      "end_sec": 45,
+      "speaker": "Sboui",
+      "start_sec": 43,
+      "text": "أمي! آه، هاني جيت، أي وين؟"
+    },
+    {
+      "end_sec": 47,
+      "speaker": "Fadhila",
+      "start_sec": 45,
+      "text": "هاوكا في القفة."
+    },
+    {
+      "end_sec": 49,
+      "speaker": "Sboui",
+      "start_sec": 47,
+      "text": "هاه! هاذم أكهو؟"
+    },
+    {
+      "end_sec": 53,
+      "speaker": "Fadhila",
+      "start_sec": 49,
+      "text": "خفش راك كروان! البقية تو نهزوهم قبل رمضان، ورجعلي القفة."
+    },
+    {
+      "end_sec": 56,
+      "speaker": "Sboui",
+      "start_sec": 53,
+      "text": "تمشيش تغلط في الحانوت؟ عمك حسان ماو تعرف..."
+    },
+    {
+      "end_sec": 58,
+      "speaker": "Fadhila",
+      "start_sec": 56,
+      "text": "عمك حسان الغزادري ولاّ؟ شكون ما يعرفوش؟!"
+    },
+    {
+      "end_sec": 61,
+      "speaker": "Fadhila",
+      "start_sec": 58,
+      "text": "من يدك ليدو يعيش ولدي، وقولو ما يصهدهمش كيما عامناول، رصّاتلي نحك فيهم بالرمل والقارص."
+    },
+    {
+      "end_sec": 65,
+      "speaker": "Sboui",
+      "start_sec": 61,
+      "text": "يسهل يا أمي، مادام هاززهم أنا، هههه."
+    },
+    {
+      "end_sec": 79,
+      "speaker": "Zina",
+      "start_sec": 73,
+      "text": "لا! عامناول نسيتو، ولتعامناول كيف كيف، وزيد تكمل السناء؟!"
+    },
+    {
+      "end_sec": 88,
+      "speaker": "Slimen",
+      "start_sec": 80,
+      "text": "يا بنتي راك شّيحتلي ريقي راك! تو عندي ربع ساعة وأنا نقنع فيك، قلتلك إلّي عيد ميلاد عرسنا راني ما نسيتوش، بالله ما أنا مقيدو في l'agenda عندي في الـ bureau."
+    },
+    {
+      "end_sec": 92,
+      "speaker": "Zina",
+      "start_sec": 88,
+      "text": "زيد غرق روحك زيد! استعرف إلّي إنت نسيتو، تجيك خفيفة."
+    },
+    {
+      "end_sec": 100,
+      "speaker": "Slimen",
+      "start_sec": 93,
+      "text": "وإنت فاش قام عليك هالمقدمات وطلّع تربح؟ ماو قولي يا فلان راهو غدوة عيد ميلاد عرسنا، فقط!"
+    },
+    {
+      "end_sec": 109,
+      "speaker": "Zina",
+      "start_sec": 101,
+      "text": "وإنت علاش ما تذكروش وحدك؟ بربي قلي، تتفكرش لخرى قداش عندنا معرسين؟"
+    },
+    {
+      "end_sec": 113,
+      "speaker": "Slimen",
+      "start_sec": 109,
+      "text": "شنوة نذكر شنوة نذكر؟ توا هذا كلام هذا؟ ماو عندنا... ثمنطاش سنة."
+    },
+    {
+      "end_sec": 115,
+      "speaker": "Zina",
+      "start_sec": 113,
+      "text": "همم؟ ثمنطاش؟!"
+    },
+    {
+      "end_sec": 117,
+      "speaker": "Slimen",
+      "start_sec": 115,
+      "text": "آآآ... تسعطاش؟"
+    },
+    {
+      "end_sec": 121,
+      "speaker": "Zina",
+      "start_sec": 117,
+      "text": "عشرين سنة يا سيد! وتوا أخرج من قدامي لا نقول فيها ووه!"
+    },
+    {
+      "end_sec": 129,
+      "speaker": "Slimen",
+      "start_sec": 121,
+      "text": "Très bien! وأنا عندي عشرين سنة وأنا عايش نفس المعبوكة، وإنت ما تشد كان في أبسط الحاجات! ماك تعرفني أنا، أنا عيد ميلادات هذوما ما نقولش بيهم جملة، أنا مخي ما يتذكر كان الحاجات المهمة!"
+    },
+    {
+      "end_sec": 143,
+      "speaker": "Zina",
+      "start_sec": 130,
+      "text": "تعرف الناس civilisés آش يسميوهم عشرين سنة عرس؟ يسميوهم les noces de porcelaine! وإنت تسميهم حاجات مش مهمة! سليمان، المرة هاذي ما عاد عندك حتى excuse!"
+    },
+    {
+      "end_sec": 147,
+      "speaker": "Slimen",
+      "start_sec": 143,
+      "text": "حتى هي الـ porcelaine ياسر fragile، من كار تشعيرة."
+    },
+    {
+      "end_sec": 156,
+      "speaker": "Zina",
+      "start_sec": 152,
+      "text": "باهي باهي! ابدا إنت اقضي وأنا تو نخلط عليك!"
+    },
+    {
+      "end_sec": 165,
+      "speaker": "Slimen",
+      "start_sec": 156,
+      "text": "يا بنتي خليني الساعة نشوف أمور الخدمة، ومن بعد... الو! الو! حتى الـ batterie فرغت هاذي!"
+    },
+    {
+      "end_sec": 170,
+      "speaker": "Unknown",
+      "start_sec": 166,
+      "text": "آ عرفي؟ تعمل عليا مزية؟"
+    },
+    {
+      "end_sec": 173,
+      "speaker": "Beji",
+      "start_sec": 168,
+      "text": "اش تحب إنت زادة؟ اسمع، حكاية الفلوس انسى!"
+    },
+    {
+      "end_sec": 183,
+      "speaker": "Unknown",
+      "start_sec": 173,
+      "text": "لا يا عرفي لا فلوس لا شي! ماو خالتي جنات الصباح فكتلي فرشي، هذا قلت تنجمشي تلفّلي الفرش متاعك اللي لهنا حتى يعمل ربي دليل في وحيد."
+    },
+    {
+      "end_sec": 190,
+      "speaker": "Beji",
+      "start_sec": 183,
+      "text": "أيوااا! توا ولاّ فرشي فيه العسل؟ عيّيت وإنت تتشكى منو! باهي يا سيدي، d'accord، كان تحب خوذو جملة يا سيدي."
+    },
+    {
+      "end_sec": 193,
+      "speaker": "Unknown",
+      "start_sec": 190,
+      "text": "يعيشك يا عرفي! هههه."
+    },
+    {
+      "end_sec": 201,
+      "speaker": "Client",
+      "start_sec": 197,
+      "text": "صباح الخير. إنت الباجي ماتريكس؟"
+    },
+    {
+      "end_sec": 205,
+      "speaker": "Beji",
+      "start_sec": 199,
+      "text": "صباح الخير madame، تفضل. لا، هههه، أنا باجي ماتريكس برك! هههه."
+    },
+    {
+      "end_sec": 210,
+      "speaker": "Client",
+      "start_sec": 205,
+      "text": "Voilà، عندي الـ parabole متاعي ما نعرفش اشبيها، ما عادش تحب تدور."
+    },
+    {
+      "end_sec": 216,
+      "speaker": "Beji",
+      "start_sec": 211,
+      "text": "هذاكا تلقى الـ moteur فسد، ولاّ خيط من الخيوط تنحى."
+    },
+    {
+      "end_sec": 221,
+      "speaker": "Client",
+      "start_sec": 216,
+      "text": "آه باهي، ما تنجمش تجي تشوفهالي توا؟"
+    },
+    {
+      "end_sec": 224,
+      "speaker": "Beji",
+      "start_sec": 218,
+      "text": "العشية، على خاطر عندي مرا تستنى... client أخرى تستنى فيا."
+    },
+    {
+      "end_sec": 235,
+      "speaker": "Client",
+      "start_sec": 224,
+      "text": "العشية c'est-à-dire عندي الـ gym متاعي، ما نحبش نشخشب روحي، وزيد ما نبطاوش، داري قريبة، c'est pas loin، في كارنو. تو نهزك ونجيبك فيسع، الـ BM متاعي هاي اللوطة قدام البلاص، والخلاص sans problème."
+    },
+    {
+      "end_sec": 238,
+      "speaker": "Beji",
+      "start_sec": 236,
+      "text": "إيه، آش نقولك يا madame..."
+    },
+    {
+      "end_sec": 242,
+      "speaker": "Unknown",
+      "start_sec": 238,
+      "text": "عرفي! تبرّا تهنا هاني لهنا."
+    },
+    {
+      "end_sec": 246,
+      "speaker": "Beji",
+      "start_sec": 242,
+      "text": "زّه؟ الله يبارك، والله على خاطرك!"
+    },
+    {
+      "end_sec": 249,
+      "speaker": "Unknown",
+      "start_sec": 246,
+      "text": "عرفي! هههه."
+    },
+    {
+      "end_sec": 259,
+      "speaker": "Fadhila",
+      "start_sec": 252,
+      "text": "سليمان يعيش ولدي، مَيّل لمريتك، طيّبلها خاطرها بكليمتين! راني خليتها بدموعها على خديها."
+    },
+    {
+      "end_sec": 273,
+      "speaker": "Slimen",
+      "start_sec": 259,
+      "text": "بربي قلي يا أمي، توا نسيّب إلّي في يديا الكل ونقعد نخمم على عيد ميلادات متاع ليدباي ولهباي، وعيد ميلادات متاع العروسات والوطيات والملاكات أنا؟! حتى العشاء متاع البارح، عشاء البارح نسيتو!"
+    },
+    {
+      "end_sec": 275,
+      "speaker": "Fadhila",
+      "start_sec": 273,
+      "text": "سليمان! تنسى ماكلة أمك؟!"
+    },
+    {
+      "end_sec": 277,
+      "speaker": "Slimen",
+      "start_sec": 275,
+      "text": "هي تمثيل كلام يا أمي بربي!"
+    },
+    {
+      "end_sec": 285,
+      "speaker": "Fadhila",
+      "start_sec": 277,
+      "text": "آش ما جا يا خويا بالخاطر يعيش ولدي، ومرتك تعرفها تقول ياسر بهالحكايات، كل شي عندها بالفيانكة."
+    },
+    {
+      "end_sec": 289,
+      "speaker": "Slimen",
+      "start_sec": 286,
+      "text": "Très bien! باهي، على خاطرك يا أمي."
+    },
+    {
+      "end_sec": 295,
+      "speaker": "Fadhila",
+      "start_sec": 289,
+      "text": "شنوه هي هاذي \"على خاطرك\"؟! تي ما هي مرتك يا شوم! ما زال يخرج عليكم تتناقرو؟!"
+    },
+    {
+      "end_sec": 301,
+      "speaker": "Sboui",
+      "start_sec": 300,
+      "text": "خويا!"
+    },
+    {
+      "end_sec": 305,
+      "speaker": "Slimen",
+      "start_sec": 301,
+      "text": "آه! يا بوجعتني! ش عامل سيدي في كانون المرا؟!"
+    },
+    {
+      "end_sec": 307,
+      "speaker": "Sboui",
+      "start_sec": 305,
+      "text": "ما بقاش عندك وقت؟"
+    },
+    {
+      "end_sec": 309,
+      "speaker": "Slimen",
+      "start_sec": 307,
+      "text": "ما عنديش منقالة!"
+    },
+    {
+      "end_sec": 323,
+      "speaker": "Unknown",
+      "start_sec": 321,
+      "text": "أماني! إنت وينك ياخي؟"
+    },
+    {
+      "end_sec": 326,
+      "speaker": "Amani",
+      "start_sec": 323,
+      "text": "هادي! ش تعمل؟ مش قلتلك ما عادش تستناني هوني؟!"
+    },
+    {
+      "end_sec": 329,
+      "speaker": "Unknown",
+      "start_sec": 326,
+      "text": "اش نعملك؟ نستنى فيك م الصباح قدام الـ lycée ما جيتش!"
+    },
+    {
+      "end_sec": 332,
+      "speaker": "Amani",
+      "start_sec": 329,
+      "text": "وصلت en retard، ça va؟ وما خذيت billet كان بالسيف!"
+    },
+    {
+      "end_sec": 334,
+      "speaker": "Unknown",
+      "start_sec": 332,
+      "text": "إيه، قلتلي راني عطيتك billet!"
+    },
+    {
+      "end_sec": 338,
+      "speaker": "Amani",
+      "start_sec": 334,
+      "text": "ما في باليش بيك في أوقات فراغك تولّي surveillant général!"
+    },
+    {
+      "end_sec": 344,
+      "speaker": "Unknown",
+      "start_sec": 338,
+      "text": "الساعة عندي اللي تحب، بيّال التسعة بيّال العشرة بيّال الماضي ثلاثة، المرة الجاية كلمني."
+    },
+    {
+      "end_sec": 346,
+      "speaker": "Amani",
+      "start_sec": 344,
+      "text": "ديما في عملان الـ passion متاعك ها؟"
+    },
+    {
+      "end_sec": 352,
+      "speaker": "Unknown",
+      "start_sec": 346,
+      "text": "تي شنية الحكاية؟ ساهلة ماهلة راه! effaceur و photocopie وكعبة عظم مسخونة باش نعمل بيهم الطابع!"
+    },
+    {
+      "end_sec": 355,
+      "speaker": "Amani",
+      "start_sec": 352,
+      "text": "أيا برّا برّا، قبل ما يراك بابا ويسخسخك!"
+    },
+    {
+      "end_sec": 357,
+      "speaker": "Unknown",
+      "start_sec": 355,
+      "text": "باهي، نلقاك العشية في الـ cafétéria؟"
+    },
+    {
+      "end_sec": 360,
+      "speaker": "Unknown",
+      "start_sec": 357,
+      "text": "ما تلقانيش! أمان أماني، طفيتني جملة؟ اسمع في بالي بيك وبحمزة راهو، آه!"
+    }
+  ],
+  "scenes": [
+    {
+      "characters": [
+        "Slimen",
+        "Zina"
+      ],
+      "end_sec": 40,
+      "location": "Slimen's house",
+      "start_sec": 0,
+      "summary_en": "Slimen tries to guess what important date he forgot while talking with Zina at home. He runs through Zina's birthday, his own and their daughters' birthdays, Fadhila's indifference to birthdays, and jokes about Sboui being born on February 29 so he only celebrates once every four years, before suddenly realizing it is their wedding anniversary.",
+      "summary_fr": "Slimen essaie de deviner quelle date importante il a oubliée en discutant avec Zina à la maison. Il passe en revue les anniversaires de Zina, des filles, de Fadhila et se moque de Sboui né le 29 février, avant de se rendre compte qu'il s'agit de leur anniversaire de mariage.",
+      "tags": [
+        "anniversary",
+        "birthday",
+        "Slimen and Zina",
+        "February 29",
+        "Sboui leap year joke",
+        "anniversaire de mariage",
+        "عيد ميلاد عرسنا",
+        "السبوعي 29 فيفري",
+        "سليمان وزينة",
+        "3id miled 3ersna",
+        "Slimen w Zina",
+        "choufli hal 2007"
+      ],
+      "title_en": "Slimen tries to guess what date he forgot",
+      "title_fr": "Slimen essaie de deviner la date oubliée"
+    },
+    {
+      "characters": [
+        "Fadhila",
+        "Sboui"
+      ],
+      "end_sec": 65,
+      "location": "Slimen's house",
+      "start_sec": 43,
+      "summary_en": "Fadhila hands Sboui a basket (qoffa) of copper and brass kitchenware to take to Uncle Hassane the coppersmith/tin-plater (el-ghazedri) for polishing before Ramadan. She warns him to hand them over directly and tell Hassane not to scorch them like last year, when she had to scrub them herself with sand and lemon.",
+      "summary_fr": "Fadhila confie à Sboui un couffin d'ustensiles en cuivre à apporter chez l'étameur Hassane avant le Ramadan. Elle lui recommande de bien lui dire de ne pas les brûler comme l'année dernière, lorsqu'elle avait dû les récurer au sable et au citron.",
+      "tags": [
+        "Fadhila and Sboui",
+        "copper pots",
+        "tin-plater",
+        "Ramadan prep",
+        "basket qoffa",
+        "étameur cuivre",
+        "فضيلة والسبوعي",
+        "القفة والنحاس",
+        "عمك حسان الغزادري",
+        "قبل رمضان",
+        "Fadhila w Sboui",
+        "9offa n7as"
+      ],
+      "title_en": "Fadhila sends Sboui to the coppersmith with a basket of pots",
+      "title_fr": "Fadhila envoie Sboui chez l'étameur avant le Ramadan"
+    },
+    {
+      "characters": [
+        "Slimen",
+        "Zina"
+      ],
+      "end_sec": 165,
+      "location": "Slimen's house",
+      "start_sec": 73,
+      "summary_en": "Zina confronts Slimen for forgetting their 20th wedding anniversary (les noces de porcelaine) just like the previous two years. Slimen claims it is written in his office agenda, wrongly guesses 18 and 19 years instead of 20, and jokes that porcelain is too fragile anyway before rushing out as his phone battery dies mid-call.",
+      "summary_fr": "Zina reproche à Slimen d'avoir oublié leurs 20 ans de mariage (noces de porcelaine) comme les deux années précédentes. Slimen prétend l'avoir noté dans son agenda au bureau, se trompe sur le nombre d'années, plaisante sur la fragilité de la porcelaine, puis sort précipitamment alors que la batterie de son téléphone se décharge.",
+      "tags": [
+        "20th wedding anniversary",
+        "les noces de porcelaine",
+        "Slimen forgets anniversary",
+        "dead phone battery",
+        "couple argument",
+        "noces de porcelaine",
+        "عشرين سنة عرس",
+        "عيد ميلاد عرسنا",
+        "سليمان وزينة",
+        "l'agenda في البيرو",
+        "noces de porcelaine slimane zina",
+        "batterie ferghit"
+      ],
+      "title_en": "Zina confronts Slimen over their 20th wedding anniversary",
+      "title_fr": "Zina reproche à Slimen d'avoir oublié leurs noces de porcelaine"
+    },
+    {
+      "characters": [
+        "Beji",
+        "Client",
+        "Unknown"
+      ],
+      "end_sec": 249,
+      "location": "Beji's repair shop",
+      "start_sec": 166,
+      "summary_en": "At Beji Matrix's repair shop, his apprentice asks to borrow Beji's spare mattress after Aunt Janet took his that morning. A female client then arrives in her BMW asking Beji to fix her motorized satellite dish (parabole) that stopped turning; even though he tries to schedule it for the afternoon, she insists on driving him immediately to Carnot and paying generously so she won't miss her gym session.",
+      "summary_fr": "À l'atelier de Beji Matrix, son apprenti lui demande de lui prêter son matelas après que tante Janet a pris le sien. Une cliente arrive ensuite en BMW pour lui demander de réparer sa parabole motorisée qui ne tourne plus, et insiste pour l'emmener tout de suite à Carnot avant sa séance de gym.",
+      "tags": [
+        "Beji Matrix",
+        "satellite dish repair",
+        "parabole motorisée",
+        "BMW client",
+        "Janet mattress",
+        "handyman repair shop",
+        "الباجي ماتريكس",
+        "تصليح البرابول",
+        "خالتي جنات فرشي",
+        "الـ BM في كارنو",
+        "Beji Matrix parabole",
+        "moteur parabole"
+      ],
+      "title_en": "Beji lends his mattress and gets hired to fix a client's satellite dish",
+      "title_fr": "Beji prête son matelas et part réparer la parabole d'une cliente"
+    },
+    {
+      "characters": [
+        "Fadhila",
+        "Slimen"
+      ],
+      "end_sec": 295,
+      "location": "Slimen's house",
+      "start_sec": 252,
+      "summary_en": "Fadhila urges Slimen to comfort Zina with a few kind words because she left her crying over the forgotten anniversary. Slimen grumbles that he has too much on his plate to track endless anniversaries and celebrations—admitting he even forgot last night's dinner—before reluctantly agreeing to make up with Zina for his mother's sake.",
+      "summary_fr": "Fadhila demande à Slimen de consoler Zina qu'elle a laissée en larmes à cause de l'anniversaire oublié. Slimen râle qu'il a trop de travail pour retenir toutes ces fêtes et avoue avoir même oublié le dîner de la veille, avant d'accepter à contrecœur de faire un effort pour faire plaisir à sa mère.",
+      "tags": [
+        "Fadhila and Slimen",
+        "Zina crying",
+        "motherly advice",
+        "forgot dinner",
+        "marital reconciliation",
+        "فضيلة وسليمان",
+        "طيبلها خاطرها",
+        "بدموعها على خديها",
+        "عشاء البارح نسيتو",
+        "Fadhila w Slimen",
+        "Slimen zina khaterha"
+      ],
+      "title_en": "Fadhila advises Slimen to comfort Zina",
+      "title_fr": "Fadhila conseille à Slimen de réconforter Zina"
+    },
+    {
+      "characters": [
+        "Slimen",
+        "Sboui"
+      ],
+      "end_sec": 309,
+      "location": "House hallway",
+      "start_sec": 300,
+      "summary_en": "In the hallway, Sboui accidentally bumps into Slimen while carrying the heavy metal brazier and pots from the basket, causing Slimen to cry out in pain. When Sboui asks if he is out of time, an exasperated Slimen snaps back that he does not have a watch.",
+      "summary_fr": "Dans le couloir, Sboui heurte accidentellement Slimen avec les ustensiles en métal qu'il transporte, lui faisant mal. Quand Sboui lui demande s'il n'a plus de temps, Slimen excédé lui répond qu'il n'a pas de montre.",
+      "tags": [
+        "Slimen and Sboui",
+        "slapstick collision",
+        "watch joke",
+        "brazier pot accident",
+        "سليمان والسبوعي",
+        "كانون المرا",
+        "ما عنديش منقالة",
+        "يا بوجعتني",
+        "Slimen w Sboui",
+        "ma 3andich monguela"
+      ],
+      "title_en": "Sboui bumps into Slimen with the pots and gets a snappy reply",
+      "title_fr": "Sboui bouscule Slimen avec le couffin et se fait rabrouer"
+    },
+    {
+      "characters": [
+        "Amani",
+        "Unknown"
+      ],
+      "end_sec": 360,
+      "location": "Outside Amani's high school (Lycée)",
+      "start_sec": 321,
+      "summary_en": "Outside Amani's high school, Hedi confronts her for arriving late and boasts that he can forge school late passes (billets) using an ink eraser, a photocopier, and a warm boiled egg to copy the stamp. Amani tells him to leave before her father Slimen spots him and beats him up, turns down his café invitation, and Hedi jealously warns her that he knows about her and Hamza.",
+      "summary_fr": "Devant le lycée d'Amani, Hedi l'attend et se vante de pouvoir falsifier des billets de retard avec un effaceur, une photocopieuse et un œuf dur chaud pour reproduire le tampon. Amani le chasse avant que son père Slimen ne le voie, refuse de le retrouver à la cafétéria, et Hedi lui lance qu'il est au courant pour elle et Hamza.",
+      "tags": [
+        "Amani at high school",
+        "Hedi outside lycee",
+        "forging school pass billet",
+        "boiled egg stamp trick",
+        "Hamza jealousy",
+        "أماني والهادي",
+        "قدام الليسي",
+        "تزوير الطابع بالعظمة",
+        "بابا يسخسخك",
+        "Amani w Hedi",
+        "billet retard lycee",
+        "effaceur photocopie"
+      ],
+      "title_en": "Hedi waits for Amani outside her high school and brags about forging passes",
+      "title_fr": "Hedi attend Amani devant le lycée et se vante de falsifier des billets"
+    }
+  ]
+}

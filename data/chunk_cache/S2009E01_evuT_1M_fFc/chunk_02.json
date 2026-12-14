@@ -1,0 +1,464 @@
+{
+  "lines": [
+    {
+      "end_sec": 6,
+      "speaker": "Azza",
+      "start_sec": 4,
+      "text": "أحمم!"
+    },
+    {
+      "end_sec": 11,
+      "speaker": "Sboui",
+      "start_sec": 6,
+      "text": "أوه عزوزتي! لطف عليك، لا بأس؟ اش بيهم قرازمك؟ ها؟"
+    },
+    {
+      "end_sec": 17,
+      "speaker": "Azza",
+      "start_sec": 11,
+      "text": "أنا لا بأس سبعون. أمّا إنت وين على خير؟"
+    },
+    {
+      "end_sec": 27,
+      "speaker": "Sboui",
+      "start_sec": 17,
+      "text": "أنا آآآ... كنت ماشي للباجي باش ندبّر من عنده فيلم نقصّر بيه الوقت."
+    },
+    {
+      "end_sec": 36,
+      "speaker": "Azza",
+      "start_sec": 27,
+      "text": "ما فمّاش أفلام. حتى أنا زادة قالقة ونستنّى فيك، ونستنّى في المريض اللّي إنت تستنّى فيه."
+    },
+    {
+      "end_sec": 41,
+      "speaker": "Sboui",
+      "start_sec": 36,
+      "text": "باهي باهي يا عزوزتي، هاني قاعد في البيرو."
+    },
+    {
+      "end_sec": 70,
+      "speaker": "Beji",
+      "start_sec": 65,
+      "text": "سبوعي! اش بيه خويا، لا بأس؟"
+    },
+    {
+      "end_sec": 74,
+      "speaker": "Sboui",
+      "start_sec": 70,
+      "text": "آه أنا لا بأس."
+    },
+    {
+      "end_sec": 76,
+      "speaker": "Beji",
+      "start_sec": 74,
+      "text": "وإنت وعزة لا بأس؟"
+    },
+    {
+      "end_sec": 80,
+      "speaker": "Sboui",
+      "start_sec": 76,
+      "text": "عاجبك معصور في البيرو عشية السبت؟"
+    },
+    {
+      "end_sec": 86,
+      "speaker": "Beji",
+      "start_sec": 80,
+      "text": "صار... وعزة، علاش عاقبتك؟ اش عندك عملت لها؟"
+    },
+    {
+      "end_sec": 96,
+      "speaker": "Sboui",
+      "start_sec": 86,
+      "text": "نعم، تعاقبني؟ هذاك اللّي مازال! عزة تحب تخرج تحبّني نشدّلها أولادها، وأنا عندي طرح كارطة في القهوة."
+    },
+    {
+      "end_sec": 99,
+      "speaker": "Beji",
+      "start_sec": 96,
+      "text": "آه، علاش قاعد في البيرو؟"
+    },
+    {
+      "end_sec": 102,
+      "speaker": "Sboui",
+      "start_sec": 99,
+      "text": "هاكاك، بالعاني باش ما نشدّلهاش أولادها."
+    },
+    {
+      "end_sec": 108,
+      "speaker": "Beji",
+      "start_sec": 102,
+      "text": "لا هكّا عاد، لا تنجم تمشي للقهوة، ولا هي تنجم تخرج."
+    },
+    {
+      "end_sec": 116,
+      "speaker": "Sboui",
+      "start_sec": 108,
+      "text": "ما يهمنيش، المفيد ما نشدّلهاش أولادها. مطلوب فيها أنا؟ هي تولّد ونقعد نقاسي، ملّا والله!"
+    },
+    {
+      "end_sec": 124,
+      "speaker": "Beji",
+      "start_sec": 116,
+      "text": "لا، هنا عندك الحق، شمدخّلك فيهم؟ ماك إلّا بوهم!"
+    },
+    {
+      "end_sec": 129,
+      "speaker": "Amani",
+      "start_sec": 125,
+      "text": "Bon papa، أنا هاني ماشية نخدم آه."
+    },
+    {
+      "end_sec": 132,
+      "speaker": "Slimen",
+      "start_sec": 129,
+      "text": "استنّى إنت استنّى."
+    },
+    {
+      "end_sec": 139,
+      "speaker": "Slimen",
+      "start_sec": 132,
+      "text": "قلّي، توّا تنجم توفّق بين خدمتك في ها الـ centre d'appel وقرايتك؟"
+    },
+    {
+      "end_sec": 142,
+      "speaker": "Slimen",
+      "start_sec": 139,
+      "text": "هانّبّه عليك، الجامعة قبل كل شي."
+    },
+    {
+      "end_sec": 147,
+      "speaker": "Amani",
+      "start_sec": 142,
+      "text": "تهنّى papa، أوقات الخدمة souple. هيّا bye."
+    },
+    {
+      "end_sec": 151,
+      "speaker": "Slimen",
+      "start_sec": 147,
+      "text": "Très très bien. On verra."
+    },
+    {
+      "end_sec": 157,
+      "speaker": "Zina",
+      "start_sec": 151,
+      "text": "ياخي تحب تعقّد الطفلة عالخدمة، كيما عقّدتني أنا؟"
+    },
+    {
+      "end_sec": 163,
+      "speaker": "Slimen",
+      "start_sec": 157,
+      "text": "شنوّة شنوّة؟ فاش عقّدتك للّا زينب؟"
+    },
+    {
+      "end_sec": 169,
+      "speaker": "Zina",
+      "start_sec": 163,
+      "text": "من النهار الأولاني وإنت تخمّص وتغزّل على مشروع الـ centre."
+    },
+    {
+      "end_sec": 176,
+      "speaker": "Slimen",
+      "start_sec": 169,
+      "text": "أوه، أمان أمان! هذاك خويا اللّي لزّيتني بالسيف باش ناقفلك على البتّة؟"
+    },
+    {
+      "end_sec": 184,
+      "speaker": "Slimen",
+      "start_sec": 176,
+      "text": "Psychothérapeute كامل رصّاتلي مبرّح عالـ matériel متاعكم، تقولش عليّا مبرّح عالعلالش!"
+    },
+    {
+      "end_sec": 192,
+      "speaker": "Slimen",
+      "start_sec": 184,
+      "text": "نكدم في صوابعي على ها العملة. كان عرفت راني بعثتلك الباجي ولّا السبوعي."
+    },
+    {
+      "end_sec": 198,
+      "speaker": "Slimen",
+      "start_sec": 192,
+      "text": "وإنت مو لا بأس كل مرّة تحب تلبّسني ها التهمة متاع الـ faillite."
+    },
+    {
+      "end_sec": 204,
+      "speaker": "Zina",
+      "start_sec": 198,
+      "text": "هاك قلتها بفمّك! معناها أنا سبب الـ faillite؟ باهي!"
+    },
+    {
+      "end_sec": 213,
+      "speaker": "Slimen",
+      "start_sec": 204,
+      "text": "زينب، bon زينب، زينب من فضلك يعيشك، مش وقت حديث توّا، وخاصة ما نحبّش البنات يسمعوكم."
+    },
+    {
+      "end_sec": 222,
+      "speaker": "Fatma",
+      "start_sec": 213,
+      "text": "لا لا ارتاح papounet، أنا نعرف الـ couples الكل يتعاركوا، و en plus ديما نحضر على عركاتكم، والحمد لله ما طلعتش معقّدة."
+    },
+    {
+      "end_sec": 225,
+      "speaker": "Slimen",
+      "start_sec": 222,
+      "text": "إنتي تسكت آه! اسكت!"
+    },
+    {
+      "end_sec": 231,
+      "speaker": "Slimen",
+      "start_sec": 225,
+      "text": "زينب... يا زينب يا زينب يا زينب!"
+    },
+    {
+      "end_sec": 237,
+      "speaker": "Slimen",
+      "start_sec": 231,
+      "text": "برّا عاد توّا، آش باش يسلّكها؟"
+    },
+    {
+      "end_sec": 245,
+      "speaker": "Fatma",
+      "start_sec": 237,
+      "text": "تعرف papa، هذي ثاني أقوى عركة صارت ما بيناتكم، bon نحكي عاللّي حاضرة عليهم برك."
+    },
+    {
+      "end_sec": 255,
+      "speaker": "Slimen",
+      "start_sec": 245,
+      "text": "اسمع، والله العظيم إنتي، والله! لو كان ما تسكتش باش نعاقبك أكبر عقاب في حياتك! إذهب من قدّامي! امشي!"
+    },
+    {
+      "end_sec": 286,
+      "speaker": "Slimen",
+      "start_sec": 280,
+      "text": "قلّي فطّومة، تراه ذكّرني في أقوى عركة صارت بيني أنا وأمّك."
+    },
+    {
+      "end_sec": 290,
+      "speaker": "Fatma",
+      "start_sec": 286,
+      "text": "اللّي قصّت شعرها وإنت ما فقتش بيها."
+    },
+    {
+      "end_sec": 302,
+      "speaker": "Slimen",
+      "start_sec": 290,
+      "text": "أوه، باهي واللّي فاتك أغرب! قعدت جمعتين كاملين وأنا نستنّى فيها وقتاش تمشي تقدّ شعرها مرّة أخرى."
+    },
+    {
+      "end_sec": 310,
+      "speaker": "Slimen",
+      "start_sec": 302,
+      "text": "نهار هي مشات لحجّامها هذا سي شوشو، هي رجعت وأنا بديت نشكر ونمجّد، نشكر ونمجّد في المشطة الجديدة متاعها."
+    },
+    {
+      "end_sec": 312,
+      "speaker": "Fatma",
+      "start_sec": 310,
+      "text": "ياخي هاك لقفتها عاد الحكاية."
+    },
+    {
+      "end_sec": 313,
+      "speaker": "Slimen",
+      "start_sec": 312,
+      "text": "لا يا ليت!"
+    },
+    {
+      "end_sec": 314,
+      "speaker": "Fatma",
+      "start_sec": 313,
+      "text": "مالا؟"
+    },
+    {
+      "end_sec": 326,
+      "speaker": "Slimen",
+      "start_sec": 314,
+      "text": "كي مشات للحجّام لقاته مريض مسكّر! المشطة اللّي مشات بيها، رجعت بيها! وقعدت نعكّ فيها ليلي..."
+    },
+    {
+      "end_sec": 335,
+      "speaker": "Fadhila",
+      "start_sec": 328,
+      "text": "هذا لازم السبوعي! يا ميمتي قدّاش توحّشته هو والتوّامة! Allô؟"
+    },
+    {
+      "end_sec": 341,
+      "speaker": "Fadhila",
+      "start_sec": 335,
+      "text": "آه سامحني دقيقة برك. سليمان! واحد قال زميلك حاجته عندك."
+    },
+    {
+      "end_sec": 347,
+      "speaker": "Slimen",
+      "start_sec": 341,
+      "text": "Ah bon? C'est pour moi? D'accord أمّي، دقيقة برك."
+    },
+    {
+      "end_sec": 353,
+      "speaker": "Slimen",
+      "start_sec": 347,
+      "text": "Allô؟ أهلا أهلا docteur، شحوالك؟ لا بأس؟ وقتاش رجعت من Bruxelles؟"
+    },
+    {
+      "end_sec": 360,
+      "speaker": "Slimen",
+      "start_sec": 353,
+      "text": "آه d'accord، لا لا لا سامحني أنا الـ portable متاعي ما نخدمّوش في الـ week-end. إيه. وإنت كسبّة يا خويا تخدم السبت عشية؟ ها؟ تبارك الله عليك..."
+    }
+  ],
+  "scenes": [
+    {
+      "characters": [
+        "Azza",
+        "Sboui"
+      ],
+      "end_sec": 65,
+      "location": "Slimen's clinic (Reception)",
+      "start_sec": 0,
+      "summary_en": "Azza clears her throat to stop Sboui as he tries to slip out of the clinic reception desk. Sboui pretends he was only going to Beji's shop to borrow a movie to pass the time, while Azza snaps that there are no movies and she is equally bored waiting for him and the expected patient. Sboui backs down and returns to sit at the reception desk.",
+      "summary_fr": "Azza racle sa gorge pour arrêter Sboui qui tente de s'éclipser de l'accueil du cabinet. Sboui prétend qu'il allait chez Beji emprunter un film pour tuer le temps, mais Azza lui répond sèchement qu'il n'y a pas de films et qu'elle s'ennuie tout autant en attendant le patient. Sboui cède et retourne s'asseoir au bureau.",
+      "tags": [
+        "Sboui",
+        "Azza",
+        "Beji",
+        "clinic reception",
+        "movie",
+        "waiting for patient",
+        "cabinet",
+        "film",
+        "السبوعي",
+        "عزة",
+        "الباجي",
+        "البيرو",
+        "sboui",
+        "azza",
+        "baji"
+      ],
+      "title_en": "Azza catches Sboui trying to sneak out to Beji's shop",
+      "title_fr": "Azza rattrape Sboui qui essaie de s'éclipser chez Beji"
+    },
+    {
+      "characters": [
+        "Beji",
+        "Sboui"
+      ],
+      "end_sec": 125,
+      "location": "Slimen's clinic (Reception)",
+      "start_sec": 65,
+      "summary_en": "Beji visits Sboui at the clinic and is surprised to find him stuck in the office on a Saturday afternoon. Sboui reveals that Azza wants him to babysit their twins so she can go out, so he intentionally stays at the office to avoid watching them—even though it costs him his card game at the café—and Beji laughs in agreement with him.",
+      "summary_fr": "Beji rend visite à Sboui au cabinet et s'étonne de le trouver enfermé au bureau un samedi après-midi. Sboui avoue qu'il reste volontairement au travail pour éviter de garder leurs jumeaux pendant qu'Azza sort, quitte à rater sa partie de cartes au café, ce qui fait rire Beji qui lui donne raison.",
+      "tags": [
+        "Sboui",
+        "Beji",
+        "Azza",
+        "babysitting twins",
+        "card game",
+        "café",
+        "Saturday afternoon",
+        "garde d'enfants",
+        "السبوعي",
+        "الباجي",
+        "طرح كارطة",
+        "القهوة",
+        "sboui",
+        "beji matrix",
+        "tarh karta"
+      ],
+      "title_en": "Sboui hides at the clinic to avoid babysitting his twins",
+      "title_fr": "Sboui se cache au cabinet pour éviter de garder ses jumeaux"
+    },
+    {
+      "characters": [
+        "Amani",
+        "Slimen",
+        "Zina",
+        "Fatma"
+      ],
+      "end_sec": 255,
+      "location": "Slimen's house",
+      "start_sec": 125,
+      "summary_en": "Amani leaves for her flexible call-center job after Slimen reminds her that university comes first, which triggers a heated argument between Slimen and Zina. Zina accuses Slimen of discouraging Amani just like he resented her beauty center project, while Slimen complains about being forced to act like an auctioneer selling off her center's equipment and refuses to be blamed for the bankruptcy. Fatma chimes in that she isn't traumatized by watching their frequent fights, prompting Zina to storm out and Slimen to yell at Fatma to leave the room.",
+      "summary_fr": "Amani part travailler dans son centre d'appels aux horaires souples après que Slimen lui a rappelé que l'université passe avant tout, déclenchant une vive dispute entre Slimen et Zina. Zina l'accuse de décourager sa fille comme il l'a fait pour son projet de centre, tandis que Slimen se plaint d'avoir dû jouer au commissaire-priseur pour brader son matériel et rejette la faute de la faillite. Fatma commente tranquillement qu'elle est habituée à leurs disputes, faisant partir Zina en colère et poussant Slimen à chasser Fatma de la pièce.",
+      "tags": [
+        "Slimen",
+        "Zina",
+        "Amani",
+        "Fatma",
+        "call center job",
+        "bankruptcy argument",
+        "auctioning equipment",
+        "centre d'appel",
+        "faillite",
+        "dispute de couple",
+        "سليمان",
+        "زينة",
+        "عركة",
+        "الفاييت",
+        "slimen w zina"
+      ],
+      "title_en": "Slimen and Zina argue over her failed center and bankruptcy",
+      "title_fr": "Slimen et Zina se disputent au sujet de la faillite du centre"
+    },
+    {
+      "characters": [
+        "Slimen",
+        "Fatma"
+      ],
+      "end_sec": 328,
+      "location": "Slimen's house",
+      "start_sec": 255,
+      "summary_en": "After calming down, Slimen asks Fatma to remind him of the biggest fight he ever had with Zina, and she recalls the time Zina cut her hair without him noticing. Slimen then tells an even funnier follow-up story: he waited two whole weeks for Zina's next visit to her hairdresser Si Chouchou so he could shower her new hairstyle with praise, only to learn later that the hairdresser was sick and closed, meaning her hair hadn't changed at all.",
+      "summary_fr": "Après s'être calmé, Slimen demande à Fatma de lui rappeler la plus grosse dispute qu'il ait eue avec Zina, et elle évoque le jour où Zina s'est coupé les cheveux sans qu'il le remarque. Slimen raconte alors une anecdote encore plus drôle : il a attendu deux semaines qu'elle retourne chez son coiffeur Si Chouchou pour couvrir d'éloges sa nouvelle coupe, avant de découvrir que le salon était fermé pour maladie et qu'elle n'avait rien changé.",
+      "tags": [
+        "Slimen",
+        "Fatma",
+        "Zina",
+        "haircut story",
+        "hairdresser Si Chouchou",
+        "couple comedy",
+        "coiffeur",
+        "coupe de cheveux",
+        "سليمان",
+        "فاطمة",
+        "سي شوشو",
+        "الحجام",
+        "قصة شعر",
+        "fattouma",
+        "si chouchou"
+      ],
+      "title_en": "Slimen and Fatma laugh over Zina's hairdresser story",
+      "title_fr": "Slimen et Fatma rient de l'histoire du coiffeur de Zina"
+    },
+    {
+      "characters": [
+        "Fadhila",
+        "Slimen"
+      ],
+      "end_sec": 360,
+      "location": "Slimen's house",
+      "start_sec": 328,
+      "summary_en": "The landline rings and Fadhila rushes to answer hoping it is Sboui and the twins, before handing the phone to Slimen for a colleague calling about a matter. Slimen warmly greets the doctor who just returned from Brussels, jokes that he keeps his mobile phone off during the weekend, and teases him for working on a Saturday afternoon.",
+      "summary_fr": "Le téléphone fixe sonne et Fadhila s'empresse de répondre en espérant entendre Sboui et les jumeaux, puis passe le combiné à Slimen pour un confrère qui le demande. Slimen salue chaleureusement le docteur tout juste rentré de Bruxelles, explique en riant qu'il éteint son portable le week-end et le taquine de travailler un samedi après-midi.",
+      "tags": [
+        "Fadhila",
+        "Slimen",
+        "phone call",
+        "colleague doctor",
+        "Brussels",
+        "weekend mobile off",
+        "appel téléphonique",
+        "Bruxelles",
+        "week-end",
+        "فضيلة",
+        "سليمان",
+        "التليفون",
+        "السبوعي والتوامة",
+        "fadhila",
+        "docteur"
+      ],
+      "title_en": "Fadhila answers the phone and passes a colleague's call to Slimen",
+      "title_fr": "Fadhila répond au téléphone et passe un confrère à Slimen"
+    }
+  ]
+}

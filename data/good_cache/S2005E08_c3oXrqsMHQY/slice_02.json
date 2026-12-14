@@ -1,0 +1,634 @@
+{
+  "lines": [
+    {
+      "clean_text": "سليمان، مش عليك، ما قريتش psychologie؟ — لا، تهنى هكاكا،",
+      "id": 409,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "الحالة هذي قريت عليها في كتب ومجلات",
+      "id": 410,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "وعالجتها زادة. — حطوك في المجلات؟ — لا أختي، حتى",
+      "id": 411,
+      "speaker": "Zina"
+    },
+    {
+      "clean_text": "إنتِ بدعتِ زادة! — عندكم الحق، مازلتو ما تعرفوش",
+      "id": 412,
+      "speaker": "Guest"
+    },
+    {
+      "clean_text": "فراس، وإسمو فراس زادة! — شوف نسيبتي، حاجتين:",
+      "id": 413,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "يا إما فراس متاعك هذايا عندو حاجة في مخو،",
+      "id": 414,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "يا إنتِ يلزم نعدي عليك في أقرب وقت ممكن.",
+      "id": 415,
+      "speaker": "Slimen"
+    },
+    {
+      "clean_text": "الله يحبس علينا العقل!",
+      "id": 416,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "والله على كل حال قولو اللي تحبو، أنا",
+      "id": 417,
+      "speaker": "Guest"
+    },
+    {
+      "clean_text": "المهم نمشي نحضر قهوة، فروسي تو جاي باش",
+      "id": 418,
+      "speaker": "Guest"
+    },
+    {
+      "clean_text": "نقدمهولكم، فروس...",
+      "id": 419,
+      "speaker": "Guest"
+    },
+    {
+      "clean_text": "شوف المارش برون قديم متاع...",
+      "id": 420,
+      "speaker": "Zina"
+    },
+    {
+      "clean_text": "فطومة، رد بالك لا تصبي الحليب بالشوكلاتة",
+      "id": 421,
+      "speaker": "Zina"
+    },
+    {
+      "clean_text": "سخون!",
+      "id": 423,
+      "speaker": "Zina"
+    },
+    {
+      "clean_text": "كالعادة!",
+      "id": 424,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "السبوعي! السبوعي!",
+      "id": 425,
+      "speaker": "Azza"
+    },
+    {
+      "clean_text": "في...",
+      "id": 426,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "السبوعي!",
+      "id": 427,
+      "speaker": "Azza"
+    },
+    {
+      "clean_text": "السبوعي، شبيك مخلي الباب",
+      "id": 428,
+      "speaker": "Azza"
+    },
+    {
+      "clean_text": "محلول؟ تخاف لا يجي يدقش في...",
+      "id": 429,
+      "speaker": "Azza"
+    },
+    {
+      "clean_text": "الليلة أفضل؟ آش تحب عندي؟",
+      "id": 430,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "تعرفني بك تحكي معاك، جيت باش تعدي وقيت...",
+      "id": 431,
+      "speaker": "Azza"
+    },
+    {
+      "clean_text": "في بالي بيك، برا امشي دور بغفلة في سرة...",
+      "id": 432,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "أما أنا ما عندي شيء كان وجه ربي ندعيلو،",
+      "id": 433,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "وتوا ciao كيف ما يقولوها في بلادكم!",
+      "id": 434,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "السبوعي!",
+      "id": 435,
+      "speaker": "Azza"
+    },
+    {
+      "clean_text": "عزة!",
+      "id": 436,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "عزة!",
+      "id": 437,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "آش؟",
+      "id": 438,
+      "speaker": "Azza"
+    },
+    {
+      "clean_text": "محرز فيلاس، fratello يا خويا!",
+      "id": 439,
+      "speaker": "Guest"
+    },
+    {
+      "clean_text": "ماكفاك آش تعمل هوني؟ مش جيت تروح؟ شقام خوك...",
+      "id": 440,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "عندي الأوراق، حتى الطلياني يعيطلي Paolo!",
+      "id": 441,
+      "speaker": "Guest"
+    },
+    {
+      "clean_text": "يا خويا بصحتك، كيفاش عملت؟ — كيف الناس الكل، عرس",
+      "id": 442,
+      "speaker": "Guest"
+    },
+    {
+      "clean_text": "في الـ bureau مع عزوزة، ومن بعد قطعت الرباط",
+      "id": 443,
+      "speaker": "Guest"
+    },
+    {
+      "clean_text": "وطلقت! حتى خوك غير تجزّ...",
+      "id": 444,
+      "speaker": "Guest"
+    },
+    {
+      "clean_text": "برشا كالعادة!",
+      "id": 445,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "حكومة هنا، باش نعمل قهوة في...",
+      "id": 446,
+      "speaker": "Guest"
+    },
+    {
+      "clean_text": "كالعادة، عندك rendez-vous مع",
+      "id": 447,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "الزوز؟ نعملو ترف، كيفاش؟ نمشي معاك حتى... يزيني من",
+      "id": 448,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "العز، جاب ربي أنقذتني ولا راني حصلت، يا ربي...",
+      "id": 449,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "يفضلك!",
+      "id": 450,
+      "speaker": "Guest"
+    },
+    {
+      "clean_text": "تحب وتموت...",
+      "id": 451,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "عليا بالطلياني متاعو! حتى أنا زادة يابوك كي نسمع واحد",
+      "id": 452,
+      "speaker": "Azza"
+    },
+    {
+      "clean_text": "يتكلم بالطلياني",
+      "id": 453,
+      "speaker": "Azza"
+    },
+    {
+      "clean_text": "نذوب! — يا عاد قوم ما عادش بكري، الصالة مسكرة!",
+      "id": 454,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "كلاب جا...",
+      "id": 455,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "عزوز!",
+      "id": 457,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "ما عادش...",
+      "id": 458,
+      "speaker": "Azza"
+    },
+    {
+      "clean_text": "وخر، إن شاء الله المانع",
+      "id": 459,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "خير، إنت علاش ما تطلبش",
+      "id": 460,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "عليه، أنا رايح...",
+      "id": 461,
+      "speaker": "Guest"
+    },
+    {
+      "clean_text": "على...",
+      "id": 462,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "أمي!",
+      "id": 463,
+      "speaker": "Fatma"
+    },
+    {
+      "clean_text": "ددو، فروسة...",
+      "id": 464,
+      "speaker": "Guest"
+    },
+    {
+      "clean_text": "علاش فروسو؟ فروسو وين مروحة بيه؟ يقعد يا أمي",
+      "id": 465,
+      "speaker": "Zina"
+    },
+    {
+      "clean_text": "في الدار، خارجة في الحالة هذي؟ داوي روحك يا بنتي",
+      "id": 466,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "بجلدو متاعك!",
+      "id": 467,
+      "speaker": "Fadhila"
+    },
+    {
+      "clean_text": "قالك صباح الخير!",
+      "id": 468,
+      "speaker": "Zina"
+    },
+    {
+      "clean_text": "باش عجبك",
+      "id": 469,
+      "speaker": "Beji"
+    },
+    {
+      "clean_text": "الفيلم؟",
+      "id": 470,
+      "speaker": "Beji"
+    },
+    {
+      "clean_text": "مؤلم يقتل! عندو جمعة من اللي خرج في فرنسا.",
+      "id": 471,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "مازال كيف وصل؟ أسيدي تقتل! تعرف البارح نحسب",
+      "id": 472,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "فيهم، دكاين قتل عشرة رجال وسبعة نساء وكلب",
+      "id": 473,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "و infirmière! يا ودي ما نعديش... عكرا عزوزة وحرس...",
+      "id": 474,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "شبيك ما تحبش مسرحية تقتل",
+      "id": 475,
+      "speaker": "Beji"
+    },
+    {
+      "clean_text": "بالضحك؟ — باجي، ما عندكش بالطلياني؟ — وعلاش بالطلياني",
+      "id": 476,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "يا خويا؟ — تدبر...",
+      "id": 477,
+      "speaker": "Beji"
+    },
+    {
+      "clean_text": "فيا سيدي، أنا ما عنديش أفلام بالطلياني،",
+      "id": 478,
+      "speaker": "Beji"
+    },
+    {
+      "clean_text": "عندي كان الأفلام الأمريكان! — يا ربي، لازمني",
+      "id": 479,
+      "speaker": "Beji"
+    },
+    {
+      "clean_text": "نتعلم",
+      "id": 480,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "بالطلياني! زعما نمشي نعمل برشا cours؟ — معليش، إنت ماو",
+      "id": 481,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "عندك الـ rayon، علاش تعمل في دروس بالطلياني؟ ما",
+      "id": 482,
+      "speaker": "Beji"
+    },
+    {
+      "clean_text": "عندك كتاب، حتى الـ parabole ما تحتاجلوش! ساهلة يا",
+      "id": 483,
+      "speaker": "Beji"
+    },
+    {
+      "clean_text": "باجي، وتتعلم فيسع؟ — يا ودي ما فماش ما أسهل",
+      "id": 484,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "من الطلياني! هي بالسوري أما في الآخر",
+      "id": 485,
+      "speaker": "Beji"
+    },
+    {
+      "clean_text": "زيد o!",
+      "id": 486,
+      "speaker": "Beji"
+    },
+    {
+      "clean_text": "والله؟ هذيك هي الحكاية؟ هذيك هي؟ فهمتك،",
+      "id": 487,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "فهمتك، فهمتك، فهمت! أما قلي:",
+      "id": 488,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "بالطلياني...",
+      "id": 489,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "d'accordo! تعلمت!",
+      "id": 490,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "إي، عرس بالطلياني... عرس",
+      "id": 491,
+      "speaker": "Beji"
+    },
+    {
+      "clean_text": "بالطلياني، كي بالسوري mariage، بالطلياني mariagio!",
+      "id": 492,
+      "speaker": "Beji"
+    },
+    {
+      "clean_text": "mariagio!",
+      "id": 493,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "ممم...",
+      "id": 495,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "je t'aime، je t'aime، giorno...",
+      "id": 496,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "المهم...",
+      "id": 497,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "ممم...",
+      "id": 498,
+      "speaker": "Sboui"
+    },
+    {
+      "clean_text": "شوف، شوف، شوفلي حل، شوفلي حل، شوف",
+      "id": 500,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "شوف، شوفلي حل، شوفلي حل، شوف، شوف، شوف",
+      "id": 501,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "شوفلي حل، شوفلي حل، شوف، شوف، شوف",
+      "id": 502,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "شوفلي...",
+      "id": 503,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "حل،",
+      "id": 505,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "شوف، شوفلي حل، شوفلي...",
+      "id": 506,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "حل، شوفلي حل، شوفلي حل،",
+      "id": 507,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "شوف، شوفلي حل، شوفلي حل، شوف، شوفلي...",
+      "id": 508,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "حل،",
+      "id": 510,
+      "speaker": "Unknown"
+    },
+    {
+      "clean_text": "ها...",
+      "id": 511,
+      "speaker": "Unknown"
+    }
+  ],
+  "scenes": [
+    {
+      "characters": [
+        "Slimen",
+        "Zina",
+        "Fadhila",
+        "Fatma",
+        "Guest"
+      ],
+      "end_sec": 1755,
+      "location": "Slimen's House",
+      "start_sec": 1697,
+      "summary_en": "At Slimen's house, Slimen discusses a certain Firas with a female relative, boasting about his psychology knowledge and joking that either Firas has something wrong in his head or she needs an urgent consultation. Fadhila prays for sanity as the guest heads off to prepare coffee so she can introduce \"Froussi\" to everyone, while Zina warns Fatma not to pour the chocolate milk while it is still scalding hot.",
+      "summary_fr": "Chez Slimen, celui-ci discute d'un certain Firas avec une proche, vantant ses connaissances en psychologie et plaisantant que soit Firas a un trouble, soit elle doit consulter au plus vite. Fadhila invoque la raison tandis que l'invitée part préparer du café pour leur présenter « Froussi », et Zina prévient Fatma de ne pas verser le lait au chocolat brûlant.",
+      "tags": [
+        "Choufli Hal",
+        "Slimen",
+        "Zina",
+        "Fadhila",
+        "Fatma",
+        "psychologie",
+        "Firas",
+        "Froussi",
+        "chocolate milk",
+        "شوفلي حل",
+        "سليمان",
+        "زينة",
+        "فضيلة",
+        "فطومة",
+        "فراس",
+        "Choufli Hal S2005E08"
+      ],
+      "title_en": "Debate Over Firas and Fatma Pouring Hot Chocolate",
+      "title_fr": "Débat autour de Firas et Fatma préparant le chocolat chaud"
+    },
+    {
+      "characters": [
+        "Sboui",
+        "Azza",
+        "Guest"
+      ],
+      "end_sec": 1939,
+      "location": "Slimen's Clinic",
+      "start_sec": 1758,
+      "summary_en": "Sboui is scolded for leaving the door open and crosses paths with Mehrez, who brags about holding Italian residency papers—even claiming Italians call him \"Paolo\"—after marrying an elderly woman at the registry office and promptly divorcing her. Azza admits she melts whenever she hears someone speak Italian, prompting a jealous Sboui to rush Mehrez out by declaring that the waiting room is closed.",
+      "summary_fr": "Sboui se fait reprocher d'avoir laissé la porte ouverte et retrouve Mehrez, qui se vante d'avoir obtenu ses papiers italiens—affirmant même qu'on l'appelle « Paolo »—après avoir épousé une femme âgée à la mairie puis divorcé. Azza avoue fondre dès qu'elle entend quelqu'un parler italien, poussant un Sboui jaloux à congédier Mehrez en affirmant que la salle est fermée.",
+      "tags": [
+        "Sboui",
+        "Azza",
+        "Mehrez",
+        "Paolo",
+        "Italian papers",
+        "fratello",
+        "ciao",
+        "jealousy",
+        "papiers italiens",
+        "السبوعي",
+        "عزة",
+        "الطلياني",
+        "الأوراق",
+        "Sboui Azza",
+        "Choufli Hal"
+      ],
+      "title_en": "Mehrez Boasts About Italian Papers While Azza Swoons",
+      "title_fr": "Mehrez se vante de ses papiers italiens et Azza s'extasie"
+    },
+    {
+      "characters": [
+        "Fadhila",
+        "Zina",
+        "Fatma",
+        "Guest"
+      ],
+      "end_sec": 1964,
+      "location": "Slimen's House",
+      "start_sec": 1946,
+      "summary_en": "Back at Slimen's house, a brief commotion breaks out as Fatma calls for her mother and Zina and Fadhila question someone about taking \"Froussou\" home in that state. Fadhila tells her to get herself treated before Zina remarks on a \"good morning\" greeting.",
+      "summary_fr": "De retour chez Slimen, une courte agitation éclate lorsque Fatma appelle sa mère et que Zina et Fadhila s'interrogent sur le fait de ramener « Froussou » dans cet état. Fadhila lui conseille de se soigner avant que Zina ne relève un « bonjour ».",
+      "tags": [
+        "Fadhila",
+        "Zina",
+        "Fatma",
+        "Froussou",
+        "Slimen's house",
+        "dispute maison",
+        "فضيلة",
+        "زينة",
+        "فروسو",
+        "شوفلي حل"
+      ],
+      "title_en": "Commotion Over Taking Froussou Home at Slimen's House",
+      "title_fr": "Agitation autour du départ avec Froussou chez Slimen"
+    },
+    {
+      "characters": [
+        "Sboui",
+        "Beji"
+      ],
+      "end_sec": 2076,
+      "location": "Beji's Shop",
+      "start_sec": 1968,
+      "summary_en": "Sboui discusses a brutal new French film with Beji—counting ten men, seven women, a dog, and a nurse killed—before asking Beji for Italian films so he can learn Italian to win over Azza. Since Beji only has American movies, he teaches Sboui a shortcut: Italian is just French with \"-o\" added to the end, leading Sboui to hilariously practice \"d'accordo,\" \"mariagio,\" and \"je t'aime, giorno.\"",
+      "summary_fr": "Sboui commente avec Beji un nouveau film français violent—comptant dix hommes, sept femmes, un chien et une infirmière tués—avant de lui demander des films italiens pour apprendre la langue et séduire Azza. Beji n'ayant que des films américains, il lui enseigne une astuce : l'italien n'est que du français auquel on ajoute « -o » à la fin, poussant Sboui à répéter avec enthousiasme « d'accordo », « mariagio » et « je t'aime, giorno ».",
+      "tags": [
+        "Beji",
+        "Sboui",
+        "learn Italian",
+        "mariagio",
+        "d'accordo",
+        "Italian lesson comedy",
+        "French film",
+        "apprendre italien",
+        "الباجي",
+        "السبوعي",
+        "الطلياني",
+        "بالسوري",
+        "Sboui Beji",
+        "Choufli Hal funny scene"
+      ],
+      "title_en": "Beji Teaches Sboui Fake Italian by Adding \"-o\" to French Words",
+      "title_fr": "Beji apprend à Sboui un faux italien en ajoutant « -o » au français"
+    },
+    {
+      "characters": [
+        "Unknown"
+      ],
+      "end_sec": 2160,
+      "location": "Closing Credits",
+      "start_sec": 2082,
+      "summary_en": "The episode wraps up with the signature Choufli Hal closing theme song repeating \"Choufli Hal\" over the end credits.",
+      "summary_fr": "L'épisode se conclut avec le générique de fin emblématique de Choufli Hal répétant « Choufli Hal » sur les crédits finaux.",
+      "tags": [
+        "Choufli Hal",
+        "closing theme",
+        "outro song",
+        "credits",
+        "générique de fin",
+        "شوفلي حل",
+        "جنيريك",
+        "choufli hal song"
+      ],
+      "title_en": "Choufli Hal Closing Theme Song and Credits",
+      "title_fr": "Générique de fin de Choufli Hal"
+    }
+  ]
+}

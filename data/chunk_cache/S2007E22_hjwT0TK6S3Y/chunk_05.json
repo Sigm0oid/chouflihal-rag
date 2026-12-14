@@ -1,0 +1,648 @@
+{
+  "lines": [
+    {
+      "end_sec": 3,
+      "speaker": "Janet",
+      "start_sec": 0,
+      "text": "مو مسكينة تلقاها ما تنجمش تقعد وحدها، هاوكا أنتوما مونسينها."
+    },
+    {
+      "end_sec": 9,
+      "speaker": "Zina",
+      "start_sec": 3,
+      "text": "أوه يا خالتي جنات، جيتك باش تشوفلي وقتاش نجم بحذاها، تولي تحامي عليها؟ يزي عاد."
+    },
+    {
+      "end_sec": 11,
+      "speaker": "Patient",
+      "start_sec": 9,
+      "text": "ياخي شبيه لتوا ما جاش؟"
+    },
+    {
+      "end_sec": 18,
+      "speaker": "Dalenda",
+      "start_sec": 11,
+      "text": "أمه ماني قلتلك سي الطيب، اليوم في الصباح ما عندوش rendez-vous-ات، عاد ياخو وقتو. تحب نكلمو في الدار ونقلو اللي إنت تستنى فيه؟"
+    },
+    {
+      "end_sec": 22,
+      "speaker": "Patient",
+      "start_sec": 18,
+      "text": "لا لا mademoiselle، ماذا بيا حتى حد ما يعرف اللي أنا لهنا."
+    },
+    {
+      "end_sec": 25,
+      "speaker": "Dalenda",
+      "start_sec": 22,
+      "text": "آه، هاو جا."
+    },
+    {
+      "end_sec": 27,
+      "speaker": "Slimen",
+      "start_sec": 25,
+      "text": "آه سي الطيب، على سلامة!"
+    },
+    {
+      "end_sec": 28,
+      "speaker": "Patient",
+      "start_sec": 27,
+      "text": "يسلمك."
+    },
+    {
+      "end_sec": 31,
+      "speaker": "Slimen",
+      "start_sec": 28,
+      "text": "نستنى فيك بدقيقة ودرج باش تحكيلي."
+    },
+    {
+      "end_sec": 33,
+      "speaker": "Patient",
+      "start_sec": 31,
+      "text": "مالا أنا علاه جاي؟"
+    },
+    {
+      "end_sec": 35,
+      "speaker": "Slimen",
+      "start_sec": 33,
+      "text": "هيا تفضل، تفضل."
+    },
+    {
+      "end_sec": 38,
+      "speaker": "Patient",
+      "start_sec": 35,
+      "text": "Mademoiselle، من فضلك قهوة كحلة وقوية."
+    },
+    {
+      "end_sec": 40,
+      "speaker": "Dalenda",
+      "start_sec": 38,
+      "text": "الله يبارك."
+    },
+    {
+      "end_sec": 42,
+      "speaker": "Patient",
+      "start_sec": 40,
+      "text": "ما فطرتش الصباح."
+    },
+    {
+      "end_sec": 46,
+      "speaker": "Slimen",
+      "start_sec": 42,
+      "text": "Ah bon، أدخل أدخل. وينو سي l'hippopotamus؟ مازال ما شرفش؟"
+    },
+    {
+      "end_sec": 48,
+      "speaker": "Dalenda",
+      "start_sec": 46,
+      "text": "مازال."
+    },
+    {
+      "end_sec": 54,
+      "speaker": "Slimen",
+      "start_sec": 48,
+      "text": "باهي، شو كي يجي، قلو يجبلنا هكايا croissant، شوية jus، عيش راجل، ويتعدى للدار يجيبلي طابع متاع راس."
+    },
+    {
+      "end_sec": 56,
+      "speaker": "Patient",
+      "start_sec": 54,
+      "text": "لاباس docteur؟"
+    },
+    {
+      "end_sec": 60,
+      "speaker": "Slimen",
+      "start_sec": 56,
+      "text": "لا لا لاباس لاباس، متقلق شوية ما رقدتش مليح البارح، أصبحت بكوخور."
+    },
+    {
+      "end_sec": 67,
+      "speaker": "Zina",
+      "start_sec": 62,
+      "text": "شو، هاذوكم زوز باكوات jus، صبلنا باكو والباكو الآخر حطو في الـ frigidaire."
+    },
+    {
+      "end_sec": 70,
+      "speaker": "Kalthoum",
+      "start_sec": 67,
+      "text": "نكمل نديبراسي الطاولة تو؟"
+    },
+    {
+      "end_sec": 73,
+      "speaker": "Zina",
+      "start_sec": 70,
+      "text": "لا لا خليها حتى نفطر أنا وفوفة."
+    },
+    {
+      "end_sec": 79,
+      "speaker": "Guest",
+      "start_sec": 73,
+      "text": "تتربيش بيه ثاني... كب ساعة العار."
+    },
+    {
+      "end_sec": 85,
+      "speaker": "Zina",
+      "start_sec": 79,
+      "text": "إنت هيا بركة مش لازم تغسل وجهك، وكانك على اللبسة البس من بعد هيا."
+    },
+    {
+      "end_sec": 92,
+      "speaker": "Guest",
+      "start_sec": 85,
+      "text": "آه فضيحتي، يا شومي إيه، قلي... لا حياة هذي قلتلهم اسكتوا."
+    },
+    {
+      "end_sec": 95,
+      "speaker": "Zina",
+      "start_sec": 92,
+      "text": "هيا فوفة هيا."
+    },
+    {
+      "end_sec": 103,
+      "speaker": "Guest",
+      "start_sec": 95,
+      "text": "طردني هو، يعطيني ولا بخبث... لا لا فايقة!"
+    },
+    {
+      "end_sec": 110,
+      "speaker": "Guest",
+      "start_sec": 103,
+      "text": "والله ما رقدت... شوف يا ولادي الحوالة كيف..."
+    },
+    {
+      "end_sec": 117,
+      "speaker": "Guest",
+      "start_sec": 110,
+      "text": "بجاه ربي اش حوّالك لاباس؟ اش عاملة؟"
+    },
+    {
+      "end_sec": 120,
+      "speaker": "Zina",
+      "start_sec": 117,
+      "text": "كلثوم، برى جيب الـ jus."
+    },
+    {
+      "end_sec": 124,
+      "speaker": "Zina",
+      "start_sec": 120,
+      "text": "آه، ما قلتليش، رقدت مليحة؟"
+    },
+    {
+      "end_sec": 132,
+      "speaker": "Guest",
+      "start_sec": 124,
+      "text": "والله كانك على النوم ça va، أما بت الليل وطولو وأنا نحلم بذاك مكبوب السعد، وهو وكي فقصة اللي قابل فيها."
+    },
+    {
+      "end_sec": 137,
+      "speaker": "Guest",
+      "start_sec": 132,
+      "text": "كل ما نحلم بيهم قاعدين مع بعضهم هكا لحمي يتزغب."
+    },
+    {
+      "end_sec": 141,
+      "speaker": "Zina",
+      "start_sec": 137,
+      "text": "تعرف اش نعملو اليوم؟ نخرجو نبدلو الجو."
+    },
+    {
+      "end_sec": 144,
+      "speaker": "Guest",
+      "start_sec": 141,
+      "text": "لا لا زينب ما عينيش في الجو أنا."
+    },
+    {
+      "end_sec": 150,
+      "speaker": "Zina",
+      "start_sec": 144,
+      "text": "إيه، تعرف اش قالت نيكول كيدمان كي قصت مع توم كروز؟"
+    },
+    {
+      "end_sec": 153,
+      "speaker": "Guest",
+      "start_sec": 150,
+      "text": "قالت باش ترجع تلبس صباط بـ talon؟"
+    },
+    {
+      "end_sec": 160,
+      "speaker": "Zina",
+      "start_sec": 153,
+      "text": "تي أهم من الـ talon! قالتلك أحسن دواء للكساد العاطفي، هو الجو."
+    },
+    {
+      "end_sec": 166,
+      "speaker": "Zina",
+      "start_sec": 160,
+      "text": "باهي مالا تحب نعملو جو؟ نخرجو نعملو shopping ونفطرو في وسط البلاد."
+    },
+    {
+      "end_sec": 170,
+      "speaker": "Guest",
+      "start_sec": 166,
+      "text": "والعشية نعملو partie cinéma."
+    },
+    {
+      "end_sec": 174,
+      "speaker": "Zina",
+      "start_sec": 170,
+      "text": "نكملو نتعشاو في الحمامات!"
+    },
+    {
+      "end_sec": 179,
+      "speaker": "Guest",
+      "start_sec": 174,
+      "text": "وبعد نمشيو للـ boîte الجديدة اللي حلت!"
+    },
+    {
+      "end_sec": 186,
+      "speaker": "Guest",
+      "start_sec": 179,
+      "text": "وبعد نروح نبيت بحذاك! يظهرلي قعدتي باش تطول أنا..."
+    },
+    {
+      "end_sec": 194,
+      "speaker": "Zina",
+      "start_sec": 186,
+      "text": "يزي عاد فوفة توا شنوة! توعندك بيها رجعت المياه لمجاريها، والمشكلة تحلت."
+    },
+    {
+      "end_sec": 202,
+      "speaker": "Guest",
+      "start_sec": 194,
+      "text": "مشكلة؟ تي موش هذي المشاكل راو زينوبة! تعرف الخيانة الزوجية، اللي هي في الصميم متاع العرس، بالله حط روحك في بقعتي أش تولي تعمل إنت؟"
+    },
+    {
+      "end_sec": 210,
+      "speaker": "Guest",
+      "start_sec": 202,
+      "text": "ورحمة بي، يا نصفر ليه بالقرجومة متاعو! وينو لما نلويلو عركوشو!"
+    },
+    {
+      "end_sec": 215,
+      "speaker": "Zina",
+      "start_sec": 210,
+      "text": "كلثوم، برى امشي لم البيوت وبعد ايجا للصالة."
+    },
+    {
+      "end_sec": 221,
+      "speaker": "Zina",
+      "start_sec": 215,
+      "text": "الحل، كونو راجلك يقنع حماتك باش تمشيو تعيشو بعيد."
+    },
+    {
+      "end_sec": 228,
+      "speaker": "Guest",
+      "start_sec": 221,
+      "text": "راجلي؟ قدامها يولي يرعش. إيه، ولدي اللي غازتهولي، من الصباح للمغرب هو بحذاها."
+    },
+    {
+      "end_sec": 234,
+      "speaker": "Guest",
+      "start_sec": 228,
+      "text": "ما تعيطلي كان باش نرضع وإلا نبدل الكوش."
+    },
+    {
+      "end_sec": 238,
+      "speaker": "Zina",
+      "start_sec": 234,
+      "text": "تكلمتش مع راجلك مرة على النقلة؟"
+    },
+    {
+      "end_sec": 246,
+      "speaker": "Guest",
+      "start_sec": 238,
+      "text": "فك السردوك الريشو! أما ما يحبش، قال شنوة، ما يلزمش يخلي ميمتو وحدها."
+    },
+    {
+      "end_sec": 251,
+      "speaker": "Zina",
+      "start_sec": 246,
+      "text": "مالا لازم حماتك مسكنتك فوقها بلاش."
+    },
+    {
+      "end_sec": 261,
+      "speaker": "Guest",
+      "start_sec": 251,
+      "text": "بلاش؟ وهي تعرف كلمة اسمها بلاش؟ تي هي باعت الهوا لولدها باش يبني، ورصاتلو في قرض على خمسة وعشرين سنة."
+    },
+    {
+      "end_sec": 267,
+      "speaker": "Zina",
+      "start_sec": 261,
+      "text": "يا، حكايتك تشبه لحكاية عزة! حتى هي باش تسكن فوق حماتها وسلفها زادة."
+    },
+    {
+      "end_sec": 277,
+      "speaker": "Guest",
+      "start_sec": 267,
+      "text": "أوه، مالا ايجا ننصحك لوجه الله! رد بالك تخليها تاخو عليك الهف، لا تراسيلك كيما وخيتك من عرافة لعرافة. آه ليه، أما الحق أنا نمشي كان لخالتي جنات."
+    },
+    {
+      "end_sec": 280,
+      "speaker": "Zina",
+      "start_sec": 277,
+      "text": "عاد أنا وحماتي صحاب."
+    },
+    {
+      "end_sec": 287,
+      "speaker": "Guest",
+      "start_sec": 280,
+      "text": "صحاب... قداشك على نيتك! التبيب والنمالة عمرهم ما يوليو صحاب. أنا نعرف، رد بالك وحل عينيك."
+    },
+    {
+      "end_sec": 292,
+      "speaker": "Guest",
+      "start_sec": 287,
+      "text": "بنيتي ننصحك، عندك حل واحد: يلزمك تنقل."
+    },
+    {
+      "end_sec": 298,
+      "speaker": "Zina",
+      "start_sec": 292,
+      "text": "باهي، آتو نحرن ونخليه يطيب، حتى لين نمشي نسكن فوق دار بابا وماما."
+    },
+    {
+      "end_sec": 300,
+      "speaker": "Sboui",
+      "start_sec": 298,
+      "text": "صباح الخير ددو."
+    },
+    {
+      "end_sec": 303,
+      "speaker": "Dalenda",
+      "start_sec": 300,
+      "text": "صباح الخير. تي وينك صباح كامل وأنا قالبة عليك الدنيا؟"
+    },
+    {
+      "end_sec": 306,
+      "speaker": "Sboui",
+      "start_sec": 303,
+      "text": "كنت بحذى بو شيخة عندي معاه قضية."
+    },
+    {
+      "end_sec": 310,
+      "speaker": "Dalenda",
+      "start_sec": 306,
+      "text": "شد، هاو عشر الاف، برى جيب أربع كعبات croissant وباكو jus."
+    },
+    {
+      "end_sec": 313,
+      "speaker": "Sboui",
+      "start_sec": 310,
+      "text": "وعد قد الدوار باش يموت بالجوع؟"
+    },
+    {
+      "end_sec": 317,
+      "speaker": "Dalenda",
+      "start_sec": 313,
+      "text": "موش ليك إنت سي شباب، خوك بحذاه سي الطيب راجل فوفة، فيسع الراجل ما فطرش."
+    },
+    {
+      "end_sec": 320,
+      "speaker": "Sboui",
+      "start_sec": 317,
+      "text": "يا ربي اش مخرجني عالصباح ولا تعب وناقص نوم."
+    },
+    {
+      "end_sec": 322,
+      "speaker": "Dalenda",
+      "start_sec": 320,
+      "text": "حقة، جيب دواء الراس لخوك من الدار، حرك روحك."
+    },
+    {
+      "end_sec": 325,
+      "speaker": "Sboui",
+      "start_sec": 322,
+      "text": "صباح الخير أختي زينب."
+    },
+    {
+      "end_sec": 327,
+      "speaker": "Zina",
+      "start_sec": 325,
+      "text": "أهلا سبوعي، آش حاجتك؟"
+    },
+    {
+      "end_sec": 330,
+      "speaker": "Sboui",
+      "start_sec": 327,
+      "text": "سيدي خويا بعثني يحب على دواء الراس متاعو."
+    },
+    {
+      "end_sec": 333,
+      "speaker": "Zina",
+      "start_sec": 330,
+      "text": "ما قالكش آش حاجتو آخر سيدك خوك؟"
+    },
+    {
+      "end_sec": 336,
+      "speaker": "Sboui",
+      "start_sec": 333,
+      "text": "إيه... لا لا، هكا هو هكا هو."
+    },
+    {
+      "end_sec": 339,
+      "speaker": "Fatma",
+      "start_sec": 336,
+      "text": "خالتي فوفة، شوفلي هوني!"
+    },
+    {
+      "end_sec": 342,
+      "speaker": "Guest",
+      "start_sec": 339,
+      "text": "شنوة؟ يا نستيلي متاع خالتي، وين مشات زينب؟"
+    },
+    {
+      "end_sec": 345,
+      "speaker": "Zina",
+      "start_sec": 342,
+      "text": "هاني هوني، هاني هوني، ماهو سيدي حاجتو بدواء راسو."
+    },
+    {
+      "end_sec": 347,
+      "speaker": "Guest",
+      "start_sec": 345,
+      "text": "شكون، سلومة؟"
+    },
+    {
+      "end_sec": 348,
+      "speaker": "Zina",
+      "start_sec": 347,
+      "text": "شد."
+    },
+    {
+      "end_sec": 350,
+      "speaker": "Guest",
+      "start_sec": 348,
+      "text": "شبيه، هو لاباس؟"
+    },
+    {
+      "end_sec": 353,
+      "speaker": "Sboui",
+      "start_sec": 350,
+      "text": "والله ما نعرف، هاو في الـ bureau هو وعم الطيب."
+    },
+    {
+      "end_sec": 355,
+      "speaker": "Guest",
+      "start_sec": 353,
+      "text": "الطيب راجلي؟ إيه."
+    },
+    {
+      "end_sec": 358,
+      "speaker": "Guest",
+      "start_sec": 355,
+      "text": "واش يعمل بحذى سليمان؟ ما تقوليش جاي يتفوخر بالشخطورة اللي قابل فيها في حي النصر!"
+    },
+    {
+      "end_sec": 360,
+      "speaker": "Sboui",
+      "start_sec": 358,
+      "text": "والله لا نعرف، أنا قالولي حضرلنا فطور الصباح هكا هو، في باليش بيه."
+    }
+  ],
+  "scenes": [
+    {
+      "characters": [
+        "Janet",
+        "Zina"
+      ],
+      "end_sec": 9,
+      "location": "Slimen's house / Janet's house",
+      "start_sec": 0,
+      "summary_en": "Janet remarks that the woman cannot stay alone and that they are keeping her company. Zina replies playfully to Khalti Janet, asking when she will be able to visit beside her and teasing her for always defending her.",
+      "summary_fr": "Janet fait remarquer que la femme ne peut pas rester seule et qu'elles lui tiennent compagnie. Zina taquine tante Janet en lui demandant quand elle pourra passer du temps avec elle et en lui reprochant de toujours la défendre.",
+      "tags": [
+        "Zina",
+        "Janet",
+        "Khalti Janet",
+        "خالتي جنات",
+        "زينب",
+        "Choufli Hal",
+        "شوفلي حل",
+        "tunisian sitcom",
+        "family banter",
+        "3arfa"
+      ],
+      "title_en": "Zina teases Khalti Janet about defending her guest",
+      "title_fr": "Zina taquine tante Janet à propos de sa protégée"
+    },
+    {
+      "characters": [
+        "Patient",
+        "Dalenda",
+        "Slimen"
+      ],
+      "end_sec": 60,
+      "location": "Slimen's clinic (cabinet)",
+      "start_sec": 9,
+      "summary_en": "Si Taieb (Foufa's husband) waits secretly at Slimen's clinic and asks Dalenda not to tell anyone he is there. Slimen arrives exhausted and with a headache, welcomes Si Taieb into his office, asks Dalenda for strong black coffee, and tells her to have Sboui (\"l'hippopotamus\") buy croissants, juice, and bring headache medicine from home.",
+      "summary_fr": "Si Taïeb (le mari de Foufa) attend discrètement au cabinet de Slimen et demande à Dalenda de ne prévenir personne de sa présence. Slimen arrive fatigué et avec mal à la tête, accueille Si Taïeb dans son bureau, et demande à Dalenda du café noir fort ainsi que des croissants, du jus et un médicament contre le mal de tête que Sboui devra apporter.",
+      "tags": [
+        "Slimen",
+        "Dalenda",
+        "Si Taieb",
+        "سي الطيب",
+        "cabinet",
+        "docteur",
+        "mademoiselle",
+        "l'hippopotamus",
+        "croissant",
+        "headache medicine",
+        "دواء الراس",
+        "قهوة كحلة",
+        "عيادة سليمان"
+      ],
+      "title_en": "Si Taieb visits Slimen's clinic secretly while Slimen has a headache",
+      "title_fr": "Si Taïeb rend une visite secrète au cabinet de Slimen"
+    },
+    {
+      "characters": [
+        "Zina",
+        "Kalthoum",
+        "Guest"
+      ],
+      "end_sec": 298,
+      "location": "Slimen's house (dining/living room)",
+      "start_sec": 60,
+      "summary_en": "At Slimen's house, Zina instructs Kalthoum about the juice and breakfast while Foufa wakes up groggy and distraught after dreaming of her husband Taieb with another woman. To cheer her up, Zina quotes Nicole Kidman and plans a day of shopping, cinema, dinner in Hammamet, and clubbing, before Foufa breaks down crying and rants about marital infidelity and her domineering mother-in-law who forced a 25-year construction loan on Taieb. Foufa warns Zina not to trust her own mother-in-law Fadhila, comparing their situation to Azza's and advising her to move out, while Zina jokes about moving back above her parents' house.",
+      "summary_fr": "Chez Slimen, Zina donne des instructions à Kalthoum pour le jus et le petit-déjeuner pendant que Foufa se réveille sonnée après avoir rêvé de son mari Taïeb avec une autre femme. Pour lui remonter le moral, Zina cite Nicole Kidman et imagine une journée de shopping, cinéma, dîner à Hammamet et sortie en boîte, avant que Foufa ne fonde en larmes contre l'infidélité et sa belle-mère qui a imposé un prêt de 25 ans à son fils. Foufa met Zina en garde contre sa belle-mère Fadhila en évoquant le cas d'Azza et lui conseille de déménager.",
+      "tags": [
+        "Zina",
+        "Kalthoum",
+        "Foufa",
+        "فوفة",
+        "كلثوم",
+        "زينب",
+        "Nicole Kidman",
+        "Tom Cruise",
+        "Hammamet",
+        "الحمامات",
+        "mother-in-law",
+        "حماة",
+        "خيانة زوجية",
+        "25 year loan",
+        "عزة",
+        "خالتي جنات"
+      ],
+      "title_en": "Foufa wakes up at Zina's house and vents about infidelity and her mother-in-law",
+      "title_fr": "Foufa se réveille chez Zina et se plaint de l'infidélité et de sa belle-mère"
+    },
+    {
+      "characters": [
+        "Sboui",
+        "Dalenda"
+      ],
+      "end_sec": 322,
+      "location": "Slimen's clinic (reception)",
+      "start_sec": 298,
+      "summary_en": "Sboui arrives late at the clinic after running an errand for Bouchikha, and Dalenda scolds him for disappearing all morning. She hands him ten dinars to buy four croissants and juice for Slimen and Si Taieb (Foufa's husband), and tells him to hurry home to fetch Slimen's headache medicine.",
+      "summary_fr": "Sboui arrive tard au cabinet après une course chez Bouchikha, et Dalenda le gronde d'avoir disparu toute la matinée. Elle lui donne dix dinars pour acheter quatre croissants et du jus pour Slimen et Si Taïeb (le mari de Foufa), et l'envoie chercher le médicament contre le mal de tête de Slimen à la maison.",
+      "tags": [
+        "Sboui",
+        "Dalenda",
+        "السبوعي",
+        "ددو",
+        "دلندة",
+        "croissant",
+        "jus",
+        "دواء الراس",
+        "Si Taieb",
+        "Bouchikha",
+        "errand",
+        "clinic reception"
+      ],
+      "title_en": "Dalenda scolds Sboui and sends him for breakfast and headache medicine",
+      "title_fr": "Dalenda réprimande Sboui et l'envoie chercher le petit-déjeuner et un médicament"
+    },
+    {
+      "characters": [
+        "Sboui",
+        "Zina",
+        "Fatma",
+        "Guest"
+      ],
+      "end_sec": 360,
+      "location": "Slimen's house",
+      "start_sec": 322,
+      "summary_en": "Sboui comes to Slimen's house to pick up Slimen's headache medicine from Zina and tries to avoid answering Zina's probing questions. When Fatma calls out for Auntie Foufa, Foufa appears, asks about Slimen, and is shocked to hear from Sboui that her husband Taieb is actually in Slimen's office—suspecting he went to brag about the woman he met in Ennasr.",
+      "summary_fr": "Sboui passe chez Slimen récupérer le médicament contre le mal de tête auprès de Zina et élude ses questions. Lorsque Fatma appelle tante Foufa, celle-ci sort, demande des nouvelles de Slimen et reste sous le choc en apprenant de Sboui que son mari Taïeb est dans le bureau de Slimen, soupçonnant qu'il est allé se vanter de sa rencontre à Ennasr.",
+      "tags": [
+        "Sboui",
+        "Zina",
+        "Fatma",
+        "Foufa",
+        "السبوعي",
+        "زينب",
+        "فاطمة",
+        "فوفة",
+        "سي الطيب",
+        "Ennasr",
+        "حي النصر",
+        "دواء الراس",
+        "bureau",
+        "شخطورة"
+      ],
+      "title_en": "Sboui fetches medicine and accidentally reveals Taieb is with Slimen",
+      "title_fr": "Sboui récupère le médicament et révèle par mégarde que Taïeb est avec Slimen"
+    }
+  ]
+}

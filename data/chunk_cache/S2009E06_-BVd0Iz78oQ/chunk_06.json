@@ -1,0 +1,113 @@
+{
+  "lines": [
+    {
+      "end_sec": 5,
+      "speaker": "Azza",
+      "start_sec": 2,
+      "text": "إينا الدندوكة للا ددو؟"
+    },
+    {
+      "end_sec": 11,
+      "speaker": "Slimen",
+      "start_sec": 5,
+      "text": "يا سبوعي اخرج عليّ يا سبوعي! لا توّا نرميك في برميل ماء سخون ونسمطك!"
+    },
+    {
+      "end_sec": 15,
+      "speaker": "Sboui",
+      "start_sec": 11,
+      "text": "سيدي خويا أنا جيت في حمايتك! هارب من عزوزتي!"
+    },
+    {
+      "end_sec": 23,
+      "speaker": "Slimen",
+      "start_sec": 15,
+      "text": "آه شنوّة؟ في حمايتي؟ وشنيّة حكاية تسكير الباب اللي حكيتها لـ madame لمياء؟"
+    },
+    {
+      "end_sec": 34,
+      "speaker": "Sboui",
+      "start_sec": 23,
+      "text": "إيه، راهي زادتني قالت لي الكاتبة ويني، قلت لها الكاتبة بحذا الـ docteur داخل في الـ bureau سكرت عليهم وخليتهم راس ع راس!"
+    },
+    {
+      "end_sec": 38,
+      "speaker": "Slimen",
+      "start_sec": 34,
+      "text": "شنوّة؟ زادة؟ آجا هوني!"
+    },
+    {
+      "end_sec": 45,
+      "speaker": "Sboui",
+      "start_sec": 38,
+      "text": "أييي! أييي! أمان سيدي خويا! إش بش تعمل لي؟"
+    },
+    {
+      "end_sec": 54,
+      "speaker": "Slimen",
+      "start_sec": 45,
+      "text": "قدرة الله السميع العليم، ما تخرج من هوني كان بـ influenza الدندوك!"
+    },
+    {
+      "end_sec": 61,
+      "speaker": "Sboui",
+      "start_sec": 54,
+      "text": "سيدي خويا يعيشك اطلب لي أمّي!"
+    }
+  ],
+  "scenes": [
+    {
+      "characters": [
+        "Azza",
+        "Slimen",
+        "Sboui"
+      ],
+      "end_sec": 62,
+      "location": "Slimen's clinic office (Cabinet de Slimen)",
+      "start_sec": 0,
+      "summary_en": "Azza angrily calls out to Dalenda (Lella Dedou) outside before Sboui bursts into Slimen's clinic office begging for protection from Azza (\"Azouzti\"). Slimen threatens to throw Sboui in a barrel of hot water and scald him like a turkey, then interrogates him about the locked-door rumor he told Madame Lamia. When Sboui confesses he also told Azza that Slimen and the secretary were alone together inside the office, Slimen grabs him, vows he will leave with \"turkey flu\" (influenza el dandouk), and leaves Sboui crying and begging Slimen to call their mother.",
+      "summary_fr": "Azza interpelle Dalenda (Lella Dedou) dehors juste avant que Sboui ne fasse irruption dans le cabinet de Slimen pour demander protection contre Azza. Slimen menace de plonger Sboui dans un tonneau d'eau chaude pour le plumer comme un dindon, puis lui demande des comptes sur l'histoire de la porte fermée racontée à Madame Lamia. Sboui avoue avoir dit que le docteur et sa secrétaire étaient enfermés tête-à-tête dans le bureau, ce qui rend Slimen furieux : il attrape Sboui en jurant qu'il ne sortira pas sans la grippe du dindon, tandis que Sboui pleure et supplie qu'on appelle sa mère.",
+      "tags": [
+        "Choufli Hal",
+        "Slimen",
+        "Sboui",
+        "Azza",
+        "clinic office",
+        "turkey flu",
+        "dandouk",
+        "locked door rumor",
+        "cabinet médical",
+        "grippe du dindon",
+        "سليمان والسبوعي",
+        "شوفلي حل",
+        "إنفلونزا الدندوك",
+        "sidi khouya",
+        "el dandouk"
+      ],
+      "title_en": "Sboui hides from Azza and faces Slimen's wrath over the office rumor",
+      "title_fr": "Sboui fuit Azza et subit la colère de Slimen au cabinet"
+    },
+    {
+      "characters": [],
+      "end_sec": 124,
+      "location": "Closing Credits / Theme Song",
+      "start_sec": 62,
+      "summary_en": "The episode concludes as the iconic upbeat Choufli Hal closing theme song plays over the end credits.",
+      "summary_fr": "L'épisode se termine sur le générique de fin avec la célèbre chanson thème de Choufli Hal.",
+      "tags": [
+        "Choufli Hal",
+        "outro theme song",
+        "closing credits",
+        "Tunisian sitcom music",
+        "générique de fin",
+        "chanson Choufli Hal",
+        "شوفلي حل",
+        "جينيريك النهاية",
+        "أغنية شوفلي حل",
+        "choufli hal generique"
+      ],
+      "title_en": "Choufli Hal closing theme song and end credits",
+      "title_fr": "Générique de fin et chanson thème de Choufli Hal"
+    }
+  ]
+}
