@@ -1,0 +1,148 @@
+<!doctype html><html><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><style>body{margin:0}[hidden]{display:none!important}</style></head><body><title>Choufli Hal AI</title>
+<meta name="claude:search" content="Phone app prototype in Tunisian Derja. Describe a half-remembered Choufli Hal scene to find the episode and timestamp, or answer a daily quiz question and keep a streak.">
+<meta name="claude:viewport-fit-sides" content="cover">
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+/* one column, phone first; single dark look from the approved sketch */
+:root{--bg:#0F1B2D;--card:#1C2D48;--line:#3A4D6E;--ink:#F5F7FA;--soft:#B8C4D6;--amber:#FFB238;color-scheme:dark}
+body{background:var(--bg);color:var(--ink);font-family:Cairo,system-ui,sans-serif;font-size:16px}
+main{max-width:440px;margin:0 auto;padding-block:20px 40px;padding-left:max(20px,env(safe-area-inset-left,0px));padding-right:max(20px,env(safe-area-inset-right,0px));display:flex;flex-direction:column;gap:16px}
+section{display:flex;flex-direction:column;gap:16px}
+header{display:flex;justify-content:space-between;align-items:center}
+.logo{font-size:28px;font-weight:800;color:var(--amber)}
+button,.btn{font-family:inherit;font-size:15px;font-weight:600;min-height:46px;padding:0 18px;border-radius:24px;border:1px solid var(--line);background:transparent;color:var(--ink);cursor:pointer;text-decoration:none;display:inline-flex;align-items:center;justify-content:center;box-sizing:border-box}
+.primary{background:var(--amber);border-color:var(--amber);color:var(--bg);font-weight:800}
+button:focus-visible,a:focus-visible,textarea:focus-visible{outline:3px solid var(--amber);outline-offset:2px}
+h1{font-size:32px;line-height:1.4;margin:12px 0 0;font-weight:800}
+h2{font-size:23px;line-height:1.6;margin:0}
+.soft{color:var(--soft);font-size:14px}
+form{background:var(--ink);border-radius:24px;padding:16px;display:flex;flex-direction:column;gap:12px}
+textarea{border:0;background:transparent;resize:none;font:inherit;font-size:18px;color:var(--bg);min-height:76px}
+textarea::placeholder{color:#56657C}
+.row{display:flex;gap:10px;flex-wrap:wrap}
+.row>.grow{flex:1;min-width:0}
+article{background:var(--card);border-radius:20px;padding:16px;display:flex;flex-direction:column;gap:8px}
+article:first-child{background:var(--ink);color:var(--bg)}
+article:first-child .soft{color:#46566F}
+article:first-child button,article:first-child .btn:not(.primary){color:var(--bg);border-color:#9AA8BE}
+article h3{margin:0;font-size:17px;line-height:1.5}
+article p{margin:0;font-size:14px}
+.fr{direction:ltr;text-align:left}
+.opt{width:100%;min-height:60px;border-width:2px;border-radius:18px;background:var(--card);font-size:17px}
+.opt.right{border-color:var(--amber);background:#2B4470}
+.opt.wrong{border-color:#E57373}
+.opt:disabled{cursor:default;color:var(--ink)}
+</style>
+<main dir="rtl" lang="ar">
+<header><div class="logo" dir="ltr">Choufli Hal AI</div><button id="nav" type="button">لعبة اليوم</button></header>
+
+<section id="search">
+<h1>تتفكّر اللقطة<br>وما تتفكّرش الحلقة؟</h1>
+<div class="soft">احكيها بالدارجة، en français ولا بالعربيزي</div>
+<form id="f">
+<textarea id="q" aria-label="وصّف اللقطة" placeholder="مثلا: الباجي ينظّم عرس فوق السطح"></textarea>
+<button class="primary" id="go">لوّج على اللقطة</button>
+</form>
+<div class="row" id="chips"></div>
+<div class="soft" id="status" role="status">نحضّر في المشاهد…</div>
+<div id="results" style="display:flex;flex-direction:column;gap:12px"></div>
+</section>
+
+<section id="game" hidden>
+<div class="row" style="justify-content:space-between"><span style="color:var(--amber);font-weight:800">سؤال اليوم</span><span class="soft" id="streak"></span></div>
+<h2 id="question"></h2>
+<div id="opts" style="display:flex;flex-direction:column;gap:12px"></div>
+<article id="after" hidden><h3 id="verdict"></h3><p id="source"></p><div class="row"><a class="btn primary grow" id="watch" target="_blank" rel="noopener">تفرّج في المشهد</a></div></article>
+<a class="btn primary" id="challenge" target="_blank" rel="noopener">تحدّى أصحابك في WhatsApp</a>
+<button type="button" id="copyc">انسخ التحدّي</button>
+<div class="soft">سؤال جديد كل يوم</div>
+</section>
+<div class="soft">تطبيق غير رسمي. العناوين والملخصات مولّدة بالذكاء الاصطناعي وتنجّم تغلط.</div>
+</main>
+<script>
+const $=id=>document.getElementById(id);
+const norm=s=>(s||'').normalize('NFKD').replace(/[\u0300-\u036f\u064B-\u065F\u0670\u0640]/g,'').replace(/[أإآٱ]/g,'ا').replace(/ى/g,'ي').replace(/ة/g,'ه').replace(/ؤ/g,'و').replace(/ئ/g,'ي').toLowerCase();
+const STOP=new Set('the a an at of in on to and for with is his her le la les de des du un une et a au aux en sur se que qui chez في على من الي اللي متاع مع و يا ما هو هي كي باش'.split(' '));
+const words=s=>(norm(s).match(/[\p{L}\p{N}]+/gu)||[]).filter(w=>w.length>1&&!STOP.has(w)).map(w=>{if(/^ال.{3,}/.test(w))w=w.slice(2);if(/^[a-z]{4,}s$/.test(w))w=w.slice(0,-1);return w});
+let docs=null,df=new Map(),syn=new Map(),avg=1;
+async function load(){
+ try{
+  const [rows,groups]=await Promise.all(['scenes.json','groups.json'].map(u=>fetch(u).then(r=>{if(!r.ok)throw 0;return r.json()})));
+  for(const g of groups){const all=[...new Set(g.flatMap(words))];for(const term of g){const w=words(term);if(w.length===1){const s=syn.get(w[0])||new Set();all.forEach(x=>s.add(x));syn.set(w[0],s)}}}
+  docs=rows.map(r=>{const tf=new Map();let len=0;[[r[3],3],[r[4],1],[r[5],1],[r[6],1],[r[7],1]].forEach(([t,wt])=>words(t).forEach(w=>{tf.set(w,(tf.get(w)||0)+wt);len+=wt}));for(const w of tf.keys())df.set(w,(df.get(w)||0)+1);return{r,tf,len}});
+  avg=docs.reduce((a,d)=>a+d.len,0)/docs.length;
+  $('status').textContent=docs.length+' مشهد جاهزين';
+ }catch(e){$('status').textContent='ما تحمّلتش المشاهد. عاود حلّ الصفحة.'}
+}
+/* BM25 where each query word counts once, through its best synonym */
+function search(q,extra){
+ const groups=words(q).map(w=>[[w,1],...[...(syn.get(w)||[])].filter(x=>x!==w).map(x=>[x,.7])]);
+ const ex=words(extra).map(w=>[[w,.8]]);
+ const out=[];
+ for(const d of docs){let score=0,hit=0;
+  for(const g of groups.concat(ex)){let best=0;for(const [w,m] of g){const f=d.tf.get(w);if(!f)continue;const n=df.get(w);const s=m*Math.log(1+(docs.length-n+.5)/(n+.5))*f*2.2/(f+1.2*(.25+.75*d.len/avg));if(s>best)best=s}if(best){score+=best;hit++}}
+  if(hit)out.push([score*(.4+hit/(groups.length+ex.length||1)),d.r]);
+ }
+ return out.sort((a,b)=>b[0]-a[0]).slice(0,5).map(x=>x[1]);
+}
+const url=(v,t)=>'https://youtu.be/'+encodeURIComponent(v)+'?t='+t;
+const time=t=>Math.floor(t/60)+':'+String(t%60).padStart(2,'0');
+const where=c=>c.startsWith('SP')?'حلقة خاصة':'موسم '+c.slice(1,5)+' · الحلقة '+Number(c.slice(6));
+function el(tag,text,cls){const e=document.createElement(tag);if(text)e.textContent=text;if(cls)e.className=cls;return e}
+async function copy(text,btn){try{await navigator.clipboard.writeText(text);btn.textContent='تنسخ'}catch(e){btn.textContent=text;btn.style.userSelect='text'}}
+function show(list){
+ $('results').replaceChildren(...list.map(r=>{const a=el('article');
+  a.append(el('div',where(r[0])+' · '+time(r[2]),'soft'),el('h3',r[3],'fr'),el('p',r[4]+(r[4].length>=220?'…':''),'fr'));
+  const row=el('div','','row'),w=el('a','تفرّج','btn primary grow'),c=el('button','انسخ الرابط','grow');
+  w.href=url(r[1],r[2]);w.target='_blank';w.rel='noopener';c.type='button';c.onclick=()=>copy(url(r[1],r[2]),c);
+  row.append(w,c);a.append(row);return a}));
+}
+async function doSearch(){
+ const q=$('q').value.trim();if(!q){$('q').focus();return}
+ if(!docs){$('status').textContent='استنّى شوية، المشاهد مازالت تتحمّل';return}
+ const found=search(q,'');show(found);$('status').scrollIntoView({block:'start'});
+ $('status').textContent=found.length?'أقرب المشاهد':'ما لقيت شي. زيد اسم شخصية ولا حاجة في المشهد.';
+}
+$('f').onsubmit=e=>{e.preventDefault();doSearch()};
+['عرس فوق السطح','تركيب الألارم','كوش التوأم'].forEach(t=>{const b=el('button',t);b.type='button';b.onclick=()=>{$('q').value=t;doSearch()};$('chips').append(b)});
+
+/* question, options (first is correct), episode, video, second */
+const Q=[
+['الباجي ركّب الألارم عند سليمان. شنوّة حطّ كود؟',['تاريخ عرس سليمان وزينة','عيد ميلاد زينة','نومرو العيادة'],'S2008E04','5Pk6Cz-EYy8',1662],
+['علاش الباجي ولّى اسمو «ماتريكس»؟',['كسّر كود Canal+ و TPS','تفرّج في الفيلم عشرة مرات','يلبس ديما لونات كحل'],'S2005E08','c3oXrqsMHQY',70],
+['الباجي اقترح على جنات مشروع. شنوّة هو؟',['كراء السطح للأعراس','تحلّ حانوت قهوة','تبيع الدار'],'S2006E07','0CP3ZwwZ-r0',161],
+['قدّاش قال الباجي تنجّم تاخو جنات في الليلة الوحدة من السطح؟',['على الأقل 500 دينار','50 دينار','2000 دينار'],'S2006E07','0CP3ZwwZ-r0',161],
+['كيفاش وفى العرس اللي فوق السطح مع البلدية؟',['خطية على خاطر ما فمّاش رخصة','البلدية باركت وتعشّات','تأجّل العرس بجمعة'],'S2006E07','0CP3ZwwZ-r0',1911],
+['سليمان علّى في سوم الكونسولتاسيون. ولّات بقدّاش؟',['35 دينار','20 دينار','60 دينار'],'S2007E12','qwaOhcoinvg',1440],
+['بشنوّة الباجي أقنع صبوعي باش يمشي يقضيلو قضية؟',['حلقوم','50 دينار','كسكسي'],'S2006E27','KuOUiBS4qBk',720],
+['سليمان اخترع اسم لحالة طبية. شنوّة؟',['Le syndrome de Sboui','Le complexe de Beji','La crise de Janet'],'S2009E12','CMQ9lXKlTFw',720],
+['شنوّة أسامي توأم صبوعي وعزة؟',['عمران وصبرة','أماني وفاطمة','حسام ووداد'],'S2008E03','zyXyinffou8',1469],
+['قدّاش عرض سليمان على صبوعي زيادة في الجمعة؟',['9995 مليم','10 دنانير','50 دينار'],'S2008E03','zyXyinffou8',1469],
+['الباجي ركّب ضو الريفيون. سليمان شبّهو بشنوّة؟',['الشانزيليزيه','شارع الحبيب بورقيبة','سيرك'],'S2005E21','KLedwnt5DaA',2082],
+['الضو خرّف في الدار الجديدة. كلثوم قالت الدار…',['مسكونة','غالية برشا','صغيرة'],'S2008E02','enN5BsGBA-w',1413],
+['عزة غضبت على صبوعي على خاطر شرا الكوش…',['بالوحدة من عند صاحبو','بالكريدي من الفرمسية','بالقياس الغالط'],'S2008E10','QRdSBD4o6xE',362]
+];
+const day=Math.floor(Date.parse(new Intl.DateTimeFormat('en-CA',{timeZone:'Africa/Tunis'}).format(new Date()))/864e5);
+const [text,opts,code,vid,sec]=Q[day%Q.length];
+let mem={};try{mem=JSON.parse(localStorage.getItem('chouflihalai')||'{}')||{}}catch(e){}
+const order=[0,1,2].sort((a,b)=>((a+day)%3)-((b+day)%3));
+function streak(){const n=(mem.day===day||mem.day===day-1)?mem.streak||0:0;$('streak').textContent='سلسلة: '+n+(n===1?' يوم':' أيام')}
+function reveal(p){
+ [...$('opts').children].forEach((b,i)=>{b.disabled=true;if(order[i]===0)b.classList.add('right');else if(order[i]===p)b.classList.add('wrong')});
+ $('verdict').textContent=p===0?'صحيح! برافو':'لا، موش هكّا';$('source').textContent=where(code);$('watch').href=url(vid,sec);$('after').hidden=false;
+}
+$('question').textContent=text;
+order.forEach(i=>{const b=el('button',opts[i],'opt');b.type='button';b.onclick=()=>{
+ mem={day,pick:i,streak:i===0?(mem.day===day-1?(mem.streak||0)+1:1):0};
+ try{localStorage.setItem('chouflihalai',JSON.stringify(mem))}catch(e){}
+ reveal(i);streak();share()};$('opts').append(b)});
+const msg=()=>'سؤال اليوم في Choufli Hal AI: '+text+(mem.day===day?(mem.pick===0?' أنا جبتها صحيحة، وإنت؟':' أنا غلطت، جرّب إنت.'):' تعرفها؟');
+function share(){$('challenge').href='https://wa.me/?text='+encodeURIComponent(msg())}
+$('copyc').onclick=()=>copy(msg(),$('copyc'));
+if(mem.day===day)reveal(mem.pick);
+streak();share();
+function route(){const g=location.hash==='#game';$('game').hidden=!g;$('search').hidden=g;$('nav').textContent=g?'البحث':'لعبة اليوم'}
+$('nav').onclick=()=>{location.hash=location.hash==='#game'?'search':'game'};
+addEventListener('hashchange',route);route();load();
+</script>
+</body></html>

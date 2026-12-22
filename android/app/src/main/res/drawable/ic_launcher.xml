@@ -1,0 +1,4 @@
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <item><shape><solid android:color="#0F1B2D"/><size android:width="48dp" android:height="48dp"/></shape></item>
+    <item android:drawable="@drawable/ic_fg"/>
+</layer-list>
