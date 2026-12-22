@@ -1,0 +1,19 @@
+{
+  "name": "choufli-hal-search",
+  "displayName": "Choufli Hal Transcript Search",
+  "version": "1.0.0",
+  "description": "Search verified Tunisian-dialect transcripts for 135 episodes of Choufli Hal (2005-2009) locally with zero dependencies.",
+  "author": {
+    "name": "Hamza Rhibi"
+  },
+  "repository": "https://github.com/Sigm0oid/chouflihal-rag",
+  "license": "MIT",
+  "mcpServers": {
+    "choufli-hal": {
+      "command": "python3",
+      "args": [
+        "${CLAUDE_PLUGIN_ROOT}/skills/choufli-hal-search/scripts/choufli_mcp.py"
+      ]
+    }
+  }
+}

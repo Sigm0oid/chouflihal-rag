@@ -1,0 +1,13 @@
+{
+  "name": "choufli-hal-search",
+  "version": "1.0.0",
+  "description": "Search verified Tunisian-dialect transcripts for 135 episodes of Choufli Hal (2005-2009) locally with zero dependencies.",
+  "mcpServers": {
+    "choufli-hal": {
+      "command": "python3",
+      "args": [
+        "${extensionPath}/skills/choufli-hal-search/scripts/choufli_mcp.py"
+      ]
+    }
+  }
+}

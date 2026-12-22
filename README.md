@@ -27,6 +27,7 @@ $ python3 choufli_rag.py search "baji working as electrician at slimen new villa
 
 ## Contents
 
+- [Install as an AI Agent Skill or MCP](#install-as-an-ai-agent-skill-or-mcp)
 - [Quick start](#quick-start)
 - [Example searches](#example-searches)
 - [CLI reference](#cli-reference)
@@ -41,12 +42,58 @@ $ python3 choufli_rag.py search "baji working as electrician at slimen new villa
 
 ---
 
+## Install as an AI Agent Skill or MCP
+
+Zero external Python dependencies (pure Python 3.10+ stdlib only — no `pip install`, no server,
+runs 100% locally).
+
+**Claude Code, Gemini CLI, Kimi Code, Codex CLI, Cursor (Agent Skill)**
+
+```bash
+npx skills add Sigm0oid/chouflihal-rag -g
+```
+
+On first use, the skill automatically downloads the ~5 MB verified transcript archive into
+`~/.cache/choufli-rag/` and builds the local index once (~20 s). Every search after that runs
+offline in milliseconds.
+
+**Gemini CLI (Extension: Skill + Local MCP)**
+
+```bash
+gemini extensions install https://github.com/Sigm0oid/chouflihal-rag
+```
+
+**Claude Desktop (One-click Local MCP Bundle)**
+
+Download `choufli-hal.mcpb` from [GitHub Releases](https://github.com/Sigm0oid/chouflihal-rag/releases)
+and drag-and-drop it into **Claude Desktop → Settings → Extensions**. The bundle includes the
+compressed transcripts (~5 MB), so it works offline with zero extra setup.
+
+**Claude Custom Skills (Offline ZIP)**
+
+Download `choufli-hal-search-skill.zip` (~5 MB) from [GitHub Releases](https://github.com/Sigm0oid/chouflihal-rag/releases)
+to upload as a custom skill or unzip into `~/.claude/skills/` or `~/.gemini/skills/`.
+
+**Manual local MCP config** (any stdio MCP client)
+
+```json
+{
+  "mcpServers": {
+    "choufli-hal": {
+      "command": "python3",
+      "args": ["/path/to/chouflihal-rag/skills/choufli-hal-search/scripts/choufli_mcp.py"]
+    }
+  }
+}
+```
+
+---
+
 ## Quick start
 
 ```bash
 git clone https://github.com/Sigm0oid/chouflihal-rag.git
 cd chouflihal-rag
-pip install -r requirements.txt            # only numpy
 
 python3 choufli_rag.py search "Beji installs the alarm code"     # first run builds the index (~20 s)
 python3 choufli_rag.py transcript S2008E04 --start 27:30 --end 29:30
@@ -133,12 +180,19 @@ Together they have 293 entries: 135 unique available episodes, 58 private/delete
 ## Repository layout
 
 ```
-choufli_rag.py                 CLI: search / transcript / clip / episodes / stats / build
-requirements.txt
-.agents/skills/choufli-hal-search/SKILL.md   Antigravity agent skill (auto-discovered)
+choufli_rag.py                 Root CLI wrapper -> skills/choufli-hal-search/scripts/choufli_rag.py
+gemini-extension.json          Gemini CLI extension manifest (Skill + local stdio MCP)
+.claude-plugin/plugin.json     Claude Code plugin manifest (Skill + local stdio MCP)
+mcpb/manifest.json             Claude Desktop MCP Bundle (.mcpb) manifest
+skills/choufli-hal-search/
+  SKILL.md                     Cross-agent skill (Claude Code, Gemini CLI, Kimi, Codex, Cursor)
+  scripts/
+    choufli_rag.py             Zero-dependency CLI & library (auto-caches index)
+    choufli_mcp.py             Zero-dependency stdio MCP server
+    build_rag_index.py         verified JSON/tar.gz -> SQLite (FTS5) + stdlib CSC TF-IDF
+    choufli_hal_domain.py      characters, Arabic/Arabizi aliases, EN/FR/Tunisian concept expansions
 scripts/
-  choufli_hal_domain.py        characters, Arabic/Arabizi aliases, EN/FR/Tunisian concept expansions
-  build_rag_index.py           data/verified -> SQLite (FTS5) + TF-IDF + MD/SRT exports
+  package_release.py           Builds dist/{verified.tar.gz, choufli-hal-search-skill.zip, choufli-hal.mcpb}
   parse_manifest.py            merges all playlist dumps -> data/manifest.json
   download_transcripts.py      YouTube Arabic auto-captions (json3)
   parse_raw_transcripts.py     json3 -> data/parsed
@@ -161,7 +215,7 @@ data/
 **Not committed** (see `.gitignore`):
 - `data/audio*`: about 1.7 GB of audio, which can be downloaded again.
 - `data/videos/`, `clips/` and `bin/`.
-- The derived index, `data/choufli_hal_rag.db` (about 130 MB, over GitHub's 100 MB per-file limit) and `data/scene_tfidf.npz`. Any command rebuilds them automatically.
+- The derived index, `data/choufli_hal_rag.db` (about 120 MB, over GitHub's 100 MB per-file limit) and `data/scene_tfidf.bin`. Any command rebuilds them automatically.
 
 ## Episode JSON schema
 
@@ -247,9 +301,11 @@ The CLI picks up `bin/yt-dlp` and `bin/deno` (`--js-runtimes deno:bin/deno`) aut
 
 ## Using it from an AI agent
 
-When you open this repo in Antigravity, the skill `.agents/skills/choufli-hal-search` is discovered automatically.
-Ask *"find the scene where Beji installs the alarm at Slimen's villa and cut it"* and the agent runs
-search → transcript → clip. Other agents or tools can call `python3 choufli_rag.py search "<q>" --json`.
+See [Install as an AI Agent Skill or MCP](#install-as-an-ai-agent-skill-or-mcp) above. Ask
+*"find the scene where Beji installs the alarm at Slimen's villa"* and the agent runs
+search → transcript (and optionally `clip` when running locally with `yt-dlp`/`ffmpeg`).
+Other tools can call `python3 choufli_rag.py search "<q>" --json` or connect to
+`skills/choufli-hal-search/scripts/choufli_mcp.py` over stdio MCP.
 
 ## Known limitations
 

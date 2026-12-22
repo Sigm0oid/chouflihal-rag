@@ -4,11 +4,17 @@ data/audio_chunks/
 data/videos/
 clips/
 
-# --- Derived index (rebuilt in ~15s from data/verified by `python3 choufli_rag.py build`) ---
-# The SQLite DB is ~95 MB (too close to GitHub's 100 MB per-file limit).
+# --- Derived index (rebuilt in ~15-25s from data/verified by `python3 choufli_rag.py build`) ---
+# The SQLite DB is ~120 MB (over GitHub's 100 MB per-file limit).
 data/choufli_hal_rag.db
 data/choufli_hal_rag.db-journal
+data/choufli_hal_rag.db-wal
+data/choufli_hal_rag.db-shm
+data/scene_tfidf.bin
 data/scene_tfidf.npz
+
+# --- Built release artifacts ---
+dist/
 
 # --- Local tool binaries (yt-dlp standalone + deno; see README) ---
 bin/

@@ -1,0 +1,51 @@
+{
+  "manifest_version": "0.3",
+  "name": "choufli-hal-search",
+  "display_name": "Choufli Hal Transcript Search",
+  "version": "1.0.0",
+  "description": "Search verified Tunisian-dialect transcripts for 135 episodes of Choufli Hal (2005-2009) locally with zero dependencies.",
+  "long_description": "Local, offline, zero-dependency MCP server over verified Tunisian Darija + French transcripts for 135 episodes of Choufli Hal (2005-2009 + New Year special). Search by character, scene, quote, or moment in English, French, Tunisian Arabic, or Arabizi and get exact YouTube ?t= links and transcripts.",
+  "author": {
+    "name": "Hamza Rhibi",
+    "url": "https://github.com/Sigm0oid/chouflihal-rag"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Sigm0oid/chouflihal-rag"
+  },
+  "license": "MIT",
+  "server": {
+    "type": "python",
+    "entry_point": "scripts/choufli_mcp.py",
+    "mcp_config": {
+      "command": "python3",
+      "args": [
+        "${__dirname}/scripts/choufli_mcp.py"
+      ]
+    }
+  },
+  "tools": [
+    {
+      "name": "search_scenes",
+      "description": "Search Choufli Hal episodes by moment, character, object, or quote in EN/FR/Arabic/Arabizi."
+    },
+    {
+      "name": "get_transcript",
+      "description": "Get verified Tunisian + French transcript lines for an episode or timestamp range."
+    },
+    {
+      "name": "list_episodes",
+      "description": "List indexed episodes with durations, scene/line counts, and YouTube URLs."
+    },
+    {
+      "name": "get_rag_stats",
+      "description": "Show database coverage statistics across all seasons."
+    }
+  ],
+  "compatibility": {
+    "platforms": ["darwin", "linux", "win32"],
+    "runtimes": {
+      "python": ">=3.10"
+    }
+  }
+}
