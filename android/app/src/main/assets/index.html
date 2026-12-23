@@ -1,11 +1,8 @@
 <!doctype html><html><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><style>body{margin:0}[hidden]{display:none!important}</style></head><body><title>Choufli Hal AI</title>
-<meta name="claude:search" content="Phone app prototype in Tunisian Derja. Describe a half-remembered Choufli Hal scene to find the episode and timestamp, or answer a daily quiz question and keep a streak.">
-<meta name="claude:viewport-fit-sides" content="cover">
-<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;800&display=swap" rel="stylesheet">
 <style>
 /* one column, phone first; single dark look from the approved sketch */
 :root{--bg:#0F1B2D;--card:#1C2D48;--line:#3A4D6E;--ink:#F5F7FA;--soft:#B8C4D6;--amber:#FFB238;color-scheme:dark}
-body{background:var(--bg);color:var(--ink);font-family:Cairo,system-ui,sans-serif;font-size:16px}
+body{background:var(--bg);color:var(--ink);font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;font-size:16px}
 main{max-width:440px;margin:0 auto;padding-block:20px 40px;padding-left:max(20px,env(safe-area-inset-left,0px));padding-right:max(20px,env(safe-area-inset-right,0px));display:flex;flex-direction:column;gap:16px}
 section{display:flex;flex-direction:column;gap:16px}
 header{display:flex;justify-content:space-between;align-items:center}
@@ -17,6 +14,7 @@ h1{font-size:32px;line-height:1.4;margin:12px 0 0;font-weight:800}
 h2{font-size:23px;line-height:1.6;margin:0}
 .soft{color:var(--soft);font-size:14px}
 form{background:var(--ink);border-radius:24px;padding:16px;display:flex;flex-direction:column;gap:12px}
+form button:not(.primary){color:var(--bg);border-color:#9AA8BE}
 textarea{border:0;background:transparent;resize:none;font:inherit;font-size:18px;color:var(--bg);min-height:76px}
 textarea::placeholder{color:#56657C}
 .row{display:flex;gap:10px;flex-wrap:wrap}
@@ -41,7 +39,7 @@ article p{margin:0;font-size:14px}
 <div class="soft">احكيها بالدارجة، en français ولا بالعربيزي</div>
 <form id="f">
 <textarea id="q" aria-label="وصّف اللقطة" placeholder="مثلا: الباجي ينظّم عرس فوق السطح"></textarea>
-<button class="primary" id="go">لوّج على اللقطة</button>
+<div class="row"><button class="primary grow" id="go">لوّج على اللقطة</button><button type="button" id="rand">لقطة عشوائية</button></div>
 </form>
 <div class="row" id="chips"></div>
 <div class="soft" id="status" role="status">نحضّر في المشاهد…</div>
@@ -104,6 +102,12 @@ async function doSearch(){
  $('status').textContent=found.length?'أقرب المشاهد':'ما لقيت شي. زيد اسم شخصية ولا حاجة في المشهد.';
 }
 $('f').onsubmit=e=>{e.preventDefault();doSearch()};
+$('rand').onclick=()=>{
+ if(!docs){$('status').textContent='استنّى شوية، المشاهد مازالت تتحمّل';return}
+ const pool=docs.filter(d=>d.r[3]||d.r[4]);
+ const pick=(pool.length?pool:docs)[Math.floor(Math.random()*(pool.length||docs.length))].r;
+ show([pick]);$('status').textContent='لقطة عشوائية — عاود إضغط للقطة أخرى';$('status').scrollIntoView({block:'start'});
+};
 ['عرس فوق السطح','تركيب الألارم','كوش التوأم'].forEach(t=>{const b=el('button',t);b.type='button';b.onclick=()=>{$('q').value=t;doSearch()};$('chips').append(b)});
 
 /* question, options (first is correct), episode, video, second */

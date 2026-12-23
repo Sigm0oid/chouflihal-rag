@@ -3,6 +3,8 @@ name: Android Debug APK
 on:
   workflow_dispatch:
   push:
+    branches:
+      - main
     paths:
       - 'android/**'
       - '.github/workflows/android-debug-apk.yml'
@@ -31,7 +33,7 @@ jobs:
       - name: Build debug APK
         run: gradle :app:assembleDebug
 
-      - name: Upload debug APK
+      - name: Upload debug APK artifact
         uses: actions/upload-artifact@v4
         with:
           name: chouflihal-debug-apk
