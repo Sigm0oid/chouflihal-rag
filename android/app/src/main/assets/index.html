@@ -158,6 +158,50 @@ article.scene-card.featured .bm-btn.saved{color:#B86E00;border-color:#FFB238;bac
 .scene-card h3{margin:0;font-size:17px;line-height:1.45}
 .scene-card p{margin:0;font-size:14px;line-height:1.55;opacity:.92}
 .fr{direction:ltr;text-align:left}
+.video-box{
+ position:relative;width:100%;aspect-ratio:16/9;
+ border-radius:14px;overflow:hidden;background:#08101C;
+ border:1px solid rgba(58,77,110,.5);
+}
+.video-box img{width:100%;height:100%;object-fit:cover;display:block}
+.video-box iframe{width:100%;height:100%;border:0;display:block;background:#000}
+.video-overlay{
+ position:absolute;inset:0;width:100%;height:100%;
+ padding:0;border:0;border-radius:0;
+ background:linear-gradient(to top,rgba(0,0,0,.65) 0%,rgba(0,0,0,.12) 55%,rgba(0,0,0,.22) 100%);
+ display:flex;align-items:center;justify-content:center;cursor:pointer;
+}
+.video-play{
+ width:56px;height:56px;border-radius:28px;
+ background:rgba(255,178,56,.94);color:var(--bg);
+ font-size:22px;font-weight:800;line-height:1;
+ display:flex;align-items:center;justify-content:center;
+ box-shadow:0 6px 20px rgba(0,0,0,.45);
+ padding-left:3px;
+}
+.video-time{
+ position:absolute;bottom:8px;left:8px;
+ background:rgba(9,17,29,.88);color:var(--ink);
+ font-size:12px;font-weight:800;padding:3px 8px;border-radius:8px;
+ direction:ltr;
+}
+.video-hint{
+ position:absolute;bottom:8px;right:8px;
+ background:rgba(9,17,29,.78);color:var(--amber);
+ font-size:11px;font-weight:700;padding:3px 8px;border-radius:8px;
+}
+.dialogue{
+ margin:0;padding:10px 12px;border-radius:12px;
+ border-right:3px solid var(--amber);
+ background:rgba(15,27,45,.45);
+ font-size:15px;line-height:1.65;
+ white-space:pre-line;direction:rtl;text-align:right;
+}
+article.scene-card.featured .dialogue{
+ background:rgba(15,27,45,.07);color:#1E293B;border-right-color:#D98A00;
+}
+.char-tags{font-size:12px;color:var(--soft);font-weight:600}
+article.scene-card.featured .char-tags{color:#475569}
 
 /* Quiz */
 .opt{
@@ -372,7 +416,7 @@ article.scene-card.featured .bm-btn.saved{color:#B86E00;border-color:#FFB238;bac
   </div>
 
   <div class="disclaimer">
-   تطبيق غير رسمي من إعداد معجبين بالسيتكوم التونسي <strong>شوفلي حل</strong>. العناوين والملخصات مولّدة بالذكاء الاصطناعي وتنجّم تغلط. التطبيق يخدم 100% بلا أنترنت للبحث والألعاب.
+   تطبيق غير رسمي من إعداد معجبين بالسيتكوم التونسي <strong>شوفلي حل</strong>. البحث والألعاب تخدم بلا أنترنت؛ معاينة الفيديو ومشغّل YouTube يحتاجوا أنترنت.
   </div>
  </section>
 </main>
@@ -510,6 +554,53 @@ const time=t=>Math.floor(t/60)+':'+String(t%60).padStart(2,'0');
 const where=c=>c.startsWith('SP')?'حلقة خاصة':'موسم '+c.slice(1,5)+' · الحلقة '+Number(c.slice(6));
 function el(tag,text,cls){const e=document.createElement(tag);if(text)e.textContent=text;if(cls)e.className=cls;return e}
 
+const CHAR_AR={Slimen:'سليمان',Sboui:'سبوعي',Zina:'زينة',Fadhila:'فضيلة',Janet:'جنات',Beji:'الباجي',Azza:'عزة',Dalenda:'دلندة',Amani:'أماني',Fatma:'فاطمة',Houssem:'حسام',Chokri:'شكري',Faouzi:'فوزي',Kalthoum:'كلثوم',Beya:'بية',Mouldi:'المولدي',Fraj:'فرج',Wided:'وداد',Fouchika:'فوشيكة'};
+const thumbUrl=v=>'https://i.ytimg.com/vi/'+encodeURIComponent(v)+'/hqdefault.jpg';
+const embedUrl=(v,t)=>'https://www.youtube-nocookie.com/embed/'+encodeURIComponent(v)+'?start='+Math.max(0,parseInt(t,10)||0)+'&autoplay=1&rel=0&playsinline=1';
+function arabicChars(str){
+ if(!str)return '';
+ const names=str.split(/\s+/).map(n=>CHAR_AR[n]).filter(Boolean);
+ return [...new Set(names)].slice(0,5).join(' · ');
+}
+let activePlayer=null;
+function stopActivePlayer(){
+ if(!activePlayer)return;
+ const {box,restore}=activePlayer;
+ activePlayer=null;
+ if(box&&box.isConnected&&restore)restore();
+}
+function mountPlayer(box,vid,sec,restore){
+ stopActivePlayer();
+ const f=document.createElement('iframe');
+ f.src=embedUrl(vid,sec);
+ f.title='مشهد من شوفلي حل';
+ f.allow='accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share';
+ f.allowFullscreen=true;
+ f.referrerPolicy='strict-origin-when-cross-origin';
+ box.replaceChildren(f);
+ activePlayer={box,restore};
+}
+function buildVideoBox(vid,sec){
+ const box=el('div','','video-box');
+ const drawThumb=()=>{
+  const img=document.createElement('img');
+  img.src=thumbUrl(vid);
+  img.alt='معاينة الفيديو عند '+time(sec);
+  img.loading='lazy';
+  const ov=el('button','','video-overlay');
+  ov.type='button';
+  ov.setAttribute('aria-label','تشغيل المشهد من '+time(sec));
+  const play=el('span','▶','video-play');
+  const tm=el('span',time(sec),'video-time');
+  const hint=el('span','شغّل من هنا','video-hint');
+  ov.append(play,tm,hint);
+  ov.onclick=()=>mountPlayer(box,vid,sec,drawThumb);
+  box.replaceChildren(img,ov);
+ };
+ drawThumb();
+ return box;
+}
+
 function toggleBookmark(r,btn){
  const k=sceneKey(r);
  const idx=savedScenes.findIndex(s=>sceneKey(s)===k);
@@ -519,7 +610,7 @@ function toggleBookmark(r,btn){
   toast('تمّت إزالة اللقطة من المفضلة');
   if(btn){btn.textContent='☆';btn.classList.remove('saved');btn.setAttribute('aria-label','حفظ اللقطة')}
  }else{
-  savedScenes.unshift(r.slice(0,8));
+  savedScenes.unshift(r.slice(0,9));
   writeJSON(SAVED_KEY,savedScenes);
   toast('تحفظت اللقطة في المفضلة ★');
   if(btn){btn.textContent='★';btn.classList.add('saved');btn.setAttribute('aria-label','إزالة من المفضلة')}
@@ -539,13 +630,22 @@ function renderCard(r,featured){
  bm.onclick=()=>toggleBookmark(r,bm);
  top.append(badge,bm);
  a.append(top);
- if(r[3])a.append(el('h3',r[3],'fr'));
- const desc=r[4]||'';
- if(desc)a.append(el('p',desc+(desc.length>=220?'…':''),'fr'));
+ a.append(buildVideoBox(r[1],r[2]));
+ const arChars=arabicChars(r[6]);
+ if(arChars)a.append(el('div',arChars,'char-tags'));
+ const arDiag=(r[8]||'').trim();
+ if(arDiag){
+  a.append(el('div',arDiag,'dialogue'));
+ }else{
+  if(r[3])a.append(el('h3',r[3],'fr'));
+  const desc=r[4]||'';
+  if(desc)a.append(el('p',desc+(desc.length>=220?'…':''),'fr'));
+ }
  const link=url(r[1],r[2]);
- const shareText='لقطة من شوفلي حل ('+where(r[0])+' - '+time(r[2])+')'+(r[3]?': '+r[3]:'')+'\n'+link;
+ const preview=(arDiag?arDiag.replace(/\n/g,' / ').slice(0,90):(r[3]||''));
+ const shareText='لقطة من شوفلي حل ('+where(r[0])+' - '+time(r[2])+')'+(preview?'\n'+preview:'')+'\n'+link;
  const row=el('div','','row');
- const w=el('a','تفرّج','btn primary grow');
+ const w=el('a','تفرّج في YouTube','btn primary grow');
  w.href=link;w.target='_blank';w.rel='noopener';
  const c=el('button','انسخ الرابط','btn-sm');
  c.type='button';c.onclick=()=>copy(link,'تنسخ رابط المشهد');
@@ -557,6 +657,7 @@ function renderCard(r,featured){
 }
 
 function showResults(list){
+ stopActivePlayer();
  $('results').replaceChildren(...list.map((r,i)=>renderCard(r,i===0)));
 }
 
@@ -743,6 +844,7 @@ function currentTab(){
  return TABS.includes(h)?h:'search';
 }
 function route(){
+ stopActivePlayer();
  const tab=currentTab();
  TABS.forEach(t=>{
   $('tab-'+t).hidden=(t!==tab);
