@@ -277,6 +277,7 @@ article.scene-card.featured .char-tags{color:#475569}
 .nav-tab svg{width:22px;height:22px;stroke:currentColor;fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
 .nav-tab.active{color:var(--amber);font-weight:800}
 
+#status{scroll-margin-top:calc(64px + env(safe-area-inset-top,0px))}
 /* Toast notification */
 #toast{
  position:fixed;left:50%;
@@ -697,13 +698,14 @@ function doSearch(opts){
 
 function pickRandom(){
  if(!docs){$('status').textContent='استنّى شوية، المشاهد مازالت تتحمّل';return}
- if(location.hash!=='#search')location.hash='search';
- const pool=docs.filter(d=>matchesSeason(d.r)&&(d.r[3]||d.r[4]));
- const src=pool.length?pool:docs;
- const pick=src[Math.floor(Math.random()*src.length)].r;
- showResults([pick]);
- $('status').textContent='لقطة عشوائية — عاود اضغط للقطة أخرى';
- $('status').scrollIntoView({block:'start',behavior:'smooth'});
+ goToSearch(()=>{
+  const pool=docs.filter(d=>matchesSeason(d.r)&&(d.r[3]||d.r[4]));
+  const src=pool.length?pool:docs;
+  const pick=src[Math.floor(Math.random()*src.length)].r;
+  showResults([pick]);
+  $('status').textContent='لقطة عشوائية — عاود اضغط للقطة أخرى';
+  $('status').scrollIntoView({block:'start',behavior:'smooth'});
+ });
 }
 
 $('f').onsubmit=e=>{e.preventDefault();doSearch()};
@@ -756,9 +758,10 @@ function renderSaved(){
  $('recentList').replaceChildren(...recentSearches.map(q=>{
   const b=el('button',q,'chip');b.type='button';
   b.onclick=()=>{
-   $('q').value=q;
-   location.hash='search';
-   doSearch({skipSave:true});
+   goToSearch(()=>{
+    $('q').value=q;
+    doSearch({skipSave:true});
+   });
   };
   return b;
  }));
@@ -769,7 +772,7 @@ $('clearRecent').onclick=()=>{
  renderSaved();
  toast('تم مسح سجل البحث');
 };
-$('emptyGoSearch').onclick=()=>{location.hash='search';setTimeout(()=>$('q').focus(),50)};
+$('emptyGoSearch').onclick=()=>goToSearch(()=>$('q').focus());
 $('emptyRand').onclick=pickRandom;
 
 /* Daily quiz */
@@ -839,13 +842,18 @@ updateStats();share();
 
 /* Routing (hash-based for Android WebView goBack) */
 const TABS=['search','play','saved','more'];
+const tabScroll={search:0,play:0,saved:0,more:0};
+let lastTab='search';
 function currentTab(){
  const h=(location.hash||'').replace(/^#/,'');
  return TABS.includes(h)?h:'search';
 }
-function route(){
- stopActivePlayer();
+function route(skipRestore){
  const tab=currentTab();
+ if(tab!==lastTab){
+  tabScroll[lastTab]=window.scrollY||0;
+ }
+ stopActivePlayer();
  TABS.forEach(t=>{
   $('tab-'+t).hidden=(t!==tab);
   $('nav-'+t).classList.toggle('active',t===tab);
@@ -854,6 +862,18 @@ function route(){
  $('pageTitle').textContent=TITLES[tab];
  if(tab==='saved')renderSaved();
  if(tab==='more')updateStats();
+ if(tab!==lastTab){
+  lastTab=tab;
+  if(!skipRestore)requestAnimationFrame(()=>window.scrollTo(0,tabScroll[tab]||0));
+ }
+}
+function goToSearch(fn){
+ if(currentTab()!=='search'){
+  tabScroll[currentTab()]=window.scrollY||0;
+  location.hash='search';
+ }
+ route(!!fn);
+ if(fn)fn();
 }
 TABS.forEach(t=>{
  $('nav-'+t).onclick=()=>{if(currentTab()!==t)location.hash=t};
