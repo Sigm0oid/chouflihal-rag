@@ -525,6 +525,12 @@ async function load(){
 }
 
 const matchesSeason=r=>activeSeason==='الكل'||(typeof r[0]==='string'&&r[0].startsWith('S'+activeSeason));
+const matchesChar=r=>{
+ if(!activeChar)return true;
+ const en=AR_CHAR[activeChar];
+ if(!en||!r[6])return false;
+ return r[6].split(/\s+/).includes(en);
+};
 
 /* BM25 where each query word counts once, through its best synonym */
 function search(q,extra){
@@ -533,7 +539,7 @@ function search(q,extra){
  const allGroups=groups.concat(ex);
  const out=[];
  for(const d of docs){
-  if(!matchesSeason(d.r))continue;
+  if(!matchesSeason(d.r)||!matchesChar(d.r))continue;
   let score=0,hit=0;
   for(const g of allGroups){
    let best=0;
@@ -556,6 +562,7 @@ const where=c=>c.startsWith('SP')?'حلقة خاصة':'موسم '+c.slice(1,5)+'
 function el(tag,text,cls){const e=document.createElement(tag);if(text)e.textContent=text;if(cls)e.className=cls;return e}
 
 const CHAR_AR={Slimen:'سليمان',Sboui:'سبوعي',Zina:'زينة',Fadhila:'فضيلة',Janet:'جنات',Beji:'الباجي',Azza:'عزة',Dalenda:'دلندة',Amani:'أماني',Fatma:'فاطمة',Houssem:'حسام',Chokri:'شكري',Faouzi:'فوزي',Kalthoum:'كلثوم',Beya:'بية',Mouldi:'المولدي',Fraj:'فرج',Wided:'وداد',Fouchika:'فوشيكة'};
+const AR_CHAR=Object.fromEntries(Object.entries(CHAR_AR).map(([en,ar])=>[ar,en]));
 const thumbUrl=v=>'https://i.ytimg.com/vi/'+encodeURIComponent(v)+'/hqdefault.jpg';
 const embedUrl=(v,t)=>'https://www.youtube-nocookie.com/embed/'+encodeURIComponent(v)+'?start='+Math.max(0,parseInt(t,10)||0)+'&autoplay=1&rel=0&playsinline=1';
 function arabicChars(str){
@@ -681,8 +688,10 @@ function doSearch(opts){
  }
  if(q&&!opts.skipSave)saveRecent(q);
  let found=[];
- if(q||activeChar){
-  found=search(q,activeChar);
+ if(q){
+  found=search(q);
+ }else if(activeChar){
+  found=docs.filter(d=>matchesSeason(d.r)&&matchesChar(d.r)).map(d=>d.r).slice(0,8);
  }else{
   const pool=docs.filter(d=>matchesSeason(d.r)&&(d.r[3]||d.r[4])).map(d=>d.r);
   found=pool.slice(0,8);
