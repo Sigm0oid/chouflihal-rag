@@ -120,6 +120,9 @@ textarea::placeholder{color:#56657C}
 }
 .chip-row{display:flex;gap:8px;flex-wrap:wrap}
 .chip{min-height:38px;padding:0 14px;font-size:14px;background:var(--bg-elev)}
+.ep-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(56px,1fr));gap:8px}
+.ep-btn{min-height:48px;padding:0 6px;border-radius:14px;background:var(--bg-elev);border:1px solid var(--line);color:var(--ink);font-size:15px;font-weight:700}
+.ep-btn.active{background:var(--amber);border-color:var(--amber);color:var(--bg);font-weight:800}
 
 /* Scene cards */
 .card-list{display:flex;flex-direction:column;gap:12px}
@@ -525,6 +528,8 @@ async function load(){
 }
 
 const matchesSeason=r=>activeSeason==='الكل'||(typeof r[0]==='string'&&r[0].startsWith('S'+activeSeason));
+const CREDIT_RE=/g[eé]n[eé]rique|opening credits|closing credits|end credits|theme song/i;
+const isCredits=r=>CREDIT_RE.test((r[3]||'')+' '+(r[4]||'')+' '+(r[5]||''));
 const matchesChar=r=>{
  if(!activeChar)return true;
  const en=AR_CHAR[activeChar];
@@ -676,6 +681,42 @@ function saveRecent(q){
  writeJSON(RECENT_KEY,recentSearches);
 }
 
+function showEpisodeGrid(season){
+ stopActivePlayer();
+ const codes=[...new Set(docs.filter(d=>typeof d.r[0]==='string'&&d.r[0].startsWith('S'+season)).map(d=>d.r[0]))].sort();
+ const grid=el('div','','ep-grid');
+ codes.forEach(code=>{
+  const epNum=Number(code.slice(6));
+  const b=el('button',String(epNum),'ep-btn');
+  b.type='button';
+  b.setAttribute('aria-label','الحلقة '+epNum+' من موسم '+season);
+  b.onclick=()=>browseEpisode(code);
+  grid.append(b);
+ });
+ $('results').replaceChildren(grid);
+ $('status').textContent='اختر الحلقة من موسم '+season+' ('+codes.length+' حلقة)';
+}
+function browseEpisode(code){
+ goToSearch(()=>{
+  if(!docs)return;
+  stopActivePlayer();
+  const scenes=docs.filter(d=>d.r[0]===code&&!isCredits(d.r)).map(d=>d.r).sort((a,b)=>a[2]-b[2]);
+  const backRow=el('div','','row');
+  const season=code.startsWith('SP')?'':code.slice(1,5);
+  if(season){
+   const back=el('button','← حلقات موسم '+season,'btn-sm');
+   back.type='button';
+   back.onclick=()=>showEpisodeGrid(season);
+   backRow.append(back);
+  }
+  const wrap=el('div','','card-list');
+  if(backRow.children.length)wrap.append(backRow);
+  scenes.forEach((r,i)=>wrap.append(renderCard(r,i===0)));
+  $('results').replaceChildren(wrap);
+  $('status').textContent=where(code)+' · '+scenes.length+' مشهد';
+  $('status').scrollIntoView({block:'start',behavior:'smooth'});
+ });
+}
 function doSearch(opts){
  opts=opts||{};
  const q=$('q').value.trim();
@@ -687,29 +728,27 @@ function doSearch(opts){
   return;
  }
  if(q&&!opts.skipSave)saveRecent(q);
+ if(!q&&!activeChar&&activeSeason!=='الكل'){
+  showEpisodeGrid(activeSeason);
+  if(!opts.noScroll)$('status').scrollIntoView({block:'start',behavior:'smooth'});
+  return;
+ }
  let found=[];
  if(q){
   found=search(q);
  }else if(activeChar){
-  found=docs.filter(d=>matchesSeason(d.r)&&matchesChar(d.r)).map(d=>d.r).slice(0,8);
- }else{
-  const pool=docs.filter(d=>matchesSeason(d.r)&&(d.r[3]||d.r[4])).map(d=>d.r);
-  found=pool.slice(0,8);
+  found=docs.filter(d=>matchesSeason(d.r)&&matchesChar(d.r)&&!isCredits(d.r)).map(d=>d.r).slice(0,8);
  }
  showResults(found);
- if(q||activeChar){
-  $('status').textContent=found.length?found.length+' لقطة قريبة من بحثك':'ما لقيت شي. زيد اسم شخصية ولا بدّل الموسم.';
- }else{
-  $('status').textContent='مختارات من موسم '+activeSeason;
- }
+ $('status').textContent=found.length?found.length+' لقطة قريبة من بحثك':'ما لقيت شي. زيد اسم شخصية ولا بدّل الموسم.';
  if(!opts.noScroll)$('status').scrollIntoView({block:'start',behavior:'smooth'});
 }
 
 function pickRandom(){
  if(!docs){$('status').textContent='استنّى شوية، المشاهد مازالت تتحمّل';return}
  goToSearch(()=>{
-  const pool=docs.filter(d=>matchesSeason(d.r)&&(d.r[3]||d.r[4]));
-  const src=pool.length?pool:docs;
+  const pool=docs.filter(d=>matchesSeason(d.r)&&!isCredits(d.r)&&(d.r[3]||d.r[4]));
+  const src=pool.length?pool:docs.filter(d=>!isCredits(d.r));
   const pick=src[Math.floor(Math.random()*src.length)].r;
   showResults([pick]);
   $('status').textContent='لقطة عشوائية — عاود اضغط للقطة أخرى';
