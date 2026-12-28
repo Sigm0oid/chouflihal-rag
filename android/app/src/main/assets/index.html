@@ -504,14 +504,30 @@ mark{background:rgba(255,178,56,.32);color:inherit;border-radius:4px;padding:0 2
      <div class="stat-lbl">سلسلة الأيام</div>
     </div>
     <div class="stat-box">
+     <div class="stat-val" id="statBest">0</div>
+     <div class="stat-lbl">أحسن سلسلة</div>
+    </div>
+    <div class="stat-box">
+     <div class="stat-val" id="statCorrect">0</div>
+     <div class="stat-lbl">إجابات صحيحة</div>
+    </div>
+    <div class="stat-box">
+     <div class="stat-val" id="statDiscovered">0</div>
+     <div class="stat-lbl">لقطات اكتشفتها</div>
+    </div>
+   </div>
+   <div class="stats-grid" style="grid-template-columns:1fr">
+    <div class="stat-box">
      <div class="stat-val" id="statSaved">0</div>
      <div class="stat-lbl">لقطات محفوظة</div>
     </div>
    </div>
+   <div class="soft" id="seasonProgress" style="text-align:center"></div>
    <div class="rank-banner">
     <span class="soft">الرتبة متاعك</span>
     <span class="rank-name" id="statRank">مستجد</span>
    </div>
+   <div class="chip-row" id="badgeList"></div>
   </div>
 
   <div class="panel" id="reminderPanel">
@@ -741,8 +757,21 @@ function stopActivePlayer(){
  activePlayer=null;
  if(box&&box.isConnected&&restore)restore();
 }
-function mountPlayer(box,vid,sec,restore){
+const DISCOVERED_KEY='chouflihalai_discovered';
+let discovered=readJSON(DISCOVERED_KEY,{});
+if(!discovered||typeof discovered!=='object'||Array.isArray(discovered))discovered={};
+function recordDiscovered(vid,sec,code){
+ const k=vid+'@'+sec;
+ const season=(code&&code.startsWith('S'))?code.slice(1,5):'SP';
+ if(!discovered[k]){
+  discovered[k]=season;
+  writeJSON(DISCOVERED_KEY,discovered);
+  updateStats();
+ }
+}
+function mountPlayer(box,vid,sec,restore,code){
  stopActivePlayer();
+ recordDiscovered(vid,sec,code);
  const f=document.createElement('iframe');
  f.src=embedUrl(vid,sec);
  f.title='مشهد من شوفلي حل';
@@ -772,7 +801,7 @@ function buildVideoBox(vid,sec,code){
     toast('يلزمك أنترنت باش تتفرّج');
     return;
    }
-   mountPlayer(box,vid,sec,drawThumb);
+   mountPlayer(box,vid,sec,drawThumb,code);
   };
   img.onerror=()=>{
    const ph=el('div','','thumb-placeholder');
@@ -1254,11 +1283,34 @@ function getRank(n){
 }
 function updateStats(){
  const n=getStreak();
+ const best=Math.max(stateV2.best||0,n);
+ const correct=stateV2.correct||0;
+ const discVals=Object.values(discovered);
+ const discCount=discVals.length;
  $('streak').textContent='سلسلة: '+n+(n===1?' يوم':' أيام');
  $('headerStreakNum').textContent=String(n);
  $('statStreak').textContent=String(n);
+ $('statBest').textContent=String(best);
+ $('statCorrect').textContent=String(correct);
+ $('statDiscovered').textContent=String(discCount);
  $('statSaved').textContent=String(savedScenes.length);
- $('statRank').textContent=getRank(stateV2.correct||0);
+ $('statRank').textContent=getRank(correct);
+ const seasonCounts={};
+ ['2005','2006','2007','2008','2009'].forEach(s=>seasonCounts[s]=0);
+ discVals.forEach(s=>{if(seasonCounts[s]!==undefined)seasonCounts[s]++});
+ $('seasonProgress').textContent=['2005','2006','2007','2008','2009'].map(s=>s+': '+seasonCounts[s]).join(' · ');
+ const allSeasonsDone=['2005','2006','2007','2008','2009'].every(s=>seasonCounts[s]>0);
+ const badges=[
+  {label:'🔥 سلسلة 7 أيام',earned:best>=7},
+  {label:'📺 دور كل المواسم',earned:allSeasonsDone},
+  {label:'🏆 10 إجابات صحيحة',earned:correct>=10}
+ ];
+ $('badgeList').replaceChildren(...badges.map(b=>{
+  const chip=el('span',b.label,'badge');
+  chip.style.opacity=b.earned?'1':'0.42';
+  if(b.earned){chip.style.borderColor='var(--amber)';chip.style.color='var(--amber)';}
+  return chip;
+ }));
  renderHomeDailyCard();
 }
 function reveal(p){
