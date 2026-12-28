@@ -933,20 +933,34 @@ function route(skipRestore){
   if(!skipRestore)requestAnimationFrame(()=>window.scrollTo(0,tabScroll[tab]||0));
  }
 }
+function navigateTab(t){
+ const cur=currentTab();
+ if(cur===t)return;
+ if(cur==='search'){
+  history.pushState({tab:t},'','#'+t);
+ }else if(t==='search'){
+  if(history.state&&history.state.tab){history.back();return;}
+  history.replaceState({tab:'search'},'','#search');
+ }else{
+  history.replaceState({tab:t},'','#'+t);
+ }
+ route();
+}
 function goToSearch(fn){
  if(currentTab()!=='search'){
   tabScroll[currentTab()]=window.scrollY||0;
-  location.hash='search';
+  history.replaceState({tab:'search'},'','#search');
  }
  route(!!fn);
  if(fn)fn();
 }
 TABS.forEach(t=>{
- $('nav-'+t).onclick=()=>{if(currentTab()!==t)location.hash=t};
+ $('nav-'+t).onclick=()=>navigateTab(t);
 });
-$('headerStreak').onclick=()=>{if(currentTab()!=='play')location.hash='play'};
-addEventListener('hashchange',route);
-if(!location.hash)history.replaceState(null,'','#search');
+$('headerStreak').onclick=()=>navigateTab('play');
+addEventListener('hashchange',()=>route());
+addEventListener('popstate',()=>route());
+if(!location.hash)history.replaceState({tab:'search'},'','#search');
 route();
 load();
 </script>
