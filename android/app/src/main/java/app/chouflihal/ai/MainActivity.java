@@ -18,7 +18,11 @@ import android.webkit.WebViewClient;
 import android.widget.FrameLayout;
 import android.window.OnBackInvokedCallback;
 import android.window.OnBackInvokedDispatcher;
+import androidx.webkit.WebViewCompat;
+import androidx.webkit.WebViewFeature;
 import java.io.IOException;
+import java.util.Collections;
+import org.json.JSONObject;
 
 /** Shows the bundled app. Files come from assets; outside links open in other apps. */
 public class MainActivity extends Activity {
@@ -123,8 +127,38 @@ public class MainActivity extends Activity {
                     OnBackInvokedDispatcher.PRIORITY_DEFAULT, backCallback);
         }
 
+        if (WebViewFeature.isFeatureSupported(WebViewFeature.WEB_MESSAGE_LISTENER)) {
+            WebViewCompat.addWebMessageListener(
+                    web,
+                    "ChoufliBridge",
+                    Collections.singleton("https://" + HOST),
+                    (view, message, sourceOrigin, isMainFrame, replyProxy) -> {
+                        if (!isMainFrame) return;
+                        if (sourceOrigin == null || !("https://" + HOST).equals(sourceOrigin.toString())) return;
+                        handleBridgeMessage(message.getData());
+                    });
+        }
+
         if (saved == null || web.restoreState(saved) == null) {
             web.loadUrl("https://" + HOST + "/index.html");
+        }
+    }
+
+    private void handleBridgeMessage(String raw) {
+        if (raw == null || raw.isEmpty()) return;
+        try {
+            JSONObject obj = new JSONObject(raw);
+            String type = obj.optString("type", "");
+            if ("share".equals(type)) {
+                String text = obj.optString("text", "");
+                if (!text.isEmpty()) {
+                    Intent send = new Intent(Intent.ACTION_SEND);
+                    send.setType("text/plain");
+                    send.putExtra(Intent.EXTRA_TEXT, text);
+                    startActivity(Intent.createChooser(send, "شارك"));
+                }
+            }
+        } catch (Exception ignored) {
         }
     }
 

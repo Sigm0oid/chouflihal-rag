@@ -609,10 +609,17 @@ const isSaved=r=>savedScenes.some(s=>sceneKey(s)===sceneKey(r));
 
 const APP_URL='https://play.google.com/store/apps/details?id=app.chouflihal.ai';
 function shareContent(text){
+ const fullText=text.includes(APP_URL)?text:(text+'\n'+APP_URL);
+ if(window.ChoufliBridge&&typeof window.ChoufliBridge.postMessage==='function'){
+  try{
+   window.ChoufliBridge.postMessage(JSON.stringify({type:'share',text:fullText}));
+   return;
+  }catch(e){}
+ }
  if(navigator.share){
-  navigator.share({text}).catch(()=>{});
+  navigator.share({text:fullText}).catch(()=>{});
  }else{
-  copy(text,'تنسخ الرابط');
+  copy(fullText,'تنسخ الرابط');
  }
 }
 function toast(msg){
@@ -1279,9 +1286,9 @@ function renderDailyQuiz(){
  share();
 }
 const msg=()=>{
- const base=currentQ?'سؤال اليوم في Choufli Hal AI: '+currentQ.q:'سؤال اليوم في Choufli Hal AI';
- const status=stateV2.lastDay===day?(stateV2.lastPick===0?' أنا جبتها صحيحة، وإنت؟':' أنا غلطت، جرّب إنت.'):' تعرفها؟';
- return base+status+'\n'+APP_URL;
+ const sq=stateV2.lastDay===day?(stateV2.lastPick===0?'🟩':'⬜'):'⬜';
+ const n=getStreak();
+ return 'شوفلي حل · '+sq+' · 🔥'+n+'\n'+APP_URL;
 };
 function share(){$('challenge').href='https://wa.me/?text='+encodeURIComponent(msg())}
 $('copyc').onclick=()=>copy(msg(),'تنسخ التحدّي');
