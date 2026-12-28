@@ -168,6 +168,11 @@ article.scene-card.featured .bm-btn.saved{color:#B86E00;border-color:#FFB238;bac
 }
 .video-box img{width:100%;height:100%;object-fit:cover;display:block}
 .video-box iframe{width:100%;height:100%;border:0;display:block;background:#000}
+.thumb-placeholder{
+ width:100%;height:100%;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;
+ background:linear-gradient(135deg,#15243A,#0B1422);color:var(--soft);font-size:13px;font-weight:700;padding:12px;text-align:center;
+}
+.thumb-placeholder .ep-ph-title{color:var(--ink);font-size:15px;font-weight:800}
 .video-overlay{
  position:absolute;inset:0;width:100%;height:100%;
  padding:0;border:0;border-radius:0;
@@ -593,8 +598,9 @@ function mountPlayer(box,vid,sec,restore){
  box.replaceChildren(f);
  activePlayer={box,restore};
 }
-function buildVideoBox(vid,sec){
+function buildVideoBox(vid,sec,code){
  const box=el('div','','video-box');
+ const label=code?where(code):'';
  const drawThumb=()=>{
   const img=document.createElement('img');
   img.src=thumbUrl(vid);
@@ -607,12 +613,24 @@ function buildVideoBox(vid,sec){
   const tm=el('span',time(sec),'video-time');
   const hint=el('span','شغّل من هنا','video-hint');
   ov.append(play,tm,hint);
-  ov.onclick=()=>mountPlayer(box,vid,sec,drawThumb);
+  ov.onclick=()=>{
+   if(typeof navigator!=='undefined'&&navigator.onLine===false){
+    toast('يلزمك أنترنت باش تتفرّج');
+    return;
+   }
+   mountPlayer(box,vid,sec,drawThumb);
+  };
+  img.onerror=()=>{
+   const ph=el('div','','thumb-placeholder');
+   ph.append(el('span',label||'شوفلي حل','ep-ph-title'),el('span',time(sec)));
+   box.replaceChildren(ph,ov);
+  };
   box.replaceChildren(img,ov);
  };
  drawThumb();
  return box;
 }
+document.addEventListener('visibilitychange',()=>{if(document.hidden)stopActivePlayer()});
 
 function toggleBookmark(r,btn){
  const k=sceneKey(r);
@@ -643,7 +661,7 @@ function renderCard(r,featured){
  bm.onclick=()=>toggleBookmark(r,bm);
  top.append(badge,bm);
  a.append(top);
- a.append(buildVideoBox(r[1],r[2]));
+ a.append(buildVideoBox(r[1],r[2],r[0]));
  const arChars=arabicChars(r[6]);
  if(arChars)a.append(el('div',arChars,'char-tags'));
  const arDiag=(r[8]||'').trim();
