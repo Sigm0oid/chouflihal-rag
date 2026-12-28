@@ -577,6 +577,14 @@ if(!Array.isArray(recentSearches))recentSearches=[];
 const sceneKey=r=>r[1]+'@'+r[2];
 const isSaved=r=>savedScenes.some(s=>sceneKey(s)===sceneKey(r));
 
+const APP_URL='https://play.google.com/store/apps/details?id=app.chouflihal.ai';
+function shareContent(text){
+ if(navigator.share){
+  navigator.share({text}).catch(()=>{});
+ }else{
+  copy(text,'تنسخ الرابط');
+ }
+}
 function toast(msg){
  const t=$('toast');
  t.textContent=msg;
@@ -796,12 +804,23 @@ function renderCard(r,featured){
  const a=el('article','','scene-card'+(featured?' featured':''));
  const top=el('div','','card-top');
  const badge=el('span',where(r[0])+' · '+time(r[2]),'badge');
+ const topActions=el('div','','row');
+ topActions.style.gap='4px';
+ const link=url(r[1],r[2]);
+ const arDiag=(r[8]||'').trim();
+ const preview=(arDiag?arDiag.replace(/\n/g,' / ').slice(0,90):(r[3]||''));
+ const shareText='لقطة من شوفلي حل ('+where(r[0])+' - '+time(r[2])+')'+(preview?'\n'+preview:'')+'\n'+link;
+ const sh=el('button','شارك','btn-sm');
+ sh.type='button';
+ sh.setAttribute('aria-label','شارك اللقطة');
+ sh.onclick=()=>shareContent(shareText);
  const saved=isSaved(r);
  const bm=el('button',saved?'★':'☆','bm-btn'+(saved?' saved':''));
  bm.type='button';
  bm.setAttribute('aria-label',saved?'إزالة من المفضلة':'حفظ اللقطة');
  bm.onclick=()=>toggleBookmark(r,bm);
- top.append(badge,bm);
+ topActions.append(sh,bm);
+ top.append(badge,topActions);
  a.append(top);
  a.append(buildVideoBox(r[1],r[2],r[0]));
  const arChars=arabicChars(r[6]);
@@ -811,7 +830,6 @@ function renderCard(r,featured){
   highlightText(h,r[3],lastQueryWords);
   a.append(h);
  }
- const arDiag=(r[8]||'').trim();
  if(arDiag){
   const dg=el('div','','dialogue');
   highlightText(dg,arDiag,lastQueryWords);
@@ -824,17 +842,10 @@ function renderCard(r,featured){
    a.append(p);
   }
  }
- const link=url(r[1],r[2]);
- const preview=(arDiag?arDiag.replace(/\n/g,' / ').slice(0,90):(r[3]||''));
- const shareText='لقطة من شوفلي حل ('+where(r[0])+' - '+time(r[2])+')'+(preview?'\n'+preview:'')+'\n'+link;
  const row=el('div','','row');
- const w=el('a','تفرّج في YouTube','btn primary grow');
+ const w=el('a','تفرّج في YouTube ↗','btn btn-link');
  w.href=link;w.target='_blank';w.rel='noopener';
- const c=el('button','انسخ الرابط','btn-sm');
- c.type='button';c.onclick=()=>copy(link,'تنسخ رابط المشهد');
- const wa=el('a','واتساب','btn btn-sm wa-btn');
- wa.href='https://wa.me/?text='+encodeURIComponent(shareText);wa.target='_blank';wa.rel='noopener';
- row.append(w,c,wa);
+ row.append(w);
  a.append(row);
  if(docs){
   const epScenes=docs.filter(d=>d.r[0]===r[0]&&!isCredits(d.r)).map(d=>d.r).sort((x,y)=>x[2]-y[2]);
