@@ -62,6 +62,7 @@ section{display:flex;flex-direction:column;gap:14px}
 
 /* Typography */
 h1{font-size:28px;line-height:1.35;margin:4px 0 0;font-weight:800}
+h1.compact{font-size:20px;line-height:1.35;margin:0}
 h2{font-size:22px;line-height:1.5;margin:0;font-weight:800}
 h3{font-size:17px;line-height:1.45;margin:0;font-weight:700}
 p{margin:0}
@@ -294,6 +295,33 @@ article.scene-card.featured .char-tags{color:#475569}
 .nav-tab.active{color:var(--amber);font-weight:800}
 
 #status{scroll-margin-top:calc(64px + env(safe-area-inset-top,0px))}
+/* Bottom sheet */
+.sheet-backdrop{
+ position:fixed;inset:0;z-index:50;
+ background:rgba(5,10,18,.68);
+ display:flex;align-items:flex-end;justify-content:center;
+}
+.sheet{
+ width:100%;max-width:480px;
+ background:var(--bg-elev);border-top:1px solid var(--line);
+ border-radius:24px 24px 0 0;
+ padding:16px 16px calc(20px + env(safe-area-inset-bottom,0px));
+ display:flex;flex-direction:column;gap:14px;
+ max-height:82vh;overflow-y:auto;
+}
+.sheet-head{display:flex;align-items:center;justify-content:space-between;gap:8px}
+.active-filter-chip{
+ min-height:36px;padding:0 12px;border-radius:18px;
+ background:var(--amber-soft);border:1px solid var(--amber);color:var(--amber);
+ font-size:13px;font-weight:700;gap:6px;
+}
+.daily-card{
+ background:var(--card);border:1px solid rgba(255,178,56,.38);
+ border-radius:20px;padding:14px 15px;
+ display:flex;flex-direction:column;gap:8px;
+}
+.daily-card .teaser{font-size:15px;font-weight:700;line-height:1.45}
+.sotd-wrap{display:flex;flex-direction:column;gap:8px}
 /* Toast notification */
 #toast{
  position:fixed;left:50%;
@@ -326,8 +354,8 @@ article.scene-card.featured .char-tags{color:#475569}
 <main>
  <!-- SEARCH TAB -->
  <section id="tab-search">
-  <h1>تتفكّر اللقطة<br>وما تتفكّرش الحلقة؟</h1>
-  <div class="soft">احكيها بالدارجة، en français ولا بالعربيزي</div>
+  <h1 id="heroTitle">تتفكّر اللقطة<br>وما تتفكّرش الحلقة؟</h1>
+  <div class="soft" id="heroSub">احكيها بالدارجة، en français ولا بالعربيزي</div>
 
   <form id="f">
    <div class="input-wrap">
@@ -336,23 +364,35 @@ article.scene-card.featured .char-tags{color:#475569}
    </div>
    <div class="row">
     <button class="primary grow" id="go" type="submit">لوّج على اللقطة</button>
-    <button type="button" id="rand">لقطة عشوائية</button>
+    <button type="button" id="openFilter" aria-haspopup="dialog">فلترة</button>
+    <button type="button" id="rand">عشوائية</button>
    </div>
   </form>
 
-  <div class="filter-group">
-   <div class="filter-title">الشخصيات</div>
-   <div class="pill-row" id="charPills"></div>
-  </div>
+  <div class="chip-row" id="activeFilters" hidden></div>
 
-  <div class="filter-group">
-   <div class="filter-title">المواسم</div>
-   <div class="pill-row" id="seasonPills"></div>
-  </div>
-
-  <div class="chip-row" id="chips"></div>
   <div class="soft" id="status" role="status">نحضّر في المشاهد…</div>
   <div id="results" class="card-list"></div>
+
+  <div id="homeExtras" style="display:flex;flex-direction:column;gap:14px">
+   <div class="daily-card" id="homeDailyCard">
+    <div class="section-head">
+     <span class="section-label">تحدّي اليوم</span>
+     <span class="soft" id="homeDailyStreak">🔥 0</span>
+    </div>
+    <div class="teaser" id="homeDailyTeaser"></div>
+    <div class="row" id="homeDailyAction">
+     <button type="button" class="primary" id="homeDailyBtn">جاوب</button>
+    </div>
+   </div>
+
+   <div class="sotd-wrap" id="sotdWrap" hidden>
+    <span class="section-label">لقطة اليوم</span>
+    <div id="sotdCard"></div>
+   </div>
+
+   <div class="chip-row" id="chips"></div>
+  </div>
  </section>
 
  <!-- PLAY TAB -->
@@ -462,6 +502,27 @@ article.scene-card.featured .char-tags{color:#475569}
  </div>
 </nav>
 
+<div class="sheet-backdrop" id="filterSheet" hidden>
+ <div class="sheet" role="dialog" aria-modal="true" aria-label="فلترة النتائج">
+  <div class="sheet-head">
+   <h3>فلترة</h3>
+   <button type="button" class="btn-sm" id="closeFilter" aria-label="إغلاق">تم</button>
+  </div>
+  <div class="filter-group">
+   <div class="filter-title">الشخصيات</div>
+   <div class="pill-row" id="charPills"></div>
+  </div>
+  <div class="filter-group">
+   <div class="filter-title">المواسم</div>
+   <div class="pill-row" id="seasonPills"></div>
+  </div>
+  <div class="row">
+   <button type="button" class="grow" id="resetFilters">مسح الكل</button>
+   <button type="button" class="primary grow" id="applyFilters">تطبيق</button>
+  </div>
+ </div>
+</div>
+
 <div id="toast" role="status" aria-live="polite"></div>
 
 <script>
@@ -538,6 +599,7 @@ async function load(){
   });
   avg=docs.reduce((a,d)=>a+d.len,0)/docs.length;
   $('status').textContent=docs.length+' مشهد جاهزين';
+  renderHomeSotd();
  }catch(e){
   $('status').textContent='ما تحمّلتش المشاهد. عاود حلّ الصفحة.';
  }
@@ -703,11 +765,57 @@ function showResults(list){
  $('results').replaceChildren(...list.map((r,i)=>renderCard(r,i===0)));
 }
 
+function syncHeroSize(){
+ const compact=recentSearches.length>0;
+ $('heroTitle').classList.toggle('compact',compact);
+ $('heroTitle').textContent=compact?'لوّج على أي لقطة':'تتفكّر اللقطة وما تتفكّرش الحلقة؟';
+ $('heroSub').hidden=compact;
+}
+function renderActiveFilters(){
+ const chips=[];
+ if(activeChar){
+  const b=el('button',activeChar+' ×','active-filter-chip');
+  b.type='button';b.setAttribute('aria-label','إزالة فلتر '+activeChar);
+  b.onclick=()=>{activeChar='';renderCharPills();renderActiveFilters();doSearch({fromFilter:true,skipSave:true,noScroll:true})};
+  chips.push(b);
+ }
+ if(activeSeason!=='الكل'){
+  const b=el('button','موسم '+activeSeason+' ×','active-filter-chip');
+  b.type='button';b.setAttribute('aria-label','إزالة فلتر موسم '+activeSeason);
+  b.onclick=()=>{activeSeason='الكل';renderSeasonPills();renderActiveFilters();doSearch({fromFilter:true,skipSave:true,noScroll:true})};
+  chips.push(b);
+ }
+ $('activeFilters').hidden=chips.length===0;
+ $('activeFilters').replaceChildren(...chips);
+ $('openFilter').textContent=chips.length?'فلترة ('+chips.length+')':'فلترة';
+}
+function renderHomeDailyCard(){
+ const n=getStreak();
+ $('homeDailyStreak').textContent='🔥 '+n;
+ if(mem.day===day){
+  $('homeDailyTeaser').textContent=mem.pick===0?'جاوبت صحيح اليوم! 🎉':'جرّبت تحدّي اليوم.';
+  $('homeDailyAction').replaceChildren(el('span','ارجع غدوة','soft'));
+ }else{
+  $('homeDailyTeaser').textContent=text;
+  const btn=el('button','جاوب','primary');btn.type='button';
+  btn.onclick=()=>navigateTab('play');
+  $('homeDailyAction').replaceChildren(btn);
+ }
+}
+function renderHomeSotd(){
+ if(!docs||!docs.length)return;
+ const pool=docs.filter(d=>!isCredits(d.r)&&(d.r[8]||d.r[3]||d.r[4]));
+ if(!pool.length)return;
+ const idx=((day*2654435761)>>>0)%pool.length;
+ $('sotdCard').replaceChildren(renderCard(pool[idx].r,false));
+ $('sotdWrap').hidden=false;
+}
 function saveRecent(q){
  const trimmed=q.trim();
  if(!trimmed)return;
  recentSearches=[trimmed,...recentSearches.filter(x=>x!==trimmed)].slice(0,MAX_RECENT);
  writeJSON(RECENT_KEY,recentSearches);
+ syncHeroSize();
 }
 
 function showEpisodeGrid(season){
@@ -786,10 +894,12 @@ function doSearch(opts){
  if(!docs){$('status').textContent='استنّى شوية، المشاهد مازالت تتحمّل';return}
  if(!q&&!activeChar&&activeSeason==='الكل'){
   $('results').replaceChildren();
+  $('homeExtras').hidden=false;
   $('status').textContent=docs.length+' مشهد جاهزين';
   if(!opts.fromFilter)$('q').focus();
   return;
  }
+ $('homeExtras').hidden=true;
  if(q&&!opts.skipSave)saveRecent(q);
  if(!q&&!activeChar&&activeSeason!=='الكل'){
   showEpisodeGrid(activeSeason);
@@ -836,7 +946,7 @@ function renderCharPills(){
   b.onclick=()=>{
    activeChar=(activeChar===name?'':name);
    renderCharPills();
-   doSearch({fromFilter:true,skipSave:true,noScroll:true});
+   renderActiveFilters();
   };
   return b;
  }));
@@ -848,13 +958,22 @@ function renderSeasonPills(){
   b.onclick=()=>{
    activeSeason=s;
    renderSeasonPills();
-   doSearch({fromFilter:true,skipSave:true,noScroll:true});
+   renderActiveFilters();
   };
   return b;
  }));
 }
+function openFilterSheet(){$('filterSheet').hidden=false}
+function closeFilterSheet(){$('filterSheet').hidden=true}
+$('openFilter').onclick=openFilterSheet;
+$('closeFilter').onclick=()=>{closeFilterSheet();doSearch({fromFilter:true,skipSave:true,noScroll:true})};
+$('applyFilters').onclick=()=>{closeFilterSheet();doSearch({fromFilter:true,skipSave:true,noScroll:true})};
+$('resetFilters').onclick=()=>{activeChar='';activeSeason='الكل';renderCharPills();renderSeasonPills();renderActiveFilters()};
+$('filterSheet').onclick=e=>{if(e.target===$('filterSheet')){closeFilterSheet();doSearch({fromFilter:true,skipSave:true,noScroll:true})}};
 renderCharPills();
 renderSeasonPills();
+renderActiveFilters();
+syncHeroSize();
 
 EXAMPLES.forEach(t=>{
  const b=el('button',t,'chip');b.type='button';
@@ -928,6 +1047,7 @@ function updateStats(){
  $('statStreak').textContent=String(n);
  $('statSaved').textContent=String(savedScenes.length);
  $('statRank').textContent=getRank(n);
+ renderHomeDailyCard();
 }
 function reveal(p){
  [...$('opts').children].forEach((b,i)=>{
