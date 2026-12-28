@@ -97,9 +97,17 @@ form button:not(.primary){color:var(--bg);border-color:#9AA8BE}
 textarea{
  border:0;background:transparent;resize:none;
  font:inherit;font-size:17px;line-height:1.45;
- color:var(--bg);min-height:70px;width:100%;
+ color:var(--bg);min-height:70px;width:100%;padding-left:38px;
 }
 textarea::placeholder{color:#56657C}
+.input-wrap{position:relative}
+.clear-btn{
+ position:absolute;top:2px;left:0;
+ min-width:44px;min-height:44px;padding:0;
+ border:0;border-radius:22px;background:transparent;color:#56657C;
+ font-size:22px;line-height:1;font-weight:700;
+}
+.clear-btn:active{background:rgba(15,27,45,.08)}
 
 /* Filter pill rails */
 .filter-group{display:flex;flex-direction:column;gap:6px}
@@ -322,7 +330,10 @@ article.scene-card.featured .char-tags{color:#475569}
   <div class="soft">احكيها بالدارجة، en français ولا بالعربيزي</div>
 
   <form id="f">
-   <textarea id="q" aria-label="وصّف اللقطة" placeholder="مثلا: الباجي ينظّم عرس فوق السطح"></textarea>
+   <div class="input-wrap">
+    <textarea id="q" enterkeyhint="search" aria-label="وصّف اللقطة" placeholder="مثلا: الباجي ينظّم عرس فوق السطح"></textarea>
+    <button type="button" class="clear-btn" id="clearQ" aria-label="مسح البحث" hidden>×</button>
+   </div>
    <div class="row">
     <button class="primary grow" id="go" type="submit">لوّج على اللقطة</button>
     <button type="button" id="rand">لقطة عشوائية</button>
@@ -735,9 +746,43 @@ function browseEpisode(code){
   $('status').scrollIntoView({block:'start',behavior:'smooth'});
  });
 }
+function renderNoResults(){
+ const box=el('div','','empty-state');
+ box.append(el('h3','ما لقيت حتى لقطة'));
+ box.append(el('div','جرّب اسم الشخصية ولا اكتب بالعربي','soft'));
+ const chipWrap=el('div','','chip-row');
+ chipWrap.style.justifyContent='center';
+ EXAMPLES.forEach(t=>{
+  const b=el('button',t,'chip');b.type='button';
+  b.onclick=()=>{$('q').value=t;syncClearBtn();doSearch()};
+  chipWrap.append(b);
+ });
+ const rBtn=el('button','لقطة عشوائية','primary');
+ rBtn.type='button';
+ rBtn.onclick=pickRandom;
+ box.append(chipWrap,rBtn);
+ $('results').replaceChildren(box);
+}
+const EXAMPLES=['عرس فوق السطح','تركيب الألارم','كوش التوأم'];
+function syncClearBtn(){
+ $('clearQ').hidden=!$('q').value;
+}
+$('q').addEventListener('input',syncClearBtn);
+$('q').addEventListener('keydown',e=>{
+ if(e.key==='Enter'&&!e.shiftKey){
+  e.preventDefault();
+  doSearch();
+ }
+});
+$('clearQ').onclick=()=>{
+ $('q').value='';
+ syncClearBtn();
+ $('q').focus();
+};
 function doSearch(opts){
  opts=opts||{};
  const q=$('q').value.trim();
+ syncClearBtn();
  if(!docs){$('status').textContent='استنّى شوية، المشاهد مازالت تتحمّل';return}
  if(!q&&!activeChar&&activeSeason==='الكل'){
   $('results').replaceChildren();
@@ -757,8 +802,14 @@ function doSearch(opts){
  }else if(activeChar){
   found=docs.filter(d=>matchesSeason(d.r)&&matchesChar(d.r)&&!isCredits(d.r)).map(d=>d.r).slice(0,8);
  }
- showResults(found);
- $('status').textContent=found.length?found.length+' لقطة قريبة من بحثك':'ما لقيت شي. زيد اسم شخصية ولا بدّل الموسم.';
+ if(found.length){
+  showResults(found);
+  $('status').textContent=found.length+' لقطة قريبة من بحثك';
+ }else{
+  stopActivePlayer();
+  renderNoResults();
+  $('status').textContent='ما لقيت شي. جرّب اسم الشخصية ولا اكتب بالعربي.';
+ }
  if(!opts.noScroll)$('status').scrollIntoView({block:'start',behavior:'smooth'});
 }
 
@@ -805,9 +856,9 @@ function renderSeasonPills(){
 renderCharPills();
 renderSeasonPills();
 
-['عرس فوق السطح','تركيب الألارم','كوش التوأم'].forEach(t=>{
+EXAMPLES.forEach(t=>{
  const b=el('button',t,'chip');b.type='button';
- b.onclick=()=>{$('q').value=t;doSearch()};
+ b.onclick=()=>{$('q').value=t;syncClearBtn();doSearch()};
  $('chips').append(b);
 });
 
