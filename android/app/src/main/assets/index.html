@@ -434,6 +434,11 @@ mark{background:rgba(255,178,56,.32);color:inherit;border-radius:4px;padding:0 2
     <h3 id="verdict"></h3>
     <p id="source"></p>
     <div class="row"><a class="btn primary grow" id="watch" target="_blank" rel="noopener">تفرّج في المشهد</a></div>
+    <div class="row" id="reminderOffer" hidden style="border-top:1px solid rgba(15,27,45,.15);padding-top:10px;margin-top:4px;justify-content:space-between">
+     <span style="font-size:13px;font-weight:700">تحب نفكّروك بسؤال غدوة؟</span>
+     <button type="button" class="btn-sm primary" id="reminderOfferYes">إي</button>
+     <button type="button" class="btn-sm" id="reminderOfferNo">لا</button>
+    </div>
    </article>
    <a class="btn primary" id="challenge" target="_blank" rel="noopener">تحدّى أصحابك في WhatsApp</a>
    <button type="button" id="copyc">انسخ التحدّي</button>
@@ -506,6 +511,18 @@ mark{background:rgba(255,178,56,.32);color:inherit;border-radius:4px;padding:0 2
    <div class="rank-banner">
     <span class="soft">الرتبة متاعك</span>
     <span class="rank-name" id="statRank">مستجد</span>
+   </div>
+  </div>
+
+  <div class="panel" id="reminderPanel">
+   <span class="section-label">تذكير سؤال اليوم</span>
+   <div class="row" style="justify-content:space-between">
+    <span class="soft">فكّرني كل يوم بسؤال اليوم</span>
+    <button type="button" class="btn-sm" id="reminderToggle">موقّف</button>
+   </div>
+   <div class="row" id="reminderTimeRow" hidden>
+    <label for="reminderTime" class="soft">الوقت:</label>
+    <input type="time" id="reminderTime" value="19:00" style="min-height:44px;padding:0 10px;border-radius:12px;border:1px solid var(--line);background:var(--bg-elev);color:var(--ink);font:inherit">
    </div>
   </div>
 
@@ -1276,6 +1293,8 @@ function renderDailyQuiz(){
     if(i===0)stateV2.correct=(stateV2.correct||0)+1;
     stateV2.lastPick=i;
     saveStateV2();
+    postBridge({type:'markPlayedToday'});
+    if(!reminderPrefs.asked&&!reminderPrefs.enabled)$('reminderOffer').hidden=false;
    }
    reveal(i);updateStats();share();
   };
@@ -1285,6 +1304,50 @@ function renderDailyQuiz(){
  updateStats();
  share();
 }
+const REMINDER_KEY='chouflihalai_reminder';
+let reminderPrefs=readJSON(REMINDER_KEY,{enabled:false,time:'19:00',asked:false});
+function postBridge(obj){
+ if(window.ChoufliBridge&&typeof window.ChoufliBridge.postMessage==='function'){
+  try{window.ChoufliBridge.postMessage(JSON.stringify(obj));return true}catch(e){}
+ }
+ return false;
+}
+function applyReminder(enabled,timeStr){
+ reminderPrefs.enabled=!!enabled;
+ if(timeStr)reminderPrefs.time=timeStr;
+ writeJSON(REMINDER_KEY,reminderPrefs);
+ const parts=(reminderPrefs.time||'19:00').split(':');
+ postBridge({type:'setReminder',enabled:reminderPrefs.enabled,hour:parseInt(parts[0],10)||19,minute:parseInt(parts[1],10)||0});
+ renderReminderUI();
+}
+function renderReminderUI(){
+ const btn=$('reminderToggle');
+ if(!btn)return;
+ btn.textContent=reminderPrefs.enabled?'مفعّل':'موقّف';
+ btn.classList.toggle('primary',!!reminderPrefs.enabled);
+ $('reminderTimeRow').hidden=!reminderPrefs.enabled;
+ $('reminderTime').value=reminderPrefs.time||'19:00';
+}
+$('reminderToggle').onclick=()=>{
+ applyReminder(!reminderPrefs.enabled,$('reminderTime').value||'19:00');
+ toast(reminderPrefs.enabled?'تم تفعيل التذكير اليومي':'تم إيقاف التذكير');
+};
+$('reminderTime').onchange=()=>{
+ if(reminderPrefs.enabled)applyReminder(true,$('reminderTime').value||'19:00');
+};
+$('reminderOfferYes').onclick=()=>{
+ reminderPrefs.asked=true;
+ applyReminder(true,'19:00');
+ $('reminderOffer').hidden=true;
+ toast('باش نفكّروك كل يوم مع السبعة متاع العشية');
+};
+$('reminderOfferNo').onclick=()=>{
+ reminderPrefs.asked=true;
+ writeJSON(REMINDER_KEY,reminderPrefs);
+ $('reminderOffer').hidden=true;
+};
+renderReminderUI();
+
 const msg=()=>{
  const sq=stateV2.lastDay===day?(stateV2.lastPick===0?'🟩':'⬜'):'⬜';
  const n=getStreak();

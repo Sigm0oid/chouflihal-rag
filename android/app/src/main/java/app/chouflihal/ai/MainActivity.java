@@ -1,8 +1,10 @@
 package app.chouflihal.ai;
 
+import android.Manifest;
 import android.app.Activity;
 import android.content.ActivityNotFoundException;
 import android.content.Intent;
+import android.content.pm.PackageManager;
 import android.graphics.Color;
 import android.graphics.Insets;
 import android.net.Uri;
@@ -139,8 +141,19 @@ public class MainActivity extends Activity {
                     });
         }
 
+        String startTab = getIntent() != null ? getIntent().getStringExtra("open_tab") : null;
         if (saved == null || web.restoreState(saved) == null) {
-            web.loadUrl("https://" + HOST + "/index.html");
+            String hash = "play".equals(startTab) ? "#play" : "";
+            web.loadUrl("https://" + HOST + "/index.html" + hash);
+        }
+    }
+
+    @Override
+    protected void onNewIntent(Intent intent) {
+        super.onNewIntent(intent);
+        setIntent(intent);
+        if (intent != null && "play".equals(intent.getStringExtra("open_tab")) && web != null) {
+            web.evaluateJavascript("location.hash='play';", null);
         }
     }
 
@@ -157,6 +170,22 @@ public class MainActivity extends Activity {
                     send.putExtra(Intent.EXTRA_TEXT, text);
                     startActivity(Intent.createChooser(send, "شارك"));
                 }
+            } else if ("setReminder".equals(type)) {
+                boolean enabled = obj.optBoolean("enabled", false);
+                int hour = obj.optInt("hour", 19);
+                int minute = obj.optInt("minute", 0);
+                if (enabled) {
+                    if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.TIRAMISU
+                            && checkSelfPermission(Manifest.permission.POST_NOTIFICATIONS)
+                            != PackageManager.PERMISSION_GRANTED) {
+                        requestPermissions(new String[]{Manifest.permission.POST_NOTIFICATIONS}, 3001);
+                    }
+                    ReminderReceiver.scheduleNext(this, hour, minute);
+                } else {
+                    ReminderReceiver.cancel(this);
+                }
+            } else if ("markPlayedToday".equals(type)) {
+                ReminderReceiver.markPlayedToday(this);
             }
         } catch (Exception ignored) {
         }
