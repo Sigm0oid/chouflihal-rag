@@ -416,22 +416,52 @@ mark{background:rgba(255,178,56,.32);color:inherit;border-radius:4px;padding:0 2
 
  <!-- PLAY TAB -->
  <section id="tab-play" hidden>
-  <div class="panel">
-   <div class="section-head">
-    <span class="section-label">سؤال اليوم</span>
-    <span class="soft" id="streak"></span>
-   </div>
-   <h2 id="question"></h2>
+  <div class="row" id="playModeTabs">
+   <button type="button" class="pill active grow" id="modeDailyBtn">سؤال اليوم</button>
+   <button type="button" class="pill grow" id="modeQuotesBtn">شكون قالها؟</button>
   </div>
-  <div id="opts" class="card-list"></div>
-  <article id="after" class="scene-card featured" hidden>
-   <h3 id="verdict"></h3>
-   <p id="source"></p>
-   <div class="row"><a class="btn primary grow" id="watch" target="_blank" rel="noopener">تفرّج في المشهد</a></div>
-  </article>
-  <a class="btn primary" id="challenge" target="_blank" rel="noopener">تحدّى أصحابك في WhatsApp</a>
-  <button type="button" id="copyc">انسخ التحدّي</button>
-  <div class="soft" style="text-align:center">سؤال جديد كل يوم حسب توقيت تونس</div>
+
+  <div id="dailyQuizPane" style="display:flex;flex-direction:column;gap:14px">
+   <div class="panel">
+    <div class="section-head">
+     <span class="section-label">سؤال اليوم</span>
+     <span class="soft" id="streak"></span>
+    </div>
+    <h2 id="question"></h2>
+   </div>
+   <div id="opts" class="card-list"></div>
+   <article id="after" class="scene-card featured" hidden>
+    <h3 id="verdict"></h3>
+    <p id="source"></p>
+    <div class="row"><a class="btn primary grow" id="watch" target="_blank" rel="noopener">تفرّج في المشهد</a></div>
+   </article>
+   <a class="btn primary" id="challenge" target="_blank" rel="noopener">تحدّى أصحابك في WhatsApp</a>
+   <button type="button" id="copyc">انسخ التحدّي</button>
+   <div class="soft" style="text-align:center">سؤال جديد كل يوم حسب توقيت تونس</div>
+  </div>
+
+  <div id="quotesQuizPane" style="display:flex;flex-direction:column;gap:14px" hidden>
+   <div class="panel">
+    <div class="section-head">
+     <span class="section-label">شكون قالها؟</span>
+     <span class="soft" id="quoteProgress"></span>
+    </div>
+    <div class="dialogue" id="quoteText" style="font-size:18px"></div>
+   </div>
+   <div id="quoteOpts" class="card-list"></div>
+   <article id="quoteAfter" class="scene-card featured" hidden>
+    <h3 id="quoteVerdict"></h3>
+    <p id="quoteSource"></p>
+    <div class="row">
+     <a class="btn primary grow" id="quoteWatch" target="_blank" rel="noopener">تفرّج في المشهد</a>
+     <button type="button" id="quoteNextBtn">التالي</button>
+    </div>
+   </article>
+   <div class="empty-state" id="quotesEmpty" hidden>
+    <h3>قريباً!</h3>
+    <div class="soft">مازالنا نراجعو في الجمل باش تكون كل إجابة صحيحة 100%.</div>
+   </div>
+  </div>
  </section>
 
  <!-- SAVED TAB -->
@@ -1258,6 +1288,84 @@ $('copyc').onclick=()=>copy(msg(),'تنسخ التحدّي');
 $('shareApp').href='https://wa.me/?text='+encodeURIComponent('جرّب تطبيق Choufli Hal AI: لوّج على أي لقطة من شوفلي حل بالدارجة وتحدّى أصحابك في سؤال اليوم! 🔥\n'+APP_URL);
 fetch('quiz.json').then(r=>{if(!r.ok)throw 0;return r.json()}).then(data=>{
  if(Array.isArray(data)&&data.length){quizBank=data;renderDailyQuiz();}
+}).catch(()=>{});
+
+/* Who said it? (شكون قالها؟) */
+let quotesBank=[];
+let quoteRound=[];
+let quoteIdx=0;
+let quoteResults=[];
+const ROUND_SIZE=5;
+
+function setPlayMode(mode){
+ const isDaily=mode==='daily';
+ $('dailyQuizPane').hidden=!isDaily;
+ $('quotesQuizPane').hidden=isDaily;
+ $('modeDailyBtn').classList.toggle('active',isDaily);
+ $('modeQuotesBtn').classList.toggle('active',!isDaily);
+ if(!isDaily&&!quoteRound.length)startQuoteRound();
+}
+$('modeDailyBtn').onclick=()=>setPlayMode('daily');
+$('modeQuotesBtn').onclick=()=>setPlayMode('quotes');
+
+function startQuoteRound(){
+ if(!quotesBank.length){
+  $('quotesEmpty').hidden=false;
+  $('quoteText').textContent='';
+  $('quoteProgress').textContent='';
+  $('quoteOpts').replaceChildren();
+  $('quoteAfter').hidden=true;
+  return;
+ }
+ $('quotesEmpty').hidden=true;
+ const pool=quotesBank.slice().sort(()=>Math.random()-0.5);
+ quoteRound=pool.slice(0,Math.min(ROUND_SIZE,pool.length));
+ quoteIdx=0;
+ quoteResults=[];
+ renderQuoteQuestion();
+}
+function renderQuoteQuestion(){
+ const q=quoteRound[quoteIdx];
+ if(!q)return;
+ $('quoteProgress').textContent=(quoteIdx+1)+' / '+quoteRound.length;
+ $('quoteText').textContent='«'+q.quote+'»';
+ $('quoteAfter').hidden=true;
+ const allSpeakers=[...new Set(quotesBank.map(x=>x.speaker_ar))];
+ const distractors=allSpeakers.filter(s=>s!==q.speaker_ar).sort(()=>Math.random()-0.5).slice(0,3);
+ const choices=[q.speaker_ar,...distractors].sort(()=>Math.random()-0.5);
+ $('quoteOpts').replaceChildren(...choices.map(sp=>{
+  const b=el('button',sp,'opt');b.type='button';
+  b.onclick=()=>{
+   const ok=sp===q.speaker_ar;
+   quoteResults.push(ok);
+   if(ok){stateV2.correct=(stateV2.correct||0)+1;saveStateV2();updateStats();}
+   [...$('quoteOpts').children].forEach(btn=>{
+    btn.disabled=true;
+    if(btn.textContent===q.speaker_ar)btn.classList.add('right');
+    else if(btn===b)btn.classList.add('wrong');
+   });
+   $('quoteVerdict').textContent=ok?'صحيح! '+q.speaker_ar:'لا، قالها '+q.speaker_ar;
+   $('quoteSource').textContent=where(q.code)+' · '+time(q.sec);
+   $('quoteWatch').href=url(q.video,q.sec);
+   $('quoteNextBtn').textContent=quoteIdx+1<quoteRound.length?'التالي':'جولة جديدة';
+   $('quoteAfter').hidden=false;
+  };
+  return b;
+ }));
+}
+$('quoteNextBtn').onclick=()=>{
+ if(quoteIdx+1<quoteRound.length){
+  quoteIdx++;
+  renderQuoteQuestion();
+ }else{
+  const score=quoteResults.filter(Boolean).length;
+  const squares=quoteResults.map(r=>r?'🟩':'⬜').join('');
+  toast('كملت الجولة: '+score+'/'+quoteRound.length+' '+squares);
+  startQuoteRound();
+ }
+};
+fetch('quotes.json').then(r=>{if(!r.ok)throw 0;return r.json()}).then(data=>{
+ if(Array.isArray(data)){quotesBank=data;}
 }).catch(()=>{});
 document.addEventListener('visibilitychange',()=>{
  if(!document.hidden){
