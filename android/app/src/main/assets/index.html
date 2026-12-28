@@ -836,6 +836,30 @@ function renderCard(r,featured){
  wa.href='https://wa.me/?text='+encodeURIComponent(shareText);wa.target='_blank';wa.rel='noopener';
  row.append(w,c,wa);
  a.append(row);
+ if(docs){
+  const epScenes=docs.filter(d=>d.r[0]===r[0]&&!isCredits(d.r)).map(d=>d.r).sort((x,y)=>x[2]-y[2]);
+  const pos=epScenes.findIndex(x=>sceneKey(x)===sceneKey(r));
+  if(pos>=0&&epScenes.length>1){
+   const kwRow=el('div','','row');
+   if(pos>0){
+    const prevBtn=el('button','← اللي قبلها','btn-sm');
+    prevBtn.type='button';
+    prevBtn.onclick=()=>{stopActivePlayer();a.replaceWith(renderCard(epScenes[pos-1],featured))};
+    kwRow.append(prevBtn);
+   }
+   if(pos<epScenes.length-1){
+    const nextBtn=el('button','اللقطة اللي بعدها →','btn-sm');
+    nextBtn.type='button';
+    nextBtn.onclick=()=>{stopActivePlayer();a.replaceWith(renderCard(epScenes[pos+1],featured))};
+    kwRow.append(nextBtn);
+   }
+   const fullBtn=el('button','الحلقة كاملة','btn-sm');
+   fullBtn.type='button';
+   fullBtn.onclick=()=>browseEpisode(r[0]);
+   kwRow.append(fullBtn);
+   a.append(kwRow);
+  }
+ }
  return a;
 }
 
