@@ -607,6 +607,11 @@ mark{background:rgba(255,178,56,.32);color:inherit;border-radius:4px;padding:0 2
    <div class="prog-wrap" id="watchSeasonBars"></div>
   </div>
 
+  <div class="panel" id="charExplorerPanel">
+   <span class="section-label">شخصيات شوفلي حل</span>
+   <div class="chip-row" id="charExplorerList"></div>
+  </div>
+
   <div class="panel" id="reminderPanel">
    <span class="section-label">تذكير سؤال اليوم</span>
    <div class="row" style="justify-content:space-between">
@@ -717,6 +722,26 @@ mark{background:rgba(255,178,56,.32);color:inherit;border-radius:4px;padding:0 2
  </div>
 </div>
 
+<div class="sheet-backdrop" id="charSheet" hidden>
+ <div class="sheet" role="dialog" aria-modal="true" aria-label="ملف الشخصية">
+  <div class="sheet-head">
+   <div>
+    <h3 id="charSheetName" style="font-size:21px"></h3>
+    <div class="soft" id="charSheetStats"></div>
+   </div>
+   <button type="button" class="btn-sm" id="closeCharSheet" aria-label="إغلاق">تم</button>
+  </div>
+  <div class="filter-group">
+   <div class="filter-title">أكثر من يظهر معاه</div>
+   <div class="card-list" id="charCostars" style="gap:8px"></div>
+  </div>
+  <div class="row">
+   <button type="button" class="primary grow" id="charViewAllBtn">شوف كل المشاهد</button>
+   <button type="button" class="grow" id="charRandomBtn">لقطة عشوائية</button>
+  </div>
+ </div>
+</div>
+
 <div id="toast" role="status" aria-live="polite"></div>
 
 <script>
@@ -810,6 +835,7 @@ async function load(){
   $('status').textContent=docs.length+' مشهد جاهزين';
   renderHomeSotd();
   renderMoodPills();
+  renderCharExplorer();
   updateStats();
   if(!quotesBank.length)buildFallbackQuotes();
  }catch(e){
@@ -1733,9 +1759,114 @@ $('qcCopy').onclick=()=>copy(qcShareText(),'تنسخ النص');
 document.addEventListener('keydown',e=>{
  if(e.key==='Escape'){
   if(!$('quoteCardSheet').hidden)closeQuoteCard(false);
+  else if(!$('charSheet').hidden)closeCharSheet(false);
   else if(!$('filterSheet').hidden){closeFilterSheet(false);doSearch({fromFilter:true,skipSave:true,noScroll:true})}
  }
 });
+
+/* Character Spotlight & Co-Star Explorer (شخصيات شوفلي حل) */
+let charTrigger=null;
+let activeSpotlightChar='';
+function getCharStats(arName){
+ const en=AR_CHAR[arName];
+ if(!docs||!en)return {scenes:[],epCount:0,costars:[]};
+ const scenes=[];
+ const eps=new Set();
+ const co=new Map();
+ for(const d of docs){
+  const r=d.r;
+  if(isCredits(r)||!r[6])continue;
+  const list=[...new Set(r[6].split(/\s+/).filter(Boolean))];
+  if(!list.includes(en))continue;
+  scenes.push(r);
+  if(r[0])eps.add(r[0]);
+  for(const other of list){
+   if(other===en||!CHAR_AR[other])continue;
+   co.set(other,(co.get(other)||0)+1);
+  }
+ }
+ const costars=[...co.entries()]
+  .sort((a,b)=>b[1]-a[1])
+  .slice(0,3)
+  .map(([oen,count])=>({ar:CHAR_AR[oen],en:oen,count}));
+ return {scenes,epCount:eps.size,costars};
+}
+function renderCharExplorer(){
+ const box=$('charExplorerList');
+ if(!box)return;
+ box.replaceChildren(...CHARS.map(name=>{
+  const count=docs?getCharStats(name).scenes.length:0;
+  const label=count?name+' ('+count+')':name;
+  const b=el('button',label,'pill');
+  b.type='button';
+  b.style.minHeight='44px';
+  b.onclick=()=>{
+   if(!docs){toast('استنّى شوية، المشاهد مازالت تتحمّل');return}
+   openCharSheet(name,b,true);
+  };
+  return b;
+ }));
+}
+function openCharSheet(arName,trigger,pushHist){
+ activeSpotlightChar=arName;
+ if(trigger)charTrigger=trigger;
+ const st=getCharStats(arName);
+ $('charSheetName').textContent=arName;
+ $('charSheetStats').textContent=st.scenes.length+' مشهد · '+st.epCount+' حلقة';
+ $('charCostars').replaceChildren(...st.costars.map(cs=>{
+  const b=el('button','','menu-item');
+  b.type='button';
+  b.style.width='100%';
+  b.append(el('span',cs.ar),el('span',cs.count+' مشهد مشترك','soft'));
+  b.onclick=()=>openCharSheet(cs.ar,null,false);
+  return b;
+ }));
+ $('charViewAllBtn').onclick=()=>{
+  const target=activeSpotlightChar;
+  closeCharSheet(false,true);
+  goToSearch(()=>{
+   activeChar=target;
+   activeSeason='الكل';
+   $('q').value='';
+   syncClearBtn();
+   renderCharPills();
+   renderSeasonPills();
+   renderActiveFilters();
+   doSearch({fromFilter:true,skipSave:true});
+  });
+ };
+ $('charRandomBtn').onclick=()=>{
+  const pool=st.scenes.filter(r=>r[3]||r[4]||r[8]);
+  const src=pool.length?pool:st.scenes;
+  if(!src.length)return;
+  const pick=src[Math.floor(Math.random()*src.length)];
+  closeCharSheet(false,true);
+  goToSearch(()=>{
+   if(activeMood)resetMoodUI();
+   $('homeExtras').hidden=true;
+   showResults([pick]);
+   $('status').textContent='لقطة عشوائية لـ '+arName;
+   $('status').scrollIntoView({block:'start',behavior:'smooth'});
+  });
+ };
+ $('charSheet').hidden=false;
+ if(pushHist){
+  history.pushState({...(history.state||{}),sheet:'char'},'',location.hash||'#more');
+ }
+ $('closeCharSheet').focus();
+}
+function closeCharSheet(fromPop,skipFocus){
+ if($('charSheet').hidden)return;
+ $('charSheet').hidden=true;
+ if(!fromPop&&history.state&&history.state.sheet==='char'){
+  history.replaceState({tab:currentTab()},'',location.hash||'#more');
+ }
+ if(!skipFocus&&charTrigger&&charTrigger.isConnected)charTrigger.focus();
+ if(!skipFocus)charTrigger=null;
+}
+$('closeCharSheet').onclick=()=>closeCharSheet(false);
+$('charSheet').onclick=e=>{if(e.target===$('charSheet'))closeCharSheet(false)};
+renderCharExplorer();
 renderCharPills();
 renderSeasonPills();
 renderActiveFilters();
@@ -2148,7 +2279,7 @@ function route(skipRestore){
  });
  $('pageTitle').textContent=TITLES[tab];
  if(tab==='saved')renderSaved();
- if(tab==='more')updateStats();
+ if(tab==='more'){updateStats();renderCharExplorer();}
  if(tab!==lastTab){
   lastTab=tab;
   if(!skipRestore)requestAnimationFrame(()=>window.scrollTo(0,tabScroll[tab]||0));
@@ -2183,6 +2314,10 @@ addEventListener('hashchange',()=>route());
 addEventListener('popstate',()=>{
  if(!$('quoteCardSheet').hidden&&!(history.state&&history.state.sheet==='quoteCard')){
   closeQuoteCard(true);
+  return;
+ }
+ if(!$('charSheet').hidden&&!(history.state&&history.state.sheet==='char')){
+  closeCharSheet(true);
   return;
  }
  if(!$('filterSheet').hidden&&!(history.state&&history.state.sheet==='filter')){
