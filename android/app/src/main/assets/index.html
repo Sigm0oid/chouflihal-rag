@@ -472,9 +472,9 @@ mark{background:rgba(255,178,56,.32);color:inherit;border-radius:4px;padding:0 2
 
  <!-- PLAY TAB -->
  <section id="tab-play" hidden>
-  <div class="row" id="playModeTabs">
-   <button type="button" class="pill active grow" id="modeDailyBtn">سؤال اليوم</button>
-   <button type="button" class="pill grow" id="modeQuotesBtn">شكون قالها؟</button>
+  <div class="row" id="playModeTabs" role="tablist" aria-label="أنماط اللعب">
+   <button type="button" class="pill active grow" id="modeDailyBtn" role="tab" aria-selected="true" aria-pressed="true">سؤال اليوم</button>
+   <button type="button" class="pill grow" id="modeQuotesBtn" role="tab" aria-selected="false" aria-pressed="false">شكون قالها؟</button>
   </div>
 
   <div id="dailyQuizPane" style="display:flex;flex-direction:column;gap:14px">
@@ -515,9 +515,19 @@ mark{background:rgba(255,178,56,.32);color:inherit;border-radius:4px;padding:0 2
     <p id="quoteSource"></p>
     <div class="row">
      <a class="btn primary grow" id="quoteWatch" target="_blank" rel="noopener">تفرّج في المشهد</a>
+     <button type="button" class="btn-sm" id="quoteCardBtn">بطاقة</button>
      <button type="button" id="quoteNextBtn">التالي</button>
     </div>
    </article>
+   <div class="panel" id="quoteSummary" hidden style="text-align:center">
+    <span class="section-label">نتيجة الجولة</span>
+    <h2 id="quoteSummaryScore" style="font-size:28px"></h2>
+    <div id="quoteSummaryGrid" style="font-size:26px;letter-spacing:4px" dir="ltr"></div>
+    <div class="row" style="margin-top:4px">
+     <button type="button" class="primary grow" id="quoteRestartBtn">جولة جديدة</button>
+     <button type="button" class="grow" id="quoteShareBtn">شارك النتيجة</button>
+    </div>
+   </div>
    <div class="empty-state" id="quotesEmpty" hidden>
     <h3>قريباً!</h3>
     <div class="soft">مازالنا نراجعو في الجمل باش تكون كل إجابة صحيحة 100%.</div>
@@ -801,6 +811,7 @@ async function load(){
   renderHomeSotd();
   renderMoodPills();
   updateStats();
+  if(!quotesBank.length)buildFallbackQuotes();
  }catch(e){
   $('status').textContent='ما تحمّلتش المشاهد. عاود حلّ الصفحة.';
  }
@@ -1632,14 +1643,14 @@ function renderQcControls(){
   return b;
  }));
 }
-function openQuoteCard(r,trigger){
+function openQuoteCard(r,trigger,overrideText){
  qcScene=r;
  qcTrigger=trigger||null;
  const diagLines=(r[8]||'').split('\n').map(s=>s.trim()).filter(Boolean);
- const initial=diagLines[0]||(r[3]||'').trim()||'شوفلي حل';
+ const initial=(overrideText||'').trim()||diagLines[0]||(r[3]||'').trim()||'شوفلي حل';
  $('qcText').value=initial;
  const pickGroup=$('qcLinePickGroup');
- if(diagLines.length>1){
+ if(!overrideText&&diagLines.length>1){
   pickGroup.hidden=false;
   $('qcLineChips').replaceChildren(...diagLines.slice(0,8).map((ln,idx)=>{
    const shortLn=ln.length>34?ln.slice(0,34)+'…':ln;
@@ -1995,13 +2006,51 @@ function setPlayMode(mode){
  $('dailyQuizPane').hidden=!isDaily;
  $('quotesQuizPane').hidden=isDaily;
  $('modeDailyBtn').classList.toggle('active',isDaily);
+ $('modeDailyBtn').setAttribute('aria-selected',isDaily?'true':'false');
+ $('modeDailyBtn').setAttribute('aria-pressed',isDaily?'true':'false');
  $('modeQuotesBtn').classList.toggle('active',!isDaily);
+ $('modeQuotesBtn').setAttribute('aria-selected',!isDaily?'true':'false');
+ $('modeQuotesBtn').setAttribute('aria-pressed',!isDaily?'true':'false');
  if(!isDaily&&!quoteRound.length)startQuoteRound();
 }
 $('modeDailyBtn').onclick=()=>setPlayMode('daily');
 $('modeQuotesBtn').onclick=()=>setPlayMode('quotes');
 
+function buildFallbackQuotes(){
+ if(!docs||!docs.length)return;
+ const mainMap=new Map(CHARS.map(c=>[norm(c),c]));
+ const seen=new Set();
+ const built=[];
+ const lineRe=/^([^:：]{2,20})[:：]\s*(.+)$/;
+ const stageOnlyRe=/^[\(\[\{].*[\)\]\}]$/;
+ for(const d of docs){
+  const r=d.r;
+  if(isCredits(r)||!r[8])continue;
+  const lines=r[8].split('\n');
+  for(const raw of lines){
+   const m=raw.trim().match(lineRe);
+   if(!m)continue;
+   const spRaw=m[1].trim();
+   const spCanon=mainMap.get(norm(spRaw));
+   if(!spCanon)continue;
+   const txt=m[2].trim();
+   if(txt.length<22||txt.length>115)continue;
+   if(!/[\u0600-\u06FF]/.test(txt))continue;
+   if(stageOnlyRe.test(txt))continue;
+   const key=norm(txt);
+   if(seen.has(key))continue;
+   if(key.includes(norm(spCanon)))continue;
+   seen.add(key);
+   built.push({quote:txt,speaker_ar:spCanon,code:r[0],video:r[1],sec:r[2],sceneRef:r});
+  }
+ }
+ if(built.length&&!quotesBank.length){
+  quotesBank=built;
+  if(!$('quotesQuizPane').hidden&&!quoteRound.length)startQuoteRound();
+ }
+}
 function startQuoteRound(){
+ $('quoteSummary').hidden=true;
  if(!quotesBank.length){
   $('quotesEmpty').hidden=false;
   $('quoteText').textContent='';
@@ -2020,6 +2069,7 @@ function startQuoteRound(){
 function renderQuoteQuestion(){
  const q=quoteRound[quoteIdx];
  if(!q)return;
+ $('quoteSummary').hidden=true;
  $('quoteProgress').textContent=(quoteIdx+1)+' / '+quoteRound.length;
  $('quoteText').textContent='«'+q.quote+'»';
  $('quoteAfter').hidden=true;
@@ -2040,7 +2090,8 @@ function renderQuoteQuestion(){
    $('quoteVerdict').textContent=ok?'صحيح! '+q.speaker_ar:'لا، قالها '+q.speaker_ar;
    $('quoteSource').textContent=where(q.code)+' · '+time(q.sec);
    $('quoteWatch').href=url(q.video,q.sec);
-   $('quoteNextBtn').textContent=quoteIdx+1<quoteRound.length?'التالي':'جولة جديدة';
+   $('quoteCardBtn').onclick=()=>openQuoteCard(q.sceneRef||[q.code,q.video,q.sec,'','','','','',q.quote],$('quoteCardBtn'),q.quote);
+   $('quoteNextBtn').textContent=quoteIdx+1<quoteRound.length?'التالي':'شوف النتيجة';
    $('quoteAfter').hidden=false;
   };
   return b;
@@ -2053,13 +2104,21 @@ $('quoteNextBtn').onclick=()=>{
  }else{
   const score=quoteResults.filter(Boolean).length;
   const squares=quoteResults.map(r=>r?'🟩':'⬜').join('');
-  toast('كملت الجولة: '+score+'/'+quoteRound.length+' '+squares);
-  startQuoteRound();
+  $('quoteAfter').hidden=true;
+  $('quoteOpts').replaceChildren();
+  $('quoteSummaryScore').textContent=score+' / '+quoteRound.length;
+  $('quoteSummaryGrid').textContent=squares;
+  $('quoteShareBtn').onclick=()=>shareContent('شكون قالها؟ · '+score+'/'+quoteRound.length+' '+squares);
+  $('quoteSummary').hidden=false;
  }
 };
+$('quoteRestartBtn').onclick=startQuoteRound;
 fetch('quotes.json').then(r=>{if(!r.ok)throw 0;return r.json()}).then(data=>{
- if(Array.isArray(data)){quotesBank=data;}
-}).catch(()=>{});
+ if(Array.isArray(data)&&data.length){quotesBank=data;}
+ else if(docs&&!quotesBank.length){buildFallbackQuotes();}
+}).catch(()=>{
+ if(docs&&!quotesBank.length)buildFallbackQuotes();
+});
 document.addEventListener('visibilitychange',()=>{
  if(!document.hidden){
   const nd=getTunisDay();
