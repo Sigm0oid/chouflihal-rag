@@ -161,7 +161,7 @@ article.scene-card.featured .wa-btn{
  color:#136B33;border-color:rgba(19,107,51,.35);background:rgba(37,211,102,.12);
 }
 article.scene-card.featured .bm-btn.saved{color:#B86E00;border-color:#FFB238;background:rgba(255,178,56,.18)}
-.card-top{display:flex;align-items:center;justify-content:space-between;gap:8px}
+.card-top{display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap}
 .badge{
  display:inline-flex;align-items:center;gap:6px;
  font-size:12px;font-weight:700;
@@ -689,9 +689,15 @@ mark{background:rgba(255,178,56,.32);color:inherit;border-radius:4px;padding:0 2
    <label class="filter-title" for="qcText">عدّل النص</label>
    <textarea id="qcText" rows="2" placeholder="اكتب الجملة هنا..."></textarea>
   </div>
-  <div class="row" style="justify-content:space-between">
-   <div class="pill-row" id="qcThemes" style="padding:0"></div>
-   <div class="pill-row" id="qcFormats" style="padding:0"></div>
+  <div class="row" style="justify-content:space-between;gap:8px;flex-wrap:wrap">
+   <div class="filter-group" style="flex:1 1 auto">
+    <div class="filter-title">الستايل</div>
+    <div class="pill-row" id="qcThemes" style="padding:0"></div>
+   </div>
+   <div class="filter-group" style="flex:0 0 auto">
+    <div class="filter-title">الشكل</div>
+    <div class="pill-row" id="qcFormats" style="padding:0"></div>
+   </div>
   </div>
   <div class="row">
    <button type="button" class="primary grow" id="qcDownload">حمّل الصورة</button>
@@ -1640,10 +1646,12 @@ function openQuoteCard(r,trigger){
    const b=el('button',shortLn,'pill'+(idx===0?' active':''));
    b.type='button';
    b.style.minHeight='44px';
+   b.setAttribute('aria-pressed',idx===0?'true':'false');
    b.onclick=()=>{
     $('qcText').value=ln;
-    [...$('qcLineChips').children].forEach(c=>c.classList.remove('active'));
+    [...$('qcLineChips').children].forEach(c=>{c.classList.remove('active');c.setAttribute('aria-pressed','false')});
     b.classList.add('active');
+    b.setAttribute('aria-pressed','true');
     drawQuoteCard();
    };
    return b;
