@@ -341,6 +341,20 @@ mark{background:rgba(255,178,56,.32);color:inherit;border-radius:4px;padding:0 2
 }
 .daily-card .teaser{font-size:15px;font-weight:700;line-height:1.45}
 .sotd-wrap{display:flex;flex-direction:column;gap:8px}
+.mood-pill{
+ flex:0 0 auto;min-height:44px;padding:0 14px;border-radius:22px;
+ border:1px solid var(--line);background:var(--bg-elev);color:var(--ink);
+ font-size:14px;font-weight:700;white-space:nowrap;
+}
+.mood-pill.active{
+ background:var(--amber);border-color:var(--amber);color:var(--bg);font-weight:800;
+}
+.playlist-head{
+ background:var(--card);border:1px solid rgba(255,178,56,.38);
+ border-radius:20px;padding:14px 15px;
+ display:flex;flex-direction:column;gap:10px;
+}
+.playlist-head-top{display:flex;align-items:center;justify-content:space-between;gap:10px}
 /* Toast notification */
 #toast{
  position:fixed;left:50%;
@@ -390,6 +404,19 @@ mark{background:rgba(255,178,56,.32);color:inherit;border-radius:4px;padding:0 2
 
   <div class="chip-row" id="activeFilters" hidden></div>
 
+  <div class="playlist-head" id="playlistHead" hidden>
+   <div class="playlist-head-top">
+    <div style="min-width:0">
+     <h2 id="playlistTitle" style="font-size:19px;line-height:1.35"></h2>
+     <div class="soft" id="playlistCount"></div>
+    </div>
+    <button type="button" class="btn-sm" id="playlistBack">→ رجوع</button>
+   </div>
+   <div class="row">
+    <button type="button" class="primary grow" id="playlistShuffle">عشوائي من القائمة</button>
+   </div>
+  </div>
+
   <div class="soft" id="status" role="status">نحضّر في المشاهد…</div>
   <div id="results" class="card-list"></div>
 
@@ -403,6 +430,11 @@ mark{background:rgba(255,178,56,.32);color:inherit;border-radius:4px;padding:0 2
     <div class="row" id="homeDailyAction">
      <button type="button" class="primary" id="homeDailyBtn">جاوب</button>
     </div>
+   </div>
+
+   <div class="filter-group" id="moodSection">
+    <span class="section-label">شنوّة جوّك اليوم؟</span>
+    <div class="pill-row" id="moodPills" role="list"></div>
    </div>
 
    <div class="sotd-wrap" id="sotdWrap" hidden>
@@ -697,6 +729,7 @@ async function load(){
   avg=docs.reduce((a,d)=>a+d.len,0)/docs.length;
   $('status').textContent=docs.length+' مشهد جاهزين';
   renderHomeSotd();
+  renderMoodPills();
  }catch(e){
   $('status').textContent='ما تحمّلتش المشاهد. عاود حلّ الصفحة.';
  }
@@ -1027,6 +1060,95 @@ function renderHomeSotd(){
  $('sotdCard').replaceChildren(renderCard(pool[idx].r,false));
  $('sotdWrap').hidden=false;
 }
+
+/* Mood / Theme Collections (شنوّة جوّك اليوم؟) */
+const hasChar=(r,c)=>Boolean(r[6]&&r[6].split(/\s+/).includes(c));
+const sceneText=r=>(r[3]||'')+' '+(r[4]||'')+' '+(r[5]||'')+' '+(r[7]||'')+' '+(r[8]||'');
+const MOODS=[
+ {id:'beji',label:'الباجي والتصليح',match:r=>hasChar(r,'Beji')&&/electri|fix|alarm|lamp|bricol|r[eé]par|panne|ampoule|fil|plomb|تصل|ضو|بريكول|ألارم|الارم|لمبة|خيط/i.test(sceneText(r))},
+ {id:'janet',label:'خالتي جنات والكارطة',match:r=>hasChar(r,'Janet')&&/fortun|card|magic|tarot|voyant|sorci|carte|caf[eé]|كارطة|كارتة|عراف|سحر|فنجال|خالتي/i.test(sceneText(r))},
+ {id:'clinic',label:'كابيني سليمان',match:r=>hasChar(r,'Slimen')&&/patient|clinic|therap|doctor|cabinet|consult|psych|كابيني|مريض|دكتور|عيادة/i.test(sceneText(r))},
+ {id:'sboui_azza',label:'السبوعي وعزة',match:r=>hasChar(r,'Sboui')&&hasChar(r,'Azza')},
+ {id:'chaos',label:'عركات وفوضى',match:r=>/fight|argu|shout|angry|disput|bagarre|crie|furieu|عرك|متعارك|صياح|غاضب|يعيط|تعارك|فوض/i.test(sceneText(r))},
+ {id:'wedding',label:'عرس وفرح',match:r=>/wedding|marriag|party|mariage|fian[cç]|f[eê]te|عرس|زواج|خطب|حفل/i.test(sceneText(r))},
+ {id:'money',label:'فلوس وكراء',match:r=>/money|rent|debt|cash|dinars?|loyer|argent|dette|cr[eé]dit|دينار|فلوس|كراء|كريدي|خلاص|سلف/i.test(sceneText(r))},
+ {id:'food',label:'ماكلة وكوجينة',match:r=>/food|cook|couscous|meal|kitchen|cuisine|repas|manger|d[iî]ner|كسكسي|ماكل|كوجين|فطور|عشاء|طيب|طياب/i.test(sceneText(r))}
+];
+let activeMood=null;
+let moodPool=[];
+function renderMoodPills(){
+ const box=$('moodPills');
+ if(!box)return;
+ box.replaceChildren(...MOODS.map(m=>{
+  const b=el('button',m.label,'mood-pill'+(activeMood&&activeMood.id===m.id?' active':''));
+  b.type='button';
+  b.setAttribute('aria-pressed',activeMood&&activeMood.id===m.id?'true':'false');
+  b.onclick=()=>{
+   if(!docs){toast('استنّى شوية، المشاهد مازالت تتحمّل');return}
+   openMood(m,true);
+  };
+  return b;
+ }));
+}
+function resetMoodUI(){
+ activeMood=null;
+ moodPool=[];
+ const ph=$('playlistHead');
+ if(ph)ph.hidden=true;
+ renderMoodPills();
+}
+function openMood(mood,pushHist){
+ if(!docs)return;
+ activeMood=mood;
+ activeChar='';
+ activeSeason='الكل';
+ $('q').value='';
+ syncClearBtn();
+ renderCharPills();
+ renderSeasonPills();
+ renderActiveFilters();
+ lastQueryWords=[];
+ const raw=docs.filter(d=>!isCredits(d.r)&&mood.match(d.r)).map(d=>d.r);
+ const seed=day*31+mood.id.split('').reduce((a,ch)=>a+ch.charCodeAt(0),0);
+ moodPool=seededShuffle(raw,seed);
+ $('homeExtras').hidden=true;
+ $('playlistTitle').textContent=mood.label;
+ $('playlistCount').textContent=moodPool.length+' لقطة';
+ $('playlistHead').hidden=false;
+ $('status').textContent='';
+ renderMoodPills();
+ showResults(moodPool);
+ if(pushHist){
+  history.pushState({tab:'search',mood:mood.id},'','#search');
+ }
+ $('playlistHead').scrollIntoView({block:'start',behavior:'smooth'});
+}
+function closeMood(fromPop){
+ if(!activeMood)return;
+ resetMoodUI();
+ $('results').replaceChildren();
+ $('homeExtras').hidden=false;
+ $('status').textContent=docs?docs.length+' مشهد جاهزين':'';
+ stopActivePlayer();
+ if(!fromPop&&history.state&&history.state.mood){
+  history.back();
+  return;
+ }
+ window.scrollTo({top:0,behavior:'smooth'});
+}
+$('playlistBack').onclick=()=>closeMood(false);
+$('playlistShuffle').onclick=()=>{
+ if(!moodPool.length)return;
+ const shuffled=moodPool.slice();
+ for(let i=shuffled.length-1;i>0;i--){
+  const j=Math.floor(Math.random()*(i+1));
+  [shuffled[i],shuffled[j]]=[shuffled[j],shuffled[i]];
+ }
+ moodPool=shuffled;
+ showResults(moodPool);
+ $('playlistHead').scrollIntoView({block:'start',behavior:'smooth'});
+};
+renderMoodPills();
 function saveRecent(q){
  const trimmed=q.trim();
  if(!trimmed)return;
@@ -1053,6 +1175,7 @@ function showEpisodeGrid(season){
 function browseEpisode(code){
  goToSearch(()=>{
   if(!docs)return;
+  if(activeMood)resetMoodUI();
   stopActivePlayer();
   const scenes=docs.filter(d=>d.r[0]===code&&!isCredits(d.r)).map(d=>d.r).sort((a,b)=>a[2]-b[2]);
   const backRow=el('div','','row');
@@ -1109,6 +1232,7 @@ function doSearch(opts){
  const q=$('q').value.trim();
  syncClearBtn();
  if(!docs){$('status').textContent='استنّى شوية، المشاهد مازالت تتحمّل';return}
+ if(activeMood)resetMoodUI();
  if(!q&&!activeChar&&activeSeason==='الكل'){
   $('results').replaceChildren();
   $('homeExtras').hidden=false;
@@ -1145,6 +1269,7 @@ function doSearch(opts){
 function pickRandom(){
  if(!docs){$('status').textContent='استنّى شوية، المشاهد مازالت تتحمّل';return}
  goToSearch(()=>{
+  if(activeMood)resetMoodUI();
   const pool=docs.filter(d=>matchesSeason(d.r)&&!isCredits(d.r)&&(d.r[3]||d.r[4]));
   const src=pool.length?pool:docs.filter(d=>!isCredits(d.r));
   const pick=src[Math.floor(Math.random()*src.length)].r;
@@ -1553,7 +1678,13 @@ TABS.forEach(t=>{
 });
 $('headerStreak').onclick=()=>navigateTab('play');
 addEventListener('hashchange',()=>route());
-addEventListener('popstate',()=>route());
+addEventListener('popstate',()=>{
+ if(activeMood&&!(history.state&&history.state.mood)){
+  closeMood(true);
+  return;
+ }
+ route();
+});
 if(!location.hash)history.replaceState({tab:'search'},'','#search');
 route();
 load();
