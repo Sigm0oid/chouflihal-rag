@@ -84,7 +84,7 @@ button:active,.btn:active{transform:scale(.98)}
 .btn-link{border:0;padding:0 6px;min-height:44px;font-size:13px;color:var(--soft)}
 .primary{background:var(--amber);border-color:var(--amber);color:var(--bg);font-weight:800}
 .wa-btn{border-color:rgba(37,211,102,.55);color:#7CE8A2;background:rgba(37,211,102,.08)}
-button:focus-visible,a:focus-visible,textarea:focus-visible{outline:3px solid var(--amber);outline-offset:2px}
+button:focus-visible,a:focus-visible,textarea:focus-visible,input:focus-visible{outline:3px solid var(--amber);outline-offset:2px}
 .row{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
 .row>.grow{flex:1;min-width:0}
 
@@ -132,6 +132,13 @@ textarea::placeholder{color:#56657C}
 .ep-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(56px,1fr));gap:8px}
 .ep-btn{min-height:48px;padding:0 6px;border-radius:14px;background:var(--bg-elev);border:1px solid var(--line);color:var(--ink);font-size:15px;font-weight:700}
 .ep-btn.active{background:var(--amber);border-color:var(--amber);color:var(--bg);font-weight:800}
+.ep-btn.watched{border-color:var(--amber);background:var(--amber-soft);color:var(--amber);position:relative}
+.ep-btn.watched::after{content:"✓";position:absolute;top:2px;left:5px;font-size:10px;font-weight:800;line-height:1}
+.prog-wrap{display:flex;flex-direction:column;gap:8px}
+.prog-row{display:flex;flex-direction:column;gap:4px}
+.prog-meta{display:flex;align-items:center;justify-content:space-between;font-size:13px;font-weight:700}
+.prog-track{width:100%;height:8px;border-radius:4px;background:var(--bg-elev);overflow:hidden;border:1px solid rgba(58,77,110,.45)}
+.prog-fill{height:100%;border-radius:4px;background:var(--amber);transition:width .2s ease}
 
 /* Scene cards */
 .card-list{display:flex;flex-direction:column;gap:12px}
@@ -353,6 +360,7 @@ mark{background:rgba(255,178,56,.32);color:inherit;border-radius:4px;padding:0 2
  background:var(--card);border:1px solid rgba(255,178,56,.38);
  border-radius:20px;padding:14px 15px;
  display:flex;flex-direction:column;gap:10px;
+ scroll-margin-top:calc(64px + env(safe-area-inset-top,0px));
 }
 .playlist-head-top{display:flex;align-items:center;justify-content:space-between;gap:10px}
 /* Quote card generator sheet */
@@ -450,7 +458,7 @@ mark{background:rgba(255,178,56,.32);color:inherit;border-radius:4px;padding:0 2
 
    <div class="filter-group" id="moodSection">
     <span class="section-label">شنوّة جوّك اليوم؟</span>
-    <div class="pill-row" id="moodPills" role="list"></div>
+    <div class="pill-row" id="moodPills" role="group" aria-label="شنوّة جوّك اليوم؟"></div>
    </div>
 
    <div class="sotd-wrap" id="sotdWrap" hidden>
@@ -576,6 +584,17 @@ mark{background:rgba(255,178,56,.32);color:inherit;border-radius:4px;padding:0 2
     <span class="rank-name" id="statRank">مستجد</span>
    </div>
    <div class="chip-row" id="badgeList"></div>
+  </div>
+
+  <div class="panel" id="watchProgressPanel">
+   <div class="section-head">
+    <span class="section-label">تقدّم المشاهدة</span>
+    <span class="soft" id="watchTotalLabel">0 / 0 حلقة</span>
+   </div>
+   <div class="prog-track" role="progressbar" aria-label="التقدّم الكلي في المشاهدة" id="watchTotalBarWrap" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0">
+    <div class="prog-fill" id="watchTotalBar" style="width:0%"></div>
+   </div>
+   <div class="prog-wrap" id="watchSeasonBars"></div>
   </div>
 
   <div class="panel" id="reminderPanel">
@@ -775,6 +794,7 @@ async function load(){
   $('status').textContent=docs.length+' مشهد جاهزين';
   renderHomeSotd();
   renderMoodPills();
+  updateStats();
  }catch(e){
   $('status').textContent='ما تحمّلتش المشاهد. عاود حلّ الصفحة.';
  }
@@ -838,6 +858,35 @@ function stopActivePlayer(){
 const DISCOVERED_KEY='chouflihalai_discovered';
 let discovered=readJSON(DISCOVERED_KEY,{});
 if(!discovered||typeof discovered!=='object'||Array.isArray(discovered))discovered={};
+const WATCHED_KEY='chouflihalai_watched';
+let watched=readJSON(WATCHED_KEY,{});
+if(!watched||typeof watched!=='object'||Array.isArray(watched))watched={};
+const isWatched=code=>Boolean(watched[code]);
+function toggleWatched(code){
+ if(watched[code]){
+  delete watched[code];
+  writeJSON(WATCHED_KEY,watched);
+  toast('تمّت إزالة الحلقة من المشفوفة');
+ }else{
+  watched[code]=1;
+  writeJSON(WATCHED_KEY,watched);
+  toast('تسجّلت الحلقة كمشفوفة ✓');
+ }
+ updateStats();
+ return Boolean(watched[code]);
+}
+function getEpisodeCatalog(){
+ if(!docs||!docs.length)return {};
+ const map={};
+ for(const d of docs){
+  const code=d.r[0];
+  if(typeof code!=='string'||!code)continue;
+  const key=code.startsWith('SP')?'SP':code.slice(1,5);
+  if(!map[key])map[key]=new Set();
+  map[key].add(code);
+ }
+ return map;
+}
 function recordDiscovered(vid,sec,code){
  const k=vid+'@'+sec;
  const season=(code&&code.startsWith('S'))?code.slice(1,5):'SP';
@@ -1021,13 +1070,13 @@ function renderCard(r,featured){
   if(pos>=0&&epScenes.length>1){
    const kwRow=el('div','','row');
    if(pos>0){
-    const prevBtn=el('button','← اللي قبلها','btn-sm');
+    const prevBtn=el('button','→ اللي قبلها','btn-sm');
     prevBtn.type='button';
     prevBtn.onclick=()=>{stopActivePlayer();a.replaceWith(renderCard(epScenes[pos-1],featured))};
     kwRow.append(prevBtn);
    }
    if(pos<epScenes.length-1){
-    const nextBtn=el('button','اللقطة اللي بعدها →','btn-sm');
+    const nextBtn=el('button','اللقطة اللي بعدها ←','btn-sm');
     nextBtn.type='button';
     nextBtn.onclick=()=>{stopActivePlayer();a.replaceWith(renderCard(epScenes[pos+1],featured))};
     kwRow.append(nextBtn);
@@ -1144,6 +1193,9 @@ function resetMoodUI(){
  moodPool=[];
  const ph=$('playlistHead');
  if(ph)ph.hidden=true;
+ if(history.state&&history.state.mood){
+  history.replaceState({tab:'search'},'','#search');
+ }
  renderMoodPills();
 }
 function openMood(mood,pushHist){
@@ -1210,16 +1262,19 @@ function showEpisodeGrid(season){
  stopActivePlayer();
  const codes=[...new Set(docs.filter(d=>typeof d.r[0]==='string'&&d.r[0].startsWith('S'+season)).map(d=>d.r[0]))].sort();
  const grid=el('div','','ep-grid');
+ let wCount=0;
  codes.forEach(code=>{
   const epNum=Number(code.slice(6));
-  const b=el('button',String(epNum),'ep-btn');
+  const w=isWatched(code);
+  if(w)wCount++;
+  const b=el('button',String(epNum),'ep-btn'+(w?' watched':''));
   b.type='button';
-  b.setAttribute('aria-label','الحلقة '+epNum+' من موسم '+season);
+  b.setAttribute('aria-label','الحلقة '+epNum+' من موسم '+season+(w?' — مشفوفة':''));
   b.onclick=()=>browseEpisode(code);
   grid.append(b);
  });
  $('results').replaceChildren(grid);
- $('status').textContent='اختر الحلقة من موسم '+season+' ('+codes.length+' حلقة)';
+ $('status').textContent='اختر الحلقة من موسم '+season+' ('+codes.length+' حلقة · شفت '+wCount+')';
 }
 function browseEpisode(code){
  goToSearch(()=>{
@@ -1228,15 +1283,27 @@ function browseEpisode(code){
   stopActivePlayer();
   const scenes=docs.filter(d=>d.r[0]===code&&!isCredits(d.r)).map(d=>d.r).sort((a,b)=>a[2]-b[2]);
   const backRow=el('div','','row');
+  backRow.style.justifyContent='space-between';
   const season=code.startsWith('SP')?'':code.slice(1,5);
   if(season){
-   const back=el('button','← حلقات موسم '+season,'btn-sm');
+   const back=el('button','→ حلقات موسم '+season,'btn-sm');
    back.type='button';
    back.onclick=()=>showEpisodeGrid(season);
    backRow.append(back);
   }
+  const wNow=isWatched(code);
+  const wBtn=el('button',wNow?'شفتها ✓':'سجّلها كمشفوفة','btn-sm'+(wNow?' primary':''));
+  wBtn.type='button';
+  wBtn.setAttribute('aria-pressed',wNow?'true':'false');
+  wBtn.onclick=()=>{
+   const next=toggleWatched(code);
+   wBtn.textContent=next?'شفتها ✓':'سجّلها كمشفوفة';
+   wBtn.classList.toggle('primary',next);
+   wBtn.setAttribute('aria-pressed',next?'true':'false');
+  };
+  backRow.append(wBtn);
   const wrap=el('div','','card-list');
-  if(backRow.children.length)wrap.append(backRow);
+  wrap.append(backRow);
   scenes.forEach((r,i)=>wrap.append(renderCard(r,i===0)));
   $('results').replaceChildren(wrap);
   $('status').textContent=where(code)+' · '+scenes.length+' مشهد';
@@ -1356,13 +1423,24 @@ function renderSeasonPills(){
   return b;
  }));
 }
-function openFilterSheet(){$('filterSheet').hidden=false}
-function closeFilterSheet(){$('filterSheet').hidden=true}
+function openFilterSheet(){
+ $('filterSheet').hidden=false;
+ history.pushState({...(history.state||{}),sheet:'filter'},'',location.hash||'#search');
+ $('closeFilter').focus();
+}
+function closeFilterSheet(fromPop){
+ if($('filterSheet').hidden)return;
+ $('filterSheet').hidden=true;
+ if(!fromPop&&history.state&&history.state.sheet==='filter'){
+  history.back();
+ }
+ $('openFilter').focus();
+}
 $('openFilter').onclick=openFilterSheet;
-$('closeFilter').onclick=()=>{closeFilterSheet();doSearch({fromFilter:true,skipSave:true,noScroll:true})};
-$('applyFilters').onclick=()=>{closeFilterSheet();doSearch({fromFilter:true,skipSave:true,noScroll:true})};
+$('closeFilter').onclick=()=>{closeFilterSheet(false);doSearch({fromFilter:true,skipSave:true,noScroll:true})};
+$('applyFilters').onclick=()=>{closeFilterSheet(false);doSearch({fromFilter:true,skipSave:true,noScroll:true})};
 $('resetFilters').onclick=()=>{activeChar='';activeSeason='الكل';renderCharPills();renderSeasonPills();renderActiveFilters()};
-$('filterSheet').onclick=e=>{if(e.target===$('filterSheet')){closeFilterSheet();doSearch({fromFilter:true,skipSave:true,noScroll:true})}};
+$('filterSheet').onclick=e=>{if(e.target===$('filterSheet')){closeFilterSheet(false);doSearch({fromFilter:true,skipSave:true,noScroll:true})}};
 
 /* Quote & Meme Card Generator (بطاقة لقطة) */
 const QC_THEMES=[
@@ -1634,8 +1712,9 @@ $('qcShare').onclick=async()=>{
 };
 $('qcCopy').onclick=()=>copy(qcShareText(),'تنسخ النص');
 document.addEventListener('keydown',e=>{
- if(e.key==='Escape'&&!$('quoteCardSheet').hidden){
-  closeQuoteCard(false);
+ if(e.key==='Escape'){
+  if(!$('quoteCardSheet').hidden)closeQuoteCard(false);
+  else if(!$('filterSheet').hidden){closeFilterSheet(false);doSearch({fromFilter:true,skipSave:true,noScroll:true})}
  }
 });
 renderCharPills();
@@ -1752,10 +1831,42 @@ function updateStats(){
  discVals.forEach(s=>{if(seasonCounts[s]!==undefined)seasonCounts[s]++});
  $('seasonProgress').textContent=['2005','2006','2007','2008','2009'].map(s=>s+': '+seasonCounts[s]).join(' · ');
  const allSeasonsDone=['2005','2006','2007','2008','2009'].every(s=>seasonCounts[s]>0);
+ const catalog=getEpisodeCatalog();
+ const seasonOrder=['2005','2006','2007','2008','2009','SP'].filter(k=>catalog[k]&&catalog[k].size>0);
+ let totalEp=0,totalWatched=0,completedAnySeason=false;
+ const seasonRows=seasonOrder.map(k=>{
+  const set=catalog[k];
+  const tot=set.size;
+  let dn=0;
+  set.forEach(c=>{if(watched[c])dn++});
+  totalEp+=tot;totalWatched+=dn;
+  if(tot>0&&dn===tot)completedAnySeason=true;
+  const pct=tot?Math.round(dn*100/tot):0;
+  const row=el('div','','prog-row');
+  const meta=el('div','','prog-meta');
+  meta.append(el('span',k==='SP'?'حلقات خاصة':'موسم '+k),el('span',dn+' / '+tot,'soft'));
+  const track=el('div','','prog-track');
+  track.setAttribute('role','progressbar');
+  track.setAttribute('aria-label',(k==='SP'?'حلقات خاصة':'موسم '+k)+' '+dn+' من '+tot);
+  track.setAttribute('aria-valuemin','0');
+  track.setAttribute('aria-valuemax',String(tot));
+  track.setAttribute('aria-valuenow',String(dn));
+  const fill=el('div','','prog-fill');
+  fill.style.width=pct+'%';
+  track.append(fill);
+  row.append(meta,track);
+  return row;
+ });
+ const totalPct=totalEp?Math.round(totalWatched*100/totalEp):0;
+ $('watchTotalLabel').textContent=totalWatched+' / '+totalEp+' حلقة';
+ $('watchTotalBar').style.width=totalPct+'%';
+ $('watchTotalBarWrap').setAttribute('aria-valuenow',String(totalPct));
+ $('watchSeasonBars').replaceChildren(...seasonRows);
  const badges=[
   {label:'🔥 سلسلة 7 أيام',earned:best>=7},
   {label:'📺 دور كل المواسم',earned:allSeasonsDone},
-  {label:'🏆 10 إجابات صحيحة',earned:correct>=10}
+  {label:'🏆 10 إجابات صحيحة',earned:correct>=10},
+  {label:'🎬 مكمّل موسم',earned:completedAnySeason}
  ];
  $('badgeList').replaceChildren(...badges.map(b=>{
   const chip=el('span',b.label,'badge');
@@ -2005,6 +2116,10 @@ addEventListener('hashchange',()=>route());
 addEventListener('popstate',()=>{
  if(!$('quoteCardSheet').hidden&&!(history.state&&history.state.sheet==='quoteCard')){
   closeQuoteCard(true);
+  return;
+ }
+ if(!$('filterSheet').hidden&&!(history.state&&history.state.sheet==='filter')){
+  closeFilterSheet(true);
   return;
  }
  if(activeMood&&!(history.state&&history.state.mood)){
