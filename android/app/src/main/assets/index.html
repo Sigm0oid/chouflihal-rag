@@ -502,7 +502,7 @@ mark{background:rgba(255,178,56,.32);color:inherit;border-radius:4px;padding:0 2
   </div>
 
   <div id="quotesQuizPane" style="display:flex;flex-direction:column;gap:14px" hidden>
-   <div class="panel">
+   <div class="panel" id="quoteQuestionPanel">
     <div class="section-head">
      <span class="section-label">شكون قالها؟</span>
      <span class="soft" id="quoteProgress"></span>
@@ -2184,6 +2184,7 @@ function startQuoteRound(){
  $('quoteSummary').hidden=true;
  if(!quotesBank.length){
   $('quotesEmpty').hidden=false;
+  $('quoteQuestionPanel').hidden=true;
   $('quoteText').textContent='';
   $('quoteProgress').textContent='';
   $('quoteOpts').replaceChildren();
@@ -2201,6 +2202,7 @@ function renderQuoteQuestion(){
  const q=quoteRound[quoteIdx];
  if(!q)return;
  $('quoteSummary').hidden=true;
+ $('quoteQuestionPanel').hidden=false;
  $('quoteProgress').textContent=(quoteIdx+1)+' / '+quoteRound.length;
  $('quoteText').textContent='«'+q.quote+'»';
  $('quoteAfter').hidden=true;
@@ -2236,6 +2238,7 @@ $('quoteNextBtn').onclick=()=>{
   const score=quoteResults.filter(Boolean).length;
   const squares=quoteResults.map(r=>r?'🟩':'⬜').join('');
   $('quoteAfter').hidden=true;
+  $('quoteQuestionPanel').hidden=true;
   $('quoteOpts').replaceChildren();
   $('quoteSummaryScore').textContent=score+' / '+quoteRound.length;
   $('quoteSummaryGrid').textContent=squares;
