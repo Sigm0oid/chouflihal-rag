@@ -163,7 +163,7 @@ article.scene-card.featured .bm-btn.saved{color:#B86E00;border-color:#FFB238;bac
  border:1px solid rgba(184,196,214,.18);
 }
 .bm-btn{
- min-height:40px;min-width:40px;padding:0;border-radius:20px;
+ min-height:44px;min-width:44px;padding:0;border-radius:22px;
  font-size:20px;line-height:1;border-color:var(--line);color:var(--soft);
 }
 .bm-btn.saved{color:var(--amber);border-color:var(--amber);background:var(--amber-soft)}
@@ -355,6 +355,22 @@ mark{background:rgba(255,178,56,.32);color:inherit;border-radius:4px;padding:0 2
  display:flex;flex-direction:column;gap:10px;
 }
 .playlist-head-top{display:flex;align-items:center;justify-content:space-between;gap:10px}
+/* Quote card generator sheet */
+.qc-preview-wrap{
+ width:100%;display:flex;justify-content:center;
+ background:#08101C;border-radius:16px;padding:10px;
+ border:1px solid rgba(58,77,110,.5);
+}
+#qcCanvas{
+ width:100%;max-width:300px;height:auto;border-radius:12px;display:block;
+ box-shadow:0 8px 24px rgba(0,0,0,.35);
+}
+#qcText{
+ background:var(--bg);color:var(--ink);
+ border:1px solid var(--line);border-radius:14px;
+ padding:10px 12px;min-height:64px;font-size:15px;
+}
+#qcText::placeholder{color:var(--soft)}
 /* Toast notification */
 #toast{
  position:fixed;left:50%;
@@ -633,6 +649,35 @@ mark{background:rgba(255,178,56,.32);color:inherit;border-radius:4px;padding:0 2
   <div class="row">
    <button type="button" class="grow" id="resetFilters">مسح الكل</button>
    <button type="button" class="primary grow" id="applyFilters">تطبيق</button>
+  </div>
+ </div>
+</div>
+
+<div class="sheet-backdrop" id="quoteCardSheet" hidden>
+ <div class="sheet" role="dialog" aria-modal="true" aria-label="بطاقة لقطة">
+  <div class="sheet-head">
+   <h3>بطاقة لقطة</h3>
+   <button type="button" class="btn-sm" id="closeQuoteCard" aria-label="إغلاق">تم</button>
+  </div>
+  <div class="qc-preview-wrap">
+   <canvas id="qcCanvas" width="1080" height="1080" aria-label="معاينة بطاقة اللقطة"></canvas>
+  </div>
+  <div class="filter-group" id="qcLinePickGroup" hidden>
+   <div class="filter-title">اختر جملة من المشهد</div>
+   <div class="pill-row" id="qcLineChips"></div>
+  </div>
+  <div class="filter-group">
+   <label class="filter-title" for="qcText">عدّل النص</label>
+   <textarea id="qcText" rows="2" placeholder="اكتب الجملة هنا..."></textarea>
+  </div>
+  <div class="row" style="justify-content:space-between">
+   <div class="pill-row" id="qcThemes" style="padding:0"></div>
+   <div class="pill-row" id="qcFormats" style="padding:0"></div>
+  </div>
+  <div class="row">
+   <button type="button" class="primary grow" id="qcDownload">حمّل الصورة</button>
+   <button type="button" id="qcShare">شارك</button>
+   <button type="button" id="qcCopy">انسخ النص</button>
   </div>
  </div>
 </div>
@@ -926,6 +971,10 @@ function renderCard(r,featured){
  const arDiag=(r[8]||'').trim();
  const preview=(arDiag?arDiag.replace(/\n/g,' / ').slice(0,90):(r[3]||''));
  const shareText='لقطة من شوفلي حل ('+where(r[0])+' - '+time(r[2])+')'+(preview?'\n'+preview:'')+'\n'+link;
+ const cardBtn=el('button','بطاقة','btn-sm');
+ cardBtn.type='button';
+ cardBtn.setAttribute('aria-label','اصنع بطاقة لقطة');
+ cardBtn.onclick=()=>openQuoteCard(r,cardBtn);
  const sh=el('button','شارك','btn-sm');
  sh.type='button';
  sh.setAttribute('aria-label','شارك اللقطة');
@@ -935,7 +984,7 @@ function renderCard(r,featured){
  bm.type='button';
  bm.setAttribute('aria-label',saved?'إزالة من المفضلة':'حفظ اللقطة');
  bm.onclick=()=>toggleBookmark(r,bm);
- topActions.append(sh,bm);
+ topActions.append(cardBtn,sh,bm);
  top.append(badge,topActions);
  a.append(top);
  a.append(buildVideoBox(r[1],r[2],r[0]));
@@ -1314,6 +1363,281 @@ $('closeFilter').onclick=()=>{closeFilterSheet();doSearch({fromFilter:true,skipS
 $('applyFilters').onclick=()=>{closeFilterSheet();doSearch({fromFilter:true,skipSave:true,noScroll:true})};
 $('resetFilters').onclick=()=>{activeChar='';activeSeason='الكل';renderCharPills();renderSeasonPills();renderActiveFilters()};
 $('filterSheet').onclick=e=>{if(e.target===$('filterSheet')){closeFilterSheet();doSearch({fromFilter:true,skipSave:true,noScroll:true})}};
+
+/* Quote & Meme Card Generator (بطاقة لقطة) */
+const QC_THEMES=[
+ {id:'classic',label:'كلاسيك',bg:'#0F1B2D',bg2:'#1A2B45',card:'#15243A',accent:'#FFB238',ink:'#F5F7FA',soft:'#B8C4D6',line:'rgba(255,178,56,.35)',badgeBg:'rgba(255,178,56,.14)'},
+ {id:'light',label:'مضيء',bg:'#F5F7FA',bg2:'#E6ECF4',card:'#FFFFFF',accent:'#D98A00',ink:'#0F1B2D',soft:'#475569',line:'rgba(15,27,45,.16)',badgeBg:'rgba(217,138,0,.12)'},
+ {id:'retro',label:'ريترو',bg:'#1E1812',bg2:'#2E2319',card:'#271E16',accent:'#FFD17A',ink:'#FFF3DC',soft:'#C9B596',line:'rgba(255,209,122,.35)',badgeBg:'rgba(255,209,122,.14)'}
+];
+const QC_FORMATS=[
+ {id:'square',label:'1:1',w:1080,h:1080},
+ {id:'portrait',label:'4:5',w:1080,h:1350}
+];
+let qcScene=null;
+let qcTheme='classic';
+let qcFormat='square';
+let qcTrigger=null;
+
+function qcWrapLines(ctx,text,maxWidth){
+ const paragraphs=String(text||'').replace(/\r/g,'').split('\n');
+ const lines=[];
+ for(const p of paragraphs){
+  const trimmed=p.trim();
+  if(!trimmed){lines.push('');continue}
+  const wordsArr=trimmed.split(/\s+/);
+  let cur='';
+  for(const w of wordsArr){
+   const test=cur?cur+' '+w:w;
+   if(ctx.measureText(test).width>maxWidth&&cur){
+    lines.push(cur);
+    cur=w;
+   }else{
+    cur=test;
+   }
+  }
+  if(cur)lines.push(cur);
+ }
+ return lines.length?lines:['...'];
+}
+function qcRoundRect(ctx,x,y,w,h,r){
+ ctx.beginPath();
+ ctx.moveTo(x+r,y);
+ ctx.arcTo(x+w,y,x+w,y+h,r);
+ ctx.arcTo(x+w,y+h,x,y+h,r);
+ ctx.arcTo(x,y+h,x,y,r);
+ ctx.arcTo(x,y,x+w,y,r);
+ ctx.closePath();
+}
+function drawQuoteCard(){
+ if(!qcScene)return;
+ const canvas=$('qcCanvas');
+ const ctx=canvas.getContext('2d');
+ const fmt=QC_FORMATS.find(f=>f.id===qcFormat)||QC_FORMATS[0];
+ const th=QC_THEMES.find(t=>t.id===qcTheme)||QC_THEMES[0];
+ canvas.width=fmt.w;
+ canvas.height=fmt.h;
+ const W=fmt.w,H=fmt.h,PAD=80;
+ const grad=ctx.createLinearGradient(0,0,W,H);
+ grad.addColorStop(0,th.bg);
+ grad.addColorStop(1,th.bg2);
+ ctx.fillStyle=grad;
+ ctx.fillRect(0,0,W,H);
+
+ ctx.save();
+ qcRoundRect(ctx,PAD-20,PAD-20,W-(PAD-20)*2,H-(PAD-20)*2,44);
+ ctx.fillStyle=th.card;
+ ctx.fill();
+ ctx.strokeStyle=th.line;
+ ctx.lineWidth=3;
+ ctx.stroke();
+ ctx.restore();
+
+ const isRtlText=/[\u0600-\u06FF]/.test($('qcText').value||'');
+ const fontStack='system-ui,-apple-system,"Segoe UI",Roboto,sans-serif';
+
+ // Header brand
+ ctx.save();
+ ctx.textAlign='center';
+ ctx.textBaseline='top';
+ ctx.fillStyle=th.accent;
+ ctx.font='800 38px '+fontStack;
+ ctx.direction='rtl';
+ ctx.fillText('شوفلي حل · Choufli Hal AI',W/2,PAD+28);
+ ctx.restore();
+
+ // Decorative quote mark
+ ctx.save();
+ ctx.textAlign='right';
+ ctx.textBaseline='top';
+ ctx.fillStyle=th.accent;
+ ctx.globalAlpha=0.22;
+ ctx.font='800 180px Georgia,serif';
+ ctx.fillText('«',W-PAD-24,PAD+86);
+ ctx.restore();
+
+ // Main quote text (auto-fit font size)
+ const rawText=($('qcText').value||'').trim()||'«...»';
+ const quoteAreaTop=PAD+150;
+ const quoteAreaBottom=H-PAD-210;
+ const maxTextW=W-PAD*2-80;
+ const maxTextH=quoteAreaBottom-quoteAreaTop;
+ let fontSize=rawText.length>140?44:rawText.length>90?54:rawText.length>45?64:74;
+ let lines=[];
+ let lineH=fontSize*1.5;
+ while(fontSize>=34){
+  ctx.font='800 '+fontSize+'px '+fontStack;
+  lines=qcWrapLines(ctx,rawText,maxTextW);
+  lineH=fontSize*1.48;
+  if(lines.length*lineH<=maxTextH)break;
+  fontSize-=4;
+ }
+ ctx.save();
+ ctx.direction=isRtlText?'rtl':'ltr';
+ ctx.textAlign='center';
+ ctx.textBaseline='middle';
+ ctx.fillStyle=th.ink;
+ ctx.font='800 '+fontSize+'px '+fontStack;
+ const totalH=lines.length*lineH;
+ let y=(quoteAreaTop+quoteAreaBottom-totalH)/2+lineH/2;
+ for(const ln of lines){
+  ctx.fillText(ln,W/2,y);
+  y+=lineH;
+ }
+ ctx.restore();
+
+ // Character tags
+ const chars=arabicChars(qcScene[6]);
+ const badgeY=H-PAD-164;
+ if(chars){
+  ctx.save();
+  ctx.direction='rtl';
+  ctx.textAlign='center';
+  ctx.textBaseline='middle';
+  ctx.fillStyle=th.soft;
+  ctx.font='700 30px '+fontStack;
+  ctx.fillText(chars,W/2,badgeY-40);
+  ctx.restore();
+ }
+
+ // Episode + timestamp pill
+ const epText=where(qcScene[0])+' · '+time(qcScene[2]);
+ ctx.save();
+ ctx.direction='rtl';
+ ctx.font='700 30px '+fontStack;
+ const tw=Math.min(W-PAD*2-40,ctx.measureText(epText).width+60);
+ const bx=(W-tw)/2,by=badgeY;
+ qcRoundRect(ctx,bx,by,tw,62,31);
+ ctx.fillStyle=th.badgeBg;
+ ctx.fill();
+ ctx.strokeStyle=th.line;
+ ctx.lineWidth=2;
+ ctx.stroke();
+ ctx.fillStyle=th.accent;
+ ctx.textAlign='center';
+ ctx.textBaseline='middle';
+ ctx.fillText(epText,W/2,by+31);
+ ctx.restore();
+
+ // Footer
+ ctx.save();
+ ctx.direction='ltr';
+ ctx.textAlign='center';
+ ctx.textBaseline='bottom';
+ ctx.fillStyle=th.soft;
+ ctx.globalAlpha=0.72;
+ ctx.font='600 24px '+fontStack;
+ ctx.fillText('app.chouflihal.ai',W/2,H-PAD-10);
+ ctx.restore();
+}
+function renderQcControls(){
+ $('qcThemes').replaceChildren(...QC_THEMES.map(t=>{
+  const b=el('button',t.label,'pill'+(qcTheme===t.id?' active':''));
+  b.type='button';
+  b.style.minHeight='44px';
+  b.setAttribute('aria-pressed',qcTheme===t.id?'true':'false');
+  b.onclick=()=>{qcTheme=t.id;renderQcControls();drawQuoteCard()};
+  return b;
+ }));
+ $('qcFormats').replaceChildren(...QC_FORMATS.map(f=>{
+  const b=el('button',f.label,'pill'+(qcFormat===f.id?' active':''));
+  b.type='button';
+  b.style.minHeight='44px';
+  b.setAttribute('aria-pressed',qcFormat===f.id?'true':'false');
+  b.onclick=()=>{qcFormat=f.id;renderQcControls();drawQuoteCard()};
+  return b;
+ }));
+}
+function openQuoteCard(r,trigger){
+ qcScene=r;
+ qcTrigger=trigger||null;
+ const diagLines=(r[8]||'').split('\n').map(s=>s.trim()).filter(Boolean);
+ const initial=diagLines[0]||(r[3]||'').trim()||'شوفلي حل';
+ $('qcText').value=initial;
+ const pickGroup=$('qcLinePickGroup');
+ if(diagLines.length>1){
+  pickGroup.hidden=false;
+  $('qcLineChips').replaceChildren(...diagLines.slice(0,8).map((ln,idx)=>{
+   const shortLn=ln.length>34?ln.slice(0,34)+'…':ln;
+   const b=el('button',shortLn,'pill'+(idx===0?' active':''));
+   b.type='button';
+   b.style.minHeight='44px';
+   b.onclick=()=>{
+    $('qcText').value=ln;
+    [...$('qcLineChips').children].forEach(c=>c.classList.remove('active'));
+    b.classList.add('active');
+    drawQuoteCard();
+   };
+   return b;
+  }));
+ }else{
+  pickGroup.hidden=true;
+  $('qcLineChips').replaceChildren();
+ }
+ renderQcControls();
+ drawQuoteCard();
+ $('quoteCardSheet').hidden=false;
+ history.pushState({...(history.state||{}),sheet:'quoteCard'},'',location.hash||'#search');
+ $('closeQuoteCard').focus();
+}
+function closeQuoteCard(fromPop){
+ if($('quoteCardSheet').hidden)return;
+ $('quoteCardSheet').hidden=true;
+ if(!fromPop&&history.state&&history.state.sheet==='quoteCard'){
+  history.back();
+ }
+ if(qcTrigger&&qcTrigger.isConnected)qcTrigger.focus();
+ qcTrigger=null;
+}
+function qcCanvasBlob(){
+ return new Promise(resolve=>{
+  const c=$('qcCanvas');
+  if(c.toBlob)c.toBlob(b=>resolve(b),'image/png');
+  else resolve(null);
+ });
+}
+function qcShareText(){
+ if(!qcScene)return '';
+ const q=($('qcText').value||'').trim();
+ return '«'+q+'»\n— شوفلي حل ('+where(qcScene[0])+' · '+time(qcScene[2])+')\n'+url(qcScene[1],qcScene[2]);
+}
+$('qcText').addEventListener('input',drawQuoteCard);
+$('closeQuoteCard').onclick=()=>closeQuoteCard(false);
+$('quoteCardSheet').onclick=e=>{if(e.target===$('quoteCardSheet'))closeQuoteCard(false)};
+$('qcDownload').onclick=async()=>{
+ const blob=await qcCanvasBlob();
+ if(!blob){toast('ما نجمتش نحضّر الصورة');return}
+ const a=document.createElement('a');
+ const objUrl=URL.createObjectURL(blob);
+ a.href=objUrl;
+ a.download='chouflihal-'+(qcScene?qcScene[0]:'card')+'.png';
+ document.body.append(a);a.click();a.remove();
+ setTimeout(()=>URL.revokeObjectURL(objUrl),2000);
+ toast('تم تحميل الصورة');
+};
+$('qcShare').onclick=async()=>{
+ const text=qcShareText();
+ const blob=await qcCanvasBlob();
+ if(blob&&navigator.share&&navigator.canShare){
+  try{
+   const file=new File([blob],'chouflihal-card.png',{type:'image/png'});
+   if(navigator.canShare({files:[file]})){
+    await navigator.share({files:[file],text});
+    return;
+   }
+  }catch(e){
+   if(e&&e.name==='AbortError')return;
+  }
+ }
+ toast('مشاركة النص (المتصفّح ما يدعمش مشاركة الصورة مباشرة)');
+ shareContent(text);
+};
+$('qcCopy').onclick=()=>copy(qcShareText(),'تنسخ النص');
+document.addEventListener('keydown',e=>{
+ if(e.key==='Escape'&&!$('quoteCardSheet').hidden){
+  closeQuoteCard(false);
+ }
+});
 renderCharPills();
 renderSeasonPills();
 renderActiveFilters();
@@ -1679,6 +2003,10 @@ TABS.forEach(t=>{
 $('headerStreak').onclick=()=>navigateTab('play');
 addEventListener('hashchange',()=>route());
 addEventListener('popstate',()=>{
+ if(!$('quoteCardSheet').hidden&&!(history.state&&history.state.sheet==='quoteCard')){
+  closeQuoteCard(true);
+  return;
+ }
  if(activeMood&&!(history.state&&history.state.mood)){
   closeMood(true);
   return;
